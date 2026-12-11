@@ -7385,18 +7385,19 @@
   "kind": "recurring_event",
   "neighborhood": "Centro",
   "address": "Vallarta Gay+ Community Center, Morelos 101",
-  "when": "Biweekly dates listed (July and August, no year)",
+  "when": "Every Thursday at 7pm, free (the center's own Instagram post of Dec 3, 2026)",
   "price": "",
-  "description": "Safe space for trans adults to talk and share, hosted at the community center.",
+  "description": "A free, confidential, judgment-free weekly circle for trans and nonbinary people to share experiences, ask questions or just connect, whatever stage of their process they are at.",
   "queer_level": 5,
   "queer_level_reason": "Trans support group",
   "obscure": false,
-  "status": "unverified",
-  "last_seen": "",
+  "status": "active",
+  "last_seen": "2026-12-03",
   "website": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/vallartagaycc/",
   "facebook": "",
   "sources": [
+   "https://www.instagram.com/p/Dgf2MUGxzSN/",
    "https://www.gayguidevallarta.com/info/Y/listinfo_3276.html"
   ],
   "lane": "inclusive",
@@ -7408,7 +7409,6 @@
   "section": "Women, trans & nonbinary",
   "score": 5,
   "score_reason": "Trans support group",
-  "unv_reason": "The center named trans support groups in April 2025, but its current site lists no such group and the dated listing has no year.",
   "area": "Centro"
  },
  {
