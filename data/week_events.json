@@ -4505,6 +4505,29 @@
   "id": "2026-12-16-19-00-vallarta-adventures-alma-rhythms-of-the-night"
  },
  {
+  "title": "Kennedy Morgan - Holiday Spirits",
+  "date": "2026-12-16",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Black Mirror",
+  "address": "Naranjo 129 (corner of Aquiles Serdán)",
+  "neighborhood": "Zona Romántica",
+  "price": "MXN 500",
+  "url": "https://blackmirrorpv.com/event?e=kennedy-morgan-holiday-spirits",
+  "sources": [
+   "https://blackmirrorpv.com/event?e=kennedy-morgan-holiday-spirits"
+  ],
+  "lanes": [
+   "venues"
+  ],
+  "description": "Perhaps this holiday, the most meaningful gift isn't something wrapped beneath the tree. It's a message from someone you thought was too far away to reach.",
+  "category": "other",
+  "score": 2,
+  "score_reason": "Venue score from the directory: Black Mirror.",
+  "pick": false,
+  "id": "2026-12-16-19-00-black-mirror-kennedy-morgan-holiday-spirits"
+ },
+ {
   "title": "Live Music",
   "date": "2026-12-16",
   "start_time": "19:00",
@@ -6278,6 +6301,29 @@
   "score_reason": "Venue score from the directory: Los Mangos Library Cultural Center.",
   "pick": false,
   "id": "2026-12-17-18-00-los-mangos-library-cultural-center-chinese-workshop-online-format"
+ },
+ {
+  "title": "Just Between Us - Robert Ryan",
+  "date": "2026-12-17",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Black Mirror",
+  "address": "Naranjo 129 (corner of Aquiles Serdán)",
+  "neighborhood": "Zona Romántica",
+  "price": "MXN 400",
+  "url": "https://blackmirrorpv.com/event?e=just-between-us-robert-ryan-2026-12-17",
+  "sources": [
+   "https://blackmirrorpv.com/event?e=just-between-us-robert-ryan-2026-12-17"
+  ],
+  "lanes": [
+   "venues"
+  ],
+  "description": "JUST BETWEEN US An Intimate Evening with Robert Ryan & Pianist Bing Young Some songs make us laugh, others make us fall in love, and a few bring back memories we'd rather keep to ourselves!",
+  "category": "other",
+  "score": 2,
+  "score_reason": "Venue score from the directory: Black Mirror.",
+  "pick": false,
+  "id": "2026-12-17-18-00-black-mirror-just-between-us-robert-ryan"
  },
  {
   "title": "Hedda Lettuce in Hedda's Here!",
@@ -8347,6 +8393,29 @@
   "id": "2026-12-18-19-00-vallarta-adventures-alma-rhythms-of-the-night"
  },
  {
+  "title": "Christmas at Black Mirror",
+  "date": "2026-12-18",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Black Mirror",
+  "address": "Naranjo 129 (corner of Aquiles Serdán)",
+  "neighborhood": "Zona Romántica",
+  "price": "MXN 500",
+  "url": "https://blackmirrorpv.com/event?e=christmas-at-black-mirror",
+  "sources": [
+   "https://blackmirrorpv.com/event?e=christmas-at-black-mirror"
+  ],
+  "lanes": [
+   "venues"
+  ],
+  "description": "Christmas at Black Mirror Step into the rich atmosphere of Black Mirror where you leave the ordinary behind and experience a night of entertainment celebrating the holiday season.",
+  "category": "other",
+  "score": 2,
+  "score_reason": "Venue score from the directory: Black Mirror.",
+  "pick": false,
+  "id": "2026-12-18-19-00-black-mirror-christmas-at-black-mirror"
+ },
+ {
   "title": "Big Drag Show",
   "date": "2026-12-18",
   "start_time": "20:00",
@@ -10013,6 +10082,29 @@
   "score_reason": "Venue score from the directory: Playroom PV.",
   "pick": false,
   "id": "2026-12-19-18-00-playroom-gamer-cafe-and-bar-pizza-and-anime-dubbing-night-8"
+ },
+ {
+  "title": "Angeloo Live at Black Mirror",
+  "date": "2026-12-19",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Black Mirror",
+  "address": "Naranjo 129 (corner of Aquiles Serdán)",
+  "neighborhood": "Zona Romántica",
+  "price": "MXN 400",
+  "url": "https://blackmirrorpv.com/event?e=angeloo-live-at-black-mirror-2026-12-19",
+  "sources": [
+   "https://blackmirrorpv.com/event?e=angeloo-live-at-black-mirror-2026-12-19"
+  ],
+  "lanes": [
+   "venues"
+  ],
+  "description": "Experience an unforgettable evening of live music as Angeloo takes the stage at Black Mirror!",
+  "category": "music",
+  "score": 2,
+  "score_reason": "Venue score from the directory: Black Mirror.",
+  "pick": false,
+  "id": "2026-12-19-18-00-black-mirror-angeloo-live-at-black-mirror"
  },
  {
   "title": "Jet's Sunset & Bioluminescence Plankton Tour",

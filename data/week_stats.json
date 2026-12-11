@@ -1,7 +1,7 @@
 {
  "raw": 950,
- "kept": 531,
- "promo_or_not_queer": 255,
+ "kept": 535,
+ "promo_or_not_queer": 251,
  "merged_duplicates": 147,
  "lanes": {
   "aggregators": 161,
@@ -20,7 +20,6 @@
   "ggv: Happy Hour at a non-queer venue": 33,
   "ggv: promo category Restaurant Special": 7,
   "ggv: Special Event at a non-queer venue": 3,
-  "venues: no queer basis": 4,
   "venues: booking page for a day pass, not an event": 3,
   "merged duplicate across sources": 147,
   "venue profile page on a night its real shows are listed": 14,
