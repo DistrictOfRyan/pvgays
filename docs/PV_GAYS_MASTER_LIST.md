@@ -1,4 +1,4 @@
-# PV Gays master list (895 entries, built 2026-12-11)
+# PV Gays master list (896 entries, built 2026-12-11)
 
 ## Bars & clubs (120)
 
@@ -2769,7 +2769,7 @@
   - Own pages: https://liberatedpleasure.shop/ https://www.instagram.com/hvbibi_flow/
   - Sources: https://liberatedpleasure.shop/
 
-## Women, trans & nonbinary (28)
+## Women, trans & nonbinary (29)
 
 - **Ballroom Community Practice (VGCC)** (5/5) · Vallarta Gay+ Community Center, Morelos 101 · Centro
   - When: Weekly, evenings 6:30 to 8pm (listing conflicts on Tuesday vs Thursday)
@@ -2887,6 +2887,10 @@
   - A Pride pool party made just for women, with open bar, DJ and go-go dancers. The 2026 edition was at Casa Terza, the women-run villa in Alta Vista; watch its Instagram in spring for the 2027 date.
   - Own pages: https://www.instagram.com/girlsjustwannahavefunmx/
   - Sources: https://www.instagram.com/p/DXF1gYHiS3-/ https://www.instagram.com/reel/DYDveOvBLEu/ https://www.gayguidevallarta.com/calendar/event/11027
+- **Sapphire Social P.V.** (5/5) · Zona Romántica
+  - When: Pop-up socials, no fixed night: the first was Wednesday Sep 30, 2026, 5 to 8pm at Langostino's; it co-hosted a mural walk on Saturday Nov 28
+  - A welcoming social for lesbians, trans and queer people and allies, started in fall 2026 with a happy-hour mixer at Langostino's on the beach. It also co-hosts outings, like Vallarta with Wendy's Nov 28 mural walk with artist Pia Malinali Rivera.
+  - Sources: https://stayhappening.com/e/sapphire-social-pv-langostino%E2%80%99s-E2ISYV80F5I https://www.navigatingvallarta.com/en/events/vallarta-through-an-artist-s-eyes
 
 ## Community, health & groups (77)
 
