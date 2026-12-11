@@ -5,6 +5,9 @@
   python tools/check_directory.py daypasses N          at least N live entries that say how to get a day pass
   python tools/check_directory.py sources SINCE        every entry added on or after SINCE (YYYY-MM-DD) has a source that loads
   python tools/check_directory.py live URL N           the published page carries at least N live entries
+  python tools/check_directory.py links                every website/instagram/facebook field is a URL of the right site
+                                                       (2026-12-11: notes sat in Facebook fields and showed as broken links,
+                                                       and '@handle' values never showed at all)
 """
 import json, os, re, sys, urllib.request, concurrent.futures as cf
 
@@ -58,6 +61,13 @@ def main():
         browser = json.load(open(os.path.join(ROOT, "data", "source_checks.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "data", "source_checks.json")) else {}
         bad = [e["name"] for e in new if not any(ok.get(u) or u in browser for u in e["sources"])]
         print("entries added since", since, ":", len(new), "| with no source that loads:", len(bad), bad[:20]); return not bad
+    if cmd == "links":
+        rules = {"website": r"^https?://", "instagram": r"^https?://(www\.)?instagram\.com/[A-Za-z0-9_.]+/?$",
+                 "facebook": r"^https?://([a-z]+\.)?(facebook|fb)\.com/"}
+        bad = [(e["name"], k, str(e[k])[:60]) for e in m for k, rx in rules.items() if e.get(k) and not re.match(rx, str(e[k]), re.I)]
+        for b in bad:
+            print("  %-40s %-9s %s" % b)
+        print("link fields checked on", len(m), "entries | malformed:", len(bad)); return not bad
     if cmd == "live":
         url, need = sys.argv[2], int(sys.argv[3])
         html = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read().decode("utf-8", "replace")
