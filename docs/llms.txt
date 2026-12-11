@@ -2,9 +2,9 @@
 
 > Puerto Vallarta's weekly queer guide. Every LGBTQ+ event in Puerto Vallarta, Jalisco, Mexico for the week of December 14 to 20, 2026 (374 events), plus a directory of gay bars, beach clubs, drag venues, community groups, history and lesser-known spots. Rebuilt every Sunday.
 
-- [This week's guide](https://districtofryan.github.io/pvgays/): 374 events read from 14 calendars; every listing links to its source page.
-- [Directory as a list](https://districtofryan.github.io/pvgays/PV_GAYS_MASTER_LIST.md): every place in the directory with its seahorse score (1 to 5, how queer, not how good).
-- [Directory as CSV](https://districtofryan.github.io/pvgays/pv_gays_master_list.csv)
+- [This week's guide](https://pvgays.com/): 374 events read from 14 calendars; every listing links to its source page.
+- [Directory as a list](https://pvgays.com/PV_GAYS_MASTER_LIST.md): every place in the directory with its seahorse score (1 to 5, how queer, not how good).
+- [Directory as CSV](https://pvgays.com/pv_gays_master_list.csv)
 
 ## Notes
 

@@ -16,4 +16,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://districtofryan.github.io/pvgays/sitemap.xml
+Sitemap: https://pvgays.com/sitemap.xml
