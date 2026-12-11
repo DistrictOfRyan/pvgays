@@ -31439,5 +31439,39 @@
   "score_reason": "Same owners as Spartacus; named an LGBTQ+ favorite by Out & About PV",
   "added": "2026-12-11",
   "lane": "daytime"
+ },
+ {
+  "id": "sapphire-social-pv",
+  "name": "Sapphire Social P.V.",
+  "category": "Women, trans & nonbinary",
+  "subcategory": "Social group for lesbians, trans and queer people",
+  "kind": "org",
+  "neighborhood": "Zona Romantica",
+  "address": "",
+  "when": "Pop-up socials, no fixed night: the first was Wednesday Sep 30, 2026, 5 to 8pm at Langostino's; it co-hosted a mural walk on Saturday Nov 28",
+  "price": "",
+  "description": "A welcoming social for lesbians, trans and queer people and allies, started in fall 2026 with a happy-hour mixer at Langostino's on the beach. It also co-hosts outings, like Vallarta with Wendy's Nov 28 mural walk with artist Pia Malinali Rivera.",
+  "queer_level": 5,
+  "queer_level_reason": "Its own listing: a space for lesbians, trans and queer people",
+  "status": "active",
+  "last_seen": "2026-11-28",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "obscure": false,
+  "sources": [
+   "https://stayhappening.com/e/sapphire-social-pv-langostino%E2%80%99s-E2ISYV80F5I",
+   "https://www.navigatingvallarta.com/en/events/vallarta-through-an-artist-s-eyes"
+  ],
+  "lanes": [
+   "community"
+  ],
+  "lane": "community",
+  "area": "Zona Romantica",
+  "added": "2026-12-11",
+  "section": "Women, trans & nonbinary",
+  "orig_category": "Women, trans & nonbinary",
+  "score": 5,
+  "score_reason": "Its own listing: a space for lesbians, trans and queer people"
  }
 ]
