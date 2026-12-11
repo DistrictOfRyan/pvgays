@@ -1,6 +1,6 @@
-# PV Gays master list (337 entries, built 2026-12-11)
+# PV Gays master list (871 entries, built 2026-12-11)
 
-## Bars & clubs (70)
+## Bars & clubs (115)
 
 - **Anonimo Video Bar** (5/5, deep cut) · Rodolfo Gomez 157 · Zona Romántica
   - When: 4pm-2am
@@ -21,9 +21,10 @@
   - Weekly bingo with Bar Frida.
   - Sources: https://gathryapp.com/puerto-vallarta/banana-factory/26-05-23/saturday-bingo-at-banana-factory https://www.gayguidevallarta.com/calendar/event/10989
 - **Blondies Loft + Slushbar** (5/5) · Pulpito 115 · Zona Romántica
+  - When: The shared Instagram (@blondiespvbar) posts a daily 4 to 7pm happy hour at 'Blondies by the beach'
   - Original rooftop loft of the Blondies slushy-cocktail bar family.
   - Own pages: https://blondiespv.com/ https://www.instagram.com/blondiespvbar/
-  - Sources: https://gaypv.com/puerto-vallarta-gay-bars/
+  - Sources: https://www.instagram.com/p/Dgx_ademHWW/ https://gaypv.com/puerto-vallarta-gay-bars/
 - **CC Slaughter's** (5/5) · Lazaro Cardenas 254 · Zona Romántica
   - When: Front bar no cover; back dance club runs to about 6am
   - Open since December 2011 with drag shows, go-go boys and a back dance club.
@@ -37,11 +38,10 @@
 - **Club 69** (5/5) · Lazaro Cardenas 316 · Zona Romántica
   - Two-level men-focused strip club.
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
-- **Club Jets** (5/5, deep cut) · Insurgentes 330 · Zona Romántica
+- **Club Jets** (5/5, unverified, deep cut) · Basilio Badillo 330-B · Zona Romántica
   - When: Closed Tuesdays
-  - Men-only cruise club with themed nights and dark corners.
-  - Own pages: https://clubjetsmx.com clubjetsmx
-  - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/jet-de-la-isla-chaka-paradise-unleash-puerto-vallartas-most-daring-new-queer-nightlife-concept/
+  - Sex-positive queer dance club from Jet De La Isla and ballroom figure Chaka Paradise, in the former Beefcakes space at Act II plaza. Its website domain has lapsed and its old Instagram handle is gone, so check it is open before you go.
+  - Sources: https://outandaboutpv.com/directory/club-jets/ https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/jet-de-la-isla-chaka-paradise-unleash-puerto-vallartas-most-daring-new-queer-nightlife-concept/
 - **Daddies night at Studs** (5/5) · Basilio Badillo 283 · Zona Romántica
   - When: Sundays at Studs Bear Bar; a 2026 listing gives no start time (an older one said 8pm).
   - Sunday Daddies night at Studs Bear & Leather Bar. No standalone venue named only Daddies or Daddy's was found in 2025-2026 sources.
@@ -54,10 +54,11 @@
   - When: Daily drag shows, open from 2pm
   - Small pop bar with daily drag shows and classic movie poster decor. Hosted a Las Mas Divas de Vallarta show 31 Aug 2026.
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outxout.com/venues/puerto-vallarta-mx/drag
-- **Eagle Puerto Vallarta** (5/5) · Lazaro Cardenas 525 · Zona Romántica
-  - When: Sunday Vaqueros 2-6pm
-  - New leather and fetish bar with pool table; Sunday grilled meat and beer event.
-  - Sources: https://www.gayguidevallarta.com//info/News/listinfo_3665.html https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
+- **Eagle Puerto Vallarta** (5/5) · Camichín 221 · Zona Romántica
+  - When: Mon to Sat 9am to 2am, Sun 9am to midnight. Weekly: Mon Daddy's House, Tue Underwear Night, Wed Fetish Sling Night, Thu Leather Night, Fri Jockstrap Night, Sat theme party, Sun Sunday Funday; rooftop pickleball, morning yoga and a drawing class through the week
+  - Leather and fetish bar and men's social club on Camichín, with a rooftop pickleball court, morning yoga and a themed night every night of the week. Its own site posts the week's schedule.
+  - Own pages: https://eaglepuertovallarta.com https://www.instagram.com/theeaglehaslandedpv
+  - Sources: https://eaglepuertovallarta.com https://eaglepuertovallarta.com/en/schedule https://www.gayguidevallarta.com//info/News/listinfo_3665.html https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **Garbo Piano Bar** (5/5) · Pulpito 142 · Zona Romántica
   - When: Daily 6pm-2am
   - Piano bar open since 2002 with jazz, Broadway and cabaret.
@@ -94,10 +95,10 @@
   - Cozy gay-owned bar in Plaza Romy.
   - Sources: https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/jorges-bar-brings-a-personal-touch-to-vallarta-nights/
 - **La Chachalaca Bar** (5/5) · Francisca Rodriguez 136 · Zona Romántica
-  - When: Happy hour 5-7pm; Sunday brunch
+  - When: Happy hour every day 5 to 9pm in December; shows at 9pm with local talent, no cover (its Instagram); check-in point for Jet's naked beach tours
   - Gay video bar with rooftop views near the Los Muertos pier.
-  - Own pages: https://www.chachalacabar.com/ https://www.instagram.com/lachachalacabar/
-  - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
+  - Own pages: https://www.chachalacabar.com/ https://www.instagram.com/chachalacabar/
+  - Sources: https://www.instagram.com/p/DgttIrix6w3/ https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **La Noche** (5/5) · Lazaro Cardenas 263 · Zona Romántica
   - When: Late night; rooftop garden
   - Three-floor gay bar open since January 2003 with drag shows, go-go dancers, 25+ martinis and a rooftop garden.
@@ -111,13 +112,15 @@
   - Long described as Puerto Vallarta's oldest gay bar. Closed in 2025; Sanctuary PV took over the space.
   - Sources: https://en.wikipedia.org/wiki/LGBT_culture_in_Puerto_Vallarta https://en.wikipedia.org/wiki/Los_Amigos_(Puerto_Vallarta)
 - **Los Otros Blondies** (5/5) · Basilio Badillo 258 · Zona Romántica
+  - When: The shared Instagram (@blondiespvbar) posts a daily 4 to 7pm happy hour at 'Blondies by the beach'
   - Street-level hub of the Blondies family.
   - Own pages: https://blondiespv.com/ https://www.instagram.com/blondiespvbar/
-  - Sources: https://gaypv.com/puerto-vallarta-gay-bars/
+  - Sources: https://www.instagram.com/p/Dgx_ademHWW/ https://gaypv.com/puerto-vallarta-gay-bars/
 - **Mas Blondies** (5/5) · Lazaro Cardenas 279C · Zona Romántica
+  - When: The shared Instagram (@blondiespvbar) posts a daily 4 to 7pm happy hour at 'Blondies by the beach'
   - Newest Blondies location.
   - Own pages: https://blondiespv.com/ https://www.instagram.com/blondiespvbar/
-  - Sources: https://gaypv.com/puerto-vallarta-gay-bars/
+  - Sources: https://www.instagram.com/p/Dgx_ademHWW/ https://gaypv.com/puerto-vallarta-gay-bars/
 - **Mr. Flamingo** (5/5) · Lazaro Cardenas 247 · Zona Romántica
   - When: 2pm-3am; happy hour 2-9pm
   - Open-air tiki bar opened January 2016 on the corner of Lazaro Cardenas and Ignacio L. Vallarta.
@@ -247,10 +250,10 @@
   - Own pages: https://onesixonepv.com https://www.instagram.com/onesixonepv/
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife
 - **The Red Door** (4/5) · Hamburgo 156-C · Versalles & inland
-  - When: Open daily 6pm to midnight, with 2-for-1 happy hour 6 to 8pm.
+  - When: Open daily 5pm to midnight; happy hour 5 to 8pm; Karaoke Sundays at 8pm hosted by drag queen Fernandrag; Red Bingo with Wendy Warhol
   - Cocktail bar in Versalles listed as new.
   - Own pages: https://thereddoorbar.com https://www.instagram.com/thereddoorbarversalles/
-  - Sources: https://outandaboutpv.com/cocktails-community-and-conversation-at-the-red-door-bar/ https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
+  - Sources: https://www.instagram.com/p/Dgn0uN4jUs5/ https://outandaboutpv.com/cocktails-community-and-conversation-at-the-red-door-bar/ https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **The Social Club PV** (4/5) · Basilio Badillo 447 / Lazaro Cardenas 379 · Zona Romántica
   - When: Open nightly 9pm to 3am, with live jazz Thursday through Sunday.
   - Hidden-entrance speakeasy with jazz.
@@ -303,9 +306,174 @@
   - When: Tue to Sun 9am to 11pm, kitchen 2 to 10pm; closed Mondays
   - Bar and restaurant that calls itself the bar for everyone, with live music, games, a full kitchen and drinks, a few blocks up from the river.
   - Own pages: https://awaysis.mx/ https://www.instagram.com/awaysispv/
-  - Sources: https://awaysis.mx/ https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/
+  - Sources: https://www.instagram.com/reel/DgyP9FjKE_8/ https://awaysis.mx/ https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/
+- **Balam** (4/5) · Allende 124, Centro · Centro
+  - A bar and restaurant in Centro that describes itself as a space free from prejudice and backs the local drag scene. It serves food and cocktails.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3239.html https://www.gayguidevallarta.com/nightlife
+- **Players Sports Bar** (3/5) · Calle Rodolfo Gomez 138, Col. Emiliano Zapata · Zona Romántica
+  - Air-conditioned sports bar with nine screens showing U.S., Canadian and Mexican broadcasts, plus food and drinks.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3670.html https://www.gayguidevallarta.com/nightlife
+- **Shupi Shots** (3/5) · Lazaro Cardenas 260, inside Plaza Romy · Zona Romántica
+  - A small shot bar inside Plaza Romy on the main bar street, known for novelty shots and a social crowd.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3652.html https://www.gayguidevallarta.com/nightlife
+- **LookOut Bar** (5/5, unverified) · Callejon de la Igualdad 214, Amapas · Amapas & Conchas Chinas
+  - A gay rooftop bar on a hillside villa in Amapas with a small pool and views over Banderas Bay. Run by Gay Villas Puerto Vallarta; hosts drag and live music on some evenings.
+  - Own pages: https://lookoutbar.com/ https://www.instagram.com/lookoutbarpv
+  - Sources: https://outxout.com/venue/lookoutbarpuertovallarta https://lookoutbar.com/
+- **La Cueva Cantina** (5/5) · Manuel M. Dieguez 315C · Zona Romántica
+  - When: Karaoke Tue, Thu, Sun nights; Saturday afternoon carne asada
+  - A gay bear and cowboy cantina with pool tables, an upstairs balcony and karaoke. Out x Out says wearing cowboy gear gets a free first tequila shot.
+  - Sources: https://outxout.com/venue/lacuevacantinapuertovallarta https://www.queerintheworld.com/gay-puerto-vallarta/
+- **B-Mine Bar** (5/5) · Lazaro Cardenas 328 · Zona Romántica
+  - When: Late night, most nights
+  - A men-only strip club on Lazaro Cardenas in the space that held the Pervert bar. Male stripper shows are the main draw.
+  - Own pages: https://www.instagram.com/bminebar
+  - Sources: https://gaypv.com/puerto-vallarta-strip-clubs/ https://outxout.com/venue/bminebarpuertovallarta
+- **Gay Bar HOP (gay bar tour)** (5/5) · Pulpito 141-A · Amapas & Conchas Chinas
+  - When: Nightly; meets at Studs Bar on Basilio Badillo
+  - A guided walking tour of four gay bars with a drink at each and line-skipping entry, running since 2011. Add-ons include dinner or a cabaret show.
+  - Own pages: https://www.instagram.com/gaybartour
+  - Sources: https://outxout.com/venue/gaybarhoppuertovallarta https://www.gayguidevallarta.com/info/N/listinfo_2111.html
+- **Mezcaleria Santitos** (4/5) · Blvd. Nuevo Vallarta 9053, Nuevo Nayarit · Riviera Nayarit
+  - A mezcal and cocktail bar in Nuevo Nayarit with karaoke and live shows. GayGuide Vallarta lists it in its regional section.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3677.html https://www.gayguidevallarta.com/regionals
+- **Mamitas Night Club** (2/5, unverified)
+  - When: After other venues close
+  - A local after-hours club with a mixed gay and straight crowd, about 30 minutes from the Zona Romantica. GAYPV says it does not recommend it for visitors.
+  - Sources: https://gaypv.com/puerto-vallarta-after-parties/
+- **La Huerta Bar & Grill (El Rio BBQ)** (3/5, unverified) · Felipe Angeles 245, Paso Ancho
+  - When: Tribute show nights: gates 6:30 pm, show 8 pm
+  - A bar and grill in Paso Ancho that GayGuide lists as gay friendly. It hosts dinner tribute shows and the annual Chili Cook-Off for Banderas Bay charities.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2188.html https://www.gayguidevallarta.com/info/N/listinfo_3608.html
+- **Elizabeth Taylor Theatre** (4/5, unverified)
+  - When: Daily 2 pm to 10 pm
+  - An adult cinema popular with gay, straight and bi men. Queer in the World says the upper mezzanine is the cruising area.
+  - Sources: https://www.queerintheworld.com/gay-puerto-vallarta/
+- **KINETIC Presents** (4/5, unverified)
+  - Co-presenter with Papi PV of the UNCUT XL New Year's afterparty.
+  - Sources: https://www.gaytravel4u.com/event/puerto-vallarta-afterhours/
+- **Brian Kent Productions** (5/5)
+  - Production company of Brian Kent, the Billboard-charting artist and producer who runs One Six One and The Social Club, produces Fairyland Music Festival and Brawny Bear Weekend (with Mantamar and Industry), and started the PV STRONG relief effort.
+  - Own pages: https://brawnybearweekend.com
+  - Sources: https://brawnybearweekend.com https://gaypv.com/people/brian-kent-defining-the-sound-and-spirit-of-puerto-vallarta/
+- **Bigger (party brand)** (5/5, unverified)
+  - Big-room party brand listed for disco bear and circuit nights in Bear Week.
+  - Own pages: https://www.instagram.com/bigger_party/
+  - Sources: https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
+- **Kevin's Hideaway** (5/5) · Olas Altas 443-A · Zona Romántica
+  - When: Daily 4 PM-12 AM
+  - Gay bar one block from the beach with DJs from 6 PM, a go-go show and Speedo Night on Fridays. Happy hour 4 to 7 PM most days and 2-for-1 cocktails on Wednesdays.
+  - Own pages: https://www.instagram.com/kevinshideaway
+  - Sources: https://thegaypassport.com/venue/kevins-hideaway/ https://thegaypassport.com/explore/gay-events-puerto-vallarta/
+- **Bar del Patrón (Sayulinda Hotel rooftop)** (3/5) · Av. Revolución 36, 63734 Sayulita, Nayarit · Riviera Nayarit
+  - When: Daily 10:00-22:00
+  - Fifth-floor rooftop cocktail bar beside the hotel's infinity pool with 360-degree views of Sayulita, the Pacific and the mountains. It serves local-ingredient cocktails and hosts guest bartender nights and tastings.
+  - Own pages: https://www.sayulindahotel.com https://www.instagram.com/sayulindahotel/
+  - Sources: https://qdc.queerdestinations.com/?p=20996 https://www.therooftopguide.com/rooftop-bars-in-sayulita/bar-del-patron-at-sayulinda-hotel.html https://www.resortpass.com/hotels/sayulinda-hotel https://www.sayulindahotel.com https://www.sayulindahotel.com/contact
+- **Pizza Joe 2.0** (2/5) · Basilio Badillo 269A, rooftop of Galleria Dante, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - Rooftop bar with sunset views.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://outandaboutpv.com/pizza-joe-2-0-family-tradition-returns-to-vallartas-rooftop https://www.gayguidevallarta.com/info/Restaurants/listinfo_3578.html
+- **Bar Oceano** (1/5) · Paseo Díaz Ordaz 538 (second floor, Malecón), Centro, 48300 Puerto Vallarta · Centro
+  - When: Daily 8 am-12 am, Wed 8 am-9 pm (Wanderlog)
+  - Double-decker spot on the Malecon with a wraparound balcony, said to have been a favorite of Richard Burton.
+  - Sources: https://guide.michelin.com/us/en/article/travel/puerto-vallarta-restaurants-hotels-michelin-guide https://wanderlog.com/place/details/531143/bar-océano
+- **Margarita Grill** (1/5)
+  - Open-air spot known for its margaritas, near the Lazaro Cardenas street scene.
+  - Sources: https://guide.michelin.com/us/en/article/travel/puerto-vallarta-restaurants-hotels-michelin-guide
+- **El Terrible (craft brewery)** (1/5, unverified) · Versalles & inland
+  - A local craft brewery described as pretty good and located past Pitillal. Listed among Puerto Vallarta's breweries.
+  - Sources: https://takemetopuertovallarta.com/breweries-in-puerto-vallarta
+- **El Rey Bar & Grill** (3/5) · Vienna 200, Colonia Versalles · Versalles & inland
+  - When: Wed-Mon; weekdays 4-11 pm, Sat-Sun 3-11 pm, closed Tue
+  - A smokehouse bar in Versalles serving brisket, ribs and wings, with an agave-spirit focus (mezcal, raicilla). It has live music on Wednesdays and Saturdays and a Wednesday wine club.
+  - Sources: https://outandaboutpv.com/el-rey-bar-grill-a-passion-for-smoke-in-the-heart-of-versalles/
+- **The Office** (1/5) · Col. Versalles, Puerto Vallarta 48310 · Versalles & inland
+  - When: Listed 4 pm-12 am (one day shown)
+  - A small speakeasy-style cocktail bar in Versalles known for inventive cocktails.
+  - Own pages: https://theofficepv.com https://www.instagram.com/theofficeversallespv/
+  - Sources: https://theofficepv.com https://sandinmycurls.com/versalles-puerto-vallarta-neighborhood-guide/
+- **Barra 322** (1/5) · Next to The Office · Versalles & inland
+  - A tiny cocktail bar with sidewalk seating, best for drinks before dinner.
+  - Own pages: https://instagram.com/barra_322
+  - Sources: https://sandinmycurls.com/versalles-puerto-vallarta-neighborhood-guide/ https://mexiconewsdaily.com/travel/puerto-vallartas-versalles-neighborhood-guide
+- **Coco Machete** (1/5) · Versalles & inland
+  - When: Nightly live music or comedy per 2024 article
+  - A cocktail bar opening onto a shared courtyard with DJs or live music, craft beer from Los Cuentos and wood-fired pizza.
+  - Own pages: https://instagram.com/cocomachete.mx
+  - Sources: https://sandinmycurls.com/versalles-puerto-vallarta-neighborhood-guide/ https://mexiconewsdaily.com/travel/puerto-vallartas-versalles-neighborhood-guide
+- **Los Cuentos Jardín / El Jardín de la Versalles** (1/5) · Versalles & inland
+  - When: Live entertainment some nights
+  - A taproom and courtyard serving Los Cuentos craft beer, cocktails and wood-fired pizza from Pizzería Giardino.
+  - Sources: https://takemetopuertovallarta.com/best-restaurants-in-versalles-puerto-vallarta https://takemetopuertovallarta.com/breweries-in-puerto-vallarta
+- **Micheladas La Barandilla** (1/5) · Allende 6
+  - When: Fri-Mon 12-8 pm
+  - A casual spot known for creative micheladas with beer, tomato juice, sauces, seafood and chopped fruit.
+  - Sources: https://visitmexico.com/en/itinerario/49/tres-dias-en-san-sebastian-del-oeste
+- **Tortugas Bar, Grill & Gallery** (4/5, unverified) · Ave. México 20, Bucerías, Nayarit · Riviera Nayarit
+  - Restaurant, bar and art gallery in central Bucerias, listed by Gay Guide Vallarta as gay owned and gay friendly. Known as a social meeting spot for locals and visitors.
+  - Sources: https://www.gayguidevallarta.com//info/Regionals/listinfo_3645.html https://www.gayguidevallarta.com/regionals
+- **Spartacus Sauna Nuevo Vallarta** (5/5, unverified) · Carretera Federal 200 No. 995 S, Valle Dorado, Nuevo Vallarta · Riviera Nayarit
+  - When: Tue-Sun 6 pm to 2 am (closed Mondays)
+  - Men-only bathhouse with steam rooms, private areas and social spaces, the Nayarit-side sibling of the Puerto Vallarta sauna. Houses Picante Bar & Cabaret.
+  - Sources: https://www.gayguidevallarta.com//info/Regionals/listinfo_3644.html https://www.gayguidevallarta.com/regionals
+- **Bar Don Pato's** (3/5) · Centro
+  - Sayulita bar billed as voted best in town, with live music and DJs. Host of the official party for Sayulita Pride 2025.
+  - Sources: https://www.sayulitalife.com/bars_nightlife https://www.sayulitalife.com/sayulero/%F0%9F%8F%B3%EF%B8%8F%F0%9F%8C%88-sayulita-pride-2025-a-celebration-of-unity-and-love/ https://instinctmagazine.com/sayulita-san-pancho-beach-riviera-nayarit/
+- **Casa Pública** (3/5, unverified) · Riviera Nayarit
+  - Venue that hosted the final Pride party of Sayulita Pride 2026.
+  - Sources: https://outandaboutpv.com/sayulita-pride-2026-set-for-grand-parade-friday-may-29/
+- **Barchelata Beer Bar** (1/5) · Las Palmas 93, Bucerías · Riviera Nayarit
+  - Beach-style sports bar with sports memorabilia, many screens, cold drinks and craft beer.
+  - Sources: https://wanderlog.com/list/geoCategory/250959/bars
+- **Lola's on Lázaro** (1/5) · Lázaro Cárdenas 27, Zona Dorada, Bucerías · Riviera Nayarit
+  - Sports bar with margaritas, burgers and wings.
+  - Sources: https://wanderlog.com/list/geoCategory/250959/bars
+- **El Jefe Napo** (1/5, unverified) · Riviera Nayarit
+  - Serves Tlaxcala pulque plain or flavored, with DJs and events such as art exhibitions and Ink and Drink tattoo nights.
+  - Sources: https://www.livepuntamita.com/site/news_info/eng/22413-cheers-to-bucerias-uncover-the-best-local-bars
+- **Sayulita Public House** (1/5) · C. Marlín 26, Centro, Sayulita · Centro
+  - When: 12pm-12am (SayulitaLife listing)
+  - Two-story pub on the central plaza with pub food, craft beer and sports on TV.
+  - Sources: https://wanderlog.com/list/geoCategory/205905/restaurants https://www.sayulitalife.com/bars_nightlife https://WWW.SAYULITALIFE.COM/public-house
+- **Aria Lounge (Sayulita)** (1/5) · C. Jose Mariscal 13, Sayulita · Centro
+  - Open-air nightlife venue with DJ sets, late hours and multiple levels.
+  - Sources: https://wanderlog.com/list/geoCategory/250959/bars
+- **Stogies Bar** (1/5) · C. Miramar 13, Sayulita · Centro
+  - Speakeasy-style bar with a whiskey selection, espresso martinis and oysters.
+  - Sources: https://wanderlog.com/list/geoCategory/250959/bars https://www.sayulitalife.com/stogies
+- **Barrilito Sayulita** (1/5) · C. Jose Mariscal 9, Sayulita · Riviera Nayarit
+  - Cozy bar on the main square with a balcony and happy-hour drinks.
+  - Sources: https://wanderlog.com/list/geoCategory/250959/bars https://thatch.co/places/114540/barrilito-sayulita
+- **Latitude 20 Sayulita** (1/5) · Manuel N. Navarrete 79, Sayulita · Riviera Nayarit
+  - When: Weekdays 2:30pm, weekends noon, to 2am (SayulitaLife)
+  - Lively bar near the plaza with karaoke and themed nights such as wing night and bingo night.
+  - Sources: https://wanderlog.com/list/geoCategory/1772535/fun-things-to-do-in-sayulita-fun-attractions-and-activities https://sayulitalife.com/latitude20
+- **YamBak Sayulita** (1/5) · C. Marlín 29, Centro, Sayulita · Centro
+  - When: Closed Wednesdays (2019 article)
+  - Brewery and bar with on-site craft beer; guests can bring outside food.
+  - Sources: https://wanderlog.com/list/geoCategory/205905/restaurants https://www.sayulitalife.com/sayulero/?p=2587
+- **Bar Sanctum** (1/5, unverified) · Av. Revolución 56, Sayulita · Riviera Nayarit
+  - When: evenings 6pm-12am, Mon/Tue closed (listings conflict)
+  - Wine bar serving tapas with live music; reservations suggested.
+  - Sources: https://www.sayulitalife.com/bars_nightlife https://www.sayulitalife.com/sayulita-restaurants https://www.sayulitalife.com/bar-sanctum
+- **Cervecería Artesanal San Pancho** (1/5) · Calle América Latina 80, Egipto, San Francisco (San Pancho) · Riviera Nayarit
+  - When: daily 5pm-midnight (listing)
+  - Craft beer bar with rotating local brews, live music on several nights, burgers and cocktails.
+  - Sources: https://wanderlog.com/list/geoCategory/250959/bars https://bucketlistbri.com/restaurants-san-pancho/ https://wanderlog.com/place/details/1101078
+- **Cervecería Chapultepec Nuevo Nayarit** (1/5) · Blvd. Nuevo Vallarta 280, Flamingos · Riviera Nayarit
+  - Beer and food spot where every menu item has a low flat price, with air conditioning.
+  - Sources: https://wanderlog.com/list/geoCategory/205913/restaurants https://wanderlog.com/list/geoCategory/250959/bars https://au.trip.com/travel-guide/foods/Mezcales-1894024-restaurant/Cerveceria%20Chapultepec-43626068
+- **La Regadera Nuevo Vallarta** (1/5) · Blvd. Nuevo Vallarta s/n, Plaza San Carlos · Riviera Nayarit
+  - Lively bar with cocktails, pizza and ribs, and karaoke nights.
+  - Sources: https://wanderlog.com/list/geoCategory/205913/restaurants
+- **Cervecería Metz** (1/5) · Plaza Dorada, México 2, Local 2, Valle Dorado
+  - Two-level beer hall with Thursday live music and two-for-one drink promotions.
+  - Sources: https://wanderlog.com/list/geoCategory/250959/bars
+- **Tropicalito Cantina Marina** (1/5) · Paseo de la Marina L4, Nuevo Vallarta · Marina Vallarta
+  - Marina bar with cocktails, tacos and pizza.
+  - Sources: https://wanderlog.com/list/geoCategory/250959/bars https://wanderlog.com/place/details/7646934
 
-## Shows, cabaret & live music (42)
+## Shows, cabaret & live music (51)
 
 - **ABBA: Golden at The Palm Cabaret & Bar** (5/5) · Zona Romántica
   - When: Mondays 5pm
@@ -477,8 +645,44 @@
   - Small music lounge in the space that was the Mystic Circle Coffee Bar & Lounge, built around live sets: singers, piano and cabaret acts most nights.
   - Own pages: https://blackmirrorpv.com https://www.instagram.com/blackmirrorpv
   - Sources: https://showmepv.com/blackmirror https://showmepv.com/events/summer-music-series-jason-mathis https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/
+- **Ella Bar (shows venue)** (3/5, unverified)
+  - When: Show nights
+  - A bar that hosts tribute concerts, stand-up comedy in English and Spanish, and cabaret, per GayGuide Vallarta listings.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2557.html https://www.gayguidevallarta.com/info/N/listinfo_2558.html https://www.gayguidevallarta.com/info/N/listinfo_2559.html
+- **Producciones Noreste (Teatro Vallarta drag cabaret)** (4/5, unverified) · Teatro Vallarta
+  - When: Per show
+  - A production company staging Spanish-language drag cabaret shows at Teatro Vallarta.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2839.html
+- **Latina Royale (Act2PV December shows)** (4/5) · Basilio Badillo and Insurgentes · Zona Romántica
+  - When: Select December dates, 9:30 PM
+  - Latina Royale Xmas Xtravaganza at Act2PV on select December dates at 9:30 PM.
+  - Own pages: https://www.act2pv.com/
+  - Sources: https://www.act2pv.com/
+- **Monday Musical Mash-Up Piano Bar and Open Mic at Act2PV** (3/5) · Basilio Badillo and Insurgentes · Zona Romántica
+  - When: Mondays 7:30 PM
+  - Weekly piano bar and open mic night at Maestro's Piano Bar.
+  - Own pages: https://www.act2pv.com/
+  - Sources: https://www.act2pv.com/
+- **Rhythms of the Night (ALMA) by Vallarta Adventures** (2/5) · Vallarta Adventures check-in point, Puerto Vallarta · South Shore
+  - When: About 5 hours; one departure at 5:30 pm; GayGuide shows 7 pm to midnight
+  - A sunset catamaran cruise, dinner and live show at a sea-access-only site between Yelapa and Quimixto. Listed on GayGuide and GAYPV calendars.
+  - Own pages: https://www.vallarta-adventures.com/en/tour/rhythms-of-the-night-premier
+  - Sources: https://www.vallarta-adventures.com/en/tour/rhythms-of-the-night-premier https://www.gayguidevallarta.com/calendar/event/11187
+- **Picante Bar & Cabaret** (5/5, unverified) · Carretera Federal 200 No. 995, Valle Dorado, Nayarit · Riviera Nayarit
+  - Gay-owned drag cabaret and bar inside Spartacus Sauna Nuevo Vallarta, with live performances, music and cocktails.
+  - Sources: https://www.gayguidevallarta.com//info/Regionals/listinfo_3692.html https://www.gayguidevallarta.com/regionals
+- **Voodoo Monkey Tiki Bar & Grill** (1/5) · Av México 50, Local 4, Centro, Bucerías · Centro
+  - Lively tiki bar with live rock and Spanish-language bands, a dance floor and tacos.
+  - Sources: https://wanderlog.com/list/geoCategory/250959/bars
+- **Jax Bar & Grill** (1/5, unverified) · Riviera Nayarit
+  - Rock-focused bar with live music daily across genres, plus cocktails, beer and appetizers.
+  - Sources: https://www.livepuntamita.com/site/news_info/eng/22413-cheers-to-bucerias-uncover-the-best-local-bars
+- **Tree House Café & Grill** (1/5) · Camarón 55-A, Colonia Centro, La Cruz de Huanacaxtle · Centro
+  - When: Thu-Tue 8am-3pm; closed Wed (listing)
+  - Open-air grill and café with live music, Mexican dishes, seafood and ribs.
+  - Sources: https://wanderlog.com/list/geoCategory/205952 https://wanderlog.com/list/geoCategory/250959/bars https://wanderlog.com/place/details/2807753/tree-house-bar--grill
 
-## Beaches & pool parties (28)
+## Beaches & pool parties (57)
 
 - **Bearadise Beach at Las Caletitas** (5/5) · Las Caletitas cove, reached by boat · Zona Romántica
   - When: Late January 2027 edition listed; Bearadise runs several editions
@@ -595,8 +799,485 @@
   - Beach club on the south shore with day passes, plus the Amixtli restaurant and a small espresso and wine bar. On Burly Bottom Designs' 2026 holiday list for a New Year's Eve dinner with a DJ and fireworks.
   - Own pages: https://xalliclub.com https://www.instagram.com/xalliclub/
   - Sources: https://xalliclub.com https://www.instagram.com/reel/Dgvzw8RNjem/
+- **Mad Bear (pool party promoter)** (5/5, unverified)
+  - Promoter credited with the BeefDip FOAM Pool Party during Bear Week 2027 (Jan 29).
+  - Sources: https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
+- **Tierra Tropical Beach Club** (1/5) · Av. de las Palmas SN, Costa Azul, 63729 San Francisco, Nayarit · Riviera Nayarit
+  - When: Tue-Thu 11:00-20:00; Fri-Sun 11:00-21:00; Mon closed
+  - Day pass: price on request, call or WhatsApp +52 322 127 5390. Gives access to the infinity pool and beach amenities; one reviewer says it includes a food and drink credit.
+  - Oceanfront beach club about 10 minutes from Sayulita with beachfront loungers, an infinity pool, and a restaurant and bar. Non-guests can book a day pass.
+  - Own pages: https://www.instagram.com/tierratropicalbeachclub/
+  - Sources: https://www.sayulitalife.com/tierra-tropical-beach-club https://www.sayulitalife.com/beach-clubs https://instinctmagazine.com/sayulita-san-pancho-beach-riviera-nayarit/ https://www.instagram.com/tierratropicalbeachclub/
+- **Tau Beach Club (Casa Velas)** (2/5) · Marina Vallarta
+  - When: Beach club pass 10:00 am to 5:00 pm
+  - Day pass: Tau Beach Club pass from MX$2,373 with an 800-peso food and drink credit, book through ResortPass
+  - Beach club tied to Casa Velas, sold to non-guests as a day pass with beachside service.
+  - Sources: https://www.resortpass.com/hotels/casa-velas https://visitpuertovallarta.com/blog/a-new-way-to-experience-puerto-vallarta-the-day-pass-guide
+- **La Ola Restaurant & Beach Club (Quinta Maria Cortez)** (1/5) · Amapas & Conchas Chinas
+  - Seaside restaurant and beach club at Quinta Maria Cortez in Conchas Chinas.
+  - Sources: https://www.riveradelrio.com https://gayguidevallarta.com/restaurants/
+- **Goat Beach Club** (3/5, unverified) · Riviera Nayarit
+  - Beach club that hosted the late-night after-party for Sayulita Pride 2026.
+  - Sources: https://outandaboutpv.com/sayulita-pride-2026-set-for-grand-parade-friday-may-29/
+- **Rooftop Viajero Hostels Sayulita** (3/5, unverified) · Riviera Nayarit
+  - Hostel rooftop that hosted the Saturday pool party of Sayulita Pride 2026.
+  - Sources: https://outandaboutpv.com/sayulita-pride-2026-set-for-grand-parade-friday-may-29/
+- **Sukha Beach House** (1/5) · Playa Los Picos 358, Bucerías · Riviera Nayarit
+  - When: 9:30 am to 10:30 pm
+  - Quiet beach club and bar and grill in Bucerias with bay and mountain views, palapa seating, sunset views and a 2-for-1 margarita happy hour.
+  - Sources: https://wanderlog.com/list/geoCategory/248172/best-bars-and-drinks-in-bucerias https://livepuntamita.com/site/news_info/eng/22403-dive-into-bucerias-a-complete-guide-to-flavors-adventures-and-art
+- **Playa Bucerías** (1/5) · Riviera Nayarit
+  - Long white-sand beach with restaurants, vendors and kitesurfing.
+  - Sources: https://wanderlog.com/list/geoCategory/1594272/top-things-to-do-and-attractions-in-bucerias
+- **El Barracuda Punta de Mita** (1/5) · Privada Careyeros 11, Punta Negra, Nayarit · Riviera Nayarit
+  - Beach club and seafood restaurant with indoor, patio and sand seating. Reservations recommended; one review says cash only.
+  - Sources: https://wanderlog.com/list/geoCategory/205978
+- **Playa Destiladeras** (1/5, unverified) · Highway north from Nuevo Vallarta toward Punta de Mita; look for the Nahui sign · Riviera Nayarit
+  - Long, wide white-sand beach with a gradual drop and public access with steps and parking. The beach itself is not clearly signed.
+  - Sources: https://visit-vallarta.com/discover/beaches/playa-destiladeras/
+- **Trópikos Beach Club** (1/5, unverified) · Playa Amor, Sayulita · Riviera Nayarit
+  - When: Daily from noon
+  - Mediterranean-inspired beach club on Playa Amor with a long pool, coastal food and cocktails, turning into a DJ and dance scene at sunset. Pet friendly.
+  - Sources: https://www.sayulitalife.com/beach-clubs
+- **Playa Carricitos** (1/5) · Riviera Nayarit
+  - Uncrowded beach with big waves and strong undertow, reached by a jungle trail or golf cart, with no vendors. Reviews mention a robbery, so take care.
+  - Sources: https://www.sayulitalife.com/sayulita-beaches https://wanderlog.com/list/geoMap/81929/sayulita-map https://wanderlog.com/list/geoCategory/1772535/fun-things-to-do-in-sayulita-fun-attractions-and-activities
+- **Playa Malpaso** (1/5) · Riviera Nayarit
+  - Secluded rocky cove between Sayulita and San Pancho reached by a jungle path, with strong waves. At low tide a rock archway gives access.
+  - Sources: https://www.sayulitalife.com/sayulita-beaches https://wanderlog.com/list/geoCategory/1772535/fun-things-to-do-in-sayulita-fun-attractions-and-activities
+- **La Patrona Beach Club** (1/5) · Beachfront, just outside San Pancho · Riviera Nayarit
+  - When: Tue-Sun until after sunset
+  - Day pass: 800 MXN, beach club facilities, price per Let's Travel to Mexico; book with the club directly
+  - Beach club with a pool, restaurant and bar, linked to the La Patrona polo and equestrian club.
+  - Sources: https://letstraveltomexico.com/what-to-do-in-san-pancho-nayarit/ https://bucketlistbri.com/restaurants-san-pancho/
+- **Playa San Pancho** (1/5) · Riviera Nayarit
+  - Long clean white-sand town beach with surf breaks suited to intermediate and advanced surfers.
+  - Sources: https://letstraveltomexico.com/what-to-do-in-san-pancho-nayarit/
+- **Playa Conchas Chinas** (2/5, unverified) · Amapas & Conchas Chinas
+  - A rocky beach of small sandy coves and tide pools in an upscale hillside neighborhood just south of the Zona Romantica. Public access signs are posted on neighborhood streets and there are no bars or restaurants, so visitors bring their own food and drinks.
+  - Sources: https://costasur.sonesta.com/?p=19469 https://outandaboutpv.com/fun-in-the-sun-awaits-lgbtq-travelers-in-puerto-vallarta/
+- **Playa Las Gemelas** (2/5, unverified)
+  - Two small, quiet beaches a few miles south of downtown with turquoise water and white sand. Costa Sur Resort and Spa provides access, per Out & About PV.
+  - Sources: https://outandaboutpv.com/fun-in-the-sun-awaits-lgbtq-travelers-in-puerto-vallarta/
+- **Playa Mismaloya** (1/5, unverified) · South Shore
+  - A cove beach south of the city with a view of the Los Arcos rocks, several restaurants, boat rentals and vendors. The village is known as the filming site of The Night of the Iguana (1963).
+  - Sources: https://en.wikipedia.org/wiki/Mismaloya
+- **Playa Colomitos** (1/5, unverified)
+  - A small beach backed by jungle, reached by a short water taxi from Boca de Tomatlan or about an hour on foot. It sits just before Las Animas.
+  - Sources: https://costasur.sonesta.com/?p=19469 https://outandaboutpv.com/fun-in-the-sun-awaits-lgbtq-travelers-in-puerto-vallarta/ https://puertovallarta.net/fast_facts/water-taxis-pangas-going-south-from-boca-de-tomatlan
+- **Playa Caballo (El Caballo)** (2/5, unverified) · South Shore
+  - A secluded beach with calm, clear water, reached from Las Animas, with a beach hotel and restaurant. Water taxis from Boca de Tomatlan serve it.
+  - Sources: https://outandaboutpv.com/fun-in-the-sun-awaits-lgbtq-travelers-in-puerto-vallarta/ https://visitpuertovallarta.com/things-to-do/beaches/boca-de-tomatlan
+- **Playa Las Animas** (2/5, unverified) · South Shore
+  - A popular remote beach with restaurants and bars under palapas, paddle boarding, banana boat rides, snorkeling and lounge chairs. Water taxi from Boca de Tomatlan takes 5 to 10 minutes, or it is a long hike.
+  - Sources: https://outandaboutpv.com/fun-in-the-sun-awaits-lgbtq-travelers-in-puerto-vallarta/ https://costasur.sonesta.com/?p=19469 https://puertovallarta.net/fast_facts/water-taxis-pangas-going-south-from-boca-de-tomatlan
+- **Anima Beach Club** (1/5, unverified) · Playa el Caballo, Puerto Vallarta, JAL
+  - When: Friday to Sunday 12:00 to 20:00
+  - A seafood and Mexican beach club on Playa Caballo with bottle service and online table reservations.
+  - Sources: https://www.aaa.com/tripcanvas/restaurant/%C3%A1nima-beach-club-AA39031
+- **Majahuitas Beach** (3/5, unverified) · South Shore
+  - A tropical cove with emerald water and rocky terrain, reached by sea only, with a few casual eateries and snorkeling, kayaking and diving. It is also the site of a beach club and weekend beach parties.
+  - Sources: https://visitpuertovallarta.com/things-to-do/beaches/majahuitas https://www.ticketfairy.com/events-in-puerto-vallarta/playa-majahuitas
+- **Majahuitas Beach Party (Vallarta Adventures)** (2/5) · South Shore
+  - An 18-plus evening beach party with a sunset cruise, DJs, coastal food and cocktails, sold by Vallarta Adventures. General access includes round-trip boat transport and entry without an assigned table.
+  - Own pages: https://www.vallarta-adventures.com/en/majahuitas-beach-travel-guide
+  - Sources: https://www.vallarta-adventures.com/en/majahuitas-beach-travel-guide https://www.ticketfairy.com/events-in-puerto-vallarta/playa-majahuitas
+- **Yelapa village and beach** (3/5, unverified) · South Shore
+  - A boat-only fishing village in the southernmost cove of Banderas Bay with calm green water, palapa restaurants, boutique hotels, yoga retreats and a bohemian reputation. Lounge chairs are usually free with a small food or drink order.
+  - Sources: https://visitpuertovallarta.com/things-to-do/beaches/yelapa https://en.wikipedia.org/wiki/Yelapa https://outandaboutpv.com/fun-in-the-sun-awaits-lgbtq-travelers-in-puerto-vallarta/ https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/
+- **Los Chicos Beach Club (Yelapa area)** (2/5, unverified) · South Shore
+  - A beach club in the Yelapa area named in a 2019 guide as a favorite of Rolling Stone magazine.
+  - Sources: https://outandaboutpv.com/fun-in-the-sun-awaits-lgbtq-travelers-in-puerto-vallarta/
+- **Pizota** (1/5, unverified) · South Shore
+  - A small fishing village at the far end of the beach strip south of Yelapa, with a small store selling beer, water and snacks. It is a regular stop on the twice-daily taxi route to Chimo and can also be reached on a cement path from Playa del Medio.
+  - Sources: https://mexiconewsdaily.com/mexicolife/small-inlets-quaint-towns-and-beautiful-beaches/
+- **Chimo** (1/5, unverified) · South Shore
+  - A remote village beach about 30 minutes from Yelapa by a boat taxi that Mexico News Daily says runs twice daily.
+  - Sources: https://mexiconewsdaily.com/mexicolife/small-inlets-quaint-towns-and-beautiful-beaches/
+- **Del Mar Yelapa** (4/5) · South Shore
+  - Beachfront club in Yelapa listed by the gay guide among its beach clubs.
+  - Sources: https://www.gayguidevallarta.com/daylife
 
-## On the water (16)
+## Stays & day passes (86)
+
+- **Selva Romantica condos** (4/5, unverified) · Near Olas Altas and Playa Los Muertos · Zona Romántica
+  - A condo complex two blocks from Los Muertos beach. GayGuide lists several gay-owned units, such as Iguana 6 and 7, offered through Paradise Properties.
+  - Sources: https://www.gayguidevallarta.com/lodging/hotel/646 https://www.gayguidevallarta.com/lodging/hotel/1134
+- **Casa de la Torre** (2/5, unverified) · Guadalupe Sanchez 676, Centro · Centro
+  - A stone, open-air colonial-style luxury house on several levels, listed as a villa in GayGuide Vallarta.
+  - Sources: https://www.gayguidevallarta.com/lodging/hotel/1131 https://www.gayguidevallarta.com/lodging/villas
+- **Casa Sueno Tropical** (2/5, unverified) · 194 Rinconada Madre Perla, Conchas Chinas · Amapas & Conchas Chinas
+  - A hillside villa overlooking Banderas Bay in Conchas Chinas, listed in GayGuide Vallarta villas.
+  - Sources: https://www.gayguidevallarta.com/lodging/hotel/1133 https://www.gayguidevallarta.com/lodging/villas
+- **Villa Estrella Mar** (3/5, unverified) · Calle Santa Barbara 440, Col. Amapas · Amapas & Conchas Chinas
+  - A beachfront villa for getaways and destination weddings, minutes from Old Town. Appears under both gay lodging and villas in GayGuide Vallarta.
+  - Sources: https://www.gayguidevallarta.com/lodging/hotel/1151 https://www.gayguidevallarta.com/lodging/gay
+- **Vallarta Alegre** (3/5, unverified) · Zona Romantica · Zona Romántica
+  - A four-unit condo complex on a quiet hilltop street, tagged gay friendly in GayGuide Vallarta.
+  - Sources: https://www.gayguidevallarta.com/lodging/hotel/1840 https://www.gayguidevallarta.com/lodging/condos
+- **Hotel Amapa** (2/5, unverified)
+  - A boutique hotel near Playa Los Muertos with a rooftop pool and bar and a ground-floor cafe serving coastal Mexican food, as described by Queer in the World.
+  - Sources: https://www.queerintheworld.com/gay-puerto-vallarta/
+- **Grand Velas Riviera Nayarit** (1/5) · Av. Cocoteros 98 Sur, 63735 Nuevo Vallarta, Nayarit · Riviera Nayarit
+  - When: Day Pass 10:00-18:00; Day Use 10:00-22:00
+  - Day pass: USD 195 adult (13+) for the 10:00-18:00 All Inclusive Day Pass, USD 110 child 4-12; USD 275 adult for the 10:00-22:00 Day Use. Includes unlimited food and drink, pools, adults-only jacuzzi, beach access and parking. Book through DayPass.com or ResortPass.
+  - Five-star all-inclusive resort on the beach in Nuevo Vallarta that sells day access to non-guests. The pass covers the pools, beach and restaurants.
+  - Own pages: https://grandvelas.com/riviera-nayarit/ https://instagram.com/velasresorts/
+  - Sources: https://daypass.com/detail/grand-velas-riviera-nayarit https://www.resortpass.com/s/mx/mx--nay/nuevo-nayarit/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool https://grandvelas.com/riviera-nayarit/
+- **Krystal Grand Nuevo Vallarta** (1/5) · Riviera Nayarit
+  - When: Day Pass 09:00-17:00; Night Pass 17:00-23:00
+  - Day pass: USD 80 adult (USD 40 child) for the 09:00-17:00 Day Pass; Night Pass USD 101; Full Day Pass USD 116; Day Spa USD 66 (13+). Day pass includes buffet breakfast, non-alcoholic drinks, snacks and pool access, with an adults-only foam party on Saturdays. Book through DayPass.com. Buy at least 24 hours ahead.
+  - Beachfront all-inclusive resort on Banderas Bay with large pools and an on-site spa. Non-guests can buy day, night or spa passes.
+  - Own pages: https://www.krystalgrand-vallarta.com/en
+  - Sources: https://daypass.com/detail/krystal-grand-nuevo-vallarta https://www.krystalgrand-vallarta.com/en
+- **Marival Emotions Resort & Suites** (1/5) · Paseo de los Cocoteros S/N, 63735 Nuevo Vallarta, Nayarit · Riviera Nayarit
+  - When: Day Pass 10:00-18:00; Night Pass 18:00-00:00
+  - Day pass: USD 81.55 adult (USD 40.75 child) for the 10:00-18:00 Day Pass, the same for the Night Pass; Full Day Pass USD 163.10. Includes all-inclusive food and drink, pool, beach, gym, mini golf and parking. Book through DayPass.com.
+  - Beachfront all-inclusive resort on the shore of Nuevo Vallarta. Non-guests can buy day or night passes.
+  - Own pages: https://www.marivalemotions.com https://www.instagram.com/marivalemotions/
+  - Sources: https://daypass.com/detail/marival-emotions-resort-suites https://www.marivalemotions.com https://www.marivalemotions.com/locals https://marivalgroup.com/
+- **Marival Distinct All-Suites & World Spa** (1/5) · Av. Paseo de los Cocoteros Lt 53, Villa 8, 63735 Nuevo Vallarta, Nayarit · Riviera Nayarit
+  - When: All-Inclusive Day Pass 09:00-18:00; Night Pass 15:00-23:00
+  - Day pass: USD 125.61 adult (USD 62.81 child) for the 09:00-18:00 All-Inclusive Day Pass; Full Day Pass 09:00-23:00 USD 226.11; Spa Day USD 74.87. Includes food, drinks, pool, private beach, gym and parking. Book through DayPass.com.
+  - Five-star beachfront resort in Nuevo Vallarta with heated pools and access to the Mozzamare Beach Club. It sells day, night and spa-only passes to non-guests.
+  - Own pages: https://www.marivaldistinct.com https://www.instagram.com/marivaldistinct/
+  - Sources: https://daypass.com/detail/marival-distinct-all-suites-world-spa-handwritten-collection https://www.marivaldistinct.com https://www.marivaldistinct.com/our-resort https://marivalgroup.com/
+- **Hotel Villa Varadero** (1/5) · Retorno Nayarit Lotes 83 y 84, Villa 5, Manzana XIII, Nuevo Vallarta, Nayarit 63732 · Riviera Nayarit
+  - When: All-Inclusive Day Pass 12:30-18:30
+  - Day pass: USD 72.86 adult (USD 45.22 child) for the 12:30-18:30 All-Inclusive Day Pass. Includes buffet, open bar, pool, beach and boogie boards. Book through DayPass.com.
+  - Three-star beachfront hotel in Nuevo Vallarta described as a laid-back, traditional Mexican beach property. Non-guests can buy an afternoon all-inclusive pass.
+  - Own pages: https://www.hotelvillavaradero.com https://instagram.com/villavaraderoh
+  - Sources: https://daypass.com/detail/hotel-villa-varadero https://www.hotelvillavaradero.com
+- **Hotel Mío Riviera Nayarit (Adults Only)** (1/5) · Riviera Nayarit
+  - When: Day Pass 09:00-18:00
+  - Day pass: USD 40.15 per adult for the 09:00-18:00 Day Pass with Consumer Credit, which includes rooftop access, an MXN 650 food and drink credit, sunbeds and towel service. Book through DayPass.com.
+  - Adults-only hotel with a rooftop pool, sunbeds, cocktails, and DJ sets around sunset on the page. Non-guests can buy a day pass that comes with a spending credit.
+  - Sources: https://daypass.com/detail/hotel-mio-riviera-nayarit
+- **Delta Hotels by Marriott Riviera Nayarit** (1/5) · Carretera Punta Mita KM 0.2, 63734 Cruz de Huanacaxtle, Nayarit · Riviera Nayarit
+  - When: All-Inclusive Day Pass 09:00-17:00; Full Day Pass 09:00-22:00
+  - Day pass: USD 95 adult for the 09:00-17:00 All-Inclusive Day Pass (USD 119 for the 09:00-22:00 Full pass, child USD 50). Includes unlimited food and drink, pools, Aqua Jungle water park and valet parking. Book through DayPass.com or ResortPass.
+  - All-inclusive resort in the jungle between La Cruz and Punta Mita with pools and a water park. Non-guests can buy day passes, and the ResortPass listing mentions a beach club.
+  - Own pages: https://www.marriott.com/en-us/hotels/pvrde-delta-hotels-riviera-nayarit-an-all-inclusive-resort/overview/ https://www.instagram.com/deltarivieranayarit/
+  - Sources: https://daypass.com/detail/delta-hotels-riviera-nayarit-an-all-inclusive-resort https://www.resortpass.com/experiences/day-pass-3223963 https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool https://www.marriott.com/en-us/hotels/pvrde-delta-hotels-riviera-nayarit-an-all-inclusive-resort/overview/
+- **Iberostar Selection Playa Mita** (1/5) · Comercial Camino Ingreso a Litibú, Lote 15, Higuera Blanca, Riviera Nayarit 63734 · Riviera Nayarit
+  - When: All-Inclusive Day Pass 09:00-18:00; Night Pass 18:00-01:00
+  - Day pass: USD 113 adult (USD 57 child) for the 09:00-18:00 All-Inclusive Day Pass, same for the Night Pass; Poolside Daybed USD 240 for two. Includes unlimited food and drink, three pools, beach access and parking; a USD 50 cash deposit is taken at check-in. Book through DayPass.com or ResortPass.
+  - Five-star seaside resort in Punta Mita with three pools and several restaurants. Non-guests can buy day and night passes.
+  - Own pages: https://www.iberostar.com/en/hotels/riviera-nayarit/iberostar-selection-playa-mita/
+  - Sources: https://daypass.com/detail/iberostar-selection-playa-mita https://www.resortpass.com/s/mx/mx--nay/punta-de-mita/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool https://www.iberostar.com/en/hotels/riviera-nayarit/iberostar-selection-playa-mita/ https://local-experiences.iberostar.com/en/mexico/nayarit/riviera-nayarit/iberostar-selection-playa-mita
+- **Dreams Bahía Mita Surf & Spa Resort** (1/5) · Riviera Nayarit
+  - When: Day Pass 09:00-17:00
+  - Day pass: USD 150 adult (USD 90 child 4-11) for the Todo Incluido Day Pass, or USD 153.50 with the Adventure Park, both 09:00-17:00. Includes food, drinks, heated and adults-only pools, slide and beach. Book through DayPass.com or ResortPass.
+  - Pacific-coast all-inclusive resort in Punta Mita with a water park, adventure park and adults-only pool. Non-guests can buy day passes.
+  - Sources: https://daypass.com/detail/dreams-bahia-mita-surf-spa-resort https://www.resortpass.com/s/mx/mx--nay/punta-de-mita/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **Secrets Bahía Mita Surf & Spa Resort** (1/5) · Riviera Nayarit
+  - When: Services listed 09:00-17:00
+  - Day pass: price on request on DayPass.com; ResortPass lists an all-inclusive day pass from MX$3,262. Book through ResortPass or DayPass.com.
+  - Five-star oceanfront resort in Punta Mita with infinity pools, a beach and a restaurant and bar. Reviewers on the page describe it as quiet and adults-only.
+  - Sources: https://daypass.com/detail/secrets-bahia-mita-surf-spa-resort https://www.resortpass.com/s/mx/mx--nay/punta-de-mita/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **Armony Marival Resorts & Spa, MGallery** (1/5) · Carretera a Punta de Mita km 8.3, Playa Destiladeras, Bahía de Banderas, Nayarit 63734 · Riviera Nayarit
+  - When: Day Pass 09:00-19:00
+  - Day pass: USD 125.61 adult (USD 62.81 child) for the 09:00-19:00 Day Pass; Cabana USD 331.62 adults only. Includes all-inclusive food and drink, beach, pool and parking. Book through DayPass.com.
+  - Five-star beachfront resort on Destiladeras Beach in Punta Mita with an adults-only area. Non-guests can buy day passes and cabanas.
+  - Own pages: https://www.marivalarmony.com https://instagram.com/armonypuntademitamgallery
+  - Sources: https://daypass.com/detail/armony-marival-resorts-spa-mgallery-punta-de-mita https://www.marivalarmony.com https://www.marivalarmony.com/our-resort https://marivalgroup.com/
+- **The St. Regis Punta Mita Resort** (1/5) · Lote H-4 Carretera Federal 200, Km 19.5, 63734 Punta de Mita, Nayarit · Riviera Nayarit
+  - When: Sea Breeze Pool & Beach 9:00-18:00
+  - Day pass: from MX$1,285 to MX$1,681 on ResortPass (adult 13+ from MX$1,681 on the pass page) for the family pool at Sea Breeze or the adults-only pool at Sakana plus beach; cabanas MX$8,107 and up. Book through ResortPass.
+  - Luxury resort with an ocean-view pool, an adults-only pool and hot tub, and beach restaurants. Non-guests can buy day passes and cabanas.
+  - Own pages: https://www.marriott.com/en-us/hotels/pvrxr-the-st-regis-punta-mita-resort/overview/ https://www.instagram.com/stregispuntamita
+  - Sources: https://www.resortpass.com/s/mx/mx--nay/punta-de-mita/hotel-day-passes https://www.resortpass.com/hotels/the-st-regis-punta-mita-resort https://www.resortpass.com/experiences/day-pass-in-sea-breeze-sakana-3226933 https://www.marriott.com/en-us/hotels/pvrxr-the-st-regis-punta-mita-resort/overview/
+- **Four Seasons Resort Punta Mita** (1/5, unverified) · Punta Mita, Bahía de Banderas, Nayarit 63734 (official contact page gives no street line) · Riviera Nayarit
+  - When: 9:00-18:00
+  - Luxury resort in Punta Mita that offers a Coastal Day Retreat pass to outside guests, with pool and beach club access.
+  - Own pages: https://www.fourseasons.com/puntamita/ http://instagram.com/fspuntamita
+  - Sources: https://www.fourseasons.com/puntamita/landing-pages/property/resort-day-pass/ https://www.fourseasons.com/puntamita/ https://www.fourseasons.com/puntamita/contact-us/ https://www.fourseasons.com/puntamita/services-and-amenities/pools-and-beach/
+- **Sayulinda Hotel** (3/5) · Av. Revolución 36, 63734 Sayulita, Nayarit · Riviera Nayarit
+  - When: Pool 10:00-18:00
+  - Day pass: from MX$949 for the rooftop infinity pool (cabana from MX$2,313). Includes pool and rooftop access; food and drinks are extra. Book through ResortPass, or the hotel directly (the rooftop guide cites MX$800 with a MX$500 drink credit, dated 2023).
+  - Hotel with a rooftop infinity pool and a rooftop cocktail bar overlooking Sayulita, the Pacific and the mountains. Non-guests can buy a pool day pass or just visit the bar.
+  - Sources: https://www.resortpass.com/hotels/sayulinda-hotel https://qdc.queerdestinations.com/?p=20996 https://www.therooftopguide.com/rooftop-bars-in-sayulita/bar-del-patron-at-sayulinda-hotel.html https://www.resortpass.com/s/mx/mx--nay/punta-de-mita/hotel-day-passes
+- **La Joya Sayulita** (1/5) · Escondida 6, 63734 Sayulita, Nayarit · Riviera Nayarit
+  - When: Full day access
+  - Day pass: from MX$1,997 per adult (18+). Includes saltwater infinity pool, hot tub, private beach, spa steam room, sauna and cold plunge, a MX$800 food and drink credit and water sports. Book through ResortPass.
+  - Adults-only hotel pool, private beach and spa circuit in Sayulita sold as a day pass. It includes kayaks and paddleboards.
+  - Own pages: https://www.lajoyasayulita.com https://www.instagram.com/lajoyasayulita/
+  - Sources: https://www.resortpass.com/experiences/day-pass-3233798 https://www.resortpass.com/s/mx/mx--nay/punta-de-mita/hotel-day-passes https://www.lajoyasayulita.com https://www.lajoyasayulita.com/book https://lajoyadaypass.com/
+- **Hilton Vallarta Riviera All-Inclusive Resort** (2/5) · Carretera Barra de Navidad 2184, Zona Hotelera Sur, 48390 · Hotel Zone
+  - When: Day pass 9:00 am to 6:00 pm
+  - Day pass: from MX$1,621 adults and MX$1,048 children 3-12 (MX$1,459 locals rate with residency ID), unlimited food and drinks, family and adults-only pools, beach access, kayaks, 50% off spa, book through ResortPass
+  - All-inclusive Hilton resort with a family pool, an adults-only pool and a beach, open to non-guests with a day pass. It has hosted Vallarta lesbian Pride weekend events.
+  - Sources: https://www.resortpass.com/experiences/all-inclusive-day-pass-at-hilton-vallarta-riviera-all-inclusive-resort-3236354 https://www.resortpass.com/experiences/day-pass-3241622 https://gaypv.com/puerto-vallarta-gay-hotels/ https://outxout.com/blog/lgbtq-friendly-hotels-puerto-vallarta https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes
+- **Marriott Puerto Vallarta Resort & Spa** (3/5) · Paseo La Marina Norte 435, Marina Vallarta, 48335 · Marina Vallarta
+  - When: Day pass 9:00 am to 5:00 pm; daybeds 10:00 am to 7:00 pm
+  - Day pass: from MX$1,859, includes a US$46 dining credit and use of the infinity pool and beach; spa pass with pool access from MX$1,186; poolside cabanas from MX$5,200, book through ResortPass
+  - Marina Vallarta beach resort that sells day passes, spa passes and poolside cabanas to non-guests.
+  - Sources: https://www.resortpass.com/hotels/marriott-puerto-vallarta-resort-and-spa https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://gaypv.com/puerto-vallarta-gay-hotels/ https://gaypv.com/blog/get-a-room/puerto-vallarta-gay-hotels/ https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **The Westin Playa Vallarta All-Inclusive** (3/5) · Paseo de la Marina Sur 205, Marina Vallarta, 48335 · Marina Vallarta
+  - When: Day pass 9:00 am to 5:00 pm
+  - Day pass: from MX$2,630 adults, MX$1,582 children 4-12, unlimited food and drinks, two pools (family and adults-only), kayaks and paddle boards, book through ResortPass
+  - Marina Vallarta resort that became all-inclusive in 2026 and sells all-inclusive day passes. It has adults-only swim-up suites.
+  - Sources: https://www.resortpass.com/experiences/day-pass-3239771 https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://gaypv.com/puerto-vallarta-gay-hotels/ https://gaypv.com/blog/get-a-room/puerto-vallarta-gay-hotels/ https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **Casa Velas** (3/5) · Calle Pelicanos 311, Marina Vallarta, 48354 · Marina Vallarta
+  - When: Pool and day passes 9:00 am to 6:00 pm; Aqua Bar 11:00 am to 7:00 pm
+  - Day pass: all-inclusive day pass from MX$3,262 (adults only); spa pass with hydrotherapy circuit from MX$791; Tau Beach Club pass from MX$2,373; all-inclusive plus Tau Beach Club from MX$4,053, book through ResortPass; the hotel's phone reservation was listed as (322) 226-8000 in a Visit Puerto Vallarta guide
+  - Adults-only luxury hotel in Marina Vallarta with a gardens-and-pools day pass and a separate beach club.
+  - Sources: https://www.resortpass.com/hotels/casa-velas https://visitpuertovallarta.com/blog/a-new-way-to-experience-puerto-vallarta-the-day-pass-guide https://gaypv.com/puerto-vallarta-gay-hotels/ https://nomadicboys.com/gay-resorts-puerto-vallarta/ https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool https://outxout.com/blog/lgbtq-friendly-hotels-puerto-vallarta
+- **Hyatt Ziva Puerto Vallarta** (3/5) · Carretera a Barra de Navidad Km 3.5, Zona Hotelera Sur, 48390 · Amapas & Conchas Chinas
+  - When: Day pass 9:00 am to 5:00 pm
+  - Day pass: from MX$2,274 adults, MX$1,483 children 3-12, unlimited food and drinks, five pools (two adults-only), swim-up bar, book through ResortPass; spa pass from MX$1,186
+  - Cliffside all-inclusive resort south of the Zona Romantica with five pools and a private cove, open to non-guests with a day pass.
+  - Sources: https://www.resortpass.com/experiences/all-inclusive-day-pass-3232820 https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://gaypv.com/puerto-vallarta-gay-hotels/ https://outxout.com/blog/lgbtq-friendly-hotels-puerto-vallarta https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **Dreams Vallarta Bay Resort & Spa** (1/5) · David Alfaro Siqueiros 164, Zona Hotelera, Las Glorias, 48333 · Hotel Zone
+  - When: Day pass 9:00 am to 5:00 pm; full-day pass 9:00 am to 11:00 pm
+  - Day pass: from MX$2,748 adults and MX$989 children 3-12 (9 am to 5 pm); full-day pass with evening from MX$3,460, unlimited food and drinks, pool, waterslide, beach access, book through ResortPass
+  - Family all-inclusive resort on Banderas Bay that sells day passes and an evening-inclusive full-day pass.
+  - Sources: https://www.resortpass.com/experiences/day-pass-3225257 https://www.resortpass.com/experiences/day-pass-3225346 https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **Secrets Vallarta Bay Puerto Vallarta Resort** (3/5) · David Alfaro Siqueiros 164, Zona Hotelera, Las Glorias, 48333 · Hotel Zone
+  - When: Day pass 9:00 am to 5:00 pm; full-day pass 9:00 am to 11:00 pm
+  - Day pass: from MX$3,243 per adult 18+ (9 am to 5 pm); full-day pass with evening from MX$4,943, unlimited food and drinks, adults-only pool, beach access, book through ResortPass
+  - Adults-only all-inclusive resort on Banderas Bay that sells all-inclusive day passes to non-guests.
+  - Sources: https://www.resortpass.com/experiences/all-inclusive-day-pass-3225252 https://www.resortpass.com/experiences/day-pass-3225352 https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://nomadicboys.com/gay-resorts-puerto-vallarta/ https://gaypv.com/puerto-vallarta-gay-hotels/ https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **Sunscape Puerto Vallarta Resort & Spa** (1/5) · Blvd. Francisco Medina Ascencio Km 3.5, Zona Hotelera, Las Glorias, 48333 · Hotel Zone
+  - When: Day pass 12:00 pm to 5:00 pm
+  - Day pass: from MX$1,285 adults and MX$791 children 3-12, unlimited food and drinks, pool, kids waterpark, nightly shows, book through ResortPass
+  - Family all-inclusive resort in the Hotel Zone with a kids waterpark and a short afternoon day pass.
+  - Sources: https://www.resortpass.com/experiences/day-pass-3224151 https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **Hacienda Buenaventura Hotel & Mexican Charm** (1/5) · Blvd. Francisco Medina Ascencio 2699, Zona Hotelera Norte, 48310 · Hotel Zone
+  - When: Day pass 8:00 am to 6:00 pm
+  - Day pass: from MX$1,285 adults and MX$652 children 7-12, unlimited food and drinks, heated pool, beach access, book through ResortPass
+  - Mexican-style all-inclusive hotel in the north Hotel Zone with a heated pool and a beach day pass.
+  - Sources: https://www.resortpass.com/experiences/all-inclusive-day-pass-3228523 https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **Buenaventura Grand Hotel & Great Moments** (1/5) · Av. Mexico 1301, 5 de Diciembre, 48310 · Centro
+  - When: Day pass 9:00 am to 5:00 pm
+  - Day pass: from MX$1,938 adults and MX$969 children 7-12, unlimited food and drinks, three pools including an adults-only pool, spa access, book through ResortPass
+  - All-inclusive hotel near the 5 de Diciembre neighborhood with three pools and beach access for day pass guests.
+  - Sources: https://www.resortpass.com/experiences/all-inclusive-day-pass-3228442 https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **Hotel Playa Los Arcos** (1/5) · Zona Romántica
+  - Day pass: regular pass MX$899 per adult with a food and drink credit, complete pass MX$1,199 with MX$599 credit, breakfast, lunch, snacks and unlimited domestic drinks; ResortPass lists a day pass from MX$2,353; book through the hotel's Instagram or ResortPass
+  - Old-town beachfront hotel facing Playa del Sol that sells day passes with food and drink credit.
+  - Own pages: https://www.instagram.com/hoteleslosarcos
+  - Sources: https://visitpuertovallarta.com/blog/a-new-way-to-experience-puerto-vallarta-the-day-pass-guide https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://gaypv.com/puerto-vallarta-gay-hotels/ https://nomadicboys.com/gay-resorts-puerto-vallarta/ https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool https://queerintheworld.com/gay-resorts-in-puerto-vallarta/
+- **Las Palmas by the Sea** (1/5) · Hotel Zone
+  - Day pass: MX$1,050 per adult, MX$500 per child, breakfast, lunch, snacks, open bar, pool, towels and activities; book by WhatsApp (322) 135-5623
+  - Beachfront all-inclusive hotel in the north Hotel Zone with a day pass that includes meals and an open bar.
+  - Own pages: https://www.instagram.com/laspalmashotelpv
+  - Sources: https://visitpuertovallarta.com/blog/a-new-way-to-experience-puerto-vallarta-the-day-pass-guide
+- **Barcelo Puerto Vallarta** (1/5) · Zona Hotelera Sur Km 11.5, Puerto Vallarta · South Shore
+  - When: Day pass 9:00 am to 6:00 pm
+  - Day pass: MX$1,703 per adult, MX$851.50 per child 2-11, beach, pools, gym, buffet, snacks and selected drinks, book through the hotel's Facebook page
+  - All-inclusive resort in the South Zone near Mismaloya Bay that sells a limited number of day passes.
+  - Own pages: https://www.barcelo.com/en-us/barcelo-puerto-vallarta/
+  - Sources: https://visitpuertovallarta.com/blog/a-new-way-to-experience-puerto-vallarta-the-day-pass-guide https://www.barcelo.com/en-us/barcelo-puerto-vallarta/
+- **Villa Premiere Boutique Hotel & Romantic Getaway** (3/5) · Centro
+  - Day pass: standard pass MX$1,900 per person 18+ with pool, beach access and a food and beverage credit; wellness pass MX$5,755 with MX$1,400 credit and a massage; call (322) 226-7040
+  - Adults-only boutique hotel and spa that sells limited day passes.
+  - Own pages: https://www.instagram.com/villapremiere/
+  - Sources: https://visitpuertovallarta.com/blog/a-new-way-to-experience-puerto-vallarta-the-day-pass-guide https://gaypv.com/puerto-vallarta-gay-hotels/ https://nomadicboys.com/gay-resorts-puerto-vallarta/
+- **Hotel Delfin PV Beach Resort** (3/5) · Rodolfo Gomez 111 · Zona Romántica
+  - When: Day-use room 8-2 or 9-3
+  - Day pass: day-use room with pool pass MX$2,600 plus taxes, 8:00 am to 2:00 pm or 9:00 am to 3:00 pm, book through HotelsByDay
+  - Zona Romantica hotel known as a bear-friendly hub whose pool deck hosts large pool parties.
+  - Sources: https://www.hotelsbyday.com/es/hotels/mexico/puerto-vallarta/hotel-delfin-pv-beach-resort https://gaypv.com/puerto-vallarta-gay-hotels/ https://nomadicboys.com/gay-resorts-puerto-vallarta/
+- **Grand Miramar All Luxury Suites & Residences** (1/5) · P.o. de Los Corales 139, Conchas Chinas, 48390 · Amapas & Conchas Chinas
+  - Day pass: pool pass listed on HotelsByDay, price on request, book through HotelsByDay
+  - Suite hotel in Conchas Chinas with a pool, spa and sauna, listed by a day-use marketplace.
+  - Sources: https://www.hotelsbyday.com/en/hotels/mexico/puerto-vallarta/grand-miramar-all-luxury-suites-residences
+- **Sheraton Buganvilias Resort & Convention Center** (2/5) · Hotel Zone
+  - Day pass: price on request, Maiave Spa pass from MX$771 sold through ResortPass; no pool-only day pass found
+  - Large Hotel Zone resort known as a stage for Pride events, with a spa pass sold to non-guests.
+  - Sources: https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://outxout.com/blog/lgbtq-friendly-hotels-puerto-vallarta https://gaypv.com/puerto-vallarta-gay-hotels/ https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **Hotel Mousai Puerto Vallarta** (3/5) · Carretera a Barra de Navidad Km 7.5, 48390
+  - Adults-only luxury hotel on the south shore. Facilities are for guests only.
+  - Own pages: https://www.hotelmousai.com
+  - Sources: https://www.hotelmousai.com/frequently-asked-questions https://gaypv.com/puerto-vallarta-gay-hotels/ https://www.hotelmousai.com/es/ https://www.hotelmousai.com/en/ https://gaypv.com/places/gay-friendly-hotels-and-resorts/hotel-mousai/ https://www.hotelmousai.com
+- **Garza Blanca Resort Puerto Vallarta** (3/5) · Carretera a Barra de Navidad Km 7.5, 48390
+  - Luxury beachfront all-inclusive resort that opened in 2008, about 15 minutes from downtown.
+  - Own pages: https://garzablancaresort.com/puerto-vallarta
+  - Sources: https://garzablancaresort.com/puerto-vallarta/faqs https://gaypv.com/puerto-vallarta-gay-hotels/ https://www.garzablancaresort.com https://garzablancaresort.com/puerto-vallarta
+- **Rivera del Rio** (4/5) · Rivera del Rio 104, Emiliano Zapata, 48380 · Zona Romántica
+  - Nineteen-room boutique hotel beside the Rio Cuale with three pools, a jacuzzi and a rooftop bar.
+  - Own pages: https://www.riveradelrio.com https://instagram.com/riveradelrio
+  - Sources: https://www.riveradelrio.com https://gaypv.com/puerto-vallarta-gay-hotels/ https://riveradelrio.com https://www.gayguidevallarta.com/lodging/hotels
+- **Garlands del Rio** (4/5) · Aquiles Serdan 367, Emiliano Zapata, 48380 · Zona Romántica
+  - When: Breakfast daily 8:30 to 10:30 am
+  - Nineteen-room riverside boutique hotel with a courtyard pool, on the Rio Cuale.
+  - Own pages: https://www.garlandsdelrio.com https://instagram.com/garlandsdelrio
+  - Sources: https://www.garlandsdelrio.com https://gaypv.com/puerto-vallarta-gay-hotels/ https://garlandsdelrio.com https://www.gayguidevallarta.com/lodging/hotels https://queerintheworld.com/gay-resorts-in-puerto-vallarta/
+- **Spartacus Boutique Hostel for Men** (5/5) · Pilitas 156, Zona Romantica · Zona Romántica
+  - When: Check-in 3:00 pm, check-out 12:00 pm
+  - Gay men-only (18+) clothing-optional hostel with 43 dorm beds, near the gay beach. Guests get a pass with discounts around town.
+  - Own pages: https://www.pvgayhostel.com https://instagram.com/spartacushostelpv
+  - Sources: https://www.pvgayhostel.com https://gaypv.com/puerto-vallarta-gay-hotels/ https://www.pvgayhostel.com/ https://outandaboutpv.com/directory-categories/gay-hotel/ https://www.gayguidevallarta.com/lodging/gay
+- **Boana Torre Malibu** (5/5) · Amapas 325, Emiliano Zapata, 48380 · Zona Romántica
+  - When: Check-in 3:00 pm, check-out 11:00 am
+  - Condo-rental building near Playa Los Muertos with a heated pool, marketed mainly to gay guests.
+  - Own pages: https://www.boana.com/ https://instagram.com/boanatorremalibu
+  - Sources: https://hotels.cloudbeds.com/reservation/nV1fqC https://outxout.com/blog/lgbtq-friendly-hotels-puerto-vallarta https://www.boana.com/ https://outxout.com/venue/boanatorremalibupuertovallarta https://www.gayguidevallarta.com/lodging/gay https://outxout.com/blog/gay-resorts-puerto-vallarta
+- **Petit Hotel Pilitas** (4/5) · Pilitas 174
+  - Adults-only LGBTQ+ boutique hotel of 18 suites near the gay beach, formerly Vallarta Cora.
+  - Own pages: https://www.hotelpilitas.com/ https://instagram.com/petit.hotel.pilitas
+  - Sources: https://gaypv.com/puerto-vallarta-gay-hotels/ https://outxout.com/blog/lgbtq-friendly-hotels-puerto-vallarta https://outxout.com/venue/petithotelpilitaspuertovallarta https://gaypv.com/places/gay-hotels-resorts/hotel-pilitas/ https://outxout.com/blog/gay-resorts-puerto-vallarta https://www.hotelpilitas.com/
+- **Hotel Amaca** (3/5) · Pino Suarez 583 · Zona Romántica
+  - When: Rooftop pool daily 9:00 am to 10:00 pm; rooftop bar 2:00 to 10:00 pm, closed Mondays; happy hour 2:00 to 5:00 pm
+  - Adults-only boutique hotel overlooking the Zona Romantica.
+  - Own pages: https://www.hotelamaca.com/en/ https://instagram.com/hotelamacapv
+  - Sources: https://gaypv.com/puerto-vallarta-gay-hotels/ https://www.hotelamaca.com/en/ https://gaypv.com/places/gay-friendly-hotels-and-resorts/hotel-amaca/
+- **La Iguana Vallarta** (4/5) · Lazaro Cardenas 310 · Zona Romántica
+  - Small gay-oriented hotel with a pool and rooftop in the Zona Romantica.
+  - Own pages: https://www.laiguanavallarta.com/ https://instagram.com/laiguanavallarta
+  - Sources: https://gaypv.com/puerto-vallarta-gay-hotels/ https://www.laiguanavallarta.com/ https://gaypv.com/places/gay-hotels-resorts/la-iguana-vallarta/
+- **Villa Lola** (3/5) · Pulpito 199 · Zona Romántica
+  - Seven-room adults-only bed and breakfast two blocks from Playa de los Muertos.
+  - Sources: https://nomadicboys.com/gay-resorts-puerto-vallarta/ https://www.gayguidevallarta.com/lodging/hotel/1837 https://www.gayguidevallarta.com/lodging/gay
+- **Casa 567** (4/5) · Zona Romántica
+  - Old-town guesthouse about nine blocks from Zona Romantica, owned by a gay couple.
+  - Sources: https://nomadicboys.com/gay-resorts-puerto-vallarta/
+- **Xinalani Retreat** (1/5) · South Shore
+  - When: Beach pass 11:00 am to 6:00 pm; wellness pass 8:00 am to 6:00 pm
+  - Day pass: Beach Day Pass US$125 per person, Wellness Day Pass US$185, includes boat from Boca de Tomatlan, lunch, infinity pool, kayaks; Puerto Vallarta departure +US$80, book through the retreat's website
+  - Boat-access beach retreat with an infinity pool and wellness space, open to day visitors 12 and older.
+  - Own pages: https://xinalaniretreat.com
+  - Sources: https://xinalaniretreat.com/wellness-daypass/ https://visitpuertovallarta.com/blog/a-new-way-to-experience-puerto-vallarta-the-day-pass-guide https://xinalaniretreat.com/ https://outandaboutpv.com/fun-in-the-sun-awaits-lgbtq-travelers-in-puerto-vallarta/ https://xinalaniretreat.com
+- **Velas Vallarta** (1/5) · Av. Paseo de la Marina Norte 585, Marina Vallarta, Puerto Vallarta, Jalisco 48335 · Marina Vallarta
+  - All-inclusive family beach resort on 10 acres on Banderas Bay, next to the Marina Vallarta golf course and about five minutes from the airport.
+  - Own pages: https://www.velasvallarta.com
+  - Sources: https://www.velasvallarta.com/location https://www.velasvallarta.com
+- **Krystal Grand Puerto Vallarta** (1/5) · Av. de las Garzas 136, Zona Hotelera, Puerto Vallarta, Jalisco 48333 · Hotel Zone
+  - Beachfront resort with a family side and The Hacienda, a quieter section with suites and an adults-only private pool. It also has an adults-only pool and an adults-only sushi bar.
+  - Own pages: https://www.krystal-hotels.com/hotel-krystal-grand-puerto-vallarta-in-puerto-vallarta/
+  - Sources: https://www.krystal-hotels.com/hotel-krystal-grand-puerto-vallarta-in-puerto-vallarta/ https://www.krystal-hotels.com
+- **Krystal Puerto Vallarta** (1/5) · Av. Francisco Medina Ascencio S/N, Zona Hotelera Norte, Puerto Vallarta, Jalisco 48300 · Hotel Zone
+  - 379-room hotel on Banderas Bay near the airport, with three pools, three restaurants, four bars and room-only, breakfast or all-inclusive plans.
+  - Own pages: https://www.krystal-hotels.com/hotel-krystal-puerto-vallarta-in-puerto-vallarta/
+  - Sources: https://www.krystal-hotels.com/hotel-krystal-puerto-vallarta-in-puerto-vallarta/
+- **Fiesta Americana Puerto Vallarta All Inclusive & Spa** (1/5) · Blvd. Francisco Medina Ascencio 2179, 48333 Puerto Vallarta, Jalisco · Hotel Zone
+  - Hotel Zone resort over Banderas Bay with the Nakawe Spa, a kids club, dog-friendly rooms and the adults-only SONNE Beach Club for Fiesta Club and eligible suite guests.
+  - Own pages: https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-puerto-vallarta-all-inclusive-spa
+  - Sources: https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-puerto-vallarta-all-inclusive-spa
+- **Fiesta Inn Puerto Vallarta Isla** (1/5) · 2479 Blvd. Francisco Medina Ascencio, Zona Hotelera Norte, 48333 Puerto Vallarta, Jalisco · Hotel Zone
+  - Business-style hotel inside the La Isla shopping center, with a pool, gym and on-site restaurant, about five minutes from the beach.
+  - Own pages: https://www.fiestamericanatravelty.com/en/fiesta-inn/hotels/fiesta-inn-puerto-vallarta-isla
+  - Sources: https://www.fiestamericanatravelty.com/en/fiesta-inn/hotels/fiesta-inn-puerto-vallarta-isla
+- **Paradise Village Beach Resort & Spa** (1/5) · Av. Paseo de los Cocoteros 1, Nuevo Vallarta, Riviera Nayarit 63735 · Riviera Nayarit
+  - Large beach resort in Nuevo Vallarta. The official page lists a phone and email for questions about day access but publishes no day pass.
+  - Own pages: https://www.paradisevillage.com
+  - Sources: https://www.paradisevillage.com
+- **Hotel Riu Vallarta** (1/5) · Av. de los Cocoteros s/n, 63732, Riviera Nayarit · Riviera Nayarit
+  - 5-star beachfront all-inclusive family resort with four pools, a kids programme and the Renova Spa.
+  - Own pages: https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-vallarta
+  - Sources: https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-vallarta https://www.riu.com/en/hotels/america/mexico/vallarta-riviera-nayarit
+- **Hotel Riu Palace Pacifico** (1/5) · Av. de los Cocoteros, Lote Hotelero G, 63732, Riviera Nayarit · Riviera Nayarit
+  - Adults-only beachfront all-inclusive resort with three pools, a spa and the Elite Club by RIU.
+  - Own pages: https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-palace-pacifico
+  - Sources: https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-palace-pacifico https://www.riu.com/en/hotels/america/mexico/vallarta-riviera-nayarit
+- **Hotel Riu Flamingos** (1/5)
+  - Family all-inclusive beachfront resort listed by RIU in Riviera Nayarit (Nuevo Vallarta).
+  - Own pages: https://www.riu.com/en/hotels/america/mexico/vallarta-riviera-nayarit
+  - Sources: https://www.riu.com/en/hotels/america/mexico/vallarta-riviera-nayarit
+- **Vidanta Nuevo Vallarta (Nuevo Nayarit)** (1/5) · Boulevard Riviera Nayarit 254, Bahia de Banderas, Nayarit 63735 · Riviera Nayarit
+  - Large Vidanta resort complex in Nuevo Vallarta. Vidanta's brand page lists Grand Luxxe at Nuevo Nayarit, alongside the Grand Bliss, Grand Mayan and Mayan Palace brands.
+  - Own pages: https://vidanta.com/web/nuevo-nayarit/getting-here
+  - Sources: https://vidanta.com/web/nuevo-nayarit/getting-here https://grupovidanta.com/en/resort-hotels.html
+- **Hard Rock Hotel Vallarta** (1/5) · Riviera Nayarit
+  - All-inclusive family resort with the Roxity kids club. The official page says it is accepting reservations for Winter 2026/27 after a renovation.
+  - Own pages: https://hotel.hardrock.com/vallarta/
+  - Sources: https://hotel.hardrock.com/vallarta/
+- **Villa del Palmar Flamingos Beach Resort & Spa** (1/5) · Paseo de los Cocoteros 750, Flamingos, Nuevo Vallarta, Nayarit · Riviera Nayarit
+  - Beach resort and spa in Flamingos with the Tatewari Spa, themed activities and a deli market. Golf, fishing and whale watching are booked through its concierge.
+  - Own pages: https://flamingos.villadelpalmar.com
+  - Sources: https://flamingos.villadelpalmar.com/resort-activities https://flamingos.villadelpalmar.com
+- **Villa La Estancia Beach Resort & Spa Riviera Nayarit** (1/5)
+  - Luxury suites resort in the Villa del Palmar group, with a Los Cabos sister property. Official page shows a room-only rate of USD 591 for Riviera Nayarit.
+  - Own pages: https://www.villalaestancia.com
+  - Sources: https://www.villalaestancia.com
+- **Occidental Nuevo Vallarta** (1/5) · Paseo de Los Cocoteros 18, Villa 8, Fracc Nautico Turistico, Nuevo Vallarta, Nayarit 63732 · Riviera Nayarit
+  - Five-star all-inclusive resort with five restaurants, five bars, three heated pools, the U wellness spa and a Royal Level section.
+  - Own pages: https://www.barcelo.com/pt/occidental-hotels/hoteis/mexico/riviera-nayarit-nuevo-vallarta/occidental-nuevo-vallarta/
+  - Sources: https://www.barcelo.com/pt/occidental-hotels/hoteis/mexico/riviera-nayarit-nuevo-vallarta/occidental-nuevo-vallarta/
+- **Grand Palladium Vallarta Resort & Spa** (1/5) · Carretera Punta de Mita Km 11.5, Bahia de Banderas, Nayarit · Riviera Nayarit
+  - Day pass: USD 60 per adult and USD 30 per child, 10:00 to 18:00, food, all drinks (alcohol included) and facilities, not the spa or themed restaurants. Night pass 18:00 to 02:00 USD 90 adult. Book through the hotel (Palladium site) or ResortPass (all-inclusive day pass from MX$1,681 adults, 9:00 to 18:00).
+  - 5-star all-inclusive beach resort with 416 rooms, aimed at families but also couples. It sells day and night passes to non-guests.
+  - Own pages: https://www.palladiumhotelgroup.com/en/hoteles/mexico/rivieranayarit/grand-palladium-vallarta-resort-spa
+  - Sources: https://www.palladiumhotelgroup.com/en/hoteles/mexico/rivieranayarit/grand-palladium-vallarta-resort-spa https://www.resortpass.com/experiences/day-pass-3229663 https://www.puertovallarta.net/accommodations/grand-palladium-vallarta-resort-and-spa-all-inclusive
+- **Royal / Grand Decameron Complex** (1/5) · Avenida Lazaro Cardenas 150, Bucerias, Nayarit · Riviera Nayarit
+  - Beachfront all-inclusive complex of three hotel units (Flamingos, Tropical and Royal) with five pools, seven bars, a nightclub and several restaurants.
+  - Own pages: https://www.decameron.com/en/hotels/bucerias/decameron-complex
+  - Sources: https://www.decameron.com/en/hotels/bucerias/decameron-complex
+- **Hotel Cielo Rojo** (1/5) · Asia 6, 63734 San Francisco, Nayarit · Riviera Nayarit
+  - When: Bistro Organico hours on its page: Mon, Wed, Thu, Sun 8am-2pm; Fri-Sat 8am-2pm and 6pm-10pm; Tue closed (page does not say which business)
+  - Nine-room boutique hotel on a quiet San Pancho street with an organic bistro, a small crafts boutique and weekly tequila tastings. No pool or spa.
+  - Own pages: https://www.hotelcielorojo.com
+  - Sources: https://www.hotelcielorojo.com https://www.oyster.com/riviera-nayarit/hotels/hotel-cielo-rojo/
+- **Playa Escondida** (1/5) · Ave. Playa Escondida No. 1, Sayulita, Bahia de Banderas, Nayarit · Riviera Nayarit
+  - Small eco-chic beach resort and spa with 29 rooms on a private jungle beach about a mile north of Sayulita, opened in 2007.
+  - Sources: https://www.rivieranayarit.com/hotels/sayulita-playa-escondida/
+- **Imanta Resorts Punta de Mita** (1/5)
+  - Luxury resort of twelve stone buildings on 250 acres of jungle with a private beach, the Jungle Spa and Tzamaika Beach Club restaurant, about ten minutes from Punta de Mita.
+  - Own pages: https://www.imantaresorts.com
+  - Sources: https://www.imantaresorts.com
+- **Sufi Ocean Club** (1/5) · Riviera Nayarit
+  - When: Daily 10:00 to 18:00 (Sufito, per puntamita.com)
+  - Beach club in front of the Porta Fortuna community on Banderas Bay with beach access via the Punta Mita Pier and a casual Sufito ceviche bar. Open daily 10:00 to 18:00.
+  - Sources: https://www.puntamita.com/?p=7374 https://mexiconewsdaily.com/travel/best-punta-mita-beach-clubs/
+- **Mesón de Santa Elena Hotel Galería** (1/5, unverified) · Three blocks from the Plaza Principal
+  - An 18th-century hacienda turned hotel in Mascota, with breakfast included.
+  - Own pages: https://www.awaygowe.com/mascota-jalisco-visitor-guide
+  - Sources: https://www.awaygowe.com/mascota-jalisco-visitor-guide
+- **El Mesón del Refugio (Mascota)** (1/5, unverified)
+  - A converted 1847 casona said to be the first licensed hotel in Mascota, with a patio and thick-walled rooms.
+  - Sources: https://mexiconewsdaily.com/mexico-living/beautiful-mascota
+- **Sierra Lago Resort & Spa and Laguna de Juanacatlán** (1/5, unverified) · About 12 km northeast of Mascota
+  - A lakeside resort at high altitude outside Mascota. Resort facilities are for paying guests, but the lagoon shore is public and has a free camping area.
+  - Sources: https://mexiconewsdaily.com/mexico-living/beautiful-mascota https://www.awaygowe.com/mascota-jalisco-visitor-guide
+- **Mar de Jade (Chacala)** (1/5, unverified)
+  - Described as an intimate hotel for groups and individuals in Chacala.
+  - Sources: https://www.zonaturistica.com/en/destinations/nayarit/chacala
+- **Costa Sur Resort & Spa** (3/5, unverified) · Amapas & Conchas Chinas
+  - A resort south of Conchas Chinas with a small beach behind a rock barrier that makes a calm lagoon for snorkeling, kayaking and paddleboarding. Its own guide says dolphins show up year-round and humpback whales from December to March.
+  - Own pages: https://costasur.sonesta.com/
+  - Sources: https://costasur.sonesta.com/?p=19469 https://outandaboutpv.com/fun-in-the-sun-awaits-lgbtq-travelers-in-puerto-vallarta/ https://costasur.sonesta.com/
+- **Casitas Maraika** (2/5) · Playa Del Caballo, Las Animas 1, 48380 Puerto Vallarta, Jalisco · South Shore
+  - A beachfront hotel with suites and casitas on a private stretch of sand beside Las Animas, offering yoga, massage, panga boat rides, dining and beach weddings. It is reached by water taxi from Boca de Tomatlan or a coastal hike.
+  - Own pages: http://www.casitasmaraika.com/
+  - Sources: http://www.casitasmaraika.com/ https://wanderlog.com/place/details/2202191/casitas-maraika https://mexiconewsdaily.com/travel/the-best-puerto-vallarta-beach-clubs-for-every-budget/
+- **Casa Pericos** (4/5, unverified) · South Shore
+  - A small guesthouse of three units on a cliff above a sheltered cove in Yelapa, with kitchens, borrowable kayaks and snorkel gear, and a top-floor suite with a loft and a small dipping pool. Power outages are common.
+  - Own pages: https://yelapacasa.com
+  - Sources: https://www.hotel-scoop.com/casa-pericos-puerto-vallarta/ https://outandaboutpv.com/fun-in-the-sun-awaits-lgbtq-travelers-in-puerto-vallarta/ https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://yelapacasa.com
+- **Verana** (1/5) · South Shore
+  - A handmade boutique hotel on a jungle hillside above Yelapa, reached by boat then a hike with mules carrying luggage. Mexico News Daily lists it as a splurge stay with private plunge pools and an infinity-edge spa.
+  - Own pages: https://www.verana.com
+  - Sources: https://www.verana.com https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/
+- **Casa Bahia Bonita** (1/5, unverified) · South Shore
+  - A hillside retreat in Yelapa with spacious rooms and easy access to the beach and town; the bay-view cabins are the ones recommended.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://www.kayak.com/Yelapa-Hotels-Casa-Bahia-Bonita.2051328.ksp
+- **Casa Papaya** (1/5, unverified) · South Shore
+  - An ocean-view casita in Yelapa with an outdoor kitchen and living space and basic rooms.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://hr.airbnb.com/rooms/11278710
+- **Hotel Lagunita** (1/5, unverified) · Barcina 3, Yelapa, Cabo Corrientes, Jalisco (per hotel listings) · South Shore
+  - A rustic beachfront hotel of 28 thatched palapa cabins with no air conditioning, with a pool at the water's edge and the Tres Amigos Restaurant and Bar on the sand.
+  - Sources: https://oyster.com/yelapa/hotels/hotel-lagunita https://mexiconewsdaily.com/mexicolife/small-inlets-quaint-towns-and-beautiful-beaches/ https://www.hotelscombined.com/Hotel/Hotel_Lagunita.htm
+- **Quinta Maria Cortez and Casa Tres Vidas (La Ola Beach Club)** (3/5) · 126 Calle Sagitario · Amapas & Conchas Chinas
+  - Day pass: price on request, book through the hotel's 'Visiting for the day?' beach club booking link for La Ola Restaurant & Beach Club.
+  - Beachfront hotel in Conchas Chinas with 22 rooms across Quinta Maria Cortez and neighboring Casa Tres Vidas, three pools and La Ola restaurant and beach club. It has a dedicated LGBTQ+ stays page.
+  - Own pages: https://quintamariacortez.com https://instagram.com/quintamariacortez/
+  - Sources: https://quintamariacortez.com https://www.gayguidevallarta.com/lodging/hotels
+- **Hotel PV Pueblito Vallarta** (3/5, unverified) · Calle Aguacate 314A · Zona Romántica
+  - Small hotel in the Romantic Zone, near cobblestone streets and the gay bars, listed as gay-friendly with mixed clientele.
+  - Sources: https://www.gayguidevallarta.com/lodging/hotel/1846 https://www.gayguidevallarta.com/lodging/hotels
+- **Puerto de Luna** (3/5, unverified) · Blvd. Francisco Medina Asencio 2500 · Hotel Zone
+  - Four-star all-suites hotel in the Hotel Zone, about 10 minutes from the Malecon, listed as family and gay friendly. Takes pets and offers monthly rentals.
+  - Sources: https://www.gayguidevallarta.com/lodging/hotel/1150 https://www.gayguidevallarta.com/lodging/hotels https://www.zonaturistica.com/en/hotels-in/jalisco/puerto-vallarta/puerto-de-luna
+- **Casa Dona Susana** (1/5)
+  - Adults-only boutique hotel in the Zona Romantica with courtyard and rooftop pools, near the boardwalk, cathedral and pier. Sister property Playa Los Arcos is half a block away.
+  - Own pages: https://www.casadonasusana.com
+  - Sources: https://www.casadonasusana.com
+- **Hotel Posada de Roger** (3/5, unverified) · Basilio Badillo 237, Zona Romántica, Emiliano Zapata, Puerto Vallarta 48380 · Zona Romántica
+  - Small family-run hotel in the heart of the old town with a pool, listed as gay-friendly by Queer in the World.
+  - Sources: https://queerintheworld.com/gay-resorts-in-puerto-vallarta/ https://au.trip.com/hotels/puerto-vallarta-hotel-detail-3066849/hotel-posada-de-roger
+
+## On the water (35)
 
 - **Balcony Bears Bash Cruise (Puerto Vallarta call)** (5/5) · Marina Vallarta
   - When: Cruise Oct 9-16, 2027, ship in Puerto Vallarta Wednesday Oct 13, 2027, 8am-5pm
@@ -624,11 +1305,11 @@
   - Gay-only private catamaran charter to the Marietas Islands marine preserve with snorkeling. The tour page now says it is no longer available.
   - Own pages: https://puertovallartatours.net/gay-sailing-cruise.htm
   - Sources: https://puertovallartatours.net/gay-sailing-cruise.htm
-- **Jet's Naked Beach Tour** (5/5, deep cut) · Pier departure · Zona Romántica
-  - When: Naked Beach tour Fridays, Saturdays and holidays (men)
-  - Private boat tours on Banderas Bay led by Jet; named Best Gay Boat Tour in the 2024 Best of Gays awards. Offers a clothing-optional beach outing for men.
-  - Own pages: https://www.jetsprivateboattours.com/
-  - Sources: https://outandaboutpv.com/?p=136849 https://gaypv.com/places/gay-boat-cruises/jets-naked-beach-tours/ https://app.advcollective.com/local-experts/water-activities-jets-private-boat-tours-beach
+- **Jet's Naked Beach Tour** (5/5, deep cut) · Check-in at La Chachalaca, Francisca Rodriguez 136 (by Los Muertos Pier) · Zona Romántica
+  - When: Public men-only tours most weekends and holidays: check in from 10:30am, boat leaves Los Muertos Pier at 11, back about 5pm
+  - Puerto Vallarta's men-only nude beach tour: a boat to a beach you can only reach by water, open bar, food, snorkeling and a nudist guide. Clothing optional, 18 and over. Jet's also runs private naked boat tours and clothing-optional yacht charters.
+  - Own pages: https://jetsnakedbeach.com/ https://www.instagram.com/jetsnakedbeachtours
+  - Sources: https://fareharbor.com/embeds/book/jetsprivateboattours/items/97393/calendar/ https://jetsnakedbeach.com/ https://outandaboutpv.com/?p=136849 https://gaypv.com/places/gay-boat-cruises/jets-naked-beach-tours/ https://app.advcollective.com/local-experts/water-activities-jets-private-boat-tours-beach
 - **Live Love Podcast Mexican Riviera Gay Cruise (Puerto Vallarta call)** (5/5) · Marina Vallarta
   - When: Cruise Feb 7-14, 2027, ship in Puerto Vallarta Thursday Feb 11, 2027, 8am-6pm
   - Gay group charter on Norwegian Encore from Los Angeles via Cabo San Lucas, Mazatlan and Puerto Vallarta. Sold through Happy Gay Travel.
@@ -668,8 +1349,94 @@
 - **Wet and Wild Gay Cruise** (5/5, closed) · Departed Los Muertos Pier · Zona Romántica
   - Former gay day cruise to Los Arcos, Las Animas and Caballitos. Listed as permanently closed.
   - Sources: https://gaypv.com/places/topics/gay-boat-cruises/ https://thehomoculture.com/wet-and-wild-cruises-pv/
+- **Jet's Private Naked Boat Tour (Panga Plus)** (5/5) · Check-in/departure: Los Muertos Pier (Francisca Rodriguez 103 is the company office) · Zona Romántica
+  - When: 11 am departure from Los Muertos Pier, 5 pm return (about 6 hours); no fixed days, availability on booking calendar
+  - A private panga tour south through the bay to a secluded beach for nude snorkeling, games and sunbathing, led by two nudist guides (the captain is not a nudist). Open to men and women 18+, up to 20 people, and the route can be changed because the boat is private.
+  - Own pages: https://jetsnakedbeach.com/naked-boat-tour-panga-plus/ https://www.Instagram.com/jetsnakedbeachtours
+  - Sources: https://jetsnakedbeach.com/naked-boat-tour-panga-plus/ https://jetsnakedbeach.com https://jetsnakedbeach.com/private-charters/ https://jetsnakedbeach.com/naked-boat-tour-panga-lux/
+- **Jet's VIP Naked Beach Ticket** (5/5)
+  - When: High season December to May and special events; yacht option is an 8-hour experience, 10 am to 6 pm
+  - An upgraded version of Jet's men-only naked beach trip, on a covered luxury panga with bar and bathroom or a 36 ft Sea Ray yacht upgrade with premium open bar and appetizers. Men only, 18+, clothing optional.
+  - Own pages: https://jetsnakedbeach.com/vip-naked-beach-ticket-pv/ https://www.Instagram.com/jetsnakedbeachtours
+  - Sources: https://jetsnakedbeach.com/vip-naked-beach-ticket-pv/ https://jetsnakedbeach.com
+- **Jet's Clothing-Optional Yacht Charters** (5/5) · Marina Vallarta
+  - When: 4 to 8 hour charters, dates by booking
+  - Private yacht, sailboat and catamaran charters on Banderas Bay that Jet's lists as clothing optional, from a 40 ft sailboat to a 65 ft yacht. Prices on the page run from about $1,249 to $4,695 depending on boat and hours (4 to 8 hours).
+  - Own pages: https://jetsnakedbeach.com/private-charters/ https://www.Instagram.com/jetsnakedbeachtours
+  - Sources: https://jetsnakedbeach.com/private-charters/ https://jetsnakedbeach.com
+- **Jet's Private Boat Tours** (4/5) · Francisca Rodriguez 103, Puerto Vallarta 48380
+  - When: GayGuide lists daily, 4 to 5 hours; private tours have no fixed schedule
+  - Private and group boat tours of Banderas Bay (Yelapa, Marietas, Los Arcos, whale watching, sunset and plankton tours, fishing) run by an operator that also runs the naked beach tours. Lists LGBTQ among its audiences.
+  - Own pages: https://jetsprivateboattours.com https://www.instagram.com/jetsprivateboats
+  - Sources: https://jetsprivateboattours.com https://gaypv.com/places/boat-cruises/jets-private-boat-tours/ https://www.gayguidevallarta.com/daylife
+- **Bay of Pigs PV Tea Dance Boat Party (STUDS, Vallarta Pride)** (5/5)
+  - When: Saturday May 23, 3:30 pm to 9 pm
+  - A men-only boat party during Vallarta Pride, sold at STUDS Bear & Leather Bar and STUDS Studio. A discounted ticket is for local residents with an INE showing a Puerto Vallarta address.
+  - Own pages: https://www.studsbarpv.com.mx/puerto-vallarta-pride-tea-dance
+  - Sources: https://www.studsbarpv.com.mx/puerto-vallarta-pride-tea-dance https://gaypv.com/puerto-vallarta-gay-boat-tours/
+- **The Pata Salada (Sea Ray yacht charter)** (2/5) · Av Paseo de la Marina, Marina Vallarta · Marina Vallarta
+  - When: By booking calendar
+  - A 2021 Sea Ray SLX 400 for private charters from Marina Vallarta with captain, first mate and snorkel gear. Listed in GAYPV's yacht charters.
+  - Own pages: https://thepatasalada.com/ https://instagram.com/thepatasalada
+  - Sources: https://thepatasalada.com/ https://gaypv.com/places/luxury-yacht-charters/the-pata-salada/
+- **Banderas Bay Wildlife and Birdwatching Tour (Ocean Friendly Tours)** (4/5) · Marina Los Peines or Marina Vallarta · Marina Vallarta
+  - When: Daily, all day (December listing)
+  - A full-day wildlife and birdwatching excursion on Banderas Bay led by oceanographer Oscar Frey, in English and Spanish.
+  - Sources: https://www.gayguidevallarta.com/calendar/event/10982 https://www.gayguidevallarta.com/info/D/listinfo_259.html
+- **Estigo Tours Sunset Yacht Cruise** (4/5) · Marina Vallarta · Marina Vallarta
+  - When: Fridays 4:30 pm to 7:30 pm
+  - A three-hour adults-only sunset cruise toward Los Arcos with snacks and an open domestic bar.
+  - Own pages: https://estigotours.com/puerto-vallarta/water-tours/sunset-yacht-cruise/ https://instagram.com/estigotours
+  - Sources: https://estigotours.com/puerto-vallarta/water-tours/sunset-yacht-cruise/ https://www.gayguidevallarta.com/calendar/event/10160
+- **Mike's Fishing & Tours Sunset Catamaran Cruise** (2/5) · Muelle Espigon at Marina Los Peines · Marina Vallarta
+  - When: Wednesdays 5:00 pm to 7:30 pm
+  - A Wednesday sunset catamaran cruise on Banderas Bay listed on the GayGuide calendar.
+  - Sources: https://www.gayguidevallarta.com/calendar/event/10928
+- **Luxury Sunset Sailing (Vallarta Adventures)** (2/5) · Puerto Vallarta Marina or Nuevo Vallarta private pier · Marina Vallarta
+  - When: 3 hours; days and times not published
+  - A three-hour evening sail on a luxury sailboat or catamaran with appetizers and premium open bar. Minimum age 16.
+  - Own pages: https://www.vallarta-adventures.com/en/tour/luxury-sunset-sailing
+  - Sources: https://www.vallarta-adventures.com/en/tour/luxury-sunset-sailing
+- **Luxury Yacht and Snorkeling (Vallarta Adventures)** (2/5) · Vallarta Adventures registration point · South Shore
+  - When: Every day 8:00 am to 1:00 pm
+  - A small-group luxury catamaran trip with snorkeling at Majahuitas, paddleboards, kayaks, open bar and charcuterie.
+  - Sources: https://www.gayguidevallarta.com/calendar/event/11192
+- **Yelapa Waterfall and Majahuitas Beach BBQ (Vallarta Adventures)** (2/5) · Vallarta Adventures registration point · South Shore
+  - When: Every day 8:30 am to 4:00 pm
+  - A 7.5-hour guided boat tour to Yelapa, its waterfall (rainy season) and a BBQ lunch with snorkeling and paddling at Majahuitas Beach.
+  - Sources: https://www.gayguidevallarta.com/calendar/event/11193
+- **Boca de Tomatlan** (1/5, unverified) · South Shore
+  - A fishing village in a small bay about 20 minutes south of the city by road, with a small beach, family-run seafood restaurants and a small malecon. It is the main boarding point for water taxis to Las Animas, Caballo, Quimixto and Yelapa.
+  - Sources: https://visitpuertovallarta.com/things-to-do/beaches/boca-de-tomatlan https://en.wikipedia.com/wiki/Boca_de_Tomatl%C3%A1n
+- **Boca de Tomatlan water taxis to the south beaches** (1/5) · South Shore
+  - When: Boca to Yelapa 8:00 am to 6:30 pm; Yelapa to Boca 7:00 am to 6:00 pm
+  - Shared pangas run from the Boca pier to Colomitos, Las Animas, Quimixto, Majahuitas and Yelapa. A published schedule lists Yelapa boats from 8:00 am to 6:30 pm.
+  - Sources: https://puertovallarta.net/fast_facts/water-taxis-pangas-going-south-from-boca-de-tomatlan
+- **Los Muertos Pier water taxis to Yelapa and Las Animas** (1/5) · Playa Los Muertos Pier · Zona Romántica
+  - When: Pier to Yelapa 11:00, 11:30 (not Sundays), 1:00 pm, 3:00 pm, 5:00 pm; Yelapa to pier 7:45 am (not Sundays), 9:30 am, 12:00 pm, 4:00 pm
+  - Shared boats leave the Los Muertos Pier for Colomitos, Las Animas, Quimixto, Majahuitas and Yelapa. A published Yelapa schedule lists five departures a day.
+  - Sources: https://puertovallarta.net/fast_facts/water-taxis-los-muertos-beach-pier-south https://www.gayguidevallarta.com/daylife
+- **Las Caletas Beach Hideaway (Vallarta Adventures)** (1/5) · South Shore
+  - A secluded jungle beach reachable only by boat, run by Vallarta Adventures as a seven-hour day with open bar, buffet lunch, snorkeling, paddle boards and an adventure cove with zip lines.
+  - Own pages: https://www.vallarta-adventures.com/en/tour/las-caletas-beach-hideaway
+  - Sources: https://www.vallarta-adventures.com/en/tour/las-caletas-beach-hideaway
+- **Vallarta Adventures: Marietas Islands & Beach BBQ** (3/5) · Riviera Nayarit
+  - When: About 7.5 hours; departure times not published
+  - A boat tour across Banderas Bay to the Marietas Islands with guided snorkeling and a BBQ lunch at Majahuitas Beach. Snorkel gear, paddle boards, kayaks and the national park fee are included, and whale watching runs mid-December to the end of March.
+  - Own pages: https://vallarta-adventures.com/en/tour/marietas-eco-discovery
+  - Sources: https://vallarta-adventures.com/en/tour/marietas-eco-discovery https://www.gayguidevallarta.com/daylife
+- **Marigalante Pirate Ship (Pirate Ship Vallarta)** (1/5)
+  - When: Day show Mon-Sat 9:30 am (7 hours); night show Mon, Wed, Fri 7 pm (5 hours)
+  - A four-deck wooden replica of Columbus's Santa Maria that runs a day cruise with a pirate show and a stop at Majahuitas, and an adults-leaning evening dinner cruise. Tickets are sold at the Maritime Terminal office.
+  - Own pages: https://pirateshipvallarta.com
+  - Sources: https://visit-vallarta.com/adventures/tours/pirate-ship-tour/ https://www.puertovallarta.net/tour/pirate-ship-adventure/ https://pirateshipvallarta.com
+- **Vallarta Sportfishing (Dos Amigos)** (1/5)
+  - When: Trips start 8:00 am
+  - Private sportfishing charters on a 36 ft boat that holds up to 10 people, with 4, 6 and 8 hour trips and a fish-and-snorkel option.
+  - Own pages: https://fishingbooker.com/charters/view/46640
+  - Sources: https://fishingbooker.com/charters/view/46640
 
-## Outdoors & active (10)
+## Outdoors & active (57)
 
 - **Jugando por Nuestros Derechos (LGBTQ soccer league)** (5/5, dormant) · Penalty Vallarta Sports Club, Av. Mexico 339, Aramara (2020) · Versalles & inland
   - When: Sundays (2020 info)
@@ -712,8 +1479,187 @@
   - When: Event-based, not weekly
   - A local lucha arena and gym hosting fundraiser nights like 'Lucha Libre con Causa'. No source found tying PV shows to exotico luchadores; exoticos history in Mexico, including an AP profile of the 1970s-born style, is not PV-specific.
   - Sources: https://banderasnews.com/1805/spt-vallarta-lucha-libre-con-causa.htm https://sandinmycurls.com/how-to-see-lucha-libre-wrestling-puerto-vallarta/ https://banderasnews.com/0804/nr-exotics.htm
+- **Estadio Municipal track and open-air gym** (1/5) · Hotel Zone
+  - A public 400-meter track with an open-air gym of weights and calisthenics equipment. Mexico News Daily says it is busy at all hours.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/ways-to-work-out-in-puerto-vallarta
+- **Vallarta Botanical Garden** (3/5) · Carretera a Barra de Navidad Km 24
+  - When: Daily 9am-6pm Dec-Mar; Tue-Sun Apr-Nov; closed Dec 25 and Jan 1
+  - A nonprofit botanical garden in the Sierra Madre about 24 km south of town, focused on plants of western Mexico. It has a restaurant, a gift shop, bird watching and a river for swimming.
+  - Own pages: https://www.vbgardens.org/
+  - Sources: https://www.vbgardens.org/ https://www.gayguidevallarta.com/info/D/listinfo_266.html https://vbgardens.org/ https://www.gayguidevallarta.com/daylife
+- **River Park (Jorullo Bridge)** (1/5) · Camino Los Llanitos km 4.5, Los Almacenes · Around the bay
+  - An adventure park in the Sierra Madre about 25 minutes from downtown, with a 470 meter suspension bridge, a glass lookout, zip lines, ATV and RZR tours, horseback rides and a day pass with pool.
+  - Own pages: https://riverpark.mx/
+  - Sources: https://riverpark.mx/
+- **Rancho El Charro** (1/5) · Calle Vicente Guerrero 494, Col. Playa Grande
+  - A family-run horseback riding outfit offering a 3 hour tropical forest ride, a 5 hour mountain waterfall ride (seasonal, June to November) and a 5 hour wild tour for experienced riders.
+  - Own pages: https://www.ranchoelcharro.com
+  - Sources: https://www.ranchoelcharro.com https://visit-vallarta.com/adventures/tours/horseback-riding/
+- **Rancho Manolo** (1/5, unverified) · Under the Mismaloya Bridge, Hwy 200 Km 12 · South Shore
+  - A family-owned ranch whose main trip is a 3 hour jungle ride to El Eden, where the film Predator was shot, with a swim and meal stop.
+  - Sources: https://visit-vallarta.com/adventures/tours/horseback-riding/
+- **Rancho Mi Chaparrita** (1/5, unverified) · Manuel Rodriguez Sanchez 14, Colonia Deportiva
+  - When: Tours depart daily 9am-7pm
+  - A Sayulita riding ranch with 1, 2 and 4 hour rides along the beach and up through the jungle to viewpoints. Horses are available for all experience levels.
+  - Sources: https://visit-vallarta.com/adventures/tours/horseback-riding/
+- **Rancho Rider Horse Back Tour** (3/5) · Paso del Guayabo
+  - Guided horseback rides through jungle, rivers and mountains for beginners and experienced riders.
+  - Sources: https://www.gayguidevallarta.com/info/D/listinfo_3000.html https://gayguidevallarta.com/daylife
+- **Estigo Tours** (4/5) · Honduras 135, Col. 5 de Diciembre · Centro
+  - A gay-owned tour operator running ATV, zip line, hiking, horseback, surf, paddleboard, snorkel and boat tours, plus day trips to San Sebastian del Oeste and Sayulita. It has run promotions such as a free zip line tour on a 3 for 2 deal.
+  - Own pages: https://www.estigotours.com https://www.instagram.com/estigotours
+  - Sources: https://www.gayguidevallarta.com/info/D/listinfo_989.html https://gayguidevallarta.com/daylife https://www.estigotours.com https://www.gayguidevallarta.com/daylife
+- **Ocean Friendly Tours** (4/5) · Departs Marina Los Peines · Marina Vallarta
+  - When: Daily; whale season listed until March
+  - Small-boat whale watching and bird watching led by oceanographer Oscar Frey, who has run whale tours in Banderas Bay since 1994. Tours include lunch and a hydrophone, in English and Spanish.
+  - Own pages: https://www.oceanfriendly.com
+  - Sources: https://www.gayguidevallarta.com/info/D/listinfo_259.html https://gayguidevallarta.com/daylife https://www.oceanfriendly.com https://www.gayguidevallarta.com/daylife
+- **Los Arcos National Marine Park** (2/5) · Off Mismaloya Beach · South Shore
+  - A marine park of granite rock formations off Mismaloya, used for snorkeling, diving, kayaking and paddleboarding. Boats and tours leave from Mismaloya and some from the Zona Romantica and Marina Vallarta.
+  - Sources: https://www.gayguidevallarta.com/info/D/listinfo_3675.html https://www.vallarta-adventures.com/en/blog/kayak-in-puerto-vallarta https://www.gayguidevallarta.com/daylife https://en.wikipedia.org/wiki/Los_Arcos_National_Marine_Park
+- **Vallarta Adventures** (3/5)
+  - A large tour operator running boat trips, zip lines and ATV adventures, whale and dolphin encounters, and Las Caletas, a boat-only beach and adventure park with kayaks, paddleboards and hiking trails.
+  - Own pages: https://www.vallarta-adventures.com/en/
+  - Sources: https://www.vallarta-adventures.com/en/ https://gayguidevallarta.com/daylife https://www.vallarta-adventures.com/en/blog/kayak-in-puerto-vallarta
+- **Boca de Tomatlan to Las Animas trail** (1/5) · South Shore
+  - A jungle coastal trail of about 4.8 miles out and back from Boca de Tomatlan past Playa Colomitos and Playa Caballos to Playa Las Animas. It takes 1.5 to 2 hours each way and you can return by water taxi.
+  - Sources: https://mexiconewsdaily.com/travel/best-hiking-trails-puerto-vallarta/ https://www.hikingproject.com/directory/8011242/puerto-vallarta
+- **Palo Maria waterfall hike (Yelapa)** (1/5) · South Shore
+  - A shaded jungle trail of about 1.6 miles out and back from Yelapa with small stream crossings, ending at a waterfall with a swimming pool. Yelapa is reached by boat from Los Muertos Pier or Boca de Tomatlan.
+  - Sources: https://mexiconewsdaily.com/travel/best-hiking-trails-puerto-vallarta/
+- **Quimixto waterfall trail** (1/5) · South Shore
+  - A jungle hike from Quimixto beach to a waterfall in the Sierra Madre. Hiking Project rates the Quimixto to Cuale Waterfall trail at 0.7 miles, easy to intermediate.
+  - Sources: https://www.hikingproject.com/directory/8011242/puerto-vallarta https://mexiconewsdaily.com/north-central-pacific-coast/ways-to-work-out-in-puerto-vallarta
+- **Mirador Cerro de la Cruz** (1/5) · Riviera Nayarit
+  - A short, steep climb of about half a mile by cobblestone streets and a staircase to a hilltop lookout over downtown, the mountains and the bay. It starts from the Zona Romantica side.
+  - Sources: https://mexiconewsdaily.com/travel/best-hiking-trails-puerto-vallarta/ https://mexiconewsdaily.com/north-central-pacific-coast/ways-to-work-out-in-puerto-vallarta
+- **Monkey Mountain hike (Higuera Blanca)** (1/5)
+  - A strenuous 4.3 mile out-and-back hike on a dirt road and steep rocky sections to a summit with 360 degree views. The trailhead is in Higuera Blanca near Sayulita, and SayulitaLife also mentions entrances at Playa Patzcuaro.
+  - Sources: https://mexiconewsdaily.com/travel/best-hiking-trails-puerto-vallarta/ https://www.sayulitalife.com/sayulitahiking
+- **Sayulita jungle trails to Playa Malpaso and San Pancho** (1/5) · Riviera Nayarit
+  - When: Best November to April
+  - SayulitaLife's guide to hikes from town: bay-view hills, jungle walks north to Playa Malpaso and on to San Pancho, and Monkey Mountain. The hikes are almost entirely free.
+  - Own pages: https://www.sayulitalife.com/sayulitahiking https://instagram.com/sayulitalifedotcom
+  - Sources: https://www.sayulitalife.com/sayulitahiking
+- **Marea Surf School** (1/5) · Calle Pelicanos 5, Centro · Centro
+  - When: Daily 9am-6pm
+  - A small local surf school near the river in central Sayulita, open since 2015, with lessons, guided trips to La Lancha beach, board rentals and 1:1 coaching.
+  - Own pages: https://www.instagram.com/mareasurfschool/
+  - Sources: https://sayulitalife.com/marea-surf-school https://www.sayulitalife.com/sayulita-surf-schools
+- **Surf Mexico** (1/5) · Freeway Tepic-Puerto Vallarta 949, Int. 6-7 · Riviera Nayarit
+  - When: Daily 8:30am-2pm
+  - An ASI-accredited surf school with beginner to advanced lessons and round-trip transport from its Bucerias store to the Punta Mita breaks. Instructors speak English and Spanish.
+  - Sources: https://www.sayulitalife.com/business/surf-mexico-lessons
+- **Surf It Out** (1/5, unverified) · Calle Primavera 60 · Riviera Nayarit
+  - A boutique school with private or small-group surf and stand-up paddleboard lessons, SUP yoga, coast 'surfaris' and surf camps. Its lessons run 2 hours.
+  - Sources: https://www.yumping.com/en/water-sports/surf-it-out--e19718873
+- **Vallarta 101 walking tour** (2/5, unverified) · Centro
+  - A town walk covering culture, food, music, people and practical tips, listed in GayGuide Vallarta's daylife section.
+  - Sources: https://www.gayguidevallarta.com/daylife
+- **Bears Cruising PV** (5/5) · Pulpito 383 APT 2, Alta Vista, Puerto Vallarta 48380
+  - A gay-friendly tour and travel company run by Ulises Mata, offering day trips to San Sebastian del Oeste, San Pancho, the south-shore beaches, the Botanical Gardens, tequila tasting and zip lining, plus airport pickup. Also organizes the Bay of Pigs boat parties.
+  - Own pages: https://bearscruisingpv.com https://www.instagram.com/bearscruisingpv
+  - Sources: https://bearscruisingpv.com https://bearscruisingpv.com/tour/bay-of-pigs-pv-oct-31st-2026/
+- **BeefDip ATV Adventure by Wild Treks** (5/5) · Around the bay
+  - When: Thursday, January 28, 2027, meet 10:00 am; sign-up at the Wild Treks table at Hotel Delfin Tue Jan 26, 2-6 pm
+  - A three-hour off-road ATV ride through the Sierra Madre during Bear Week, run by Wild Treks. Optional paid, discounted for Dog Tag holders.
+  - Own pages: https://beefdip.com
+  - Sources: https://www.beefdip.com/planned-events/ https://beefdip.com
+- **CurielXperience** (3/5) · Francisca Rodriguez 114, Puerto Vallarta 48380
+  - When: Listing hours Mon to Fri 9:00 am to 5:00 pm
+  - Guided walking and hiking tours led by local bartender Curiel Raygoza, taking guests to nature trails, jungle and waterfalls.
+  - Own pages: https://curielxperience.com
+  - Sources: https://gaypv.com/places/gay-friendly-tours/curielxperience/ https://curielxperience.com https://www.gayguidevallarta.com/daylife
+- **Queer Crab Tours** (4/5, unverified)
+  - A personalized tour service run by a local guide who is also a biologist, covering nature, culture, history and food outings.
+  - Sources: https://www.gayguidevallarta.com/info/D/listinfo_3281.html
+- **Fly Skydive Puerto Vallarta** (2/5) · Plaza Marina, Marina Vallarta, Puerto Vallarta 48335 · Marina Vallarta
+  - Tandem skydiving with a 25-minute plane ride, a jump from 10,000 feet and a beach landing.
+  - Own pages: https://instagram.com/flyskydivepv
+  - Sources: https://gaypv.com/places/gay-friendly-tours/fly-skydive-puerto-vallarta/
+- **Premium Swim with Dolphins and Sea Lions (Vallarta Adventures)** (2/5)
+  - When: Every day 10:00 to 11:15 am
+  - A small-group program with a marine specialist talk, a dolphin swim and sea lion time, listed by GayGuide.
+  - Sources: https://www.gayguidevallarta.com/calendar/event/11194
+- **Bahía Social Sports Club** (1/5) · Paseo de los Flamingos 38, Fraccionamiento Flamingos, 63732 Nuevo Nayarit (Nuevo Vallarta), Nayarit · Riviera Nayarit
+  - When: Day Pass 07:00-17:00
+  - Day pass: USD 17.59 adult (USD 10.05 child) for the 07:00-17:00 Day Pass. Includes pool, gym, sports areas, steam rooms, restaurant and bar; tennis, padel and pickleball by reservation. Book through DayPass.com.
+  - Sports and social club in the Flamingos area of Nuevo Vallarta with a pool, gym, racquet courts and a restaurant and bar. It sells day access to non-members.
+  - Own pages: https://bahiaclub.mx/ https://instagram.com/bahiaclub.mx
+  - Sources: https://daypass.com/detail/bahia-social-sports-club https://bahiaclub.mx/ https://playtomic.com/clubs/bahia-social-sports-club https://www.padelbrowser.com/padel-courts/bahia-social-sports-club
+- **Unidad Deportiva Agustín Flores Contreras** (1/5, unverified)
+  - A municipal sports complex with a stadium and a municipal auditorium used for basketball, volleyball and karate tournaments.
+  - Own pages: https://www.vallartadaily.com/puerto-vallarta-news/agustin-flores-contreras/
+  - Sources: https://www.vallartadaily.com/puerto-vallarta-news/agustin-flores-contreras/
+- **Haravéri Botanical Garden** (1/5) · Km 7.5 on the road to Las Guacas
+  - When: Tue-Sun 9 am-5 pm; reservations
+  - A botanical garden with guided tours of cloud and pine-oak forest, reached by reservation (WhatsApp +52 322 158 5043).
+  - Sources: https://visitmexico.com/en/itinerario/49/tres-dias-en-san-sebastian-del-oeste
+- **Rural El Tuito Tour with raicilla visit (Puerto Vallarta Walking Tours)** (1/5, unverified)
+  - A guided rural tour of El Tuito that visits a producer who makes raicilla on his property in the pine hills north of town.
+  - Own pages: https://puertovallartawalkingtours.com
+  - Sources: https://banderasnews.com/?p=7098 https://puertovallartawalkingtours.com
+- **Los Veranos Canopy Tour (Las Juntas y Los Veranos)** (1/5) · Office: Blvd. Francisco Medina Ascencio 2735, Zona Hotelera Norte · Hotel Zone
+  - When: Pickups about 8:20 am-2:15 pm; tour about 5 hours
+  - A zipline park with 19 lines, a river with kayaking and a jungle waterslide, an animal sanctuary and a tequila tasting. Arrival is by jungle truck or speedboat.
+  - Own pages: https://losveranoscanopy.com/zipline/
+  - Sources: https://losveranoscanopy.com/zipline/
+- **Vallarta Adventures waterfall rappelling and zipline** (1/5) · Around the bay
+  - When: About 6.5 hours
+  - A tour combining ziplines, rappelling down a waterfall and swimming in a natural pool, for ages 8 and up.
+  - Own pages: https://www.vallarta-adventures.com/en/blog/puerto-vallarta-waterfalls
+  - Sources: https://www.vallarta-adventures.com/en/blog/puerto-vallarta-waterfalls
+- **El Salto waterfall ATV tour (Vallarta Adventures)** (1/5) · South Shore
+  - When: About 6 hours
+  - A Polaris RZR ride with stream crossings and a jungle hike to El Salto waterfall. Needs a valid driver's license.
+  - Own pages: https://www.vallarta-adventures.com/en/blog/puerto-vallarta-waterfalls
+  - Sources: https://www.vallarta-adventures.com/en/blog/puerto-vallarta-waterfalls
+- **Chacala** (1/5) · Riviera Nayarit
+  - A small cove town with soft surf for swimming, snorkeling and horseback riding, plus the Petroglyphs of Altavista.
+  - Own pages: https://rivieranayarit.com/?p=512
+  - Sources: https://www.zonaturistica.com/en/destinations/nayarit/chacala https://rivieranayarit.com/?p=512
+- **The Kite Zone** (1/5, unverified) · Riviera Nayarit
+  - Kitesurf school started in 2010 with a boutique selling equipment.
+  - Sources: https://livepuntamita.com/site/news_info/eng/22403-dive-into-bucerias-a-complete-guide-to-flavors-adventures-and-art
+- **WildMex Surf School & Adventure Center** (1/5) · C. Pelícanos 150-G, Sayulita · Riviera Nayarit
+  - Surf lessons, board rentals, shuttles to La Lancha, plus guided mountain bike tours and hikes.
+  - Sources: https://wanderlog.com/list/geoCategory/1772535/fun-things-to-do-in-sayulita-fun-attractions-and-activities https://wanderlog.com/place/details/3793370
+- **El Eden Jungle Restaurant and Ecopark** (1/5, unverified) · South Shore
+  - When: 9:00 am to 6:00 pm
+  - A jungle ecopark upriver from Mismaloya with natural pools, waterfalls, rock slides, a riverside restaurant and a canopy zip line tour. Much of the film Predator was shot here.
+  - Sources: https://www.puertovallarta.net/what_to_do/el-eden-jalisco https://visitpuertovallarta.com/blog/el-eden-a-refreshing-paradise
+- **El Nogalito river and restaurant** (1/5, unverified) · South Shore
+  - A river in the foothills reached by following signs on the road to Mismaloya. A restaurant sits where the car road ends, and visitors continue on foot along the river and wade in to cool off.
+  - Sources: https://visitpuertovallarta.com/blog/descubre-la-belleza-de-el-nogalito
+- **Quimixto Waterfall hike** (1/5, unverified) · South Shore
+  - A walk through the village's cobbled streets or up the La Puerta River trail to a waterfall just over a mile from the beach. Horseback riding is an option for the trip.
+  - Sources: https://visitpuertovallarta.com/things-to-do/beaches/quimixto
+- **Yelapa waterfall hike** (1/5, unverified) · South Shore
+  - A jungle walk of about 30 to 40 minutes from the village to a waterfall and natural swimming pool. A shorter waterfall walk and a harder trek are both described by Mexico News Daily.
+  - Sources: https://outandaboutpv.com/fun-in-the-sun-awaits-lgbtq-travelers-in-puerto-vallarta/ https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://casago.com/puerto-vallarta/beaches/yelapa-beach
+- **Coastal trail from Boca de Tomatlan to Colomitos and Las Animas** (1/5, unverified) · South Shore
+  - A coastal trail through jungle and mountains from Boca de Tomatlan to Colomitos (about an hour on foot) and Las Animas (about 1.5 hours). The trail continues to Quimixto.
+  - Sources: https://costasur.sonesta.com/?p=19469 https://visitpuertovallarta.com/things-to-do/beaches/boca-de-tomatlan
+- **Vallarta Adventures Dive Center** (3/5) · Around the bay
+  - Describes itself as Puerto Vallarta's only PADI 5-Star Dive Center. Offers a no-certification intro dive, certification courses and multi-tank trips for certified divers at Los Arcos, the Marietas Islands and El Morro.
+  - Own pages: https://www.vallarta-adventures.com/tours/scuba-dive-puerto-vallarta/
+  - Sources: https://www.vallarta-adventures.com/tours/scuba-dive-puerto-vallarta/ https://www.gayguidevallarta.com/daylife
+- **Silent World Divers** (1/5) · Blvd. Francisco Medina Ascencio 1989, Local G-16, Centro Comercial Villas Vallarta · Centro
+  - When: Mon-Fri 10:00-18:00, Sat 10:00-17:00, Sun closed
+  - PADI and SSI dive shop running daily dive and snorkel trips to Los Arcos, the Marietas Islands, El Morro and Chimo. Non-divers can join snorkeling trips.
+  - Own pages: https://www.silentworlddivers.com
+  - Sources: https://www.silentworlddivers.com
+- **San Sebastian del Oeste** (1/5) · Around the bay
+  - Old colonial mining town about an hour and a half from Puerto Vallarta, with a main-square church, mountain coffee farms, the La Bufa lookout and former mining haciendas such as La Quiteria.
+  - Sources: https://visitpuertovallarta.com/blog/four-charming-day-trips-from-puerto-vallarta https://www.vallarta-adventures.com/en/tour/san-sebastian-del-oeste-day-trip
+- **Mascota** (1/5)
+  - Colonial mountain town with an archaeological museum, a main square and parish church, the Corrinchis dam for kayaking and hiking, and a raicilla route with artisan distilleries.
+  - Sources: https://visitpuertovallarta.com/blog/four-charming-day-trips-from-puerto-vallarta https://www.travelpulse.com/voices/blogs/mascota-the-perfect-day-trip-from-puerto-vallarta
+- **Puerto Vallarta Zoo** (1/5) · South Shore
+  - Jungle-setting zoo in Mismaloya with more than 400 mammals, birds and reptiles.
+  - Sources: https://www.gayguidevallarta.com/daylife
 
-## Arts & culture (14)
+## Arts & culture (42)
 
 - **Dear Nancy documentary (Nancy Cardenas) PV screening** (5/5, unverified, deep cut)
   - When: Screening 'soon' per an August 2024 article; date and venue not given
@@ -774,8 +1720,112 @@
   - When: Nightly pilgrimages into December 12 (in 2024 they ran November 30 to December 12)
   - Business, union and neighborhood groups march nightly with floats and music to the Guadalupe parish, the crowned church that tops the skyline. It ends December 12 with the Peregrinación de Los Favorecidos from 11am. In 2024 the parish scheduled a record 455 pilgrimages. Not an LGBTQ+ event, but it is the city's biggest week.
   - Sources: https://outandaboutpv.com/puerto-vallarta-honors-the-virgin-of-guadalupe/ https://vallartalifestyles.com/pilgrimages-in-puerto-vallarta https://www.gayguidevallarta.com/calendar https://www.gayguidevallarta.com/
+- **Grant Olson Photography** (4/5) · Callejon de los tanques
+  - A high-end fashion portrait photographer who shoots men, women and couples. GayGuide tags it gay owned.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3456.html https://www.gayguidevallarta.com/services
+- **Julien Leveau Photography & Cinematography** (2/5, unverified)
+  - A wedding photographer and filmmaker in Puerto Vallarta since 2008, working in teams of two to four.
+  - Sources: https://www.gayguidevallarta.com/services
+- **Arte Vallarta Museo** (3/5) · G. Prieto 164, Col. Las Canoas
+  - A bilingual non-profit art center for contemporary and historical art and culture in Puerto Vallarta. Donations welcome. GayGuide marks it gay friendly.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3045.html https://www.gayguidevallarta.com/daylife
+- **Arte94 (gallery)** (4/5) · Aldama 162, Centro · Centro
+  - A gallery tagged gay owned by GayGuide Vallarta, with Wi-Fi, air conditioning and pet-friendly seating.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3010.html https://www.gayguidevallarta.com/art
+- **Kathleen Carrillo Galleries** (3/5) · Constitucion 325 / Olas Altas 509 · Zona Romántica
+  - A fine art studio offering original paintings, giclee prints and painting workshops. GayGuide marks it gay friendly.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3033.html https://www.gayguidevallarta.com/art
+- **Galeria Corsica** (2/5, unverified) · Guadalupe Sanchez 735 and Leona Vicario 230 · Centro
+  - A gallery of Mexican contemporary art ranging from sensual to irreverent, with two locations in Centro.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_201.html https://www.gayguidevallarta.com/art
+- **Red Gate Gallery** (2/5, unverified) · Lazaro Cardenas 288 · Zona Romántica
+  - A gallery of handmade pottery, wall art and jewelry.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2711.html https://www.gayguidevallarta.com/art
+- **Carranza Art Gallery** (2/5, unverified) · Venustiano Carranza 312
+  - A shop and gallery of antiques and home decor objects.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2827.html https://www.gayguidevallarta.com/art
+- **Parroquia de San Miguel Arcángel (El Pitillal)** (1/5) · Av. Emiliano Zapata (no number published) · Zona Romántica
+  - The stone parish church of El Pitillal, with two brick bell towers and a clock. A carved wooden Christ about 26 feet tall hangs above the altar.
+  - Own pages: https://www.puertovallarta.net/que-hacer/el-pitillal-puerto-vallarta
+  - Sources: https://www.puertovallarta.net/que-hacer/el-pitillal-puerto-vallarta
+- **Lienzo charro / rodeo stadium (El Pitillal)** (1/5, unverified) · About six to eight blocks up the river from the plaza · Versalles & inland
+  - When: Charro shows and banda concerts periodically
+  - A rodeo stadium up the river from the plaza, where charros hold cowboy-style shows and bands play at times.
+  - Own pages: https://banderasnews.com/vallarta-maps/north-vallarta-pitillal.htm
+  - Sources: https://banderasnews.com/vallarta-maps/north-vallarta-pitillal.htm
+- **Casa Museo Doña Conchita Encarnación** (1/5) · Paso del Norte 2
+  - When: Daily 9 am-6 pm
+  - A historic house museum with documents and objects from a wealthy mining-era family, one of the town's oldest buildings.
+  - Sources: https://visitmexico.com/en/itinerario/49/tres-dias-en-san-sebastian-del-oeste
+- **Templo Inconcluso de la Preciosa Sangre** (1/5)
+  - When: Anniversary festival 1 July
+  - A 19th-century church begun in 1905 and never roofed, now open-air ruins filled with gardens.
+  - Own pages: https://www.vallarta-adventures.com/en/blog/explore-mascota
+  - Sources: https://www.vallarta-adventures.com/en/blog/explore-mascota https://mexiconewsdaily.com/mexico-living/beautiful-mascota
+- **Mascota Archeological Museum (Centro de Cultura)** (1/5, unverified)
+  - A small-town museum with a room of petroglyphs and a carved pre-Hispanic patolli game board.
+  - Sources: https://www.awaygowe.com/mascota-jalisco-visitor-guide https://mexiconewsdaily.com/mexico-living/beautiful-mascota
+- **Bucerias Art Walk** (1/5, unverified) · Calle Lázaro Cárdenas, starting south of Galeana
+  - When: Thursdays, November to April, evening (6 or 7 to 9 pm)
+  - Evening stroll past about 17 galleries and artisan shops showing jewelry, paintings, glass and Huichol art, with wine and margaritas available.
+  - Sources: https://www.sayulitalife.com/markets https://livepuntamita.com/site/news_info/eng/22403-dive-into-bucerias-a-complete-guide-to-flavors-adventures-and-art
+- **Museo Yelapa** (1/5, unverified) · South Shore
+  - A nonprofit museum of art, history and culture in the village center, open since 2019. It shows historical and cultural artifacts and a permanent photo exhibit by Lisa Law.
+  - Sources: https://visitpuertovallarta.com/things-to-do/beaches/yelapa https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://wanderlog.com/place/details/6620082/yelapa-museum
+- **Museo Naval (Puerto Vallarta)** (3/5) · Zaragoza 4, Centro · Centro
+  - When: Tue-Sun 10:00-17:00, closed Monday; Museum Night last Saturday evening of the month
+  - Maritime history museum with five permanent halls covering navigation, the Mexican Navy and Pacific cartography, with ship models and a navigation simulator. A cafe has views of the bay.
+  - Sources: https://www.gayguidevallarta.com/info/Daylife/listinfo_3672.html?lang=en https://visitpuertovallarta.com/directory/cultural-centers https://www.trip.com/travel-guide/city/the-museo-naval-puerto-vallarta-38739154/
+- **Museo del Cuale** (1/5, unverified) · Isla del Rio Cuale, Centro (INAH page lists Miramar 42) · Centro
+  - Small INAH museum on Isla Cuale, opened in 1978 and reopened in 2005, with pre-Hispanic western Mexico pieces on loan from regional museums.
+  - Own pages: https://lugares.inah.gob.mx/en/node/4274
+  - Sources: https://lugares.inah.gob.mx/en/node/4274
+- **Galeria Contempo** (4/5) · Basilio Badillo 252, Col. Emiliano Zapata · Zona Romántica
+  - Contemporary art gallery showing Mexican artists. Part of the Old Town gallery scene.
+  - Own pages: http://www.galeriacontempo.com/
+  - Sources: http://www.galeriacontempo.com/ https://www.gayguidevallarta.com/art https://visitpuertovallarta.com/directory/cultural-centers
+- **Galeria Pacifico** (3/5) · Hidalgo 259-C
+  - Gallery opened in 1987 that shows mainly Mexican painters and sculptors, with a few foreign artists living in Mexico.
+  - Own pages: http://www.galeriapacifico.com/
+  - Sources: http://www.galeriapacifico.com/ https://www.gayguidevallarta.com/art
+- **Galeria Indigena** (3/5) · Juarez 628, Centro · Centro
+  - When: Mon-Sat 10am-9pm (2009 listing)
+  - Two floors of indigenous Mexican art, described by the gay guide as unusually affordable.
+  - Sources: https://www.gayguidevallarta.com/art https://visitpuertovallarta.com/directory/cultural-centers https://banderasnews.com/0912/art-indigenagallery.htm
+- **Galeria Uno** (1/5, unverified) · Juarez 712, Centro · Centro
+  - When: Mon-Fri 11am-6pm, Sat 11am-3pm (possibly outdated)
+  - Art gallery in the downtown gallery district.
+  - Sources: https://visitpuertovallarta.com/directory/cultural-centers https://wanderlog.com/place/details/17349/galería-uno
+- **Galeria Colectika (Peyote People)** (2/5) · G. Sanchez 858
+  - Gallery and shop for Huichol and Mexican folk art. Peyote People also has a second shop in the Zona Romantica.
+  - Own pages: https://peyotepeople.com
+  - Sources: https://visitpuertovallarta.com/directory/cultural-centers https://www.gayguidevallarta.com/art https://www.frommers.com/destinations/puerto-vallarta/things-to-do/the-best-cultural-experiences/ https://peyotepeople.com
+- **Centro Cultural Cuale** (2/5, unverified) · Aquiles Serdan 437 int. 38, Isla del Rio Cuale
+  - Cultural center on Isla Cuale.
+  - Sources: https://visitpuertovallarta.com/directory/cultural-centers https://wanderlog.com/place/details/1759071/centro-cultural-cuale
+- **Teatro Vallarta** (2/5) · Calle Peru 1105-C, Col. 5 de Diciembre · Centro
+  - When: Shows by date
+  - The city's main performing arts venue, with concerts, ballet and touring productions. Its December 2026 listings include a live orchestra film night and The Nutcracker.
+  - Own pages: https://www.teatrovallarta.com/
+  - Sources: https://www.teatrovallarta.com/ https://visitpuertovallarta.com/directory/cultural-centers
+- **Spanish Experience Center** (3/5) · Calle Republica de Chile 182, Col. 5 de Diciembre · Centro
+  - Spanish language school that the gay guide says has taught for about 30 years in a renovated hacienda one block from the beach.
+  - Own pages: https://www.secpv.com/
+  - Sources: https://www.gayguidevallarta.com/daylife https://visitpuertovallarta.com/directory/cultural-centers https://www.secpv.com/
+- **Talpa de Allende** (1/5)
+  - Mountain town known for the Basilica of Our Lady of the Rosary, filigree jewelry and sweets such as cajeta rolls.
+  - Sources: https://visitpuertovallarta.com/blog/four-charming-day-trips-from-puerto-vallarta https://en.wikivoyage.org/wiki/Talpa
+- **Malecon Sculpture Tour (Gary Thompson)** (4/5) · Meets at north end of the Malecón, by the Millennium sculpture near Hotel Rosita · Centro
+  - When: Peak season only
+  - Guided walk past the Malecon sculptures. Gary Thompson is also named as the founder of Galeria Pacifico.
+  - Sources: https://www.gayguidevallarta.com/daylife http://www.galeriapacifico.com/ https://visitpuertovallarta.com/events/free-malecon-sculpture-tour-by-galeria-pacifico-2024-2025
+- **IFC Home Tours** (1/5) · Departs Sea Monkey Restaurant, Aquiles Serdán at Los Muertos Beach · Zona Romántica
+  - When: Tuesdays and Wednesdays in winter, 10:30 am to 1:30 pm
+  - About three-hour tour of luxury homes. Proceeds benefit programs of the International Friendship Center, including a cleft palate program.
+  - Own pages: https://ifcvallarta.clubexpress.com
+  - Sources: https://www.gayguidevallarta.com/daylife https://visitpuertovallarta.com/events/ifc-vallarta-home-tours-2025 https://ifcvallarta.clubexpress.com
 
-## Food & brunch (27)
+## Food & brunch (169)
 
 - **Rainbow Ride PV (LGBTQ+ double-decker bus tour)** (5/5) · Meets at Mr. Flamingo bar · Zona Romántica
   - When: Thursdays 7 to 11pm per Aug 2025 launch; special editions in 2026
@@ -897,8 +1947,545 @@
   - Hilltop restaurant and bar above town with views over Banderas Bay, known for its margaritas.
   - Own pages: https://las-carmelitas.vercel.app/es https://instagram.com/las_carmelitas_bypetro
   - Sources: https://las-carmelitas.vercel.app/es https://wanderlog.com/place/details/2026973/las-carmelitas-restaurante-bar https://outandaboutpv.com/a-city-spanning-view-will-only-whet-your-appetite/ https://www.instagram.com/reel/Dgvzw8RNjem/
+- **Derby City Burgers** (4/5, unverified)
+  - A gay-owned burger place on the main gay strip of the Zona Romantica, serving burgers, salads, sandwiches and milkshakes.
+  - Sources: https://www.nomadicboys.com/puerto-vallarta-gay-guide/
+- **Coco Tiki Yelapa** (2/5, unverified) · South Shore
+  - A restaurant and bar in Yelapa listed by GayGuide Vallarta.
+  - Sources: https://www.gayguidevallarta.com/restaurants
+- **Chef Dany PV (private chef)** (2/5, unverified)
+  - A private chef for dinner parties and custom lunches.
+  - Sources: https://www.gayguidevallarta.com/restaurants
+- **Vallarta Private Chefs** (2/5, unverified)
+  - A private chef service where the chef shops, cooks, serves and cleans, with a chat about the menu beforehand.
+  - Sources: https://www.gayguidevallarta.com/restaurants
+- **Ventura Chef Services** (2/5, unverified)
+  - A private chef doing globally inspired, Mexican-influenced dinners and events at your rental or event space.
+  - Sources: https://www.gayguidevallarta.com/restaurants
+- **PigOut Grocery** (2/5, unverified)
+  - A grocery shopping and delivery service run by chef Gina Ray, with a browsable catalog.
+  - Sources: https://www.gayguidevallarta.com/daylife
+- **Gay Tacos, Tequila & Temptations Tour (Puerto Vallarta Walking Adventures)** (5/5) · Meeting point not listed
+  - When: Fridays 8:30 pm to 11:55 pm (listed on GayGuide Dec 4, 2026)
+  - A guided evening walk with tacos at three stands, shots or beers at three gay bars and visits to three all-male stripper bars.
+  - Sources: https://www.gayguidevallarta.com/calendar/event/10024 https://www.gayguidevallarta.com/calendar/event/8739
+- **Bruma Cafe & Cocktails** (4/5) · Calle Mástil 11, Marina Vallarta, Puerto Vallarta · Marina Vallarta
+  - When: Mon-Fri 7 am-9 pm; Sat-Sun 8 am-9 pm (opening-week article, Nov 2025)
+  - Gay-owned cafe serving specialty coffee by day and cocktails at night. It is the check-in point for Vallarta Yacht Rentals' gay sunset cruise.
+  - Sources: https://outxout.com/blog/lgbtq-guide-puerto-vallarta https://outandaboutpv.com/directory/page/4/ https://outxout.com/venues/puerto-vallarta-mx/restaurants https://outandaboutpv.com/new-gay-owned-business-brings-coffee-cocktails-and-community-to-the-marina/ https://outxout.com/venue/brumacafcocktailspuertovallarta
+- **Coco's Kitchen** (2/5) · Pulpito (Olas Altas) 122 · Zona Romántica
+  - When: Mon-Wed 8:00 am-3:30 pm per Atmosfy; Thu-Sun not seen
+  - Family-run breakfast and brunch spot on Pulpito street with a shaded garden courtyard, about half a block from Los Muertos Beach. In the evenings The Grill at CK serves cocktails with live music Tuesday to Saturday.
+  - Own pages: https://instagram.com/cocoscocoskitchen https://facebook.com/cocoskitchenpv
+  - Sources: https://outxout.com/venue/cocoskitchenpuertovallarta https://outxout.com/venues/puerto-vallarta-mx/restaurants https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://outxout.com/blog/romantic-zone-puerto-vallarta-guide https://atmosfy.io/location/puerto-vallarta/coco-s-kitchen https://www.misterbandb.com/gay-guide/mexico/puerto-vallarta/57-restaurants/25280-coco-s-kitchen https://pvangels.com/partners/51/cocos-kitchen http://cocoskitchen.net https://instagram.com/cocoscocoskitchen
+- **Pancho's Takos** (3/5) · Basilio Badillo 162 · Zona Romántica
+  - When: Mon-Sat 4:00 PM to 12:00 AM, closed Sunday
+  - Taqueria focused on meat cooked on a trompo or plancha, open since 2003. Cash only, with typical waits of 30 to 60 minutes.
+  - Sources: https://gaypv.com/places/restaurant/panchos-takos/ https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://guide.michelin.com/us/en/article/travel/puerto-vallarta-restaurants-hotels-michelin-guide https://wanderlog.com/place/details/47475/panchos-takos https://tasteatlas.com/PanchosTakos
+- **Juicy Drags** (4/5) · Lázaro Cárdenas 236 B, Zona Romántica, 48380 Puerto Vallarta · Zona Romántica
+  - When: Closed Sundays; other days not found
+  - Gay-owned juice bar and all-day breakfast spot.
+  - Own pages: https://juicydrags.com
+  - Sources: https://outxout.com/venues/puerto-vallarta-mx/restaurants https://outandaboutpv.com/directory/juicy-drags/ https://spinach.guide/venues/juicy-drags-219873/ https://juicydrags.com
+- **Tia Pera Taqueria** (4/5) · Ignacio L. Vallarta 371, Zona Romántica, 48380 Puerto Vallarta · Zona Romántica
+  - When: Late night: Thu 8 pm-4 am; Fri-Sat 12-4 am and 8 pm-4 am; Sun 8 pm-4 am and 12-4 am; closed Mon-Wed (Wanderlog)
+  - LGBTQ+-owned taco stand, a late-night favorite.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://gayguidevallarta.com/restaurants/ https://wanderlog.com/place/details/1461127/la-tia-pera-tacos
+- **Archie's Wok** (2/5) · Francisca Rodríguez 130, Zona Romántica, 48380 Puerto Vallarta · Zona Romántica
+  - When: Mon-Sat 2:00 pm-10:00 pm (own site)
+  - Asian restaurant with more than 35 years in Puerto Vallarta. Took part in Restaurant Week 2026.
+  - Own pages: http://archieswok.com/es/ https://www.instagram.com/archies_wok/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/ http://archieswok.com/es/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_6.html
+- **Carnitas El Habanero** (2/5) · Olas Altas 490 A, Col. Emiliano Zapata, Puerto Vallarta · Zona Romántica
+  - Carnitas, tacos, quesadillas and tortas ahogadas in the Zona Romantica.
+  - Own pages: https://www.instagram.com/habaneroolasaltas
+  - Sources: https://gayguidevallarta.com/restaurants/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_3780.html https://outandaboutpv.com/coco-loco-new-tex-mex-comfort-food-debuts-in-olas-altas/
+- **El Andariego** (2/5) · Avenida México 1358 (corner San Salvador), 48350 Puerto Vallarta · Centro
+  - When: Daily 7 am-11 pm (Google hours via Wanderlog)
+  - Traditional Mexican food, seafood and cuts of meat, favored by locals for more than 30 years.
+  - Own pages: https://www.instagram.com/elandariegopv/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_1139.html https://wanderlog.com/place/details/1337191
+- **El Oasis del Holi** (2/5) · Desembocadura del Río Pitillal, between Condominio Gran Venetian and Plaza Península, Col. Zona Hotelera, Puerto Vallarta · Hotel Zone
+  - Beachfront restaurant about a 15 to 20 minute cab ride north of the Zona Romantica, between the Grand Venetian and Plaza Peninsula.
+  - Own pages: https://www.instagram.com/oasisdelholi/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_1238.html
+- **Gaby's Restaurant Bar** (2/5) · Mina 252 (corner Hidalgo), Centro, 48300 Puerto Vallarta · Centro
+  - When: Mon-Sat 1:30 pm-10 pm, closed Sunday (Wanderlog); Gay Guide says 1-10 pm
+  - Sit-down Mexican and international restaurant that also offers cooking classes.
+  - Own pages: http://www.gabysrestaurant.com/ https://www.instagram.com/restaurantgabys/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ http://www.gabysrestaurant.com/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_1976.html https://wanderlog.com/place/details/1022633/gabys-restaurant-bar
+- **Irma's Bar Grill** (2/5) · Calle Faisán 520, Col. Paso Ancho, C.P. 48373, Puerto Vallarta
+  - Home-style cooking and grilled specialties.
+  - Sources: https://gayguidevallarta.com/restaurants/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_3753.html
+- **L'angolo di Napoli** (2/5) · Morelos 128 (Malecón, next to the parking garage), Centro, 48300 Puerto Vallarta · Centro
+  - When: Tue-Sun 2:00-10:00 pm, closed Monday (own site)
+  - Neapolitan recipes, oven-baked pizza and pasta. Tagged cash only.
+  - Own pages: https://www.langolodinapoli.mx/pv/ https://www.instagram.com/langolodinapolipv/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://www.langolodinapoli.mx/pv/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_956.html https://wanderlog.com/place/details/1337195/langolodinapoli
+- **La Fondita de Marina** (2/5) · Mercado Emiliano Zapata, Lázaro Cárdenas s/n, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - Homemade Mexican food inside the Emiliano Zapata Market.
+  - Sources: https://gayguidevallarta.com/restaurants/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_3502.html
+- **La Piazzetta** (2/5)
+  - Italian and seafood restaurant.
+  - Sources: https://gayguidevallarta.com/restaurants/
+- **Maiz Azul** (2/5) · Basilio Badillo 548, Col. Emiliano Zapata, Puerto Vallarta · Zona Romántica
+  - Chef-driven contemporary Mexican cuisine in an intimate space.
+  - Own pages: https://xn--mazazul-8ya.com/ https://www.instagram.com/maizazul_2026/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://xn--mazazul-8ya.com/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_3777.html
+- **Mi General Steak House** (2/5) · Matamoros 235, Col. Centro, 48300 Puerto Vallarta · Centro
+  - When: Wednesday to Monday, 2 p.m. to 9 p.m.
+  - Steaks and burgers.
+  - Own pages: https://www.migeneralsteakhouse.com/ https://www.instagram.com/migeneralsteakhouse
+  - Sources: https://gayguidevallarta.com/restaurants/ https://www.migeneralsteakhouse.com/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_3504.html
+- **Nacho Daddy** (3/5) · Basilio Badillo (number not published) · Zona Romántica
+  - Tex-Mex food, drinks and live shows on Basilio Badillo, a Tex-Mex sports bar with a boutique theater. Known as late-night comfort food a few blocks from the bars.
+  - Own pages: https://www.nachodaddy.mx/ https://www.instagram.com/nachodaddypv/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://outxout.com/venues/puerto-vallarta-mx/restaurants https://outxout.com/blog/romantic-zone-puerto-vallarta-guide https://www.nachodaddy.mx/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_3563.html
+- **Republic** (2/5) · Basilio Badillo 188 (next to El Bacalao), Zona Romántica, Puerto Vallarta · Zona Romántica
+  - Restaurant-bar with cocktails, described as a good place to start a night in the Romantic Zone.
+  - Sources: https://gayguidevallarta.com/restaurants/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_385.html
+- **River Cafe** (2/5) · Isla Río Cuale #4, Centro, 48300 Puerto Vallarta · Centro
+  - When: Daily: breakfast from 8 am, lunch, dinner to 11 pm (AAA/OpenTable listings)
+  - Sophisticated cuisine with Mexican and international wines and cocktails, plus live music. Took part in Restaurant Week 2026.
+  - Own pages: https://rivercafe.com.mx/ https://www.instagram.com/rivercafepv/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_2426.html https://www.aaa.com/tripcanvas/restaurant/river-cafe-puerto-vallarta-AA3310 https://www.opentable.com/r/river-cafe-puerto-vallarta https://rivercafe.com.mx/
+- **Salud Super Food** (2/5) · Mercado Municipal Emiliano Zapata, Local 13, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Mon-Sat 8 am-4 pm, closed Sunday (Wanderlog); Spinach says Mon-Fri 9-5, Sat 9-2
+  - Bowls, smoothies and healthy dishes for breakfast and lunch, in the Mercado Municipal.
+  - Own pages: https://www.instagram.com/saludsuperfood/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_905.html https://wanderlog.com/place/details/1084942/salud-super-food
+- **The Blue Shrimp** (2/5) · Olas Altas 336, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Mon-Sun 8:00 am-11:00 pm (own site)
+  - Beachfront seafood palapa on Olas Altas open since 1999, serving ceviche and Baja tacos.
+  - Own pages: https://www.theblueshrimpgroup.com/theblueshrimp-pv https://www.instagram.com/theblueshrimprestaurant
+  - Sources: https://gayguidevallarta.com/restaurants/ https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://www.theblueshrimpgroup.com/theblueshrimp-pv https://www.gayguidevallarta.com/info/Restaurants/listinfo_429.html
+- **Uncle Daddy's** (2/5)
+  - Casual dining spot.
+  - Sources: https://gayguidevallarta.com/restaurants/
+- **Cafe Bohemio** (2/5) · Rodolfo Gómez 127 (3 doors from Olas Altas), Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Mon-Sat 5:00-11:00 pm, closed Sunday (own site)
+  - Patio dining with international and Mexican home-cooked food.
+  - Own pages: https://cafebohemiopv.com/ https://www.instagram.com/cafe_bohemio_pv_
+  - Sources: https://gayguidevallarta.com/restaurants/ https://cafebohemiopv.com/ https://wanderlog.com/place/details/3408251/cafe-bohemio https://www.gayguidevallarta.com/info/Restaurants/listinfo_1.html
+- **Che Vallarta** (2/5) · Calle Abasolo 189, Centro, Puerto Vallarta · Centro
+  - Argentine cuisine with empanadas and grilled meats.
+  - Own pages: https://www.instagram.com/holachevallarta/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://outandaboutpv.com/che-vallarta
+- **Eggsboyfriend** (3/5, dormant) · Francisco I. Madero 340, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Temporarily closed from Monday Dec 7, 2026 for repairs, per its Instagram; check before going
+  - Gourmet brunch in the Romantic Zone.
+  - Own pages: https://www.instagram.com/eggsboyfriendmx/
+  - Sources: https://www.instagram.com/p/DgkhsWzRpEt/ https://gayguidevallarta.com/restaurants/ https://outandaboutpv.com/lalo-gil-opens-eggsboyfriend-new-breakfast-brunch-destination/
+- **Figueroa's Burritos** (2/5) · Venustiano Carranza 302, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Mon-Sat 10 am-6 pm, closed Sunday (Wanderlog)
+  - California-style burritos.
+  - Sources: https://gayguidevallarta.com/restaurants/ https://wanderlog.com/place/details/1883978 https://pos.do/pt/puerto-vallarta/restaurant/figueroas
+- **Romantic Wok** (2/5)
+  - Chinese and Thai stir-fry.
+  - Sources: https://gayguidevallarta.com/restaurants/ https://www.happycow.net/reviews/romantic-wok-puerto-vallarta-438651
+- **Salchidogo** (2/5) · Basilio Badillo 329, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Everyday 12 pm-12 am (own site); Out & About listing says Tue-Sun noon-10 pm, Fri-Sat to midnight, closed Monday
+  - Artisanal sausages and hot dogs.
+  - Own pages: https://www.salchidogo.com/ https://www.instagram.com/salchidogopv/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://www.salchidogo.com/ https://outandaboutpv.com/directory/salchidogo/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_3409.html
+- **Seasons PV** (2/5) · Ignacio L. Vallarta 130, Local 4 (Condominios Rivera Molino), Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Every day 9:00 am-10:00 pm (own site)
+  - Canadian and American-style food with a Mexican touch, serving breakfast, lunch and dinner.
+  - Own pages: https://www.seasonspv.com https://www.instagram.com/seasonspv/
+  - Sources: https://gayguidevallarta.com/restaurants/ https://www.seasonspv.com https://pos.do/en/puerto-vallarta/restaurant/seasons-1
+- **Siam** (2/5) · Francisco I. Madero 271, Zona Romántica, Puerto Vallarta (Siam Cocina Thai) · Zona Romántica
+  - When: Tue-Sun 5:00-10:30 pm, closed Monday (Wanderlog)
+  - Thai restaurant that took part in Restaurant Week 2026.
+  - Own pages: http://www.siampv.com/ https://www.instagram.com/SIAMCOCINATHAI
+  - Sources: https://gayguidevallarta.com/restaurants/ https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/ https://www.siampv.com https://wanderlog.com/place/details/2006791/siam-cocina-thai https://banderasnews.com/?p=28853 http://www.siampv.com/
+- **The Brick Oven** (2/5) · Basilio Badillo 447, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: 5 pm-11 pm daily, closed Tuesdays (own site)
+  - Firewood pizza, calzones and a full bar in the Romantic Zone.
+  - Own pages: https://thebrickovenpv.com
+  - Sources: https://gayguidevallarta.com/restaurants/ https://thebrickovenpv.com https://outandaboutpv.com/directory/the-brick-oven/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_3410.html
+- **Lulu Cafe** (2/5) · Plaza Romy Local 5 (Ignacio L. Vallarta 228), Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Daily 7:30 am-9:30 pm (Sept 2025 article)
+  - Sweet and savory French bread and coffee at Plaza Romy.
+  - Own pages: https://www.instagram.com/lulupanfrancescafe
+  - Sources: https://gayguidevallarta.com/restaurants/ https://outandaboutpv.com/lulu-cafe-a-new-french-toast-spot-in-zona-romantica/
+- **Rico Cafe** (2/5)
+  - Specialty coffee and fresh dishes in the Romantic Zone.
+  - Sources: https://gayguidevallarta.com/restaurants/ https://wanderlog.com/place/details/1105297/puerto-cafe
+- **Mi Cafe** (2/5) · Francisco I. Madero 505, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Mon-Sat 8:30 am-2 pm, closed Sunday (Wanderlog)
+  - Local breakfast cafe.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://wanderlog.com/place/details/1337194/mi-cafe-restaurant--coffee-shop
+- **Fredy's Tucan** (2/5) · Basilio Badillo 245 (corner Ignacio L. Vallarta), Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Daily 8:00 am-2:45 pm (own site)
+  - All-day brunch spot.
+  - Own pages: https://www.fredystucan.com https://www.instagram.com/fredystucan/
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://www.fredystucan.com https://atmosfy.io/location/puerto-vallarta/fredy-s-tucan
+- **Dianita's** (2/5) · Francisco I. Madero 243, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Mon-Sat 8 am-6 pm; Sun 8 am-2:30 pm (Wanderlog)
+  - Traditional fonda serving a daily comida corrida.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://wanderlog.com/place/details/864244/restaurante-dianita
+- **Cafe San Angel** (2/5) · Olas Altas 449 (corner Francisca Rodríguez), Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Daily 9 am-11 pm (Wanderlog)
+  - Neighborhood cafe.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://wanderlog.com/place/details/1363899/cafe-san-angel-breakfast-burgers-and-tacos-puerto-vallarta https://www.cafesanangel.com
+- **Taco Revolution** (2/5) · Olas Altas 485, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Tue-Sun 1-10 pm, closed Monday (Wanderlog)
+  - Modern street-style tacos.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://wanderlog.com/place/details/1235595 https://spinach.guide/venues/tacos-revolucion-218807/
+- **Cafe de Olla** (2/5)
+  - Casual Mexican cafe.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/
+- **Serrano's Grill** (1/5) · Púlpito 377, Col. Altavista, Puerto Vallarta (Altavista location)
+  - When: 4:00-11:00 pm daily (OpenTable/GayPV per search summaries)
+  - Grill restaurant with city views in Alta Vista. Took part in Restaurant Week 2026.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/ https://wanderlog.com/place/details/2806312 https://restaurantweekpv.com/en/restaurant/serranos-grill-puerto-vallarta https://opentable.ae/r/serranos-grill-altavista-puerto-vallarta
+- **Hacienda San Angel** (1/5) · Calle Miramar 336
+  - When: Restaurant hours not verified (hotel page: last dinner seating 9:30 pm)
+  - Historic hilltop hacienda in Gringo Gulch with rooftop dining.
+  - Own pages: https://www.haciendasanangel.com https://instagram.com/haciendasanangelpv
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/ https://www.haciendasanangel.com https://www.aaa.com/tripcanvas/restaurant/hacienda-san-angel-gourmet-AA23275
+- **Sonora Prime Grill** (1/5) · Paseo de la Marina 121, Marina Vallarta, Puerto Vallarta · Marina Vallarta
+  - When: Hours not confirmed (Atmosfy shows Mon 1:00 pm-11:59 pm, Fri 1:00 pm-12:20 am)
+  - Open-air steakhouse with a glass-walled kitchen.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://www.aaa.com/tripcanvas/restaurant/sonora-grill-prime-AA44856 https://atmosfy.io/location/puerto-vallarta/sonora-grill-prime-2449326
+- **Barcelona Tapas** (1/5) · Matamoros 906, Centro, Puerto Vallarta · Centro
+  - When: GayPV: daily 12:00-11:30 pm; OpenTable: lunch 2-5 pm, dinner 5-11 pm (to midnight Fri-Sat)
+  - Tapas restaurant with rooftop ocean views. Took part in Restaurant Week 2026.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/ https://ww1.aaa.com/tripcanvas/restaurant/barcelona-tapas-puerto-vallarta-AA3948 https://gaypv.com/places/barcelona-tapas/
+- **El Palomar de los Gonzalez** (1/5) · Aguacate 425, Col. Alta Vista, 48380 Puerto Vallarta
+  - When: Mon-Sat 5:30-11:00 pm, closed Sunday (Wanderlog)
+  - Hilltop restaurant with bay views in Alta Vista.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://wanderlog.com/place/details/1894455 https://ww2.aaa.com/tripcanvas/restaurant/el-palomar-de-los-gonzalez-AA44968
+- **Cafe des Artistes** (1/5) · Guadalupe Sánchez 740, Centro, Puerto Vallarta · Centro
+  - When: Mon-Sun 5:00 pm-12:00 am (own site)
+  - Flagship haute-cuisine restaurant by chef Thierry Blouet. Took part in Restaurant Week 2026.
+  - Own pages: https://cafedesartistes.com https://www.instagram.com/cafedeartistes/
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/ https://cafedesartistes.com
+- **ICU** (1/5) · Venustiano Carranza 210, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Mon-Sat 6:00-10:00 pm, closed Sunday (OpenTable/AAA per search summaries)
+  - Contemporary restaurant led by chef Mauricio Leal, pairing French training with Mexican ingredients; seasonal a la carte and tasting menus focused on seafood.
+  - Own pages: https://www.restauranteicu.com/ https://www.instagram.com/restauranteicu/
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://guide.michelin.com/us/en/article/travel/puerto-vallarta-restaurants-hotels-michelin-guide https://www.restauranteicu.com/ https://www.aaa.com/tripcanvas/restaurant/restaurante-icu-AA26431
+- **Tintoque** (1/5) · Aquiles Serdán 445, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Dinner daily about 6:00-10:30 pm; weekend lunch 9 am-2 pm per Casago (conflicting)
+  - Chef-driven modern Mexican tasting menu restaurant.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://ww1.aaa.com/tripcanvas/restaurant/tintoque-AA23609 https://casago.com/puerto-vallarta/restaurants/tintoque/ https://tintoque.com
+- **Barrio Bistro** (1/5, dormant) · España 305, Col. Versalles, 48310 Puerto Vallarta · Versalles & inland
+  - When: Temporarily closed per its researcher's source; check before going
+  - Modern bistro with international-Mexican fusion.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://wanderlog.com/place/details/1173322/barrio-bistro-by-memo-wulff
+- **Makal** (2/5) · Lázaro Cárdenas 311, Zona Romántica, 48380 Puerto Vallarta · Zona Romántica
+  - When: Tue-Sun 6:00-11:00 pm (OpenTable/AAA per search summaries)
+  - Contemporary Mexican tasting menus and mezcal cocktails. Took part in Restaurant Week 2026.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/ https://opentable.com/r/makal-centro-puerto-vallarta https://restaurantweekpv.com/en/restaurant/makal-puerto-vallarta https://outandaboutpv.com/makal-restaurant-filling-gastronomic-offering-gap-in-zona-romantica/
+- **Puro Peru** (1/5) · Guadalupe Sánchez 612 (corner Aldama), Centro, Puerto Vallarta · Centro
+  - When: Tue-Sat 2:00-10:00 pm
+  - Peruvian kitchen.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://outandaboutpv.com/legacy-continues-chef-tomasinis-restaurant-lives-on/
+- **Joe Jack's Fish Shack** (1/5) · Basilio Badillo 212, Zona Romántica, Puerto Vallarta · Zona Romántica
+  - When: Daily 12:00 pm-11:00 pm (own site)
+  - Pub-style fish tacos and comfort food on Basilio Badillo. Took part in Restaurant Week 2026.
+  - Own pages: https://joejackspv.com/ https://www.instagram.com/joejacksfishshack/
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/ https://joejackspv.com/ https://wanderlog.com/place/details/1173131/joe-jacks-fish-shack
+- **Ocean Grill** (1/5) · Playa Colomitos, Cabo Corrientes, Jalisco · South Shore
+  - When: Tuesday to Sunday 11:00 am to 5:00 pm, closed Mondays; seatings at 11:00 am, 1:00 pm and 3:00 pm
+  - Cliffside seafood restaurant at Los Colomitos near Boca de Tomatlan, reached by water taxi; reservations only.
+  - Own pages: https://oceangrill.mx
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://gaypv.com/places/restaurant/ocean-grill-restaurant/ https://www.aaa.com/tripcanvas/restaurant/ocean-grill-vallarta-AA25448 https://www.opentable.com/r/ocean-grill-vallarta-puerto-vallarta https://oceangrill.mx
+- **Le Kliff** (1/5) · Carretera Barra de Navidad KM 17.5 · South Shore
+  - When: Daily 5:00 pm to 11:00 pm (as shown on the site)
+  - Cliffside palapa restaurant between Boca de Tomatlan and Mismaloya, reopened in December 2023 after hurricane damage.
+  - Own pages: https://www.lekliff.com https://www.instagram.com/lekliff/
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://www.lekliff.com https://lekliff.com https://www.opentable.com/r/le-kliff-puerto-vallarta
+- **La Cappella** (1/5) · Calle Miramar 363 B, Centro, 48300 Puerto Vallarta (rooftop of Bellview Hotel Boutique) · Centro
+  - When: Dinner about 5:00-11:00 pm daily (AAA per search summary)
+  - Adults-only rooftop Italian restaurant; reservations required.
+  - Sources: https://gaypv.com/puerto-vallarta-restaurant-and-dining-scene/ https://www.aaa.com/tripcanvas/restaurant/la-cappella-AA25443 https://www.misterbandb.com/gay-guide/mexico/puerto-vallarta/57-restaurants/25288-la-cappella-restaurante
+- **La Taberna del Taco** (1/5, unverified) · Centro
+  - When: Weekend menudo; hours not published
+  - A family taqueria in the middle of El Pitillal with a large dining room behind a small storefront. Serves tacos, quesadillas, volcanes and burritos, plus menudo on weekends.
+  - Sources: https://vallartatoday.com/puerto-vallarta-dining-news/22-casual-dining/9464-the-famous-hidden-tacos-of-pitilal-puerto-vallarta
+- **Birria Villaseñor** (1/5, unverified) · Versalles & inland
+  - A small birria restaurant in the Pitillal neighborhood that a food writer found busy on a Sunday afternoon.
+  - Sources: https://skylarrenslow.substack.com/p/puerto-vallarta-searching-for-birria
+- **Café INA** (1/5, unverified) · Versalles & inland
+  - When: Coffee by day, cocktails at night; hours not published
+  - A coffee shop by day that turns into a cocktail bar at night. Its beans come from areas from San Sebastián del Oeste to Nayarit, and it serves pour over and cold brew.
+  - Own pages: https://www.instagram.com/cafeinabar
+  - Sources: https://endoedibles.com/?p=146052
+- **Mariscos Tino's Pitillal** (1/5, unverified) · Avenida 333, El Toro, 48300 Puerto Vallarta (as listed) · Versalles & inland
+  - A seafood restaurant and bar known for pescado zarandeado, aguachile and octopus tostadas, away from the tourist areas.
+  - Sources: https://wanderlog.com/place/details/1276380/mariscos-tinos-pitillal
+- **Café Es Todo** (1/5) · Mar de Cortes 600, Palmar de Aramara, 48314 · Versalles & inland
+  - When: Mon-Sat 6:30 am-9 pm, Sun 6:30 am-2 pm
+  - A neighborhood café in Palmar de Aramara that roasts its own coffee. It has a 4.7 Google rating from over 2,000 reviews.
+  - Sources: https://wanderlog.com/place/details/3408136/cafe-es-todo https://takemetopuertovallarta.com/coffee-in-puerto-vallarta
+- **Taco Lovers Tour in Pitillal (Vallarta Eats)** (1/5, unverified) · Meets at the steps of the Parroquia de San Miguel Arcángel · Centro
+  - When: About 3 hours; start times at booking
+  - A daytime taco walk with a local guide through Pitillal's shops and street vendors. It starts at the church, across from the central plaza.
+  - Own pages: https://lokalee.app/tours/taco-lovers-tour-in-pitillal-with-vallarta-eats
+  - Sources: https://lokalee.app/tours/taco-lovers-tour-in-pitillal-with-vallarta-eats
+- **Tour gastronómico por el barrio de Pitillal (Civitatis)** (1/5) · Meets at Plaza del Pitillal · Centro
+  - When: About 3.5 hours
+  - A guided tasting walk through Pitillal's streets covering slow-cooked meats, tacos, shrimp, churros and paletas. Guide speaks Spanish and English.
+  - Own pages: https://www.civitatis.com/es/puerto-vallarta/tour-gastronomico-barrio-pitillal/
+  - Sources: https://www.civitatis.com/es/puerto-vallarta/tour-gastronomico-barrio-pitillal/
+- **Taquitos Vallarta Aca** (1/5, unverified) · Centro
+  - A modest taco and quesadilla restaurant listed on Rappi for central Pitillal.
+  - Own pages: https://www.rappi.com.mx/restaurantes/1930266264-taquitos-pitillal
+  - Sources: https://www.rappi.com.mx/restaurantes/1930266264-taquitos-pitillal
+- **El Puerco de Oro** (1/5) · Mérida 128 · Versalles & inland
+  - When: Early to lunch; closes about 3 pm and sells out
+  - A one-item taco shop serving crispy pork belly on blue corn tortillas. It often sells out before its 3 pm close.
+  - Sources: https://takemetopuertovallarta.com/best-restaurants-in-versalles-puerto-vallarta https://sandinmycurls.com/versalles-puerto-vallarta-neighborhood-guide/ https://mexiconewsdaily.com/travel/puerto-vallartas-versalles-neighborhood-guide
+- **Abulón Antojería del Mar** (1/5) · Versalles & inland
+  - A seafood spot with an outdoor courtyard, known for shrimp al pastor tacos, octopus and tuna tostadas, and tiraditos.
+  - Own pages: https://instagram.com/abulonantojeria
+  - Sources: https://sandinmycurls.com/versalles-puerto-vallarta-neighborhood-guide/ https://takemetopuertovallarta.com/best-restaurants-in-versalles-puerto-vallarta https://mexiconewsdaily.com/travel/puerto-vallartas-versalles-neighborhood-guide
+- **Ascencio Tacos y Chelas** (1/5) · Versalles & inland
+  - An upscale taco restaurant run by chef-owner Diego that pairs tacos with craft beer.
+  - Sources: https://sandinmycurls.com/versalles-puerto-vallarta-neighborhood-guide/ https://takemetopuertovallarta.com/best-restaurants-in-versalles-puerto-vallarta
+- **Oregano** (1/5) · Versalles & inland
+  - A small Caribbean restaurant known for oxtail and curries, with murals inside.
+  - Sources: https://sandinmycurls.com/versalles-puerto-vallarta-neighborhood-guide/ https://takemetopuertovallarta.com/best-restaurants-in-versalles-puerto-vallarta
+- **La Tosca Trattoria** (1/5, unverified) · Versalles & inland
+  - An Italian restaurant with open-air courtyard dining and homemade pasta.
+  - Sources: https://mexiconewsdaily.com/travel/puerto-vallartas-versalles-neighborhood-guide
+- **Masame** (1/5, unverified) · Versalles & inland
+  - A brunch spot known for Mexican breakfasts, chilaquiles and birria, including birria ramen.
+  - Sources: https://mexiconewsdaily.com/travel/puerto-vallartas-versalles-neighborhood-guide
+- **Barbacow** (1/5, unverified) · Versalles & inland
+  - An open-air taco restaurant known for barbacoa on handmade blue corn tortillas and shrimp adobada tacos served with several salsas.
+  - Sources: https://mexiconewsdaily.com/travel/puerto-vallartas-versalles-neighborhood-guide https://mexiconewsdaily.com/lifestyle/food/where-to-find-the-best-tacos-in-puerto-vallarta/
+- **Budaixi** (1/5) · Roma 130 · Versalles & inland
+  - A Taiwanese spot serving noodles, dumplings and bao. It moved to Versalles from its older Hamburgo location.
+  - Sources: https://takemetopuertovallarta.com/best-restaurants-in-versalles-puerto-vallarta
+- **Tuna Azul** (1/5) · Lisboa 171 · Versalles & inland
+  - A seafood restaurant serving tuna tostadas, ceviche and tacos. It replaced the Versalles branch of Marisma, which closed.
+  - Sources: https://takemetopuertovallarta.com/best-restaurants-in-versalles-puerto-vallarta
+- **OPA** (1/5) · Francia 199-D · Versalles & inland
+  - A Greek restaurant serving falafel, dips, grilled dishes and baklava.
+  - Sources: https://takemetopuertovallarta.com/best-restaurants-in-versalles-puerto-vallarta
+- **Miscelánea Vallarta** (1/5) · Versalles & inland
+  - When: Open until 3 pm
+  - A cowork-friendly, dog-friendly café serving coffee, sourdough and lunch.
+  - Sources: https://takemetopuertovallarta.com/best-restaurants-in-versalles-puerto-vallarta https://takemetopuertovallarta.com/coffee-in-puerto-vallarta
+- **The Coffee (Versalles)** (1/5) · Versalles & inland
+  - A minimalist, Japanese-style café with air conditioning that takes cards only.
+  - Sources: https://takemetopuertovallarta.com/coffee-in-puerto-vallarta
+- **OH! Croissant** (1/5) · Versalles & inland
+  - A French-style bakery café in Versalles.
+  - Sources: https://takemetopuertovallarta.com/coffee-in-puerto-vallarta
+- **Fluffy's** (1/5) · Versalles & inland
+  - A breakfast and brunch spot that usually has a line.
+  - Own pages: https://instagram.com/fluffys.mx
+  - Sources: https://sandinmycurls.com/versalles-puerto-vallarta-neighborhood-guide/
+- **Cha** (1/5) · Versalles & inland
+  - A breakfast and brunch restaurant that usually has a line.
+  - Own pages: https://instagram.com/cha_cocina
+  - Sources: https://sandinmycurls.com/versalles-puerto-vallarta-neighborhood-guide/
+- **Birriería Tío Toños** (1/5, unverified) · Versalles & inland
+  - When: Birria spots usually close before 3 pm
+  - A birria restaurant recommended for classic birria and the crispy tatemada goat on top of the stew.
+  - Sources: https://skylarrenslow.substack.com/p/puerto-vallarta-searching-for-birria
+- **Birriería Isordia** (1/5, unverified) · Next to a large multi-use park · Versalles & inland
+  - A casual lunch spot recommended for quesabirria, next to a big park with a few small restaurants.
+  - Sources: https://skylarrenslow.substack.com/p/puerto-vallarta-searching-for-birria
+- **El Carboncito** (1/5, unverified) · Centro
+  - When: Late night
+  - A late-night taco shop known for al pastor, with plastic chairs outside or a few tables inside. The writer suggests grilled spring onions and a beer.
+  - Sources: https://mexiconewsdaily.com/lifestyle/food/where-to-find-the-best-tacos-in-puerto-vallarta/
+- **Birriería y Taquería Liz** (1/5, unverified) · Centro
+  - When: Morning taco shop
+  - A morning taco shop serving beef and goat birria as tacos dorados or suaves, huaraches and quesabirria.
+  - Sources: https://mexiconewsdaily.com/lifestyle/food/where-to-find-the-best-tacos-in-puerto-vallarta/
+- **La Bodeguita del Café** (1/5) · Centro
+  - A coffee shop that sells whole beans and ground coffee, with a birria taco spot next door that runs until about 4 pm.
+  - Sources: https://takemetopuertovallarta.com/coffee-in-puerto-vallarta
+- **Café la Ventana** (1/5) · Centro
+  - An open-air café with an air-conditioned indoor area and desks, at the edge of 5 de Diciembre near Centro.
+  - Sources: https://takemetopuertovallarta.com/coffee-in-puerto-vallarta
+- **La Quinta Mary High-Altitude Coffee Farm** (1/5) · General Aguirre 110
+  - When: Daily 9 am-6 pm
+  - A small coffee farm in San Sebastián where you can taste varieties, tour the plantation and buy handmade chocolate and Mexican sweets.
+  - Sources: https://visitmexico.com/en/itinerario/49/tres-dias-en-san-sebastian-del-oeste
+- **Café Nápoles (Mascota)** (1/5, unverified) · Hidalgo, in the center · Centro
+  - A café known for pan de nata, cookies and jams to take home.
+  - Own pages: https://www.vallarta-adventures.com/en/blog/explore-mascota
+  - Sources: https://www.vallarta-adventures.com/en/blog/explore-mascota https://www.awaygowe.com/mascota-jalisco-visitor-guide
+- **El Patio de Mario (El Tuito)** (1/5, unverified) · Beside Plaza de Armas
+  - A small restaurant by the plaza serving birria, whose owner sells his own raicilla made with help from distillers in the nearby mountains.
+  - Sources: https://skylarrenslow.substack.com/p/puerto-vallarta-the-road-to-el-tuito
+- **Aycya raicilla distillery (Raicilla Roots with Casa Velas)** (1/5, unverified) · Around the bay
+  - A small-batch raicilla producer in a hidden valley, visited through Casa Velas's Raicilla Roots experience with transport and private tastings.
+  - Own pages: https://www.vallartadaily.com/best-raicilla-puerto-vallarta
+  - Sources: https://www.vallartadaily.com/best-raicilla-puerto-vallarta
+- **Chac Mool (Chacala)** (1/5, unverified)
+  - A Mexican and international restaurant that also works as a beach club on Chacala's beach.
+  - Sources: https://www.zonaturistica.com/en/destinations/nayarit/chacala
+- **Karen's Place** (1/5) · Benito Juárez 12, Zona Dorada, Bucerías · Riviera Nayarit
+  - When: 9 am to 9 pm
+  - Beachfront restaurant and bar with Mexican fusion food, known for margaritas, with seating under a palapa or on the sand. Open more than ten years.
+  - Sources: https://wanderlog.com/list/geoCategory/1594272/top-things-to-do-and-attractions-in-bucerias https://wanderlog.com/list/geoCategory/248172/best-bars-and-drinks-in-bucerias https://livepuntamita.com/site/news_info/eng/22403-dive-into-bucerias-a-complete-guide-to-flavors-adventures-and-art
+- **La Negra** (1/5) · Abasolo 11, Bucerías · Centro
+  - Eclectic restaurant and bar in the oldest building in Bucerias, with an open-air upstairs area, craft beer, mezcal and raicilla, and regular live music.
+  - Sources: https://wanderlog.com/list/geoCategory/1594272/top-things-to-do-and-attractions-in-bucerias https://wanderlog.com/list/geoCategory/248172/best-bars-and-drinks-in-bucerias https://livepuntamita.com/site/news_info/eng/22403-dive-into-bucerias-a-complete-guide-to-flavors-adventures-and-art
+- **La Postal** (1/5) · Lázaro Cárdenas s/n, Centro, Bucerías · Centro
+  - Italian restaurant and bar with a relaxed patio, known for wood-fired thin-crust pizza and homemade pasta.
+  - Sources: https://wanderlog.com/list/geoCategory/1594272/top-things-to-do-and-attractions-in-bucerias https://wanderlog.com/list/geoCategory/248172/best-bars-and-drinks-in-bucerias https://livepuntamita.com/site/news_info/eng/22403-dive-into-bucerias-a-complete-guide-to-flavors-adventures-and-art
+- **The Fat Boy Seafood** (1/5) · Av. Pacífico 6, Bucerías · Riviera Nayarit
+  - Beachside seafood restaurant with live music and views of the bay.
+  - Sources: https://wanderlog.com/list/geoCategory/248172/best-bars-and-drinks-in-bucerias
+- **Mezzogiorno** (1/5) · Av. Pacífico 33, Centro, Bucerías · Centro
+  - Italian restaurant on the beach, known for sunset views and a long wine list.
+  - Sources: https://wanderlog.com/list/geoCategory/248172/best-bars-and-drinks-in-bucerias
+- **Mar y Sol** (1/5) · Av. Pacífico 4, Bucerías · Riviera Nayarit
+  - Beachfront seafood restaurant open since 1993, known for oysters and breakfast.
+  - Sources: https://wanderlog.com/list/geoCategory/248172/best-bars-and-drinks-in-bucerias
+- **Luna Luna** (1/5) · Francisco I. Madero 220, Zona Dorada, Bucerías · Riviera Nayarit
+  - Breakfast and lunch spot open since 2008, known for Mexican dishes and its resident iguanas. Reported cash only.
+  - Sources: https://wanderlog.com/list/geoCategory/1594272/top-things-to-do-and-attractions-in-bucerias https://wanderlog.com/list/geoCategory/248172/best-bars-and-drinks-in-bucerias
+- **Toscana Mia** (1/5) · Miguel Hidalgo 25, Centro, Bucerías · Centro
+  - Italian restaurant run by an Italian owner, with wood-fired pizza and fresh pasta.
+  - Sources: https://wanderlog.com/list/geoCategory/1594272/top-things-to-do-and-attractions-in-bucerias
+- **Restaurant Le Bistrot** (1/5) · Galeana 11, Zona Dorada, Bucerías · Riviera Nayarit
+  - Small French bistro with a curated menu and indoor and outdoor seating.
+  - Sources: https://wanderlog.com/list/geoCategory/1594272/top-things-to-do-and-attractions-in-bucerias https://wanderlog.com/list/geoCategory/205952
+- **Tacos Al Pastor El Fogoncito** (1/5) · Estaciones, Rtno. Flamingos 8, Bucerías · Riviera Nayarit
+  - Budget taco spot known for al pastor, grilled meats and volcano-style tacos.
+  - Sources: https://wanderlog.com/list/geoCategory/1594272/top-things-to-do-and-attractions-in-bucerias https://wanderlog.com/list/geoCategory/248172/best-bars-and-drinks-in-bucerias
+- **Mr. & Mrs. Fish** (1/5) · Miguel Hidalgo 12, Centro, Bucerías · Centro
+  - Family-owned seafood restaurant known for grilled fish tacos and fish and chips.
+  - Sources: https://wanderlog.com/list/geoCategory/248172/best-bars-and-drinks-in-bucerias
+- **Tacos On The Street** (1/5) · Huachinango 9, Mesa Quemada, La Cruz de Huanacaxtle · Riviera Nayarit
+  - Casual taco stop with flour and corn tacos. Reviews say cash only.
+  - Sources: https://wanderlog.com/list/geoCategory/205952
+- **La Peska** (1/5) · Marlin 39-A, La Cruz de Huanacaxtle (third floor, Riviera Nayarit Marina) · Marina Vallarta
+  - Seafood and Italian dishes on the third floor of the Riviera Nayarit Marina.
+  - Sources: https://wanderlog.com/list/geoCategory/205952
+- **Columba Restaurante** (1/5) · Marlin 14, Mesa Quemada, La Cruz de Huanacaxtle · Riviera Nayarit
+  - When: Tue-Sun 12-7pm; closed Mon
+  - Casual seafood spot with ceviche and shellfish dishes.
+  - Sources: https://wanderlog.com/list/geoCategory/205952 https://wanderlog.com/place/details/2944221
+- **Restaurante Frascati** (1/5) · Malecón de La Marina, Local 1-A, La Cruz de Huanacaxtle · Centro
+  - When: Wed-Mon 1-9pm; closed Tue
+  - Open-air marina restaurant with Italian, Mediterranean and seafood dishes.
+  - Sources: https://wanderlog.com/list/geoCategory/205952 https://wanderlog.com/place/details/2807722
+- **La Ballena Blanca Restaurant-Bar** (1/5) · Tiburón 42, La Cruz de Huanacaxtle · Riviera Nayarit
+  - Family-run seafood restaurant and bar with a bar built from a boat.
+  - Sources: https://wanderlog.com/list/geoCategory/205952
+- **Falconi Pizza, Pasta & Bar** (1/5) · Sierra 28, Centro, La Cruz de Huanacaxtle · Centro
+  - Pizza, pasta and calzones with a wine selection.
+  - Sources: https://wanderlog.com/list/geoCategory/205952
+- **Nahual** (1/5) · Carretera a Punta de Mita Km 5, Higuera Blanca · Riviera Nayarit
+  - When: Daily 8:30am-3pm (listing)
+  - Known for cocktails including a raicilla paloma and a terrace for sunsets; breakfast is cheaper than dinner.
+  - Sources: https://wanderlog.com/list/geoCategory/205978 https://wanderlog.com/place/details/2807911
+- **Kilometro 5 Surf Bar y Restaurante** (1/5) · Carretera Punta de Mita a Sayulita, Km 6, Higuera Blanca · Riviera Nayarit
+  - Relaxed beach-style bar with burgers, pizza and shrimp tacos, known for sunset views.
+  - Sources: https://wanderlog.com/list/geoCategory/205978
+- **Casa Tradicional Cocina Mexicana** (1/5) · Carr. La Cruz de Huanacaxtle 209, Punta de Mita · Riviera Nayarit
+  - When: Daily 4-11pm
+  - Traditional Mexican restaurant with tableside guacamole, molcajete dishes and live music.
+  - Own pages: http://www.casatradicional.com/ https://instagram.com/casatradicionalpuntademita
+  - Sources: https://wanderlog.com/list/geoCategory/205978 https://wanderlog.com/list/geoCategory/205952 http://www.casatradicional.com/
+- **Tukipa Restaurant** (1/5) · Montenáhuac Lote L, Higuera Blanca
+  - Seaside restaurant known for tartare and mussels in a garlic and white wine sauce.
+  - Sources: https://wanderlog.com/list/geoCategory/205978
+- **La Rústica Sayulita** (1/5) · Av. Revolución 40C, Centro, Sayulita · Centro
+  - When: approx daily 9am-11pm (Zonaturistica)
+  - Wood-fired pizza, pasta and salads with a bar and a lively room.
+  - Sources: https://wanderlog.com/list/geoCategory/205905/restaurants https://wanderlog.com/list/geoMap/81929/sayulita-map https://www.zonaturistica.com/restaurantes/nayarit/sayulita/la-rustica
+- **Don Pedro's Restaurant & Bar** (1/5) · C. Marlín 2, Sayulita · Riviera Nayarit
+  - Beachfront restaurant with ocean views and Mediterranean-style dishes with Mexican touches.
+  - Sources: https://wanderlog.com/list/geoCategory/205905/restaurants https://instinctmagazine.com/sayulita-san-pancho-beach-riviera-nayarit/ https://www.sayulitalife.com/sayulita-restaurants
+- **Mary's Traditional Mexican Cuisine** (1/5) · Av. Revolución 36, Sayulita · Centro
+  - Popular spot known for fish tacos; reviews say cash only and lines can be long.
+  - Sources: https://wanderlog.com/list/geoCategory/205905/restaurants https://wanderlog.com/place/details/1359936
+- **Miscelanea Sayulita** (1/5) · Av. Revolución 32a, Sayulita · Centro
+  - When: closes 3pm (reviews)
+  - Jungle-themed brunch café in a quiet alley with indoor and outdoor seating.
+  - Sources: https://wanderlog.com/list/geoCategory/205905/restaurants https://wanderlog.com/place/details/756870/miscelanea-sayulita
+- **Barracuda San Pancho** (1/5) · Av. Tercer Mundo 58, Colonia Centro, 63729 San Francisco (San Pancho), Nayarit · Centro
+  - When: lunch and dinner, closed Mondays (Airbnb listing)
+  - Seafood restaurant known for sashimi and live music; reserve for groups. One guide names it the best restaurant in town.
+  - Sources: https://bucketlistbri.com/restaurants-san-pancho/ https://letstraveltomexico.com/what-to-do-in-san-pancho-nayarit/ https://pos.do/ca/san-francisco-san-pancho/restaurant/barracuda-1
+- **Café Floresta** (1/5)
+  - Open-air, jungle-style breakfast spot serving Mexican and American dishes. Cash only.
+  - Sources: https://bucketlistbri.com/restaurants-san-pancho/ https://pos.do/en/nayarit/restaurant/cafe-manana
+- **Casa Chucho** (1/5) · Av. Tercer Mundo 10, San Francisco, Nayarit · Riviera Nayarit
+  - Taco restaurant with tenderloin and shrimp options, blue corn tortillas and passion fruit margaritas.
+  - Sources: https://wanderlog.com/list/geoCategory/205978 https://wanderlog.com/place/details/2806451/casa-chucho
+- **Mexicolate** (1/5, unverified) · Riviera Nayarit
+  - When: 9 am to 7 pm; closed Sundays
+  - Cacao and chocolate bar with drinks, smoothies and cocoa education.
+  - Sources: https://bucketlistbri.com/restaurants-san-pancho/
+- **Eddie's Place Nopal Beach** (1/5) · Boulevard Nayarit 70, Local 1-3, Paseo de la Marina, Nuevo Nayarit · Marina Vallarta
+  - Affordable all-day beachside spot with a large mixed menu (seafood, Mexican, Lebanese-style). Cash only, lively evenings.
+  - Sources: https://wanderlog.com/list/geoCategory/205913/restaurants
+- **La Dolce Vita Nuevo Vallarta** (1/5) · Av. Paseo de las Palmas 2, Náutico Turístico, Nuevo Nayarit · Riviera Nayarit
+  - When: Mon-Sat 12pm-12am, Sun 3-11pm (Zonaturistica)
+  - Italian restaurant, a branch of the Puerto Vallarta original, with gluten-free pasta and a patio.
+  - Sources: https://wanderlog.com/list/geoCategory/205913/restaurants https://www.zonaturistica.com/restaurantes/nayarit/nuevo-vallarta/la-dolce-vita https://www.aaa.com/tripcanvas/restaurant/la-dolce-vita-nuevo-vallarta-AA44695
+- **Riviera Grill** (1/5) · Paseo de los Cocoteros 35, Flamingos
+  - Family-friendly garden restaurant with Mexican and seafood dishes from breakfast through dinner.
+  - Sources: https://wanderlog.com/list/geoCategory/205913/restaurants https://www.opentable.com/r/riviera-grill-nuevo-vallarta
+- **Chico's Paradise** (1/5, unverified) · KM 20 Carr A Colima, Puerto Vallarta, JA 48294
+  - An open-air Mexican restaurant beside a small river, with terraces overlooking a small tropical waterfall. The menu has home-style dishes, barbecue ribs and meats, grilled fish and seafood; canopy tours run from the same site.
+  - Sources: https://www.aaa.com/tripcanvas/restaurant/chico's-paradise-AA44453 https://wanderlog.com/place/details/1956664/restaurante-chicos-paradise
+- **Maraika Beach (restaurant)** (1/5, unverified) · Playa Del Caballo, Las Animas 1, 48380 Puerto Vallarta, Jal. · South Shore
+  - When: Monday to Thursday 10:00 to 18:00; Friday to Sunday 10:00 to 21:00
+  - A Mediterranean restaurant on Playa del Caballo at Las Animas, linked to Casitas Maraika.
+  - Sources: https://www.aaa.com/tripcanvas/restaurant/maraika-beach-AA95817
+- **Los Cocos Restaurant and Casitas** (1/5, unverified) · South Shore
+  - When: 11 am to sunset (5 pm on quiet days)
+  - A family-run beachfront restaurant in Quimixto known for fresh fish and cocktails, and the only permanent restaurant and bar on the beach. It also rents three casitas.
+  - Own pages: https://www.instagram.com/los_cocos_quimixto_mexico/
+  - Sources: https://guyberube.com/?p=38893 https://visitpuertovallarta.com/things-to-do/beaches/quimixto
+- **Cafe Bahia (Yelapa)** (1/5, unverified) · Town pier, Yelapa · South Shore
+  - When: hours conflict; breakfast and lunch, closes in low season
+  - A Yelapa breakfast spot known for strong coffee, homemade granola and chilaquiles, with patio seating overlooking the boats.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://wanderlog.com/place/details/1601275
+- **Tacos Los Abuelos** (1/5, unverified) · Path behind the Yelapa Yacht Club, Yelapa · South Shore
+  - When: Mon-Sat 5-10:30pm; closed Sun (one listing)
+  - A Yelapa taco spot known for blue corn tortillas handmade to order, with shrimp, fish, steak and al pastor, plus large burritos.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://wanderlog.com/place/details/1601280
+- **Pollo Bollo (Yelapa)** (1/5, unverified) · South Shore
+  - When: dinner Wed-Sat per Sunset; sources differ
+  - A hole-in-the-wall in Yelapa serving grilled chicken and fish with fixings.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://wanderlog.com/place/details/1601282/restaurante-pollo-bollo
+- **El Manguito (Yelapa)** (1/5, unverified) · South Shore
+  - A Yelapa spot serving seafood and cold beer, perched above the river.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://wanderlog.com/place/details/2807709/restaurant-manguitos
+- **Chico's (Yelapa beachfront)** (1/5, unverified) · South Shore
+  - A beachfront restaurant in Yelapa for shrimp tacos, micheladas and sunset views.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/
+- **Sirena Morena (Yelapa)** (1/5, unverified) · South Shore
+  - A Yelapa restaurant Mexico News Daily recommends for lunch.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://thatch.co/places/194865/sirena-morena-yelapa
+- **Micheladas Vicky (Yelapa)** (1/5, unverified) · South Shore
+  - A Yelapa stand considered the best in town for micheladas, with a shrimp-topped version highlighted.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/
+- **Fanny's (Yelapa beach)** (1/5, unverified) · South Shore
+  - One of several beach restaurants in Yelapa named in a 2019 Mexico News Daily guide.
+  - Sources: https://mexiconewsdaily.com/mexicolife/small-inlets-quaint-towns-and-beautiful-beaches/
+- **Yelapa Pie Lady (Chelly Rodriguez)** (1/5, unverified) · South Shore
+  - A Yelapa pie seller whose chocolate, banana and coconut pies are recommended. Casago also lists the Yelapa pie sold on the beach as a must-try.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://casago.com/puerto-vallarta/beaches/yelapa-beach https://www.banderasnews.com/0812/vl-pielady.htm
+- **Tehuamixtle (Tehualmixtle)** (1/5, unverified)
+  - A small coastal village known for its oysters and an old lighthouse, with Restaurante La Galleta run by Juan Pablo, who can suggest hikes and beaches. It is about five minutes past Playa del Amor by road.
+  - Sources: https://mexiconewsdaily.com/mexicolife/small-inlets-quaint-towns-and-beautiful-beaches/ https://www.puertovallarta.net/what_to_do/tehuamixtle-jalisco
+- **Cookin' Vallarta** (1/5)
+  - When: About 4 hours, market visit plus class; start times not published
+  - Family-run cooking school in Mexico since 2012. The Puerto Vallarta class starts with a market visit, then hands-on cooking of tortillas, salsas and regional dishes ending in a shared meal. Vegan, vegetarian and gluten-free menus are available on request.
+  - Own pages: https://www.cookinvallarta.com
+  - Sources: https://www.cookinvallarta.com https://www.frommers.com/destinations/puerto-vallarta/things-to-do/the-best-cultural-experiences/
+- **Campestre Las Parotas** (4/5) · Pirul 37, La Haciendita, El Tuito
+  - When: Saturdays and Sundays 8:00 am to 2:30 pm
+  - Ranch-style Mexican food buffet in El Tuito, about 50 minutes from Puerto Vallarta. Also offered for celebrations.
+  - Sources: https://www.gayguidevallarta.com//info/Regionals/listinfo_3407.html https://www.gayguidevallarta.com/regionals https://spinach.guide/venues/campestre-las-parotas-246801/
 
-## Wellness (7)
+## Wellness (45)
 
 - **Pump Gym & Spa (Casa Cupula)** (5/5, unverified) · Callejon de la Igualdad 129 · Zona Romántica
   - Gay gym inside Casa Cupula open to the public, with cardio, machines and free weights.
@@ -926,6 +2513,169 @@
   - When: By appointment; men-only, women-only or mixed sessions
   - Turkish bath spa with hamam rituals and massages. Gay friendly, with men-only sessions.
   - Sources: https://gayguidevallarta.com/gymspa https://outxout.com/venue/hamamturkishboutiquespapuertovallarta
+- **The Fit Club** (3/5) · Ignacio L. Vallarta 130, Zona Romantica · Zona Romántica
+  - A gym in the Zona Romantica with classes and short-term passes. Out x Out lists it as gay-friendly, and Mexico News Daily names it among the neighborhood's gyms.
+  - Own pages: https://instagram.com/thefitclub.pv
+  - Sources: https://outxout.com/venue/thefitclubpuertovallarta https://mexiconewsdaily.com/north-central-pacific-coast/ways-to-work-out-in-puerto-vallarta https://gaypv.com/puerto-vallarta-lgbtq-health-wellness-medical-tourism-guide/
+- **Orssfit Centro** (2/5) · Calle Jacarandas 434 · Zona Romántica
+  - A functional fitness gym at the edge of the Zona Romantica with CrossFit-style group classes, personal training and outdoor beach workouts. It also lists a sauna, massage and nutrition counseling, and has been open since 2012.
+  - Own pages: https://instagram.com/orssfit_training
+  - Sources: https://outxout.com/venue/orssfitcentropuertovallarta https://gaypv.com/blog/lgbt-travel/looking-for-the-best-gay-gym-puerto-vallarta/
+- **Big Apple Gym Olas Altas** (3/5) · Francisco I. Madero 280 · Zona Romántica
+  - When: Mon-Fri 6am-10pm, Sat 7am-3pm, Sun 7am-3pm
+  - A full gym with free weights, machines, cardio, a CrossFit rig and spinning classes, plus a smoothie bar and on-site massage studio. Out x Out calls it the go-to gym for gay visitors, with a mixed crowd of locals and tourists.
+  - Own pages: http://bigapplegym.com/
+  - Sources: http://bigapplegym.com/ https://outxout.com/venue/bigapplegymolasaltaspuertovallarta
+- **Big Apple Gym La Cruz de Huanacaxtle** (1/5) · C. Punta de Mita 46, Local 4 · Riviera Nayarit
+  - The La Cruz branch of the Big Apple Gym chain, which also has locations in Puerto Vallarta, Valle Dorado and Guadalajara.
+  - Own pages: http://bigapplegym.com/
+  - Sources: http://bigapplegym.com/
+- **888 Connection Wellness Spa** (3/5) · Malecon 390 · Centro
+  - A private spa that describes itself as LGBTQ+-friendly, with massages, facials and a hydrotherapy circuit of sauna, steam, hammam and mineral pool. GayPV places it at the Almar Resort.
+  - Own pages: https://888connectionwellness.com/
+  - Sources: https://888connectionwellness.com/ https://gaypv.com/puerto-vallarta-lgbtq-health-wellness-medical-tourism-guide/
+- **Relaxing Spa PV** (2/5) · Venustiano Carranza 235 · Zona Romántica
+  - When: Daily 10am-9pm
+  - A massage spa with Swedish, therapeutic, deep tissue and tantric massage and couples rooms. It also sends masseurs to hotels and condos, and accepts pesos, US and Canadian dollars.
+  - Own pages: https://relaxingspapv.com/
+  - Sources: https://relaxingspapv.com/ https://gaypv.com/puerto-vallarta-lgbtq-health-wellness-medical-tourism-guide/
+- **Galini Spa Massage** (2/5) · Calle Constitucion 364 · Zona Romántica
+  - When: Mon-Sat 9am-8pm, Sun 10am-7pm
+  - A full-service spa with 30, 60 and 90 minute relaxing and deep tissue massages, reflexology, facials, and manicures and pedicures. In-home service is also offered.
+  - Sources: https://outandaboutpv.com/galini-spa-massage-opens-offering-full-service-spa-in-zona-romantica/ https://gaypv.com/puerto-vallarta-lgbtq-health-wellness-medical-tourism-guide/
+- **Acqua Spa for Men** (3/5) · Calle Constitucion 450 · Zona Romántica
+  - A men-only day spa with massages, Vichy body scrubs, Turkish and Moroccan steam baths and facials, plus combination packages such as a four-hour 'King for a Day'. It replaced the former Acqua Gym at this address.
+  - Own pages: http://www.acquaspapv.com/ https://instagram.com/acquaspapv
+  - Sources: https://outxout.com/venue/acquaspaformenpuertovallarta https://gaypv.com/puerto-vallarta-lgbtq-health-wellness-medical-tourism-guide/ https://gaypv.com/blog/lgbt-travel/looking-for-the-best-gay-gym-puerto-vallarta/ http://www.acquaspapv.com/
+- **PV Spa Wellness Center** (3/5) · Insurgentes 386 · Zona Romántica
+  - When: Daily from 9am
+  - A wellness center offering massages, spa day packages and barber services. GayGuide Vallarta lists it with a deep tissue and stretching massage.
+  - Sources: https://www.gayguidevallarta.com/calendar/event/10798 https://gayguidevallarta.com/gymspa
+- **ThrIVe MedSpa Vallarta** (4/5) · Basilio Badillo 277 · Zona Romántica
+  - When: Mon-Sat 10am-6pm, Sun 10am-3pm
+  - An IV hydration and vitamin clinic staffed by anesthesiologists and nurses, with drips for jet lag, hangovers, immune support and fatigue. Its first location is in Las Vegas.
+  - Own pages: https://thrivepv.com/ https://instagram.com/thrivevallarta/
+  - Sources: https://gaypv.com/places/iv-doctors-med-spas/thrive-medspa/ https://gayguidevallarta.com/gymspa https://gaypv.com/puerto-vallarta-lgbtq-health-wellness-medical-tourism-guide/ https://thrivepv.com/
+- **Flying Heart Yoga** (1/5) · Basilio Badillo 325, Int. 3 · Zona Romántica
+  - When: Classes six days a week; schedule on its booking page
+  - A yoga studio with Vinyasa, Hatha, Katonah, Yin and beginner classes, plus workshops, immersions and teacher training. Its site lists events through 2027.
+  - Own pages: https://flyingheartyogapuertovallarta.com https://www.instagram.com/flyingheartyogapuertovallarta
+  - Sources: https://flyingheartyogapuertovallarta.com https://mexiconewsdaily.com/north-central-pacific-coast/ways-to-work-out-in-puerto-vallarta
+- **Taraka Yoga** (1/5) · Calle Espana 312-1, Colonia Versalles · Versalles & inland
+  - When: Schedule on its booking site
+  - A yoga studio with all-level classes, kirtan, gong baths and teacher courses. Drop-in classes run 75 minutes.
+  - Own pages: https://tarakayoga.com.mx https://www.instagram.com/tarakayoga
+  - Sources: https://tarakayoga.com.mx https://mexiconewsdaily.com/north-central-pacific-coast/ways-to-work-out-in-puerto-vallarta
+- **The Studio MX (Marina Vallarta)** (1/5) · Marina Vallarta
+  - A Pilates studio offering reformer and mat Pilates, yoga, barre and stretch classes, with group, semi-private and private sessions booked by WhatsApp.
+  - Own pages: https://thestudiomx.com https://www.instagram.com/thestudiomx_
+  - Sources: https://thestudiomx.com
+- **Bahia CrossFit** (1/5, unverified) · Calle Las Palmas 144 at Las Rosas, Col. Villa las Flores
+  - A CrossFit affiliate in Puerto Vallarta listed on CrossFit.com with its own website.
+  - Own pages: http://bahiacrossfit.com/
+  - Sources: https://www.crossfit.com/gym/11921/bahia-crossfit http://bahiacrossfit.com/
+- **Sayulita Yoga Center** (1/5) · 15L, Punta de Mita Highway · Riviera Nayarit
+  - When: Schedule via WhatsApp
+  - An air-conditioned yoga studio opened in 2017, with drop-in and private classes in several styles, Pilates, dance, moon ceremonies and sound baths. It is about an 8 minute walk from the plaza.
+  - Sources: https://www.sayulitalife.com/sayulitayogacenter
+- **Rose Room Yoga** (1/5) · Av. del Palmar 29 · Riviera Nayarit
+  - When: Mon-Fri 8am-8pm, Sat-Sun 9:30am-11am
+  - An open-air rooftop yoga studio with ocean and jungle views, offering daily vinyasa, sunset restorative classes, private sessions, sound baths and teacher trainings.
+  - Own pages: https://roseroomyoga.com https://instagram.com/roseroomyoga
+  - Sources: https://www.sayulitalife.com/rose-room-yoga https://wanderlog.com/list/geoCategory/1772535/fun-things-to-do-in-sayulita-fun-attractions-and-activities https://www.sayulitalife.com/sayulita-yoga-fitness https://roseroomyoga.com
+- **Coral Yoga (Yoga Punta de Mita)** (1/5) · Francisco Villa and Emiliano Zapata, Punta de Mita · Zona Romántica
+  - When: Mon and Wed 9-10am, Sat 10-11am
+  - Vinyasa classes and private lessons taught by a bilingual teacher, held on the Punto Mita Suites rooftop and at La Quinta del Sol Hotel. Classes are first come, first served.
+  - Own pages: https://www.instagram.com/yogapuntademita/
+  - Sources: https://www.sayulitalife.com/coral-yoga
+- **Nirvanna Spa & Massage** (1/5) · Manuel Navarrete and Calle Marlin 9, second floor
+  - When: Daily 9am-7pm
+  - A spa in Sayulita for about 18 years with massage, body rituals, facials, manicures and pedicures, temazcal and an infrared bed. Treatments can be at the spa, in beach tents or at home.
+  - Own pages: https://instagram.com/nirvannaspasayulita
+  - Sources: https://backend2.sayulitalife.com/nirvanna
+- **Buddha Gallery & Spa** (1/5) · Marlin 10 · Riviera Nayarit
+  - When: Daily 9am-9pm
+  - A boho boutique combined with an oceanview spa by a creek, offering treatments from romantic packages to full-day programs. In-home service costs 20 percent extra.
+  - Sources: https://www.sayulitalife.com/business/buddhaspa https://www.sayulitalife.com/sayulita-massage
+- **Sayulita Sports Massage** (1/5) · C. Libertad 15, local R · Riviera Nayarit
+  - When: Tue-Sat 10am-6pm
+  - A bodywork practice offering sports injury, Thai, deep tissue and prenatal massage, lymph drainage and medical acupuncture.
+  - Own pages: http://www.sayulitasportsmassage.com https://www.instagram.com/sayulitasportsmassage/
+  - Sources: https://www.sayulitalife.com/business/sports-massage http://www.sayulitasportsmassage.com
+- **Luna Spa Sayulita** (1/5) · Riviera Nayarit
+  - When: Daily 8am-8pm by appointment
+  - A massage service that comes to your rental or home in Sayulita, Punta Mita and San Pancho, with hot stone, deep tissue, sports, Swedish and prenatal massage.
+  - Own pages: https://www.instagram.com/spa_by_nahomy/
+  - Sources: https://www.sayulitalife.com/luna-spa
+- **Fitness Center Bucerias** (1/5) · Mexico 200 #600, Plaza Riviera
+  - When: Mon-Fri 6am-10pm, Sat 8am-3pm, closed Sun
+  - A gym with spinning, Zumba and yoga classes, a spa, locker rooms and a deli. Yoga is included with membership.
+  - Own pages: https://www.instagram.com/fitnesscenterbucerias/
+  - Sources: https://bestofbucerias.com/fitness/fitness-center-bucerias/
+- **Bahia Fitness Gym** (1/5) · Carretera Tepic-Vallarta 1297, Plaza Mega Comercial
+  - When: Mon-Fri 6am-10:30pm, Sat 7am-6pm, Sun 8am-2pm
+  - A family-run gym with cardio and weight machines, free weights, personal coaching and classes.
+  - Sources: https://bestofbucerias.com/fitness/bahia-fitness/
+- **ABJA Spa at Casa Velas** (1/5) · Calle Pelicanos 311, Marina Vallarta · Marina Vallarta
+  - Day pass: Spa pass from MX$791, 50-minute relaxing massage with hydrotherapy from MX$2,669, facial from MX$3,005 (prices as listed on ResortPass), book through ResortPass or the spa directly
+  - A full-service day spa at Casa Velas with massages, facials, aromatherapy and reflexology using herbs from the resort's botanical garden. It has a hydrotherapy circuit with an eucalyptus steam room.
+  - Own pages: https://www.hotelcasavelas.com/spa
+  - Sources: https://www.hotelcasavelas.com/spa https://www.resortpass.com/s/mx/mx--nay/sayulita/spa
+- **Ohtli Spa at Marriott Puerto Vallarta Resort & Spa** (1/5) · Paseo La Marina Norte 435 · Marina Vallarta
+  - Day pass: From MX$3,025 per adult (13+), 50-minute relaxing massage plus spa access (sauna, steam room, hot tub), outdoor heated infinity pool and beach access, towel service, book through ResortPass
+  - The spa at the Marriott in Marina Vallarta. The ResortPass package bundles a massage with spa, pool and beach access for non-guests.
+  - Own pages: https://www.marriott.com/en-us/hotels/pvrmx-marriott-puerto-vallarta-resort-and-spa/experiences
+  - Sources: https://www.marriott.com/en-us/hotels/pvrmx-marriott-puerto-vallarta-resort-and-spa/experiences https://www.resortpass.com/experiences/massage-3232064
+- **Maiave Spa at Sheraton Buganvilias** (1/5) · Hotel Zone
+  - Day pass: Spa pass from MX$771, 50-minute relaxing massage with spa pass from MX$3,579 (prices as listed on ResortPass), book through ResortPass
+  - The spa at the Sheraton Buganvilias Resort and Convention Center, sold to day guests through ResortPass.
+  - Sources: https://www.resortpass.com/s/mx/mx--nay/sayulita/spa https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/spa/massage https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes?pid=3 https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes?pid=7
+- **Serena Spa at Villa Premiere** (1/5) · San Salvador 117, 5 de Diciembre · Centro
+  - Day pass: Day pass from MX$2,353; day pass plus 50-minute relaxation massage at Serena Spa from MX$7,118 per adult, includes towel service, water and teas, adults only (18+), book through ResortPass
+  - The spa at Villa Premiere, an adults-only boutique hotel in 5 de Diciembre. Non-guests can book a day pass with or without a massage.
+  - Sources: https://www.resortpass.com/experiences/massage-3228733
+- **Casa Dona Susana day pass and massage** (1/5) · Manuel M. Dieguez 171 · Zona Romántica
+  - Day pass: From MX$2,373 per adult (18+), rooftop pool and beach access, 30-minute therapeutic massage, 20-minute fish therapy and a 25 USD food and drink credit, book through ResortPass
+  - An adults-only hotel in the Zona Romantica that sells a day pass with a massage to non-guests.
+  - Sources: https://www.resortpass.com/experiences/massage-3233182
+- **The Spa at Conrad Punta de Mita** (1/5) · Carretera Punta de Mita, Supermanzana Km 2, 63734 Punta Mita, Nayarit · Riviera Nayarit
+  - When: Pool and spa 9:00-19:00
+  - Day pass: Spa pass from MX$1,483, massage with spa access from MX$2,195 (prices as listed on ResortPass), book through ResortPass
+  - The resort spa at the Conrad in Punta de Mita, sold to day guests through ResortPass.
+  - Sources: https://www.resortpass.com/s/mx/mx--nay/sayulita/spa https://www.resortpass.com/s/mx/mx--nay/sayulita/spa/massage https://www.resortpass.com/s/mx/mx--nay/punta-de-mita/hotel-day-passes https://www.resortpass.com/hotels/conrad-punta-de-mita https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **The Spa at W Punta de Mita** (1/5) · Km 8.5, Carr. Federal La Cruz de Huanacaxtle - Punta de Mita, Desarrollo Costa Banderas, 63734 Punta Mita, Nayarit · Riviera Nayarit
+  - When: Day Pass & Pool 9:00-18:00; WET Deck 11:00-19:00
+  - Day pass: Massage from MX$3,361, listed as day pass, spa pass and 30-minute massage (prices as listed on ResortPass), book through ResortPass
+  - The spa at W Punta de Mita, sold to day guests through ResortPass with a massage and spa access.
+  - Sources: https://www.resortpass.com/s/mx/mx--nay/sayulita/spa/massage https://www.resortpass.com/s/mx/mx--nay/sayulita/spa https://www.resortpass.com/s/mx/mx--nay/punta-de-mita/hotel-day-passes https://www.resortpass.com/hotels/w-punta-de-mita https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
+- **Tzicuri Spa at Delta by Marriott Riviera Nayarit** (1/5) · Carretera Punta Mita Km 0.2 · Riviera Nayarit
+  - Day pass: Massage from MX$3,440 (50-minute relaxing massage, prices as listed on ResortPass), book through ResortPass
+  - The spa at the Delta by Marriott all-inclusive resort near La Cruz de Huanacaxtle, with massage options sold to non-guests through ResortPass.
+  - Own pages: https://www.marriott.com/en-us/hotels/pvrde-delta-hotels-riviera-nayarit-an-all-inclusive-resort/experiences/
+  - Sources: https://www.marriott.com/en-us/hotels/pvrde-delta-hotels-riviera-nayarit-an-all-inclusive-resort/experiences/ https://www.resortpass.com/s/mx/mx--nay/sayulita/spa/massage
+- **Bay Breeze Spa at Villa del Palmar** (1/5) · Av. Francisco Medina Ascencio Km 2.5 · Hotel Zone
+  - A beachside spa at Villa del Palmar Beach Resort with four couples' massage rooms, a relaxation lounge and an outdoor beach gazebo. Treatments need 48 hours' notice.
+  - Own pages: https://vallarta.villadelpalmar.com/desert-spa
+  - Sources: https://vallarta.villadelpalmar.com/desert-spa
+- **Wow! Facial Bar** (3/5, unverified) · C. Rodolfo Gomez 130 · Zona Romántica
+  - A walk-in facial bar in the Zona Romantica offering quick facials and skincare treatments.
+  - Own pages: http://www.wowfacialbar.com/
+  - Sources: https://outxout.com/venue/wowfacialbarpuertovallarta http://www.wowfacialbar.com/
+- **The Wellness Room** (2/5, unverified) · Rodolfo Gomez 128 · Zona Romántica
+  - A massage studio in the Zona Romantica listed by GayGuide Vallarta.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2713.html https://www.gayguidevallarta.com/gymspa
+- **Dra. Valeria Lizaola (aesthetic medicine)** (3/5) · Basilio Badillo 330-E · Zona Romántica
+  - A doctor offering cosmetic and personal care treatments, facial and body aesthetics, rehabilitation medicine and cell therapy. GayGuide marks it gay friendly.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3457.html https://www.gayguidevallarta.com/gymspa
+- **Massage At Home by Leo** (2/5, unverified)
+  - A mobile massage service that comes to your home, condo or rental.
+  - Sources: https://www.gayguidevallarta.com/gymspa
+- **Movi Aesthetic** (2/5, unverified)
+  - A mobile service that brings massages, facials and body treatments to your door.
+  - Sources: https://www.gayguidevallarta.com/gymspa
+- **Santuario Yelapa** (1/5, unverified) · South Shore
+  - A Yelapa retreat focused on yoga, meditation and holistic healing, with geometric pod rooms.
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/
 
 ## Women, trans & nonbinary (26)
 
@@ -949,10 +2699,10 @@
   - Panel on trans life in Puerto Vallarta moderated by Yess Cortes with speakers Darieen Shortie, Arizze Aguilar, Alex Dominguez and Joshua de Venus.
   - Sources: https://outandaboutpv.com/embracing-diversity-conversatrans-unveils-trans-empowerment-in-puerto-vallarta/
 - **Elixir Mixology Bar** (5/5) · Basilio Badillo 419 · Zona Romántica
-  - When: Per a 2026 listing: 6pm to midnight Thursday to Saturday, 6pm to 11pm Sunday, Tuesday, Wednesday; happy hour early evening
+  - When: Open daily 6pm to late (its Instagram bio); live music and DJ nights posted on Instagram
   - Cocktail bar co-owned by Laura Jaimes and Elena Esquer Zolezzi, described as a safe space for women and especially welcoming to lesbians. Owners say it is open to everyone. Offers mixology classes by reservation.
   - Own pages: https://www.instagram.com/elixirmixologybarpv/
-  - Sources: https://outandaboutpv.com/elixir-mixology-bar-provides-a-safe-and-fun-space-for-women/ https://outxout.com/venue/elixirmixologybarpuertovallarta https://outandaboutpv.com/directory/elixir-mixology-bar/ https://lasvegaspride.org/?p=54261 https://www.gayguidevallarta.com/nightlife https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/
+  - Sources: https://www.instagram.com/p/Dgvvm9MM4h0/ https://outandaboutpv.com/elixir-mixology-bar-provides-a-safe-and-fun-space-for-women/ https://outxout.com/venue/elixirmixologybarpuertovallarta https://outandaboutpv.com/directory/elixir-mixology-bar/ https://lasvegaspride.org/?p=54261 https://www.gayguidevallarta.com/nightlife https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/
 - **Gender identity change support at Municipal Civil Registry** (5/5, unverified) · Puerto Vallarta Civil Registry
   - When: Announced Feb 2025
   - Agreement between the municipal Civil Registry and MOVii giving trans people guidance and legal advice to change gender on birth certificates, plus staff training on diversity. Signed by Civil Registry officer Luis Manuel Aleman Moreno and MOVii representative Victor Espindola.
@@ -1035,7 +2785,7 @@
   - Bar listed in the Out and About PV Zona Romantica guide and named as a sponsor of Noche de Lenchas.
   - Sources: https://outandaboutpv.com/lalos-bar-debuts-a-coolworld-in-the-romantic-zone/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/noche-de-lenchas-celebrates-its-first-anniversary-by-honoring-women-who-strengthen-puerto-vallartas-diverse-community/
 
-## Community, health & groups (34)
+## Community, health & groups (74)
 
 - **ACT LGBT A.C. (Commerce and Tourism association)** (5/5, dormant) · Venustiano Carranza 398, Local 8 (older directory listing) · Zona Romántica
   - When: Networking socials about every 3 months (2016 info)
@@ -1171,8 +2921,159 @@
   - English-language AA and 12-step hub. Phone 322-889-7271. Meeting list is on its site, I found no confirmed LGBT-only meeting there.
   - Own pages: https://alanoclubpv.org
   - Sources: https://www.pvangels.com/charities/83/alano-club-of-puerto-vallarta https://www.gayguidevallarta.com//link2site/5399.html https://outandaboutpv.com/fight-against-alcoholism-strengthened-with-aa-group-and-lgbtq-community
+- **Costa Endurance Club** (1/5) · Centro
+  - When: Several runs a week; schedule on Instagram
+  - A running and endurance group that meets around the Malecon and across Puerto Vallarta for long-distance runs. All levels are welcome.
+  - Own pages: https://instagram.com/costa.endurance.club
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/ways-to-work-out-in-puerto-vallarta
+- **Nova Runners** (1/5)
+  - When: Evenings, typically 8:30pm
+  - A casual evening running group that runs through different neighborhoods. Per Mexico News Daily it usually meets in front of the Nissan dealership at 8:30 pm.
+  - Own pages: https://instagram.com/nova_runners
+  - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/ways-to-work-out-in-puerto-vallarta
+- **PetHome** (2/5, unverified)
+  - A pet boarding place listed in the GayGuide Vallarta health and beauty section.
+  - Sources: https://www.gayguidevallarta.com/gymspa
+- **Choco Pet Home Care** (2/5, unverified)
+  - In-home pet care including walks, feeding, stays and house-sitting, listed under GayGuide Vallarta services.
+  - Sources: https://www.gayguidevallarta.com/services
+- **Mexico Event Design** (4/5, unverified)
+  - A gay-run events team that designs same-sex destination weddings, birthdays and corporate events in Vallarta.
+  - Sources: https://www.gayguidevallarta.com/daylife
+- **Hospital CMQ City Center** (3/5) · Basilio Badillo 365 · Zona Romántica
+  - When: 24 hours
+  - A 24-hour urgent care and emergency hospital in the Zona Romantica that GAYPV points to for PEP and emergencies.
+  - Sources: https://gaypv.com/puerto-vallarta-after-parties/
+- **Hospital Medassist** (3/5) · Manuel M. Dieguez 360
+  - When: 24 hours
+  - A 24-hour private hospital with emergency services and an on-site pharmacy, named by GAYPV for after-party emergencies.
+  - Sources: https://gaypv.com/puerto-vallarta-after-parties/
+- **PULSE Clinic Mexico** (4/5)
+  - When: Mon to Sun 9 am to 7 pm
+  - A clinic offering anonymous HIV and STI testing and PrEP and PEP access, listed by GAYPV among LGBTQ+ health centers.
+  - Sources: https://gaypv.com/puerto-vallarta-after-parties/
+- **Bearadise (bear events brand)** (5/5)
+  - Bear events brand in Puerto Vallarta, running since 2019, behind the IBFF Bear Week, Bearsgiving, Bear Pride bus, Love Boat cruise, Bearadise Beach and monthly pool parties. Christian Serrano is listed under its About page.
+  - Own pages: https://bearadisemx.com/en/ https://www.instagram.com/bearadisemx/
+  - Sources: https://bearadisemx.com/en/ https://www.gaytravel4u.com/event/bearadise-puerto-vallarta-bear-weekend/
+- **Tummy Tuesday (Bearadise weekly happy hour)** (5/5)
+  - When: Tuesdays 4-6 PM, rotating venue
+  - Free weekly bear happy hour, 4 to 6 PM on Tuesdays, held at a different bar each week. Listed venues: Reinas Bar (Dec 22), Diablos and Daddies (Dec 29), Playroom (Jan 5), Pop Room at Industry (Jan 12).
+  - Own pages: https://bearadisemx.com/en/tummy-tuesday https://www.instagram.com/bearadisemx/
+  - Sources: https://bearadisemx.com/en/ https://www.gaytravel4u.com/event/bearadise-puerto-vallarta-bear-weekend/ https://bearadisemx.com/en/tummy-tuesday
+- **BeefDip Events (BeefDip Bear Week organizer)** (5/5)
+  - Organizer of BeefDip Bear Week, which calls itself the original bear week in Puerto Vallarta, founded 2002. The 2027 edition runs Jan 24 to 31 with Eagle PV as the newest official venue partner.
+  - Own pages: https://beefdip.com
+  - Sources: https://beefdip.com https://www.gaytravel4u.com/event/beef-dip-puerto-vallarta/
+- **The Gay Passport (PV weekly events listings)** (3/5)
+  - Travel site whose Puerto Vallarta page lists weekly gay events by night, such as Monday drag at La Muxe, Trash Disco at Studs and happy hours.
+  - Own pages: https://thegaypassport.com/explore/gay-events-puerto-vallarta/
+  - Sources: https://thegaypassport.com/explore/gay-events-puerto-vallarta/
+- **Gay Travel 4u (PV gay guide and event pages)** (3/5)
+  - Travel guide with event pages for Bear Week, Bearfest, afterhours and pool parties in Puerto Vallarta.
+  - Own pages: https://www.gaytravel4u.com/ https://www.instagram.com/gaytravel4u/
+  - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-guide https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/ https://www.gaytravel4u.com/
+- **Gay Vallarta Bar Hopping tour** (5/5, unverified)
+  - Guided party tour of gay bars in the Zona Romantica, led by Christian Serrano per GayTravel4u.
+  - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-guide https://www.gayguidevallarta.com/nightlife
+- **Zacarias De La Cerda (go-go boys photographer)** (4/5, unverified)
+  - Documents the go-go boys of the Puerto Vallarta gay scene in a GAYPV profile.
+  - Sources: https://gaypv.com/people/
+- **PV STRONG (nightlife worker relief)** (4/5)
+  - Relief effort started after the February 22, 2026 incident, said to have helped more than 150 nightlife workers.
+  - Sources: https://gaypv.com/people/brian-kent-defining-the-sound-and-spirit-of-puerto-vallarta/
+- **Bearadise MX (bear event organizer)** (5/5) · Meet at La Chachalaca Bar, boards at Los Muertos Pier · Zona Romántica
+  - When: Bearadise Beach: Thu Jan 28 2027, boat 3:00 pm; Love Boat: Mon Jan 25 2027, boards 2:00 pm
+  - Organizer of men-only, clothing-optional bear boat and beach events (Bearadise Beach at Majahuitas, the Love Boat catamaran) during Bear Week and Bear Pride.
+  - Own pages: https://bearadisemx.com https://www.instagram.com/bearadisemx
+  - Sources: https://bearadisemx.com/en/bearadise-beach https://bearadisemx.com/en/love-boat https://bearadisemx.com
+- **Vallarta Medical Center, Zona Romantica urgent care clinic** (3/5) · Ignacio L. Vallarta 333, Interior 2 · Zona Romántica
+  - Walk-in urgent care clinic in the Romantic Zone run by Vallarta Medical Center. It has a partnership with the Vallarta Gay+ Community Center that gives center clients a discount and offers sexual health, HIV care and hormone therapy.
+  - Own pages: https://vmchospital.mx
+  - Sources: https://gaypv.com/blog/lifestyletrending/vallarta-medic-center-adds-romantic-zone-site/ https://outandaboutpv.com/gay-community-center-partners-with-vallarta-medical-center/ https://vmchospital.mx
+- **Hospital Vallarta Medical Center (VMC)** (3/5) · Av. Los Tules 136, Diaz Ordaz
+  - Full-service private hospital across from Plaza Caracol. It partners with the Vallarta Gay+ Community Center on LGBTQ+ health education and a discount medical card for donors.
+  - Own pages: https://vmchospital.mx
+  - Sources: https://gaypv.com/blog/lifestyletrending/vallarta-medic-center-adds-romantic-zone-site/ https://outandaboutpv.com/gay-community-center-partners-with-vallarta-medical-center/ https://vmchospital.mx
+- **Doctor Puerto Vallarta (Dr. Omar Hernandez)** (4/5) · Lazaro Cardenas 270 · Zona Romántica
+  - When: Office daily 9am to 7pm; house visits on request
+  - General practice that prescribes PrEP and PEP, treats STIs and makes hotel and house visits. It is a featured business on the GayGuide Vallarta and Out & About PV directories.
+  - Own pages: https://doctorpuertovallarta.com/
+  - Sources: https://doctorpuertovallarta.com/ https://outandaboutpv.com/doctor-puerto-vallarta-offers-specialized-lgbtq-services-and-more/ https://outandaboutpv.com/directory/page/3/
+- **Comusida Vallarta (municipal AIDS prevention committee)** (3/5) · Paseo de las Palmas 105, Barrio Santa Maria
+  - When: Mon to Fri 8am to 4pm
+  - Municipal committee that gives free confidential rapid HIV, syphilis and hepatitis C tests and free condoms. It also runs rotating testing brigades at community events.
+  - Sources: https://gaypv.com/places/hiv-prep/comusida-vallarta-hiv-testing-hours-locations/
+- **HealthCare Resources Puerto Vallarta** (2/5) · Blvd. Francisco Medina Ascencio 2760 · Hotel Zone
+  - Independent service, founded in 2006 by Pamela Thompson, that refers expats and visitors to bilingual doctors and helps with insurance claims. GAYPV's LGBTQ expat guide lists it as a resource.
+  - Own pages: https://healthcareresourcespv.com
+  - Sources: https://healthcareresourcespv.com https://gaypv.com/lgbtq-expat-guide-living-in-puerto-vallarta/
+- **Municipal Sexual Diversity Office clinic (Lazaro Cardenas Park)** (5/5) · Parque Lazaro Cardenas (Parque de Los Azulejos)
+  - City office in Lazaro Cardenas Park with private consultation rooms, a small lab for basic tests and an on-site doctor. It also gives free legal advice and tips on LGBTQ+ friendly businesses.
+  - Sources: https://www.vallartadaily.com/puerto-vallarta-news/puerto-vallarta-expands-lgbtq-friendly-health-services-through-sexual-diversity-office
+- **Christ Church by the Sea (Anglican)** (3/5, unverified) · Plaza Genovesa (no street number published)
+  - When: Sundays and feast days 10am
+  - English-speaking Anglican parish with a Sunday communion service, listed as gay friendly by GayGuide Vallarta. Its stated welcome is to all of God's children.
+  - Sources: https://www.gayguidevallarta.com//info/Z/listinfo_2575.html https://www.gayguidevallarta.com/services
+- **Vaqueros Vallarta** (5/5, unverified)
+  - Men-only gay social group with several meeting locations, listed with a phone number and a Facebook page.
+  - Sources: https://www.gayguidevallarta.com//info/Z/listinfo_2643.html
+- **Mex Pup (dog rescue)** (2/5, unverified)
+  - All-volunteer nonprofit that rescues homeless Vallarta dogs, pays for spay and neuter, and finds adopters, with volunteers in Mexico, the US and Canada.
+  - Sources: https://www.gayguidevallarta.com//info/Z/listinfo_1026.html
+- **The Purr Project (cat rescue)** (2/5, unverified)
+  - Nonprofit founded in 2006 that rescues abandoned cats and keeps about 180 to 200 sterilized, vaccinated cats for adoption.
+  - Sources: https://www.gayguidevallarta.com//info/Z/listinfo_3155.html
+- **The Sula Society (dog rescue)** (2/5, unverified) · El Colorado, C.P. 48327
+  - Dog rescue and rehabilitation group that promotes responsible adoption and takes donations.
+  - Own pages: https://www.thesulasociety.com/donate
+  - Sources: https://www.gayguidevallarta.com/info/Services/listinfo_3766.html https://www.thesulasociety.com/donate
+- **Colina Spay and Neuter Clinic** (2/5, unverified) · Venustiano Carranza 491, between Naranjo and Jacarandas · Zona Romántica
+  - When: Saturdays: drop-off 9am, pick-up 4pm
+  - Free, donation-based spay and neuter clinic for dogs and cats, open Saturdays.
+  - Sources: https://www.gayguidevallarta.com/services
+- **Centro Cultural Vallartense** (3/5, unverified) · Aquiles Serdan 437 (Isla Rio Cuale #33)
+  - Local cultural forum on the Rio Cuale island, more than three decades old, now being restored by volunteer artists. Listed as gay friendly.
+  - Sources: https://www.gayguidevallarta.com//info/Z/listinfo_3007.html
+- **Los Mangos Library Cultural Center** (3/5, unverified) · Av. Francisco Villa 1001
+  - When: Friday art and craft market
+  - Library opened in 1996 that runs classes and a Friday art and craft market. Listed as gay friendly.
+  - Own pages: http://www.bibliotecalosmangos.com/
+  - Sources: https://www.gayguidevallarta.com//info/Z/listinfo_3450.html https://visitpuertovallarta.com/directory/cultural-centers http://www.galeriapacifico.com/ http://www.bibliotecalosmangos.com/
+- **The Gayborhood Puerto Vallarta Information Guide and Events (Facebook group)** (5/5)
+  - Facebook group for gay Puerto Vallarta information and events, linked from GAYPV's LGBTQ expat guide.
+  - Sources: https://gaypv.com/lgbtq-expat-guide-living-in-puerto-vallarta/
+- **MatchDog.com (dog rescue Facebook group)** (3/5)
+  - Facebook group for Vallarta dog rescue and adoption, founded by Candace Shaw, who also owns Cassandra Shaw Jewelry.
+  - Sources: https://gaypv.com/lgbtq-expat-guide-living-in-puerto-vallarta/
+- **Puerto Vallarta Experience Share (Facebook group)** (1/5)
+  - Large public-facing expat Facebook group, about 94,000 followers, where newcomers get practical answers about living in or visiting Puerto Vallarta.
+  - Sources: https://mexiconewsdaily.com/lifestyle/kindness-in-expat-groups-puerto-vallarta/
+- **Expats in Vallarta (social group)** (1/5, unverified)
+  - Informal fellowship for people living, working or investing in the area, with happy hours and dinners at restaurants around the bay.
+  - Sources: https://www.vallartadaily.com/puerto-vallarta-news/expats-vallarta-social-meetups-december
+- **GayGuide Vallarta (print and online guide)** (5/5)
+  - Directory and print guide to gay Puerto Vallarta with calendar, map and listings, on the web, Facebook, Instagram, TikTok and YouTube.
+  - Own pages: https://www.gayguidevallarta.com https://instagram.com/gayguide_vallarta
+  - Sources: https://www.gayguidevallarta.com/vallarta https://www.gayguidevallarta.com/shopping https://www.gayguidevallarta.com
+- **GAYPV (GAY PV Magazine and directory)** (5/5)
+  - Gay Puerto Vallarta magazine and business directory with a print edition and a news blog covering clinics, nonprofits and nightlife.
+  - Own pages: https://gaypv.com
+  - Sources: https://gaypv.com/lgbtq-expat-guide-living-in-puerto-vallarta/ https://gaypv.com/places/ https://gaypv.com
+- **STUDS Studio and Podcast (What A STUD)** (5/5, unverified) · Zona Romántica
+  - Video and podcast venture of STUDS Bear & Leather Bar, announced July 2025, aimed at bears, leather men and daddies.
+  - Own pages: https://studsbarpv.com.mx
+  - Sources: https://gaypv.com/blog/circuit-theme-parties/bear-leather/studs-studio-and-podcast/ https://studsbarpv.com.mx
+- **Plaza de El Pitillal** (1/5) · In front of the Parroquia de San Miguel Arcángel · Centro
+  - When: Weekends for the market
+  - The main square of El Pitillal, in front of the church, where parades, musicians and cultural events are held. A tour operator uses it as the start point for local food walks.
+  - Own pages: https://www.puertovallarta.net/que-hacer/el-pitillal-puerto-vallarta
+  - Sources: https://www.puertovallarta.net/que-hacer/el-pitillal-puerto-vallarta https://vallartatoday.com/puerto-vallarta-lifestyle-social/306-vallarta-traditions-holidays/9591-the-magic-of-pitillal-in-puerto-vallarta https://www.civitatis.com/es/puerto-vallarta/tour-gastronomico-barrio-pitillal/
+- **Entreamigos Community Center** (1/5) · Riviera Nayarit
+  - Community center supporting local children with after-school programs, plus a library, free WiFi, volunteering, beach cleanups and Spanish classes.
+  - Sources: https://letstraveltomexico.com/what-to-do-in-san-pancho-nayarit/ https://bucketlistbri.com/restaurants-san-pancho/
 
-## Charity & fundraisers (5)
+## Charity & fundraisers (6)
 
 - **Pride Pet Parade** (5/5) · Zona Romántica
   - When: Monday May 24, 2027, 6pm
@@ -1195,8 +3096,12 @@
   - Volunteer food charity that served over 116,000 meals in 2024 and gets drag bingo and community fundraiser support. Has no LGBTQ-specific program, listed for the LGBTQ donor overlap.
   - Own pages: https://donorbox.org/vallarta-cares
   - Sources: https://donorbox.org/vallarta-cares https://banderasnews.com/?p=40575 https://outandaboutpv.com/bingo-balls-high-heels-strip-down-bingo-hits-a-high-note-at-studs/
+- **Chili Cook-Off Puerto Vallarta** (3/5) · La Huerta Bar & Grill, Felipe Angeles 245
+  - When: Annual
+  - An annual chili competition with live music and raffles that raises money for Banderas Bay charities. GayGuide marks it gay friendly.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3608.html
 
-## Pride, festivals & big weekends (37)
+## Pride, festivals & big weekends (39)
 
 - **Bahia de Banderas Pride (San Vicente, Nayarit)** (5/5, deep cut) · Parade starts at the entrance of San Vicente · Riviera Nayarit
   - When: Saturday 6 June 2026 (fifth edition), parade 4pm
@@ -1352,14 +3257,189 @@
   - When: Mid-May to early June each year (2026: May 15 to June 10); 2027 dates not yet announced.
   - Fixed-price restaurant promotion during and after Pride.
   - Sources: https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/ https://gaypv.com/?p=17284
+- **White Party Puerto Vallarta** (5/5) · Industry Night Club, Lazaro Cardenas
+  - When: Occasional peak weeks (Pride, Thanksgiving, New Year, Semana Santa)
+  - A four-day circuit event held by Industry Night Club with one designated White Party night. The first one was in 2015 at Mantamar with Jeffrey Sanker.
+  - Sources: https://gaypv.com/puerto-vallarta-events/ https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/
+- **South Side Shuffle (Basilio Badillo)** (3/5, unverified) · Basilio Badillo and Constitucion · Zona Romántica
+  - When: Evening (seasonal)
+  - A progressive street party on Basilio Badillo with shopping, food, drinks and live music. GayGuide marks it gay friendly.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_436.html
 
-## Shops & makers (1)
+## Shops & makers (49)
 
 - **Burly Bottom Designs (gay-owned press-your-own-tee shop)** (4/5, deep cut) · Plaza Los Mercados, Aquiles Serdan 265-D · Zona Romántica
   - When: Hours differ across listings (one says Monday to Saturday 11am to 9pm)
   - A shop of 400+ hand-drawn illustrations by Houston couple Chris and Jordan Lee where customers press their own t-shirts. Planned opening was 25 March 2026. It runs 'Naughty Press Party' group sessions and the Get Bottom'd photo-to-illustration contest.
   - Own pages: https://burlybottomdesigns.com
   - Sources: https://outandaboutpv.com/make-your-own-t-shirt-burly-bottom-designs-set-to-open-march-25-2026/ https://outandaboutpv.com/press-your-own-tee-or-cm-rag-at-burly-bottom-designs/ https://www.gayguidevallarta.com/info/Compras/listinfo_3507.html
+- **Barber & Booze** (3/5, unverified) · Calle Rodolfo Gomez 122 · Amapas & Conchas Chinas
+  - When: Mon to Sat 9 am to 9 pm, Sun 11 am to 7 pm
+  - A barbershop with a full bar on Rodolfo Gomez, offering straight-razor shaves and cuts with cocktails.
+  - Own pages: http://www.barberbooze.com/ https://www.instagram.com/barberbooze
+  - Sources: https://outxout.com/venue/barberboozepuertovallarta http://www.barberbooze.com/
+- **La Barberia PV (Zona Romantica)** (3/5, unverified) · Lazaro Cardenas 282 · Zona Romántica
+  - When: Mon to Sat 10 am to 9 pm
+  - The original La Barberia, open since 2015, doing hot-towel shaves, cuts and beard work with a free drink during service.
+  - Own pages: https://www.instagram.com/labarberiapv
+  - Sources: https://outxout.com/venue/labarberiapuertovallarta
+- **Angel's Store** (4/5, unverified) · Lazaro Cardenas 267 · Zona Romántica
+  - A men's boutique with clubwear, fitness wear and swimwear, much of it made in Mexico, close to the gay stretch of Los Muertos beach.
+  - Own pages: https://www.instagram.com/angelsstorepv
+  - Sources: https://outxout.com/venue/angelsstorepuertovallarta
+- **Aqua Adore** (3/5, unverified) · C. Juarez 217 · Centro
+  - A men's swimwear shop that designs and prints its fabrics locally, with custom-fit orders. The upstairs floor stocks fetish wear, costumes and go-go accessories.
+  - Own pages: https://www.instagram.com/aqua_adore
+  - Sources: https://outxout.com/venue/aquaadorepuertovallarta
+- **369 Barbershop** (2/5, unverified) · Lazaro Cardenas 236
+  - A modern barbershop on Lazaro Cardenas listed in the GayGuide Vallarta health and beauty section.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2826.html https://www.gayguidevallarta.com/gymspa
+- **Tomas Simon Salon** (2/5, unverified) · Venustiano Carranza 290 · Zona Romántica
+  - A hair salon in the Zona Romantica listed by GayGuide Vallarta.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2714.html https://www.gayguidevallarta.com/gymspa
+- **Peyote People (Romantic Zone)** (2/5, unverified) · Venustiano Carranza 268, Local 2
+  - The second shop of Peyote People, selling Huichol and Mexican folk art in the Zona Romantica.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2515.html https://www.gayguidevallarta.com/art
+- **Safari Accents** (2/5, unverified) · Olas Altas 224 · Zona Romántica
+  - A shop for home and gift accents.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_1996.html https://www.gayguidevallarta.com/shopping
+- **Rio Men's Clothing** (2/5, unverified) · Olas Altas 497 · Zona Romántica
+  - A men's clothing and accessories shop on Olas Altas.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2314.html https://www.gayguidevallarta.com/shopping
+- **Man Clothing & Accessories** (2/5, unverified) · Malecon 2 · Centro
+  - A men's clothing store on the Malecon in the Zona Romantica.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2316.html https://www.gayguidevallarta.com/shopping
+- **Boutique S.M.** (2/5, unverified) · Francisco Rodriguez 286 #1 · Zona Romántica
+  - When: By appointment only
+  - A home goods store open by appointment only.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2561.html https://www.gayguidevallarta.com/shopping
+- **Colección Marino** (2/5, unverified) · Corner of Insurgentes and Basilio Badillo, below Act2PV · Zona Romántica
+  - A shop at the corner of Insurgentes and Basilio Badillo, below Act2PV. The list page gives no description.
+  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2201.html https://www.gayguidevallarta.com/shopping
+- **Mini Super Once7** (2/5, unverified)
+  - A mini market selling food, beauty and health items, listed in GayGuide Vallarta shopping.
+  - Sources: https://www.gayguidevallarta.com/shopping
+- **Boutique Amsterdam (AMS Swimwear)** (4/5) · Lazaro Cardenas 269 · Zona Romántica
+  - Men's swimwear and apparel shop with its own AMS label of swim shorts, briefs and kimonos.
+  - Own pages: https://amsterdamswimwear.com/ https://instagram.com/ams_swimwear
+  - Sources: https://amsterdamswimwear.com/ https://outxout.com/venue/boutiqueamsterdampuertovallartapuertovallarta
+- **Best Underwear and Beachwear** (4/5, unverified) · Rodolfo Gomez 111, Int. 2 · Zona Romántica
+  - Small men's underwear and beachwear shop a few blocks from the gay beach.
+  - Sources: https://outxout.com/venue/colorspuertovallarta
+- **Wave Swimwear & Resort Wear (Wave ModaEtica)** (3/5) · Francisca Rodriguez 256 · Zona Romántica
+  - When: Mon to Fri 11am to 4pm
+  - Small-batch swimwear and resort wear made in a Puerto Vallarta workshop, founded in 2017. It also sells at the Olas Altas Saturday market.
+  - Own pages: http://wavemodaetica.com/
+  - Sources: http://wavemodaetica.com/ https://outxout.com/venue/waveswimwearresortwearpuertovallarta
+- **Marino Jewelry** (3/5, unverified) · Rodolfo Gomez 118 · Zona Romántica
+  - Gold and silver jewelry shop between the beach and Olas Altas street with a Rainbow Collection celebrating diversity and pride.
+  - Sources: https://www.gayguidevallarta.com/info/S/listinfo_102.html https://www.gayguidevallarta.com/shopping
+- **Cassandra Shaw Jewelry** (3/5, unverified) · Basilio Badillo 276 · Zona Romántica
+  - One-of-a-kind jewelry in sterling silver and natural stones, made by silversmiths in Mexico, with an upstairs gallery of Cassandra Shaw's paintings.
+  - Sources: https://www.gayguidevallarta.com/info/S/listinfo_203.html https://www.gayguidevallarta.com/shopping
+- **Flowers To Go** (4/5) · Francisca Rodriguez 280-1 · Zona Romántica
+  - Florist making arrangements for weddings and events, with delivery. Listed as gay owned.
+  - Own pages: https://flowerstogovallarta.com
+  - Sources: https://www.gayguidevallarta.com/info/Shopping/listinfo_81.html https://www.gayguidevallarta.com/shopping https://flowerstogovallarta.com
+- **Mundo de Cristal** (3/5, unverified) · Insurgentes 333 · Zona Romántica
+  - Contemporary and vintage Mexican decor, especially handblown glass, sold retail and wholesale.
+  - Sources: https://www.gayguidevallarta.com/info/S/listinfo_446.html https://gaypv.com/places/
+- **Brosquirt (VERS Performance Shorts)** (4/5, unverified)
+  - Gay-owned brand of athletic shorts for gym, running and travel.
+  - Sources: https://www.gayguidevallarta.com/info/S/listinfo_3306.html
+- **Alphonse Swimwear** (4/5, unverified)
+  - When: By appointment
+  - Men's swimsuits with distinctive styling, sold since 1998.
+  - Sources: https://www.gayguidevallarta.com/shopping
+- **Millan Clothing & Accessories** (4/5, unverified)
+  - Men's swimwear, tank tops, shorts and jeans; one guide says it also works as a gallery for the owner's art.
+  - Sources: https://www.gayguidevallarta.com/shopping
+- **Liquid Men** (4/5, unverified)
+  - Men's clothing and accessories shop.
+  - Sources: https://www.gayguidevallarta.com/shopping
+- **Swalfow** (4/5, unverified)
+  - Local brand mixing tropical style and community identity, selling tees, underwear, swimwear and accessories.
+  - Sources: https://www.gayguidevallarta.com/shopping
+- **Wendyland Store** (4/5, unverified)
+  - Clothing store run by Super Wendy of Puerto Vallarta.
+  - Sources: https://www.gayguidevallarta.com/shopping
+- **Colors Boutique** (4/5, unverified)
+  - Beachwear and accessories boutique.
+  - Sources: https://www.gayguidevallarta.com/shopping
+- **Mundo de Azulejos** (3/5, unverified)
+  - Family-run maker of handcrafted tiles in an antique style inspired by Talavera.
+  - Sources: https://www.gayguidevallarta.com/shopping https://www.gayguidevallarta.com/info/S/listinfo_2546.html
+- **La Holandesa candy shop** (2/5, unverified) · Hidalgo 226 · Centro
+  - Candy shop in downtown Puerto Vallarta.
+  - Sources: https://outandaboutpv.com/directory/page/5/
+- **Decoraciones Suarez** (2/5, unverified) · Lazaro Cardenas 458 · Zona Romántica
+  - Home decor business on Lazaro Cardenas.
+  - Sources: https://outandaboutpv.com/directory/page/3/
+- **Artefakto Project (Sayulita)** (1/5, unverified) · Riviera Nayarit
+  - Original Mexican art, handloom textiles, cushions and tapestries.
+  - Sources: https://www.vallarta-adventures.com/en/blog/11-must-see-shops-sayulita
+- **Manyana (Sayulita)** (1/5, unverified) · Riviera Nayarit
+  - Minimalist gender-neutral clothing, sunglasses, contemporary pottery and copper lamps.
+  - Sources: https://www.vallarta-adventures.com/en/blog/11-must-see-shops-sayulita
+- **Revolucion del Sueno (Sayulita)** (1/5, unverified) · Riviera Nayarit
+  - Hand-embroidered jackets, beach bags and clutches across three brands.
+  - Sources: https://www.vallarta-adventures.com/en/blog/11-must-see-shops-sayulita
+- **Nakawe Trading (Sayulita)** (1/5, unverified) · Riviera Nayarit
+  - Ethically made home decor, beachwear and jewelry.
+  - Sources: https://www.vallarta-adventures.com/en/blog/11-must-see-shops-sayulita
+- **Pacha Mama (Sayulita)** (1/5, unverified) · Riviera Nayarit
+  - Hand-embroidered clothing, pearl necklaces and dream catchers, doubling as an art gallery.
+  - Sources: https://www.vallarta-adventures.com/en/blog/11-must-see-shops-sayulita
+- **PALU Art for your Heart (Sayulita)** (1/5, unverified) · Riviera Nayarit
+  - Hand-painted art on canvas, wood and pebbles by Paulina Gutierrez and Ana Luna.
+  - Sources: https://www.vallarta-adventures.com/en/blog/11-must-see-shops-sayulita
+- **Pescadería Juanita** (1/5, unverified) · Centro
+  - A fish market near the plaza of El Pitillal.
+  - Own pages: https://www.puertovallarta.net/que-hacer/el-pitillal-puerto-vallarta
+  - Sources: https://www.puertovallarta.net/que-hacer/el-pitillal-puerto-vallarta
+- **Tarascán (tortillería)** (1/5, unverified) · Centro
+  - A shop selling handmade tortillas, listed among the shops around the Pitillal plaza.
+  - Own pages: https://www.puertovallarta.net/que-hacer/el-pitillal-puerto-vallarta
+  - Sources: https://www.puertovallarta.net/que-hacer/el-pitillal-puerto-vallarta
+- **La Bodega de Tony** (1/5, unverified) · Versalles & inland
+  - A former wine shop now operating as a tasting room.
+  - Sources: https://mexiconewsdaily.com/travel/puerto-vallartas-versalles-neighborhood-guide
+- **Villa Cocoa** (1/5) · General Aguirre 152
+  - When: Mon 10-5, Tue 12-6, Thu 12-8, Fri-Sat 11-7, Sun 11-8 (closed Wed)
+  - A chocolate workshop offering chocolate-making lessons and selling bars, truffles and drinking chocolate made from Mexican cacao.
+  - Sources: https://visitmexico.com/en/itinerario/49/tres-dias-en-san-sebastian-del-oeste
+- **Bucerias Farmer's Market** (1/5, unverified) · Chedraui parking lot on Las Palmas, Bucerías · Riviera Nayarit
+  - When: Wednesdays 9 am to 1 pm, November to April
+  - Seasonal market with local produce, coffee, gluten-free bread, art and jewelry.
+  - Sources: https://www.sayulitalife.com/markets
+- **La Cruz Sunday Market** (1/5, unverified) · La Cruz Marina · Marina Vallarta
+  - When: Sundays 9 am to 2 pm, November to April
+  - One of the largest markets on the Riviera Nayarit, with over 200 vendors, live music and bay views. The daily fish market is nearby.
+  - Sources: https://www.sayulitalife.com/markets
+- **Mercado del Pueblo (Sayulita Farmers Market)** (1/5) · Av. Revolución, north of the bridge
+  - When: Fridays 10 am to 2 pm, November to April
+  - Market running since 2009 with about 80 vendors selling organic produce, baked goods, prepared food and body products, with live music.
+  - Sources: https://www.sayulitalife.com/markets https://wanderlog.com/list/geoCategory/1772535/fun-things-to-do-in-sayulita-fun-attractions-and-activities https://www.sayulitalife.com/mercado-del-pueblo
+- **San Pancho Tuesday Artisan Market** (1/5) · Plaza del Sol, San Pancho · Riviera Nayarit
+  - When: Tuesdays
+  - Weekly market with handmade goods, clothing, natural medicine, decor and homemade food.
+  - Sources: https://letstraveltomexico.com/what-to-do-in-san-pancho-nayarit/ https://bucketlistbri.com/mercado-san-pancho/
+- **Lo de Marcos Saturday Market** (1/5, unverified) · Main road into Lo de Marcos, on the right after the turn
+  - When: Saturdays 9:30 am to 2:30 pm, November to March
+  - Market opened in 2014 supporting local residents, farmers and organic growers, with over 40 artisans.
+  - Sources: https://www.sayulitalife.com/markets
+- **Mercado Municipal Rio Cuale** (1/5) · Agustín Rodríguez s/n, Centro, Puerto Vallarta · Centro
+  - When: Daily 7:00-20:00 per one source; other sources differ
+  - Traditional market near the Cuale river selling souvenirs, clothing, jewelry and handicrafts, with stalls for Mexican snacks and seafood.
+  - Sources: https://mexpatrealtors.com/lifestyles/mercado-municipal-rio-cuale https://vallartalifestyles.com/markets-mercados-tianguis https://en.wikipedia.org/wiki/Mercado_Municipal_R%C3%ADo_Cuale
+- **Three Hens and a Rooster Market** (1/5) · Isla del Río Cuale, Puerto Vallarta (older sources: Venustiano Carranza 466)
+  - When: Saturdays 9:00 am to 1:00 pm, November to April
+  - Seasonal Saturday-morning market on Cuale Island in downtown Puerto Vallarta.
+  - Sources: https://visitpuertovallarta.com/blog/these-three-seasonal-farmers-markets-bring-puerto-vallarta-to-life https://visitpuertovallarta.com/events/three-hens-and-a-rooster-farmers-market
+- **Art & Market Marina Vallarta** (1/5) · Marina Vallarta boardwalk · Centro
+  - When: Thursdays 5:00 pm to 10:00 pm, November to April
+  - Thursday evening market on the Marina Vallarta boardwalk with art and craft booths.
+  - Sources: https://visitpuertovallarta.com/blog/these-three-seasonal-farmers-markets-bring-puerto-vallarta-to-life https://visitpuertovallarta.com/events/art-market-marina-vallarta-2025-2026
 
 ## History (20)
 

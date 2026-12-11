@@ -1,26 +1,27 @@
 {
- "raw": 912,
- "kept": 418,
- "promo_or_not_queer": 338,
- "merged_duplicates": 139,
+ "raw": 941,
+ "kept": 526,
+ "promo_or_not_queer": 251,
+ "merged_duplicates": 147,
  "lanes": {
   "aggregators": 161,
   "burly": 50,
   "ggv": 617,
+  "venue_sites": 29,
   "venues": 84
  },
  "drops": {
   "aggregators: moved to the weekday its own title names (kept)": 1,
   "ggv: promo category Sale!": 73,
-  "ggv: Tour at a non-queer venue": 93,
   "ggv: promo wording": 59,
-  "ggv: Class at a non-queer venue": 32,
+  "ggv: Tour at a non-queer venue": 32,
+  "ggv: Class at a non-queer venue": 6,
   "ggv: promo category Hotel Special": 38,
   "ggv: Happy Hour at a non-queer venue": 33,
   "ggv: promo category Restaurant Special": 7,
   "ggv: Special Event at a non-queer venue": 3,
   "venues: booking page for a day pass, not an event": 3,
-  "merged duplicate across sources": 139,
+  "merged duplicate across sources": 147,
   "venue profile page on a night its real shows are listed": 14,
   "(kept) start time taken from the listing's own from-to text": 1
  }
