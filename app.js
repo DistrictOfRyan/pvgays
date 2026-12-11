@@ -16,6 +16,14 @@
     (arr || []).forEach((u) => { if (!seen.has(host(u))) seen.set(host(u), u); });
     return `<span class="srcs">${[...seen].slice(0, max || 3).map(([h, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${esc(u)}">${esc(h)} ↗</a>`).join("")}</span>`;
   }
+  function ownLinks(e) { // the place's own pages: what Burly and the bars post comes from here
+    const l = [];
+    const ig = (String(e.instagram || "").match(/instagram\.com\/([A-Za-z0-9_.]+)/) || [])[1];
+    if (ig) l.push(`<a href="${esc(e.instagram)}" target="_blank" rel="noopener">@${esc(ig.replace(/\.$/, ""))}</a>`);
+    if (e.website) l.push(`<a href="${esc(e.website)}" target="_blank" rel="noopener">${esc(host(e.website))}</a>`);
+    if (!l.length && e.facebook) l.push(`<a href="${esc(e.facebook)}" target="_blank" rel="noopener">Facebook</a>`);
+    return l.length ? `<div class="own">${l.join("")}</div>` : "";
+  }
   function brief(s, n) { // whole sentences up to about n characters; never cut a word in half
     s = String(s || "").trim();
     if (s.length <= n) return s;
@@ -149,7 +157,7 @@
     const where = [e.venue_label && e.venue_label !== e.name ? e.venue_label : "", e.address, e.neighborhood].filter(Boolean).join(" · ");
     return `<article class="card"><div class="top"><h4>${esc(e.name)}</h4>${seahorses(e.score, e.score_reason)}</div>
       ${where ? `<div class="where">${esc(where)}</div>` : ""}${e.when ? `<div class="when">${esc(e.when)}</div>` : ""}
-      <p>${esc(brief(e.description, 230))}</p>
+      <p>${esc(brief(e.description, 230))}</p>${ownLinks(e)}
       <div class="foot"><span class="tag">${esc(e.section)}</span>${e.obscure ? '<span class="tag cutt">Deep cut</span>' : ""}
       ${e.status === "unverified" ? '<span class="tag unv" title="${esc(e.unv_reason || "Listings are thin or out of date.")}">Unconfirmed</span>' : ""}
       ${e.status === "moved" ? '<span class="tag unv">Moved</span>' : ""}${srcLinks(e.sources, 2)}</div></article>`;
@@ -243,7 +251,7 @@
   WEEK.forEach((e) => new Set(e.sources.map(host)).forEach((h) => (feedCount[h] = (feedCount[h] || 0) + 1)));
   const nameFor = (h) => CONFIG.feed_names[h] || h;
   $("#feeds").innerHTML = Object.entries(feedCount).sort((a, b) => b[1] - a[1]).map(([h, n]) => `<div class="feed">
-    <a href="https://${esc(h)}/" target="_blank" rel="noopener">${esc(nameFor(h))}<small>${esc(h)}</small></a><b>${n}</b></div>`).join("");
+    <a href="${esc((CONFIG.feed_urls || {})[h] || "https://" + h + "/")}" target="_blank" rel="noopener">${esc(nameFor(h))}<small>${esc(h)}</small></a><b>${n}</b></div>`).join("");
   $("#dirsrc").innerHTML = SOURCES.slice().sort((a, b) => a.name.localeCompare(b.name)).map((s) =>
     `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}<span>${esc(host(s.url))}</span></a>`).join("");
 

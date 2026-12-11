@@ -54,8 +54,17 @@ STOP = {"the", "and", "bar", "club", "restaurante", "restaurant", "pv", "puerto"
         "los", "las", "y", "at", "en", "pool", "nightclub", "lounge", "resort", "hotel", "beach", "s"}
 
 
+# Two different places that share a brand: the type word is what tells them apart, so it stays.
+# A one-word venue key that must never absorb longer names: "jardin" is Jardin Cafe Lounge (Lazaro Cardenas 326), and
+# "Jardin Hotel Puerto de Luna" (Blvd. Medina Ascencio 2500, Fluvial) is a different place, 2026-12-11
+NO_FOLD = {"jardin"}
+KEEP_TYPE = {"cheeky"}  # Cheeky Lounge (Lazaro Cardenas 311C) and Cheeky Pool Club (Venustiano Carranza 527) are separate venues
+
+
 def vkey(s):
-    return " ".join(w for w in fold(s).split() if w not in STOP)
+    ws = fold(s).split()
+    keep = {"pool", "lounge"} if KEEP_TYPE & set(ws) else set()
+    return " ".join(w for w in ws if w not in STOP or w in keep)
 
 
 def tokens(s):
@@ -263,6 +272,22 @@ december january diciembre enero puerto vallarta zona romantica romantic zone me
 cabaret theater theatre lounge club bar resort hotel""".split())
 
 
+# gaypv's standing pages ("Drag Shows at La Noche Puerto Vallarta") and GayGuide's named show ("Queens Of The Night")
+# are one show when they sit at the same venue and the same minute and the named one is the same kind of thing.
+GEN_KIND = re.compile(r"^(drag shows?|go-?go boys?|karaoke|live music) at ", re.I)
+KIND_WORDS = {"drag": r"drag|queen|diva|show", "go": r"go-?go|boys|dancer", "kar": r"karaoke", "liv": r"music|band|live|sing"}
+
+
+def kind_twin(q, r):
+    g = [x for x in (q, r) if GEN_KIND.match(x["title"])]
+    if len(g) != 1:
+        return False
+    other = r if g[0] is q else q
+    k = GEN_KIND.match(g[0]["title"]).group(1).lower()
+    pat = KIND_WORDS["drag" if k.startswith("drag") else "go" if k.startswith("go") else "kar" if k.startswith("kar") else "liv"]
+    return re.search(pat, other["title"] + " " + (other.get("description") or ""), re.I) is not None
+
+
 def names(r):
     """Proper names in a listing (performers, hosts, brands): capitalized words of 4+ letters that are not the venue's own
     words or generic event vocabulary. Two listings at one venue, one start time, sharing a name are one event."""
@@ -388,7 +413,7 @@ def main():
             close = not q["start_time"] or not r["start_time"] or abs(
                 (int(q["start_time"][:2]) * 60 + int(q["start_time"][3:])) - (int(r["start_time"][:2]) * 60 + int(r["start_time"][3:]))) <= 60
             exact = q["start_time"] and q["start_time"] == r["start_time"]
-            if same_v and (sim >= 0.6 and close or exact and names(q) & names(r)):
+            if same_v and (sim >= 0.6 and close or exact and names(q) & names(r) or exact and kind_twin(q, r)):
                 hit = q
                 break
         if hit:
@@ -402,6 +427,8 @@ def main():
                     hit[f] = r[f]
             if not hit["time_label"] and r["time_label"]:
                 hit["time_label"] = r["time_label"]
+            if GEN_KIND.match(hit["title"]) and not GEN_KIND.match(r["title"]):
+                hit["title"] = r["title"]  # the show's own name beats "Drag Shows at <venue>"
             if len(r["description"]) > len(hit["description"]):
                 hit["description"] = r["description"]
             hit["score"] = max(hit["score"], r["score"])
@@ -456,7 +483,7 @@ def main():
         spell[vkey(r["venue"])][r["venue"]] += 1
     canon = {k: c.most_common(1)[0][0] for k, c in spell.items()}
     for k in list(canon):
-        base = [k2 for k2 in canon if k2 != k and k.startswith(k2 + " ") and len(k2) >= 5]
+        base = [k2 for k2 in canon if k2 != k and k.startswith(k2 + " ") and len(k2) >= 5 and k2 not in NO_FOLD]
         if base:
             canon[k] = canon[max(base, key=len)]
     for r in merged:

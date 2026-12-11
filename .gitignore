@@ -9,3 +9,6 @@ scrapers/.cache_aggregators/
 data/pv_master_before_reverify.json
 tools/launch_checks.py
 /social/
+
+# Burly Bottom Designs Reels and the slides cut from them (large, re-fetchable)
+data/week_raw/burly/

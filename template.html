@@ -191,6 +191,9 @@ h2 em{font:italic 600 1.1em/1 var(--serif);text-transform:none;color:var(--pink)
 .card .where{font-size:13px;color:var(--ink)}
 .card .when{font-size:13px;color:var(--muted)}
 .card p{font-size:14.5px;line-height:1.58;color:var(--ink);}
+.card .own{display:flex;gap:var(--s4);flex-wrap:wrap}
+.card .own a{font:600 13px/1.2 var(--sans);color:var(--cream);border-bottom:1px solid rgba(255,45,111,.5);padding-bottom:2px;transition:color .2s}
+.card .own a:hover{color:var(--pink)}
 .card .foot{display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap;margin-top:auto;padding-top:var(--s3);border-top:1px solid var(--line)}
 .tag{font:600 11px/1 var(--sans);letter-spacing:.04em;color:var(--muted);border:1px solid var(--line-2);border-radius:999px;padding:5px 9px}
 .tag.cutt{color:var(--pink);border-color:rgba(255,45,111,.45)}
@@ -255,6 +258,19 @@ footer{margin-top:var(--s9);border-top:1px solid var(--line);padding:var(--s8) 0
 footer .brand{font-size:48px}
 footer p{color:var(--faint);font-size:14px;margin-top:var(--s3)}
 
+
+/* every single day */
+.every{display:grid;grid-template-columns:1.3fr 1fr;gap:var(--s8)}
+.every .colh{margin-bottom:var(--s2)}
+.hh{display:grid;grid-template-columns:104px 1fr;gap:var(--s4);align-items:baseline;padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+.hh .t{font:600 13.5px/1.4 var(--sans);color:var(--ember);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hh b{font-weight:600;color:var(--cream)}
+.hh small{display:block;color:var(--muted);font-size:13.5px;line-height:1.45;margin-top:1px}
+.hh .tag{display:inline-block;font:600 10.5px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--pink);border:1px solid rgba(255,45,111,.45);border-radius:999px;padding:3px 7px;margin-left:6px;vertical-align:2px}
+.every .side .colh+.hh{border-top:0}
+.every .side h3.colh.next{margin-top:var(--s7)}
+.credit{font:400 14px/1.65 var(--sans);color:var(--faint);margin-top:var(--s5);max-width:84ch}
+.credit a{color:var(--ink);border-bottom:1px solid var(--line-2)}.credit a:hover{color:var(--pink);border-color:var(--pink)}
 @media (max-width:1024px){
   .dirsrc{grid-template-columns:1fr 1fr}
   .stats{grid-template-columns:repeat(2,1fr)} .stat:nth-child(3){border-left:0} .stat:nth-child(n+3){border-top:1px solid var(--line)}
@@ -264,6 +280,7 @@ footer p{color:var(--faint);font-size:14px;margin-top:var(--s3)}
   .days{grid-template-columns:repeat(4,1fr)}
 }
 @media (max-width:640px){
+  .every{grid-template-columns:1fr;gap:var(--s7)} .hh{grid-template-columns:88px 1fr;gap:var(--s3)}
   :root{--s9:84px;--s8:56px}
   .wrap{padding:0 var(--s4)}
   html{scroll-padding-top:112px}
@@ -301,7 +318,7 @@ footer p{color:var(--faint);font-size:14px;margin-top:var(--s3)}
 <header class="topbar"><div class="wrap">
   <a class="brand" href="#top">PV <span class="g">GAYS</span></a>
   <nav class="topnav" aria-label="Sections">
-    <a href="#week">This week</a><a href="#new">New</a><a href="#directory">Directory</a><a href="#deep">Deep cuts</a>
+    <a href="#week">This week</a><a href="#everyday">Every day</a><a href="#new">New</a><a href="#directory">Directory</a><a href="#deep">Deep cuts</a>
     <a href="#calendar">Calendar</a><a href="#history">History</a><a href="#sources">Sources</a>
   </nav>
   <span class="flag">Updated %%BUILD_DATE%%</span>
@@ -336,18 +353,23 @@ footer p{color:var(--faint);font-size:14px;margin-top:var(--s3)}
     <p class="note">%%WEEK_NOTE%%</p>
   </section>
 
+  <section class="s" id="everyday">
+    <div class="shead"><span class="snum">02 · Every single day</span><h2>Happy hour <em>somewhere</em></h2><p class="kicker">%%EVERY_KICKER%%</p></div>
+    %%EVERYDAY%%
+  </section>
+
   <section class="s" id="new">
-    <div class="shead"><span class="snum">02 · New on the scene</span><h2>Just <em>opened</em></h2><p class="kicker">%%NEW_KICKER%%</p></div>
+    <div class="shead"><span class="snum">03 · New on the scene</span><h2>Just <em>opened</em></h2><p class="kicker">%%NEW_KICKER%%</p></div>
     <div class="newgrid" id="newgrid"></div>
   </section>
 
   <section class="s" id="score">
-    <div class="shead"><span class="snum">03 · The seahorse score</span><h2>How <em>queer</em> is it?</h2><p class="kicker">%%SCORE_KICKER%%</p></div>
+    <div class="shead"><span class="snum">04 · The seahorse score</span><h2>How <em>queer</em> is it?</h2><p class="kicker">%%SCORE_KICKER%%</p></div>
     <div class="legend" id="legend"></div>
   </section>
 
   <section class="s" id="directory">
-    <div class="shead"><span class="snum">04 · The directory</span><h2>Beyond <em>the bars</em></h2><p class="kicker" id="dir-kicker"></p></div>
+    <div class="shead"><span class="snum">05 · The directory</span><h2>Beyond <em>the bars</em></h2><p class="kicker" id="dir-kicker"></p></div>
     <div class="tools">
       <input class="search" type="search" id="q" placeholder="Search beaches, boats, groups, bars, people..." aria-label="Search the directory">
       <select class="select" id="hood" aria-label="Neighborhood"><option value="">All neighborhoods</option></select>
@@ -360,22 +382,22 @@ footer p{color:var(--faint);font-size:14px;margin-top:var(--s3)}
   </section>
 
   <section class="s" id="deep">
-    <div class="shead"><span class="snum">05 · Deep cuts</span><h2>The ones <em>nobody lists</em></h2><p class="kicker">%%DEEP_KICKER%%</p></div>
+    <div class="shead"><span class="snum">06 · Deep cuts</span><h2>The ones <em>nobody lists</em></h2><p class="kicker">%%DEEP_KICKER%%</p></div>
     <div class="cuts" id="deepgrid"></div>
   </section>
 
   <section class="s" id="calendar">
-    <div class="shead"><span class="snum">06 · The season</span><h2>Mark <em>the calendar</em></h2><p class="kicker">%%CAL_KICKER%%</p></div>
+    <div class="shead"><span class="snum">07 · The season</span><h2>Mark <em>the calendar</em></h2><p class="kicker">%%CAL_KICKER%%</p></div>
     <div id="cal"></div>
   </section>
 
   <section class="s" id="history">
-    <div class="shead"><span class="snum">07 · History</span><h2>Gone, <em>not forgotten</em></h2><p class="kicker">%%HIST_KICKER%%</p></div>
+    <div class="shead"><span class="snum">08 · History</span><h2>Gone, <em>not forgotten</em></h2><p class="kicker">%%HIST_KICKER%%</p></div>
     <div class="hist"><div><h3 class="colh">The story</h3><div id="hist"></div></div><div><h3 class="colh">Last call</h3><div id="closed"></div></div></div>
   </section>
 
   <section class="s" id="sources">
-    <div class="shead"><span class="snum">08 · How it stays fresh</span><h2>Where it <em>comes from</em></h2><p class="kicker" id="src-kicker"></p></div>
+    <div class="shead"><span class="snum">09 · How it stays fresh</span><h2>Where it <em>comes from</em></h2><p class="kicker" id="src-kicker"></p></div>
     <h3 class="srch">This week's events came from</h3><div class="feeds" id="feeds"></div>
     <h3 class="srch">The directory is built from</h3><div class="dirsrc" id="dirsrc"></div>
   </section>

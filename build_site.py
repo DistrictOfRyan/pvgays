@@ -149,7 +149,9 @@ def main():
                        "thepalmcabaret.com": "The Palm Cabaret", "coco-cabaret.com": "Coco Cabaret",
                        "bluechairs.com": "Blue Chairs Resort", "act2pv.com": "Act2PV", "cheekypv.com": "Cheeky Pool Club",
                        "allevents.in": "AllEvents", "outandaboutpv.com": "Out & About PV", "meetup.com": "Meetup",
-                       "almarresort.com": "Almar Resort", "mantamarvallarta.com": "Mantamar Beach Club"},
+                       "almarresort.com": "Almar Resort", "mantamarvallarta.com": "Mantamar Beach Club",
+                       "instagram.com": "Burly Bottom Designs (Instagram)"},
+        "feed_urls": {"instagram.com": "https://www.instagram.com/burly_bottom_designs/"},
     }
 
     copy = {
@@ -177,6 +179,50 @@ def main():
                         "1995, plus the bars that closed along the way and the groups and nights that went quiet."),
         "FOOTER": "Updated every week. Every listing links to the public page it came from, so check there before you go.",
     }
+
+
+    # Every single day: Burly Bottom Designs' standing list (happy hours, nightly shows, standing deals)
+    import html as _h
+    sys.path.insert(0, os.path.join(BASE, "scrapers"))
+    import burly as BB
+    START_ = WK.window()[0]
+    st = BB.standing(START_.isoformat())
+    lane_p = os.path.join(BASE, "data", "week_raw", "burly.json")
+    lane = json.load(open(lane_p, encoding="utf-8")) if os.path.exists(lane_p) else {}
+    fixtures = lane.get("nightly", []) if lane.get("week") == START_.isoformat() else []
+    def tag_txt(t):
+        return " ".join(w.capitalize() if re.fullmatch(r"[A-Z]{3,}", w) else w for w in re.split(r"(\s|-)", t))
+    def hh_row(r):
+        detail = re.sub(r"^happy hour(\s*\+\s*|[,.]\s*|$)", "", r["what"].strip(), flags=re.I).strip()
+        tags = "".join(f'<span class="tag">{_h.escape(tag_txt(t))}</span>' for t in r.get("tags", []))
+        return (f'<div class="hh"><span class="t">{_h.escape(r["time"].lower())}</span><div><b>'
+                f'{_h.escape(" · ".join(r["venues"]))}</b>{tags}'
+                + (f'<small>{_h.escape(detail)}</small>' if detail else "") + "</div></div>")
+    every_html, n_hh, n_shows = "", 0, 0
+    if st:
+        def still_on(r):
+            m = re.match(r"DEC (\d+)-(\d+)$", r["time"].strip(), re.I)
+            return not m or int(m.group(2)) >= START_.day or START_.month != 12
+        hh = sorted([r for r in st["rows"] if r["kind"] == "daily"], key=lambda r: BB.start_time(r["time"]) or "99")
+        shows = [r for r in st["rows"] if r["kind"] == "nightly"]
+        shows += [{"time": "nightly" if f["time"].upper() in ("TONIGHT", "TODAY") else f["time"], "venues": f["venues"], "what": f["what"], "tags": []} for f in fixtures]
+        know = [r for r in st["rows"] if r["kind"] == "standing" and "burly" not in BB.norm(" ".join(r["venues"])) and still_on(r)]
+        n_hh, n_shows = len(hh), len(shows)
+        a = __import__("datetime").date.fromisoformat(st["listed_week"])
+        b = a + __import__("datetime").timedelta(days=6)
+        span = f"{WK.MONTHS[a.month - 1]} {a.day} to " + (f"{b.day}" if b.month == a.month else f"{WK.MONTHS[b.month - 1]} {b.day}")
+        every_html = (
+            '<div class="every"><div><h3 class="colh">Happy hours</h3>' + "".join(hh_row(r) for r in hh) + "</div>"
+            '<div class="side"><h3 class="colh">Shows every night</h3>' + "".join(hh_row(r) for r in shows)
+            + ('<h3 class="colh next">Good to know</h3>' + "".join(hh_row(r) for r in know) if know else "")
+            + "</div></div>"
+            f'<p class="credit">From the weekly list <a href="{_h.escape(st["source"])}" target="_blank" rel="noopener">Burly Bottom Designs</a> '
+            f'posted for {span}. They\'re a gift shop at Aquiles Serdán 265-D in Zona Romántica, and every Sunday '
+            f'<a href="{BB.PROFILE}" target="_blank" rel="noopener">their Instagram</a> lists the week\'s happy hours and shows. '
+            "Bars change their hours, so check with the bar before you go.</p>")
+    copy["EVERYDAY"] = every_html or '<p class="note">This week\'s standing list hasn\'t been read yet.</p>'
+    copy["EVERY_KICKER"] = (f"{n_hh} happy hours and {n_shows} shows that run every day of the week, before you even "
+                            f"get to tonight's agenda." if every_html else "The bars' standing happy hours and nightly shows.")
 
     SITE_CFG = json.loads(rd("site.json"))
     copy["SITE_URL"] = SITE_CFG["url"]
@@ -221,7 +267,8 @@ def main():
     open(os.path.join(SITE, "index.html"), "w", encoding="utf-8").write(html)
 
     # The master list, readable outside the page
-    cols = ["name", "section", "score", "status", "kind", "neighborhood", "address", "when", "description", "obscure", "sources"]
+    cols = ["name", "section", "score", "status", "kind", "neighborhood", "address", "when", "description", "obscure",
+            "website", "instagram", "sources"]
     with open(os.path.join(SITE, "pv_gays_master_list.csv"), "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
         w.writerow(cols)
@@ -241,6 +288,9 @@ def main():
             if e.get("when"):
                 out.append(f"  - When: {e['when']}")
             out.append(f"  - {e['description']}")
+            own = " ".join(u for u in (e.get("website"), e.get("instagram")) if u)
+            if own:
+                out.append(f"  - Own pages: {own}")
             out.append(f"  - Sources: {' '.join(e['sources'])}")
         out.append("")
     open(os.path.join(SITE, "PV_GAYS_MASTER_LIST.md"), "w", encoding="utf-8").write("\n".join(out))

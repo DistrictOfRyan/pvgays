@@ -64,6 +64,10 @@ def main():
         if bad:
             print("a scraper failed (%s); fix it before building, logs in %s" % (", ".join(bad), LOG))
             return 2
+    # Burly Bottom Designs' weekly list: his own transcription for this week if there is one,
+    # otherwise only what his last two lists both show. Runs after the scrapers so it can leave
+    # a venue to its own calendar.
+    results["burly"] = run("burly", [os.path.join("scrapers", "burly.py"), "lane", "--week", START])
     results["merge"] = run("merge", ["merge_week.py"])
     week = json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8"))
     inweek = [e for e in week if START <= e["date"] <= WK.window()[-1].isoformat()]
@@ -112,7 +116,7 @@ def publish():
     if subprocess.call(["git", "diff", "--cached", "--quiet"], cwd=HERE) == 0:
         print("nothing changed since the last publish")
         return 0
-    subprocess.check_call(["git", "commit", "-q", "-m", "Week of %s" % WK.label()], cwd=HERE)
+    subprocess.check_call(["git", "commit", "-q", "-m", "Week of %s\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" % WK.label()], cwd=HERE)
     subprocess.check_call(["git", "push", "-q", "origin", "HEAD:main"], cwd=HERE)
     print("published:", subprocess.check_output(["git", "rev-parse", "--short", "HEAD"], cwd=HERE).decode().strip())
     return 0
