@@ -1,0 +1,111 @@
+{
+ "noche-de-lenchas-posada-safica-sapphic-holiday-party": {
+  "name": "Noche de Lenchas: Posada Sáfica",
+  "kind": "dated_event",
+  "days": null,
+  "nth": null,
+  "date_start": "2026-12-18",
+  "date_end": "2026-12-18",
+  "when": "Friday, December 18, 8pm to 2am",
+  "time_label": "8pm",
+  "time_sort": 1200,
+  "venue_label": "Pez Luna, La Vena",
+  "address": "Pez Luna Restaurante, La Vena",
+  "description": "The holiday edition of the city's monthly sapphic night moves to Pez Luna in La Vena instead of its usual last-Friday home at La Terraza 122. Lineup: Ana Lomelí, Kim Archer, Big Molly & Tessa, drag by La China del Oxxo, DJ Andy. Tickets by WhatsApp. The regular night returns January 29 at Terraza 122.",
+  "sources": [
+   "https://www.gayguidevallarta.com/calendar/event/10319"
+  ],
+  "last_seen": "2026-12-10",
+  "status": "active"
+ },
+ "fiestas-guadalupanas-virgin-of-guadalupe-week": {
+  "section": "Arts & culture",
+  "category": "Arts & culture",
+  "date_start": "2026-12-12",
+  "date_end": "2026-12-12",
+  "when": "Nightly pilgrimages into December 12 (in 2024 they ran November 30 to December 12)",
+  "score": 1,
+  "description": "Business, union and neighborhood groups march nightly with floats and music to the Guadalupe parish, the crowned church that tops the skyline. It ends December 12 with the Peregrinación de Los Favorecidos from 11am. In 2024 the parish scheduled a record 455 pilgrimages. Not an LGBTQ+ event, but it is the city's biggest week."
+ },
+ "the-palm-cabaret-2026-2027-season": {
+  "_drop": true
+ },
+ "diablitos-cantina": {
+  "_drop": true
+ },
+ "diablos-and-daddies": {
+  "description": "Bear bar on Basilio Badillo. Out & About PV now lists Diablos and Daddies at the same street number where Diablitos Cantina opened in October 2023; no article confirms it is a rename. Tummy Tuesday is on the bear calendar for December 8, 2026.",
+  "sources": [
+   "https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/",
+   "https://thebearcalendar.com/events/",
+   "https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/"
+  ]
+ },
+ "free-rapid-hiv-syphilis-and-hepatitis-c-tests-at-vallarta-ga": {
+  "grid": false,
+  "section": "Community, health & groups",
+  "category": "Community, health & groups"
+ },
+ "beard-group-at-vallarta-gay-community-center": {
+  "section": "Community, health & groups",
+  "category": "Community, health & groups"
+ },
+ "papi-beach-men-only-boat-only-beach-party": {
+  "grid": false
+ },
+ "vallarta-yacht-rentals-lgbt-luxury-sunset-cruise": {
+  "grid": false
+ },
+ "ballroom-community-practice-vgcc": {
+  "grid": false
+ },
+ "vgcc-weekly-class-and-group-calendar": {
+  "grid": false
+ },
+ "sherry-vine-dirty-blonde-at-the-palm-cabaret-bar": {
+  "only_dates": [
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-29"
+  ]
+ },
+ "zotano-por-que-no-why-not-1990s-disco": {
+  "description": "Opened in February 1995 with a basement disco and a lounge, and renamed Por Qué No? / Why Not? in June 1997. The same Morelos 101 space later became Antropology, PV's oldest gay male strip club, which closed in March 2026. In July 2026 the Vallarta Gay+ Community Center next door signed a lease to take it over.",
+  "sources": [
+   "https://outandaboutpv.com/gay-bars-that-once-were-made-history-in-their-heyday/",
+   "https://outandaboutpv.com/vallarta-gay-community-center-to-expand-into-former-antropology-nightclub-space/"
+  ],
+  "when": "Opened February 1995, renamed Por Qué No? in June 1997"
+ },
+ "vallarta-gay-community-center-vgcc": {
+  "description": "Nonprofit LGBTQ+ community center at Morelos 101, Local 3B, with free rapid HIV, syphilis and hepatitis C tests, PrEP, PEP, DoxyPEP, bilingual counseling and a weekly run of classes and support groups. Walk-ins welcome in English or Spanish. On July 13, 2026 it signed a lease on the former Antropology nightclub space next door, doubling the center from 2,000 to 4,000 square feet.",
+  "sources": [
+   "https://vallartagaycc.org/",
+   "https://outandaboutpv.com/vallarta-gay-community-center-to-expand-into-former-antropology-nightclub-space/",
+   "https://gaypv.com/blog/lifestyletrending/vallarta-gay-center-guide/",
+   "https://outandaboutpv.com/directory/vallarta-gay-community-center-2/"
+  ],
+  "address": "Morelos 101, Local 3B (above Santander)"
+ },
+ "la-catrina-cantina": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Catrina_Cantina",
+   "https://www.gayguidevallarta.com/nightlife"
+  ]
+ },
+ "sublimexcursions-new-year-s-cruise-on-norwegian-encore": {
+  "_drop": true
+ },
+ "atlantis-halloween-pacific-coast-cruise-virgin-voyages-brill": {
+  "_drop": true
+ },
+ "lgbtq-game-night-group-meetup": {
+  "address": "Venue varies: La Catrina Cantina (Lázaro Cárdenas 315B) or the organizer's home in Cinco de Diciembre",
+  "status": "unverified"
+ },
+ "gay-mixers-out-about-pv": {
+  "venue_by_date": {
+   "2026-12-15": "Poncho Dávalos"
+  }
+ }
+}

@@ -1,0 +1,1598 @@
+{
+ "total": 318,
+ "ok": 304,
+ "wall": 14,
+ "dead": 0,
+ "results": [
+  {
+   "url": "https://app.advcollective.com/local-experts/water-activities-jets-private-boat-tours-beach",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://banderasnews.com/0804/nr-exotics.htm",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://banderasnews.com/0809/nb-mrgay08pv.htm",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://banderasnews.com/0809/nb-mrgaypv.htm",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://banderasnews.com/1405/ent-vallarta-pride-pink-and-proud.htm",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://banderasnews.com/1805/spt-vallarta-lucha-libre-con-causa.htm",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://banderasnews.com/?p=22355",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://banderasnews.com/?p=22681",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://banderasnews.com/?p=34277",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://banderasnews.com/?p=40575",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://banderasnews.com/?p=42967",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://cdn.vallarta-adventures.com/en/beach-party-gay-exclusive",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://cdn.vallarta-adventures.com/en/outdoor-exclusive-lgbt-adventure",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://donorbox.org/vallarta-cares",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://en.wikipedia.com/wiki/LGBT_culture_in_Puerto_Vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/LGBT_culture_in_Puerto_Vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/La_Catrina_Cantina",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Los_Amigos_(Puerto_Vallarta)",
+   "code": 429,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://fodors.fodors.com/world/mexico-and-central-america/mexico/puerto-vallarta/things-to-do/sports-activities/cruises-2793535",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://gathryapp.com/puerto-vallarta/banana-factory/26-05-23/saturday-bingo-at-banana-factory",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gathryapp.com/puerto-vallarta/puerto-vallarta-pride/26-05-23/pride-games-2026",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gathryapp.com/puerto-vallarta/puerto-vallarta-pride/26-05-24/womens-pride-party",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gathryapp.com/venues/el-secreto-de-la-muxe",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gayguidevallarta.com//info/Z/listinfo_1064.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gayguidevallarta.com/gymspa",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gayguidevallarta.com/restaurants",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/?p=17284",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/?p=71884",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/?p=75053",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/blog/circuit-theme-parties/vallarta-pride/nuestroorgullo-vallarta-an-lgbt-festival-during-vallarta-pride-2021/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/blog/lgbt-travel/gay-beach-club-puerto-vallarta/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/blog/lgbt-travel/paco-ruiz-premio-maguey-2026/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/blog/lgbt-travel/pink-and-proud-puerto-vallarta-talks-about-vallarta-pride-2021/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/blog/lgbt-travel/puerto-vallarta-food-tour-vallarta-eats-celebrates-15-years/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/blog/lifestyletrending/vallarta-gay-center-guide/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/blog/restaurant-reviews-dining/oculto-celebrates-3-years/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/blog/restaurant-reviews-dining/spanish-conversation-club-in-puerto-vallarta/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/lgbtq-nightlife-puerto-vallarta-tourism/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/newsblog/lgbt-1/gay-marriage-in-puerto-vallarta-mexico-what-is-needed/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/places/gay-boat-cruises/dianas-tours/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/places/gay-boat-cruises/jets-naked-beach-tours/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/places/gay-boat-cruises/papi-beach/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/places/gay-boat-cruises/pv-delice-party-cruise/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/places/gay-boat-cruises/tamales-tours/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/places/topics/gay-boat-cruises/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/puerto-vallarta-cabaret-and-theatre/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/puerto-vallarta-drag-shows/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/puerto-vallarta-gay-bars/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/puerto-vallarta-gay-clubs/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://gaypv.com/puerto-vallarta-gay-pride/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://guide.michelin.com/en/article/travel/puerto-vallarta-elizabeth-taylor-hotels-michelin-guide",
+   "code": 202,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://happeningnext.com/event/spanish-community-class-eid3a0do6vxi6",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://happygaytravel.com/North_America_Gay_Tours_Cruises.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://happygaytravel.com/cruises/BearCruise/Mexican_Riviera_Gay_Bears_Cruise.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://happygaytravel.com/cruises/Gay_Cruises/Mexican_Riviera_Gay_Cruise_2027.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://instinctmagazine.com/sayulita-san-pancho-beach-riviera-nayarit/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://issuu.com/outandaboutpv/docs/summer_2024_oapv/s/55267136",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://jaliscotv.com/?p=156638",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://ladiestouchtravel.wetravel.com/trips/lgbtq-women-s-puerto-vallarta-pridecation-ladies-touch-travel-19248836",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://lasvegaspride.org/?p=54261",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://meetup.com/puerto-vallarta-lgbtq-game-group",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://mexiconewsdaily.com/mexico-living/the-social-life-of-puerto-vallarta-the-best-clubs-for-every-interest/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://mixmagde.com/read/somos-music-arts-festival-finds-new-home-in-zipolites-existing-queer-infrastructure-news",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/1982-los-balcones-vallartas-first-gay-bar-makes-its-debut/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=104017",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=111245",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=113820",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=119961",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=120879",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=129483",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=130273",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=132242",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=132255",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=136079",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=136849",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=137590",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=146865",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=153982",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=163434",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/?p=96600",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/alondra-crowned-queen-of-patriotic-celebrations/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/authorities-meet-to-advance-lgbtiq-rights-health-and-justice/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/backdoorxl/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/bahia-de-banderas-set-to-celebrate-5th-annual-pride-festival/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/ballroom-voguing-evolves-and-emerges-in-puerto-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/bar-frida-opens-new-chapter-in-puerto-vallarta-as-it-moves-into-largest-location/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/bearadise-beach-offers-new-all-inclusive-year-round-beach-retreat-for-bears/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/binder-project-for-transmasculine-begins-in-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/bingo-balls-high-heels-strip-down-bingo-hits-a-high-note-at-studs/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/bite-my-turkey-discover-bearadise/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/boys-pv-brings-berlin-inspired-adult-nightlife-to-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/boys-pv-cruising-bar-opens-mar-14-2026-in-zona-romantica/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/carlos-plascencia-rebrands-aloha-bar-as-malas-decisiones/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/casa-cupula-to-host-duckathon-benefit-for-vallarta-gay-community-center-on-may-27/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/comusida-presents-2025-world-aids-day-program-of-activities/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/corre-con-orgullo-run-with-pride-celebrating-diversity-in-puerto-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/directory/elixir-mixology-bar/",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://outandaboutpv.com/directory/gay-sunset-cruise-vallarta-yacht-rentals/",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://outandaboutpv.com/directory/vallarta-gay-community-center-2/",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://outandaboutpv.com/diva-daniela-two-decades-of-glamour-grit-and-community-in-puerto-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/diverse-bazar-to-be-held-august-26-at-cuale-cultural-center/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/diverse-collective-at-cuc-formed-by-the-university-community-of-guadalajara-in-puerto-vallarta",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/diversity-week-opens-with-star-studded-night-of-drag-electronic-music-and-live-performances/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/docuseries-the-circuit-sets-its-sights-on-puerto-vallartas-global-lgbtq-party-scene/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/drag-queens-sushi-at-1-2-price-bingo-and-loteria-at-therapy-bar-on-wednesday/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/drag-race-mexico-latina-royale-premiere-to-headline-puerto-vallartas-latin-fest-diversity-week/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/el-pitillal-fiestas-patrias-to-feature-lgbtq-pageant-music-and-cultural-celebrations/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/el-sonador-gets-lgbtq-and-sports-bar-vibe-with-new-owners/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/elixir-mixology-bar-provides-a-safe-and-fun-space-for-women/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/embracing-diversity-conversatrans-unveils-trans-empowerment-in-puerto-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/fairylands-2027-lineup-brings-a-grammy-nominated-pop-star-house-music-royalty-and-a-circuit-party-icon-to-puerto-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/fight-against-alcoholism-strengthened-with-aa-group-and-lgbtq-community",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/float-your-boat-two-unforgettable-ways-to-cruise-queerly-through-puerto-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/gay-bars-that-once-were-made-history-in-their-heyday/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/gay-history-anonimo-video-bar-pv-opened-in-2009/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/gay-history-lgbtq-pride-march-held-on-june-7-2009/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/gay-history-vallarta-pride-celebrates-ten-years-after-business-owners-organized-first-pride-in-2013/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/gay-mixers-mark-five-years-with-biggest-lineup-yet-36-mixers-15-new-venues/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/guadalajara-film-festival-calls-on-vallarta-authorities-to-recognize-paco-ruiz/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/hamburger-marys-puerto-vallarta-closes-for-now/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/hotel-mercurio-closed-assets-seized-by-authorities-guests-are-left-on-the-street/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/jalisco-launches-lgbt-inclusive-training-for-prosecutors-office/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/jet-de-la-isla-chaka-paradise-unleash-puerto-vallartas-most-daring-new-queer-nightlife-concept/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/jorges-bar-brings-a-personal-touch-to-vallarta-nights/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/kenya-cuevas-revenge-spreading-love-in-puerto-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/las-mas-divas-de-vallarta-honors-the-performers-who-have-shaped-the-local-drag-scene/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/leading-lesbians-celebrating-influential-figures-in-our-community/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/lgbt-soccer-team-puntis-is-looking-for-new-member/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/lgbtq-groups-sign-diversity-agenda-with-jalisco-state-directorate-of-sexual-diversity/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/lgbtq-stars-shine-at-puerto-vallarta-gays-best-of-awards/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/lgbtqi-groups-celebrate-carlos-plascencia-as-sexual-diversity-chief/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/living-history-transformation-of-the-lgbtq-movement-in-mexico/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/make-your-own-t-shirt-burly-bottom-designs-set-to-open-march-25-2026/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/mexa-machxs-kiki-ball-brings-ballroom-extravaganza-to-beefcakes/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/miss-conception-to-host-special-rainbow-ride-pv-edition/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/nayla-downs-to-headline-bahia-pride-parade-saturday-june-6/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/new-businesses-in-zona-romantica-a-cruising-bar-a-cocktail-lounge-and-more/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/new-years-eve-2026-in-puerto-vallarta-complete-guide/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/noche-de-lenchas-celebrates-its-first-anniversary-by-honoring-women-who-strengthen-puerto-vallartas-diverse-community/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/office-of-sexual-diversity-finds-new-home-in-lazaro-cardenas-park/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/opal-bar-pv-a-sophisticated-new-gem-in-the-nightlife-scene/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/paco-ruiz-to-get-posthumous-maguey-award-at-guadalajara-film-festival/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/party-brand-daddy-issues-makes-first-appearance-at-the-tryst/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/photos-bahia-de-banderas-pride-2026-parade/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/photos-cheeky-lounge-opens-saturday-may-16-2026/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/photos-first-metropolitan-diverse-beach-volleyball-tournament/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/photos-rainbow-race-brings-community-together/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/photos-sexual-diversity-office-lgbtq-collectives-adopt-el-caballito-beach/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/photos-vallarta-artwalk-kicks-off-2025-2026-season/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/prep-offered-free-by-capasits/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/prep-vallarta-offers-new-medical-and-treatment-options-for-vallartians/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/presencias-photo-exhibit-celebrates-trans-visibility-at-the-vgcc/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/press-your-own-tee-or-cm-rag-at-burly-bottom-designs/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/puerto-vallarta-creates-the-sexual-diversity-department/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/puerto-vallarta-establishes-municipal-council-for-sexual-and-gender-diversity/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/puerto-vallarta-honors-the-virgin-of-guadalupe/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/puerto-vallarta-marks-trans-day-with-walk-flag-painted-crossing/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/puerto-vallarta-to-throb-with-the-beat-of-fairyland-a-new-queer-house-music-festival/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/puerto-vallartas-cabildo-de-la-diversidad-and-cosme-alberto-seek-community-support-in-los-pom-2026/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/puerto-vallartas-lorena-amor-is-the-winner-of-miss-transglobal-mexico/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/puerto-vallartas-lorena-amor-is-the-winner-of-miss-transglobal-mexico/?amp=1",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/pv-sexual-diversity-office-holds-first-work-meeting-with-business-owners/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/pv-theater-showcase-announced-for-march-2026/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/queer-artists-take-center-stage-at-art-vallarta-for-pride-2026-exhibition/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/rainbow-race-returns-for-a-cause-on-november-16-2025/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/rainbow-ride-city-tour-meets-food-fun-and-cocktails/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/reinas-bar-enters-a-new-chapter-under-new-ownership/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/sanctuary-pv-holds-grand-opening-a-bold-new-lgbtq-nightlife-destination/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/sayulita-pride-2026-set-for-grand-parade-friday-may-29/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/secrets-cards-and-drag-amigas-desgraciadas-returns-to-the-stage/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/sexual-diversity-director-holds-meeting-with-national-leader-on-lgbtq-rights/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/spartacus-celebrates-10-years-of-providing-fun-and-entertainment-with-dj-gogo-boys-and-100-peso-lockers/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/strengthen-diverse-families-in-puerto-vallarta-begins/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/studs-bear-bar-opens-bear-week-with-drag-bunch",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/studs-hosts-strip-down-bingo-fundraiser-for-vallarta-gay-community-center/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/teto-betancourt-talks-on-activism-leading-sexual-diversity-office/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/the-tryst-announces-festive-holiday-event-lineup/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/the-tryst-unveils-semana-santa-and-pride-week-events/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/the-woman-who-changed-mexico-nancy-cardenas-story/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/timeline-for-significant-gay-events-that-have-happened-in-puerto-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/trans-identity-puerto-vallarta-will-provide-support/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/two-gay-communities-in-puerto-vallarta-highlight-setacs-multiple-services/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/vallarta-diversity-network-participates-in-the-carnival-to-promote-inclusion/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/vallarta-gay-community-center-introduces-peer-support-group-for-older-gay-men/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/vallarta-gay-community-center-to-expand-into-former-antropology-nightclub-space/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/vallarta-gay-history-bar-el-pirate-was-a-spectacular-of-diversity-and-charm-in-front-of-the-sea/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/vallarta-gay-pride-6k-run/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/vallarta-pride-2026-arrives-check-out-our-full-guide-to-all-things-pride/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/vallarta-pride-2026-draws-over-40000-visitors/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/what-a-drag-2026-who-will-win-the-title/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/whos-who-of-puerto-vallartas-lgbtq-scene-attends-la-arriera-screening-at-the-tryst-hotel/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/yoga-classes-in-puerto-vallarta/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outandaboutpv.com/zona-romantica-to-become-puerto-vallartas-first-lgbtq-friendly-district/",
+   "code": 403,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/blog/beefdip-bear-week-2027",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/blog/gay-resorts-puerto-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/blog/lgbtq-guide-puerto-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/blog/vallarta-pride-2026",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/event/beefdip-tidal-wave-fundraiser-pool-party-2027",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/venue/elixirmixologybarpuertovallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/venue/galeriabrownepuertovallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/venue/galleriadantepuertovallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/venue/hamamturkishboutiquespapuertovallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/venue/lagataforobarpuertovallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/venue/losmuertosbeachpierpuertovallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/venue/spartacussaunapuertovallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://outxout.com/venues/puerto-vallarta-mx/drag",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://puertovallartatours.net/gay-sailing-cruise.htm",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://puertovallartawalkingadventures.rezdy.com/index?lang=es",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://pvangels.com/charities/367/vallarta-gay-clinic",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://pvangels.com/charities/382/colectivo-vallarta-lgbt",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://ra.co/events/1600148",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://ra.co/events/2290974",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://sandinmycurls.com/how-to-see-lucha-libre-wrestling-puerto-vallarta/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://thebearcalendar.com/events/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://thegaypassport.com/?p=6064271",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://thegaypassport.com/?p=6064279",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://thegaypassport.com/explore/gay-events-puerto-vallarta/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://thehomoculture.com/drag-brunch-puerto-vallarta/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://thehomoculture.com/wet-and-wild-cruises-pv/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://vallartagaycc.org/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://vallartalifestyles.com/pilgrimages-in-puerto-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://vallartatoday.com/puerto-vallarta-activites-things-to-do/106-general-activities/10360-what-a-drag-turns-12-and-the-numbers-behind-the-sequins-tell-a-serious-story",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://vallartatoday.com/~vtdev/puerto-vallarta-lifestyle-social/61-art-music/9160-coral-and-la-gata-foro-bar-in-puerto-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://visitpuertovallarta.com/events/1o-rainbow-race-in-puerto-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://visitpuertovallarta.com/events/31-festival-gourment-international",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://visitpuertovallarta.com/events/i-run-with-pride-puerto-vallarta-2024-race",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://visitpuertovallarta.com/events/nuestro-orgullo-pv",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://visitpuertovallarta.com/events/olas-altas-farmers-market-2025-2026",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://visitpuertovallarta.com/events/puerto-vallarta-gay-mixers-2026",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://visitpuertovallarta.com/events/puerto-vallarta-lesbian-pride-2025",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://visitpuertovallarta.com/events/somos-queer-music-and-arts-festival-2024",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://visitpuertovallarta.com/events/what-a-drag-2026",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://wanderlog.com/place/details/4360964/el-secreto-de-la-muxe",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.almarresort.com/blog/drag-brunch-at-almar-resort-the-most-iconic-lgbt-sunday-event-in-puerto-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.almarresort.com/blog/puerto-vallarta-lgbtq-events-the-complete-annual-guide-to-the-best-festivals-weekends",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.almarresort.com/events/drag-brunch-at-the-top-sky-bar",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.almarresort.com/events/fairyland",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.banderasnews.com/1812/vl-mexico-event-design-vallarta-same-sex-weddings.htm",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.eluniversal.com.mx/historico/puerto-vallarta-en-tacones/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.eventbrite.com.mx/e/puerto-vallarta-gay-luxury-sunset-cruise-tickets-872313652617",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.eventbrite.com.mx/e/spanish-community-class-registration-1543240637289",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.eventbrite.com/e/gay-new-year-mexican-riviera-cruise-2027-tickets-1980632091904",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.fodors.com/world/mexico-and-central-america/mexico/puerto-vallarta/experiences/news/the-lgbtq-history-of-puerto-vallarta",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com//info/News/listinfo_3665.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com//link2site/5399.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/Restaurants",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/calendar",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/calendar/event/10319",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/calendar/event/10429",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/calendar/event/10989",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/calendar/event/11054/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/calendar/event/9775/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/calendar/shows",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/info/Compras/listinfo_3507.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/info/D/listinfo_3142.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/info/D/listinfo_3471.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/info/Daylife/listinfo_3471.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/info/Health-and-Beauty/listinfo_3276.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/info/News/listinfo_3186.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/info/Restaurants/listinfo_3248.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/info/Services/listinfo_152.html?lang=en",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/info/Y/listinfo_3276.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/link2site/5503.html",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayguidevallarta.com/nightlife",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gayout.com/usa-canada/mexico/puerto-vallarta/bars/signature-lounge-301",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://www.gayout.com/usa-canada/mexico/puerto-vallarta/events/big-gay-drag-brunch-2026-10-11",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/carnaval-puerto-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/halloween-puerto-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/industry-puerto-vallarta-easter-circuit-festival",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/mantamars-gay-new-years-eve-circuit-event/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/new-years-eve-puerto-vallarta/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/presidents-day-weekend-puerto-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/puerto-vallarta-labor-day-weekend",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/puerto-vallarta-leather-weekend/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/puerto-vallarta-new-years-eve-parties-fireworks/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/puerto-vallarta-pride-weekend-at-the-mantamar",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/event/thanksgiving-puerto-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.misterbandb.com/es/guia-gay/mexico/puerto-vallarta/gay-district/zona-romantica",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://www.misterbandb.com/gay-guide/mexico/puerto-vallarta/57-restaurants/25289-bravos-restaurant-bar",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://www.misterbandb.com/pt/gay-events/mexico/puerto-vallarta/gay-pride",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://www.olivia.com/explore-trips/2026-hard-rock-hotel-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.olivia.com/explore-trips/2027-hard-rock-hotel-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.outtraveler.com/exclusives/2008/07/31/exclusive-womens-travel-canadamexico-part-three",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.pvangels.com/charities/188/act-lgbt-civil-association",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.pvangels.com/charities/379/movii-mexico",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.pvangels.com/charities/383/vallarta-trans-collective",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.pvangels.com/charities/83/alano-club-of-puerto-vallarta",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.pvangels.com/news/6655/history-of-paco-paco-and-how-puerto-vallarta-became-a-favorite-lgbtq-getaway",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.pvangels.com/news/7646/vallarta-gay-mens-chorus-seeks-financial-support",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.sayulitalife.com/sayulero/%F0%9F%8F%B3%EF%B8%8F%F0%9F%8C%88-sayulita-pride-2025-a-celebration-of-unity-and-love/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.sgn.org/315764",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.thegayagenda.fyi/puerto-vallarta/events/big-gay-drag-brunch-at-pool-club-pv-may-19-2026/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.thegayagenda.fyi/puerto-vallarta/events/the-palm-cabaret-daily-shows-apr-13-2026/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.thegayagenda.fyi/puerto-vallarta/events/the-tryst-drag-brunch-apr-12-2026/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.thegayagenda.fyi/puerto-vallarta/sports/puerto-vallarta-lgbtq-game-night-group",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.thegayagenda.fyi/puerto-vallarta/sports/puntis-puerto-vallarta-gay-sports-club/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.thegayagenda.fyi/puerto-vallarta/sports/vallarta-pride-volleyball-tournament/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.ticketfairy.com/es/word/2026/11/05/puerto-vallartas-wildest-gay-beach-party-is-coming-to-papi-beach",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.ticketfairy.com/event/papi-beach-12nov2026",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.tickettailor.com/events/act2pvtheatercabaret",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.tickettailor.com/events/paradisr/1478392",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.travelgay.com/puerto-vallarta-gay-massage-spas-wellness",
+   "code": 403,
+   "verdict": "wall"
+  },
+  {
+   "url": "https://www.vallartadaily.com/matrimonios-igualitarios-en-riviera-nayarit",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.vallartadaily.com/mexico-crowns-miss-trans-beauty-2019/?amp=1",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.vallartadaily.com/puerto-vallarta-arches-and-city-hall-light-up-in-red-for-world-aids-day",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.vallartadaily.com/puerto-vallarta-lgbt-community-update-act",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.vallartadaily.com/puerto-vallarta-news/puerto-vallarta-pride-2025-kicks-off-with-march-against-homophobia-on-may-17/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://www.wola.org/analysis/pride-month-kenya-cuevas-trans-women/",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://xtramagazine.com/?p=32986",
+   "code": 200,
+   "verdict": "ok"
+  },
+  {
+   "url": "https://xtramagazine.com/travel/womens-week-in-puerto-vallarta-38503",
+   "code": 200,
+   "verdict": "ok"
+  }
+ ]
+}

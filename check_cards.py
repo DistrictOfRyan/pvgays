@@ -1,0 +1,138 @@
+"""Acceptance checks for the PV Gays weekly cards (cards/). Exit 0 = met.
+  files : cover + 7 day cards + closing exist as 1080x1350 PNGs, newer than the HTML they came from
+  data  : every card event is a real record for that card's date; 3 distinct venues a day; one top pick; time order
+  fit   : the browser measured no clipped, overlapping or out-of-bounds text (cards/fit.json from render_cards.py)
+  copy  : no em dashes, no "gay bar", no editor notes, no domain or handle we don't own
+  live  : each pick's own listing page, fetched now, shows its title and its date or its weekly day
+"""
+import glob, json, os, re, sys, unicodedata
+HERE = os.path.dirname(os.path.abspath(__file__))
+os.chdir(HERE)
+mode = sys.argv[1]
+M = json.load(open("cards/cards.json", encoding="utf-8"))
+W = {e["id"]: e for e in json.load(open("data/week_events.json", encoding="utf-8"))}
+DAYS = [c for c in M if c.get("date")]
+
+
+def fold(s):
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower())
+
+
+if mode == "files":
+    from PIL import Image
+    fs = sorted(glob.glob("cards/pv-gays-0*.png"))
+    sizes = {os.path.basename(f): Image.open(f).size for f in fs}
+    html_t = os.path.getmtime("cards/cards.html")
+    stale = [f for f in fs if os.path.getmtime(f) < html_t]
+    ok = len(fs) == 9 and all(s == (1080, 1350) for s in sizes.values()) and not stale
+    print(f"cards {len(fs)} sizes {set(sizes.values())} stale {len(stale)}"); sys.exit(0 if ok else 1)
+
+if mode == "data":
+    fit = {c["id"]: c for c in json.load(open("cards/fit.json", encoding="utf-8"))["cards"]}
+    bad = []
+    for i, c in enumerate(DAYS):
+        evs = [W.get(x) for x in c["events"]]
+        if len(evs) != 3 or None in evs: bad.append(f"{c['card']}: missing record"); continue
+        if any(e["date"] != c["date"] for e in evs): bad.append(f"{c['card']}: wrong date")
+        if len({e["venue"] for e in evs}) != 3: bad.append(f"{c['card']}: venue repeated")
+        drawn = fit[f"c{i + 1}"]["events"]
+        if [d["id"] for d in drawn] != c["events"]: bad.append(f"{c['card']}: drawn order differs from manifest")
+        if [e["start_time"] for e in evs] != sorted(e["start_time"] for e in evs): bad.append(f"{c['card']}: not in time order")
+        tops = [d["id"] for d in drawn if d["top"]]
+        if tops != [c["top"]]: bad.append(f"{c['card']}: top pick {tops}")
+        txt = fit[f"c{i + 1}"]["text"].replace("\n", " ")
+        for e in evs:  # the time and price on the card are the record's own
+            tm = re.match(r"(\d{1,2}(?::\d\d)?)\s*(am|pm)", e["time_label"].lower())
+            if not tm or tm.group(1) not in txt: bad.append(f"{c['card']}: time of {e['id']} not shown")
+            if e["price"] and e["price"].upper() not in txt.upper(): bad.append(f"{c['card']}: price of {e['id']} not shown")
+        more = sum(1 for e in W.values() if e["date"] == c["date"]) - 3
+        if f"+{more}" not in txt: bad.append(f"{c['card']}: 'more today' count")
+    rows = [d["top"] for d in DAYS]
+    print(f"day cards {len(DAYS)} problems {len(bad)} {bad[:6]}"); sys.exit(0 if len(DAYS) == 7 and not bad else 1)
+
+if mode == "fit":
+    F = json.load(open("cards/fit.json", encoding="utf-8"))
+    probs = [(c["id"], p) for c in F["cards"] for p in c["problems"]]
+    fonts_ok = {"Anton", "Hanken Grotesk", "Cormorant Garamond"} <= set(F["fonts"])
+    print(f"cards {len(F['cards'])} layout problems {len(probs)} {probs[:5]} fonts {F['fonts']}")
+    sys.exit(0 if len(F["cards"]) == 9 and not probs and fonts_ok else 1)
+
+if mode == "copy":
+    F = json.load(open("cards/fit.json", encoding="utf-8"))
+    text = "\n".join(c["text"] for c in F["cards"])
+    rules = {"em dash": "—", "gay bar": r"(?i)gay bar", "editor note": r"(?i)\b(confirm|verify|tbd|todo|unconfirmed|per (the )?source|placeholder|lorem)\b",
+             "unowned domain or handle": r"(?i)pvgays\.|@pvgays|pv-gays\.", "unsourced franchise claim": r"(?i)drag race m[eé]xico"}
+    hits = {k: re.findall(v, text) for k, v in rules.items()}
+    hits = {k: v for k, v in hits.items() if v}
+    print(f"chars {len(text)} rule hits {hits}"); sys.exit(1 if hits or not text else 0)
+
+if mode == "live":
+    sys.path.insert(0, HERE)
+    import apply_reverify as R
+    MON = {12: ("december", "dec", "diciembre", "dic")}
+    DOW = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+    DOW_ES = ["lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"]
+    STOP = set("the a an at in of and with de la el los las y en del for to on pv puerto vallarta night show live tribute starring".split())
+    from datetime import date
+    import urllib.request
+    def raw(u):
+        try:
+            rq = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36"})
+            return urllib.request.urlopen(rq, timeout=40).read().decode("utf-8", "ignore")
+        except Exception:
+            return ""
+    fails, report = [], []
+    for c in DAYS:
+        for pid in c["events"]:
+            e = W[pid]; d = date.fromisoformat(e["date"]); dn = d.day; wd = d.weekday()
+            words = [w for w in re.findall(r"[a-z0-9']{4,}", fold(e["title"])) if w not in STOP][:4]
+            EN = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+            ES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+            mo, y = d.month, d.year
+            men, mes = EN[mo - 1], ES[mo - 1]
+            date_pats = [rf"\b({men}|{men[:3]}\.?)\s+{dn}\b", rf"\b{dn}\s+(de\s+)?({men}|{mes}|{mes[:3]})\b", rf"{y}-{mo:02d}-{dn:02d}",
+                         rf"\b{mo}/{dn}/({y}|{y % 100})\b", rf"\b{DOW[wd]},?\s+({men}|{men[:3]}\.?)\s+{dn}\b"]
+            week_pats = [rf"\bevery\s+{DOW[wd]}\b", rf"\b{DOW[wd]}s\b", rf"\btodos los {DOW_ES[wd]}\b", rf"\bcada {DOW_ES[wd]}\b",
+                         r"\bevery ?day\b|\bdaily\b|\bnightly\b"]
+            pages = {}
+            for u in e["sources"]:
+                try:
+                    pages[u] = fold((R.fetch_wp(u)[0] if "outandaboutpv" in u else "") or R.fetch_plain(u) or "")
+                except Exception:
+                    pages[u] = ""
+            # structured data beats page text: a startDate for this day must carry this time, in Vallarta's zone
+            conflict, ld_ok = None, []
+            for u in e["sources"]:
+                h = raw(u)
+                for sd in re.findall(r'"startDate"\s*:\s*"([^"]+)"', h):
+                    m = re.match(r"(\d{4}-\d\d-\d\d)T(\d\d:\d\d)(?::\d\d)?([+-]\d\d:\d\d|Z)?", sd)
+                    if m and m.group(1) == e["date"]:
+                        if m.group(2) == e["start_time"] and m.group(3) in ("-06:00", None):
+                            ld_ok.append(u)
+                        else:
+                            conflict = f"{u} says {sd}"
+            thin = [u for u, t in pages.items() if len(t) < 800]
+            if thin:  # JS pages: read them in a real browser
+                import asyncio
+                for u, t in asyncio.run(R.fetch_rendered(thin)).items():
+                    pages[u] = fold(t or "")
+            got = None
+            for kind, pats in (("date", date_pats), ("weekly", week_pats)):  # a dated page beats a weekly one
+                for u, t in pages.items():
+                    if sum(w in t for w in words) >= min(2, len(words)) and any(re.search(p, t) for p in pats):
+                        got = (u, kind); break
+                if got: break
+            if not got and ld_ok:
+                got = (ld_ok[0], "date (structured data)")
+            if conflict:  # hidden data disagrees; only the page's visible date AND time can overrule it
+                h12, mm = int(e["start_time"][:2]) % 12 or 12, e["start_time"][3:]
+                ap = "p ?m" if int(e["start_time"][:2]) >= 12 else "a ?m"
+                tpat = rf"\b{h12}([: ]{mm})?\s*{ap}\b|\b{e['start_time'][:2]}[: ]{mm}\b"  # page text may lose the colon
+                vis = [u for u, t in pages.items() if any(re.search(p, t) for p in date_pats) and re.search(tpat, t.replace(".", ""))]
+                print("   hidden-data conflict:", conflict, "| visible page states the time:" if vis else "| NOT overruled", vis[:1])
+                if not vis: got = None
+            report.append({"id": pid, "ok": bool(got), "how": got})
+            print(("ok  " if got else "MISS"), e["date"], e["title"][:44], "|", got[1] + " " + got[0][:60] if got else e["sources"])
+            if not got: fails.append(pid)
+    json.dump(report, open("cards/live_check.json", "w", encoding="utf-8"), indent=1)
+    print(f"live {len(report) - len(fails)}/{len(report)}"); sys.exit(0 if not fails else 1)

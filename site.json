@@ -1,0 +1,5 @@
+{
+ "url": "https://districtofryan.github.io/pvgays/",
+ "domain": null,
+ "note": "When pvgays.com points at GitHub Pages, set url to https://pvgays.com/ and domain to pvgays.com, then run python site_files.py"
+}

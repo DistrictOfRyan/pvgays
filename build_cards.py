@@ -1,0 +1,156 @@
+"""PV Gays weekly social cards for the week in week.py (picks from data/picks/<monday>.json, see picks.py).
+
+Same shape as the Tulsa Gays carousel: a cover with the event of the week, one card per day with three picks
+(the day's top pick boxed, drawn in start-time order so the box lands wherever the pick falls), and a closing card.
+Every event is referenced by its id in data/week_events.json; titles, times, venues and prices are read from that
+record. The only hand-written text is the one-line pitch, and each pitch says only what the event's own listing says
+(check_cards.py live re-reads each listing page before the cards are shown to anyone).
+
+  python build_cards.py            -> cards/cards.html + cards/cards.json
+"""
+import html, json, os, re, sys
+from datetime import date
+from urllib.parse import urlparse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "cards")
+sys.path.insert(0, HERE)
+import week as WK  # noqa: E402
+import picks as PK  # noqa: E402
+START = WK.week_start()
+DAYS7 = [d.isoformat() for d in WK.window()]
+WEEK = [e for e in json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8")) if e["date"] in DAYS7]
+BY_ID = {e["id"]: e for e in WEEK}
+PFILE = PK.load()
+if not PFILE:
+    raise SystemExit("no picks file for %s: run `python picks.py --draft` first, then edit it" % START)
+# (id, display title or None, venue line or None, pitch, top pick)
+PICKS = {d: [(p["id"], p.get("title"), p.get("venue"), p["pitch"], bool(p.get("top"))) for p in rows]
+         for d, rows in PFILE["days"].items()}
+FESTIVE = any(d.month == 12 or (d.month == 1 and d.day <= 6) for d in WK.window())  # papel picado season
+
+TIERS = [(5, "Súper gay"), (4, "Bien queer"), (3, "Amigable"), (2, "Abierto"), (1, "General")]
+VENUE_FIX = {"The Palm Cabaret and Bar": "The Palm Cabaret", "Sanctuary - PV": "Sanctuary", "Pez Luna": "Pez Luna, La Vena"}
+DOW = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+esc = html.escape
+SEAHORSE = ('<svg viewBox="0 0 24 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M9 3C11 1.2 14.2 1.4 15.4 3.6L20.6 4.6C21.4 4.8 21.4 5.9 20.6 6.1L15.6 7.2C15.4 8.6 14.6 9.8 13.6 10.6C16.4 12 17.6 14.8 17 17.8C16.4 20.6 14 22.6 11.4 23.4C10.2 23.8 9.6 24.8 10.2 25.8C10.8 26.8 12.4 26.8 13 25.8C13.4 25.2 14.4 25.4 14.4 26.2C14.4 28.4 12.2 29.8 10 29.4C7.4 29 6.2 26.4 7 24.2C7.6 22.6 8.8 21.6 9.8 20.6C11.2 19.2 11.4 17 10 15.6C8.6 14.2 7.4 12.4 7.6 10.4L6 9.2C5.4 8.8 5.8 7.8 6.6 8L7.8 8.2C7.6 6.2 7.8 4.2 9 3ZM12.2 4.2A1.1 1.1 0 1 0 12.21 4.2Z"/>'
+            '<path fill="currentColor" d="M9.6 14.8L5.4 15.2L5.8 17.2L9.9 16.9ZM9.9 17.6L6 18.4L6.6 20.2L9.8 19.4Z"/></svg>')
+
+
+def horses(n, big=False):
+    lab = dict(TIERS)[n]
+    icons = "".join(f'<i class="{"on" if k < n else "off"}">{SEAHORSE}</i>' for k in range(5))
+    return f'<span class="sh s{n}{" big" if big else ""}">{icons}<b>{esc(lab)}</b></span>'
+
+
+def host(u):
+    return urlparse(u).hostname.replace("www.", "")
+
+
+def best_source(e):  # the venue's own page when there is one, else the first listing
+    own = [u for u in e["sources"] if not re.search(r"gayguidevallarta|gaypv|eventbrite|allevents|showmepv|meetup|outandabout", u)]
+    return (own or e["sources"])[0]
+
+
+def papel(seed):
+    """A string of papel picado across the top: pink and cream flags with cut-out stars and a zigzag band. Holiday season only."""
+    if not FESTIVE:
+        return '<svg class="papel" viewBox="0 0 1080 130" aria-hidden="true"></svg>'
+    n, W = 12, 1080
+    sag = lambda x: 16 + 22 * (1 - ((x / W) * 2 - 1) ** 2)  # the string droops in the middle
+    flags = []
+    for i in range(n):
+        w = W / n
+        x0, fw, fh = i * w + 7, w - 14, 66
+        y0 = sag(x0 + fw / 2)
+        cx, cy = x0 + fw / 2, y0 + 36
+        col = "var(--pink)" if (i + seed) % 2 == 0 else "var(--cream)"
+        zig = "".join(f'<path d="M{x0 + 6 + k * (fw - 12) / 5:.1f},{y0 + 7:.1f} l{(fw - 12) / 10:.1f},8 l{(fw - 12) / 10:.1f},-8 Z"/>' for k in range(5))
+        star = (f'<rect x="{cx - 10:.1f}" y="{cy - 10:.1f}" width="20" height="20"/>'
+                f'<rect x="{cx - 10:.1f}" y="{cy - 10:.1f}" width="20" height="20" transform="rotate(45 {cx:.1f} {cy:.1f})"/>')
+        dots = "".join(f'<circle cx="{cx + dx:.1f}" cy="{cy:.1f}" r="2.6"/>' for dx in (-fw * .38, fw * .38))
+        edge = " ".join(f"L{x0 + fw * k / 8:.1f},{y0 + fh - (6 if k % 2 else 0):.1f}" for k in range(8, -1, -1))
+        flags.append(f'<g><path d="M{x0:.1f},{y0:.1f} L{x0 + fw:.1f},{y0:.1f} {edge} Z" fill="{col}" fill-opacity=".92"/>'
+                     f'<g fill="#0b0a0f">{zig}{star}{dots}</g><circle cx="{cx:.1f}" cy="{cy:.1f}" r="4.5" fill="{col}"/></g>')
+    string = " ".join(f"L{k * W / 48:.1f},{sag(k * W / 48):.1f}" for k in range(49))
+    return (f'<svg class="papel" viewBox="0 0 1080 130" aria-hidden="true"><path d="M{string[1:]}" fill="none" '
+            f'stroke="var(--cream)" stroke-opacity=".45" stroke-width="1.6"/>{"".join(flags)}</svg>')
+
+
+SKY = open(os.path.join(HERE, "docs", "skyline.svg"), encoding="utf-8").read().replace('class="pv-skyline"', 'class="sky"')
+
+
+def ev_block(e, title, venue, pitch, top):
+    price = e["price"] or ""
+    m = re.match(r"(\d{1,2}(?::\d\d)?)\s*(am|pm)", e["time_label"].lower())
+    tl_html = f'<b>{m.group(1)}</b><small>{m.group(2).upper()}</small>' if m else esc(e["time_label"])
+    v = venue or VENUE_FIX.get(e["venue"], e["venue"])
+    return (f'<article class="ev{" top" if top else ""}" data-id="{esc(e["id"])}">'
+            f'{"<span class=tag>Top pick</span>" if top else ""}'
+            f'<div class="tm">{tl_html}</div><div class="bd"><h3>{esc(title)}</h3>'
+            f'<div class="where">{esc(v)}{(" · " + esc(price)) if price else ""}</div>'
+            f'<p>{esc(pitch)}</p><div class="meta">{horses(e["score"])}<span class="src">{esc(host(best_source(e)))}</span></div></div></article>')
+
+
+def build():
+    os.makedirs(OUT, exist_ok=True)
+    cards, manifest = [], []
+    days = sorted(PICKS)
+    E = PFILE["eotw"]
+    eotw = BY_ID[E["id"]]
+    et = E.get("title") or eotw["title"]
+    eh = esc(et.split(": ", 1)[0]) + (": <em>%s</em>" % esc(et.split(": ", 1)[1]) if ": " in et else "")
+    ed = date.fromisoformat(eotw["date"])
+    ewhere = E.get("where") or "%s · %s, %s %d · %s" % (VENUE_FIX.get(eotw["venue"], eotw["venue"]), DOW[ed.weekday()],
+                                                        WK.MONTH_ABBR[ed.month - 1], ed.day, eotw["time_label"])
+    total = len(WEEK)
+    hosts = len({host(u) for e in WEEK for u in e["sources"]})
+    # cover
+    cards.append(f'''<section class="card cover" id="c0">{papel(0)}
+  <div class="eyebrow">Your queer week in Puerto Vallarta</div>
+  <h1 class="wm">PV <span>Gays</span></h1>
+  <div class="dates">{esc(WK.label())}</div>
+  <p class="lede"><b>{total}</b> events this week, from {hosts} calendars. Here are the three we'd pick each day.</p>
+  <div class="eotw"><span class="tag">Event of the week</span>
+    <h2>{eh}</h2>
+    <div class="where">{esc(ewhere)}</div>
+    <p>{esc(E["pitch"])}</p>
+    <div class="meta">{horses(eotw["score"])}<span class="src">{esc(host(best_source(eotw)))}</span></div></div>
+  <div class="legend">{"".join(f'<div>{horses(n)}</div>' for n, _ in TIERS)}</div>
+  {SKY}
+</section>''')
+    manifest.append({"card": "cover", "events": [eotw["id"]]})
+    for i, d in enumerate(days):
+        dt = date.fromisoformat(d)
+        rows = [(BY_ID[pid], t or BY_ID[pid]["title"], v, p, top) for pid, t, v, p, top in PICKS[d]]
+        rows.sort(key=lambda r: r[0]["start_time"] or "99")  # time order; the box goes wherever the pick falls
+        more = sum(1 for e in WEEK if e["date"] == d) - len(rows)
+        cards.append(f'''<section class="card day" id="c{i + 1}">{papel(i + 1)}
+  <header><div class="eyebrow">PV Gays · the week</div><h2 class="dow">{DOW[dt.weekday()]}</h2>
+  <div class="dd">{WK.MONTHS[dt.month - 1]} {dt.day}</div></header>
+  <div class="evs">{"".join(ev_block(*r) for r in rows)}</div>
+  <footer><span><b>+{more}</b> more {DOW[dt.weekday()]} in the full guide</span><span class="wm-s">PV <i>Gays</i></span></footer>
+  {SKY}
+</section>''')
+        manifest.append({"card": DOW[dt.weekday()].lower(), "date": d, "more": more,
+                         "events": [r[0]["id"] for r in rows], "top": [r[0]["id"] for r in rows if r[4]][0],
+                         "copy": [{"id": r[0]["id"], "title": r[1], "pitch": r[3]} for r in rows]})
+    stats = json.load(open(os.path.join(HERE, "data", "week_stats.json"), encoding="utf-8"))
+    cards.append(f'''<section class="card close" id="c8">{papel(8)}
+  <div class="eyebrow">That's the week</div>
+  <h2 class="big"><b>{total}</b> events.<br><b>{hosts}</b> calendars.<br><em>One list.</em></h2>
+  <p class="lede">Every drag show, pool party, bingo night and support group we could find from Monday to Sunday, each one linked to the page it came from.</p>
+  <p class="fine">We read {stats["raw"]} listings to get here. {stats["promo_or_not_queer"]} were ads and specials, or tours, classes and other listings at places that aren't queer, so they're not on it.</p>
+  <p class="send">Save this. Send it to whoever lands Thursday.</p>
+  {SKY}
+</section>''')
+    manifest.append({"card": "closing", "events": []})
+    page = open(os.path.join(HERE, "cards_template.html"), encoding="utf-8").read().replace("%%CARDS%%", "\n".join(cards))
+    open(os.path.join(OUT, "cards.html"), "w", encoding="utf-8").write(page)
+    json.dump(manifest, open(os.path.join(OUT, "cards.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(cards)} cards -> cards/cards.html")
+
+
+if __name__ == "__main__":
+    build()

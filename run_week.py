@@ -1,0 +1,122 @@
+"""One command for the weekly PV Gays build. Nothing here posts or sends anything.
+
+  python run_week.py              scrape all three lanes, merge, draft picks if none exist, build site + cards, run checks
+  python run_week.py --no-scrape  rebuild from the data already on disk (after editing data/picks/<monday>.json)
+  python run_week.py --publish    also commit docs/ and push it to GitHub Pages, only if every check passed
+
+Week: the Monday after today in Puerto Vallarta, or PV_WEEK_START=YYYY-MM-DD / --start YYYY-MM-DD.
+Logs go to logs/<monday>/. Exit code 0 only when every check passed.
+"""
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import week as WK  # noqa: E402
+
+START = WK.week_start().isoformat()
+os.environ["PV_WEEK_START"] = START  # every child script builds the same week
+os.environ["PYTHONIOENCODING"] = "utf-8"
+LOG = os.path.join(HERE, "logs", START)
+os.makedirs(LOG, exist_ok=True)
+PY = sys.executable
+SCRAPERS = ["ggv", "venues", "aggregators"]
+MIN_EVENTS = 150  # a normal winter week has 350+; under 150 means a source broke, so nothing is published
+
+
+def run(name, args, timeout=1800):
+    t0 = time.time()
+    with open(os.path.join(LOG, name + ".log"), "w", encoding="utf-8") as f:
+        rc = subprocess.call([PY] + args, cwd=HERE, stdout=f, stderr=subprocess.STDOUT, timeout=timeout)
+    tail = open(os.path.join(LOG, name + ".log"), encoding="utf-8", errors="replace").read().strip().splitlines()[-1:]
+    print(f"{'ok  ' if rc == 0 else 'FAIL'} {name:<14} {time.time() - t0:5.0f}s  {tail[0][:150] if tail else ''}")
+    return rc
+
+
+def scrape():
+    procs = {}
+    for s in SCRAPERS:
+        f = open(os.path.join(LOG, "scrape_" + s + ".log"), "w", encoding="utf-8")
+        procs[s] = (subprocess.Popen([PY, os.path.join("scrapers", s + ".py")], cwd=HERE, stdout=f, stderr=subprocess.STDOUT), f)
+    bad = []
+    for s, (p, f) in procs.items():
+        rc = p.wait(timeout=2400)
+        f.close()
+        raw = os.path.join(HERE, "data", "week_raw", s + ".json")
+        n = len(json.load(open(raw, encoding="utf-8")).get("events", [])) if os.path.exists(raw) else 0
+        days = {e["date"] for e in json.load(open(raw, encoding="utf-8")).get("events", [])} if n else set()
+        ok = rc == 0 and n > 0 and all(d >= START for d in days)
+        print(f"{'ok  ' if ok else 'FAIL'} scrape {s:<11} rc={rc} rows={n} days={len(days)}")
+        if not ok:
+            bad.append(s)
+    return bad
+
+
+def main():
+    print(f"PV Gays week {START} ({WK.label()})")
+    results = {}
+    if "--no-scrape" not in sys.argv:
+        bad = scrape()
+        if bad:
+            print("a scraper failed (%s); fix it before building, logs in %s" % (", ".join(bad), LOG))
+            return 2
+    results["merge"] = run("merge", ["merge_week.py"])
+    week = json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8"))
+    inweek = [e for e in week if START <= e["date"] <= WK.window()[-1].isoformat()]
+    print(f"     week has {len(inweek)} events in {START}..{WK.window()[-1]} (of {len(week)})")
+    if len(inweek) < MIN_EVENTS:
+        print(f"FAIL only {len(inweek)} events; a normal week has 350+. Not building.")
+        return 3
+    if not os.path.exists(os.path.join(HERE, "data", "picks", START + ".json")):
+        results["picks"] = run("picks", ["picks.py", "--draft"])
+    results["site"] = run("site", ["build_site.py"])
+    results["cards"] = run("cards", ["build_cards.py"])
+    results["render"] = run("render", ["render_cards.py"], timeout=600)
+    for mode in ("files", "data", "fit", "copy", "live"):
+        results["check_" + mode] = run("check_" + mode, ["check_cards.py", mode], timeout=1200)
+    results["check_site"] = run("check_site", ["check_v2.py", "week"])
+    picks = json.load(open(os.path.join(HERE, "data", "picks", START + ".json"), encoding="utf-8"))
+    if picks.get("status") == "draft":
+        print("NOTE picks are still the automatic draft: rewrite the pitches and set status to final before publishing")
+    failed = [k for k, v in results.items() if v != 0]
+    json.dump({"week_start": START, "results": results, "failed": failed, "picks_status": picks.get("status"),
+               "events": len(inweek), "at": time.strftime("%Y-%m-%d %H:%M")},
+              open(os.path.join(LOG, "summary.json"), "w"), indent=1)
+    if failed:
+        print("FAILED:", ", ".join(failed), "| logs:", LOG)
+        return 1
+    if "--publish" in sys.argv:
+        if picks.get("status") != "final":
+            print("not publishing: picks file is not final")
+            return 4
+        return publish()
+    print("all checks passed; nothing published (pass --publish to push docs/)")
+    return 0
+
+
+def publish():
+    # the cards live in docs/cards/ so the site can show this week's deck; PNGs only, the HTML stays local
+    dst = os.path.join(HERE, "docs", "cards")
+    os.makedirs(dst, exist_ok=True)
+    for f in os.listdir(dst):
+        os.remove(os.path.join(dst, f))
+    for f in sorted(os.listdir(os.path.join(HERE, "cards"))):
+        if f.startswith("pv-gays-0") and f.endswith(".png"):
+            shutil.copy2(os.path.join(HERE, "cards", f), dst)
+    subprocess.check_call([PY, "site_files.py"], cwd=HERE)
+    subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json"], cwd=HERE)
+    if subprocess.call(["git", "diff", "--cached", "--quiet"], cwd=HERE) == 0:
+        print("nothing changed since the last publish")
+        return 0
+    subprocess.check_call(["git", "commit", "-q", "-m", "Week of %s" % WK.label()], cwd=HERE)
+    subprocess.check_call(["git", "push", "-q", "origin", "HEAD:main"], cwd=HERE)
+    print("published:", subprocess.check_output(["git", "rev-parse", "--short", "HEAD"], cwd=HERE).decode().strip())
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

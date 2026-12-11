@@ -1,0 +1,10 @@
+__pycache__/
+logs/
+cards/
+research/
+tmp/
+*.pyc
+.env
+scrapers/.cache_aggregators/
+data/pv_master_before_reverify.json
+tools/launch_checks.py
