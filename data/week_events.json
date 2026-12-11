@@ -978,6 +978,29 @@
   "id": "2026-12-14-18-00-el-sonador-happy-hour"
  },
  {
+  "title": "The Red Bingo with Wendy Warhol",
+  "date": "2026-12-14",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "The Red Door",
+  "address": "Hamburgo 156-C",
+  "neighborhood": "Versalles & inland",
+  "price": "",
+  "url": "https://www.instagram.com/p/DgIffTOkXwQ/",
+  "sources": [
+   "https://www.instagram.com/p/DgIffTOkXwQ/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Drag bingo in Versalles hosted by Wendy Warhol, with prizes and happy-hour cocktails. Happy hour runs 5 to 8pm, so the cards and the drinks line up; it started Nov 30 and plays every Monday.",
+  "category": "games",
+  "score": 4,
+  "score_reason": "Venue score from the directory: The Red Door.",
+  "pick": false,
+  "id": "2026-12-14-18-00-the-red-door-the-red-bingo-with-wendy-warhol"
+ },
+ {
   "title": "Chinese Workshop - Online Format",
   "date": "2026-12-14",
   "start_time": "18:00",
@@ -2488,6 +2511,29 @@
   "id": "2026-12-15-18-00-blue-chairs-hot-gogos"
  },
  {
+  "title": "Christmas Wishes 2026 (fundraiser at Villa Tita)",
+  "date": "2026-12-15",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Villa Tita & Casitas",
+  "address": "",
+  "neighborhood": "Amapas & Conchas Chinas",
+  "price": "$2,000 MXN per person",
+  "url": "https://outandaboutpv.com/broadway-american-idol-and-star-trek-stars-headline-christmas-wishes-fundraiser-at-villa-tita-casitas/",
+  "sources": [
+   "https://outandaboutpv.com/broadway-american-idol-and-star-trek-stars-headline-christmas-wishes-fundraiser-at-villa-tita-casitas/"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "The Dec. 15 celebration at Villa Tita returns for its second year, bringing an international entertainment lineup together to support two local organizations serving children A little Broadway, a little Hollywood and a lot of holiday...",
+  "category": "charity",
+  "score": 4,
+  "score_reason": "Venue score from the directory: Villa Tita & Casitas.",
+  "pick": false,
+  "id": "2026-12-15-18-00-villa-tita-and-casitas-christmas-wishes-2026-fundraiser-at-villa-tita"
+ },
+ {
   "title": "Happy Hour",
   "date": "2026-12-15",
   "start_time": "18:00",
@@ -2557,29 +2603,6 @@
   "id": "2026-12-15-18-00-whiskey-kitchen-tuesday-music-bingo"
  },
  {
-  "title": "Christmas Wishes 2026 (fundraiser at Villa Tita)",
-  "date": "2026-12-15",
-  "start_time": "18:00",
-  "time_label": "6pm",
-  "venue": "Villa Tita & Casitas",
-  "address": "",
-  "neighborhood": "Amapas & Conchas Chinas",
-  "price": "$2,000 MXN per person",
-  "url": "https://outandaboutpv.com/broadway-american-idol-and-star-trek-stars-headline-christmas-wishes-fundraiser-at-villa-tita-casitas/",
-  "sources": [
-   "https://outandaboutpv.com/broadway-american-idol-and-star-trek-stars-headline-christmas-wishes-fundraiser-at-villa-tita-casitas/"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "The Dec. 15 celebration at Villa Tita returns for its second year, bringing an international entertainment lineup together to support two local organizations serving children A little Broadway, a little Hollywood and a lot of holiday...",
-  "category": "charity",
-  "score": 2,
-  "score_reason": "Listed on a gay guide's calendar; nothing in the listing itself is queer.",
-  "pick": false,
-  "id": "2026-12-15-18-00-villa-tita-and-casitas-christmas-wishes-2026-fundraiser-at-villa-tita"
- },
- {
   "title": "Drawing for Beginners",
   "date": "2026-12-15",
   "start_time": "18:30",
@@ -2601,6 +2624,29 @@
   "score_reason": "Venue score from the directory: Vallarta Gay+ Community Center (VGCC).",
   "pick": false,
   "id": "2026-12-15-18-30-vallarta-gay-community-center-drawing-for-beginners"
+ },
+ {
+  "title": "Crazy Señoritas: Surviving 2026",
+  "date": "2026-12-15",
+  "start_time": "18:30",
+  "time_label": "6:30pm",
+  "venue": "Luna Lounge",
+  "address": "Av. México 27, Centro, Bucerías",
+  "neighborhood": "Centro",
+  "price": "MXN 1,300 per person",
+  "url": "https://lunaloungebucerias.com/shows/crazy-senoritas",
+  "sources": [
+   "https://lunaloungebucerias.com/shows/crazy-senoritas"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Luna Lounge's longest-running and most outrageous production is back with a brand-new show for 2026/27, packed with music, fabulous costumes, hilarious comedy and the unforgettable audience interaction that has made Crazy Señoritas a Luna tradition.",
+  "category": "arts",
+  "score": 4,
+  "score_reason": "Venue score from the directory: Luna Lounge.",
+  "pick": false,
+  "id": "2026-12-15-18-30-luna-lounge-crazy-senoritas-surviving-2026"
  },
  {
   "title": "Branden & James – The Beatles & Coldplay: Reimagined",
@@ -2793,6 +2839,29 @@
   "score_reason": "Listed on a gay guide's calendar; nothing in the listing itself is queer.",
   "pick": false,
   "id": "2026-12-15-20-00-explanada-del-centro-cultural-cuale-the-night-of-the-great-miracle-a-trad"
+ },
+ {
+  "title": "Strip Down Bingo",
+  "date": "2026-12-15",
+  "start_time": "20:30",
+  "time_label": "8:30pm",
+  "venue": "STUDS Bear & Leather Bar",
+  "address": "Basilio Badillo 283",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DeLbrfbREtp/",
+  "sources": [
+   "https://www.instagram.com/reel/DeLbrfbREtp/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Tuesday drag bingo at the bear and leather bar, hosted by Tia Gloria, with prizes from local sponsors. First game at 8:30pm; come a little early to grab cards and a 2x1 drink before happy hour ends at 8.",
+  "category": "bear",
+  "score": 5,
+  "score_reason": "Venue score from the directory: STUDS Bear & Leather Bar.",
+  "pick": false,
+  "id": "2026-12-15-20-30-studs-bear-and-leather-bar-strip-down-bingo"
  },
  {
   "title": "A Very Diva Christmas 2",
@@ -5856,6 +5925,29 @@
   "id": "2026-12-17-16-00-nacho-daddy-happy-hour"
  },
  {
+  "title": "Cuates · LGBTQ+ Sunset Yacht Cruise",
+  "date": "2026-12-17",
+  "start_time": "17:00",
+  "time_label": "5pm",
+  "venue": "Cuates LGBTQ+ Sunset Yacht Cruise",
+  "address": "Marina Vallarta (meeting point sent after booking)",
+  "neighborhood": "Marina Vallarta",
+  "price": "USD 159 per person",
+  "url": "https://sailorgay.com/book/cuates/?date=2026-12-17",
+  "sources": [
+   "https://sailorgay.com/book/cuates/?date=2026-12-17"
+  ],
+  "lanes": [
+   "venues"
+  ],
+  "description": "A curated LGBTQ+ sunset cruise for 12 guests on a 48-foot private yacht on Banderas Bay: welcome cocktail, premium open bar, bites made on board. Twelve places a sailing, LGBTQ+ and 18+; a USD 40 deposit holds a spot.",
+  "category": "tour",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
+  "pick": false,
+  "id": "2026-12-17-17-00-cuates-lgbtq-sunset-yacht-cruise-cuates-lgbtq-sunset-yacht-cruise"
+ },
+ {
   "title": "Delilah Beaucoup - Love, Lies & The Lush Life at Daddy's",
   "date": "2026-12-17",
   "start_time": "17:00",
@@ -6213,6 +6305,29 @@
   "score_reason": "Venue score from the directory: Coco Cabaret.",
   "pick": false,
   "id": "2026-12-17-19-00-coco-cabaret-hedda-lettuce-in-hedda-s-here"
+ },
+ {
+  "title": "Trans Support Group (Grupo de Apoyo para Personas Trans)",
+  "date": "2026-12-17",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Vallarta Gay + Community Center",
+  "address": "Morelos 101, Local 3B",
+  "neighborhood": "Centro",
+  "price": "",
+  "url": "https://www.instagram.com/p/Dgf2MUGxzSN/",
+  "sources": [
+   "https://www.instagram.com/p/Dgf2MUGxzSN/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "A free, confidential weekly circle for trans and nonbinary people at the community center, open to anyone at any stage of their process.",
+  "category": "trans",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
+  "pick": false,
+  "id": "2026-12-17-19-00-vallarta-gay-community-center-trans-support-group-grupo-de-apoyo-para-per"
  },
  {
   "title": "8-Ball Pool Tournament",
