@@ -68,6 +68,8 @@ def main():
     # otherwise only what his last two lists both show. Runs after the scrapers so it can leave
     # a venue to its own calendar.
     results["burly"] = run("burly", [os.path.join("scrapers", "burly.py"), "lane", "--week", START])
+    # Venues whose own website posts a weekly schedule (the Eagle first). Light, so it runs every build.
+    results["venue_sites"] = run("venue_sites", [os.path.join("scrapers", "venue_sites.py"), "--week", START])
     results["merge"] = run("merge", ["merge_week.py"])
     week = json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8"))
     inweek = [e for e in week if START <= e["date"] <= WK.window()[-1].isoformat()]

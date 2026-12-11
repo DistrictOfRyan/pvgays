@@ -149,14 +149,16 @@
   let active = "";
   $("#chips").innerHTML = [`<button class="chip" data-s="" aria-pressed="true">Everything<span class="c">${live.length}</span></button>`]
     .concat(order.filter((s) => counts[s]).map((s) => `<button class="chip" data-s="${esc(s)}" aria-pressed="false">${esc(s)}<span class="c">${counts[s]}</span></button>`)).join("");
-  const hoods = [...new Set(live.map((e) => e.neighborhood).filter(Boolean))].sort();
-  $("#hood").innerHTML += hoods.map((h) => `<option>${esc(h)}</option>`).join("");
+  const hoodCount = {};
+  live.forEach((e) => { if (e.area) hoodCount[e.area] = (hoodCount[e.area] || 0) + 1; });
+  $("#hood").innerHTML += (CONFIG.areas || []).filter((a) => hoodCount[a]).map((a) => `<option value="${esc(a)}">${esc(a)} (${hoodCount[a]})</option>`).join("");
   $("#dir-kicker").textContent = CONFIG.dir_kicker;
 
   function card(e) {
-    const where = [e.venue_label && e.venue_label !== e.name ? e.venue_label : "", e.address, e.neighborhood].filter(Boolean).join(" · ");
+    const where = [e.venue_label && e.venue_label !== e.name ? e.venue_label : "", e.address, e.neighborhood || e.area].filter(Boolean).join(" · ");
     return `<article class="card"><div class="top"><h4>${esc(e.name)}</h4>${seahorses(e.score, e.score_reason)}</div>
       ${where ? `<div class="where">${esc(where)}</div>` : ""}${e.when ? `<div class="when">${esc(e.when)}</div>` : ""}
+      ${e.day_pass ? `<div class="dp">${esc(e.day_pass)}</div>` : ""}
       <p>${esc(brief(e.description, 230))}</p>${ownLinks(e)}
       <div class="foot"><span class="tag">${esc(e.section)}</span>${e.obscure ? '<span class="tag cutt">Deep cut</span>' : ""}
       ${e.status === "unverified" ? '<span class="tag unv" title="${esc(e.unv_reason || "Listings are thin or out of date.")}">Unconfirmed</span>' : ""}
@@ -166,9 +168,9 @@
   function render() {
     const q = $("#q").value.trim().toLowerCase(), hood = $("#hood").value, min = +$("#minsh").value;
     const deep = $("#deeponly").checked;
-    const rows = live.filter((e) => (!active || e.section === active) && (!hood || e.neighborhood === hood) && e.score >= min &&
+    const rows = live.filter((e) => (!active || e.section === active) && (!hood || e.area === hood) && e.score >= min &&
       (!deep || e.obscure) &&
-      (!q || [e.name, e.description, e.when, e.neighborhood, e.address, e.section, e.subcategory].join(" ").toLowerCase().includes(q)));
+      (!q || [e.name, e.description, e.when, e.neighborhood, e.area, e.day_pass, e.address, e.section, e.subcategory].join(" ").toLowerCase().includes(q)));
     rows.sort((a, b) => order.indexOf(a.section) - order.indexOf(b.section) || b.score - a.score || (a.status === "unverified") - (b.status === "unverified") || a.name.localeCompare(b.name));
     if (!active && !q) { // deal sections like cards so the first screen isn't all bars
       const piles = order.map((s) => rows.filter((e) => e.section === s));

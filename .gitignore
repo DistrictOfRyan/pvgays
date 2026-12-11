@@ -12,3 +12,6 @@ tools/launch_checks.py
 
 # Burly Bottom Designs Reels and the slides cut from them (large, re-fetchable)
 data/week_raw/burly/
+
+# weekly Instagram digests: local working notes (copies of venues' captions)
+data/ig_watch/

@@ -1,0 +1,68 @@
+{
+ "about": "Events a queer venue announced on its own Instagram, checked by hand against the post. The venue_sites lane reads this file every week and keeps only rows inside the week being built. Each row needs the post URL and the exact words that give the date and time. Add rows from tools/ig_venue_watch.py's weekly digest. Started 2026-12-11.",
+ "rows": [
+  {
+   "title": "Karaoke Sundays with Fernandrag",
+   "venue": "The Red Door",
+   "address": "Hamburgo 156-C",
+   "neighborhood": "Versalles",
+   "dates": [
+    "2026-12-20"
+   ],
+   "start_time": "20:00",
+   "category_hint": "music",
+   "description": "Karaoke night hosted by drag queen Fernandrag at a proudly gay bar in Versalles; sing a song and get a free tequila shot. Starts after the 5 to 8pm happy hour.",
+   "url": "https://www.instagram.com/reel/DgzEoOaNZ4K/",
+   "posted": "2026-12-11",
+   "quote": "Karaoke Sundays, hosted by fernan_drag ... Every Sunday ... Starting at 8 PM ... Hamburgo 156C, Versalles",
+   "weekly": "sun",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "COSMOSIS: Tromba Vetusta live",
+   "venue": "Elixir Mixology Bar",
+   "address": "Basilio Badillo 419",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2026-12-15",
+    "2026-12-30"
+   ],
+   "start_time": "20:00",
+   "category_hint": "music",
+   "description": "Costa Rican duo Alejandra Matus and Dabit Azofeifa mix tango, bolero, swing and folk with theater. Reservations encouraged by WhatsApp 322 267 0148.",
+   "url": "https://www.instagram.com/p/Dgvvm9MM4h0/",
+   "posted": "2026-12-09",
+   "quote": "TWO SPECIAL PERFORMANCES ~December 15 · 8 PM ~December 30 · 8 PM ... 419 Basilio Badillo"
+  },
+  {
+   "title": "Weekend Talent Brunch",
+   "venue": "Jardin Cafe Lounge",
+   "address": "Lazaro Cardenas 326",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": null,
+   "category_hint": "food-brunch",
+   "description": "Brunch with a live performer every Saturday and Sunday at Jardin, across from La Catrina Cantina. The post gives no start time, so check their Instagram.",
+   "url": "https://www.instagram.com/reel/Dgb984iBZ0C/",
+   "posted": "2026-12-02",
+   "quote": "don't forget our regular weekend Talent brunches every Saturday & Sunday!",
+   "weekly": "sat,sun",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Purple Guns",
+   "venue": "Awaysis Bar & Restaurant",
+   "address": "",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "15:00",
+   "category_hint": "music",
+   "description": "Purple Guns play Awaysis' Thursday afternoon party; Awaysis calls itself the bar for everyone.",
+   "url": "https://www.instagram.com/reel/DgyP9FjKE_8/",
+   "posted": "2026-12-10",
+   "quote": "Purple GUNS get the party started at Awaysis every Thursday at 3:00.",
+   "weekly": "thu",
+   "until": "2027-01-31"
+  }
+ ]
+}

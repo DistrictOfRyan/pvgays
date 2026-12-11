@@ -30,7 +30,7 @@ CATS = {
 }
 HINT = {"drag-cabaret": "drag", "music": "music", "party-club": "party", "pool-beach": "pool", "boat": "tour",
         "community-support": "community", "sports-fitness": "fitness", "arts-film": "arts", "food-brunch": "food",
-        "women-sapphic": "women", "trans": "trans", "bear-leather": "bear", "holiday": "holiday", "other": "other"}
+        "women-sapphic": "women", "trans": "trans", "bear-leather": "bear", "holiday": "holiday", "classes": "classes", "other": "other"}
 SITE_CAT = {"Show": "drag", "Live Music": "music", "Party Event": "party", "Happy Hour": "bar", "Bar Special": "bar",
             "Tour": "tour", "Class": "classes", "Fundraising": "charity", "Film Screening": "arts", "Theater": "arts",
             "Art Gallery Showing": "arts", "12 Step Group": "community", "Contest": "party"}
@@ -76,13 +76,16 @@ def tokens(s):
 
 
 def price_fmt(p):
-    """One price style on the page: "$700 MXN", "$40 USD". Cents are dropped (rounded), thousands get commas."""
+    """One price style on the page: "$700 MXN", "$40 USD", thousands with commas. Real cents stay ("$111.75 USD");
+    only .00 is dropped, because rounding a published price changes it (2026-12-11)."""
     def money(n):
-        return f"{round(float(n.replace(',', ''))):,}"
-    p = re.sub(r"MX\$\s?([\d,]+(?:\.\d+)?)", lambda m: f"${money(m.group(1))} MXN", p)
-    p = re.sub(r"US\$\s?([\d,]+(?:\.\d+)?)", lambda m: f"${money(m.group(1))} USD", p)
-    p = re.sub(r"(?<![\$\d.,])([\d,]+(?:\.\d+)?) ?(MXN|USD|pesos)\b", lambda m: f"${money(m.group(1))} {'MXN' if m.group(2) == 'pesos' else m.group(2)}", p)
-    p = re.sub(r"\$([\d,]+\.\d+) ?(MXN|USD)", lambda m: f"${money(m.group(1))} {m.group(2)}", p)
+        v = float(n.replace(",", ""))
+        return f"{v:,.2f}" if round(v, 2) != round(v) else f"{round(v):,}"
+    num = r"(\d[\d,]*(?:\.\d+)?)"  # must start with a digit: a bare "," once crashed the build
+    p = re.sub(r"MX\$\s?" + num, lambda m: f"${money(m.group(1))} MXN", p)
+    p = re.sub(r"US\$\s?" + num, lambda m: f"${money(m.group(1))} USD", p)
+    p = re.sub(r"(?<![\$\d.,])" + num + r" ?(MXN|USD|pesos)\b", lambda m: f"${money(m.group(1))} {'MXN' if m.group(2) == 'pesos' else m.group(2)}", p)
+    p = re.sub(r"\$(\d[\d,]*\.\d+) ?(MXN|USD)", lambda m: f"${money(m.group(1))} {m.group(2)}", p)
     return p
 
 

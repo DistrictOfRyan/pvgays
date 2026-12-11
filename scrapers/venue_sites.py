@@ -1,0 +1,199 @@
+#!/usr/bin/env python
+"""PV Gays week lane `venue_sites`: gay venues whose OWN website publishes a weekly schedule.
+
+Why this lane exists: on 2026-12-11 the Eagle's whole weekly lineup (21 events: pickleball, yoga,
+drawing class, underwear, sling, leather, jockstrap and frat nights, Sunday Funday) was missing
+from the week, because nothing read eaglepuertovallarta.com/en/schedule. A venue's own schedule
+page beats any guide, so each one gets a parser here.
+
+A page usually shows its current week only. When it does not cover the week being built, its
+nights are carried to the same weekday and marked projected; the card says which week the venue
+published and to check their page.
+
+    python scrapers/venue_sites.py [--week YYYY-MM-DD]     rewrites data/week_raw/venue_sites.json
+"""
+import datetime as dt, html, json, os, re, sys, time, urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "data", "week_raw", "venue_sites.json")
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+sys.path.insert(0, ROOT)
+import week as WEEK  # noqa: E402
+
+MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def get(u):
+    r = urllib.request.Request(u, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
+    with urllib.request.urlopen(r, timeout=30) as x:
+        return x.read().decode("utf-8", "replace")
+
+
+def text(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def t24(s):
+    m = re.match(r"\s*(\d{1,2})(?::(\d\d))?\s*([ap])\.?\s*m", s.strip(), re.I)
+    if not m:
+        return None
+    return "%02d:%02d" % (int(m.group(1)) % 12 + (12 if m.group(3).lower() == "p" else 0), int(m.group(2) or 0))
+
+
+def label(t):
+    h, m = map(int, t.split(":"))
+    return "%d%s%s" % ((h % 12) or 12, ":%02d" % m if m else "", "pm" if h >= 12 else "am")
+
+
+def eagle_hint(title, desc):
+    s = (title + " " + desc).lower()
+    if re.search(r"pickleball|yoga", s):
+        return "sports-fitness"
+    if re.search(r"drawing|lingo|spanish|class", s):
+        return "classes"
+    if re.search(r"leather|sling|fetish|jockstrap|underwear|harness|gear", s):
+        return "bear-leather"
+    return "party-club"
+
+
+def eagle(year_hint, days=None):
+    """eaglepuertovallarta.com/en/schedule: <section aria-labelledby=mon> <h2>Monday, Dec 7</h2> <li><time/>title desc</li>"""
+    u = "https://eaglepuertovallarta.com/en/schedule"
+    page = get(u)
+    rows = []
+    for sec in re.findall(r"<section aria-labelledby=\"\w+\".*?</section>", page, re.S):
+        h = re.search(r"<h2[^>]*>([^<]+)</h2>", sec)
+        m = re.match(r"\s*\w+day,\s+([A-Za-z]{3})\w*\s+(\d{1,2})", text(h.group(1)) if h else "")
+        if not m:
+            continue
+        mon, day = MONTHS[m.group(1).lower()], int(m.group(2))
+        year = year_hint if abs(mon - dt.date.today().month) < 6 else (year_hint + 1 if mon < 6 else year_hint - 1)
+        d = dt.date(year, mon, day)
+        for li in re.findall(r"<li[^>]*>(.*?)</li>", sec, re.S):
+            tm = re.search(r"<time[^>]*>(.*?)</time>", li, re.S)
+            spans = [text(x) for x in re.findall(r"<span[^>]*>(.*?)</span>", li, re.S)]
+            if not tm or not spans:
+                continue
+            rows.append({"date": d, "start_time": t24(text(tm.group(1))), "title": spans[0],
+                         "desc": " ".join(spans[1:])})
+    return u, rows
+
+
+JETS_ITEMS = [  # FareHarbor items whose PUBLIC departures belong on the week (private charters never do)
+    (97393, "Jet's Public Naked Beach Tour (men only)",
+     "Men-only nude boat trip to a boat-access-only beach, with open bar and food. Check in from 10:30am at La Chachalaca "
+     "(Francisca Rodriguez 136), the boat leaves Los Muertos Pier at 11 and the day runs about six hours. Clothing optional, "
+     "18 and over; you need to be able to swim and climb a ladder.", "boat"),
+    (737838, "Jet's Sunset & Bioluminescence Plankton Tour",
+     "Public evening boat tour from Jet's, the gay-run outfit behind the naked beach tours; everyone welcome. Check in at "
+     "La Chachalaca (Francisca Rodriguez 136) 30 minutes before departure; about 2 to 3 hours on a 33-foot panga.", "boat"),
+]
+
+
+def jets(year_hint, days=None):
+    """Jet's Private Boat Tours' own FareHarbor booking calendar (public JSON the booking widget reads)."""
+    months = sorted({(d.year, d.month) for d in (days or [dt.date.today()])})
+    rows = []
+    for pk, title, desc, hint in JETS_ITEMS:
+        for y, mth in months:
+            cal = json.loads(get("https://fareharbor.com/api/v1/companies/jetsprivateboattours/items/%d/calendar/%d/%02d/" % (pk, y, mth)))
+            for wk in cal["calendar"]["weeks"]:
+                for day in wk["days"]:
+                    for a in day.get("availabilities") or []:
+                        if a.get("is_unlisted"):
+                            continue
+                        st, en = a["start_at"], a.get("end_at") or ""
+                        rows.append({"date": dt.date.fromisoformat(st[:10]), "start_time": st[11:16], "end_time": en[11:16] or None,
+                                     "title": title, "desc": desc + (" Jet's calendar says: %s." % a["headline"].strip().rstrip(".") if a.get("headline") else ""),
+                                     "hint": hint, "url": "https://fareharbor.com/embeds/book/jetsprivateboattours/items/%d/calendar/" % pk,
+                                     "price": "", "sold_out": bool(a.get("is_sold_out"))})
+    return "https://fareharbor.com/embeds/book/jetsprivateboattours/", rows
+
+
+VENUES = [
+    {"key": "eagle", "parse": eagle, "venue": "Eagle Puerto Vallarta", "short": "the Eagle", "address": "Camichín 221",
+     "neighborhood": "Zona Romantica", "queer_basis": "Gay leather bar and men's social club; its own weekly schedule",
+     "url": "https://eaglepuertovallarta.com/en/schedule", "hint": eagle_hint},
+    # Jet's posts exact departures (date + time) on its booking calendar, so it is never projected: a week with no
+    # public departure gets no rows. Added 2026-12-11 after the owner asked why the naked tours were missing.
+    {"key": "jets", "parse": jets, "venue": "Jet's Naked Beach Tour",  # exactly the directory name, so the merge finds its queer level (a longer label got the rows dropped) "short": "Jet's",
+     "address": "Check-in at La Chachalaca, Francisca Rodriguez 136", "neighborhood": "Zona Romantica",
+     "queer_basis": "Gay-run boat operator; the public naked beach tour is men only", "url": "https://jetsnakedbeach.com/",
+     "hint": lambda title, desc: "boat", "exact_only": True},
+]
+
+
+def main():
+    wk = sys.argv[sys.argv.index("--week") + 1] if "--week" in sys.argv else WEEK.window()[0].isoformat()
+    start = dt.date.fromisoformat(wk)
+    days = [start + dt.timedelta(days=i) for i in range(7)]
+    events, tried = [], []
+    for v in VENUES:
+        try:
+            src, rows = v["parse"](start.year, days)
+        except Exception as ex:
+            tried.append({"venue": v["venue"], "result": "failed: %s" % ex})
+            continue
+        pub = sorted({r["date"] for r in rows})
+        if not pub:
+            tried.append({"venue": v["venue"], "result": "page parsed, no dated rows"})
+            continue
+        covers = set(days) & set(pub)
+        mode = "published" if covers else "projected"
+        if not covers and v.get("exact_only"):
+            tried.append({"venue": v["venue"], "result": "no public departures listed for this week"})
+            continue
+        if not covers and (start - pub[-1]).days > 14:
+            tried.append({"venue": v["venue"], "result": "published week %s..%s is too old to carry" % (pub[0], pub[-1])})
+            continue
+        for r in rows:
+            if mode == "published" and r["date"] not in covers:
+                continue
+            target = r["date"] if mode == "published" else next(d for d in days if d.weekday() == r["date"].weekday())
+            note = "" if mode == "published" else (" On %s's own weekly schedule for %s %d to %d; check their page for changes."
+                                                    % (v["short"], pub[0].strftime("%b"), pub[0].day, pub[-1].day) if pub[0].month == pub[-1].month else
+                                                    " On %s's own weekly schedule for %s %d to %s %d; check their page for changes."
+                                                    % (v["short"], pub[0].strftime("%b"), pub[0].day, pub[-1].strftime("%b"), pub[-1].day))
+            if r.get("sold_out"):
+                note += " Sold out on the booking calendar; ask about the waitlist."
+            url = r.get("url") or v["url"]
+            events.append({
+                "title": r["title"], "date": target.isoformat(), "start_time": r["start_time"], "end_time": r.get("end_time"),
+                "time_label": label(r["start_time"]) if r["start_time"] else "", "venue": v["venue"],
+                "address": v["address"], "neighborhood": v["neighborhood"], "price": r.get("price", ""),
+                "url": url, "source": url.split("/")[2], "description": (r["desc"] + note).strip(),
+                "category_hint": r.get("hint") or v["hint"](r["title"], r["desc"]), "queer_basis": v["queer_basis"],
+                "recurring_from_schedule": mode == "projected", "site_schedule": True, "venue_site_mode": mode})
+        tried.append({"venue": v["venue"], "result": "%s: %d rows from %s (published %s..%s)" % (mode, len([e for e in events if e["venue"] == v["venue"]]), src, pub[0], pub[-1])})
+    # Hand-checked posts from venues' own Instagram (data/venue_posts.json; candidates come from tools/ig_venue_watch.py).
+    wd = {"mon": 0, "tue": 1, "wed": 2, "thu": 3, "fri": 4, "sat": 5, "sun": 6}
+    pfile = os.path.join(ROOT, "data", "venue_posts.json")
+    n_posts = 0
+    for r in (json.load(open(pfile, encoding="utf-8"))["rows"] if os.path.exists(pfile) else []):
+        on = {dt.date.fromisoformat(x) for x in r.get("dates", [])}
+        if r.get("weekly"):
+            until = dt.date.fromisoformat(r["until"]) if r.get("until") else days[-1]
+            on |= {d for d in days if d.weekday() in {wd[x] for x in r["weekly"].split(",")} and d <= until}
+        for d in sorted(on & set(days)):
+            st = r.get("start_time")
+            events.append({
+                "title": r["title"], "date": d.isoformat(), "start_time": st, "end_time": None,
+                "time_label": label(st) if st else "", "venue": r["venue"], "address": r.get("address", ""),
+                "neighborhood": r.get("neighborhood", ""), "price": r.get("price", ""), "url": r["url"],
+                "source": r["url"].split("/")[2], "description": r["description"],
+                "category_hint": r.get("category_hint", "other"), "queer_basis": "Announced on the venue's own Instagram (%s)" % r["posted"],
+                "recurring_from_schedule": bool(r.get("weekly")) and d not in {dt.date.fromisoformat(x) for x in r.get("dates", [])},
+                "site_schedule": True, "venue_site_mode": "venue post"})
+            n_posts += 1
+    tried.append({"venue": "venue posts (data/venue_posts.json)", "result": "%d rows in this week" % n_posts})
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    json.dump({"lane": "venue_sites", "week": wk, "run_at": dt.datetime.now().isoformat(timespec="seconds"),
+               "events": events, "sources_tried": tried}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for t in tried:
+        print(t["venue"], "|", t["result"])
+    print("rows", len(events))
+    return 0 if events else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

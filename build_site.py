@@ -14,7 +14,8 @@ SITE = os.path.join(BASE, "docs")
 sys.path.insert(0, BASE)
 import week as WK  # noqa: E402
 import picks as PK  # noqa: E402
-SECTIONS = ["Bars & clubs", "Shows, cabaret & live music", "Beaches & pool parties", "On the water",
+import areas as AR  # noqa: E402
+SECTIONS = ["Bars & clubs", "Shows, cabaret & live music", "Beaches & pool parties", "Stays & day passes", "On the water",
             "Outdoors & active", "Arts & culture", "Food & brunch", "Wellness", "Women, trans & nonbinary",
             "Community, health & groups", "Charity & fundraisers", "Pride, festivals & big weekends", "Shops & makers"]
 
@@ -126,6 +127,7 @@ def main():
         "week_start": WK.week_start().isoformat(),
         "eotw": eotw,
         "sections": SECTIONS,
+        "areas": AR.AREAS,
         "deep_picks": picks["deep"],
         "new_picks": picks["new"],
         "week_categories": merge_week.CATS,
@@ -136,8 +138,9 @@ def main():
             {"n": 2, "label": "Abierto", "text": "Welcoming and mixed. You'll be fine, and you might be the only one."},
             {"n": 1, "label": "General", "text": "No queer angle at all. It's here because it's worth knowing."},
         ],
-        "dir_kicker": (f"{len(live)} places across {len({e['section'] for e in live})} sections, from bars and beach clubs to "
-                       f"support groups and sports leagues. Every card links the page it came from. Unconfirmed means "
+        "dir_kicker": (f"{len(live)} places across {len({e['section'] for e in live})} sections and "
+                       f"{len({e.get('area') for e in live if e.get('area')})} parts of the bay, from Sayulita to Yelapa: "
+                       f"bars, resort day passes, beach clubs, support groups and sports leagues. Every card links the page it came from. Unconfirmed means "
                        f"we couldn't find a 2025 or 2026 listing that proves it's still going; hover the tag for why."),
         "src_kicker": (f"This week's {len(week)} events were read from {len(whosts)} event calendars. The number beside each "
                        f"is how many of the week's events it listed; {multi} events turned up on two or more, which is how "
@@ -267,7 +270,7 @@ def main():
     open(os.path.join(SITE, "index.html"), "w", encoding="utf-8").write(html)
 
     # The master list, readable outside the page
-    cols = ["name", "section", "score", "status", "kind", "neighborhood", "address", "when", "description", "obscure",
+    cols = ["name", "section", "score", "status", "kind", "area", "neighborhood", "address", "when", "day_pass", "description", "obscure",
             "website", "instagram", "sources"]
     with open(os.path.join(SITE, "pv_gays_master_list.csv"), "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
@@ -287,6 +290,8 @@ def main():
             out.append(f"- **{e['name']}** ({', '.join(tag)}){' · ' + where if where else ''}")
             if e.get("when"):
                 out.append(f"  - When: {e['when']}")
+            if e.get("day_pass"):
+                out.append(f"  - {e['day_pass']}")
             out.append(f"  - {e['description']}")
             own = " ".join(u for u in (e.get("website"), e.get("instagram")) if u)
             if own:
