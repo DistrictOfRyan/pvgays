@@ -1,4 +1,4 @@
-# PV Gays master list (896 entries, built 2026-12-11)
+# PV Gays master list (929 entries, built 2026-12-11)
 
 ## Bars & clubs (120)
 
@@ -495,7 +495,7 @@
   - Own pages: https://theconnie.mx/ https://www.instagram.com/theconnie.mx/
   - Sources: https://outandaboutpv.com/the-connie-a-members-only-club-takes-shape-in-the-hills-of-amapas/ https://outandaboutpv.com/gay-mixer-to-offer-first-look-at-the-connie-puerto-vallartas-new-private-members-club-on-dec-15-2026-from-5-to-7-p-m/
 
-## Shows, cabaret & live music (51)
+## Shows, cabaret & live music (52)
 
 - **ABBA: Golden at The Palm Cabaret & Bar** (5/5) · Zona Romántica
   - When: Mondays 5pm
@@ -625,10 +625,11 @@
   - When: Tuesdays 7pm (Dec 2026 run; Fridays 9pm too)
   - Drag cabaret.
   - Sources: https://www.gayguidevallarta.com/calendar/shows
-- **The Tryst holiday programming (Christmas dinner show, tea dance, drag brunch)** (5/5) · Zona Romántica
-  - When: The Tryst ran a holiday lineup in 2025-26: Christmas dinner Dec 25, New Year's Eve dinner Dec 31, recovery pool party Jan 1, tea dance Jan 3 and drag brunch Jan 4. The 2026-27 lineup has not been announced.
-  - The Tryst hotel in Zona Romantica ran a Christmas-through-New-Year lineup in 2025. The 2026 lineup is unconfirmed.
-  - Sources: https://outandaboutpv.com/the-tryst-announces-festive-holiday-event-lineup/
+- **The Tryst holiday programming (Christmas dinner, New Year's Eve with Countess Luann)** (5/5) · Zona Romántica
+  - When: Christmas dinner Dec 25, 2026, 8pm, MXN 2,200 per person. New Year's Eve: Countess Cabaret dinner-show with Luann de Lesseps, 8pm, MXN 3,300 per person, presented by MISTR; then the rooftop party from 9pm with DJ Mascfish, go-go dancers, fireworks and a midnight champagne toast, USD 100 including a USD 25 food and drink credit
+  - The Tryst hotel in the Zona Romántica hosts Christmas dinner and two New Year's Eve parties led by "Real Housewives" star Countess Luann: a dinner-show in The Courtyard and a rooftop party nine floors up. Dinners book on OpenTable; the rooftop party sells on Eventbrite.
+  - Own pages: https://trysthotels.com
+  - Sources: https://outandaboutpv.com/tryst-puerto-vallarta-plans-thanksgiving-christmas-and-new-years-eve-events/ https://outandaboutpv.com/the-tryst-announces-festive-holiday-event-lineup/
 - **The Tryst rooftop pool party and drag brunch** (5/5) · Zona Romántica
   - When: Sunday Rooftop Beats pool party from 1pm; drag brunch seatings 11am and 1pm
   - Gay-oriented boutique hotel with a rooftop pool, Sunday drag brunch and pool party with go-go dancers and bay views.
@@ -705,6 +706,11 @@
   - When: Thu-Tue 8am-3pm; closed Wed (listing)
   - Open-air grill and café with live music, Mexican dishes, seafood and ribs.
   - Sources: https://wanderlog.com/list/geoCategory/205952 https://wanderlog.com/list/geoCategory/250959/bars https://wanderlog.com/place/details/2807753/tree-house-bar--grill
+- **CelloVoci: Music of the Night** (3/5) · Teatro Vallarta, Puerto Vallarta
+  - When: Wednesday Dec 30, 2026; Guadalajara band Excelsior opens at 8pm
+  - The second annual Music of the Night: the classical trio CelloVoci with a string quartet and a rhythm trio, covering everyone from Dolly Parton and Leonard Cohen to Coldplay and AC/DC. Drag artist Sutton Lee Seymour hosts again. Last December's show sold out a 900-plus-seat house.
+  - Own pages: https://www.teatrovallarta.com/musica/music-of-the-night
+  - Sources: https://outandaboutpv.com/cellovocis-music-of-the-night-returns-to-teatro-vallarta/
 
 ## Beaches & pool parties (57)
 
@@ -815,7 +821,8 @@
 - **Sapphire Ocean Club** (3/5) · Malecon 1 · Zona Romántica
   - When: Day passes sold online
   - MXN 400: pool, beach towel, showers, wifi, umbrella and a lounger or beach chair.
-  - Beach club, restaurant and bar at the north end of the Los Muertos gay beach, selling day passes and memberships. Original owner was gay and current management is described as gay friendly.
+  - Beach club, restaurant and bar at the north end of the Los Muertos gay beach, selling day passes and memberships. Original owner was gay and current management is described as gay friendly. Sapphire also rents suites at the same address, and its Instagram calls itself LGBT-friendly.
+  - Own pages: https://instagram.com/sapphire_pv
   - Sources: https://gaypv.com/blog/lgbt-travel/gay-beach-club-puerto-vallarta/ https://outxout.com/blog/gay-resorts-puerto-vallarta https://sapphire.mx/sapphire-ocean-club/
 - **Mangos Beach Club** (2/5) · Uruguay 109, 5 de Diciembre · Centro
   - When: Mon to Sat 11am to 9pm, Sun 9am to 9pm
@@ -927,7 +934,7 @@
   - Beachfront club in Yelapa listed by the gay guide among its beach clubs.
   - Sources: https://www.gayguidevallarta.com/daylife
 
-## Stays & day passes (94)
+## Stays & day passes (97)
 
 - **Selva Romantica condos** (4/5, unverified) · Near Olas Altas and Playa Los Muertos · Zona Romántica
   - A condo complex two blocks from Los Muertos beach. GayGuide lists several gay-owned units, such as Iguana 6 and 7, offered through Paradise Properties.
@@ -1345,6 +1352,18 @@
   - Rob and Roy's small gay-owned guesthouse high above town, with big bay views and sunsets; about a 2 km walk to the beach.
   - Own pages: https://bearsenlaplaya.com/
   - Sources: https://bearsenlaplaya.com/ https://bearsenlaplaya.com/about/
+- **Hotel Casa Nicole and La Cocina de Nicole** (2/5) · Pino Suárez 203 (hotel) and 207 (kitchen), Zona Romántica · Zona Romántica
+  - A boutique hotel in the Zona Romántica; its kitchen, La Cocina de Nicole, at Pino Suárez 207, serves breakfast.
+  - Own pages: https://hotelcasanicole.com/ https://instagram.com/casa_nicole_hotel_boutique
+  - Sources: https://gaypv.com/places/gay-friendly-hotels-and-resorts/casa-nicole-hotel-boutique/ https://hotelcasanicole.com/
+- **Olas Altas Suites** (2/5) · Rodolfo Gómez 158, Zona Romántica · Zona Romántica
+  - Suites in the Zona Romántica, one block from Los Muertos Beach.
+  - Own pages: https://olasaltassuites.com
+  - Sources: https://gaypv.com/places/gay-friendly-hotels-and-resorts/olas-altas-suites/ https://olasaltassuites.com
+- **Joint Boutique Hotel (Joint Co-Work Hotel)** (2/5) · Insurgentes 108, Zona Romántica · Zona Romántica
+  - Boutique hotel with a co-working space in the Old Town. It was the home of Collin Wynter's yoga classes, now dormant.
+  - Own pages: https://hotels.cloudbeds.com/reservation/3G0ipg
+  - Sources: https://gaypv.com/places/gay-friendly-hotels-and-resorts/joint-co-work-hotel/ https://hotels.cloudbeds.com/reservation/3G0ipg
 
 ## On the water (36)
 
@@ -1411,10 +1430,10 @@
   - Jet's Private Boat Tours ran a Pride sunset cruise with part of ticket sales benefiting SETAC Community Center. Vallarta Yacht Rentals separately sells a LGBT+ themed sunset sail. No LGBTQ+ rowing, dragon boat or regatta club was found.
   - Sources: https://outandaboutpv.com/?p=111245 https://www.eventbrite.com.mx/e/puerto-vallarta-gay-luxury-sunset-cruise-tickets-872313652617 https://outandaboutpv.com/directory/gay-sunset-cruise-vallarta-yacht-rentals/
 - **Vallarta Yacht Rentals LGBT+ Luxury Sunset Cruise** (5/5) · Check-in at Bruma Cafe & Cocktails · Zona Romántica
-  - When: Weekly Thursday evenings starting each November (another listing says Fridays 5 to 8pm)
-  - Sunset yacht cruise on the yacht Escandalo (up to 16 guests) with private charters also available for snorkeling at Los Arcos.
+  - When: Thursdays 5 to 8pm in high season, from Nov 19, 2026 (its Friday sunset cruise is open to everyone)
+  - Gay-owned and run by Philip Manly and Alfonso (Poncho) Vargas: a three-hour LGBTQ+ sunset cruise on the Escándalo, a 48-foot Sea Ray for up to 16 guests, from Marina Vallarta toward Los Arcos. Buy a single seat instead of chartering the boat.
   - Own pages: https://www.vallartayachtrentals.com
-  - Sources: https://outandaboutpv.com/float-your-boat-two-unforgettable-ways-to-cruise-queerly-through-puerto-vallarta/ https://outandaboutpv.com/directory/gay-sunset-cruise-vallarta-yacht-rentals/
+  - Sources: https://outandaboutpv.com/vallarta-yacht-rentals-lgbtq-sunset-yacht-tour-returns-in-november/ https://outandaboutpv.com/float-your-boat-two-unforgettable-ways-to-cruise-queerly-through-puerto-vallarta/ https://outandaboutpv.com/directory/gay-sunset-cruise-vallarta-yacht-rentals/
 - **Wet and Wild Gay Cruise** (5/5, closed) · Departed Los Muertos Pier · Zona Romántica
   - Former gay day cruise to Los Arcos, Las Animas and Caballitos. Listed as permanently closed.
   - Sources: https://gaypv.com/places/topics/gay-boat-cruises/ https://thehomoculture.com/wet-and-wild-cruises-pv/
@@ -1738,7 +1757,7 @@
   - Own pages: https://www.frontrunners.org/EN/clubs/index.php?club=PuertoVallarta https://www.instagram.com/puertovallartafrontrunners/
   - Sources: https://www.frontrunners.org/EN/clubs/index.php?club=PuertoVallarta
 
-## Arts & culture (42)
+## Arts & culture (45)
 
 - **Dear Nancy documentary (Nancy Cardenas) PV screening** (5/5, unverified, deep cut)
   - When: Screening 'soon' per an August 2024 article; date and venue not given
@@ -1903,8 +1922,20 @@
   - About three-hour tour of luxury homes. Proceeds benefit programs of the International Friendship Center, including a cleft palate program.
   - Own pages: https://ifcvallarta.clubexpress.com
   - Sources: https://www.gayguidevallarta.com/daylife https://visitpuertovallarta.com/events/ifc-vallarta-home-tours-2025 https://ifcvallarta.clubexpress.com
+- **The Loft Galería** (2/5) · Corona 176, Centro · Centro
+  - An art gallery and store on Calle Corona in Centro, the same address as Galería de Ollas.
+  - Own pages: http://theloftgaleria.com
+  - Sources: https://gaypv.com/places/arts-and-culture-2/the-loft-galeria/ http://theloftgaleria.com
+- **Galería de Ollas** (2/5) · Corona 176, Centro · Centro
+  - A gallery that since 1998 has shown only the fine pottery of Mata Ortiz, the potters' village in Chihuahua.
+  - Own pages: https://galeriadeollas.com/ https://instagram.com/galeriadeollas
+  - Sources: https://gaypv.com/places/arts-and-culture-2/galeria-de-ollas/ https://galeriadeollas.com/
+- **Cabaret Vallarta: Portraits from the Other Side of Paradise (Danyol León)** (5/5) · Coco Cabaret Lounge, Zona Romántica · Zona Romántica
+  - When: On display at Coco Cabaret Lounge since the opening on Wednesday Oct 28, 2026; no closing date announced
+  - Twenty-three portraits by local artist Danyol León of the performers and personalities of Puerto Vallarta's LGBTQ+ scene, among them Ada Vox, Coco Montrese, Hedda Lettuce, Raja, Sherry Vine, Tina Burner and Varla Jean Merman. It is the first phase of a larger series.
+  - Sources: https://outandaboutpv.com/danyol-leons-cabaret-vallarta-opens-at-coco-cabaret-lounge/
 
-## Food & brunch (171)
+## Food & brunch (187)
 
 - **Rainbow Ride PV (LGBTQ+ double-decker bus tour)** (5/5) · Meets at Mr. Flamingo bar · Zona Romántica
   - When: Thursdays 7 to 11pm per Aug 2025 launch; special editions in 2026
@@ -2571,6 +2602,70 @@
 - **Coco Loco** (3/5) · Zona Romántica
   - A restaurant from EuroSpa PV, the group behind Spartacus Sauna, Spartacus Boutique Hostel, Hamam Turkish Spa and the Boys PV cruising bar; Out & About PV counts it among their LGBTQ+ favorites.
   - Sources: https://outandaboutpv.com/new-businesses-in-zona-romantica-a-cruising-bar-a-cocktail-lounge-and-more/
+- **Frankie's Spaghetti House** (2/5) · Venustiano Carranza 276, Zona Romántica · Zona Romántica
+  - A spaghetti house on Venustiano Carranza in the Zona Romántica, one of the specialty kitchens GAYPV lists for the neighborhood.
+  - Own pages: https://instagram.com/frankiespv
+  - Sources: https://gaypv.com/places/specialty-cuisine/frankies-spaghetti-house-2/ https://www.instagram.com/p/Dgxt52OKb2e/
+- **Tre Piatti** (2/5) · Venustiano Carranza 212, Zona Romántica · Zona Romántica
+  - A regional Italian restaurant, by its own description, in the heart of the Zona Romántica.
+  - Own pages: https://www.trepiatti.com https://instagram.com/tre_piatti
+  - Sources: https://gaypv.com/places/specialty-cuisine/tre-piatti/ https://www.trepiatti.com https://www.instagram.com/reel/Dd68pqQSwuj/
+- **La Dolce Vita (Malecón and Zona Romántica)** (2/5) · Paseo Díaz Ordaz 674 (Malecón) and Basilio Badillo 206 (Zona Romántica) · Zona Romántica
+  - Italian restaurant with two Puerto Vallarta locations, one on the Malecón and one on Basilio Badillo. A third, La Dolce Vita Nuevo Vallarta, has its own entry.
+  - Own pages: https://www.dolcevita.com.mx/ https://instagram.com/ladolcevitarestaurantes
+  - Sources: https://gaypv.com/places/specialty-cuisine/puerto-vallarta-restaurant-la-dolce-vita-malecon/ https://www.dolcevita.com.mx/ https://www.instagram.com/p/DbL7yJ3CW1F/
+- **La Cigale French Bistro** (2/5) · Hidalgo 398, Centro · Centro
+  - A French bistro in Centro that pitches itself as Paris, Lyon or Marseille in Puerto Vallarta.
+  - Own pages: https://www.lacigalebistro.com/ https://instagram.com/cigale_french_bistro
+  - Sources: https://gaypv.com/places/specialty-cuisine/la-cigale/ https://www.lacigalebistro.com/ https://www.instagram.com/p/Dgicz1Rvz8W/
+- **Vitea Oceanfront Bistro** (2/5) · Libertad 2, Centro · Centro
+  - Ocean-view restaurant serving breakfast, lunch and dinner, mixing European and local cooking.
+  - Own pages: http://viteapv.com/ https://instagram.com/viteapv
+  - Sources: https://gaypv.com/places/specialty-cuisine/vitea-oceanfront-bistro/ http://viteapv.com/ https://www.instagram.com/reel/DfNoF6hvgf4/
+- **Bonito Kitchen & Bar** (2/5) · Venustiano Carranza 512, Zona Romántica · Zona Romántica
+  - Vietnamese, Korean and Japanese small plates made from scratch, with craft cocktails, in a garden setting.
+  - Own pages: https://www.bonitokitchen.com/
+  - Sources: https://gaypv.com/places/specialty-cuisine/bonito-kitchen-and-bar/ https://www.bonitokitchen.com/
+- **Los Muertos Brewing** (2/5) · Lázaro Cárdenas 302, Zona Romántica · Zona Romántica
+  - Craft brewery and pub in the Zona Romántica.
+  - Own pages: https://losmuertosbrewing.com https://instagram.com/losmuertosbrewing
+  - Sources: https://gaypv.com/places/specialty-cuisine/los-muertos-brewing-company/ https://www.instagram.com/p/Dgp_TOyPd-q/
+- **Serrano's Meat House** (2/5, unverified) · Lázaro Cárdenas 155, Zona Romántica · Zona Romántica
+  - Steakhouse on Lázaro Cárdenas in the Zona Romántica. Not the same place as Serrano's Grill in Altavista.
+  - Own pages: http://serranosmeathouse.restaurantwebexperts.com/
+  - Sources: https://gaypv.com/places/restaurant/serranos-meat-house-2/
+- **Barra Light Vallarta** (2/5, unverified) · Rodolfo Gómez 134, Zona Romántica · Zona Romántica
+  - Restaurant and bar on Rodolfo Gómez in the Zona Romántica.
+  - Own pages: http://barralight.restaurantwebexperts.com/
+  - Sources: https://gaypv.com/places/restaurant/barra-light/
+- **Andale's Restaurant & Bar** (2/5) · Olas Altas 425, Zona Romántica · Zona Romántica
+  - Mexican restaurant and bar on Olas Altas in the Zona Romántica.
+  - Own pages: https://andalesrestaurant.com/ https://instagram.com/andalesrestaurant
+  - Sources: https://gaypv.com/places/restaurant/andales/ https://andalesrestaurant.com/ https://www.instagram.com/p/DgspiXFnd-q/
+- **The Pancake House** (2/5) · Basilio Badillo 289, Zona Romántica · Zona Romántica
+  - Breakfast spot on Basilio Badillo, with Mexican breakfasts alongside the pancakes.
+  - Own pages: https://www.thepancakehouse.com.mx/
+  - Sources: https://gaypv.com/places/restaurant/pancake-house/ https://www.thepancakehouse.com.mx/
+- **Raíces Resto Bar** (2/5) · Venustiano Carranza 518, Zona Romántica · Zona Romántica
+  - Restaurant and bar on Venustiano Carranza in the Zona Romántica.
+  - Own pages: https://raicespuertovallarta.mx/ https://instagram.com/raicespuertovallarta
+  - Sources: https://gaypv.com/places/restaurant/raices-resto-bar/ https://raicespuertovallarta.mx/ https://www.instagram.com/p/Dg0cDETldWr/
+- **Sonorita Olas Altas** (2/5) · Pino Suárez 234, Zona Romántica · Zona Romántica
+  - Mexican restaurant on Pino Suárez in the Zona Romántica.
+  - Own pages: https://instagram.com/sonorita.olasaltas
+  - Sources: https://gaypv.com/places/mexican/sonorita-olas-altas/ https://www.instagram.com/p/Df73vGJG92u/
+- **Martini en Fuego** (2/5, unverified) · Francisco I. Madero 260, Zona Romántica · Zona Romántica
+  - Mexican grill on Francisco Madero in the Zona Romántica.
+  - Own pages: http://martinifuego.restaurantwebexperts.com/
+  - Sources: https://gaypv.com/places/mexican/martini-and-fuego-grill/
+- **Los Toneles Vallarta** (2/5) · Basilio Badillo 180, Zona Romántica · Zona Romántica
+  - A restaurant built around cuts of meat and wine, the Puerto Vallarta branch of Los Toneles.
+  - Own pages: https://lostoneles.mx/vallarta
+  - Sources: https://gaypv.com/places/mexican/los-toneles-vallarta/ https://lostoneles.mx/vallarta
+- **Florio's Versalles** (2/5) · Hamburgo 167, Versalles · Versalles & inland
+  - Grill restaurant on Hamburgo in Versalles.
+  - Own pages: https://instagram.com/floriosvallarta
+  - Sources: https://gaypv.com/places/meat-house/florios-versalles/ https://www.instagram.com/p/DgyXF5HQ4KJ/
 
 ## Wellness (46)
 
@@ -2892,7 +2987,7 @@
   - A welcoming social for lesbians, trans and queer people and allies, started in fall 2026 with a happy-hour mixer at Langostino's on the beach. It also co-hosts outings, like Vallarta with Wendy's Nov 28 mural walk with artist Pia Malinali Rivera.
   - Sources: https://stayhappening.com/e/sapphire-social-pv-langostino%E2%80%99s-E2ISYV80F5I https://www.navigatingvallarta.com/en/events/vallarta-through-an-artist-s-eyes
 
-## Community, health & groups (77)
+## Community, health & groups (79)
 
 - **ACT LGBT A.C. (Commerce and Tourism association)** (5/5, dormant) · Venustiano Carranza 398, Local 8 (older directory listing) · Zona Romántica
   - When: Networking socials about every 3 months (2016 info)
@@ -3193,8 +3288,18 @@
   - When: Named May 28, 2026
   - After a meeting with Red Diversidad Vallarta, the regional office of Jalisco's state prosecutor named lawyer and deputy director Elizabeth Rosales as its official liaison for LGBTQ+ community cases.
   - Sources: https://es.outandaboutpv.com/la-fiscalia-designa-un-enlace-para-asuntos-de-la-comunidad-lgbtq-en-puerto-vallarta/
+- **lilo PrEP and PEP home delivery** (5/5)
+  - When: Order online at lilo.mx/prep or lilo.mx/pep; launched on World AIDS Day 2026
+  - Order PrEP or PEP online and have it brought to your door by LGBTQ+ community couriers. PEP has to be started within 72 hours of a possible exposure. lilo is a motorcycle delivery service that also runs errands and packages.
+  - Own pages: https://lilo.mx/prep
+  - Sources: https://outandaboutpv.com/new-service-delivers-prep-medications-to-homes/
+- **Among Our People** (5/5)
+  - When: Online; went live Oct 20, 2026
+  - A website for LGBTQ+ people of any age to find flatshares, rooms and live-in homeshares, meet local friends and plan co-housing. Someone hunting for a room in Puerto Vallarta can post an "I'm looking" card before a listing exists. Founded by Eric Crespin.
+  - Own pages: https://amongourpeople.com https://instagram.com/amongourpeople
+  - Sources: https://outandaboutpv.com/among-our-people-launches-to-help-lgbtq-people-find-rooms-friends-and-homeshares/
 
-## Charity & fundraisers (6)
+## Charity & fundraisers (10)
 
 - **Pride Pet Parade** (5/5) · Zona Romántica
   - When: Monday May 24, 2027, 6pm
@@ -3222,6 +3327,22 @@
   - When: Annual
   - An annual chili competition with live music and raffles that raises money for Banderas Bay charities. GayGuide marks it gay friendly.
   - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3608.html
+- **Yvonneka Foundation** (2/5) · C. Hortensias 187
+  - Rescues dogs and cats from Puerto Vallarta's streets and helps food banks for the homeless, by its own Instagram bio. Its old web address now shows an unrelated gambling site, so use Instagram.
+  - Own pages: https://instagram.com/yvonnekafoundationorg
+  - Sources: https://gaypv.com/places/non-profits/yvonneka-foundation/ https://www.instagram.com/reel/Dg0Hw2RCVc2/
+- **MexPup** (2/5) · Guerrero 166, Centro · Centro
+  - Nonprofit dog rescue with adoptions, fundraisers and a sponsor-a-pup program.
+  - Own pages: http://www.mexpup.com/
+  - Sources: https://gaypv.com/places/non-profits/mexpup/ http://www.mexpup.com/
+- **Fundación Corazón de Niña** (2/5) · San Luis Potosí 355
+  - A registered nonprofit that gives at-risk girls and boys a family-style home and an education.
+  - Own pages: http://www.fundacioncorazon.mx/
+  - Sources: https://gaypv.com/places/non-profits/corazon-de-ninos/ http://www.fundacioncorazon.mx/
+- **Men of Tita 2027 calendar (benefits the Vallarta Gay+ Community Center)** (5/5) · Vallarta Gay+ Community Center office, Morelos 101, Local 7, Centro · Centro
+  - When: Sold at the community center's office, where sales were set to start Nov 18, 2026
+  - Fifteen Puerto Vallarta men, including top Mr. Vallarta contestants, in a 2027 calendar from Eventure Productions. Villa Tita paid for the production, so every peso goes to the Vallarta Gay+ Community Center.
+  - Sources: https://outandaboutpv.com/men-of-tita-calendar-to-raise-money-for-vallarta-gay-community-center/
 
 ## Pride, festivals & big weekends (40)
 
@@ -3392,7 +3513,7 @@
   - Own pages: https://flamboyantventures.com/
   - Sources: https://flamboyantventures.com/ho-ho-hoe-making-spirits-wet-festival/ https://flamboyantventures.com/new-years-in-paradise/ https://flamboyantventures.com/cubs-make-waves-festival/
 
-## Shops & makers (49)
+## Shops & makers (53)
 
 - **Burly Bottom Designs (gay-owned press-your-own-tee shop)** (4/5, deep cut) · Plaza Los Mercados, Aquiles Serdan 265-D · Zona Romántica
   - When: Hours differ across listings (one says Monday to Saturday 11am to 9pm)
@@ -3565,6 +3686,22 @@
   - When: Thursdays 5:00 pm to 10:00 pm, November to April
   - Thursday evening market on the Marina Vallarta boardwalk with art and craft booths.
   - Sources: https://visitpuertovallarta.com/blog/these-three-seasonal-farmers-markets-bring-puerto-vallarta-to-life https://visitpuertovallarta.com/events/art-market-marina-vallarta-2025-2026
+- **The Gear Shop by STUDS** (5/5) · Basilio Badillo 283, Zona Romántica · Zona Romántica
+  - The gear shop of STUDS, the men-only bear and leather bar on Basilio Badillo. STUDS also lists its gear for sale on its own website.
+  - Own pages: https://studsbarpv.com.mx/
+  - Sources: https://gaypv.com/places/shopping/the-gear-shop-by-studs/ https://studsbarpv.com.mx/
+- **Mercado Ollin** (2/5) · Lázaro Cárdenas 205, Zona Romántica · Zona Romántica
+  - A neighborhood market in the Zona Romántica that bills itself as having everything you need.
+  - Own pages: https://mercadoollin.com/ https://instagram.com/mercadoollin
+  - Sources: https://gaypv.com/places/shopping/ollin-market/ https://mercadoollin.com/ https://www.instagram.com/p/Dg0G7IPAgtk/
+- **Angel's Store PV** (2/5, unverified) · Lázaro Cárdenas 267, Zona Romántica · Zona Romántica
+  - Clothing store on Lázaro Cárdenas in the Zona Romántica. Its Instagram has been quiet since May 2025, so check it is open.
+  - Own pages: https://angelsstorepv.wixsite.com/angels https://instagram.com/angelsstorepv
+  - Sources: https://gaypv.com/places/clothing/angels-store-pv/ https://angelsstorepv.wixsite.com/angels https://www.instagram.com/p/DJkT9GdvBZ7/
+- **Hyden Custom Furniture** (3/5)
+  - When: Showroom and 5,000-square-foot workshop
+  - Hardwood tables, chairs, beds and bookcases built to order, from a business started in 2022 by couple Sacha Cantor and Aaron Salas.
+  - Sources: https://outandaboutpv.com/crafting-love-and-furniture-how-sacha-cantor-and-aaron-salas-built-hyden-from-the-ground-up/
 
 ## History (20)
 
