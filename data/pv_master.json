@@ -30593,5 +30593,111 @@
   "score_reason": "No queer link found on the guide page",
   "area": "Centro",
   "added": "2026-12-11"
+ },
+ {
+  "name": "Puerto Vallarta Frontrunners",
+  "category": "Outdoors & active",
+  "subcategory": "LGBTQ+ running and walking club",
+  "kind": "organization",
+  "neighborhood": "Centro",
+  "address": "Los Arcos (The Arches) on the Malecón, in front of the Museo Naval",
+  "when": "Saturdays at 9am, a 5K run or walk, from the start of January to the end of May (Pride Week)",
+  "price": "Free",
+  "day_pass": "",
+  "description": "The local chapter of International Front Runners, started in 2025 by two former Chicago Front Runners presidents. About 20 regulars of every pace meet at Los Arcos for a 5K, walkers welcome, then most of the group heads to a nearby, modestly priced restaurant for breakfast.",
+  "queer_level": 5,
+  "queer_level_reason": "Running club for the gay, lesbian, bisexual and transgender community (its own club page)",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2026-01-27",
+  "website": "https://www.frontrunners.org/EN/clubs/index.php?club=PuertoVallarta",
+  "instagram": "https://www.instagram.com/puertovallartafrontrunners/",
+  "facebook": "https://www.facebook.com/groups/1184204959315063",
+  "sources": [
+   "https://www.frontrunners.org/EN/clubs/index.php?club=PuertoVallarta"
+  ],
+  "lane": "daytime",
+  "lanes": [
+   "daytime",
+   "community"
+  ],
+  "id": "puerto-vallarta-frontrunners",
+  "section": "Outdoors & active",
+  "area": "Centro",
+  "orig_category": "Outdoors & active",
+  "score": 5,
+  "score_reason": "Running club for the gay, lesbian, bisexual and transgender community (its own club page)",
+  "added": "2026-12-11"
+ },
+ {
+  "name": "Casa Terza",
+  "category": "Stays & day passes",
+  "subcategory": "Adults-only boutique hotel for LGBTQ+ women",
+  "kind": "business",
+  "neighborhood": "Alta Vista",
+  "address": "Calle Jacarandas 583, Alta Vista",
+  "when": "Year-round; hosts LGBTQ+ women's events, including the Soul y Alma Women's Weekend each November",
+  "price": "",
+  "day_pass": "",
+  "description": "A modern 9-studio villa near the Zona Romántica, owned and run by queer women, with three terraces, each on its own level, and a pool. It centers LGBTQ+ women and Black women travelers, takes groups of up to 18, and opens its pool for community events like floating sound baths.",
+  "queer_level": 5,
+  "queer_level_reason": "Owned and operated by queer women; centers LGBTQ+ women travelers (its own site)",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2026-11",
+  "website": "https://casaterzapv.com/en",
+  "instagram": "https://www.instagram.com/casaterzapv/",
+  "facebook": "https://www.facebook.com/CasaTerzaPV",
+  "sources": [
+   "https://casaterzapv.com/en",
+   "https://casaterzapv.com/en/soulyalma"
+  ],
+  "lane": "daytime",
+  "lanes": [
+   "daytime",
+   "inclusive"
+  ],
+  "id": "casa-terza",
+  "section": "Stays & day passes",
+  "area": "Zona Romantica",
+  "orig_category": "Stays & day passes",
+  "score": 5,
+  "score_reason": "Owned and operated by queer women; centers LGBTQ+ women travelers (its own site)",
+  "added": "2026-12-11"
+ },
+ {
+  "name": "Soul y Alma Women's Weekend (Casa Terza)",
+  "category": "Women, trans & nonbinary",
+  "subcategory": "LGBTQ+ women's weekend",
+  "kind": "recurring_event",
+  "neighborhood": "Alta Vista",
+  "address": "Casa Terza, Calle Jacarandas 583, and partner venues",
+  "when": "Late November (2026 edition: Friday Nov 27 to Sunday Nov 29); next dates not yet posted",
+  "price": "Varies by event; free for Casa Terza guests",
+  "day_pass": "",
+  "description": "A weekend of events for lesbian, bisexual, trans, nonbinary and queer women. The 2026 edition opened with a Noche de Lenchas party at La Terraza 122 in Versalles and included floating sound baths in Casa Terza's pool, in English and Spanish.",
+  "queer_level": 5,
+  "queer_level_reason": "Built for LGBTQ+ women of all identities (organizer's own page)",
+  "obscure": true,
+  "status": "active",
+  "last_seen": "2026-11-29",
+  "website": "https://casaterzapv.com/en/soulyalma",
+  "instagram": "https://www.instagram.com/casaterzapv/",
+  "facebook": "",
+  "sources": [
+   "https://casaterzapv.com/en/soulyalma"
+  ],
+  "lane": "inclusive",
+  "lanes": [
+   "calendar",
+   "inclusive"
+  ],
+  "id": "soul-y-alma-womens-weekend",
+  "section": "Women, trans & nonbinary",
+  "area": "Zona Romantica",
+  "orig_category": "Women, trans & nonbinary",
+  "score": 5,
+  "score_reason": "Built for LGBTQ+ women of all identities (organizer's own page)",
+  "added": "2026-12-11"
  }
 ]

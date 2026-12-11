@@ -271,6 +271,49 @@ for eid, wd, kind in CC:
                 queer_basis="Listed on Casa Cupula's own events page; Casa Cupula is a gay resort and its Pool Club is a gay, clothing-optional pool club")
     log(j["url"], "eventbrite json-ld series (%s to %s)" % (s0, e0), "HTTP %s, weekly %s" % (s, kind))
 
+# ---------------------------------------------------------------- 4a2 Pool Club PV one-off specials (EventON pages)
+# Casa Cupula's pool club posts its holiday weekends, New Year's banquet and fireworks party and the monthly
+# After Dark dinner on poolclubpv.com, not on the Eventbrite series above. Found 2026-12-11 via the ChatGPT
+# source dive. Each event page carries JSON-LD; the WordPress sitemap lists every page.
+def _pc_dt(s):
+    m = re.match(r"(\d{4})-(\d{1,2})-(\d{1,2})T(\d{1,2}):(\d{2})", s or "")
+    return (dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3))), "%02d:%s" % (int(m.group(4)), m.group(5))) if m else (None, None)
+
+
+s, b = get("https://poolclubpv.com/wp-sitemap-posts-ajde_events-1.xml")
+pc_pages = re.findall(r"<loc>(https://poolclubpv\.com/events/[^<]+)</loc>", b) if s == 200 else []
+log("https://poolclubpv.com/wp-sitemap-posts-ajde_events-1.xml", "WordPress sitemap of EventON pages", "HTTP %s, %d pages" % (s, len(pc_pages)))
+pc_n = 0
+for u in pc_pages:
+    s, b = get(u)
+    for m in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', b, re.S):
+        try:
+            j = json.loads(m)
+        except Exception:
+            continue
+        for e in (j if isinstance(j, list) else [j]):
+            if not (isinstance(e, dict) and str(e.get("@type", "")).endswith("Event")):
+                continue
+            d0, st = _pc_dt(e.get("startDate"))
+            d1, et = _pc_dt(e.get("endDate"))
+            if not d0:
+                continue
+            d1 = d1 or d0
+            if (d1 - d0).days > 6:   # one page claims 2023-06-17 to 2027-01-02; weekly series come via Eventbrite above
+                continue
+            name = clean(html.unescape(e.get("name", "")), 160)
+            for i in range((d1 - d0).days + 1):
+                d = d0 + dt.timedelta(days=i)
+                if START <= d <= END:
+                    pc_n += 1
+                    add(title=name, date=d.isoformat(), start_time=st, end_time=et, time_label=label(st, et),
+                        venue="Casa Cupula Pool Club PV", address="Callejón de la Igualdad 129",
+                        neighborhood="Amapas, Zona Romántica", url=u, source="poolclubpv.com",
+                        description=clean(e.get("description", "")),
+                        category_hint="holiday" if re.search(r"(?i)new year|nye|xmas|christmas|thanksgiving|muertos", name) else "pool-beach",
+                        queer_basis="Posted on Pool Club PV's own site; Casa Cupula is a gay resort and its Pool Club is a gay, clothing-optional pool club")
+log("https://poolclubpv.com/events/", "EventON page JSON-LD", "%d rows in week" % pc_n)
+
 # ---------------------------------------------------------------- 4b Cheeky Pool Club / Lounge (MEC calendar)
 u = "https://cheekypv.com/events/"
 s, b = get(u)
