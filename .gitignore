@@ -1,8 +1,8 @@
 __pycache__/
-logs/
-cards/
-research/
-tmp/
+/logs/
+/cards/
+/research/
+/tmp/
 *.pyc
 .env
 scrapers/.cache_aggregators/
