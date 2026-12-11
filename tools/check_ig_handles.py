@@ -63,6 +63,12 @@ def verdict(entry, info):
         return "ok", "same website: " + site
     if any(w in text for w in ("vallarta", "pvr", "zona romantica", "jalisco")) or (name_toks and any(t in text for t in name_toks)):
         return "ok", "matched: " + ", ".join(hits[:4])
+    # Short-word names ("Cafe INA") have no token over 3 letters; match the name with spaces removed
+    # against the account's own username and name ("cafeina" in "cafeinabar"). 7+ letters keeps generic names out.
+    joined = re.sub(r"[^a-z0-9]", "", fold(entry.get("name", "")))
+    acct = re.sub(r"[^a-z0-9]", "", fold(str(info.get("username") or "") + " " + str(info.get("name") or "")))
+    if len(joined) >= 7 and joined in acct:
+        return "ok", "name without spaces: " + joined
     return "mismatch", "name/bio/website: " + text[:120]
 
 

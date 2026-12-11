@@ -23334,20 +23334,22 @@
   "kind": "business",
   "neighborhood": "El Pitillal (Bobadilla/Coapinole edge per one report)",
   "address": "",
-  "when": "Coffee by day, cocktails at night; hours not published",
+  "when": "Coffee by day, cocktails at night; hours not published (posting on its Instagram as of Dec 3, 2026)",
   "price": "",
   "day_pass": "",
   "description": "A coffee shop by day that turns into a cocktail bar at night. Its beans come from areas from San Sebastián del Oeste to Nayarit, and it serves pour over and cold brew.",
   "queer_level": 1,
   "queer_level_reason": "General place, no queer link found in sources",
   "obscure": false,
-  "status": "unverified",
-  "last_seen": "2024-10",
+  "status": "active",
+  "last_seen": "2026-12-03",
   "website": "",
   "instagram": "https://www.instagram.com/cafeinabar",
   "facebook": "",
   "sources": [
-   "https://endoedibles.com/?p=146052"
+   "https://endoedibles.com/?p=146052",
+   "https://www.instagram.com/p/DgeAviiDaNX/",
+   "https://www.instagram.com/reel/DQAA_QMEVU3/"
   ],
   "lane": "daytime",
   "lanes": [
