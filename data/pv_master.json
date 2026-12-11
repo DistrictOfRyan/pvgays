@@ -3870,13 +3870,14 @@
   "queer_level_reason": "Gay-owned resort",
   "obscure": false,
   "status": "active",
-  "last_seen": "2026-10",
+  "last_seen": "2026-12-11",
   "website": "https://www.casacupula.com/",
   "instagram": "",
   "facebook": "",
   "sources": [
    "https://outxout.com/blog/gay-resorts-puerto-vallarta",
-   "https://gayguidevallarta.com/gymspa"
+   "https://gayguidevallarta.com/gymspa",
+   "https://casacupula.com/offers/"
   ],
   "lane": "daytime",
   "lanes": [
@@ -3887,7 +3888,8 @@
   "section": "Beaches & pool parties",
   "score": 5,
   "score_reason": "Gay-owned resort",
-  "area": "Amapas & Conchas Chinas"
+  "area": "Amapas & Conchas Chinas",
+  "day_pass": "From MXN 1,000 for the Pool Club & Gym, with MXN 700 of food and drink included; VIP options too. Monday to Wednesday, book through the concierge."
  },
  {
   "name": "Cheeky Pool Club",
@@ -4004,7 +4006,7 @@
   "queer_level_reason": "Adults-only gay beach club hosting circuit and bear events",
   "obscure": false,
   "status": "active",
-  "last_seen": "2026-10",
+  "last_seen": "2026-12-11",
   "website": "https://mantamarvallarta.com/",
   "instagram": "",
   "facebook": "",
@@ -4013,7 +4015,8 @@
    "https://outxout.com/blog/gay-resorts-puerto-vallarta",
    "https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/",
    "https://outxout.com/venues/puerto-vallarta-mx/drag",
-   "https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/"
+   "https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/",
+   "https://mantamarvallarta.com/en/packages"
   ],
   "lane": "daytime",
   "lanes": [
@@ -4025,7 +4028,8 @@
   "section": "Beaches & pool parties",
   "score": 5,
   "score_reason": "Adults-only gay beach club hosting circuit and bear events",
-  "area": "Zona Romantica"
+  "area": "Zona Romantica",
+  "day_pass": "VIP couple day pass MXN 6,000 for two: beach club access, 2 loungers, two 25-minute massages, a bottle of house wine and a cheese platter. Monday to Friday, book 72 hours ahead; tips not included."
  },
  {
   "name": "Mantamar pool parties at Mantamar Beach Club",
@@ -4618,13 +4622,14 @@
   "queer_level_reason": "Gay-friendly management at the north end of the gay beach",
   "obscure": false,
   "status": "active",
-  "last_seen": "2026-10",
+  "last_seen": "2026-12-11",
   "website": "",
   "instagram": "",
   "facebook": "",
   "sources": [
    "https://gaypv.com/blog/lgbt-travel/gay-beach-club-puerto-vallarta/",
-   "https://outxout.com/blog/gay-resorts-puerto-vallarta"
+   "https://outxout.com/blog/gay-resorts-puerto-vallarta",
+   "https://sapphire.mx/sapphire-ocean-club/"
   ],
   "lane": "daytime",
   "lanes": [
@@ -4635,7 +4640,8 @@
   "section": "Beaches & pool parties",
   "score": 3,
   "score_reason": "Gay-friendly management at the north end of the gay beach",
-  "area": "Zona Romantica"
+  "area": "Zona Romantica",
+  "day_pass": "MXN 400: pool, beach towel, showers, wifi, umbrella and a lounger or beach chair."
  },
  {
   "name": "Balcony Bears Bash Cruise (Puerto Vallarta call)",
@@ -20037,13 +20043,13 @@
   "address": "Carretera a Barra de Navidad Km 7.5, 48390",
   "when": "",
   "price": "",
-  "day_pass": "",
+  "day_pass": "NORIA Bathhouse day pass USD 110 per person: four hours in the hydrothermal circuit, single entry.",
   "description": "Luxury beachfront all-inclusive resort that opened in 2008, about 15 minutes from downtown.",
   "queer_level": 3,
   "queer_level_reason": "gaypv.com lists it as welcoming LGBTQ+ travelers",
   "obscure": false,
   "status": "active",
-  "last_seen": "2026-12",
+  "last_seen": "2026-12-11",
   "website": "https://garzablancaresort.com/puerto-vallarta",
   "instagram": "",
   "facebook": "",
@@ -20051,7 +20057,8 @@
    "https://garzablancaresort.com/puerto-vallarta/faqs",
    "https://gaypv.com/puerto-vallarta-gay-hotels/",
    "https://www.garzablancaresort.com",
-   "https://garzablancaresort.com/puerto-vallarta"
+   "https://garzablancaresort.com/puerto-vallarta",
+   "https://www.garzablancaresort.com/puerto-vallarta/sanctuary/noria-bathhouse"
   ],
   "lane": "daytime",
   "lanes": [
@@ -20265,20 +20272,21 @@
   "address": "Pino Suarez 583",
   "when": "Rooftop pool daily 9:00 am to 10:00 pm; rooftop bar 2:00 to 10:00 pm, closed Mondays; happy hour 2:00 to 5:00 pm",
   "price": "",
-  "day_pass": "",
+  "day_pass": "MXN 1,000 per person, MXN 500 of it toward food and drink: pool, beach club, showers and the boat from Boca de Tomatlán.",
   "description": "Adults-only boutique hotel overlooking the Zona Romantica.",
   "queer_level": 3,
   "queer_level_reason": "gaypv.com lists it as gay-friendly adults-only",
   "obscure": false,
   "status": "active",
-  "last_seen": "2026-02",
+  "last_seen": "2026-12-11",
   "website": "https://www.hotelamaca.com/en/",
   "instagram": "https://instagram.com/hotelamacapv",
   "facebook": "https://facebook.com/hotelamacavallarta",
   "sources": [
    "https://gaypv.com/puerto-vallarta-gay-hotels/",
    "https://www.hotelamaca.com/en/",
-   "https://gaypv.com/places/gay-friendly-hotels-and-resorts/hotel-amaca/"
+   "https://gaypv.com/places/gay-friendly-hotels-and-resorts/hotel-amaca/",
+   "https://amacabeach.com/en/beach-club"
   ],
   "lane": "daytime",
   "lanes": [
@@ -20407,19 +20415,20 @@
   "address": "",
   "when": "",
   "price": "",
-  "day_pass": "",
+  "day_pass": "USD 60 per person for day visitors (USD 30 for Garlands del Río and Rivera del Río guests): lounger and towel service, noon to 8pm.",
   "description": "Seaside restaurant and beach club at Quinta Maria Cortez in Conchas Chinas.",
   "queer_level": 1,
   "queer_level_reason": "General venue, no queer link found",
   "obscure": false,
   "status": "active",
-  "last_seen": "2026-12",
+  "last_seen": "2026-12-11",
   "website": "",
   "instagram": "",
   "facebook": "",
   "sources": [
    "https://www.riveradelrio.com",
-   "https://gayguidevallarta.com/restaurants/"
+   "https://gayguidevallarta.com/restaurants/",
+   "https://www.quintamariacortez.com/beach-club.html"
   ],
   "lane": "daytime",
   "lanes": [
@@ -20584,18 +20593,19 @@
   "address": "Blvd. Francisco Medina Ascencio 2179, 48333 Puerto Vallarta, Jalisco",
   "when": "",
   "price": "",
-  "day_pass": "",
+  "day_pass": "MXN 2,233 per adult (13+), MXN 1,117 ages 5 to 12, 9am to 5pm through daypass.mx: food and open bar included.",
   "description": "Hotel Zone resort over Banderas Bay with the Nakawe Spa, a kids club, dog-friendly rooms and the adults-only SONNE Beach Club for Fiesta Club and eligible suite guests.",
   "queer_level": 1,
   "queer_level_reason": "General resort, no queer link found on pages opened",
   "obscure": false,
   "status": "active",
-  "last_seen": "",
+  "last_seen": "2026-12-11",
   "website": "https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-puerto-vallarta-all-inclusive-spa",
   "instagram": "",
   "facebook": "",
   "sources": [
-   "https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-puerto-vallarta-all-inclusive-spa"
+   "https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-puerto-vallarta-all-inclusive-spa",
+   "https://www.daypass.mx/daypass-en-puerto-vallarta/daypass-en-fiesta-americana-puerto-vallarta"
   ],
   "lane": "daytime",
   "lanes": [
@@ -25475,18 +25485,19 @@
   "address": "",
   "when": "",
   "price": "",
-  "day_pass": "",
+  "day_pass": "MXN 750 per person for a beachfront lounger, credited to food and drinks; tip extra (Sayulita Guide, checked Dec 2, 2026).",
   "description": "Beach club that hosted the late-night after-party for Sayulita Pride 2026.",
   "queer_level": 3,
   "queer_level_reason": "Hosted Sayulita Pride 2026 after-party",
   "obscure": false,
   "status": "unverified",
-  "last_seen": "2026-05",
+  "last_seen": "2026-12-11",
   "website": "",
   "instagram": "",
   "facebook": "",
   "sources": [
-   "https://outandaboutpv.com/sayulita-pride-2026-set-for-grand-parade-friday-may-29/"
+   "https://outandaboutpv.com/sayulita-pride-2026-set-for-grand-parade-friday-may-29/",
+   "https://sayulitaguide.com/en/restaurants/beach-clubs"
   ],
   "lane": "daytime",
   "lanes": [
@@ -29479,19 +29490,20 @@
   "address": "126 Calle Sagitario",
   "when": "",
   "price": "",
-  "day_pass": "Day pass: price on request, book through the hotel's 'Visiting for the day?' beach club booking link for La Ola Restaurant & Beach Club.",
+  "day_pass": "USD 60 per person for day visitors (USD 30 for Garlands del Río and Rivera del Río guests): lounger and towel service, noon to 8pm.",
   "description": "Beachfront hotel in Conchas Chinas with 22 rooms across Quinta Maria Cortez and neighboring Casa Tres Vidas, three pools and La Ola restaurant and beach club. It has a dedicated LGBTQ+ stays page.",
   "queer_level": 3,
   "queer_level_reason": "Hotel has an LGBTQ+ stays page; listed as welcoming LGBTQ+ guests by GayGuide Vallarta",
   "obscure": false,
   "status": "active",
-  "last_seen": "2026-11",
+  "last_seen": "2026-12-11",
   "website": "https://quintamariacortez.com",
   "instagram": "https://instagram.com/quintamariacortez/",
   "facebook": "https://facebook.com/QMCCTV/",
   "sources": [
    "https://quintamariacortez.com",
-   "https://www.gayguidevallarta.com/lodging/hotels"
+   "https://www.gayguidevallarta.com/lodging/hotels",
+   "https://www.quintamariacortez.com/beach-club.html"
   ],
   "lane": "daytime",
   "lanes": [
