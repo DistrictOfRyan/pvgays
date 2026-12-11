@@ -13,7 +13,8 @@ post and adds a row to data/venue_posts.json with the post URL and the exact wor
 
     python tools/ig_venue_watch.py [--week YYYY-MM-DD]    writes data/ig_watch/<week>.json, prints the flags
 Needs TULSAGAYS_PAGE_ACCESS_TOKEN and IG_LOOKUP_ACCOUNT_ID in the environment. Personal accounts (code 110) are listed
-as unreadable; their posts need a browser.
+as unreadable; their posts need a browser. About 80 calls a run; Meta's hourly limit is shared with Tulsa Gays, so on
+hitting it the rest are skipped and the run exits 2 (rerun after the hour).
 """
 import datetime as dt, json, os, re, sys, unicodedata, concurrent.futures as cf
 
@@ -64,14 +65,21 @@ def main():
         if h and e.get("status") not in ("closed", "dormant") and int(e.get("queer_level") or 0) >= 3:
             todo.setdefault(h, e["name"])
 
+    limited = []
+
     def look(h):
+        if limited:  # Meta's hourly limit (shared with Tulsa Gays) already hit: ask nothing more
+            return h, {"error": "skipped: Meta hourly limit"}
         try:
             return h, B.graph("business_discovery.username(%s){username,media.limit(30){caption,timestamp,permalink}}" % h)["business_discovery"]
+        except B.RateLimited as ex:
+            limited.append(str(ex))
+            return h, {"error": "skipped: Meta hourly limit"}
         except Exception as ex:
             body = ex.read().decode("utf-8", "replace") if hasattr(ex, "read") else ""
             return h, {"error": (str(ex) + " " + body)[:200]}
 
-    with cf.ThreadPoolExecutor(6) as ex:
+    with cf.ThreadPoolExecutor(3) as ex:
         res = dict(ex.map(look, sorted(todo)))
     since = (start - dt.timedelta(days=14)).isoformat()
     flags, unreadable = [], []
@@ -95,6 +103,10 @@ def main():
     for f in flags:
         print("%s  %-28s %-26s %s\n      %s" % (f["posted"], f["venue"][:28], ",".join(f["why"]), f["url"], f["caption"][:220]))
     print("%d handles, %d readable, %d unreadable, %d flagged posts -> data/ig_watch/%s.json" % (len(todo), len(todo) - len(unreadable), len(unreadable), len(flags), wk))
+    skipped = [u["handle"] for u in unreadable if u["why"].startswith("skipped")]
+    if skipped:
+        print("INCOMPLETE: %d handles skipped at Meta's hourly limit (%s); rerun after the hour" % (len(skipped), limited[0]))
+        return 2
     return 0
 
 

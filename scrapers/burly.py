@@ -26,12 +26,14 @@ account that makes the call).
 """
 import datetime as dt
 import glob
+import io
 import json
 import os
 import re
 import subprocess
 import sys
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -217,14 +219,40 @@ def coverage(write=True):
 
 # ---------------------------------------------------------------- Instagram fetch
 
+class RateLimited(Exception):
+    """Meta's app-level request limit. It is a rolling hour shared with Tulsa Gays (same app), so callers stop, not retry."""
+
+
+APP_USAGE = {}       # the last x-app-usage header Meta sent: call_count etc. as % of the hourly allowance
+USAGE_CEILING = 90   # stop at 90% so Tulsa Gays' own runs on the same app keep some headroom
+
+
+def _note_usage(headers):
+    try:
+        APP_USAGE.update(json.loads(headers.get("x-app-usage") or "{}"))
+    except ValueError:
+        pass
+
+
 def graph(fields, ident=None):
     tok = os.environ.get("TULSAGAYS_PAGE_ACCESS_TOKEN", "")
     ig = ident or os.environ.get("IG_LOOKUP_ACCOUNT_ID", "")
     if not tok or not ig:
         raise SystemExit("set TULSAGAYS_PAGE_ACCESS_TOKEN and IG_LOOKUP_ACCOUNT_ID")
+    if APP_USAGE.get("call_count", 0) >= USAGE_CEILING:
+        raise RateLimited("Meta app usage at %s%% of the hourly allowance; stopping before the limit" % APP_USAGE["call_count"])
     url = "https://graph.facebook.com/v21.0/%s?fields=%s&access_token=%s" % (
         ig, urllib.parse.quote(fields, safe="(){},."), tok)
-    return json.loads(urllib.request.urlopen(url, timeout=60).read())
+    try:
+        r = urllib.request.urlopen(url, timeout=60)
+    except urllib.error.HTTPError as ex:
+        body = ex.read()
+        _note_usage(ex.headers)
+        if re.search(rb'"code":\s*(4|17|32|613)\b', body):
+            raise RateLimited("Meta app request limit reached (usage %s); it clears over a rolling hour" % APP_USAGE)
+        raise urllib.error.HTTPError(ex.url, ex.code, ex.msg, ex.headers, io.BytesIO(body))
+    _note_usage(r.headers)
+    return json.loads(r.read())
 
 
 def recent_posts(handle=HANDLE, n=25):

@@ -15,3 +15,4 @@ data/week_raw/burly/
 
 # weekly Instagram digests: local working notes (copies of venues' captions)
 data/ig_watch/
+data/ig_handle_checks.json
