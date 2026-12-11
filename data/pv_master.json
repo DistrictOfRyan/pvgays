@@ -8959,20 +8959,23 @@
   "kind": "recurring_event",
   "neighborhood": "Zona Romantica",
   "address": "Basilio Badillo 283, STUDS Bear Bar",
-  "when": "Tuesdays, first game around 8:30pm",
+  "when": "Every Tuesday, first game at 8:30pm (STUDS's own reel of Oct 7, 2026; its Nov 4 post thanks the bingo sponsors)",
   "price": "",
   "description": "Weekly drag bingo hosted by Tia Gloria and Wendy Warhol, with proceeds often going to charities such as Vallarta Cares and the Gay+ Community Center. Start time varies by source.",
   "queer_level": 5,
   "queer_level_reason": "Bear bar drag night",
   "obscure": false,
   "status": "active",
-  "last_seen": "2026",
+  "last_seen": "2026-11-28",
   "website": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/studsbearbar/",
   "facebook": "",
   "sources": [
+   "https://www.instagram.com/reel/DeLbrfbREtp/",
    "https://outandaboutpv.com/bingo-balls-high-heels-strip-down-bingo-hits-a-high-note-at-studs/",
-   "https://outandaboutpv.com/studs-hosts-strip-down-bingo-fundraiser-for-vallarta-gay-community-center/"
+   "https://outandaboutpv.com/studs-hosts-strip-down-bingo-fundraiser-for-vallarta-gay-community-center/",
+   "https://www.instagram.com/p/DfVTchbn1HF/",
+   "https://www.instagram.com/p/DgTA5vwtHJ0/"
   ],
   "lane": "community",
   "lanes": [

@@ -78,6 +78,21 @@
    "quote": "Cuándo: Todos los jueves. Hora: 7:00 PM. Costo: Totalmente gratuito.",
    "weekly": "thu",
    "until": "2027-01-31"
+  },
+  {
+   "title": "Strip Down Bingo",
+   "venue": "STUDS Bear & Leather Bar",
+   "address": "Basilio Badillo 283",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "20:30",
+   "category_hint": "bear-leather",
+   "description": "Tuesday drag bingo at the bear and leather bar, hosted by Tia Gloria, with prizes from local sponsors. First game at 8:30pm; come a little early to grab cards and a 2x1 drink before happy hour ends at 8.",
+   "url": "https://www.instagram.com/reel/DeLbrfbREtp/",
+   "posted": "2026-10-07",
+   "quote": "Bingo every Tuesday | First game starts at 8:30 PM",
+   "weekly": "tue",
+   "until": "2027-01-31"
   }
  ]
 }
