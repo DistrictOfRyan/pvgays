@@ -1,7 +1,7 @@
 {
  "lane": "venue_sites",
  "week": "2026-12-14",
- "run_at": "2026-12-11T11:43:24",
+ "run_at": "2026-12-11T14:16:33",
  "events": [
   {
    "title": "Rooftop Pickleball: First Serve",
@@ -460,6 +460,25 @@
    "venue_site_mode": "published"
   },
   {
+   "title": "Crazy Señoritas: Surviving 2026",
+   "date": "2026-12-15",
+   "start_time": "18:30",
+   "end_time": "22:00",
+   "time_label": "6:30pm",
+   "venue": "Luna Lounge",
+   "address": "Av. México 27, Centro, Bucerías",
+   "neighborhood": "Bucerías",
+   "price": "MXN 1,300 per person",
+   "url": "https://lunaloungebucerias.com/shows/crazy-senoritas",
+   "source": "lunaloungebucerias.com",
+   "description": "Luna Lounge's longest-running and most outrageous production is back with a brand-new show for 2026/27, packed with music, fabulous costumes, hilarious comedy and the unforgettable audience interaction that has made Crazy Señoritas a Luna tradition. This season, the girls are taking on Surviving 2026, because sometimes the only way to get through life is to laugh at it. Dinner theater from 6:30pm. Schedule: Biweekly Tuesdays: Dec 1 to Dec 29, 2026; Weekly Tuesdays: Jan 5 to Mar 30, 2027.",
+   "category_hint": "drag-cabaret",
+   "queer_basis": "Crazy Señoritas is a drag comedy show, Luna Lounge's longest-running production",
+   "recurring_from_schedule": false,
+   "site_schedule": true,
+   "venue_site_mode": "published"
+  },
+  {
    "title": "Karaoke Sundays with Fernandrag",
    "date": "2026-12-20",
    "start_time": "20:00",
@@ -553,6 +572,63 @@
    "recurring_from_schedule": true,
    "site_schedule": true,
    "venue_site_mode": "venue post"
+  },
+  {
+   "title": "Trans Support Group (Grupo de Apoyo para Personas Trans)",
+   "date": "2026-12-17",
+   "start_time": "19:00",
+   "end_time": null,
+   "time_label": "7pm",
+   "venue": "Vallarta Gay + Community Center",
+   "address": "Morelos 101, Local 3B",
+   "neighborhood": "Centro",
+   "price": "",
+   "url": "https://www.instagram.com/p/Dgf2MUGxzSN/",
+   "source": "www.instagram.com",
+   "description": "A free, confidential weekly circle for trans and nonbinary people at the community center, open to anyone at any stage of their process.",
+   "category_hint": "community",
+   "queer_basis": "Announced on the venue's own Instagram (2026-12-03)",
+   "recurring_from_schedule": true,
+   "site_schedule": true,
+   "venue_site_mode": "venue post"
+  },
+  {
+   "title": "Strip Down Bingo",
+   "date": "2026-12-15",
+   "start_time": "20:30",
+   "end_time": null,
+   "time_label": "8:30pm",
+   "venue": "STUDS Bear & Leather Bar",
+   "address": "Basilio Badillo 283",
+   "neighborhood": "Zona Romantica",
+   "price": "",
+   "url": "https://www.instagram.com/reel/DeLbrfbREtp/",
+   "source": "www.instagram.com",
+   "description": "Tuesday drag bingo at the bear and leather bar, hosted by Tia Gloria, with prizes from local sponsors. First game at 8:30pm; come a little early to grab cards and a 2x1 drink before happy hour ends at 8.",
+   "category_hint": "bear-leather",
+   "queer_basis": "Announced on the venue's own Instagram (2026-10-07)",
+   "recurring_from_schedule": true,
+   "site_schedule": true,
+   "venue_site_mode": "venue post"
+  },
+  {
+   "title": "The Red Bingo with Wendy Warhol",
+   "date": "2026-12-14",
+   "start_time": "18:00",
+   "end_time": "20:00",
+   "time_label": "6pm-8pm",
+   "venue": "The Red Door",
+   "address": "Hamburgo 156-C",
+   "neighborhood": "Versalles",
+   "price": "",
+   "url": "https://www.instagram.com/p/DgIffTOkXwQ/",
+   "source": "www.instagram.com",
+   "description": "Drag bingo in Versalles hosted by Wendy Warhol, with prizes and happy-hour cocktails. Happy hour runs 5 to 8pm, so the cards and the drinks line up; it started Nov 30 and plays every Monday.",
+   "category_hint": "drag-cabaret",
+   "queer_basis": "Announced on the venue's own Instagram (2026-11-24)",
+   "recurring_from_schedule": true,
+   "site_schedule": true,
+   "venue_site_mode": "venue post"
   }
  ],
  "sources_tried": [
@@ -565,8 +641,12 @@
    "result": "published: 4 rows from https://fareharbor.com/embeds/book/jetsprivateboattours/ (published 2026-12-13..2027-01-02)"
   },
   {
+   "venue": "Luna Lounge",
+   "result": "published: 1 rows from https://lunaloungebucerias.com/ (published 2026-12-15..2026-12-29)"
+  },
+  {
    "venue": "venue posts (data/venue_posts.json)",
-   "result": "5 rows in this week"
+   "result": "8 rows in this week"
   }
  ]
 }

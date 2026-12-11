@@ -319,6 +319,16 @@ log("https://poolclubpv.com/events/", "EventON page JSON-LD", "%d rows in week" 
 # schema.org MusicEvent JSON-LD with start, end and ticket price. Found 2026-12-11 via the ChatGPT dive-4 week calendar.
 s, b = get("https://blackmirrorpv.com/events")
 bm_n = 0
+# The merge keeps these rows only when a gay guide carries the venue. Burly Bottom Designs' weekly gay guide
+# has listed Black Mirror; cite the weeks it did (from burly_coverage.json), and cite nothing when it stops.
+try:
+    _bm_cov = next((c for c in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "burly_coverage.json"), encoding="utf-8")).get("venues", [])
+                    if c.get("venue") == "Black Mirror"), {})
+except Exception:
+    _bm_cov = {}
+_bm_weeks = sorted(f[:-4] for f in _bm_cov.get("burly_files", []) if re.match(r"\d{4}-\d{2}-\d{2}\.txt$", f))[-2:]
+bm_basis = ("Posted on Black Mirror's own calendar; Burly Bottom Designs' weekly gay guide listed Black Mirror for the weeks of %s"
+            % " and ".join(_bm_weeks)) if len(_bm_weeks) == 2 else "Posted on Black Mirror's own calendar"
 bm_text = clean(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", b or "")), 100000)
 for m in (re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', b, re.S) if s == 200 else []):
     try:
@@ -352,7 +362,7 @@ for m in (re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</scrip
             venue="Black Mirror", address="Naranjo 129 (corner of Aquiles Serdán)", neighborhood="Zona Romántica",
             url=e.get("url") or "https://blackmirrorpv.com/events", source="blackmirrorpv.com", price=price,
             description=clean(e.get("description", "")), category_hint="live-music",
-            queer_basis="Posted on Black Mirror's own calendar; its shows are on Burly Bottom Designs' weekly gay nightlife list")
+            queer_basis=bm_basis)
 log("https://blackmirrorpv.com/events", "MusicEvent JSON-LD", "HTTP %s, %d rows in week" % (s, bm_n))
 
 # ---------------------------------------------------------------- 4a4 Cuates LGBTQ+ sunset yacht cruise (JSON-LD)
