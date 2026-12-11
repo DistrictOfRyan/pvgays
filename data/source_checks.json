@@ -110,5 +110,61 @@
  "https://outandaboutpv.com/directory/": {
   "checked": "2026-12-11",
   "method": "opened in Chrome on 2026-12-11; the page text names the place (scripts get blocked or rate limited)"
+ },
+ "https://es.outandaboutpv.com/b-mine-plus-bar-lounge-abre-en-lazaro-cardenas/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-11-22 exists at this slug); direct fetches get 403"
+ },
+ "https://www.instagram.com/reel/Dgbwv0SjjCa/": {
+  "checked": "2026-12-11",
+  "method": "Meta Graph business_discovery lists this post on @bahia_diverso"
+ },
+ "https://www.instagram.com/p/DgIg-dPnmEa/": {
+  "checked": "2026-12-11",
+  "method": "Meta Graph business_discovery lists this post on @bahia_diverso"
+ },
+ "https://www.instagram.com/p/DXF1gYHiS3-/": {
+  "checked": "2026-12-11",
+  "method": "Meta Graph business_discovery lists this post on @girlsjustwannahavefunmx"
+ },
+ "https://www.instagram.com/reel/DYDveOvBLEu/": {
+  "checked": "2026-12-11",
+  "method": "Meta Graph business_discovery lists this post on @girlsjustwannahavefunmx"
+ },
+ "https://outandaboutpv.com/the-connie-a-members-only-club-takes-shape-in-the-hills-of-amapas/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-12-10 exists at this slug); direct fetches get 403"
+ },
+ "https://outandaboutpv.com/gay-mixer-to-offer-first-look-at-the-connie-puerto-vallartas-new-private-members-club-on-dec-15-2026-from-5-to-7-p-m/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-12-09 exists at this slug); direct fetches get 403"
+ },
+ "https://outandaboutpv.com/photos-canto-restaurant-gay-mixer/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-11-11 exists at this slug); direct fetches get 403"
+ },
+ "https://www.instagram.com/p/DgsYhTvgfpn/": {
+  "checked": "2026-12-11",
+  "method": "Meta Graph business_discovery lists this post on @cantopv"
+ },
+ "https://www.instagram.com/reel/DgaVyBPRzxX/": {
+  "checked": "2026-12-11",
+  "method": "Meta Graph business_discovery lists this post on @circulorojopv"
+ },
+ "https://www.instagram.com/p/DgKvO91RnOT/": {
+  "checked": "2026-12-11",
+  "method": "Meta Graph business_discovery lists this post on @circulorojopv"
+ },
+ "https://outandaboutpv.com/red-diversidad-vallarta-cedhj-sign-agreements-on-lgbtq-rights/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-10-12 exists at this slug); direct fetches get 403"
+ },
+ "https://es.outandaboutpv.com/la-fiscalia-designa-un-enlace-para-asuntos-de-la-comunidad-lgbtq-en-puerto-vallarta/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-05-29 exists at this slug); direct fetches get 403"
+ },
+ "https://outandaboutpv.com/new-businesses-in-zona-romantica-a-cruising-bar-a-cocktail-lounge-and-more/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-05-29 exists at this slug); direct fetches get 403"
  }
 }
