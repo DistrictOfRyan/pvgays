@@ -45,6 +45,19 @@ def at_phrase(name_toks, title):
     return bool(name_toks) and (" at %s " % " ".join(name_toks[:2]) in t or " en %s " % " ".join(name_toks[:2]) in t)
 
 
+def hit(v, ev):
+    k = keys(v["name"])
+    if matches(k, ev.get("venue", "")) or at_phrase(k, ev.get("title", "")):
+        return True
+    # "<thing> at <place>" names (The Pool Club at Casa Cupula): the event's venue is the place and its
+    # title or venue names the thing. Without this the pool club read zero while Casa Cupula carried its parties.
+    m = re.match(r"(.+?) at (.+)$", re.sub(r"\(.*?\)", "", v["name"]).strip(), re.I)
+    if m:
+        thing, place = keys(m.group(1)), keys(m.group(2))
+        return matches(place, ev.get("venue", "")) and matches(thing, ev.get("title", "") + " " + ev.get("venue", ""))
+    return False
+
+
 def main():
     master = json.load(open(os.path.join(ROOT, "data", "pv_master.json"), encoding="utf-8"))
     week = json.load(open(os.path.join(ROOT, "data", "week_events.json"), encoding="utf-8"))
@@ -52,10 +65,9 @@ def main():
               and int(e.get("queer_level") or 0) >= 4 and e.get("section") in VENUE_SECTIONS]
     rows = []
     for v in venues:
-        k = keys(v["name"])
         # Match on the event's venue field. A title alone counts only as "at <venue>", because titles like
         # "Industry Staff Night" at Jardin once counted for Industry nightclub (2026-12-11).
-        hits = [ev for ev in week if matches(k, ev.get("venue", "")) or at_phrase(k, ev.get("title", ""))]
+        hits = [ev for ev in week if hit(v, ev)]
         hosts = collections.Counter((ev.get("url") or "").split("/")[2] if "//" in (ev.get("url") or "") else "?" for ev in hits)
         rows.append({"name": v["name"], "section": v["section"], "queer_level": v["queer_level"], "events": len(hits),
                      "days": len({ev["date"] for ev in hits}), "hosts": dict(hosts.most_common(4)),
