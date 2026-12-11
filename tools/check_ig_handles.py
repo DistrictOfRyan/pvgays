@@ -24,7 +24,7 @@ def fold(s):
 
 
 def handle_of(url):
-    m = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", url or "")
+    m = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", url or "", re.I)
     return m.group(1).rstrip(".").lower() if m else ""
 
 

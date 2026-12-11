@@ -34,7 +34,7 @@ def fold(s):
 
 
 def handle_of(u):
-    m = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", u or "") or re.match(r"@?([A-Za-z0-9_.]{3,})$", (u or "").strip())
+    m = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", u or "", re.I) or re.match(r"@?([A-Za-z0-9_.]{3,})$", (u or "").strip())
     h = m.group(1).rstrip(".").lower() if m else ""
     return "" if h in ("p", "reel", "explore", "stories") else h
 
