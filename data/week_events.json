@@ -253,6 +253,29 @@
   "id": "2026-12-14-12-00-whiskey-kitchen-martini-time-in-vallarta"
  },
  {
+  "title": "Half Price Wine",
+  "date": "2026-12-14",
+  "start_time": "12:00",
+  "time_label": "Noon",
+  "venue": "Qulture",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Qulture, 12-10pm: Half Price Wine. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Nov 30 and Dec 7. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 2,
+  "score_reason": "Venue score from the directory: Qulture.",
+  "pick": false,
+  "id": "2026-12-14-12-00-qulture-half-price-wine"
+ },
+ {
   "title": "Frida's Bingo",
   "date": "2026-12-14",
   "start_time": "13:30",
@@ -274,6 +297,29 @@
   "score_reason": "Venue score from the directory: Bar Frida.",
   "pick": false,
   "id": "2026-12-14-13-30-bar-frida-and-restaurante-frida-s-bingo"
+ },
+ {
+  "title": "Bears, Jocks and COCKtails 2x1 Happy Hour. Dark Room open 6-2",
+  "date": "2026-12-14",
+  "start_time": "14:00",
+  "time_label": "2pm",
+  "venue": "Diablitos Cantina",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Diablitos Cantina, 2-6pm: Bears, Jocks and COCKtails 2x1 Happy Hour. Dark Room open 6-2. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Nov 30 and Dec 7. Weekly nights change, so check with the bar.",
+  "category": "bear",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
+  "pick": false,
+  "id": "2026-12-14-14-00-diablitos-cantina-bears-jocks-and-cocktails-2x1-happy-hour-dark-room-open"
  },
  {
   "title": "Happy Hour",
@@ -898,29 +944,6 @@
   "id": "2026-12-14-20-00-explanada-del-centro-cultural-cuale-the-night-of-the-great-miracle-a-trad"
  },
  {
-  "title": "Drag Shows at La Noche Puerto Vallarta",
-  "date": "2026-12-14",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "La Noche",
-  "address": "Lázaro Cárdenas 263",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-14",
-  "sources": [
-   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-14"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "Nightly drag shows at La Noche in Puerto Vallarta's Zona Romántica: three shows from 9 PM, go-go boys between sets, no cover, 18+.",
-  "category": "drag",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "pick": false,
-  "id": "2026-12-14-21-00-la-noche-drag-shows-at-la-noche-puerto-vallarta"
- },
- {
   "title": "Purple: The Music of Prince Starring Joi Carter",
   "date": "2026-12-14",
   "start_time": "21:00",
@@ -953,14 +976,16 @@
   "start_time": "21:00",
   "time_label": "9pm",
   "venue": "La Noche",
-  "address": "Lazaro Cardenas 263",
+  "address": "Lázaro Cárdenas 263",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7435",
+  "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-14",
   "sources": [
+   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-14",
    "https://www.gayguidevallarta.com/calendar/event/7435"
   ],
   "lanes": [
+   "aggregators",
    "ggv"
   ],
   "description": "Bringing to their platform's some of the hottest queens in town. You may have seen them here and there but never like you will here at La Noche!",
@@ -1438,11 +1463,34 @@
   "id": "2026-12-15-14-00-reinas-shoe-drive"
  },
  {
+  "title": "LCR Game 4, Karaoke",
+  "date": "2026-12-15",
+  "start_time": "14:00",
+  "time_label": "2pm",
+  "venue": "Awaysis",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Awaysis, 2-5pm: Happy Hour, LCR Game 4, Karaoke. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 1 and Dec 8. Weekly nights change, so check with the bar.",
+  "category": "games",
+  "score": 3,
+  "score_reason": "Venue score from the directory: Awaysis Bar & Restaurant.",
+  "pick": false,
+  "id": "2026-12-15-14-00-awaysis-lcr-game-4-karaoke"
+ },
+ {
   "title": "Christmas Pool Party · Tummy Tuesday",
   "date": "2026-12-15",
   "start_time": "15:00",
   "time_label": "3pm",
-  "venue": "Cheeky Lounge",
+  "venue": "Cheeky Pool Club",
   "address": "Calle Venustiano Carranza 527, Emiliano Zapata, 48380 Puerto Vallarta, Jal, México",
   "neighborhood": "Zona Romántica",
   "price": "",
@@ -1458,9 +1506,9 @@
   "description": "🎄 Go go bears, a live DJ and Christmas at the pool. December's Bearadise pool party is this week's Tummy Tuesday, and Santa hats are welcome. From 3pm to 8pm at Cheeky Pool Club, Venustiano Carranza 527 in the Romantic Zone.",
   "category": "bear",
   "score": 5,
-  "score_reason": "Venue score from the directory: Cheeky Lounge.",
+  "score_reason": "Venue score from the directory: Cheeky Pool Club.",
   "pick": false,
-  "id": "2026-12-15-15-00-cheeky-lounge-christmas-pool-party-tummy-tuesday"
+  "id": "2026-12-15-15-00-cheeky-pool-club-christmas-pool-party-tummy-tuesday"
  },
  {
   "title": "Happy Hour",
@@ -1553,6 +1601,29 @@
   "score_reason": "Venue score from the directory: Blue Chairs Beach Club.",
   "pick": false,
   "id": "2026-12-15-15-00-blue-chairs-rooftop-happy-hour"
+ },
+ {
+  "title": "Tuesday Sessions, 2x1 Signature Drinks. Dark Room open 6-2",
+  "date": "2026-12-15",
+  "start_time": "15:00",
+  "time_label": "3pm",
+  "venue": "Diablitos Cantina",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Diablitos Cantina, 3-6pm: Tuesday Sessions, 2x1 Signature Drinks. Dark Room open 6-2. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 1 and Dec 8. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Diablitos Cantina.",
+  "pick": false,
+  "id": "2026-12-15-15-00-diablitos-cantina-tuesday-sessions-2x1-signature-drinks-dark-room-open-6-"
  },
  {
   "title": "Frida's Tequila Happy Hour Specials",
@@ -2055,6 +2126,29 @@
   "id": "2026-12-15-20-00-blue-chairs-dirty-bitches-nightly-drag-show"
  },
  {
+  "title": "Ladies Night. 2x1 Wings, 3x2 Beer 8-9",
+  "date": "2026-12-15",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Santos & Pecadores",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Santos & Pecadores, 8pm: Ladies Night. 2x1 Wings, 3x2 Beer 8-9. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 1 and Dec 8. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Santos & Pecadores Vallarta.",
+  "pick": false,
+  "id": "2026-12-15-20-00-santos-and-pecadores-ladies-night-2x1-wings-3x2-beer-8-9"
+ },
+ {
   "title": "The Night of the Great Miracle - A Traditional Mexican Nativity Play",
   "date": "2026-12-15",
   "start_time": "20:00",
@@ -2153,7 +2247,30 @@
   "id": "2026-12-15-21-00-the-banana-factory-big-a-drink-night"
  },
  {
-  "title": "Drag Shows at La Noche Puerto Vallarta",
+  "title": "Epic Tuesday",
+  "date": "2026-12-15",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "Playroom - Gamer Cafe & Bar",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Playroom - Gamer Cafe & Bar, 9pm: Epic Tuesday. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 1 and Dec 8. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Playroom PV.",
+  "pick": false,
+  "id": "2026-12-15-21-00-playroom-gamer-cafe-and-bar-epic-tuesday"
+ },
+ {
+  "title": "Queens Of The Night",
   "date": "2026-12-15",
   "start_time": "21:00",
   "time_label": "9pm",
@@ -2163,32 +2280,11 @@
   "price": "",
   "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-15",
   "sources": [
-   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-15"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "Nightly drag shows at La Noche in Puerto Vallarta's Zona Romántica: three shows from 9 PM, go-go boys between sets, no cover, 18+.",
-  "category": "drag",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "pick": false,
-  "id": "2026-12-15-21-00-la-noche-drag-shows-at-la-noche-puerto-vallarta"
- },
- {
-  "title": "Queens Of The Night",
-  "date": "2026-12-15",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "La Noche",
-  "address": "Lazaro Cardenas 263",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7435",
-  "sources": [
+   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-15",
    "https://www.gayguidevallarta.com/calendar/event/7435"
   ],
   "lanes": [
+   "aggregators",
    "ggv"
   ],
   "description": "Bringing to their platform's some of the hottest queens in town. You may have seen them here and there but never like you will here at La Noche!",
@@ -2220,6 +2316,29 @@
   "score_reason": "The event itself is queer by its own title.",
   "pick": false,
   "id": "2026-12-15-21-00-vallarta-gay-community-center-support-group-synchrodestiny-pride-pv"
+ },
+ {
+  "title": "Bahia Jazz Trio",
+  "date": "2026-12-15",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "Social Club PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Social Club PV, 9pm: Bahia Jazz Trio. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 1 and Dec 8. Weekly nights change, so check with the bar.",
+  "category": "music",
+  "score": 4,
+  "score_reason": "Venue score from the directory: The Social Club PV.",
+  "pick": false,
+  "id": "2026-12-15-21-00-social-club-pv-bahia-jazz-trio"
  },
  {
   "title": "LATINA ROYALE XMAS XTRAVAGANZA with Alexis Mateo & Xunami Muse",
@@ -2314,6 +2433,52 @@
   "score_reason": "Venue score from the directory: Paco's Ranch.",
   "pick": false,
   "id": "2026-12-15-23-00-paco-s-ranch-gogos-show"
+ },
+ {
+  "title": "Industry Night",
+  "date": "2026-12-15",
+  "start_time": null,
+  "time_label": "",
+  "venue": "Tunnel Bar PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Tunnel Bar PV, tonight: Industry Night. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 1 and Dec 8. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 4,
+  "score_reason": "Venue score from the directory: Tunnel Bar PV.",
+  "pick": false,
+  "id": "2026-12-15-tunnel-bar-pv-industry-night"
+ },
+ {
+  "title": "Industry Staff Night 3-11",
+  "date": "2026-12-15",
+  "start_time": null,
+  "time_label": "All day",
+  "venue": "Jardin Cafe Lounge",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Jardin Cafe Lounge, all day: Happy Hour, Industry Staff Night 3-11. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 1 and Dec 8. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 4,
+  "score_reason": "Venue score from the directory: Jardin Cafe Lounge.",
+  "pick": false,
+  "id": "2026-12-15-jardin-cafe-lounge-industry-staff-night-3-11"
  },
  {
   "title": "The Girls From Paco's Ranch",
@@ -2615,6 +2780,29 @@
   "id": "2026-12-16-14-00-reinas-shoe-drive"
  },
  {
+  "title": "Rocking Party with Velvet Storm 3, Bingo Bitch 7",
+  "date": "2026-12-16",
+  "start_time": "14:00",
+  "time_label": "2pm",
+  "venue": "Awaysis",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Awaysis, 2-5pm: Happy Hour, Rocking Party with Velvet Storm 3, Bingo Bitch 7. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9. Weekly nights change, so check with the bar.",
+  "category": "games",
+  "score": 3,
+  "score_reason": "Venue score from the directory: Awaysis Bar & Restaurant.",
+  "pick": false,
+  "id": "2026-12-16-14-00-awaysis-rocking-party-with-velvet-storm-3-bingo-bitch-7"
+ },
+ {
   "title": "Happy Hour",
   "date": "2026-12-16",
   "start_time": "15:00",
@@ -2850,6 +3038,29 @@
   "id": "2026-12-16-17-00-coco-cabaret-rouge-cabaret"
  },
  {
+  "title": "Women's Wednesday BOGO until 9 & BurritoX Ladies Special",
+  "date": "2026-12-16",
+  "start_time": "17:00",
+  "time_label": "5pm",
+  "venue": "Opal Bar PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Opal Bar PV, 5pm: Women's Wednesday BOGO until 9 & BurritoX Ladies Special. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Opal Bar PV.",
+  "pick": false,
+  "id": "2026-12-16-17-00-opal-bar-pv-women-s-wednesday-bogo-until-9-and-burritox-ladies-special"
+ },
+ {
   "title": "Gloria Fiona",
   "date": "2026-12-16",
   "start_time": "17:00",
@@ -2968,6 +3179,52 @@
   "score_reason": "Listed on a gay guide's calendar; nothing in the listing itself is queer.",
   "pick": false,
   "id": "2026-12-16-17-00-vidantaworld-cirque-du-soleil-ludo"
+ },
+ {
+  "title": "Free Slice of Pizza",
+  "date": "2026-12-16",
+  "start_time": "17:30",
+  "time_label": "5:30pm",
+  "venue": "One Six One PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "One Six One PV, 5:30-7pm: Free Slice of Pizza. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 4,
+  "score_reason": "Venue score from the directory: One Six One PV.",
+  "pick": false,
+  "id": "2026-12-16-17-30-one-six-one-pv-free-slice-of-pizza"
+ },
+ {
+  "title": "Dark Room Open",
+  "date": "2026-12-16",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Diablitos Cantina",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Diablitos Cantina, 6pm-2am: Dark Room Open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Diablitos Cantina.",
+  "pick": false,
+  "id": "2026-12-16-18-00-diablitos-cantina-dark-room-open"
  },
  {
   "title": "Hot Gogos",
@@ -3281,6 +3538,29 @@
   "id": "2026-12-16-19-30-nacho-daddy-amy-amstrong-legends-of-rock"
  },
  {
+  "title": "Back in Time. 2x1 Wings, 3x2 Beer 8-9",
+  "date": "2026-12-16",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Santos & Pecadores",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Santos & Pecadores, 8pm: Back in Time. 2x1 Wings, 3x2 Beer 8-9. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Santos & Pecadores Vallarta.",
+  "pick": false,
+  "id": "2026-12-16-20-00-santos-and-pecadores-back-in-time-2x1-wings-3x2-beer-8-9"
+ },
+ {
   "title": "Dirty Bitches (nightly drag show)",
   "date": "2026-12-16",
   "start_time": "20:00",
@@ -3302,6 +3582,29 @@
   "score_reason": "The event itself is queer by its own title.",
   "pick": false,
   "id": "2026-12-16-20-00-blue-chairs-dirty-bitches-nightly-drag-show"
+ },
+ {
+  "title": "Gaymer Nights",
+  "date": "2026-12-16",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Playroom - Gamer Cafe & Bar",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Playroom - Gamer Cafe & Bar, 8pm: Gaymer Nights. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Playroom PV.",
+  "pick": false,
+  "id": "2026-12-16-20-00-playroom-gamer-cafe-and-bar-gaymer-nights"
  },
  {
   "title": "Wednesday Underwear Night At Studs",
@@ -3423,29 +3726,6 @@
   "id": "2026-12-16-21-00-coco-cabaret-boys-on-fire-villains"
  },
  {
-  "title": "Drag Shows at La Noche Puerto Vallarta",
-  "date": "2026-12-16",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "La Noche",
-  "address": "Lázaro Cárdenas 263",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-16",
-  "sources": [
-   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-16"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "Nightly drag shows at La Noche in Puerto Vallarta's Zona Romántica: three shows from 9 PM, go-go boys between sets, no cover, 18+.",
-  "category": "drag",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "pick": false,
-  "id": "2026-12-16-21-00-la-noche-drag-shows-at-la-noche-puerto-vallarta"
- },
- {
   "title": "Karaoke Anonimo",
   "date": "2026-12-16",
   "start_time": "21:00",
@@ -3474,14 +3754,16 @@
   "start_time": "21:00",
   "time_label": "9pm",
   "venue": "La Noche",
-  "address": "Lazaro Cardenas 263",
+  "address": "Lázaro Cárdenas 263",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7435",
+  "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-16",
   "sources": [
+   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-16",
    "https://www.gayguidevallarta.com/calendar/event/7435"
   ],
   "lanes": [
+   "aggregators",
    "ggv"
   ],
   "description": "Bringing to their platform's some of the hottest queens in town. You may have seen them here and there but never like you will here at La Noche!",
@@ -3490,6 +3772,29 @@
   "score_reason": "The event itself is queer by its own title.",
   "pick": false,
   "id": "2026-12-16-21-00-la-noche-queens-of-the-night"
+ },
+ {
+  "title": "Sanctuary Sings Karaoke",
+  "date": "2026-12-16",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "Sanctuary PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Sanctuary PV, 9pm-12am: Sanctuary Sings Karaoke. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9. Weekly nights change, so check with the bar.",
+  "category": "games",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Sanctuary PV.",
+  "pick": false,
+  "id": "2026-12-16-21-00-sanctuary-pv-sanctuary-sings-karaoke"
  },
  {
   "title": "Open Mic Hosted by Gloria Fiona",
@@ -3632,6 +3937,98 @@
   "score_reason": "Venue score from the directory: Paco's Ranch.",
   "pick": false,
   "id": "2026-12-16-23-00-paco-s-ranch-gogos-show"
+ },
+ {
+  "title": "Arneda Quartet (Jazz)",
+  "date": "2026-12-16",
+  "start_time": null,
+  "time_label": "",
+  "venue": "Garbo Piano Bar",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Garbo Piano Bar, tonight: Arneda Quartet (Jazz). Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9. Weekly nights change, so check with the bar.",
+  "category": "music",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Garbo Piano Bar.",
+  "pick": false,
+  "id": "2026-12-16-garbo-piano-bar-arneda-quartet-jazz"
+ },
+ {
+  "title": "Clothing Optional + $60 Pink Drinks",
+  "date": "2026-12-16",
+  "start_time": null,
+  "time_label": "",
+  "venue": "Cheeky Pool Club",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Cheeky Pool Club, today: Clothing Optional + $60 Pink Drinks. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9. Weekly nights change, so check with the bar.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Cheeky Pool Club.",
+  "pick": false,
+  "id": "2026-12-16-cheeky-pool-club-clothing-optional-60-pink-drinks"
+ },
+ {
+  "title": "Industry Staff Night 3-11",
+  "date": "2026-12-16",
+  "start_time": null,
+  "time_label": "All day",
+  "venue": "Jardin Cafe Lounge",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Jardin Cafe Lounge, all day: Happy Hour. Industry Staff Night 3-11. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 4,
+  "score_reason": "Venue score from the directory: Jardin Cafe Lounge.",
+  "pick": false,
+  "id": "2026-12-16-jardin-cafe-lounge-industry-staff-night-3-11"
+ },
+ {
+  "title": "Scrabble Club 12:30",
+  "date": "2026-12-16",
+  "start_time": null,
+  "time_label": "All day",
+  "venue": "Qulture",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Qulture, all day: Happy Hour. Scrabble Club 12:30. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 2,
+  "score_reason": "Venue score from the directory: Qulture.",
+  "pick": false,
+  "id": "2026-12-16-qulture-scrabble-club-12-30"
  },
  {
   "title": "The Girls From Paco's Ranch",
@@ -4097,6 +4494,29 @@
   "id": "2026-12-17-15-00-trovasi-cafe-happy-hour"
  },
  {
+  "title": "Board Game Club",
+  "date": "2026-12-17",
+  "start_time": "16:00",
+  "time_label": "4pm",
+  "venue": "Playroom - Gamer Cafe & Bar",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Playroom - Gamer Cafe & Bar, 4-7pm: Board Game Club. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 3 and Dec 10. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Playroom PV.",
+  "pick": false,
+  "id": "2026-12-17-16-00-playroom-gamer-cafe-and-bar-board-game-club"
+ },
+ {
   "title": "Happy Hour",
   "date": "2026-12-17",
   "start_time": "16:00",
@@ -4290,6 +4710,52 @@
   "id": "2026-12-17-17-00-vidantaworld-cirque-du-soleil-ludo"
  },
  {
+  "title": "PV Lesbian Social Club",
+  "date": "2026-12-17",
+  "start_time": "17:30",
+  "time_label": "5:30pm",
+  "venue": "Signature Lounge at Pinnacle",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Signature Lounge at Pinnacle, 5:30-8pm: PV Lesbian Social Club. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 3 and Dec 10. Weekly nights change, so check with the bar.",
+  "category": "women",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
+  "pick": false,
+  "id": "2026-12-17-17-30-signature-lounge-at-pinnacle-pv-lesbian-social-club"
+ },
+ {
+  "title": "Free Slice of Pizza",
+  "date": "2026-12-17",
+  "start_time": "17:30",
+  "time_label": "5:30pm",
+  "venue": "One Six One PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "One Six One PV, 5:30-7pm: Free Slice of Pizza. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 3 and Dec 10. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 4,
+  "score_reason": "Venue score from the directory: One Six One PV.",
+  "pick": false,
+  "id": "2026-12-17-17-30-one-six-one-pv-free-slice-of-pizza"
+ },
+ {
   "title": "Ball Room Community Practices",
   "date": "2026-12-17",
   "start_time": "18:00",
@@ -4311,6 +4777,29 @@
   "score_reason": "Venue score from the directory: Vallarta Gay+ Community Center (VGCC).",
   "pick": false,
   "id": "2026-12-17-18-00-vallarta-gay-community-center-ball-room-community-practices"
+ },
+ {
+  "title": "Dark Room Open",
+  "date": "2026-12-17",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Diablitos Cantina",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Diablitos Cantina, 6pm-2am: Dark Room Open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 3 and Dec 10. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Diablitos Cantina.",
+  "pick": false,
+  "id": "2026-12-17-18-00-diablitos-cantina-dark-room-open"
  },
  {
   "title": "Hot Gogos",
@@ -4507,6 +4996,29 @@
   "id": "2026-12-17-19-00-la-catrina-cantina-shannon-maracle-blues"
  },
  {
+  "title": "The Bourbon Affair, then Arbeda Quartet at 10",
+  "date": "2026-12-17",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Social Club PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Social Club PV, 7pm: The Bourbon Affair, then Arbeda Quartet at 10. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 3 and Dec 10. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 4,
+  "score_reason": "Venue score from the directory: The Social Club PV.",
+  "pick": false,
+  "id": "2026-12-17-19-00-social-club-pv-the-bourbon-affair-then-arbeda-quartet-at-10"
+ },
+ {
   "title": "Live Music",
   "date": "2026-12-17",
   "start_time": "19:00",
@@ -4530,6 +5042,29 @@
   "id": "2026-12-17-19-00-river-cafe-live-music"
  },
  {
+  "title": "Movie Nights",
+  "date": "2026-12-17",
+  "start_time": "19:30",
+  "time_label": "7:30pm",
+  "venue": "Tunnel Bar PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Tunnel Bar PV, 7:30pm: Movie Nights. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 3 and Dec 10. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 4,
+  "score_reason": "Venue score from the directory: Tunnel Bar PV.",
+  "pick": false,
+  "id": "2026-12-17-19-30-tunnel-bar-pv-movie-nights"
+ },
+ {
   "title": "Movie Picnic",
   "date": "2026-12-17",
   "start_time": "19:30",
@@ -4547,8 +5082,8 @@
   ],
   "description": "Movie Picnic returns to celebrate its twelfth anniversary in the 2026-2027 season!",
   "category": "arts",
-  "score": 2,
-  "score_reason": "Listed on a gay guide's calendar; nothing in the listing itself is queer.",
+  "score": 4,
+  "score_reason": "Venue score from the directory: Jardin Cafe Lounge.",
   "pick": false,
   "id": "2026-12-17-19-30-jardin-hotel-puerto-de-luna-movie-picnic"
  },
@@ -4576,6 +5111,29 @@
   "score_reason": "The event itself is queer by its own title.",
   "pick": false,
   "id": "2026-12-17-20-00-blue-chairs-big-drag-show"
+ },
+ {
+  "title": "Comedy Queen. 2x1 Wings, 3x2 Beer 8-9",
+  "date": "2026-12-17",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Santos & Pecadores",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Santos & Pecadores, 8pm: Comedy Queen. 2x1 Wings, 3x2 Beer 8-9. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 3 and Dec 10. Weekly nights change, so check with the bar.",
+  "category": "drag",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
+  "pick": false,
+  "id": "2026-12-17-20-00-santos-and-pecadores-comedy-queen-2x1-wings-3x2-beer-8-9"
  },
  {
   "title": "Drag Shows At The Top Sky Bar",
@@ -4762,29 +5320,6 @@
   "id": "2026-12-17-21-00-coco-cabaret-absolutely-divine-the-legendary-live-era-of-bette-midler"
  },
  {
-  "title": "Drag Shows at La Noche Puerto Vallarta",
-  "date": "2026-12-17",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "La Noche",
-  "address": "Lázaro Cárdenas 263",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-17",
-  "sources": [
-   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-17"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "Nightly drag shows at La Noche in Puerto Vallarta's Zona Romántica: three shows from 9 PM, go-go boys between sets, no cover, 18+.",
-  "category": "drag",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "pick": false,
-  "id": "2026-12-17-21-00-la-noche-drag-shows-at-la-noche-puerto-vallarta"
- },
- {
   "title": "Pink - Tribute Starring Eva Jimenez",
   "date": "2026-12-17",
   "start_time": "21:00",
@@ -4815,14 +5350,16 @@
   "start_time": "21:00",
   "time_label": "9pm",
   "venue": "La Noche",
-  "address": "Lazaro Cardenas 263",
+  "address": "Lázaro Cárdenas 263",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7435",
+  "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-17",
   "sources": [
+   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-17",
    "https://www.gayguidevallarta.com/calendar/event/7435"
   ],
   "lanes": [
+   "aggregators",
    "ggv"
   ],
   "description": "Bringing to their platform's some of the hottest queens in town. You may have seen them here and there but never like you will here at La Noche!",
@@ -4858,6 +5395,29 @@
   "score_reason": "Venue score from the directory: The Palm Cabaret & Bar.",
   "pick": false,
   "id": "2026-12-17-21-00-the-palm-cabaret-and-bar-cecille-you-ask-she-delivers"
+ },
+ {
+  "title": "Tonny Kenneth: Soul Pop Classics",
+  "date": "2026-12-17",
+  "start_time": "21:30",
+  "time_label": "9:30pm",
+  "venue": "Garbo Piano Bar",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Garbo Piano Bar, 9:30pm: Tonny Kenneth: Soul Pop Classics. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 3 and Dec 10. Weekly nights change, so check with the bar.",
+  "category": "music",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Garbo Piano Bar.",
+  "pick": false,
+  "id": "2026-12-17-21-30-garbo-piano-bar-tonny-kenneth-soul-pop-classics"
  },
  {
   "title": "Open Stage with Adam Vox",
@@ -4952,6 +5512,29 @@
   "id": "2026-12-17-23-00-paco-s-ranch-gogos-show"
  },
  {
+  "title": "Free Tequila Shot (purchase req.)",
+  "date": "2026-12-17",
+  "start_time": null,
+  "time_label": "",
+  "venue": "Cheeky Pool Club",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Cheeky Pool Club, today: Free Tequila Shot (purchase req.). Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 3 and Dec 10. Weekly nights change, so check with the bar.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Cheeky Pool Club.",
+  "pick": false,
+  "id": "2026-12-17-cheeky-pool-club-free-tequila-shot-purchase-req"
+ },
+ {
   "title": "The Girls From Paco's Ranch",
   "date": "2026-12-18",
   "start_time": "00:00",
@@ -4996,6 +5579,29 @@
   "score_reason": "The event itself is queer by its own title.",
   "pick": false,
   "id": "2026-12-18-00-05-paco-s-ranch-nightly-drag-shows-at-pacos-ranch"
+ },
+ {
+  "title": "Faith Frequency with Valerie Branch (Facebook Live)",
+  "date": "2026-12-18",
+  "start_time": "07:00",
+  "time_label": "7am",
+  "venue": "Faith Frequency",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Faith Frequency, 7-7:45am: with Valerie Branch (Facebook Live). Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 4 and Dec 11. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 2,
+  "score_reason": "General listing with a queer angle in its text.",
+  "pick": false,
+  "id": "2026-12-18-07-00-faith-frequency-faith-frequency-with-valerie-branch-facebook-live"
  },
  {
   "title": "Vallarta Botanical Gardens Hike",
@@ -5117,7 +5723,7 @@
   "date": "2026-12-18",
   "start_time": "11:00",
   "time_label": "11am",
-  "venue": "Cheeky Lounge",
+  "venue": "Cheeky Pool Club",
   "address": "Venustiano Carranza 527",
   "neighborhood": "Zona Romántica",
   "price": "No cover",
@@ -5131,9 +5737,9 @@
   "description": "Free Wiener Fridays are here, guapo. Every Friday, 12–4pm — the wieners are on us. No cover · $300 pesos minimum spend ($400 pesos Friday–Sunday) · clothing optional, good vibes mandatory.",
   "category": "pool",
   "score": 5,
-  "score_reason": "Venue score from the directory: Cheeky Lounge.",
+  "score_reason": "Venue score from the directory: Cheeky Pool Club.",
   "pick": false,
-  "id": "2026-12-18-11-00-cheeky-lounge-free-wiener-fridays"
+  "id": "2026-12-18-11-00-cheeky-pool-club-free-wiener-fridays"
  },
  {
   "title": "Happy Hour",
@@ -5295,6 +5901,29 @@
   "score_reason": "Venue score from the directory: Reinas Bar.",
   "pick": false,
   "id": "2026-12-18-14-00-reinas-shoe-drive"
+ },
+ {
+  "title": "Live Music",
+  "date": "2026-12-18",
+  "start_time": "14:00",
+  "time_label": "2pm",
+  "venue": "Awaysis",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Awaysis, 2-5pm: Happy Hour + Live Music. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 4 and Dec 11. Weekly nights change, so check with the bar.",
+  "category": "music",
+  "score": 3,
+  "score_reason": "Venue score from the directory: Awaysis Bar & Restaurant.",
+  "pick": false,
+  "id": "2026-12-18-14-00-awaysis-live-music"
  },
  {
   "title": "Happy Hour",
@@ -5656,6 +6285,29 @@
   "id": "2026-12-18-17-00-vidantaworld-cirque-du-soleil-ludo"
  },
  {
+  "title": "Cuero / Leather Night. Dark Room always open",
+  "date": "2026-12-18",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Diablitos Cantina",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Diablitos Cantina, 6pm-2am: Cuero / Leather Night. Dark Room always open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 4 and Dec 11. Weekly nights change, so check with the bar.",
+  "category": "bear",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
+  "pick": false,
+  "id": "2026-12-18-18-00-diablitos-cantina-cuero-leather-night-dark-room-always-open"
+ },
+ {
   "title": "Hot Gogos",
   "date": "2026-12-18",
   "start_time": "18:00",
@@ -5804,6 +6456,29 @@
   "id": "2026-12-18-19-00-the-palm-cabaret-and-bar-freddie-mercury-a-legendary-tribute-starring-roy"
  },
  {
+  "title": "John Michael Dias, then The Socialites Hard Bop Society at 10",
+  "date": "2026-12-18",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Social Club PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Social Club PV, 7pm: John Michael Dias, then The Socialites Hard Bop Society at 10. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 4 and Dec 11. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 4,
+  "score_reason": "Venue score from the directory: The Social Club PV.",
+  "pick": false,
+  "id": "2026-12-18-19-00-social-club-pv-john-michael-dias-then-the-socialites-hard-bop-society-at-"
+ },
+ {
   "title": "Tonny Kenneth: Reimagined",
   "date": "2026-12-18",
   "start_time": "19:00",
@@ -5875,6 +6550,29 @@
   "id": "2026-12-18-20-00-the-top-sky-bar-pv-drag-shows-at-the-top-sky-bar"
  },
  {
+  "title": "Fantasia Epica",
+  "date": "2026-12-18",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Playroom - Gamer Cafe & Bar",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Playroom - Gamer Cafe & Bar, 8pm: Fantasia Epica. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 4 and Dec 11. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Playroom PV.",
+  "pick": false,
+  "id": "2026-12-18-20-00-playroom-gamer-cafe-and-bar-fantasia-epica"
+ },
+ {
   "title": "Friday Jockstrap Night At Studs",
   "date": "2026-12-18",
   "start_time": "20:00",
@@ -5942,6 +6640,29 @@
   "score_reason": "Venue score from the directory: Spartacus Sauna for Men.",
   "pick": false,
   "id": "2026-12-18-20-00-spartacus-sauna-for-men-live-dj"
+ },
+ {
+  "title": "Noches de Banda. 2x1 Wings, 3x2 Beer 8-9",
+  "date": "2026-12-18",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Santos & Pecadores",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Santos & Pecadores, 8pm: Noches de Banda. 2x1 Wings, 3x2 Beer 8-9. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 4 and Dec 11. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Santos & Pecadores Vallarta.",
+  "pick": false,
+  "id": "2026-12-18-20-00-santos-and-pecadores-noches-de-banda-2x1-wings-3x2-beer-8-9"
  },
  {
   "title": "Nacho Granados: On Demand",
@@ -6063,7 +6784,7 @@
   "id": "2026-12-18-21-00-coco-cabaret-coco-s-in-control-the-janet-jackson-experience"
  },
  {
-  "title": "Drag Shows at La Noche Puerto Vallarta",
+  "title": "Queens Of The Night",
   "date": "2026-12-18",
   "start_time": "21:00",
   "time_label": "9pm",
@@ -6073,32 +6794,11 @@
   "price": "",
   "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-18",
   "sources": [
-   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-18"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "Nightly drag shows at La Noche in Puerto Vallarta's Zona Romántica: three shows from 9 PM, go-go boys between sets, no cover, 18+.",
-  "category": "drag",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "pick": false,
-  "id": "2026-12-18-21-00-la-noche-drag-shows-at-la-noche-puerto-vallarta"
- },
- {
-  "title": "Queens Of The Night",
-  "date": "2026-12-18",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "La Noche",
-  "address": "Lazaro Cardenas 263",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7435",
-  "sources": [
+   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-18",
    "https://www.gayguidevallarta.com/calendar/event/7435"
   ],
   "lanes": [
+   "aggregators",
    "ggv"
   ],
   "description": "Bringing to their platform's some of the hottest queens in town. You may have seen them here and there but never like you will here at La Noche!",
@@ -6203,6 +6903,29 @@
   "score_reason": "Venue score from the directory: La Noche.",
   "pick": false,
   "id": "2026-12-18-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
+ },
+ {
+  "title": "Latin Music",
+  "date": "2026-12-18",
+  "start_time": "22:00",
+  "time_label": "10pm",
+  "venue": "Garbo Piano Bar",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Garbo Piano Bar, 10pm: Latin Music. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 4 and Dec 11. Weekly nights change, so check with the bar.",
+  "category": "music",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Garbo Piano Bar.",
+  "pick": false,
+  "id": "2026-12-18-22-00-garbo-piano-bar-latin-music"
  },
  {
   "title": "Paco's Happy Hour",
@@ -6715,6 +7438,29 @@
   "id": "2026-12-19-12-00-daiquiri-dick-s-happy-hour"
  },
  {
+  "title": "Beach Party & Live DJ at Sí Señor Beach",
+  "date": "2026-12-19",
+  "start_time": "13:00",
+  "time_label": "1pm",
+  "venue": "Si Señor Beach",
+  "address": "Amapas 114C",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.gayguidevallarta.com/calendar/event/11249",
+  "sources": [
+   "https://www.gayguidevallarta.com/calendar/event/11249"
+  ],
+  "lanes": [
+   "ggv"
+  ],
+  "description": "Elevate your weekend by the sea every Saturday at Sí Señor Beach, featuring live music by DJ Kiro Sama, ice-cold cocktails, and the ultimate beach vibe from 1:00 PM to 5:00 PM.",
+  "category": "pool",
+  "score": 3,
+  "score_reason": "Venue score from the directory: Si Señor Beach.",
+  "pick": false,
+  "id": "2026-12-19-13-00-si-senor-beach-beach-party-and-live-dj-at-si-senor-beach"
+ },
+ {
   "title": "Shoe Drive",
   "date": "2026-12-19",
   "start_time": "14:00",
@@ -7030,6 +7776,29 @@
   "id": "2026-12-19-17-00-vidantaworld-cirque-du-soleil-ludo"
  },
  {
+  "title": "Soul Line Dancing",
+  "date": "2026-12-19",
+  "start_time": "17:00",
+  "time_label": "5pm",
+  "venue": "La Cantina Margarita",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "La Cantina Margarita, 5-7pm: Soul Line Dancing. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 5 and Dec 12. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 2,
+  "score_reason": "General listing with a queer angle in its text.",
+  "pick": false,
+  "id": "2026-12-19-17-00-la-cantina-margarita-soul-line-dancing"
+ },
+ {
   "title": "Hot Gogos",
   "date": "2026-12-19",
   "start_time": "18:00",
@@ -7053,6 +7822,29 @@
   "score_reason": "Venue score from the directory: Blue Chairs Beach Club.",
   "pick": false,
   "id": "2026-12-19-18-00-blue-chairs-hot-gogos"
+ },
+ {
+  "title": "Pizza & Anime, Dubbing Night 8",
+  "date": "2026-12-19",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Playroom - Gamer Cafe & Bar",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Playroom - Gamer Cafe & Bar, 6pm: Pizza & Anime, Dubbing Night 8. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 5 and Dec 12. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Playroom PV.",
+  "pick": false,
+  "id": "2026-12-19-18-00-playroom-gamer-cafe-and-bar-pizza-and-anime-dubbing-night-8"
  },
  {
   "title": "Boys on Fire: Villains",
@@ -7109,6 +7901,29 @@
   "id": "2026-12-19-19-00-the-palm-cabaret-and-bar-diva-3-times-a-broad"
  },
  {
+  "title": "Vaqueros Night. Dark Room always open",
+  "date": "2026-12-19",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Diablitos Cantina",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Diablitos Cantina, 7pm-2am: Vaqueros Night. Dark Room always open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 5 and Dec 12. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Diablitos Cantina.",
+  "pick": false,
+  "id": "2026-12-19-19-00-diablitos-cantina-vaqueros-night-dark-room-always-open"
+ },
+ {
   "title": "Bachata & Salsa Dance Lessons",
   "date": "2026-12-19",
   "start_time": "19:00",
@@ -7130,6 +7945,29 @@
   "score_reason": "Venue score from the directory: La Catrina Cantina.",
   "pick": false,
   "id": "2026-12-19-19-00-la-catrina-cantina-bachata-and-salsa-dance-lessons"
+ },
+ {
+  "title": "Nina Simone, Live Jazz",
+  "date": "2026-12-19",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Social Club PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Social Club PV, 7pm: Nina Simone, Live Jazz. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 5 and Dec 12. Weekly nights change, so check with the bar.",
+  "category": "music",
+  "score": 4,
+  "score_reason": "Venue score from the directory: The Social Club PV.",
+  "pick": false,
+  "id": "2026-12-19-19-00-social-club-pv-nina-simone-live-jazz"
  },
  {
   "title": "Live Music",
@@ -7255,7 +8093,7 @@
   "date": "2026-12-19",
   "start_time": "20:00",
   "time_label": "8pm",
-  "venue": "Sanctuary - PV",
+  "venue": "Sanctuary PV",
   "address": "Venustiano Carranza 239-B Zona Romántica",
   "neighborhood": "Zona Romántica",
   "price": "Free",
@@ -7295,6 +8133,29 @@
   "score_reason": "Venue score from the directory: Spartacus Sauna for Men.",
   "pick": false,
   "id": "2026-12-19-20-00-spartacus-sauna-for-men-live-dj"
+ },
+ {
+  "title": "Super Show. 2x1 Wings, 3x2 Beer 8-9",
+  "date": "2026-12-19",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Santos & Pecadores",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Santos & Pecadores, 8pm: Super Show. 2x1 Wings, 3x2 Beer 8-9. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 5 and Dec 12. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Santos & Pecadores Vallarta.",
+  "pick": false,
+  "id": "2026-12-19-20-00-santos-and-pecadores-super-show-2x1-wings-3x2-beer-8-9"
  },
  {
   "title": "Salsa Night",
@@ -7343,29 +8204,6 @@
   "id": "2026-12-19-20-00-explanada-del-centro-cultural-cuale-the-night-of-the-great-miracle-a-trad"
  },
  {
-  "title": "Drag Shows at La Noche Puerto Vallarta",
-  "date": "2026-12-19",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "La Noche",
-  "address": "Lázaro Cárdenas 263",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-19",
-  "sources": [
-   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-19"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "Nightly drag shows at La Noche in Puerto Vallarta's Zona Romántica: three shows from 9 PM, go-go boys between sets, no cover, 18+.",
-  "category": "drag",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "pick": false,
-  "id": "2026-12-19-21-00-la-noche-drag-shows-at-la-noche-puerto-vallarta"
- },
- {
   "title": "Mama Tits & The Underwires: Sweet Release",
   "date": "2026-12-19",
   "start_time": "21:00",
@@ -7398,14 +8236,16 @@
   "start_time": "21:00",
   "time_label": "9pm",
   "venue": "La Noche",
-  "address": "Lazaro Cardenas 263",
+  "address": "Lázaro Cárdenas 263",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7435",
+  "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-19",
   "sources": [
+   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-19",
    "https://www.gayguidevallarta.com/calendar/event/7435"
   ],
   "lanes": [
+   "aggregators",
    "ggv"
   ],
   "description": "Bringing to their platform's some of the hottest queens in town. You may have seen them here and there but never like you will here at La Noche!",
@@ -8030,6 +8870,29 @@
   "id": "2026-12-20-13-00-whiskey-kitchen-vallarta-mac-and-cheese-cook-off"
  },
  {
+  "title": "Beer Bust. Dark Room always open",
+  "date": "2026-12-20",
+  "start_time": "14:00",
+  "time_label": "2pm",
+  "venue": "Diablitos Cantina",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Diablitos Cantina, 2-5pm: Beer Bust. Dark Room always open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 6 and Dec 13. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Diablitos Cantina.",
+  "pick": false,
+  "id": "2026-12-20-14-00-diablitos-cantina-beer-bust-dark-room-always-open"
+ },
+ {
   "title": "Shoe Drive",
   "date": "2026-12-20",
   "start_time": "14:00",
@@ -8051,6 +8914,29 @@
   "score_reason": "Venue score from the directory: Reinas Bar.",
   "pick": false,
   "id": "2026-12-20-14-00-reinas-shoe-drive"
+ },
+ {
+  "title": "Smart-Ass Trivia with AJ at 7",
+  "date": "2026-12-20",
+  "start_time": "14:00",
+  "time_label": "2pm",
+  "venue": "Awaysis",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Awaysis, 2-5pm: Happy Hour, Smart-Ass Trivia with AJ at 7. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 6 and Dec 13. Weekly nights change, so check with the bar.",
+  "category": "games",
+  "score": 3,
+  "score_reason": "Venue score from the directory: Awaysis Bar & Restaurant.",
+  "pick": false,
+  "id": "2026-12-20-14-00-awaysis-smart-ass-trivia-with-aj-at-7"
  },
  {
   "title": "Danza Folklórica",
@@ -8333,6 +9219,29 @@
   "id": "2026-12-20-16-00-apaches-toy-drive"
  },
  {
+  "title": "Dungeons & Dragons + Play a Game, Get a Drink",
+  "date": "2026-12-20",
+  "start_time": "16:30",
+  "time_label": "4:30pm",
+  "venue": "Playroom - Gamer Cafe & Bar",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Playroom - Gamer Cafe & Bar, 4:30pm: Dungeons & Dragons + Play a Game, Get a Drink. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 6 and Dec 13. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Playroom PV.",
+  "pick": false,
+  "id": "2026-12-20-16-30-playroom-gamer-cafe-and-bar-dungeons-and-dragons-play-a-game-get-a-drink"
+ },
+ {
   "title": "Sundays Fundays",
   "date": "2026-12-20",
   "start_time": "16:30",
@@ -8606,6 +9515,29 @@
   "id": "2026-12-20-20-00-blue-chairs-big-drag-show"
  },
  {
+  "title": "Karaoke Miga Jero. 2x1 Wings, 3x2 Beer 8-9",
+  "date": "2026-12-20",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Santos & Pecadores",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Santos & Pecadores, 8pm: Karaoke Miga Jero. 2x1 Wings, 3x2 Beer 8-9. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 6 and Dec 13. Weekly nights change, so check with the bar.",
+  "category": "games",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Santos & Pecadores Vallarta.",
+  "pick": false,
+  "id": "2026-12-20-20-00-santos-and-pecadores-karaoke-miga-jero-2x1-wings-3x2-beer-8-9"
+ },
+ {
   "title": "Live DJ",
   "date": "2026-12-20",
   "start_time": "20:00",
@@ -8675,29 +9607,6 @@
   "id": "2026-12-20-20-00-explanada-del-centro-cultural-cuale-the-night-of-the-great-miracle-a-trad"
  },
  {
-  "title": "Drag Shows at La Noche Puerto Vallarta",
-  "date": "2026-12-20",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "La Noche",
-  "address": "Lázaro Cárdenas 263",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-20",
-  "sources": [
-   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-20"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "Nightly drag shows at La Noche in Puerto Vallarta's Zona Romántica: three shows from 9 PM, go-go boys between sets, no cover, 18+.",
-  "category": "drag",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "pick": false,
-  "id": "2026-12-20-21-00-la-noche-drag-shows-at-la-noche-puerto-vallarta"
- },
- {
   "title": "Madonna - Tribute Starring Waleska",
   "date": "2026-12-20",
   "start_time": "21:00",
@@ -8730,14 +9639,16 @@
   "start_time": "21:00",
   "time_label": "9pm",
   "venue": "La Noche",
-  "address": "Lazaro Cardenas 263",
+  "address": "Lázaro Cárdenas 263",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7435",
+  "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-20",
   "sources": [
+   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-20",
    "https://www.gayguidevallarta.com/calendar/event/7435"
   ],
   "lanes": [
+   "aggregators",
    "ggv"
   ],
   "description": "Bringing to their platform's some of the hottest queens in town. You may have seen them here and there but never like you will here at La Noche!",
@@ -8821,6 +9732,29 @@
   "id": "2026-12-20-22-00-paco-s-ranch-paco-s-happy-hour"
  },
  {
+  "title": "The Arbeda Quartet Featuring Montse",
+  "date": "2026-12-20",
+  "start_time": "22:00",
+  "time_label": "10pm",
+  "venue": "Social Club PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Social Club PV, 10pm: The Arbeda Quartet Featuring Montse. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 6 and Dec 13. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 4,
+  "score_reason": "Venue score from the directory: The Social Club PV.",
+  "pick": false,
+  "id": "2026-12-20-22-00-social-club-pv-the-arbeda-quartet-featuring-montse"
+ },
+ {
   "title": "Gogos Show",
   "date": "2026-12-20",
   "start_time": "23:00",
@@ -8842,5 +9776,97 @@
   "score_reason": "Venue score from the directory: Paco's Ranch.",
   "pick": false,
   "id": "2026-12-20-23-00-paco-s-ranch-gogos-show"
+ },
+ {
+  "title": "80's Night",
+  "date": "2026-12-20",
+  "start_time": null,
+  "time_label": "",
+  "venue": "The Corner Bar",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "The Corner Bar, tonight: 80's Night. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 6 and Dec 13. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 5,
+  "score_reason": "Venue score from the directory: The Corner Bar.",
+  "pick": false,
+  "id": "2026-12-20-the-corner-bar-80-s-night"
+ },
+ {
+  "title": "Alexis Macias (70's-80's)",
+  "date": "2026-12-20",
+  "start_time": null,
+  "time_label": "",
+  "venue": "Garbo Piano Bar",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Garbo Piano Bar, tonight: Alexis Macias (70's-80's). Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 6 and Dec 13. Weekly nights change, so check with the bar.",
+  "category": "music",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Garbo Piano Bar.",
+  "pick": false,
+  "id": "2026-12-20-garbo-piano-bar-alexis-macias-70-s-80-s"
+ },
+ {
+  "title": "Clothing Optional",
+  "date": "2026-12-20",
+  "start_time": null,
+  "time_label": "",
+  "venue": "Cheeky Pool Club",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Cheeky Pool Club, today: Clothing Optional. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 6 and Dec 13. Weekly nights change, so check with the bar.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Venue score from the directory: Cheeky Pool Club.",
+  "pick": false,
+  "id": "2026-12-20-cheeky-pool-club-clothing-optional"
+ },
+ {
+  "title": "45 Peso Sliders",
+  "date": "2026-12-20",
+  "start_time": null,
+  "time_label": "",
+  "venue": "Qulture",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Qulture, today: 45 Peso Sliders. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 6 and Dec 13. Weekly nights change, so check with the bar.",
+  "category": "other",
+  "score": 2,
+  "score_reason": "Venue score from the directory: Qulture.",
+  "pick": false,
+  "id": "2026-12-20-qulture-45-peso-sliders"
  }
 ]

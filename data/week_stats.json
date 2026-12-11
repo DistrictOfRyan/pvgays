@@ -1,10 +1,11 @@
 {
- "raw": 862,
- "kept": 374,
- "promo_or_not_queer": 339,
- "merged_duplicates": 132,
+ "raw": 912,
+ "kept": 418,
+ "promo_or_not_queer": 338,
+ "merged_duplicates": 139,
  "lanes": {
   "aggregators": 161,
+  "burly": 50,
   "ggv": 617,
   "venues": 84
  },
@@ -17,9 +18,9 @@
   "ggv: promo category Hotel Special": 38,
   "ggv: Happy Hour at a non-queer venue": 33,
   "ggv: promo category Restaurant Special": 7,
-  "ggv: Special Event at a non-queer venue": 4,
+  "ggv: Special Event at a non-queer venue": 3,
   "venues: booking page for a day pass, not an event": 3,
-  "merged duplicate across sources": 132,
+  "merged duplicate across sources": 139,
   "venue profile page on a night its real shows are listed": 14,
   "(kept) start time taken from the listing's own from-to text": 1
  }
