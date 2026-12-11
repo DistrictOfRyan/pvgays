@@ -4004,7 +4004,7 @@
   "address": "Malecon 169 (Almar Resort)",
   "when": "DJ-hosted pool parties Fri to Sun in season; beach chairs, cabanas, day passes by reservation",
   "price": "Paid cover; Almar lists a 6,000 peso VIP couples pass booked 72h ahead (Oct 2026)",
-  "description": "Adults-only beach club that opened in 2014 next to Almar Resort, with an infinity pool and DJ days. Hosts Bear Week and Pride pool parties.",
+  "description": "Adults-only beach club that opened in 2014 next to Almar Resort, with an infinity pool and DJ days. Hosts Bear Week and Pride pool parties. On its own 2027 calendar: Fairyland Festival (Thursday, Mar 11) and ICCA Awards Weekend (Friday, May 21), both from 11am.",
   "queer_level": 5,
   "queer_level_reason": "Adults-only gay beach club hosting circuit and bear events",
   "obscure": false,
@@ -4019,7 +4019,8 @@
    "https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/",
    "https://outxout.com/venues/puerto-vallarta-mx/drag",
    "https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/",
-   "https://mantamarvallarta.com/en/packages"
+   "https://mantamarvallarta.com/en/packages",
+   "https://mantamarvallarta.com/en/gay-puerto-vallarta-events"
   ],
   "lane": "daytime",
   "lanes": [
@@ -31269,5 +31270,174 @@
   "score_reason": "Official LGBTQ+ liaison",
   "added": "2026-12-11",
   "lane": "community"
+ },
+ {
+  "id": "cuates-lgbtq-sunset-yacht-cruise",
+  "name": "Cuates LGBTQ+ Sunset Yacht Cruise",
+  "category": "On the water",
+  "subcategory": "Sunset cruise, 18+",
+  "neighborhood": "Marina Vallarta",
+  "address": "Marina Vallarta (meeting point sent after booking)",
+  "when": "Thursdays 5 to 8pm",
+  "price": "USD 159 per person (USD 40 deposit, USD 119 balance)",
+  "description": "Twelve guests on a 48-foot private yacht out of Marina Vallarta every Thursday at golden hour: welcome cocktail, premium open bar and bites made on board. LGBTQ+ and 18+, and when the twelve places go, they're gone.",
+  "queer_level": 5,
+  "queer_level_reason": "LGBTQ+ cruise on the operator's own booking page",
+  "status": "active",
+  "last_seen": "2026-12-11",
+  "website": "https://sailorgay.com/puerto-vallarta-lgbtq-sunset-cruise-cuates/",
+  "sources": [
+   "https://sailorgay.com/puerto-vallarta-lgbtq-sunset-cruise-cuates/"
+  ],
+  "lanes": [
+   "daytime"
+  ],
+  "area": "Marina Vallarta",
+  "kind": "venue",
+  "obscure": false,
+  "facebook": "",
+  "instagram": "",
+  "section": "On the water",
+  "orig_category": "On the water",
+  "score": 5,
+  "score_reason": "LGBTQ+ cruise on the operator's own booking page",
+  "added": "2026-12-11",
+  "lane": "daytime"
+ },
+ {
+  "id": "flamboyant-ventures",
+  "name": "Flamboyant Ventures pool party festivals",
+  "category": "Pride, festivals & big weekends",
+  "subcategory": "Pool party festival producer",
+  "kind": "org",
+  "neighborhood": "Zona Romantica",
+  "when": "Ho Ho Hoe! Making Spirits Wet, Dec 23 to 26, 2026; New Years in Paradise, Dec 30, 2026 to Jan 2, 2027; Cubs Make Waves, Jan 27 to 30, 2027",
+  "description": "A producer that turns holiday weeks into multi-day pool party festivals. Christmas week runs six parties across Cheeky Pool Club and Pool Club PV at Casa Cúpula; New Year's week is men-only and clothing-optional at the same two pools, with a double-venue New Year's Day. Day tickets and four-day passes sell on Eventbrite.",
+  "queer_level": 5,
+  "queer_level_reason": "Gay pool party festivals at Cheeky and Pool Club PV",
+  "status": "active",
+  "last_seen": "2026-12-11",
+  "website": "https://flamboyantventures.com/",
+  "sources": [
+   "https://flamboyantventures.com/ho-ho-hoe-making-spirits-wet-festival/",
+   "https://flamboyantventures.com/new-years-in-paradise/",
+   "https://flamboyantventures.com/cubs-make-waves-festival/"
+  ],
+  "lanes": [
+   "nightlife"
+  ],
+  "area": "Zona Romantica",
+  "obscure": false,
+  "facebook": "",
+  "instagram": "",
+  "price": "",
+  "address": "",
+  "section": "Pride, festivals & big weekends",
+  "orig_category": "Pride, festivals & big weekends",
+  "score": 5,
+  "score_reason": "Gay pool party festivals at Cheeky and Pool Club PV",
+  "added": "2026-12-11",
+  "lane": "nightlife"
+ },
+ {
+  "id": "happy-bottom-power-top-yoga",
+  "name": "Happy Bottom, Power Top Yoga",
+  "category": "Wellness",
+  "subcategory": "Men's nude group yoga",
+  "neighborhood": "Zona Romantica",
+  "address": "Spartacus Boutique Hostel",
+  "when": "Mondays, Wednesdays and Fridays, 10 to 11:15am (per the class page)",
+  "description": "A body-positive nude yoga class for gay, bi and queer men, taught by tantric practitioner and yoga teacher Habibi (Tristan) at Spartacus Boutique Hostel. All bodies and levels; book a mat on the class page.",
+  "queer_level": 5,
+  "queer_level_reason": "Class for gay, bi and queer men",
+  "status": "unverified",
+  "unv_reason": "The class page lists the schedule but no season dates, and the teacher's Instagram has no post since Jan 30, 2026",
+  "last_seen": "2026-01-30",
+  "website": "https://liberatedpleasure.shop/",
+  "instagram": "https://www.instagram.com/hvbibi_flow/",
+  "sources": [
+   "https://liberatedpleasure.shop/"
+  ],
+  "lanes": [
+   "daytime"
+  ],
+  "area": "Zona Romantica",
+  "kind": "venue",
+  "obscure": false,
+  "facebook": "",
+  "price": "",
+  "section": "Wellness",
+  "orig_category": "Wellness",
+  "score": 5,
+  "score_reason": "Class for gay, bi and queer men",
+  "added": "2026-12-11",
+  "lane": "daytime"
+ },
+ {
+  "id": "bears-en-la-playa",
+  "name": "Bears en la Playa",
+  "category": "Stays & day passes",
+  "subcategory": "Gay-owned guesthouse",
+  "neighborhood": "Agua Azul",
+  "address": "Agua Azul, on the hill southeast of 5 de Diciembre",
+  "description": "Rob and Roy's small gay-owned guesthouse high above town, with big bay views and sunsets; about a 2 km walk to the beach.",
+  "queer_level": 4,
+  "queer_level_reason": "Gay-owned, per its own site",
+  "status": "active",
+  "last_seen": "2026-12-11",
+  "website": "https://bearsenlaplaya.com/",
+  "sources": [
+   "https://bearsenlaplaya.com/",
+   "https://bearsenlaplaya.com/about/"
+  ],
+  "lanes": [
+   "inclusive"
+  ],
+  "area": "Centro",
+  "kind": "venue",
+  "obscure": false,
+  "facebook": "",
+  "instagram": "",
+  "price": "",
+  "when": "",
+  "section": "Stays & day passes",
+  "orig_category": "Stays & day passes",
+  "score": 4,
+  "score_reason": "Gay-owned, per its own site",
+  "added": "2026-12-11",
+  "lane": "inclusive"
+ },
+ {
+  "id": "coco-loco-restaurant",
+  "name": "Coco Loco",
+  "category": "Food & brunch",
+  "subcategory": "Restaurant",
+  "neighborhood": "Zona Romantica",
+  "description": "A restaurant from EuroSpa PV, the group behind Spartacus Sauna, Spartacus Boutique Hostel, Hamam Turkish Spa and the Boys PV cruising bar; Out & About PV counts it among their LGBTQ+ favorites.",
+  "queer_level": 3,
+  "queer_level_reason": "Same owners as Spartacus; named an LGBTQ+ favorite by Out & About PV",
+  "status": "active",
+  "last_seen": "2026-05-29",
+  "sources": [
+   "https://outandaboutpv.com/new-businesses-in-zona-romantica-a-cruising-bar-a-cocktail-lounge-and-more/"
+  ],
+  "lanes": [
+   "daytime"
+  ],
+  "area": "Zona Romantica",
+  "kind": "venue",
+  "obscure": false,
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "price": "",
+  "address": "",
+  "when": "",
+  "section": "Food & brunch",
+  "orig_category": "Food & brunch",
+  "score": 3,
+  "score_reason": "Same owners as Spartacus; named an LGBTQ+ favorite by Out & About PV",
+  "added": "2026-12-11",
+  "lane": "daytime"
  }
 ]

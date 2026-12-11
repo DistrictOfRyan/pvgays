@@ -1,6 +1,6 @@
 {
  "lane": "venues",
- "run_at": "2026-12-11T11:50:34",
+ "run_at": "2026-12-11T14:12:02",
  "events": [
   {
    "title": "Carlos Santana & Gipsy Kings: A Tribute",
@@ -462,6 +462,23 @@
    "recurring_from_schedule": true
   },
   {
+   "title": "Kennedy Morgan - Holiday Spirits",
+   "date": "2026-12-16",
+   "start_time": "19:00",
+   "end_time": "22:00",
+   "time_label": "7pm-10pm",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129 (corner of Aquiles Serdán)",
+   "neighborhood": "Zona Romántica",
+   "price": "MXN 500",
+   "url": "https://blackmirrorpv.com/event?e=kennedy-morgan-holiday-spirits",
+   "source": "blackmirrorpv.com",
+   "description": "Perhaps this holiday, the most meaningful gift isn't something wrapped beneath the tree. It's a message from someone you thought was too far away to reach.",
+   "category_hint": "live-music",
+   "queer_basis": "Posted on Black Mirror's own calendar; its shows are on Burly Bottom Designs' weekly gay nightlife list",
+   "recurring_from_schedule": false
+  },
+  {
    "title": "Humans: Bodies Within",
    "date": "2026-12-16",
    "start_time": "19:00",
@@ -615,6 +632,23 @@
    "recurring_from_schedule": false
   },
   {
+   "title": "Cuates · LGBTQ+ Sunset Yacht Cruise",
+   "date": "2026-12-17",
+   "start_time": "17:00",
+   "end_time": "20:00",
+   "time_label": "5pm-8pm",
+   "venue": "Cuates LGBTQ+ Sunset Yacht Cruise",
+   "address": "Marina Vallarta (meeting point sent after booking)",
+   "neighborhood": "Marina Vallarta",
+   "price": "USD 159 per person",
+   "url": "https://sailorgay.com/book/cuates/?date=2026-12-17",
+   "source": "sailorgay.com",
+   "description": "A curated LGBTQ+ sunset cruise for 12 guests on a 48-foot private yacht on Banderas Bay: welcome cocktail, premium open bar, bites made on board. Twelve places a sailing, LGBTQ+ and 18+; a USD 40 deposit holds a spot.",
+   "category_hint": "boat",
+   "queer_basis": "LGBTQ+ sunset cruise, 18+, on the operator's own booking page",
+   "recurring_from_schedule": false
+  },
+  {
    "title": "The Rat Pack Show",
    "date": "2026-12-17",
    "start_time": "17:00",
@@ -647,6 +681,23 @@
    "category_hint": "arts-film",
    "queer_basis": "at Act2PV, an LGBTQ+ friendly theater in the PV Gays directory (score 4)",
    "recurring_from_schedule": true
+  },
+  {
+   "title": "Just Between Us - Robert Ryan",
+   "date": "2026-12-17",
+   "start_time": "18:00",
+   "end_time": "20:30",
+   "time_label": "6pm-8:30pm",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129 (corner of Aquiles Serdán)",
+   "neighborhood": "Zona Romántica",
+   "price": "MXN 400",
+   "url": "https://blackmirrorpv.com/event?e=just-between-us-robert-ryan-2026-12-17",
+   "source": "blackmirrorpv.com",
+   "description": "JUST BETWEEN US An Intimate Evening with Robert Ryan & Pianist Bing Young Some songs make us laugh, others make us fall in love, and a few bring back memories we'd rather keep to ourselves!",
+   "category_hint": "live-music",
+   "queer_basis": "Posted on Black Mirror's own calendar; its shows are on Burly Bottom Designs' weekly gay nightlife list",
+   "recurring_from_schedule": false
   },
   {
    "title": "Hot Go-gos",
@@ -870,6 +921,23 @@
    "recurring_from_schedule": true
   },
   {
+   "title": "Christmas at Black Mirror",
+   "date": "2026-12-18",
+   "start_time": "19:00",
+   "end_time": "22:00",
+   "time_label": "7pm-10pm",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129 (corner of Aquiles Serdán)",
+   "neighborhood": "Zona Romántica",
+   "price": "MXN 500",
+   "url": "https://blackmirrorpv.com/event?e=christmas-at-black-mirror",
+   "source": "blackmirrorpv.com",
+   "description": "Christmas at Black Mirror Step into the rich atmosphere of Black Mirror where you leave the ordinary behind and experience a night of entertainment celebrating the holiday season.",
+   "category_hint": "live-music",
+   "queer_basis": "Posted on Black Mirror's own calendar; its shows are on Burly Bottom Designs' weekly gay nightlife list",
+   "recurring_from_schedule": false
+  },
+  {
    "title": "Drag Queen International Show",
    "date": "2026-12-18",
    "start_time": "19:00",
@@ -1054,6 +1122,23 @@
    "description": "A Magical Fusion of Circus Arts, Comedy, and Live Music!",
    "category_hint": "drag-cabaret",
    "queer_basis": "The Palm Cabaret is listed by PV gay guides as a gay cabaret (pv_master queer_level 4-5); show is on its own calendar",
+   "recurring_from_schedule": false
+  },
+  {
+   "title": "Angeloo Live at Black Mirror",
+   "date": "2026-12-19",
+   "start_time": "18:00",
+   "end_time": "20:30",
+   "time_label": "6pm-8:30pm",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129 (corner of Aquiles Serdán)",
+   "neighborhood": "Zona Romántica",
+   "price": "MXN 400",
+   "url": "https://blackmirrorpv.com/event?e=angeloo-live-at-black-mirror-2026-12-19",
+   "source": "blackmirrorpv.com",
+   "description": "Experience an unforgettable evening of live music as Angeloo takes the stage at Black Mirror!",
+   "category_hint": "live-music",
+   "queer_basis": "Posted on Black Mirror's own calendar; its shows are on Burly Bottom Designs' weekly gay nightlife list",
    "recurring_from_schedule": false
   },
   {
@@ -1481,6 +1566,26 @@
    "url": "https://www.eventbrite.com/e/big-gay-drag-brunch-at-pool-club-pv-11am-2pm-sunday-brunch-tickets-1763029521759",
    "method": "eventbrite json-ld series (2025-11-23 to 2027-05-30)",
    "result": "HTTP 200, weekly brunch"
+  },
+  {
+   "url": "https://poolclubpv.com/wp-sitemap-posts-ajde_events-1.xml",
+   "method": "WordPress sitemap of EventON pages",
+   "result": "HTTP 200, 22 pages"
+  },
+  {
+   "url": "https://poolclubpv.com/events/",
+   "method": "EventON page JSON-LD",
+   "result": "0 rows in week"
+  },
+  {
+   "url": "https://blackmirrorpv.com/events",
+   "method": "MusicEvent JSON-LD",
+   "result": "HTTP 200, 4 rows in week"
+  },
+  {
+   "url": "https://sailorgay.com/puerto-vallarta-lgbtq-sunset-cruise-cuates/",
+   "method": "Event JSON-LD",
+   "result": "HTTP 200, 1 rows in week"
   },
   {
    "url": "https://cheekypv.com/events/",

@@ -355,6 +355,42 @@ for m in (re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</scrip
             queer_basis="Posted on Black Mirror's own calendar; its shows are on Burly Bottom Designs' weekly gay nightlife list")
 log("https://blackmirrorpv.com/events", "MusicEvent JSON-LD", "HTTP %s, %d rows in week" % (s, bm_n))
 
+# ---------------------------------------------------------------- 4a4 Cuates LGBTQ+ sunset yacht cruise (JSON-LD)
+# Sailorgay's Thursday sunset cruise for 12 guests out of Marina Vallarta; each sailing is an Event with price in USD.
+# Found 2026-12-11 via the ChatGPT census (dive 1).
+CU = "https://sailorgay.com/puerto-vallarta-lgbtq-sunset-cruise-cuates/"
+s, b = get(CU)
+cu_n = 0
+for m in (re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', b, re.S) if s == 200 else []):
+    try:
+        j = json.loads(m)
+    except Exception:
+        continue
+    stack = [j]
+    while stack:
+        e = stack.pop()
+        if isinstance(e, list):
+            stack.extend(e); continue
+        if not isinstance(e, dict):
+            continue
+        stack.extend(v for k, v in e.items() if k in ("@graph", "event", "subEvent", "itemListElement", "item"))
+        if not str(e.get("@type", "")).endswith("Event") or "Cancel" in str(e.get("eventStatus", "")):
+            continue
+        d0, st = _pc_dt(e.get("startDate"))
+        _, et = _pc_dt(e.get("endDate"))
+        if not d0 or not (START <= d0 <= END):
+            continue
+        off = e.get("offers") or {}
+        off = off[0] if isinstance(off, list) and off else off
+        price = ("%s %s per person" % (off.get("priceCurrency", ""), off.get("price"))).strip() if isinstance(off, dict) and off.get("price") else ""
+        cu_n += 1
+        add(title=clean(html.unescape(e.get("name", "")), 160), date=d0.isoformat(), start_time=st, end_time=et, time_label=label(st, et),
+            venue="Cuates LGBTQ+ Sunset Yacht Cruise", address="Marina Vallarta (meeting point sent after booking)", neighborhood="Marina Vallarta",
+            url=(off.get("url") if isinstance(off, dict) and off.get("url") else CU), source="sailorgay.com", price=price,
+            description=clean(e.get("description", "")) + " Twelve places a sailing, LGBTQ+ and 18+; a USD 40 deposit holds a spot.",
+            category_hint="boat", queer_basis="LGBTQ+ sunset cruise, 18+, on the operator's own booking page")
+log(CU, "Event JSON-LD", "HTTP %s, %d rows in week" % (s, cu_n))
+
 # ---------------------------------------------------------------- 4b Cheeky Pool Club / Lounge (MEC calendar)
 u = "https://cheekypv.com/events/"
 s, b = get(u)
