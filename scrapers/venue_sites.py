@@ -175,10 +175,10 @@ def main():
             until = dt.date.fromisoformat(r["until"]) if r.get("until") else days[-1]
             on |= {d for d in days if d.weekday() in {wd[x] for x in r["weekly"].split(",")} and d <= until}
         for d in sorted(on & set(days)):
-            st = r.get("start_time")
+            st, et = r.get("start_time"), r.get("end_time")
             events.append({
-                "title": r["title"], "date": d.isoformat(), "start_time": st, "end_time": None,
-                "time_label": label(st) if st else "", "venue": r["venue"], "address": r.get("address", ""),
+                "title": r["title"], "date": d.isoformat(), "start_time": st, "end_time": et,
+                "time_label": (label(st) + ("-" + label(et) if et else "")) if st else "", "venue": r["venue"], "address": r.get("address", ""),
                 "neighborhood": r.get("neighborhood", ""), "price": r.get("price", ""), "url": r["url"],
                 "source": r["url"].split("/")[2], "description": r["description"],
                 "category_hint": r.get("category_hint", "other"), "queer_basis": "Announced on the venue's own Instagram (%s)" % r["posted"],

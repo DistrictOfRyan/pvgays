@@ -93,6 +93,22 @@
    "quote": "Bingo every Tuesday | First game starts at 8:30 PM",
    "weekly": "tue",
    "until": "2027-01-31"
+  },
+  {
+   "title": "The Red Bingo with Wendy Warhol",
+   "venue": "The Red Door",
+   "address": "Hamburgo 156-C",
+   "neighborhood": "Versalles",
+   "dates": [],
+   "start_time": "18:00",
+   "end_time": "20:00",
+   "category_hint": "drag-cabaret",
+   "description": "Drag bingo in Versalles hosted by Wendy Warhol, with prizes and happy-hour cocktails. Happy hour runs 5 to 8pm, so the cards and the drinks line up; it started Nov 30 and plays every Monday.",
+   "url": "https://www.instagram.com/p/DgIffTOkXwQ/",
+   "posted": "2026-11-24",
+   "quote": "Gran estreno: lunes 30 de noviembre. Todos los lunes de 6 a 8 PM.",
+   "weekly": "mon",
+   "until": "2027-01-31"
   }
  ]
 }
