@@ -224,7 +224,7 @@ def main():
                 "time_label": (label(st) + ("-" + label(et) if et else "")) if st else "", "venue": r["venue"], "address": r.get("address", ""),
                 "neighborhood": r.get("neighborhood", ""), "price": r.get("price", ""), "url": r["url"],
                 "source": r["url"].split("/")[2], "description": r["description"],
-                "category_hint": r.get("category_hint", "other"), "queer_basis": "Announced on the venue's own Instagram (%s)" % r["posted"],
+                "category_hint": r.get("category_hint", "other"), "queer_basis": r.get("basis") or "Announced on the venue's own Instagram (%s)" % r["posted"],
                 "recurring_from_schedule": bool(r.get("weekly")) and d not in {dt.date.fromisoformat(x) for x in r.get("dates", [])},
                 "site_schedule": True, "venue_site_mode": "venue post"})
             n_posts += 1

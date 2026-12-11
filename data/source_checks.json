@@ -166,5 +166,33 @@
  "https://outandaboutpv.com/new-businesses-in-zona-romantica-a-cruising-bar-a-cocktail-lounge-and-more/": {
   "checked": "2026-12-11",
   "method": "read through Out & About PV's WordPress API (post dated 2026-05-29 exists at this slug); direct fetches get 403"
+ },
+ "https://outandaboutpv.com/cellovocis-music-of-the-night-returns-to-teatro-vallarta/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-12-06 exists at this slug); direct fetches get 403"
+ },
+ "https://outandaboutpv.com/new-service-delivers-prep-medications-to-homes/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-12-02 exists at this slug); direct fetches get 403"
+ },
+ "https://outandaboutpv.com/among-our-people-launches-to-help-lgbtq-people-find-rooms-friends-and-homeshares/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-11-13 exists at this slug); direct fetches get 403"
+ },
+ "https://outandaboutpv.com/danyol-leons-cabaret-vallarta-opens-at-coco-cabaret-lounge/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-10-30 exists at this slug); direct fetches get 403"
+ },
+ "https://outandaboutpv.com/men-of-tita-calendar-to-raise-money-for-vallarta-gay-community-center/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-11-06 exists at this slug); direct fetches get 403"
+ },
+ "https://outandaboutpv.com/crafting-love-and-furniture-how-sacha-cantor-and-aaron-salas-built-hyden-from-the-ground-up/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-10-08 exists at this slug); direct fetches get 403"
+ },
+ "https://outandaboutpv.com/tryst-puerto-vallarta-plans-thanksgiving-christmas-and-new-years-eve-events/": {
+  "checked": "2026-12-11",
+  "method": "read through Out & About PV's WordPress API (post dated 2026-11-18 exists at this slug); direct fetches get 403"
  }
 }

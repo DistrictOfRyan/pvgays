@@ -1,5 +1,5 @@
 {
- "about": "Events a queer venue announced on its own Instagram, checked by hand against the post. The venue_sites lane reads this file every week and keeps only rows inside the week being built. Each row needs the post URL and the exact words that give the date and time. Add rows from tools/ig_venue_watch.py's weekly digest. Started 2026-12-11.",
+ "about": "Events a queer venue announced on its own Instagram, checked by hand against the post. The venue_sites lane reads this file every week and keeps only rows inside the week being built. Each row needs the post URL and the exact words that give the date and time. Add rows from tools/ig_venue_watch.py's weekly digest. Started 2026-12-11. A row may carry 'basis' when the schedule comes from the operator through another outlet (a magazine article quoting it); 'until' is a recheck date, not a season end.",
  "rows": [
   {
    "title": "Karaoke Sundays with Fernandrag",
@@ -108,6 +108,75 @@
    "posted": "2026-11-24",
    "quote": "Gran estreno: lunes 30 de noviembre. Todos los lunes de 6 a 8 PM.",
    "weekly": "mon",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "LGBTQ+ Sunset Cruise on the Escándalo",
+   "venue": "Vallarta Yacht Rentals LGBT+ Luxury Sunset Cruise",
+   "address": "Marina Vallarta",
+   "neighborhood": "Marina Vallarta",
+   "dates": [],
+   "start_time": "17:00",
+   "end_time": "20:00",
+   "category_hint": "boat",
+   "price": "USD 139.99 per person (open bar, appetizers, port tax)",
+   "description": "A gay-owned three-hour sunset cruise for up to 16 guests on the Escándalo, a 48-foot Sea Ray, out of Marina Vallarta toward Los Arcos, with an open bar and appetizers. Book a single seat; no need to charter.",
+   "url": "https://outandaboutpv.com/vallarta-yacht-rentals-lgbtq-sunset-yacht-tour-returns-in-november/",
+   "posted": "2026-10-24",
+   "quote": "Season opening: Thursday, November 19, 2026 Schedule: Thursdays during high season Time: 5:00–8:00 p.m.",
+   "basis": "Gay-owned LGBTQ+ cruise; the operator's season schedule as published by Out & About PV (Oct 24, 2026)",
+   "weekly": "thu",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Daddy's Night",
+   "venue": "STUDS Bear & Leather Bar",
+   "address": "Basilio Badillo 283",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "20:00",
+   "category_hint": "bear-leather",
+   "description": "STUDS's Sunday theme night for daddies and the men who like them, at the men-only bear and leather bar on Basilio Badillo. Happy hour runs 3 to 8pm before it.",
+   "url": "https://studsbarpv.com.mx/",
+   "posted": "2026-12-11",
+   "quote": "Weekly Activities ... Sunday - Daddy's Night (studsbarpv.com.mx); 'Sunday Daddies Night At Studs', 8pm to 2am (gaypv.com/event-calendar/bear-and-leather/sunday-daddies-night-at-studs/)",
+   "basis": "Men-only gay bear and leather bar; Sunday is Daddy's Night on its own weekly schedule, and GAYPV lists it 8pm to 2am",
+   "weekly": "sun",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Four Hours of Happy (extended happy hour)",
+   "venue": "La Chachalaca Bar",
+   "address": "Francisca Rodriguez 136",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "17:00",
+   "end_time": "21:00",
+   "category_hint": "bar",
+   "price": "House cocktails MXN 70, house margaritas and martinis MXN 90, wine by the glass MXN 70, mocktails MXN 60",
+   "description": "Chachalaca stretched its happy hour to four hours every day in December, at the gay bar by the Los Muertos pier. Its Instagram also promotes nightly shows by local talent, and a Thursday post put showtime at 9pm with no cover.",
+   "url": "https://www.instagram.com/p/Dg0Ts0Augzp/",
+   "posted": "2026-12-11",
+   "quote": "EXTENDED HAPPY HOUR | EVERY DAY, 5–9 PM ... House Cocktails – $70 ... All prices in Mexican pesos. (also posted Dec 9: 'December ... EVERY DAY | 5–9 PM')",
+   "basis": "Gay bar; its own Instagram posts (Dec 9 and Dec 11, 2026) say the extended happy hour runs every day in December",
+   "weekly": "mon,tue,wed,thu,fri,sat,sun",
+   "until": "2026-12-31"
+  },
+  {
+   "title": "2x1 Happy Hour",
+   "venue": "Mr. Flamingo",
+   "address": "Lazaro Cardenas 247",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "14:00",
+   "end_time": "21:00",
+   "category_hint": "bar",
+   "description": "Two-for-one drinks every afternoon into the evening at Mr. Flamingo, the corner gay bar on Lázaro Cárdenas.",
+   "url": "https://www.instagram.com/p/DgJP9CFBod0/",
+   "posted": "2026-11-25",
+   "quote": "2x1 HAPPY HOUR Every Day | 2 PM – 9 PM (posted Nov 25; also Nov 19: 'Every Day PROMO | 2 PM – 9 PM')",
+   "basis": "Gay bar; two of its own Instagram posts (Nov 19 and Nov 25, 2026) say the 2x1 happy hour runs every day, 2 to 9pm",
+   "weekly": "mon,tue,wed,thu,fri,sat,sun",
    "until": "2027-01-31"
   }
  ]
