@@ -1,6 +1,6 @@
 {
  "lane": "venues",
- "run_at": "2026-12-10T18:39:54",
+ "run_at": "2026-12-11T11:50:34",
  "events": [
   {
    "title": "Carlos Santana & Gipsy Kings: A Tribute",
@@ -94,7 +94,7 @@
    "end_time": "20:00",
    "time_label": "7pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/the-vampire-steven-retchless-6/",
@@ -179,7 +179,7 @@
    "end_time": "22:00",
    "time_label": "9pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/purple-the-music-of-prince-starring-joi-varter-3/",
@@ -247,7 +247,7 @@
    "end_time": "18:00",
    "time_label": "5pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/annie-lennox-concert-experience-starring-delilah-beaucoup-2/",
@@ -298,7 +298,7 @@
    "end_time": "20:00",
    "time_label": "7pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/michael-jackson-tribute-3/",
@@ -349,7 +349,7 @@
    "end_time": "22:00",
    "time_label": "9pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/airotic-soiree-11/",
@@ -417,7 +417,7 @@
    "end_time": "18:00",
    "time_label": "5pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/rouge-cabaret-5/",
@@ -468,7 +468,7 @@
    "end_time": "20:00",
    "time_label": "7pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/humans-bodies-within-7/",
@@ -536,7 +536,7 @@
    "end_time": "22:00",
    "time_label": "9pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/boys-on-fire-villains-10/",
@@ -604,7 +604,7 @@
    "end_time": "18:00",
    "time_label": "5pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/oda-by-tromba-vetusta-4/",
@@ -672,7 +672,7 @@
    "end_time": "20:00",
    "time_label": "7pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/hedda-lettuce-in-heddas-here-7/",
@@ -723,7 +723,7 @@
    "end_time": "22:00",
    "time_label": "9pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/pink-tribute-starring-eva-jimenez-11/",
@@ -779,7 +779,7 @@
    "price": "",
    "url": "https://mantamarvallarta.com/en/booking/new?adults=1&event_number=320&seating=camastro&selected_date=2026-12-18",
    "source": "mantamarvallarta.com",
-   "description": "December beach and pool day at Mantamar with sun, poolside cocktails and live DJs.",
+   "description": "Beach and pool day at Mantamar with sun, poolside cocktails and live DJs.",
    "category_hint": "pool-beach",
    "queer_basis": "Mantamar is an adults-only LGBTQ+ beach club (own site and Almar Resort page say so); listed on its gay events page",
    "recurring_from_schedule": false
@@ -825,7 +825,7 @@
    "end_time": "18:00",
    "time_label": "5pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/garth-the-ultimate-concert-experience-4/",
@@ -893,7 +893,7 @@
    "end_time": "20:00",
    "time_label": "7pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/airotic-soiree-12/",
@@ -944,7 +944,7 @@
    "end_time": "22:00",
    "time_label": "9pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/cocos-in-control-the-janet-jackson-experience-16/",
@@ -983,7 +983,7 @@
    "price": "",
    "url": "https://mantamarvallarta.com/en/booking/new?adults=1&event_number=321&seating=camastro&selected_date=2026-12-19",
    "source": "mantamarvallarta.com",
-   "description": "December beach and pool day at Mantamar with sun, poolside cocktails and live DJs.",
+   "description": "Beach and pool day at Mantamar with sun, poolside cocktails and live DJs.",
    "category_hint": "pool-beach",
    "queer_basis": "Mantamar is an adults-only LGBTQ+ beach club (own site and Almar Resort page say so); listed on its gay events page",
    "recurring_from_schedule": false
@@ -1029,7 +1029,7 @@
    "end_time": "18:00",
    "time_label": "5pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/a-piece-of-my-heart-a-janis-joplin-concert-2/",
@@ -1097,7 +1097,7 @@
    "end_time": "20:00",
    "time_label": "7pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/boys-on-fire-villains-11/",
@@ -1165,7 +1165,7 @@
    "end_time": "22:00",
    "time_label": "9pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/mama-tits-sweet-release-8/",
@@ -1238,7 +1238,7 @@
    "price": "",
    "url": "https://mantamarvallarta.com/en/booking/new?adults=1&event_number=322&seating=camastro&selected_date=2026-12-20",
    "source": "mantamarvallarta.com",
-   "description": "December beach and pool day at Mantamar with sun, poolside cocktails and live DJs.",
+   "description": "Beach and pool day at Mantamar with sun, poolside cocktails and live DJs.",
    "category_hint": "pool-beach",
    "queer_basis": "Mantamar is an adults-only LGBTQ+ beach club (own site and Almar Resort page say so); listed on its gay events page",
    "recurring_from_schedule": false
@@ -1267,7 +1267,7 @@
    "end_time": "18:00",
    "time_label": "5pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/adele-tribute-starring-gloria-fiona/",
@@ -1335,7 +1335,7 @@
    "end_time": "20:00",
    "time_label": "7pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/tina-burner-for-the-gays-an-honorable-discharge/",
@@ -1386,7 +1386,7 @@
    "end_time": "22:00",
    "time_label": "9pm",
    "venue": "Coco Cabaret",
-   "address": "Francisco I. Madero #289, Col. Emiliano Zapata",
+   "address": "Francisco I. Madero #289, Emiliano Zapata",
    "neighborhood": "Zona Romántica",
    "price": "",
    "url": "https://coco-cabaret.com/event/madonna-tribute-starring-waleska-7/",
@@ -1434,12 +1434,12 @@
  "sources_tried": [
   {
    "url": "https://thepalmcabaret.com/wp-json/tribe/events/v1/events",
-   "method": "tribe-api, window 14-20 Dec, paged",
+   "method": "tribe-api, window 2026-12-14 to 2026-12-20, paged",
    "result": "HTTP 200, 21 events"
   },
   {
    "url": "https://coco-cabaret.com/wp-json/tribe/events/v1/events",
-   "method": "tribe-api, window 14-20 Dec, paged",
+   "method": "tribe-api, window 2026-12-14 to 2026-12-20, paged",
    "result": "HTTP 200, 20 events"
   },
   {
@@ -1485,7 +1485,7 @@
   {
    "url": "https://cheekypv.com/events/",
    "method": "html (Modern Events Calendar list)",
-   "result": "HTTP 200, 12 December entries, window rows added"
+   "result": "HTTP 200, 4 entries in the week, rows added"
   },
   {
    "url": "https://www.bluechairs.com/entertainment/",
@@ -1500,7 +1500,7 @@
   {
    "url": "https://mantamarvallarta.com/en/gay-puerto-vallarta-events",
    "method": "html event cards",
-   "result": "HTTP 200, 9 December cards"
+   "result": "HTTP 200, 3 cards in the week"
   },
   {
    "url": "https://www.almarresort.com/dining/the-top-sky-bar",
@@ -1518,9 +1518,14 @@
    "result": "HTTP 200; 'Upcoming Events' says none posted (past events only); site states only office hours (Mon-Fri 10-8, Sat 10-4), no class or support-group schedule, so no rows"
   },
   {
+   "url": "https://industryclubpv.com/en/events/",
+   "method": "html events page -> Eventbrite JSON-LD",
+   "result": "HTTP 200; 28 Eventbrite links; 28 dated; 0 in window"
+  },
+  {
    "url": "https://industrynightclub.com",
    "method": "probe",
-   "result": "HTTP 403 to bots; web search found no Eventbrite organizer page listing a 14-20 Dec date (Industry's listed dates start Dec 28)"
+   "result": "old domain, HTTP 403; the real site is industryclubpv.com (read above)"
   },
   {
    "url": "https://www.eventbrite.com/o/industry-nightclub-pv",

@@ -371,9 +371,36 @@ log(u, "html + event links", "HTTP %s; upcoming list is Dec 31 2026 and Jan 2 20
 # ---------------------------------------------------------------- 6 Vallarta Gay+ CC
 log("https://vallartagaycc.org/events", "html", "HTTP 200; 'Upcoming Events' says none posted (past events only); site states only office hours (Mon-Fri 10-8, Sat 10-4), no class or support-group schedule, so no rows")
 
+# ---------------------------------------------------------------- 4g Industry (own site's events page -> its Eventbrite links)
+# Industry's real site is industryclubpv.com (2026-12-11); the old industrynightclub.com only ever answered 403.
+# Its events page lists ticketed festivals as Eventbrite links; each event page's JSON-LD carries the date.
+u = "https://industryclubpv.com/en/events/"
+s, b = get(u)
+eb = sorted({m.split("?")[0] for m in re.findall(r'href="(https://www\.eventbrite\.com\.mx/e/[^"]+)"', b)})
+n_ind = n_dated = 0
+for link in eb:
+    s2, b2 = get(link)
+    for blob in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', b2, re.S):
+        try:
+            j = json.loads(blob)
+        except Exception:
+            continue
+        for ev in (j if isinstance(j, list) else [j]):
+            if not isinstance(ev, dict) or not ev.get("startDate"):
+                continue
+            sd, ed = ev["startDate"], ev.get("endDate") or ev["startDate"]
+            n_dated += 1
+            if START.isoformat() <= sd[:10] <= END.isoformat():
+                add(title=clean(ev.get("name"), 120), date=sd[:10], start_time=sd[11:16] or None, venue="Industry Night Club PV",
+                    address="Lázaro Cárdenas 258", neighborhood="Zona Romántica", url=link, source="industryclubpv.com",
+                    description=clean(ev.get("description") or "", 220) + (" Runs %s to %s." % (sd[:10], ed[:10]) if ed[:10] != sd[:10] else ""),
+                    category_hint="party-club", queer_basis="Gay dance club; event linked from its own events page")
+                n_ind += 1
+log(u, "html events page -> Eventbrite JSON-LD", "HTTP %s; %d Eventbrite links; %d dated; %d in window" % (s, len(eb), n_dated, n_ind))
+
 # ---------------------------------------------------------------- walls
 for u, why in [
-    ("https://industrynightclub.com", "HTTP 403 to bots; web search found no Eventbrite organizer page listing a 14-20 Dec date (Industry's listed dates start Dec 28)"),
+    ("https://industrynightclub.com", "old domain, HTTP 403; the real site is industryclubpv.com (read above)"),
     ("https://www.eventbrite.com/o/industry-nightclub-pv", "guessed organizer URL HTTP 404"),
     ("The Tryst PV (guessed domains trystpv.com, thetrystpv.com, tryst.mx)", "no resolving own site; web search found only 2025 holiday and early-2026 programming, nothing dated 14-20 Dec 2026"),
     ("https://studspv.com/", "HTTP 200 but page says 'Launching Soon', no events"),
