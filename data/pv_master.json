@@ -30699,5 +30699,142 @@
   "score": 5,
   "score_reason": "Built for LGBTQ+ women of all identities (organizer's own page)",
   "added": "2026-12-11"
+ },
+ {
+  "name": "Pinnacle Resorts rooftop pools (day pass)",
+  "category": "Stays & day passes",
+  "subcategory": "Rooftop infinity pools and bars, day pass",
+  "kind": "business",
+  "neighborhood": "Amapas",
+  "address": "Púlpito 180 (Signature Lounge); Chictini Bar at Chic by Pinnacle 179 is adults-only",
+  "when": "Daily 9am to 9pm at all three bars: Signature Lounge, Chictini Bar and Residences Sky Bar",
+  "price": "MXN 800 adult, MXN 400 under 12",
+  "day_pass": "MXN 800 per adult, MXN 400 per child under 12; half off the pass once food and drink reach MXN 800. Arranged on arrival at any of the three bars.",
+  "description": "Three Zona Romántica condo-hotel towers that sell the public a day at their rooftop infinity pools, with ocean and town views. Chictini Bar at Chic 179 is adults-only; Signature Lounge also hosts a women's happy hour on Thursdays from 5:30 to 8pm.",
+  "queer_level": 4,
+  "queer_level_reason": "Markets itself as an LGBTQ+ luxury resort in the Romantic Zone (its own Gay Friendly page)",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2026-12-11",
+  "website": "https://pinnacleresortspv.com/day-pass/",
+  "instagram": "https://www.instagram.com/pinnacleresortspv/",
+  "facebook": "https://www.facebook.com/pinnacle.resorts",
+  "sources": [
+   "https://pinnacleresortspv.com/day-pass/",
+   "https://pinnacleresortspv.com/luxury-gay-resort/"
+  ],
+  "lane": "daytime",
+  "lanes": [
+   "daytime"
+  ],
+  "id": "pinnacle-resorts-day-pass",
+  "section": "Stays & day passes",
+  "area": "Zona Romantica",
+  "orig_category": "Stays & day passes",
+  "score": 4,
+  "score_reason": "Markets itself as an LGBTQ+ luxury resort in the Romantic Zone (its own Gay Friendly page)",
+  "added": "2026-12-11"
+ },
+ {
+  "name": "Meliá Puerto Vallarta (day pass)",
+  "category": "Stays & day passes",
+  "subcategory": "All-inclusive resort day pass",
+  "kind": "business",
+  "neighborhood": "Marina Vallarta",
+  "address": "Av. Paseo de la Marina Sur 7",
+  "when": "10am to 6pm",
+  "price": "MXN 1,750 adult, MXN 875 ages 5 to 12",
+  "day_pass": "MXN 1,750 per adult (13+), MXN 875 ages 5 to 12, booked through daypass.mx: breakfast, lunch, snacks, open bar, towels, pool and beach loungers.",
+  "description": "A family-friendly all-inclusive on the Marina Vallarta beach with a full eight-hour day pass, meals and open bar included. A la carte restaurants and rooms are not part of the pass.",
+  "queer_level": 1,
+  "queer_level_reason": "General resort; no queer link confirmed",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2026-12-11",
+  "website": "",
+  "instagram": "",
+  "facebook": "",
+  "sources": [
+   "https://www.daypass.mx/daypass-en-puerto-vallarta/daypass-en-melia-puerto-vallarta"
+  ],
+  "lane": "daytime",
+  "lanes": [
+   "daytime"
+  ],
+  "id": "melia-puerto-vallarta-day-pass",
+  "section": "Stays & day passes",
+  "area": "Marina Vallarta",
+  "orig_category": "Stays & day passes",
+  "score": 1,
+  "score_reason": "General resort; no queer link confirmed",
+  "added": "2026-12-11"
+ },
+ {
+  "name": "Eva Mandarina Beach Club (day pass)",
+  "category": "Stays & day passes",
+  "subcategory": "Beach club day pass",
+  "kind": "business",
+  "neighborhood": "Los Amores",
+  "address": "Pescador 37, Los Amores, La Cruz de Huanacaxtle",
+  "when": "11am to 5pm",
+  "price": "MXN 1,589 adult, MXN 795 ages 4 to 11",
+  "day_pass": "MXN 1,589 per adult (12+), MXN 795 ages 4 to 11, booked through daypass.mx: food, snacks, open bar and beach loungers.",
+  "description": "A beach club in La Cruz de Huanacaxtle with a six-hour all-inclusive pass covering food, drinks and beach loungers. Bring your own towel; spa and tours are extra.",
+  "queer_level": 1,
+  "queer_level_reason": "General beach club; no queer link found",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2026-12-11",
+  "website": "",
+  "instagram": "",
+  "facebook": "",
+  "sources": [
+   "https://www.daypass.mx/daypass-en-riviera-nayarit/daypass-en-eva-mandarina-beach-club"
+  ],
+  "lane": "daytime",
+  "lanes": [
+   "daytime"
+  ],
+  "id": "eva-mandarina-beach-club-day-pass",
+  "section": "Stays & day passes",
+  "area": "La Cruz de Huanacaxtle",
+  "orig_category": "Stays & day passes",
+  "score": 1,
+  "score_reason": "General beach club; no queer link found",
+  "added": "2026-12-11"
+ },
+ {
+  "name": "Tamarán Beach Club at B Nayar (day pass)",
+  "category": "Stays & day passes",
+  "subcategory": "Beach club day pass",
+  "kind": "business",
+  "neighborhood": "Fraccionamiento B Nayar",
+  "address": "Brisas Alisias s/n, Fraccionamiento B Nayar, La Cruz de Huanacaxtle",
+  "when": "9am to 6pm",
+  "price": "MXN 1,295 per person",
+  "day_pass": "MXN 1,295 per person through daypass.mx, with a food and drink credit; towels, pool and beach loungers, sports and parking included.",
+  "description": "A beach club at the B Nayar development in La Cruz with a nine-hour pass: pool, beach, loungers, towels and sports, with your spend going toward a food and drink credit.",
+  "queer_level": 1,
+  "queer_level_reason": "General beach club; no queer link found",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2026-12-11",
+  "website": "",
+  "instagram": "",
+  "facebook": "",
+  "sources": [
+   "https://www.daypass.mx/daypass-en-riviera-nayarit/daypass-en-tamaran-beach-club"
+  ],
+  "lane": "daytime",
+  "lanes": [
+   "daytime"
+  ],
+  "id": "tamaran-beach-club-day-pass",
+  "section": "Stays & day passes",
+  "area": "La Cruz de Huanacaxtle",
+  "orig_category": "Stays & day passes",
+  "score": 1,
+  "score_reason": "General beach club; no queer link found",
+  "added": "2026-12-11"
  }
 ]
