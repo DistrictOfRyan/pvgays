@@ -314,6 +314,47 @@ for u in pc_pages:
                         queer_basis="Posted on Pool Club PV's own site; Casa Cupula is a gay resort and its Pool Club is a gay, clothing-optional pool club")
 log("https://poolclubpv.com/events/", "EventON page JSON-LD", "%d rows in week" % pc_n)
 
+# ---------------------------------------------------------------- 4a3 Black Mirror (music lounge, JSON-LD calendar)
+# Black Mirror lists every show night (singers, piano, cabaret, a medium, "Her Night Out") on blackmirrorpv.com/events as
+# schema.org MusicEvent JSON-LD with start, end and ticket price. Found 2026-12-11 via the ChatGPT dive-4 week calendar.
+s, b = get("https://blackmirrorpv.com/events")
+bm_n = 0
+bm_text = clean(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", b or "")), 100000)
+for m in (re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', b, re.S) if s == 200 else []):
+    try:
+        j = json.loads(m)
+    except Exception:
+        continue
+    stack = [j]
+    while stack:
+        e = stack.pop()
+        if isinstance(e, list):
+            stack.extend(e); continue
+        if not isinstance(e, dict):
+            continue
+        stack.extend(v for k, v in e.items() if k in ("@graph", "event", "subEvent", "itemListElement", "item"))
+        if not str(e.get("@type", "")).endswith("Event") or "Cancel" in str(e.get("eventStatus", "")):
+            continue
+        d0, st = _pc_dt(e.get("startDate"))
+        _, et = _pc_dt(e.get("endDate"))
+        if not d0 or not (START <= d0 <= END):
+            continue
+        off = e.get("offers") or {}
+        off = off[0] if isinstance(off, list) and off else off
+        pr = off.get("price") if isinstance(off, dict) else None
+        price = "MXN %s" % pr if pr not in (None, "", "0", 0) else ("No cover" if pr in ("0", 0) else "")
+        if not price:   # the JSON-LD has no offers; the calendar text prints "<name> $500 MXN" or "<name> NO COVER"
+            pm = re.search(re.escape(html.unescape(e.get("name", ""))) + r"\s*(\$[\d,]+ MXN|NO COVER)", bm_text)
+            amt = re.search(r"\$([\d,]+)", pm.group(1)) if pm else None
+            price = ("MXN " + amt.group(1)) if amt else ("No cover" if pm else "")
+        bm_n += 1
+        add(title=clean(html.unescape(e.get("name", "")), 160), date=d0.isoformat(), start_time=st, end_time=et, time_label=label(st, et),
+            venue="Black Mirror", address="Naranjo 129 (corner of Aquiles Serdán)", neighborhood="Zona Romántica",
+            url=e.get("url") or "https://blackmirrorpv.com/events", source="blackmirrorpv.com", price=price,
+            description=clean(e.get("description", "")), category_hint="live-music",
+            queer_basis="Posted on Black Mirror's own calendar; its shows are on Burly Bottom Designs' weekly gay nightlife list")
+log("https://blackmirrorpv.com/events", "MusicEvent JSON-LD", "HTTP %s, %d rows in week" % (s, bm_n))
+
 # ---------------------------------------------------------------- 4b Cheeky Pool Club / Lounge (MEC calendar)
 u = "https://cheekypv.com/events/"
 s, b = get(u)
