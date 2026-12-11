@@ -8,3 +8,4 @@ __pycache__/
 scrapers/.cache_aggregators/
 data/pv_master_before_reverify.json
 tools/launch_checks.py
+/social/
