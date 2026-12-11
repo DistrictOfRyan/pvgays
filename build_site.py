@@ -1,4 +1,4 @@
-"""Build the PV Gays preview: one self-contained site/index.html plus a CSV and markdown master list.
+"""Build the PV Gays site: one self-contained docs/index.html plus a CSV and markdown master list.
 
 Inputs: template.html, app.js, site/skyline.svg, data/pv_master.json, data/pv_sources.json, data/deep_picks.json.
 Every number in the copy below is computed from those files at build time, never typed in.
