@@ -110,6 +110,43 @@ def jets(year_hint, days=None):
     return "https://fareharbor.com/embeds/book/jetsprivateboattours/", rows
 
 
+LUNA_SHOWS = ["crazy-senoritas"]  # Luna Lounge's drag show; its other dinner-theater shows have no queer basis of their own
+
+
+def luna(year_hint, days=None):
+    """Luna Lounge Bucerias: show records live in the site's app bundle, dates on its FareHarbor booking calendar."""
+    months = sorted({(d.year, d.month) for d in (days or [dt.date.today()])})
+    home = get("https://lunaloungebucerias.com/")
+    js = get("https://lunaloungebucerias.com" + re.search(r'src="(?:https://lunaloungebucerias\.com)?(/assets/index-[^"]+\.js)"', home).group(1))
+    rows = []
+    for slug in LUNA_SHOWS:
+        i = js.find('slug:"%s"' % slug)
+        if i < 0:
+            continue
+        o = js[i: js.find("{slug:", i + 10)]
+        g = lambda k: (re.search(k + r':"((?:[^"\\]|\\.)*)"', o) or [None, ""])[1]
+        pk = int(re.search(r"/items/(\d+)/", g("ticketLink")).group(1))
+        pp = re.search(r"pricePerPerson:(\d+)", o)
+        desc = re.split(r"(?<=[.!?]) ", re.sub(r"\s*[\u2014\u2013]\s*", ", ", g("descriptionEn")))
+        sched = g("scheduleEn").replace(" \u2013 ", " to ").replace(" - ", " to ").replace(" \u00b7 ", "; ")
+        desc = " ".join(desc[:2]) + " Dinner theater from %s. Schedule: " + sched + "."
+        for y, mth in months:
+            cal = json.loads(get("https://fareharbor.com/api/v1/companies/lunaloungebucerias/items/%d/calendar/%d/%02d/" % (pk, y, mth)))
+            for wk in cal["calendar"]["weeks"]:
+                for day in wk["days"]:
+                    for a in day.get("availabilities") or []:
+                        if a.get("is_unlisted"):
+                            continue
+                        st, en = a["start_at"], a.get("end_at") or ""
+                        rows.append({"date": dt.date.fromisoformat(st[:10]), "start_time": st[11:16], "end_time": en[11:16] or None,
+                                     "title": g("nameEn"),
+                                     "desc": desc % label(st[11:16]), "hint": "drag-cabaret",
+                                     "url": "https://lunaloungebucerias.com/shows/" + slug,
+                                     "price": ("MXN %s per person" % format(int(pp.group(1)), ",")) if pp else "",
+                                     "sold_out": bool(a.get("is_sold_out"))})
+    return "https://lunaloungebucerias.com/", rows
+
+
 VENUES = [
     {"key": "eagle", "parse": eagle, "venue": "Eagle Puerto Vallarta", "short": "the Eagle", "address": "Camichín 221",
      "neighborhood": "Zona Romantica", "queer_basis": "Gay leather bar and men's social club; its own weekly schedule",
@@ -120,6 +157,12 @@ VENUES = [
      "address": "Check-in at La Chachalaca, Francisca Rodriguez 136", "neighborhood": "Zona Romantica",
      "queer_basis": "Gay-run boat operator; the public naked beach tour is men only", "url": "https://jetsnakedbeach.com/",
      "hint": lambda title, desc: "boat", "exact_only": True},
+    # Luna Lounge's drag dinner theater; dates come from its own FareHarbor calendar, so never projected. Found 2026-12-11
+    # via the ChatGPT dive-4 week calendar (Crazy Senoritas, biweekly Tuesdays in December, weekly from Jan 5).
+    {"key": "luna", "parse": luna, "venue": "Luna Lounge", "short": "Luna Lounge",
+     "address": "Av. México 27, Centro, Bucerías", "neighborhood": "Bucerías",
+     "queer_basis": "Crazy Señoritas is a drag comedy show, Luna Lounge's longest-running production",
+     "url": "https://lunaloungebucerias.com/shows/crazy-senoritas", "hint": lambda title, desc: "drag-cabaret", "exact_only": True},
 ]
 
 
