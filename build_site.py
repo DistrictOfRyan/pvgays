@@ -466,10 +466,13 @@ def main():
             shut |= set(range(7)) - open_
         return shut
     byname = {**{merge_week.vkey(re.sub(r"\(.*?\)", "", e["name"])): e for e in data}, **{e["name"]: e for e in data}}
-    clash = []
+    clash, ev_card = [], {}
     for ev in week:
         vm = merge_week.venue_match(ev.get("venue", ""), _idx)
         card = (byname.get(vm["name"]) or byname.get(merge_week.vkey(re.sub(r"\(.*?\)", "", vm["name"])))) if vm and vm["how"] == "place" else None
+        if card:  # the directory opens each section with the places busiest this week (round-9 review)
+            card["wk"] = card.get("wk", 0) + 1
+            ev_card[ev.get("id")] = card
         # a special night the venue posts itself (Burly Bottom Designs' own Sunday party) is not a contradiction
         own = [x for x in [card.get("website"), card.get("instagram"), card.get("facebook")] if x] if card else []
         own = [re.sub(r"^https?://(www\.)?", "", x).rstrip("/").lower() for x in own]
@@ -498,6 +501,9 @@ def main():
     PF = PK.load()
     if not PF or not PF.get("eotw"):
         raise SystemExit("no picks file with an event of the week for %s: run `python picks.py --draft`" % WK.week_start())
+    for pid in [p_["id"] for rows_ in (PF.get("days") or {}).values() for p_ in rows_] + [PF["eotw"].get("id")]:
+        if pid in ev_card:  # a stage hosting this week's picks leads its section (The Palm and Act2PV were behind "Show all")
+            ev_card[pid]["hot"] = ev_card[pid].get("hot", 0) + 1
     E = PF["eotw"]
     # A pick's display name may tidy a title but never cut its subtitle: "Tina Burner: For The Gays" dropped
     # "An Honorable Discharge", which Coco's own page and Months at a glance both print (round-6 review, 2026-12-11).

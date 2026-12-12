@@ -204,25 +204,19 @@
   ],
   "sources": [
    {
-    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
-    "quote": "5-7PM Happy Hour 2x1",
-    "date": "2026-12-07",
+    "url": "https://www.instagram.com/p/Dg0Ts0Augzp/",
+    "quote": "EXTENDED HAPPY HOUR | EVERY DAY, 5–9 PM",
+    "date": "2026-12-11 (read 2026-12-12)",
     "what": "both"
    },
    {
-    "url": "https://www.instagram.com/p/Dg0Ts0Augzp/",
-    "quote": "Four Hours of Happy (extended happy hour): Chachalaca stretched its happy hour to four hours every day in December (our existing snippet; direct fetch needs login)",
-    "date": "December 2026 (post undated)",
-    "what": "times"
-   },
-   {
-    "url": "https://outandaboutpv.com/?p=157613",
-    "quote": "2 x 1 happy hour daily from 4 to 9 p.m.",
-    "date": "2025-11-14",
+    "url": "https://www.chachalacabar.com/",
+    "quote": "Puerto Vallarta's Happiest Daily Happy Hour from 5 pm–7 pm (its usual hours, before the December extension)",
+    "date": "2026-12-12",
     "what": "both"
    }
   ],
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "every_day": true
  },
  {
