@@ -214,32 +214,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Swedes Bar & Bistro (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "12 to 5pm",
+   "window_es": "12 a 5pm",
+   "deal": "2x1 frosé, margaritas, cosmopolitans and Mexican beer (as of June)"
+  },
   "pick": false,
   "id": "2026-12-14-12-00-the-swedes-bar-and-bistro-happy-hour"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-14",
-  "start_time": "12:00",
-  "time_label": "Noon",
-  "venue": "Daiquiri Dick's",
-  "address": "Olas Altas 314",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/9618",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/9618"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Come and enjoy a few hours of unforgettable memories every day!",
-  "category": "bar",
-  "score": 3,
-  "score_reason": "Rated by where it happens: Daiquiri Dick's (gay friendly with Pride sports hosting).",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-14-12-00-daiquiri-dick-s-happy-hour"
  },
  {
   "title": "Martini Time in Vallarta",
@@ -334,6 +315,11 @@
   "score": 5,
   "score_reason": "The event itself is queer by its own title.",
   "service": false,
+  "hh": {
+   "window": "2 to 6pm",
+   "window_es": "2 a 6pm",
+   "deal": "2x1"
+  },
   "pick": false,
   "id": "2026-12-14-14-00-diablitos-cantina-bears-jocks-and-cocktails-2x1-happy-hour-dark-room-open"
  },
@@ -358,6 +344,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-14-14-00-mr-flamingo-2x1-happy-hour"
  },
@@ -382,6 +373,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 on all drinks"
+  },
   "pick": false,
   "id": "2026-12-14-14-00-the-banana-factory-happy-hour"
  },
@@ -430,6 +426,11 @@
   "score": 5,
   "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
   "service": false,
+  "hh": {
+   "window": "3 to 8pm",
+   "window_es": "3 a 8pm",
+   "deal": "2x1 beer, wine, house cocktails and frozen drinks"
+  },
   "pick": false,
   "id": "2026-12-14-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -455,32 +456,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Bar Frida (long-running LGBTQ cantina).",
   "service": false,
+  "hh": {
+   "window": "3 to 7pm",
+   "window_es": "3 a 7pm",
+   "deal": "tequila shots: 1 for MX$35, 2 for MX$65, 3 for MX$100; domestic beer at happy hour prices"
+  },
   "pick": false,
   "id": "2026-12-14-15-00-bar-frida-and-restaurante-frida-s-tequila-happy-hour-specials"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-14",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Jorge's Bar",
-  "address": "Ignacio L. Vallarta #228 Loc. 14",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/10181",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/10181"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The ideal meeting point in the Romantic Zone to cool off and have a good time. With a casual, friendly atmosphere and the perfect music to unwind, Jorge's Bar's happy hour invites you to enjoy excellent drinks and good conversation with friends or locals.",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-14-15-00-jorge-s-bar-happy-hour"
  },
  {
   "title": "Happy Hour",
@@ -503,56 +485,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Trovasi Cafe (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "3 to 6pm",
+   "window_es": "3 a 6pm",
+   "deal": "half-price drinks"
+  },
   "pick": false,
   "id": "2026-12-14-15-00-trovasi-cafe-happy-hour"
- },
- {
-  "title": "Rooftop Happy Hour",
-  "date": "2026-12-14",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Blue Chairs",
-  "address": "Calle Malecon # 4",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7346",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/7346"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Enjoy the view and great drinks every day. Stay for the go-go dancers and drag shows!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-14-15-00-blue-chairs-rooftop-happy-hour"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-14",
-  "start_time": "16:00",
-  "time_label": "4pm",
-  "venue": "Apaches",
-  "address": "Olas Altas 439",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11094",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11094"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Make your afternoon happier at Apaches! Enjoy the Happy Hour from 4 to 7 PM, featuring daily drink and food specials. And the fun keeps going: the specials continue until closing!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-14-16-00-apaches-happy-hour"
  },
  {
   "title": "Happy Hour",
@@ -575,6 +514,11 @@
   "score": 3,
   "score_reason": "Rated by where it happens: Nacho Daddy (gay-guide listed; runs events with the gay scene).",
   "service": false,
+  "hh": {
+   "window": "4 to 6pm",
+   "window_es": "4 a 6pm",
+   "deal": "MX$25 Corona or Pacífico; MX$40 house margarita"
+  },
   "pick": false,
   "id": "2026-12-14-16-00-nacho-daddy-happy-hour"
  },
@@ -653,6 +597,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "5 to 9pm",
+   "window_es": "5 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-14-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -825,6 +774,11 @@
   "score": 4,
   "score_reason": "Rated by where it happens: El Sonador Bar (gay-owned since May 2026, welcoming).",
   "service": false,
+  "hh": {
+   "window": "6 to 9pm",
+   "window_es": "6 a 9pm",
+   "deal": "MX$75 palomas and margaritas; 5 beers for MX$200; MX$100 Don Julio 70 shots"
+  },
   "pick": false,
   "id": "2026-12-14-18-00-el-sonador-happy-hour"
  },
@@ -1238,7 +1192,7 @@
   "id": "2026-12-14-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
  },
  {
-  "title": "Paco's Happy Hour",
+  "title": "Paco's Ranch Posada 2026",
   "date": "2026-12-14",
   "start_time": "22:00",
   "time_label": "10pm",
@@ -1246,21 +1200,20 @@
   "address": "Ignacio L. Vallarta #237",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/4563",
+  "url": "https://www.gayguidevallarta.com/calendar/event/11524",
   "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/4563",
    "https://www.gayguidevallarta.com/calendar/event/11524"
   ],
   "lanes": [
    "ggv"
   ],
   "description": "Experience Puerto Vallarta’s most famous and fun-filled Posada on Monday, December 14th, at Posada Paco's Ranch 2026! Get your wristbands before they sell out and get ready for a night full of joy.",
-  "category": "bar",
+  "category": "party",
   "score": 5,
   "score_reason": "Rated by where it happens: Paco's Ranch (gay club).",
   "service": false,
   "pick": false,
-  "id": "2026-12-14-22-00-paco-s-ranch-paco-s-happy-hour"
+  "id": "2026-12-14-22-00-paco-s-ranch-paco-s-ranch-posada-2026"
  },
  {
   "title": "Gogos Show",
@@ -1549,32 +1502,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Swedes Bar & Bistro (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "12 to 5pm",
+   "window_es": "12 a 5pm",
+   "deal": "2x1 frosé, margaritas, cosmopolitans and Mexican beer (as of June)"
+  },
   "pick": false,
   "id": "2026-12-15-12-00-the-swedes-bar-and-bistro-happy-hour"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-15",
-  "start_time": "12:00",
-  "time_label": "Noon",
-  "venue": "Daiquiri Dick's",
-  "address": "Olas Altas 314",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/9618",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/9618"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Come and enjoy a few hours of unforgettable memories every day!",
-  "category": "bar",
-  "score": 3,
-  "score_reason": "Rated by where it happens: Daiquiri Dick's (gay friendly with Pride sports hosting).",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-15-12-00-daiquiri-dick-s-happy-hour"
  },
  {
   "title": "Martini Time in Vallarta",
@@ -1645,6 +1579,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-15-14-00-mr-flamingo-2x1-happy-hour"
  },
@@ -1669,6 +1608,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 on all drinks"
+  },
   "pick": false,
   "id": "2026-12-15-14-00-the-banana-factory-happy-hour"
  },
@@ -1767,6 +1711,11 @@
   "score": 5,
   "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
   "service": false,
+  "hh": {
+   "window": "3 to 8pm",
+   "window_es": "3 a 8pm",
+   "deal": "2x1 beer, wine, house cocktails and frozen drinks"
+  },
   "pick": false,
   "id": "2026-12-15-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -1792,32 +1741,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Bar Frida (long-running LGBTQ cantina).",
   "service": false,
+  "hh": {
+   "window": "3 to 7pm",
+   "window_es": "3 a 7pm",
+   "deal": "tequila shots: 1 for MX$35, 2 for MX$65, 3 for MX$100; domestic beer at happy hour prices"
+  },
   "pick": false,
   "id": "2026-12-15-15-00-bar-frida-and-restaurante-frida-s-tequila-happy-hour-specials"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-15",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Jorge's Bar",
-  "address": "Ignacio L. Vallarta #228 Loc. 14",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/10181",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/10181"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The ideal meeting point in the Romantic Zone to cool off and have a good time. With a casual, friendly atmosphere and the perfect music to unwind, Jorge's Bar's happy hour invites you to enjoy excellent drinks and good conversation with friends or locals.",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-15-15-00-jorge-s-bar-happy-hour"
  },
  {
   "title": "Happy Hour",
@@ -1840,6 +1770,11 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Trovasi Cafe (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "3 to 6pm",
+   "window_es": "3 a 6pm",
+   "deal": "half-price drinks"
+  },
   "pick": false,
   "id": "2026-12-15-15-00-trovasi-cafe-happy-hour"
  },
@@ -1892,30 +1827,6 @@
   "id": "2026-12-15-15-00-cheeky-lounge-musical-martes"
  },
  {
-  "title": "Rooftop Happy Hour",
-  "date": "2026-12-15",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Blue Chairs",
-  "address": "Calle Malecon # 4",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7346",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/7346"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Enjoy the view and great drinks every day. Stay for the go-go dancers and drag shows!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-15-15-00-blue-chairs-rooftop-happy-hour"
- },
- {
   "title": "Tuesday Sessions, 2x1 Signature Drinks. Dark Room open 6-2",
   "date": "2026-12-15",
   "start_time": "15:00",
@@ -1936,6 +1847,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "3 to 6pm",
+   "window_es": "3 a 6pm",
+   "deal": "2x1 signature drinks"
+  },
   "pick": false,
   "id": "2026-12-15-15-00-diablitos-cantina-tuesday-sessions-2x1-signature-drinks-dark-room-open-6-"
  },
@@ -1992,30 +1908,6 @@
   "date": "2026-12-15",
   "start_time": "16:00",
   "time_label": "4pm",
-  "venue": "Apaches",
-  "address": "Olas Altas 439",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11094",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11094"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Make your afternoon happier at Apaches! Enjoy the Happy Hour from 4 to 7 PM, featuring daily drink and food specials. And the fun keeps going: the specials continue until closing!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-15-16-00-apaches-happy-hour"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-15",
-  "start_time": "16:00",
-  "time_label": "4pm",
   "venue": "Nacho Daddy",
   "address": "287 Basilio Badillo",
   "neighborhood": "Zona Romántica",
@@ -2032,6 +1924,11 @@
   "score": 3,
   "score_reason": "Rated by where it happens: Nacho Daddy (gay-guide listed; runs events with the gay scene).",
   "service": false,
+  "hh": {
+   "window": "4 to 6pm",
+   "window_es": "4 a 6pm",
+   "deal": "MX$25 Corona or Pacífico; MX$40 house margarita"
+  },
   "pick": false,
   "id": "2026-12-15-16-00-nacho-daddy-happy-hour"
  },
@@ -2108,6 +2005,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "5 to 9pm",
+   "window_es": "5 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-15-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -2280,6 +2182,11 @@
   "score": 4,
   "score_reason": "Rated by where it happens: El Sonador Bar (gay-owned since May 2026, welcoming).",
   "service": false,
+  "hh": {
+   "window": "6 to 9pm",
+   "window_es": "6 a 9pm",
+   "deal": "MX$75 palomas and margaritas; 5 beers for MX$200; MX$100 Don Julio 70 shots"
+  },
   "pick": false,
   "id": "2026-12-15-18-00-el-sonador-happy-hour"
  },
@@ -2528,6 +2435,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "8 to 9pm",
+   "window_es": "8 a 9pm",
+   "deal": "2x1 wings; 3x2 beer"
+  },
   "pick": false,
   "id": "2026-12-15-20-00-santos-and-pecadores-ladies-night-2x1-wings-3x2-beer-8-9"
  },
@@ -2830,30 +2742,6 @@
   "id": "2026-12-15-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
  },
  {
-  "title": "Paco's Happy Hour",
-  "date": "2026-12-15",
-  "start_time": "22:00",
-  "time_label": "10pm",
-  "venue": "Paco's Ranch",
-  "address": "Ignacio L. Vallarta #237",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/4563",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/4563"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The night kicks off with a bang at Paco's Ranch!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-15-22-00-paco-s-ranch-paco-s-happy-hour"
- },
- {
   "title": "Gogos Show",
   "date": "2026-12-15",
   "start_time": "23:00",
@@ -3092,32 +2980,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Swedes Bar & Bistro (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "12 to 5pm",
+   "window_es": "12 a 5pm",
+   "deal": "2x1 frosé, margaritas, cosmopolitans and Mexican beer (as of June)"
+  },
   "pick": false,
   "id": "2026-12-16-12-00-the-swedes-bar-and-bistro-happy-hour"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-16",
-  "start_time": "12:00",
-  "time_label": "Noon",
-  "venue": "Daiquiri Dick's",
-  "address": "Olas Altas 314",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/9618",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/9618"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Come and enjoy a few hours of unforgettable memories every day!",
-  "category": "bar",
-  "score": 3,
-  "score_reason": "Rated by where it happens: Daiquiri Dick's (gay friendly with Pride sports hosting).",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-16-12-00-daiquiri-dick-s-happy-hour"
  },
  {
   "title": "Martini Time in Vallarta",
@@ -3188,6 +3057,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-16-14-00-mr-flamingo-2x1-happy-hour"
  },
@@ -3212,6 +3086,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 on all drinks"
+  },
   "pick": false,
   "id": "2026-12-16-14-00-the-banana-factory-happy-hour"
  },
@@ -3284,6 +3163,11 @@
   "score": 5,
   "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
   "service": false,
+  "hh": {
+   "window": "3 to 8pm",
+   "window_es": "3 a 8pm",
+   "deal": "2x1 beer, wine, house cocktails and frozen drinks"
+  },
   "pick": false,
   "id": "2026-12-16-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -3309,32 +3193,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Bar Frida (long-running LGBTQ cantina).",
   "service": false,
+  "hh": {
+   "window": "3 to 7pm",
+   "window_es": "3 a 7pm",
+   "deal": "tequila shots: 1 for MX$35, 2 for MX$65, 3 for MX$100; domestic beer at happy hour prices"
+  },
   "pick": false,
   "id": "2026-12-16-15-00-bar-frida-and-restaurante-frida-s-tequila-happy-hour-specials"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-16",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Jorge's Bar",
-  "address": "Ignacio L. Vallarta #228 Loc. 14",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/10181",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/10181"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The ideal meeting point in the Romantic Zone to cool off and have a good time. With a casual, friendly atmosphere and the perfect music to unwind, Jorge's Bar's happy hour invites you to enjoy excellent drinks and good conversation with friends or locals.",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-16-15-00-jorge-s-bar-happy-hour"
  },
  {
   "title": "Happy Hour",
@@ -3357,6 +3222,11 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Trovasi Cafe (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "3 to 6pm",
+   "window_es": "3 a 6pm",
+   "deal": "half-price drinks"
+  },
   "pick": false,
   "id": "2026-12-16-15-00-trovasi-cafe-happy-hour"
  },
@@ -3383,54 +3253,6 @@
   "service": false,
   "pick": false,
   "id": "2026-12-16-jardin-cafe-lounge-industry-staff-night-3-11"
- },
- {
-  "title": "Rooftop Happy Hour",
-  "date": "2026-12-16",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Blue Chairs",
-  "address": "Calle Malecon # 4",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7346",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/7346"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Enjoy the view and great drinks every day. Stay for the go-go dancers and drag shows!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-16-15-00-blue-chairs-rooftop-happy-hour"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-16",
-  "start_time": "16:00",
-  "time_label": "4pm",
-  "venue": "Apaches",
-  "address": "Olas Altas 439",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11094",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11094"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Make your afternoon happier at Apaches! Enjoy the Happy Hour from 4 to 7 PM, featuring daily drink and food specials. And the fun keeps going: the specials continue until closing!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-16-16-00-apaches-happy-hour"
  },
  {
   "title": "Colina Spay & Neuter Clinic - Charity Bingo",
@@ -3477,6 +3299,11 @@
   "score": 3,
   "score_reason": "Rated by where it happens: Nacho Daddy (gay-guide listed; runs events with the gay scene).",
   "service": false,
+  "hh": {
+   "window": "4 to 6pm",
+   "window_es": "4 a 6pm",
+   "deal": "MX$25 Corona or Pacífico; MX$40 house margarita"
+  },
   "pick": false,
   "id": "2026-12-16-16-00-nacho-daddy-happy-hour"
  },
@@ -3577,6 +3404,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "5 to 9pm",
+   "window_es": "5 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-16-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -3872,6 +3704,11 @@
   "score": 4,
   "score_reason": "Rated by where it happens: El Sonador Bar (gay-owned since May 2026, welcoming).",
   "service": false,
+  "hh": {
+   "window": "6 to 9pm",
+   "window_es": "6 a 9pm",
+   "deal": "MX$75 palomas and margaritas; 5 beers for MX$200; MX$100 Don Julio 70 shots"
+  },
   "pick": false,
   "id": "2026-12-16-18-00-el-sonador-happy-hour"
  },
@@ -4218,6 +4055,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "8 to 9pm",
+   "window_es": "8 a 9pm",
+   "deal": "2x1 wings; 3x2 beer"
+  },
   "pick": false,
   "id": "2026-12-16-20-00-santos-and-pecadores-back-in-time-2x1-wings-3x2-beer-8-9"
  },
@@ -4542,30 +4384,6 @@
   "service": false,
   "pick": false,
   "id": "2026-12-16-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
- },
- {
-  "title": "Paco's Happy Hour",
-  "date": "2026-12-16",
-  "start_time": "22:00",
-  "time_label": "10pm",
-  "venue": "Paco's Ranch",
-  "address": "Ignacio L. Vallarta #237",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/4563",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/4563"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The night kicks off with a bang at Paco's Ranch!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-16-22-00-paco-s-ranch-paco-s-happy-hour"
  },
  {
   "title": "Gogos Show",
@@ -4902,32 +4720,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Swedes Bar & Bistro (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "12 to 5pm",
+   "window_es": "12 a 5pm",
+   "deal": "2x1 frosé, margaritas, cosmopolitans and Mexican beer (as of June)"
+  },
   "pick": false,
   "id": "2026-12-17-12-00-the-swedes-bar-and-bistro-happy-hour"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-17",
-  "start_time": "12:00",
-  "time_label": "Noon",
-  "venue": "Daiquiri Dick's",
-  "address": "Olas Altas 314",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/9618",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/9618"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Come and enjoy a few hours of unforgettable memories every day!",
-  "category": "bar",
-  "score": 3,
-  "score_reason": "Rated by where it happens: Daiquiri Dick's (gay friendly with Pride sports hosting).",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-17-12-00-daiquiri-dick-s-happy-hour"
  },
  {
   "title": "Live Music",
@@ -4974,6 +4773,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-17-14-00-mr-flamingo-2x1-happy-hour"
  },
@@ -4998,6 +4802,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 on all drinks"
+  },
   "pick": false,
   "id": "2026-12-17-14-00-the-banana-factory-happy-hour"
  },
@@ -5046,6 +4855,11 @@
   "score": 5,
   "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
   "service": false,
+  "hh": {
+   "window": "3 to 8pm",
+   "window_es": "3 a 8pm",
+   "deal": "2x1 beer, wine, house cocktails and frozen drinks"
+  },
   "pick": false,
   "id": "2026-12-17-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -5097,32 +4911,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Bar Frida (long-running LGBTQ cantina).",
   "service": false,
+  "hh": {
+   "window": "3 to 7pm",
+   "window_es": "3 a 7pm",
+   "deal": "tequila shots: 1 for MX$35, 2 for MX$65, 3 for MX$100; domestic beer at happy hour prices"
+  },
   "pick": false,
   "id": "2026-12-17-15-00-bar-frida-and-restaurante-frida-s-tequila-happy-hour-specials"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-17",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Jorge's Bar",
-  "address": "Ignacio L. Vallarta #228 Loc. 14",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/10181",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/10181"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The ideal meeting point in the Romantic Zone to cool off and have a good time. With a casual, friendly atmosphere and the perfect music to unwind, Jorge's Bar's happy hour invites you to enjoy excellent drinks and good conversation with friends or locals.",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-17-15-00-jorge-s-bar-happy-hour"
  },
  {
   "title": "Happy Hour",
@@ -5145,32 +4940,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Trovasi Cafe (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "3 to 6pm",
+   "window_es": "3 a 6pm",
+   "deal": "half-price drinks"
+  },
   "pick": false,
   "id": "2026-12-17-15-00-trovasi-cafe-happy-hour"
- },
- {
-  "title": "Rooftop Happy Hour",
-  "date": "2026-12-17",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Blue Chairs",
-  "address": "Calle Malecon # 4",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7346",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/7346"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Enjoy the view and great drinks every day. Stay for the go-go dancers and drag shows!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-17-15-00-blue-chairs-rooftop-happy-hour"
  },
  {
   "title": "Purple Guns",
@@ -5225,30 +5001,6 @@
   "date": "2026-12-17",
   "start_time": "16:00",
   "time_label": "4pm",
-  "venue": "Apaches",
-  "address": "Olas Altas 439",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11094",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11094"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Make your afternoon happier at Apaches! Enjoy the Happy Hour from 4 to 7 PM, featuring daily drink and food specials. And the fun keeps going: the specials continue until closing!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-17-16-00-apaches-happy-hour"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-17",
-  "start_time": "16:00",
-  "time_label": "4pm",
   "venue": "Nacho Daddy",
   "address": "287 Basilio Badillo",
   "neighborhood": "Zona Romántica",
@@ -5266,6 +5018,11 @@
   "score": 3,
   "score_reason": "Rated by where it happens: Nacho Daddy (gay-guide listed; runs events with the gay scene).",
   "service": false,
+  "hh": {
+   "window": "4 to 6pm",
+   "window_es": "4 a 6pm",
+   "deal": "MX$25 Corona or Pacífico; MX$40 house margarita"
+  },
   "pick": false,
   "id": "2026-12-17-16-00-nacho-daddy-happy-hour"
  },
@@ -5392,6 +5149,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "5 to 9pm",
+   "window_es": "5 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-17-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -5638,6 +5400,11 @@
   "score": 4,
   "score_reason": "Rated by where it happens: El Sonador Bar (gay-owned since May 2026, welcoming).",
   "service": false,
+  "hh": {
+   "window": "6 to 9pm",
+   "window_es": "6 a 9pm",
+   "deal": "MX$75 palomas and margaritas; 5 beers for MX$200; MX$100 Don Julio 70 shots"
+  },
   "pick": false,
   "id": "2026-12-17-18-00-el-sonador-happy-hour"
  },
@@ -5960,6 +5727,11 @@
   "score": 5,
   "score_reason": "Rated by where it happens: Santos & Pecadores Vallarta (gay bar).",
   "service": false,
+  "hh": {
+   "window": "8 to 9pm",
+   "window_es": "8 a 9pm",
+   "deal": "2x1 wings; 3x2 beer"
+  },
   "pick": false,
   "id": "2026-12-17-20-00-santos-and-pecadores-comedy-queen-2x1-wings-3x2-beer-8-9"
  },
@@ -6356,30 +6128,6 @@
   "id": "2026-12-17-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
  },
  {
-  "title": "Paco's Happy Hour",
-  "date": "2026-12-17",
-  "start_time": "22:00",
-  "time_label": "10pm",
-  "venue": "Paco's Ranch",
-  "address": "Ignacio L. Vallarta #237",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/4563",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/4563"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The night kicks off with a bang at Paco's Ranch!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-17-22-00-paco-s-ranch-paco-s-happy-hour"
- },
- {
   "title": "Gogos Show",
   "date": "2026-12-17",
   "start_time": "23:00",
@@ -6618,6 +6366,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 on all drinks"
+  },
   "pick": false,
   "id": "2026-12-18-11-00-the-banana-factory-happy-hour"
  },
@@ -6738,32 +6491,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Swedes Bar & Bistro (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "12 to 5pm",
+   "window_es": "12 a 5pm",
+   "deal": "2x1 frosé, margaritas, cosmopolitans and Mexican beer (as of June)"
+  },
   "pick": false,
   "id": "2026-12-18-12-00-the-swedes-bar-and-bistro-happy-hour"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-18",
-  "start_time": "12:00",
-  "time_label": "Noon",
-  "venue": "Daiquiri Dick's",
-  "address": "Olas Altas 314",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/9618",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/9618"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Come and enjoy a few hours of unforgettable memories every day!",
-  "category": "bar",
-  "score": 3,
-  "score_reason": "Rated by where it happens: Daiquiri Dick's (gay friendly with Pride sports hosting).",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-18-12-00-daiquiri-dick-s-happy-hour"
  },
  {
   "title": "2x1 Happy Hour",
@@ -6786,6 +6520,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-18-14-00-mr-flamingo-2x1-happy-hour"
  },
@@ -6858,6 +6597,11 @@
   "score": 5,
   "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
   "service": false,
+  "hh": {
+   "window": "3 to 8pm",
+   "window_es": "3 a 8pm",
+   "deal": "2x1 beer, wine, house cocktails and frozen drinks"
+  },
   "pick": false,
   "id": "2026-12-18-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -6912,32 +6656,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Bar Frida (long-running LGBTQ cantina).",
   "service": false,
+  "hh": {
+   "window": "3 to 7pm",
+   "window_es": "3 a 7pm",
+   "deal": "tequila shots: 1 for MX$35, 2 for MX$65, 3 for MX$100; domestic beer at happy hour prices"
+  },
   "pick": false,
   "id": "2026-12-18-15-00-bar-frida-and-restaurante-frida-s-tequila-happy-hour-specials"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-18",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Jorge's Bar",
-  "address": "Ignacio L. Vallarta #228 Loc. 14",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/10181",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/10181"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The ideal meeting point in the Romantic Zone to cool off and have a good time. With a casual, friendly atmosphere and the perfect music to unwind, Jorge's Bar's happy hour invites you to enjoy excellent drinks and good conversation with friends or locals.",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-18-15-00-jorge-s-bar-happy-hour"
  },
  {
   "title": "Happy Hour",
@@ -6960,56 +6685,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Trovasi Cafe (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "3 to 6pm",
+   "window_es": "3 a 6pm",
+   "deal": "half-price drinks"
+  },
   "pick": false,
   "id": "2026-12-18-15-00-trovasi-cafe-happy-hour"
- },
- {
-  "title": "Rooftop Happy Hour",
-  "date": "2026-12-18",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Blue Chairs",
-  "address": "Calle Malecon # 4",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7346",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/7346"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Enjoy the view and great drinks every day. Stay for the go-go dancers and drag shows!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-18-15-00-blue-chairs-rooftop-happy-hour"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-18",
-  "start_time": "16:00",
-  "time_label": "4pm",
-  "venue": "Apaches",
-  "address": "Olas Altas 439",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11094",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11094"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Make your afternoon happier at Apaches! Enjoy the Happy Hour from 4 to 7 PM, featuring daily drink and food specials. And the fun keeps going: the specials continue until closing!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-18-16-00-apaches-happy-hour"
  },
  {
   "title": "Spanish for Beginners",
@@ -7056,6 +6738,11 @@
   "score": 3,
   "score_reason": "Rated by where it happens: Nacho Daddy (gay-guide listed; runs events with the gay scene).",
   "service": false,
+  "hh": {
+   "window": "4 to 6pm",
+   "window_es": "4 a 6pm",
+   "deal": "MX$25 Corona or Pacífico; MX$40 house margarita"
+  },
   "pick": false,
   "id": "2026-12-18-16-00-nacho-daddy-happy-hour"
  },
@@ -7232,6 +6919,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "5 to 9pm",
+   "window_es": "5 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-18-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -7724,6 +7416,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "8 to 9pm",
+   "window_es": "8 a 9pm",
+   "deal": "2x1 wings; 3x2 beer"
+  },
   "pick": false,
   "id": "2026-12-18-20-00-santos-and-pecadores-noches-de-banda-2x1-wings-3x2-beer-8-9"
  },
@@ -8048,30 +7745,6 @@
   "service": false,
   "pick": false,
   "id": "2026-12-18-22-00-el-sonador-live-dj-nights-at-el-sonador"
- },
- {
-  "title": "Paco's Happy Hour",
-  "date": "2026-12-18",
-  "start_time": "22:00",
-  "time_label": "10pm",
-  "venue": "Paco's Ranch",
-  "address": "Ignacio L. Vallarta #237",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/4563",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/4563"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The night kicks off with a bang at Paco's Ranch!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-18-22-00-paco-s-ranch-paco-s-happy-hour"
  },
  {
   "title": "Stella Rosas: Latin Rythms",
@@ -8458,6 +8131,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 on all drinks"
+  },
   "pick": false,
   "id": "2026-12-19-11-00-the-banana-factory-happy-hour"
  },
@@ -8578,6 +8256,11 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Swedes Bar & Bistro (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "12 to 5pm",
+   "window_es": "12 a 5pm",
+   "deal": "2x1 frosé, margaritas, cosmopolitans and Mexican beer (as of June)"
+  },
   "pick": false,
   "id": "2026-12-19-12-00-the-swedes-bar-and-bistro-happy-hour"
  },
@@ -8606,30 +8289,6 @@
   "service": false,
   "pick": false,
   "id": "2026-12-19-12-00-vallarta-gay-community-center-spanish-conversation-class"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-19",
-  "start_time": "12:00",
-  "time_label": "Noon",
-  "venue": "Daiquiri Dick's",
-  "address": "Olas Altas 314",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/9618",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/9618"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Come and enjoy a few hours of unforgettable memories every day!",
-  "category": "bar",
-  "score": 3,
-  "score_reason": "Rated by where it happens: Daiquiri Dick's (gay friendly with Pride sports hosting).",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-19-12-00-daiquiri-dick-s-happy-hour"
  },
  {
   "title": "Beach Party & Live DJ at Sí Señor Beach",
@@ -8676,6 +8335,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-19-14-00-mr-flamingo-2x1-happy-hour"
  },
@@ -8724,6 +8388,11 @@
   "score": 5,
   "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
   "service": false,
+  "hh": {
+   "window": "3 to 8pm",
+   "window_es": "3 a 8pm",
+   "deal": "2x1 beer, wine, house cocktails and frozen drinks"
+  },
   "pick": false,
   "id": "2026-12-19-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -8778,32 +8447,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Bar Frida (long-running LGBTQ cantina).",
   "service": false,
+  "hh": {
+   "window": "3 to 7pm",
+   "window_es": "3 a 7pm",
+   "deal": "tequila shots: 1 for MX$35, 2 for MX$65, 3 for MX$100; domestic beer at happy hour prices"
+  },
   "pick": false,
   "id": "2026-12-19-15-00-bar-frida-and-restaurante-frida-s-tequila-happy-hour-specials"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-19",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Jorge's Bar",
-  "address": "Ignacio L. Vallarta #228 Loc. 14",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/10181",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/10181"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The ideal meeting point in the Romantic Zone to cool off and have a good time. With a casual, friendly atmosphere and the perfect music to unwind, Jorge's Bar's happy hour invites you to enjoy excellent drinks and good conversation with friends or locals.",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-19-15-00-jorge-s-bar-happy-hour"
  },
  {
   "title": "Happy Hour",
@@ -8826,56 +8476,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Trovasi Cafe (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "3 to 6pm",
+   "window_es": "3 a 6pm",
+   "deal": "half-price drinks"
+  },
   "pick": false,
   "id": "2026-12-19-15-00-trovasi-cafe-happy-hour"
- },
- {
-  "title": "Rooftop Happy Hour",
-  "date": "2026-12-19",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Blue Chairs",
-  "address": "Calle Malecon # 4",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7346",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/7346"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Enjoy the view and great drinks every day. Stay for the go-go dancers and drag shows!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-19-15-00-blue-chairs-rooftop-happy-hour"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-19",
-  "start_time": "16:00",
-  "time_label": "4pm",
-  "venue": "Apaches",
-  "address": "Olas Altas 439",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11094",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11094"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Make your afternoon happier at Apaches! Enjoy the Happy Hour from 4 to 7 PM, featuring daily drink and food specials. And the fun keeps going: the specials continue until closing!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-19-16-00-apaches-happy-hour"
  },
  {
   "title": "Hedda Lettuce’s World Famous Bingo!",
@@ -8978,6 +8585,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "5 to 9pm",
+   "window_es": "5 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-19-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -9522,6 +9134,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "8 to 9pm",
+   "window_es": "8 a 9pm",
+   "deal": "2x1 wings; 3x2 beer"
+  },
   "pick": false,
   "id": "2026-12-19-20-00-santos-and-pecadores-super-show-2x1-wings-3x2-beer-8-9"
  },
@@ -9751,30 +9368,6 @@
   "service": false,
   "pick": false,
   "id": "2026-12-19-22-00-el-sonador-live-dj-nights-at-el-sonador"
- },
- {
-  "title": "Paco's Happy Hour",
-  "date": "2026-12-19",
-  "start_time": "22:00",
-  "time_label": "10pm",
-  "venue": "Paco's Ranch",
-  "address": "Ignacio L. Vallarta #237",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/4563",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/4563"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The night kicks off with a bang at Paco's Ranch!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-19-22-00-paco-s-ranch-paco-s-happy-hour"
  },
  {
   "title": "Salsa Night! Trio De Tres",
@@ -10098,6 +9691,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 on all drinks"
+  },
   "pick": false,
   "id": "2026-12-20-11-00-the-banana-factory-happy-hour"
  },
@@ -10218,6 +9816,11 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Swedes Bar & Bistro (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "12 to 5pm",
+   "window_es": "12 a 5pm",
+   "deal": "2x1 frosé, margaritas, cosmopolitans and Mexican beer (as of June)"
+  },
   "pick": false,
   "id": "2026-12-20-12-00-the-swedes-bar-and-bistro-happy-hour"
  },
@@ -10244,30 +9847,6 @@
   "service": false,
   "pick": false,
   "id": "2026-12-20-12-00-el-sonador-nfl-sundays"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-20",
-  "start_time": "12:00",
-  "time_label": "Noon",
-  "venue": "Daiquiri Dick's",
-  "address": "Olas Altas 314",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/9618",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/9618"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Come and enjoy a few hours of unforgettable memories every day!",
-  "category": "bar",
-  "score": 3,
-  "score_reason": "Rated by where it happens: Daiquiri Dick's (gay friendly with Pride sports hosting).",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-20-12-00-daiquiri-dick-s-happy-hour"
  },
  {
   "title": "Live Music",
@@ -10362,6 +9941,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "2 to 9pm",
+   "window_es": "2 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-20-14-00-mr-flamingo-2x1-happy-hour"
  },
@@ -10482,6 +10066,11 @@
   "score": 5,
   "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
   "service": false,
+  "hh": {
+   "window": "3 to 8pm",
+   "window_es": "3 a 8pm",
+   "deal": "2x1 beer, wine, house cocktails and frozen drinks"
+  },
   "pick": false,
   "id": "2026-12-20-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -10560,32 +10149,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Bar Frida (long-running LGBTQ cantina).",
   "service": false,
+  "hh": {
+   "window": "3 to 7pm",
+   "window_es": "3 a 7pm",
+   "deal": "tequila shots: 1 for MX$35, 2 for MX$65, 3 for MX$100; domestic beer at happy hour prices"
+  },
   "pick": false,
   "id": "2026-12-20-15-00-bar-frida-and-restaurante-frida-s-tequila-happy-hour-specials"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-20",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Jorge's Bar",
-  "address": "Ignacio L. Vallarta #228 Loc. 14",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/10181",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/10181"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The ideal meeting point in the Romantic Zone to cool off and have a good time. With a casual, friendly atmosphere and the perfect music to unwind, Jorge's Bar's happy hour invites you to enjoy excellent drinks and good conversation with friends or locals.",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-20-15-00-jorge-s-bar-happy-hour"
  },
  {
   "title": "Happy Hour",
@@ -10608,32 +10178,13 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Trovasi Cafe (tagged gay owned and gay staff).",
   "service": false,
+  "hh": {
+   "window": "3 to 6pm",
+   "window_es": "3 a 6pm",
+   "deal": "half-price drinks"
+  },
   "pick": false,
   "id": "2026-12-20-15-00-trovasi-cafe-happy-hour"
- },
- {
-  "title": "Rooftop Happy Hour",
-  "date": "2026-12-20",
-  "start_time": "15:00",
-  "time_label": "3pm",
-  "venue": "Blue Chairs",
-  "address": "Calle Malecon # 4",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/7346",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/7346"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Enjoy the view and great drinks every day. Stay for the go-go dancers and drag shows!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-20-15-00-blue-chairs-rooftop-happy-hour"
  },
  {
   "title": "Showtune Sundays",
@@ -10682,30 +10233,6 @@
   "service": false,
   "pick": false,
   "id": "2026-12-20-16-00-eagle-puerto-vallarta-sunday-funday"
- },
- {
-  "title": "Happy Hour",
-  "date": "2026-12-20",
-  "start_time": "16:00",
-  "time_label": "4pm",
-  "venue": "Apaches",
-  "address": "Olas Altas 439",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11094",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11094"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Make your afternoon happier at Apaches! Enjoy the Happy Hour from 4 to 7 PM, featuring daily drink and food specials. And the fun keeps going: the specials continue until closing!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-20-16-00-apaches-happy-hour"
  },
  {
   "title": "Toy Drive",
@@ -10856,6 +10383,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "5 to 9pm",
+   "window_es": "5 a 9pm",
+   "deal": "2x1 drinks"
+  },
   "pick": false,
   "id": "2026-12-20-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -10930,6 +10462,11 @@
   "score": 4,
   "score_reason": "Rated by where it happens: El Sonador Bar (gay-owned since May 2026, welcoming).",
   "service": false,
+  "hh": {
+   "window": "6 to 9pm",
+   "window_es": "6 a 9pm",
+   "deal": "MX$75 palomas and margaritas; 5 beers for MX$200; MX$100 Don Julio 70 shots"
+  },
   "pick": false,
   "id": "2026-12-20-18-00-el-sonador-happy-hour"
  },
@@ -11110,6 +10647,11 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
+  "hh": {
+   "window": "8 to 9pm",
+   "window_es": "8 a 9pm",
+   "deal": "2x1 wings; 3x2 beer"
+  },
   "pick": false,
   "id": "2026-12-20-20-00-santos-and-pecadores-karaoke-miga-jero-2x1-wings-3x2-beer-8-9"
  },
@@ -11290,30 +10832,6 @@
   "service": false,
   "pick": false,
   "id": "2026-12-20-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
- },
- {
-  "title": "Paco's Happy Hour",
-  "date": "2026-12-20",
-  "start_time": "22:00",
-  "time_label": "10pm",
-  "venue": "Paco's Ranch",
-  "address": "Ignacio L. Vallarta #237",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/4563",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/4563"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "The night kicks off with a bang at Paco's Ranch!",
-  "category": "bar",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-20-22-00-paco-s-ranch-paco-s-happy-hour"
  },
  {
   "title": "The Arbeda Quartet Featuring Montse",

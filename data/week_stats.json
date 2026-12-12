@@ -1,8 +1,9 @@
 {
  "raw": 970,
- "kept": 467,
+ "kept": 433,
  "promo_or_not_queer": 323,
- "merged_duplicates": 150,
+ "merged_duplicates": 149,
+ "hh_incomplete": 35,
  "drops": {
   "aggregators: moved to the weekday its own title names (kept)": 1,
   "ggv: promo category Sale!": 73,
@@ -16,13 +17,16 @@
   "ggv: promo category Restaurant Special": 7,
   "ggv: Special Event at a non-queer venue": 3,
   "venues: booking page for a day pass, not an event": 3,
-  "merged duplicate across sources": 149,
+  "merged duplicate across sources": 148,
   "venue profile page on a night its real shows are listed": 14,
   "(kept) start time taken from the listing's own from-to text": 1,
   "(kept) start time taken from the listing's own text": 9,
   "(kept) start time taken from the title": 3,
   "online only, not in Puerto Vallarta": 1,
   "merged duplicate: same venue and night within 15 minutes": 1,
-  "daily low-scored tour or class listed once": 12
+  "daily low-scored tour or class listed once": 12,
+  "happy hour: happy hour with no special named": 7,
+  "happy hour: happy hour with no end time": 21,
+  "happy hour: off for the bar's special event that night": 7
  }
 }
