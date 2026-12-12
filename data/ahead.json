@@ -1,0 +1,3829 @@
+{
+ "built": "2026-12-11",
+ "sources": [
+  "thepalmcabaret.com",
+  "coco-cabaret.com",
+  "gayguidevallarta.com",
+  "pv_master season calendar"
+ ],
+ "months": [
+  {
+   "ym": "2027-01",
+   "big": [
+    {
+     "id": "studs-new-year-s-week-festival",
+     "name": "STUDS New Year's Week festival",
+     "date_start": "2026-12-26",
+     "date_end": "2027-01-01",
+     "url": "https://www.gaytravel4u.com/event/puerto-vallarta-new-years-eve-parties-fireworks/"
+    },
+    {
+     "id": "industry-new-year-s-edition-2026",
+     "name": "Industry New Year's Edition 2026",
+     "date_start": "2026-12-28",
+     "date_end": "2027-01-03",
+     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+    },
+    {
+     "id": "mantamar-new-year-s-eve-circuit-event-2026",
+     "name": "Mantamar New Year's Eve Circuit Event 2026",
+     "date_start": "2026-12-28",
+     "date_end": "2027-01-03",
+     "url": "https://www.gaytravel4u.com/event/mantamars-gay-new-years-eve-circuit-event/"
+    },
+    {
+     "id": "papi-pv-afterhours-nye-weekend-2026",
+     "name": "PAPI PV Afterhours NYE Weekend 2026",
+     "date_start": "2026-12-28",
+     "date_end": "2027-01-02",
+     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+    },
+    {
+     "id": "matrix-pool-and-beach-party-2027",
+     "name": "Matrix Pool and Beach Party 2027",
+     "date_start": "2027-01-02",
+     "date_end": "2027-01-02",
+     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+    },
+    {
+     "id": "bearadise-international-bear-fetish-festival-2027",
+     "name": "Bearadise / International Bear Fetish Festival 2027",
+     "date_start": "2027-01-22",
+     "date_end": "2027-01-31",
+     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+    },
+    {
+     "id": "beefdip-bear-week-2027",
+     "name": "BeefDip Bear Week 2027",
+     "date_start": "2027-01-23",
+     "date_end": "2027-01-31",
+     "url": "https://outxout.com/blog/beefdip-bear-week-2027"
+    },
+    {
+     "id": "mantamar-bear-week-2027",
+     "name": "Mantamar Bear Week 2027",
+     "date_start": "2027-01-25",
+     "date_end": "2027-01-31",
+     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+    },
+    {
+     "id": "bearfest-by-industry",
+     "name": "BearFest by Industry",
+     "date_start": "2027-01-26",
+     "date_end": "2027-01-31",
+     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+    },
+    {
+     "id": "bearadise-beach-at-las-caletitas",
+     "name": "Bearadise Beach at Las Caletitas",
+     "date_start": "2027-01-28",
+     "date_end": "2027-01-28",
+     "url": "https://outandaboutpv.com/bearadise-beach-offers-new-all-inclusive-year-round-beach-retreat-for-bears/"
+    },
+    {
+     "id": "beefdip-tidal-wave-fundraiser-pool-party",
+     "name": "BeefDip Tidal Wave Fundraiser Pool Party",
+     "date_start": "2027-01-28",
+     "date_end": "2027-01-28",
+     "url": "https://outxout.com/event/beefdip-tidal-wave-fundraiser-pool-party-2027"
+    },
+    {
+     "id": "beefdip-atv-adventure-by-wild-treks",
+     "name": "BeefDip ATV Adventure by Wild Treks",
+     "date_start": "2027-01-28",
+     "date_end": "2027-01-28",
+     "url": "https://www.beefdip.com/planned-events/"
+    },
+    {
+     "id": "beefdip-foam-pool-party-by-mad-bear",
+     "name": "BeefDip FOAM Pool Party by Mad Bear",
+     "date_start": "2027-01-29",
+     "date_end": "2027-01-29",
+     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+    }
+   ],
+   "weekly": [
+    {
+     "wd": 0,
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Martini Time in Vallarta",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11520",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-04",
+      "2027-01-11",
+      "2027-01-18",
+      "2027-01-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Brian Justin Crum – The Beautiful Damned",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/brian-justin-crum-the-beautiful-damned-2/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-04",
+      "2027-01-11",
+      "2027-01-18",
+      "2027-01-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-04",
+      "2027-01-11",
+      "2027-01-18",
+      "2027-01-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Miss Conception: Scream Kweeen",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/miss-conception-scream-kween-12/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-04",
+      "2027-01-11",
+      "2027-01-18",
+      "2027-01-25"
+     ],
+     "of": 4,
+     "also": [
+      "2027-01-18",
+      "2027-01-25"
+     ]
+    },
+    {
+     "wd": 1,
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Martini Time in Vallarta",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11520",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Ada Vox: Music Speaks",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/ada-vox-music-speaks-3/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Freddie: A Legendary Tribute Starring Roy Cruz",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/freddie-a-legendary-tribute-starring-roy-cruz-17/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Tuesday Music Bingo",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11469",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Branden & James – The Beatles & Coldplay: Reimagined",
+     "venue": "Coco Cabaret",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11500",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Sutton Lee Seymour: Sasshole",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/sutton-lee-seymour-sasshole-13/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Come Blow Your Horn - Open Mic",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11338",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Martini Time in Vallarta",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11520",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Raja",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/raja/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Varla Jean Merman – TELE-NO-VARLA",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/varla-jean-merman-tele-no-varla/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Amy Amstrong - Legends Of Rock",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11337",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Boys on Fire: Villains",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/boys-on-fire-villains-16/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Evita Loca: Songs From My Box",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/evita-loca-songs-from-my-box/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Art & Market Marina Vallarta",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8152",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Hedda Lettuce in Hedda’s Here!",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/hedda-lettuce-in-heddas-here-10/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Miss Conception: Scream Kweeen",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/miss-conception-scream-kween-13/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "of": 4,
+     "also": [
+      "2027-01-18",
+      "2027-01-25"
+     ]
+    },
+    {
+     "wd": 3,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Movie Picnic",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/9888",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "The Acoustic Duo - Jordan & Dashs",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11521",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "Market Los Mangos",
+     "venue": "Los Mangos Library Cultural Center",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11441",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-01",
+      "2027-01-08",
+      "2027-01-15",
+      "2027-01-22",
+      "2027-01-29"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Freddie: A Legendary Tribute Starring Roy Cruz",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/freddie-a-legendary-tribute-starring-roy-cruz-16/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-01",
+      "2027-01-08",
+      "2027-01-15",
+      "2027-01-22",
+      "2027-01-29"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-01",
+      "2027-01-08",
+      "2027-01-15",
+      "2027-01-22",
+      "2027-01-29"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Coco’s in Control: The Janet Jackson Experience",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/cocos-in-control-the-janet-jackson-experience-18/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-01",
+      "2027-01-08",
+      "2027-01-15",
+      "2027-01-22",
+      "2027-01-29"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Sutton Lee Seymour: Sasshole",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/sutton-lee-seymour-sasshole-12/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-01",
+      "2027-01-08",
+      "2027-01-15",
+      "2027-01-22",
+      "2027-01-29"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "09:00",
+     "time_label": "9am",
+     "title": "Olas Altas Farmer´s Market",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8154",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "09:00",
+     "time_label": "9am",
+     "title": "Three hens & a Rooster Market",
+     "venue": "Three Hens and a Rooster",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8423",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "11:00",
+     "time_label": "11am",
+     "title": "Meet & Greet: Coco Montrese",
+     "venue": "Burly Bottom Designs",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11348",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "13:00",
+     "time_label": "1pm",
+     "title": "Beach Party & Live DJ at Sí Señor Beach",
+     "venue": "Si Señor Beach",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11249",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Boys on Fire: Villains",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/boys-on-fire-villains-15/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Amy Armstrong - Heaven, Hell & Back Again",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11493",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Gaga: A Confession Starring Maru Prado",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/gaga-a-confession-starring-maru-prado-16/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Mama Tits & The Underwires: Sweet Release",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/mama-tits-sweet-release-10/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "08:00",
+     "time_label": "8am",
+     "title": "Local Flavors Farmers Market",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/9752",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-03",
+      "2027-01-10",
+      "2027-01-17",
+      "2027-01-24",
+      "2027-01-31"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "09:00",
+     "time_label": "9am",
+     "title": "Sunday Drag Brunch",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/9042",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-03",
+      "2027-01-10",
+      "2027-01-17",
+      "2027-01-24",
+      "2027-01-31"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "NFL Sundays",
+     "venue": "El Soñador",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11318",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-03",
+      "2027-01-10",
+      "2027-01-17",
+      "2027-01-24",
+      "2027-01-31"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Tina Burner – For The Gays: An Honorable Discharge",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/tina-burner-for-the-gays-an-honorable-discharge-3/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-03",
+      "2027-01-10",
+      "2027-01-17",
+      "2027-01-24",
+      "2027-01-31"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Varla Jean Merman – TELE-NO-VARLA",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/varla-jean-merman-tele-no-varla-2/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-10",
+      "2027-01-17",
+      "2027-01-24",
+      "2027-01-31"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-03",
+      "2027-01-10",
+      "2027-01-17",
+      "2027-01-24",
+      "2027-01-31"
+     ],
+     "of": 5,
+     "also": []
+    }
+   ],
+   "oneoff": [
+    {
+     "date": "2027-01-01",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Garth: The Ultimate Concert Experience",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/garth-the-ultimate-concert-experience-5/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-01",
+      "2027-01-15",
+      "2027-01-29"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "New Year's Day - Dinner Buffet",
+     "venue": "Bar Frida & Restaurante",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11514",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-01"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "A Piece Of My Heart: A Janis Joplin Concert",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/a-piece-of-my-heart-a-janis-joplin-concert-3/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-16"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Bruce Springsteen Tribute Starring Mau Jiménez",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11296",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-03",
+      "2027-01-17",
+      "2027-01-31"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Don’t Cry For Me Argentina",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/dont-cry-for-me-argentina-3/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-03"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "FADO",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11492",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-03"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Levi Kreis: From the Smokies to the Tonys",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/levi-kreis-from-the-smokies-to-the-tonys/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-04",
+      "2027-01-07",
+      "2027-01-09",
+      "2027-01-11",
+      "2027-01-14"
+     ],
+     "times": [
+      "5pm",
+      "7pm"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "Purr Project - Charity Bingo",
+     "venue": "Nacho Daddy",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11495",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-06",
+      "2027-01-20"
+     ],
+     "times": [
+      "4pm"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "American Songbirds",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11431",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-07"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Brenda Gaviño - Cancionero Mexicana",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11432",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-07"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Pink – Tribute Starring Eva Jimenez",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/pink-tribute-starring-eva-jimenez-5/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-21"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Forever in Blue Jeans: Neil Diamond – The Tribute",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/forever-in-blue-jeans-neil-diamond-the-tribute-5/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-08",
+      "2027-01-22"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "That’s Amore – Starring Gloria Fiona & Live Band",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/thats-amore-starring-gloria-fiona-live-band-2/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-08"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Madera Strings - An Infiltered Musical Journey",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11311",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-08"
+     ],
+     "times": [
+      "7:30pm"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Starman: David Bowie Tribute Starring Jordon Carnegie",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/starman-david-bowie-tribute-starring-jordon-carnegie-4/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-09",
+      "2027-01-23"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Rock at The Opera Starring Tonny Kenneth",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/rock-at-the-opera-starring-tonny-kenneth-3/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-10"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Drama Queen",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11316",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-10"
+     ],
+     "times": [
+      "7pm"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Steven Retchless - Zona Romántica",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11313",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-14"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Céline Dion Tribute Starring Mariana Vigueras",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/celine-dion-tribute-starring-mariana-vigueras-3/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-15",
+      "2027-01-29"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Empress & The Crown Jewels",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11393",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-15",
+      "2027-01-29"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Adele – Tribute Starring Gloria Fiona",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/adele-tribute-starring-gloria-fiona-2/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-17"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Delilah Beaucoup - Love, Lies & The Lush Life at Daddy's",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11390",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-21"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Celebration of the Legendary Carlos Santana",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11394",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-22"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Kim Kuzma: Best of Acústico",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/kim-kuzma-best-of-acustico-3/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-22"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "KEiiNO – Live in Puerto Vallarta",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/keiino-live-in-puerto-vallarta/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-24",
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-28",
+      "2027-01-29"
+     ],
+     "times": [
+      "5pm",
+      "7pm",
+      "9pm"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Nomad Rythms",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11315",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-24"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Gipsy Tramps and Thieves",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/gipsy-tramps-and-thieves-5/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-25"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "time": "11:00",
+     "time_label": "11am",
+     "title": "Vallarta International Charro Championship 2027",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/10047",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-28",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-01-31"
+     ],
+     "times": [
+      "11am"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Paul Lions' Electric Light Orchestra",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11391",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-28"
+     ],
+     "times": [
+      "7:30pm"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "The Streisand Effect Starring Partiz",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/the-streisand-effect-starring-partiz-3/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-30"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "time": "11:30",
+     "time_label": "11:30am",
+     "title": "Chili Cook-Off",
+     "venue": "Chili Cook-Off",
+     "url": "https://www.gayguidevallarta.com/calendar/event/10801",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-31"
+     ],
+     "times": [
+      "11:30am"
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Shine On: An Evening with Pink Floyd",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/shine-on-an-evening-with-pink-floyd-4/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-31"
+     ],
+     "times": [
+      "5pm"
+     ]
+    }
+   ],
+   "n_rows": 247
+  },
+  {
+   "ym": "2027-02",
+   "big": [
+    {
+     "id": "live-love-podcast-mexican-riviera-gay-cruise-puerto-vallarta",
+     "name": "Live Love Podcast Mexican Riviera Gay Cruise (Puerto Vallarta call)",
+     "date_start": "2027-02-07",
+     "date_end": "2027-02-14",
+     "url": "https://happygaytravel.com/cruises/Gay_Cruises/Mexican_Riviera_Gay_Cruise_2027.html"
+    },
+    {
+     "id": "presidents-day-weekend-puerto-vallarta-2027",
+     "name": "Presidents Day Weekend Puerto Vallarta 2027",
+     "date_start": "2027-02-12",
+     "date_end": "2027-02-15",
+     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+    }
+   ],
+   "weekly": [
+    {
+     "wd": 0,
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Martini Time in Vallarta",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11520",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-01",
+      "2027-02-08",
+      "2027-02-15",
+      "2027-02-22"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Gipsy Tramps and Thieves",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/gipsy-tramps-and-thieves-6/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-01",
+      "2027-02-08",
+      "2027-02-15",
+      "2027-02-22"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Brian Justin Crum – The Beautiful Damned",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/brian-justin-crum-the-beautiful-damned-6/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-01",
+      "2027-02-08",
+      "2027-02-15",
+      "2027-02-22"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Miss Conception: Scream Kweeen",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/miss-conception-scream-kween-22/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-01",
+      "2027-02-08",
+      "2027-02-15",
+      "2027-02-22"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-01",
+      "2027-02-08",
+      "2027-02-15",
+      "2027-02-22"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Miss Conception: Scream Kweeen",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/miss-conception-scream-kween-23/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-01",
+      "2027-02-08",
+      "2027-02-15",
+      "2027-02-22"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Martini Time in Vallarta",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11520",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-02",
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-23"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Ada Vox: Music Speaks",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/ada-vox-music-speaks-7/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-02",
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-23"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Tuesday Music Bingo",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11469",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-02",
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-23"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Branden & James – The Beatles & Coldplay: Reimagined",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/branden-james-the-beatles-coldplay-reimagined/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-23"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Sutton Lee Seymour: Sasshole",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/sutton-lee-seymour-sasshole-21/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-02",
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-23"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Come Blow Your Horn - Open Mic",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11338",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-02",
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-23"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Martini Time in Vallarta",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11520",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Raja",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/raja-5/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Varla Jean Merman – TELE-NO-VARLA",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/varla-jean-merman-tele-no-varla-9/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Amy Amstrong - Legends Of Rock",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11337",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Boys on Fire: Villains",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/boys-on-fire-villains-24/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Evita Loca: Songs From My Box",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/evita-loca-songs-from-my-box-5/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Branden & James – The Beatles & Coldplay: Reimagined",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/branden-james-the-beatles-coldplay-reimagined-2/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Art & Market Marina Vallarta",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8152",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Hedda Lettuce in Hedda’s Here!",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/hedda-lettuce-in-heddas-here-14/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Miss Conception: Scream Kweeen",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/miss-conception-scream-kween-24/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Movie Picnic",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/9888",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "The Acoustic Duo - Jordan & Dashs",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11521",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "Market Los Mangos",
+     "venue": "Los Mangos Library Cultural Center",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11441",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-05",
+      "2027-02-12",
+      "2027-02-19",
+      "2027-02-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-05",
+      "2027-02-12",
+      "2027-02-19",
+      "2027-02-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Coco’s in Control: The Janet Jackson Experience",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/cocos-in-control-the-janet-jackson-experience-23/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-05",
+      "2027-02-12",
+      "2027-02-19",
+      "2027-02-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Sutton Lee Seymour: Sasshole",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/sutton-lee-seymour-sasshole-22/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-05",
+      "2027-02-12",
+      "2027-02-19",
+      "2027-02-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "09:00",
+     "time_label": "9am",
+     "title": "Olas Altas Farmer´s Market",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8154",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-06",
+      "2027-02-13",
+      "2027-02-20",
+      "2027-02-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "09:00",
+     "time_label": "9am",
+     "title": "Three hens & a Rooster Market",
+     "venue": "Three Hens and a Rooster",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8423",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-06",
+      "2027-02-13",
+      "2027-02-20",
+      "2027-02-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "13:00",
+     "time_label": "1pm",
+     "title": "Beach Party & Live DJ at Sí Señor Beach",
+     "venue": "Si Señor Beach",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11249",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-06",
+      "2027-02-13",
+      "2027-02-20",
+      "2027-02-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Boys on Fire: Villains",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/boys-on-fire-villains-25/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-06",
+      "2027-02-13",
+      "2027-02-20",
+      "2027-02-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Amy Armstrong - Heaven, Hell & Back Again",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11493",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-06",
+      "2027-02-13",
+      "2027-02-20",
+      "2027-02-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-06",
+      "2027-02-13",
+      "2027-02-20",
+      "2027-02-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Gaga: A Confession Starring Maru Prado",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/gaga-a-confession-starring-maru-prado-21/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-06",
+      "2027-02-13",
+      "2027-02-20",
+      "2027-02-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Mama Tits & The Underwires: Sweet Release",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/mama-tits-sweet-release-15/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-06",
+      "2027-02-13",
+      "2027-02-20",
+      "2027-02-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "08:00",
+     "time_label": "8am",
+     "title": "Local Flavors Farmers Market",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/9752",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-07",
+      "2027-02-14",
+      "2027-02-21",
+      "2027-02-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "09:00",
+     "time_label": "9am",
+     "title": "Sunday Drag Brunch",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/9042",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-07",
+      "2027-02-14",
+      "2027-02-21",
+      "2027-02-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "NFL Sundays",
+     "venue": "El Soñador",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11318",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-07",
+      "2027-02-14",
+      "2027-02-21",
+      "2027-02-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Tina Burner – For The Gays: An Honorable Discharge",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/tina-burner-for-the-gays-an-honorable-discharge-8/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-07",
+      "2027-02-14",
+      "2027-02-21",
+      "2027-02-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Varla Jean Merman – TELE-NO-VARLA",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/varla-jean-merman-tele-no-varla-10/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-07",
+      "2027-02-14",
+      "2027-02-21",
+      "2027-02-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-07",
+      "2027-02-14",
+      "2027-02-21",
+      "2027-02-28"
+     ],
+     "of": 4,
+     "also": []
+    }
+   ],
+   "oneoff": [
+    {
+     "date": "2027-02-03",
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "Purr Project - Charity Bingo",
+     "venue": "Nacho Daddy",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11495",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-03",
+      "2027-02-17"
+     ],
+     "times": [
+      "4pm"
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Brenda Gaviño - Cancionero Mexicana",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11432",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-04"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Queens of the Blue Note",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11433",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-04"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Pink – Tribute Starring Eva Jimenez",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/pink-tribute-starring-eva-jimenez-7/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-04",
+      "2027-02-18"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Forever in Blue Jeans: Neil Diamond – The Tribute",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/forever-in-blue-jeans-neil-diamond-the-tribute-7/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-05",
+      "2027-02-19"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Madera Strings - An Infiltered Musical Journey",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11311",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-05",
+      "2027-02-25"
+     ],
+     "times": [
+      "7:30pm"
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "A Piece Of My Heart: A Janis Joplin Concert",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/a-piece-of-my-heart-a-janis-joplin-concert-5/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-06",
+      "2027-02-20"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Don’t Cry For Me Argentina",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/dont-cry-for-me-argentina-4/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-07"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "FADO",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11492",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-07"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Drama Queen",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11316",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-07"
+     ],
+     "times": [
+      "7pm"
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Steven Retchless - Zona Romántica",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11313",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-11"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Céline Dion Tribute Starring Mariana Vigueras",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/celine-dion-tribute-starring-mariana-vigueras-5/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-12",
+      "2027-02-26"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Garth: The Ultimate Concert Experience",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/garth-the-ultimate-concert-experience-8/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-12",
+      "2027-02-26"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Starman: David Bowie Tribute Starring Jordon Carnegie",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/starman-david-bowie-tribute-starring-jordon-carnegie-6/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-13",
+      "2027-02-27"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Rock at The Opera Starring Tonny Kenneth",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/rock-at-the-opera-starring-tonny-kenneth-4/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-14"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Delilah Beaucoup - Love, Lies & The Lush Life at Daddy's",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11390",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-18"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "American Songbirds",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11431",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-18"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Celebration of the Legendary Carlos Santana",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11394",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-19"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Kim Kuzma: Best of Acústico",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/kim-kuzma-best-of-acustico-4/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-19"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Peacock Gala",
+     "venue": "Botanical Gardens PV",
+     "url": "https://www.gayguidevallarta.com/calendar/event/10668",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-20"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Adele – Tribute Starring Gloria Fiona",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/adele-tribute-starring-gloria-fiona-3/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-21"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Paul Lions' Electric Light Orchestra",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11391",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-25"
+     ],
+     "times": [
+      "7:30pm"
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Nomad Rythms",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11315",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-26"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Shine On: An Evening with Pink Floyd",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/shine-on-an-evening-with-pink-floyd-5/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-28"
+     ],
+     "times": [
+      "5pm"
+     ]
+    }
+   ],
+   "n_rows": 201
+  },
+  {
+   "ym": "2027-03",
+   "big": [
+    {
+     "id": "fairyland-music-festival-2027",
+     "name": "Fairyland Music Festival 2027",
+     "date_start": "2027-03-11",
+     "date_end": "2027-03-14",
+     "url": "https://outandaboutpv.com/fairylands-2027-lineup-brings-a-grammy-nominated-pop-star-house-music-royalty-and-a-circuit-party-icon-to-puerto-vallarta/"
+    },
+    {
+     "id": "semana-santa-easter-circuit-festivals-2027",
+     "name": "Semana Santa Easter circuit festivals 2027",
+     "date_start": "2027-03-25",
+     "date_end": "2027-03-28",
+     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+    },
+    {
+     "id": "trans-day-of-visibility-walk-and-painted-crosswalk",
+     "name": "Trans Day of Visibility walk and painted crosswalk",
+     "date_start": "2027-03-31",
+     "date_end": "2027-03-31",
+     "url": "https://outandaboutpv.com/puerto-vallarta-marks-trans-day-with-walk-flag-painted-crossing/"
+    }
+   ],
+   "weekly": [
+    {
+     "wd": 0,
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Martini Time in Vallarta",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11520",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-01",
+      "2027-03-08",
+      "2027-03-15",
+      "2027-03-22",
+      "2027-03-29"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Gipsy Tramps and Thieves",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/gipsy-tramps-and-thieves-10/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-01",
+      "2027-03-08",
+      "2027-03-15",
+      "2027-03-22",
+      "2027-03-29"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-01",
+      "2027-03-08",
+      "2027-03-15",
+      "2027-03-22",
+      "2027-03-29"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Miss Conception: Scream Kweeen",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/miss-conception-scream-kween-35/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-03-01",
+      "2027-03-08",
+      "2027-03-15",
+      "2027-03-22",
+      "2027-03-29"
+     ],
+     "of": 5,
+     "also": [
+      "2027-03-01",
+      "2027-03-08"
+     ]
+    },
+    {
+     "wd": 1,
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Martini Time in Vallarta",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11520",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-02",
+      "2027-03-09",
+      "2027-03-16",
+      "2027-03-23",
+      "2027-03-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Ada Vox: Music Speaks",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/ada-vox-music-speaks-11/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-02",
+      "2027-03-09",
+      "2027-03-16",
+      "2027-03-23",
+      "2027-03-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Tuesday Music Bingo",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11469",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-02",
+      "2027-03-09",
+      "2027-03-16",
+      "2027-03-23",
+      "2027-03-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Sutton Lee Seymour: Sasshole",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/sutton-lee-seymour-sasshole-29/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-03-02",
+      "2027-03-09",
+      "2027-03-16",
+      "2027-03-23",
+      "2027-03-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Come Blow Your Horn - Open Mic",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11338",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-02",
+      "2027-03-09",
+      "2027-03-16",
+      "2027-03-23"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Martini Time in Vallarta",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11520",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-03",
+      "2027-03-10",
+      "2027-03-17",
+      "2027-03-24",
+      "2027-03-31"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Boys on Fire: Villains",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/boys-on-fire-villains-32/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-03",
+      "2027-03-10",
+      "2027-03-17",
+      "2027-03-24",
+      "2027-03-31"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Evita Loca: Songs From My Box",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/evita-loca-songs-from-my-box-9/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-03-03",
+      "2027-03-10",
+      "2027-03-17",
+      "2027-03-24",
+      "2027-03-31"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Art & Market Marina Vallarta",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8152",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-04",
+      "2027-03-11",
+      "2027-03-18",
+      "2027-03-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Hedda Lettuce in Hedda’s Here!",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/hedda-lettuce-in-heddas-here-18/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-04",
+      "2027-03-11",
+      "2027-03-18",
+      "2027-03-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Miss Conception: Scream Kweeen",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/miss-conception-scream-kween-36/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-03-04",
+      "2027-03-11",
+      "2027-03-18",
+      "2027-03-25"
+     ],
+     "of": 4,
+     "also": [
+      "2027-03-01",
+      "2027-03-08"
+     ]
+    },
+    {
+     "wd": 3,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Movie Picnic",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/9888",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-04",
+      "2027-03-11",
+      "2027-03-18",
+      "2027-03-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-04",
+      "2027-03-11",
+      "2027-03-18",
+      "2027-03-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "The Acoustic Duo - Jordan & Dashs",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11521",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-04",
+      "2027-03-11",
+      "2027-03-18",
+      "2027-03-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "Market Los Mangos",
+     "venue": "Los Mangos Library Cultural Center",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11441",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-05",
+      "2027-03-12",
+      "2027-03-19",
+      "2027-03-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Céline Dion Tribute Starring Mariana Vigueras",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/celine-dion-tribute-starring-mariana-vigueras-7/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-03-05",
+      "2027-03-12",
+      "2027-03-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-05",
+      "2027-03-12",
+      "2027-03-19",
+      "2027-03-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Coco’s in Control: The Janet Jackson Experience",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/cocos-in-control-the-janet-jackson-experience-27/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-05",
+      "2027-03-12",
+      "2027-03-19",
+      "2027-03-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Sutton Lee Seymour: Sasshole",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/sutton-lee-seymour-sasshole-30/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-03-05",
+      "2027-03-12",
+      "2027-03-19",
+      "2027-03-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "09:00",
+     "time_label": "9am",
+     "title": "Olas Altas Farmer´s Market",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8154",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-06",
+      "2027-03-13",
+      "2027-03-20",
+      "2027-03-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "09:00",
+     "time_label": "9am",
+     "title": "Three hens & a Rooster Market",
+     "venue": "Three Hens and a Rooster",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8423",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-06",
+      "2027-03-13",
+      "2027-03-20",
+      "2027-03-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "13:00",
+     "time_label": "1pm",
+     "title": "Beach Party & Live DJ at Sí Señor Beach",
+     "venue": "Si Señor Beach",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11249",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-06",
+      "2027-03-13",
+      "2027-03-20",
+      "2027-03-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Boys on Fire: Villains",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/boys-on-fire-villains-33/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-06",
+      "2027-03-13",
+      "2027-03-20",
+      "2027-03-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Amy Armstrong - Heaven, Hell & Back Again",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11493",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-06",
+      "2027-03-13",
+      "2027-03-20"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-06",
+      "2027-03-13",
+      "2027-03-20",
+      "2027-03-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Gaga: A Confession Starring Maru Prado",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/gaga-a-confession-starring-maru-prado-25/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-03-06",
+      "2027-03-13",
+      "2027-03-20",
+      "2027-03-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Mama Tits & The Underwires: Sweet Release",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/mama-tits-sweet-release-19/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-06",
+      "2027-03-13",
+      "2027-03-20",
+      "2027-03-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "08:00",
+     "time_label": "8am",
+     "title": "Local Flavors Farmers Market",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/9752",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-07",
+      "2027-03-14",
+      "2027-03-21",
+      "2027-03-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "09:00",
+     "time_label": "9am",
+     "title": "Sunday Drag Brunch",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/9042",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-07",
+      "2027-03-14",
+      "2027-03-21",
+      "2027-03-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Tina Burner – For The Gays: An Honorable Discharge",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/tina-burner-for-the-gays-an-honorable-discharge-12/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-07",
+      "2027-03-14",
+      "2027-03-21",
+      "2027-03-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-07",
+      "2027-03-14",
+      "2027-03-21",
+      "2027-03-28"
+     ],
+     "of": 4,
+     "also": []
+    }
+   ],
+   "oneoff": [
+    {
+     "date": "2027-03-03",
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "Purr Project - Charity Bingo",
+     "venue": "Nacho Daddy",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11495",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-03",
+      "2027-03-17",
+      "2027-03-31"
+     ],
+     "times": [
+      "4pm"
+     ]
+    },
+    {
+     "date": "2027-03-03",
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Amy Amstrong - Legends Of Rock",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11337",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-03",
+      "2027-03-10",
+      "2027-03-17"
+     ],
+     "times": [
+      "7:30pm"
+     ]
+    },
+    {
+     "date": "2027-03-04",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Brenda Gaviño - Cancionero Mexicana",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11432",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-04"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-03-04",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Pink – Tribute Starring Eva Jimenez",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/pink-tribute-starring-eva-jimenez-9/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-04",
+      "2027-03-18"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
+     "date": "2027-03-05",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Forever in Blue Jeans: Neil Diamond – The Tribute",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/forever-in-blue-jeans-neil-diamond-the-tribute-9/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-05",
+      "2027-03-19"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-05",
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Madera Strings - An Infiltered Musical Journey",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11311",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-05"
+     ],
+     "times": [
+      "7:30pm"
+     ]
+    },
+    {
+     "date": "2027-03-06",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "A Piece Of My Heart: A Janis Joplin Concert",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/a-piece-of-my-heart-a-janis-joplin-concert-7/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-06",
+      "2027-03-20"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-07",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Don’t Cry For Me Argentina",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/dont-cry-for-me-argentina-5/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-07"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-07",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "FADO",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11492",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-07"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-11",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Steven Retchless - Zona Romántica",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11313",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-11"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-03-12",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Garth: The Ultimate Concert Experience",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/garth-the-ultimate-concert-experience-10/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-12",
+      "2027-03-26"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-13",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Starman: David Bowie Tribute Starring Jordon Carnegie",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/starman-david-bowie-tribute-starring-jordon-carnegie-8/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-13",
+      "2027-03-27"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-14",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Rock at The Opera Starring Tonny Kenneth",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/rock-at-the-opera-starring-tonny-kenneth-5/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-14"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-14",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Drama Queen",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11316",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-14"
+     ],
+     "times": [
+      "7pm"
+     ]
+    },
+    {
+     "date": "2027-03-14",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Fleetwood Mac & The Eagles Tribute Show",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/fleetwood-mac-the-eagles-tribute-show-4/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-03-14",
+      "2027-03-28"
+     ],
+     "times": [
+      "7pm"
+     ]
+    },
+    {
+     "date": "2027-03-15",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "That’s Amore – Starring Gloria Fiona & Live Band",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/thats-amore-starring-gloria-fiona-live-band-3/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-03-15"
+     ],
+     "times": [
+      "7pm"
+     ]
+    },
+    {
+     "date": "2027-03-18",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Delilah Beaucoup - Love, Lies & The Lush Life at Daddy's",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11390",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-18"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-18",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "American Songbirds",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11431",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-18"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-03-19",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Celebration of the Legendary Carlos Santana",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11394",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-19"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-19",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Kim Kuzma: Best of Acústico",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/kim-kuzma-best-of-acustico-5/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-03-19"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-21",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Adele – Tribute Starring Gloria Fiona",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/adele-tribute-starring-gloria-fiona-4/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-21"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-21",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "The Streisand Effect Starring Partiz",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/the-streisand-effect-starring-partiz-4/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-03-21"
+     ],
+     "times": [
+      "7pm"
+     ]
+    },
+    {
+     "date": "2027-03-25",
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Paul Lions' Electric Light Orchestra",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11391",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-03-25"
+     ],
+     "times": [
+      "7:30pm"
+     ]
+    },
+    {
+     "date": "2027-03-28",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Shine On: An Evening with Pink Floyd",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/shine-on-an-evening-with-pink-floyd-6/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-03-28"
+     ],
+     "times": [
+      "5pm"
+     ]
+    }
+   ],
+   "n_rows": 185
+  },
+  {
+   "ym": "2027-04",
+   "big": [],
+   "weekly": [
+    {
+     "wd": 0,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-05",
+      "2027-04-12",
+      "2027-04-19",
+      "2027-04-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Art & Market Marina Vallarta",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8152",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-01",
+      "2027-04-08",
+      "2027-04-15",
+      "2027-04-22",
+      "2027-04-29"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Movie Picnic",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/9888",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-01",
+      "2027-04-08",
+      "2027-04-15",
+      "2027-04-22",
+      "2027-04-29"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-01",
+      "2027-04-08",
+      "2027-04-15",
+      "2027-04-22",
+      "2027-04-29"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "Market Los Mangos",
+     "venue": "Los Mangos Library Cultural Center",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11441",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-02",
+      "2027-04-09",
+      "2027-04-16",
+      "2027-04-23",
+      "2027-04-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-02",
+      "2027-04-09",
+      "2027-04-16",
+      "2027-04-23",
+      "2027-04-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "09:00",
+     "time_label": "9am",
+     "title": "Olas Altas Farmer´s Market",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8154",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-03",
+      "2027-04-10",
+      "2027-04-17",
+      "2027-04-24"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-03",
+      "2027-04-10",
+      "2027-04-17",
+      "2027-04-24"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Mama Tits & The Underwires: Sweet Release",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/mama-tits-sweet-release-23/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-04-03",
+      "2027-04-10",
+      "2027-04-17",
+      "2027-04-24"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "08:00",
+     "time_label": "8am",
+     "title": "Local Flavors Farmers Market",
+     "venue": "Puerto Vallarta",
+     "url": "https://www.gayguidevallarta.com/calendar/event/9752",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-04",
+      "2027-04-11",
+      "2027-04-18",
+      "2027-04-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 6,
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Big Drag Show",
+     "venue": "Blue Chairs Rooftop Bar",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-04",
+      "2027-04-11",
+      "2027-04-18",
+      "2027-04-25"
+     ],
+     "of": 4,
+     "also": []
+    }
+   ],
+   "oneoff": [
+    {
+     "date": "2027-04-01",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Miss Conception: Scream Kweeen",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/miss-conception-scream-kweeen-2/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-04-01",
+      "2027-04-05"
+     ],
+     "times": [
+      "7pm",
+      "9pm"
+     ]
+    },
+    {
+     "date": "2027-04-01",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Brenda Gaviño - Cancionero Mexicana",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11432",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-01",
+      "2027-04-15"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-04-01",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Queens of the Blue Note",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11433",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-01"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-04-04",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "FADO",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11492",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-04"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-04-08",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Steven Retchless - Zona Romántica",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11313",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-08"
+     ],
+     "times": [
+      "8pm"
+     ]
+    },
+    {
+     "date": "2027-04-15",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Delilah Beaucoup - Love, Lies & The Lush Life at Daddy's",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11390",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-15"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-04-22",
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Paul Lions' Electric Light Orchestra",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11391",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-22"
+     ],
+     "times": [
+      "7:30pm"
+     ]
+    },
+    {
+     "date": "2027-04-25",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Kevin Anthony & amp; the Roxand Band",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11491",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-25",
+      "2027-04-28"
+     ],
+     "times": [
+      "7pm"
+     ]
+    }
+   ],
+   "n_rows": 60
+  }
+ ]
+}

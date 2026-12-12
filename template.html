@@ -336,6 +336,34 @@ button.tag{font-family:inherit}
 .cut .det{font-size:14px;color:var(--muted);line-height:1.6}
 
 /* calendar + history */
+/* months at a glance */
+.ah-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s3);margin:0 0 var(--s6)}
+.ah-tab{text-align:left;background:transparent;border:1px solid var(--line-2);border-radius:14px;padding:14px 16px;cursor:pointer;color:var(--ink);transition:border-color .2s,background .2s}
+.ah-tab b{display:block;font:italic 600 30px/1 var(--serif);color:var(--cream)}
+.ah-tab span{display:block;margin-top:7px;font:600 11px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ah-tab[aria-selected=true]{border-color:var(--pink);background:color-mix(in srgb,var(--pink) 10%,transparent)}
+.ah-tab:hover{border-color:var(--pink)}
+.ah-h{font:700 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--pink);margin:var(--s6) 0 var(--s3)}
+.ah-h:first-child{margin-top:0}
+.ah-note{font:italic 400 16px/1.45 var(--serif);color:var(--muted);margin:-4px 0 var(--s4);max-width:70ch}
+.ah-big{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:var(--s3)}
+.ah-big-i{display:block;border:1px solid var(--line-2);border-left:3px solid var(--pink);border-radius:10px;padding:12px 14px;color:var(--ink);text-decoration:none}
+.ah-big-i .d{display:block;font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--pink);margin-bottom:6px}
+.ah-big-i b{font:700 15.5px/1.3 var(--sans);color:var(--cream)}
+.ah-big-i:hover b{color:var(--pink)}
+.ah-wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:var(--s3)}
+.ah-day h4{font:400 22px/1 var(--display);letter-spacing:.02em;color:var(--cream);padding-bottom:8px;border-bottom:1px solid var(--line-2);margin:0 0 6px}
+.ah-wk-i{display:block;text-align:left;padding:8px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.ah-wk-i .tm{display:block;text-align:left;padding-top:0;font:700 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--pink)}
+.ah-wk-i b{display:block;font:600 13.5px/1.3 var(--sans);color:var(--cream);margin:4px 0 2px}
+.ah-wk-i .vn2{display:block;font:400 12px/1.35 var(--sans);color:var(--muted)}
+.ah-wk-i:hover b{color:var(--pink)}
+.ah-runs{list-style:none;margin:0;padding:0;columns:2;column-gap:var(--s6)}
+.ah-run{break-inside:avoid;display:grid;grid-template-columns:110px 1fr;gap:var(--s3);padding:9px 0;border-bottom:1px solid var(--line)}
+.ah-run .d{font:700 11.5px/1.35 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--pink)}
+.ah-run a{font:600 14.5px/1.3 var(--sans);color:var(--cream);text-decoration:none}.ah-run a:hover{color:var(--pink)}
+.ah-run .vn2{display:block;font:400 12.5px/1.35 var(--sans);color:var(--muted);margin-top:2px}
+.ah-src{font:400 13px/1.5 var(--sans);color:var(--faint);margin-top:var(--s5)}
 .cal-m{font:italic 600 36px/1 var(--serif);color:var(--cream);padding:var(--s7) 0 var(--s3);border-bottom:1px solid var(--line-2)}
 .cal-m:first-child{padding-top:0}
 .cal-i{display:grid;grid-template-columns:150px 1fr;gap:var(--s5);padding:var(--s5) 0;border-bottom:1px solid var(--line);align-items:baseline}
@@ -402,6 +430,7 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
   .stats{grid-template-columns:repeat(2,1fr)} .stat:nth-child(3){border-left:0} .stat:nth-child(n+3){border-top:1px solid var(--line)}
   .eotw{grid-template-columns:1fr}.eotw .r{border-left:0;border-top:1px solid var(--line)}
   .dpicks{grid-template-columns:1fr 1fr}.dpicks .dpick:last-child{grid-column:1/-1}
+  .ah-wk{grid-template-columns:repeat(4,minmax(0,1fr))} .ah-runs{columns:1}
   .newgrid{grid-template-columns:1fr 1fr}.newgrid > :last-child:nth-child(odd){grid-column:1/-1} .legend{grid-template-columns:1fr 1fr}.tier{border-left:0;border-top:1px solid var(--line)}.tier:first-child{grid-column:1/-1;border-top:0}
   .grid{grid-template-columns:1fr 1fr} .cuts{grid-template-columns:1fr} .hist{grid-template-columns:1fr}
   .every{grid-template-columns:1fr;gap:var(--s7)}
@@ -450,6 +479,8 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
   .ev .title{display:inline;padding:7px 0}
   .agenda-day>h3{font-size:34px}.agenda-day>h3 small{font-size:23px}
   .feeds,.dirsrc{grid-template-columns:1fr}
+  .ah-tabs{grid-template-columns:1fr 1fr} .ah-wk{grid-template-columns:1fr 1fr} .ah-tab b{font-size:24px}
+  .ah-run{grid-template-columns:86px 1fr}
   .newgrid,.grid{grid-template-columns:1fr} .legend{grid-template-columns:1fr}.tier:first-child{grid-column:auto}
   .cal-i{grid-template-columns:1fr;gap:var(--s2)}
   .hi{grid-template-columns:72px 1fr}.hi .y{font-size:22px}
@@ -469,7 +500,7 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
   <a class="brand" href="#top" aria-label="PV Gays, back to the top"><svg class="mark" viewBox="0 0 24 32" aria-hidden="true"><use href="#sh"/></svg><span>PV <span class="g">GAYS</span></span></a>
   <nav class="topnav" aria-label="Sections">
     <a href="#week">This week</a><a href="#everyday">Every day</a><a href="#new">New</a><a href="#directory">Directory</a><a href="#deep">Deep cuts</a>
-    <a href="#calendar">Calendar</a><a href="#history">History</a><a href="#sources">Sources</a><a href="lesbian/">Lesbian PV</a>
+    <a href="#ahead">Months ahead</a><a href="#calendar">Calendar</a><a href="#history">History</a><a href="#sources">Sources</a><a href="lesbian/">Lesbian PV</a>
   </nav>
   %%LANGSW%%
   <a class="flag-pill" href="#week">This week</a>
@@ -550,18 +581,24 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
     <div class="cuts" id="deepgrid"></div>
   </section>
 
+  <section class="s" id="ahead">
+    <div class="shead"><span class="snum">07 · Los próximos meses</span><h2>Months <em>at a glance</em></h2><p class="kicker">%%AHEAD_KICKER%%</p></div>
+    <div class="ah-tabs" id="ahtabs" role="tablist"></div>
+    <div id="ahbody"></div>
+  </section>
+
   <section class="s" id="calendar">
-    <div class="shead"><span class="snum">07 · La temporada</span><h2>Mark <em>the calendar</em></h2><p class="kicker">%%CAL_KICKER%%</p></div>
+    <div class="shead"><span class="snum">08 · La temporada</span><h2>Mark <em>the calendar</em></h2><p class="kicker">%%CAL_KICKER%%</p></div>
     <div id="cal"></div>
   </section>
 
   <section class="s" id="history">
-    <div class="shead"><span class="snum">08 · La historia</span><h2>Gone, <em>not forgotten</em></h2><p class="kicker">%%HIST_KICKER%%</p></div>
+    <div class="shead"><span class="snum">09 · La historia</span><h2>Gone, <em>not forgotten</em></h2><p class="kicker">%%HIST_KICKER%%</p></div>
     <div class="hist"><div><h3 class="colh">The story</h3><div id="hist"></div></div><div><h3 class="colh">Last call</h3><div id="closed"></div></div></div>
   </section>
 
   <section class="s" id="sources">
-    <div class="shead"><span class="snum">09 · Las fuentes</span><h2>Where it <em>comes from</em></h2><p class="kicker" id="src-kicker"></p></div>
+    <div class="shead"><span class="snum">10 · Las fuentes</span><h2>Where it <em>comes from</em></h2><p class="kicker" id="src-kicker"></p></div>
     <h3 class="srch">This week's events came from</h3><div class="feeds" id="feeds"></div>
     <p class="note">%%WEEK_NOTE%%</p>
     <h3 class="srch">The directory is built from</h3><div class="dirsrc" id="dirsrc"></div>

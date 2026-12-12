@@ -70,6 +70,8 @@ def main():
     results["burly"] = run("burly", [os.path.join("scrapers", "burly.py"), "lane", "--week", START])
     # Venues whose own website posts a weekly schedule (the Eagle first). Light, so it runs every build.
     results["venue_sites"] = run("venue_sites", [os.path.join("scrapers", "venue_sites.py"), "--week", START])
+    # Months at a glance: what the venues' own calendars already have one to four months out (cached 3 days)
+    results["ahead"] = run("ahead", ["ahead.py"])
     results["merge"] = run("merge", ["merge_week.py"])
     week = json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8"))
     inweek = [e for e in week if START <= e["date"] <= WK.window()[-1].isoformat()]
@@ -128,7 +130,7 @@ def publish():
         if f.startswith("pv-gays-0") and f.endswith(".png"):
             shutil.copy2(os.path.join(HERE, "cards", "es", f), dst_es)
     subprocess.check_call([PY, "site_files.py"], cwd=HERE)
-    subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json", "data/i18n"], cwd=HERE)
+    subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json", "data/i18n", "data/ahead.json"], cwd=HERE)
     if subprocess.call(["git", "diff", "--cached", "--quiet"], cwd=HERE) == 0:
         print("nothing changed since the last publish")
         return 0

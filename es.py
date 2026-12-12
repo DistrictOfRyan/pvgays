@@ -290,6 +290,7 @@ TEMPLATE = [
     ('<a href="#new">New</a>', '<a href="#new">Lo nuevo</a>'),
     ('<a href="#directory">Directory</a>', '<a href="#directory">Directorio</a>'),
     ('<a href="#deep">Deep cuts</a>', '<a href="#deep">Joyas</a>'),
+    ('<a href="#ahead">Months ahead</a>', '<a href="#ahead">Próximos meses</a>'),
     ('<a href="#calendar">Calendar</a>', '<a href="#calendar">Calendario</a>'),
     ('<a href="#history">History</a>', '<a href="#history">Historia</a>'),
     ('<a href="#sources">Sources</a>', '<a href="#sources">Fuentes</a>'),
@@ -318,6 +319,7 @@ TEMPLATE = [
     ('<option value="">The whole bay</option>', '<option value="">Toda la bahía</option>'),
     ("> Deep cuts only</label>", "> Solo joyas escondidas</label>"),
     ("<h2>The ones <em>nobody lists</em></h2>", "<h2>Lo que <em>nadie anuncia</em></h2>"),
+    ("<h2>Months <em>at a glance</em></h2>", "<h2>Los meses <em>de un vistazo</em></h2>"),
     ("<h2>Mark <em>the calendar</em></h2>", "<h2>Aparta <em>la fecha</em></h2>"),
     ("<h2>Gone, <em>not forgotten</em></h2>", "<h2>Se fueron, <em>no se olvidan</em></h2>"),
     ('<h3 class="colh">The story</h3>', '<h3 class="colh">La historia</h3>'),
@@ -549,6 +551,7 @@ def build_page(c):
         "DEEP_KICKER": ("Lo que la mayoría de las guías se salta: el primer bar gay, que abrió una joven lesbiana en 1982, un cruce "
                         "peatonal con la bandera trans que la ciudad repinta cada 31 de marzo, un certamen dentro del Día de la "
                         "Independencia. Cada uno dice por qué está aquí."),
+        "AHEAD_KICKER": (c["ahead_kicker"](c["config"]["ahead"], es=True) if c["config"].get("ahead") else ""),
         "CAL_KICKER": ("Los fines de semana grandes y los eventos anuales con fecha confirmada, en orden. Lo que todavía no tiene "
                        "fecha publicada espera al final hasta que la tenga."),
         "HIST_KICKER": ("De Los Balcones en 1982 al centro comunitario que se queda con un espacio de antro que abrió en 1995, más "
