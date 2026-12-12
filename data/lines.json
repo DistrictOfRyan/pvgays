@@ -395,8 +395,8 @@
 "src": "7f40ea1712"
 },
 "four hours of happy extended happy hour|la chachalaca bar|17:00": {
-"en": "Four hours of happy hour by the Los Muertos pier, cocktails at 70 pesos and shows later on.",
-"es": "Cuatro horas de happy hour junto al muelle de Los Muertos, cocteles a 70 pesos y shows más tarde.",
+"en": "Four hours of 2x1 drinks from 5 to 9pm, then local talent takes the rooftop.",
+"es": "Cuatro horas de 2x1 de 5 a 9pm, y luego el talento local se sube a la terraza.",
 "src": "22c83db040"
 },
 "frat party|eagle puerto vallarta|21:00": {
@@ -893,6 +893,11 @@
 "en": "The Posada at Paco's Ranch is a wristband affair, so grab yours before they run out.",
 "es": "La Posada en Paco's Ranch va con pulseras, así que consigue la tuya antes de que se agoten.",
 "src": "504d749320"
+},
+"paco s ranch posada|paco s ranch|22:00": {
+"en": "The oldest gay club in town throws its Posada at 10pm. Wristbands go fast, and so does the dance floor.",
+"es": "El antro gay más viejo de la ciudad hace su Posada a las 10pm. Los wristbands vuelan, igual que la pista.",
+"src": "74c53993c0"
 },
 "papi beach|muelle los muertos|15:00": {
 "en": "Catamaran to a private beach with DJ sets and live shows, passes from $99 USD. Sunday, upgraded.",
