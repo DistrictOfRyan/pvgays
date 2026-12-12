@@ -32753,5 +32753,111 @@
   "score_reason": "Gay-friendly: a general service, useful in a crisis",
   "area": "",
   "unv_reason": "Its government page now returns an error; the number comes from findahelpline.com's current listing."
+ },
+ {
+  "name": "Papi PV",
+  "category": "Bars & clubs",
+  "subcategory": "After-hours parties",
+  "kind": "organization",
+  "neighborhood": "Zona Romantica",
+  "address": "Rotating venues; no fixed address",
+  "when": "Peak weekends, from 4am. Next: UNCUT XL Thu Dec 31, 2026 and THICC Sat Jan 2, 2027, both 4am",
+  "price": "",
+  "description": "Adult after-hours parties for men, 18 and up, on the big weekends (New Year's, Presidents' Day, Semana Santa, Pride, Thanksgiving). The official afterparty partner of Industry and Mantamar, with international DJs and go-go boys. No phones or cameras in the play zones.",
+  "queer_level": 5,
+  "queer_level_reason": "Gay men's after-hours party",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2026-12",
+  "website": "https://papipv.com/",
+  "instagram": "",
+  "facebook": "",
+  "sources": [
+   "https://papipv.com/",
+   "https://gaypv.com/places/after-parties/papi-pv/"
+  ],
+  "lane": "nightlife",
+  "lanes": [
+   "nightlife"
+  ],
+  "id": "papi-pv",
+  "orig_category": "Bars & clubs",
+  "section": "Bars & clubs",
+  "score": 5,
+  "score_reason": "Gay men's after-hours party",
+  "area": "Zona Romantica",
+  "added": "2026-12-11",
+  "last_verified": "2026-12-11"
+ },
+ {
+  "name": "Piñata PV Hotel",
+  "category": "Stays & day passes",
+  "subcategory": "Men-only hotel",
+  "kind": "business",
+  "neighborhood": "Zona Romantica",
+  "address": "Venustiano Carranza 322",
+  "when": "",
+  "price": "",
+  "day_pass": "",
+  "description": "Seven-room hotel for men in the middle of the Zona Romántica, owned and staffed by men, a block from the biggest cluster of gay bars and about ten minutes' walk to Los Muertos beach. Booked through its own site. Its Saturday pool parties ended in January 2026.",
+  "queer_level": 5,
+  "queer_level_reason": "Men-only hotel, owned and staffed by men",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2026-12",
+  "website": "https://www.pinatapv.com/",
+  "instagram": "",
+  "facebook": "",
+  "sources": [
+   "https://www.pinatapv.com/",
+   "https://gaypv.com/places/gay-hotels-resorts/pinata-pv-hotel/"
+  ],
+  "lane": "daytime",
+  "lanes": [
+   "daytime"
+  ],
+  "id": "pinata-pv-hotel",
+  "orig_category": "Stays & day passes",
+  "section": "Stays & day passes",
+  "score": 5,
+  "score_reason": "Men-only hotel, owned and staffed by men",
+  "area": "Zona Romantica",
+  "added": "2026-12-11",
+  "last_verified": "2026-12-11"
+ },
+ {
+  "name": "Antropology",
+  "category": "Bars & clubs",
+  "subcategory": "Male strip club",
+  "kind": "venue",
+  "neighborhood": "Centro",
+  "address": "Morelos 101",
+  "when": "",
+  "price": "",
+  "description": "Puerto Vallarta's first gay strip club, in the same spot on Morelos for 25 years. Closed in November 2025. In July 2026 its next-door neighbor, the Vallarta Gay+ Community Center, leased the space, doubling the center from 2,000 to 4,000 square feet.",
+  "queer_level": 5,
+  "queer_level_reason": "Was a gay strip club",
+  "obscure": false,
+  "status": "closed",
+  "last_seen": "2025-11",
+  "website": "",
+  "instagram": "",
+  "facebook": "",
+  "sources": [
+   "https://outandaboutpv.com/vallarta-gay-community-center-to-expand-into-former-antropology-nightclub-space/",
+   "https://gaypv.com/places/gay-strip-club/antropology/"
+  ],
+  "lane": "nightlife",
+  "lanes": [
+   "nightlife"
+  ],
+  "id": "antropology",
+  "orig_category": "Strip clubs",
+  "section": "Bars & clubs",
+  "score": 5,
+  "score_reason": "Was a gay strip club",
+  "area": "Centro",
+  "added": "2026-12-11",
+  "last_verified": "2026-12-11"
  }
 ]
