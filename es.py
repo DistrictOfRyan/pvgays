@@ -293,6 +293,7 @@ TEMPLATE = [
     ('<a href="#ahead">Plan ahead</a>', '<a href="#ahead">Planea</a>'),
     ('<a href="#history">History</a>', '<a href="#history">Historia</a>'),
     ('<a href="#sources">Sources</a>', '<a href="#sources">Fuentes</a>'),
+    ('<a href="guides/">Guides</a>', '<a href="guias/">Guías</a>'),
     ('<a class="flag-pill" href="#week">This week</a>', '<a class="flag-pill" href="#week">Esta semana</a>'),
     ('<p class="eyebrow">Your queer week in Puerto Vallarta</p>', '<p class="eyebrow">Tu semana queer en Puerto Vallarta</p>'),
     ("events on Puerto Vallarta's queer calendar this week, read from %%WEEK_SOURCES%% event calendars.",
@@ -579,6 +580,7 @@ def build_page(c):
                         "peatonal con la bandera trans que la ciudad repinta cada 31 de marzo, un certamen dentro del Día de la "
                         "Independencia. Cada uno dice por qué está aquí."),
         "AHEAD_KICKER": (c["ahead_kicker"](c["config"]["ahead"], es=True) if c["config"].get("ahead") else ""),
+        "GUIDES": __import__("guides").strip("es"),
         "CAL_KICKER": ("Los fines de semana grandes y los eventos anuales con fecha confirmada, en orden. Lo que todavía no tiene "
                        "fecha publicada espera al final hasta que la tenga."),
         "HIST_KICKER": ("De Los Balcones en 1982 al centro comunitario que se queda con un espacio de antro que abrió en 1995, más "

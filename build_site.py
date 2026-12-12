@@ -480,6 +480,7 @@ def main():
         "DEEP_KICKER": ("What most guides skip: a first gay bar opened by a young lesbian in 1982, a trans flag crosswalk "
                         "the city refreshes every March 31, a pageant inside Independence Day. Each pick says why it's here."),
         "AHEAD_KICKER": (ahead_kicker(AHEAD) if AHEAD else ""),
+        "GUIDES": __import__("guides").strip("en"),
         "CAL_KICKER": ("Big weekends and annual events with confirmed dates, in order. Anything without a posted date "
                        "waits at the bottom until it has one."),
         "HIST_KICKER": ("From Los Balcones in 1982 to the community center taking over a disco space that opened in "
