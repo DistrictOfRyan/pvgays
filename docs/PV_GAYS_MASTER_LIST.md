@@ -277,7 +277,7 @@
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **Sayulita 'Drag and Disco Night' (weekly poster sighting)** (3/5, dormant, deep cut) · Venue not named · Sayulita
   - When: Weekly on posters from May 2022
-  - A San Francisco-area travel writer saw posters for a weekly drag and disco night, followed by Country Redneck Night at Garden Selinas. The same piece repeats secondhand talk of a lesbian bar in San Pancho, name unknown. Instinct Magazine says Sayulita has no official gay bar.
+  - A San Francisco-area travel writer saw posters for a weekly drag and disco night, followed by Country Redneck Night at Garden Selinas. The same piece repeats secondhand talk of a lesbian bar in San Pancho, without naming it. Instinct Magazine says Sayulita has no official gay bar.
   - Sources: https://www.sgn.org/315764 https://instinctmagazine.com/sayulita-san-pancho-beach-riviera-nayarit/
 - **Bolita Vaqueros Bar** (5/5) · Lázaro Cárdenas 227 · Zona Romántica
   - When: Daily 5pm to 2am; happy hour 6 to 8pm
@@ -785,7 +785,7 @@
   - When: Sundays from 1pm at The Tryst; cover varies by event.
   - Fashion-forward rooftop pool party with go-go dancers; prices vary by listing.
   - Sources: https://happeningnext.com/event/tribe-pool-party-eid1ef0l2l65ngr https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/
-- **Summer Pool Parties at Casa Cúpula (per banner)** (5/5) · Zona Romántica
+- **Summer Pool Parties at Casa Cúpula** (5/5) · Zona Romántica
   - When: Casa Cúpula pool parties run Thursday to Sunday, 3-8pm: Thursday no cover, Friday Temptation (men only), Saturday NKD, Sunday T-Dance.
   - Weekly pool parties, banner links to Casa Cúpula though the venue is not named in the text.
   - Sources: https://casacupula.com/events https://www.gayguidevallarta.com/
@@ -3043,7 +3043,7 @@
   - When: Organizes March 31 Trans Day of Visibility march; joins Carnival and Pride
   - Coalition of local LGBTQ+ groups including Conexion LGBT, Diverso Vallarta, MOVii, PV Lesbian Pride, Seremos Padres, TransTies, Vallarta Gay Plus, Vallarta Pride, Vallarta Queer, IncluY, Orgullo Sincrodestino PV and Vallarta Trans. Signed a priorities agenda with Jalisco's state diversity office in September 2025 and helped design a DIF program for diverse families. In October 2026 its members signed rights agreements with Jalisco's human rights commission (CEDHJ): Barbones PVR, Binder Project, Cabildo de la Diversidad, Círculo Rojo, Conexión LGBT, Diverso Vallarta, IncluY, MOVii, Mujeres Diversas PV, Orgullo Sincrodestino PV, Red de Madres Lesbianas en México, Ruta del Condón, Seremos Padres, Transdisidente PV and Vallarta Queer.
   - Sources: https://outandaboutpv.com/red-diversidad-vallarta-cedhj-sign-agreements-on-lgbtq-rights/ https://outandaboutpv.com/?p=153982 https://outandaboutpv.com/puerto-vallarta-marks-trans-day-with-walk-flag-painted-crossing/ https://outandaboutpv.com/?p=132255 https://outandaboutpv.com/authorities-meet-to-advance-lgbtiq-rights-health-and-justice/ https://outandaboutpv.com/lgbtq-groups-sign-diversity-agenda-with-jalisco-state-directorate-of-sexual-diversity/ https://outandaboutpv.com/vallarta-diversity-network-participates-in-the-carnival-to-promote-inclusion/
-- **SETAC (Solidaridad Ed Thomas A.C.)** (5/5, closed) · Aldanaca 178, 4A and 4B, Versalles (per older sources) · Versalles & 5 de Diciembre
+- **SETAC (Solidaridad Ed Thomas A.C.)** (5/5, closed) · Aldanaca 178, 4A and 4B, Versalles · Versalles & 5 de Diciembre
   - Nonprofit founded by Ed Thomas, with a community center that opened in 2009 for HIV testing, condoms, sexual health counseling and PrEP. Helped found the Diverso collective.
   - Own pages: https://setac.com.mx
   - Sources: https://outandaboutpv.com/two-gay-communities-in-puerto-vallarta-highlight-setacs-multiple-services/ https://banderasnews.com/?p=22355 https://outandaboutpv.com/diverse-collective-at-cuc-formed-by-the-university-community-of-guadalajara-in-puerto-vallarta https://outandaboutpv.com/?p=129483 https://banderasnews.com/?p=22681
@@ -3679,7 +3679,7 @@
   - When: Daily 7:00-20:00
   - Traditional market near the Cuale river selling souvenirs, clothing, jewelry and handicrafts, with stalls for Mexican snacks and seafood.
   - Sources: https://mexpatrealtors.com/lifestyles/mercado-municipal-rio-cuale https://vallartalifestyles.com/markets-mercados-tianguis https://en.wikipedia.org/wiki/Mercado_Municipal_R%C3%ADo_Cuale
-- **Three Hens and a Rooster Market** (1/5) · Isla del Río Cuale, Puerto Vallarta (older sources: Venustiano Carranza 466) · Centro
+- **Three Hens and a Rooster Market** (1/5) · Isla del Río Cuale, Puerto Vallarta · Centro
   - When: Saturdays 9:00 am to 1:00 pm, November to April
   - Seasonal Saturday-morning market on Cuale Island in downtown Puerto Vallarta.
   - Sources: https://visitpuertovallarta.com/blog/these-three-seasonal-farmers-markets-bring-puerto-vallarta-to-life https://visitpuertovallarta.com/events/three-hens-and-a-rooster-farmers-market
