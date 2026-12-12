@@ -1,4 +1,4 @@
-# PV Gays master list (929 entries, built 2026-12-11)
+# PV Gays master list (929 entries, built 2026-12-12)
 
 ## Bars & clubs (119)
 
@@ -35,11 +35,11 @@
   - Own pages: https://www.instagram.com/cheekyloungepv/
   - Sources: https://outandaboutpv.com/photos-cheeky-lounge-opens-saturday-may-16-2026/ https://outandaboutpv.com/new-businesses-in-zona-romantica-a-cruising-bar-a-cocktail-lounge-and-more/ https://thebearcalendar.com/events/
 - **Club 69** (5/5) · Lázaro Cárdenas 316 · Zona Romántica
-  - Two-level men-focused strip club.
+  - Two-level strip club. GayPV calls it men-only, with some exceptions.
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **Club Jets** (5/5, deep cut) · Basilio Badillo 330-B · Zona Romántica
   - When: Closed Tuesdays
-  - Sex-positive queer dance club from Jet De La Isla and ballroom figure Chaka Paradise, in the former Beefcakes space at Act II plaza. Its website domain has lapsed and its old Instagram handle is gone, so check it is open before you go.
+  - Sex-positive queer dance club from Jet De La Isla and ballroom figure Chaka Paradise, in the former Beefcakes space at Act II plaza. Its website domain has lapsed and its old Instagram handle is gone, so check it is open before you go. GayPV's bar guide (read 2026-12-12) calls it a men-only cruise club with themed nights, so the two sources disagree on who it is for.
   - Sources: https://outandaboutpv.com/directory/club-jets/ https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/jet-de-la-isla-chaka-paradise-unleash-puerto-vallartas-most-daring-new-queer-nightlife-concept/
 - **Daddies night at STUDS** (5/5) · Basilio Badillo 283 · Zona Romántica
   - When: Sundays at STUDS Bear Bar.
@@ -463,7 +463,7 @@
   - Sources: https://wanderlog.com/list/geoCategory/250959/bars https://wanderlog.com/place/details/7646934
 - **B-Mine PLUS Bar & Lounge** (4/5) · Lázaro Cárdenas 328 (ground floor; B-Mine Club is upstairs, Secrets Spa behind) · Zona Romántica
   - When: Opened Saturday, November 21, 2026
-  - A new bar and lounge in front of B-Mine, the men's strip club, opened the night the club marked its second anniversary. Same address, so it is an easy first drink before going upstairs or a calmer place to start the night.
+  - A new bar and lounge on the ground floor of B-Mine's building (the men's strip club is upstairs), opened the night the club marked its second anniversary. Same address, so it is an easy first drink before going upstairs or a calmer place to start the night.
   - Sources: https://es.outandaboutpv.com/b-mine-plus-bar-lounge-abre-en-lazaro-cardenas/
 - **Escondido Bar** (3/5) · Sayulita
   - When: Open 7 days
@@ -520,7 +520,7 @@
   - Sources: https://www.gayguidevallarta.com/calendar/shows
 - **Coco Cabaret** (5/5) · Francisco I. Madero 289 · Zona Romántica
   - When: Nightly drag and tribute shows
-  - Sister stage to The Palm with nightly drag and tribute shows; opened 2024 or 2025.
+  - Sister stage to The Palm with nightly drag and tribute shows.
   - Own pages: https://coco-cabaret.com/ https://www.instagram.com/cococabaretpv/
   - Sources: https://coco-cabaret.com/ https://outxout.com/venues/puerto-vallarta-mx/drag https://gaypv.com/puerto-vallarta-cabaret-and-theatre/
 - **Coco's In Control: The Janet Jackson Experience at Coco Cabaret** (5/5) · Zona Romántica
@@ -572,8 +572,8 @@
   - Sources: https://gaypv.com/puerto-vallarta-cabaret-and-theatre/
 - **Kiki House of Paradise and the Puerto Vallarta ballroom scene** (5/5, deep cut) · Zona Romántica
   - When: First PV ball May 22, 2023; later balls announced
-  - Mother Culi (from Acapulco, trained in Mexico City with House of Mamis) leads the house, which held PV's first ball ('Call of Nature') at Industry Nightclub on May 22, 2023. In July 2024 a Mexa Machxs Kiki Ball at Beefcakes had a 120 peso cover with part funding travel for trans masc and nonbinary ballroom members to a Monterrey ball. Chaka Paradise, called father of the house, planned a weekly ballroom night.
-  - Sources: https://outandaboutpv.com/ballroom-voguing-evolves-and-emerges-in-puerto-vallarta/ https://outandaboutpv.com/?p=137590 https://outandaboutpv.com/jet-de-la-isla-chaka-paradise-unleash-puerto-vallartas-most-daring-new-queer-nightlife-concept/
+  - Mother Culi (from Acapulco, trained in Mexico City with House of Mamis) leads the house, which held PV's first ball ('Call of Nature') at Industry Nightclub on May 22, 2023. In July 2024 a Mexa Machxs Kiki Ball at Beefcakes had a 120 peso cover with part funding travel for trans masc and nonbinary ballroom members to a Monterrey ball. Chaka Paradise, called father of the house, planned a weekly ballroom night. The scene framed that first ball as an event for the trans, drag, nonbinary and queer community apart from commercial Pride, and co-organized the 2025 Trans Day of Visibility march.
+  - Sources: https://outandaboutpv.com/ballroom-voguing-evolves-and-emerges-in-puerto-vallarta/ https://outandaboutpv.com/?p=137590 https://outandaboutpv.com/jet-de-la-isla-chaka-paradise-unleash-puerto-vallartas-most-daring-new-queer-nightlife-concept/ https://outandaboutpv.com/?p=120879 https://outandaboutpv.com/?p=146865 https://outandaboutpv.com/puerto-vallarta-marks-trans-day-with-walk-flag-painted-crossing/ https://www.gayguidevallarta.com/info/Health-and-Beauty/listinfo_3276.html
 - **Las Más Divas de Vallarta (awards for local drag pioneers)** (5/5, deep cut)
   - When: Inaugural edition reported Sep 3, 2026
   - Created by Carlos De Niz (Karla Fifi) with Jojis and Divas Bar to honor local drag and transformista pioneers, with awards issued by the Instituto Vallartense de Cultura. First honorees included Diva Divine, Angie Star, Hugo and Alex la Gemela de Vallarta, Mizz Peaches and Edgar Trevino, with careers from 10 to 35+ years.
@@ -715,9 +715,9 @@
 
 ## Beaches & pool parties (57)
 
-- **Bearadise Beach at Las Caletitas** (5/5) · Las Caletitas cove, reached by boat · Yelapa & boat-only beaches
+- **Bearadise Beach at Majahuitas** (5/5) · Majahuitas Beach Club, a private cove reached by boat (meet at La Chachalaca Bar, board at the Los Muertos pier) · Yelapa & boat-only beaches
   - When: Thursday January 28, 2027, boat at 3pm
-  - All-inclusive men-only, clothing-optional beach takeover of a cove reachable only by water.
+  - All-inclusive, men-only, clothing-optional party at Majahuitas Beach Club, a private cove you can only reach by boat, with an open bar, food and DJs.
   - Own pages: https://bearadise.pages.dev/en/bearadise-beach
   - Sources: https://outandaboutpv.com/bearadise-beach-offers-new-all-inclusive-year-round-beach-retreat-for-bears/ https://bearadisemx.com/en/bearadise-beach https://bearadisemx.com/en/love-boat https://bearadisemx.com
 - **BeefDip FOAM Pool Party by Mad Bear** (5/5) · Zona Romántica
@@ -1316,7 +1316,7 @@
 - **Hotel Posada de Roger** (3/5, unverified) · Basilio Badillo 237, Zona Romántica, Emiliano Zapata, Puerto Vallarta 48380 · Zona Romántica
   - Small, gay-friendly, family-run hotel in the heart of the old town, with a pool.
   - Sources: https://queerintheworld.com/gay-resorts-in-puerto-vallarta/ https://au.trip.com/hotels/puerto-vallarta-hotel-detail-3066849/hotel-posada-de-roger
-- **Casa Terza** (5/5) · Calle Jacarandas 583, Alta Vista · Zona Romántica
+- **Casa Terza** (5/5) · Calle Jacarandas 583, Alta Vista (postal code 48380, shared with the Zona Romántica's Emiliano Zapata), five minutes from the Zona Romántica · Zona Romántica
   - When: Year-round; hosts LGBTQ+ women's events, including the Soul y Alma Women's Weekend each November
   - A modern 9-studio villa near the Zona Romántica, owned and run by queer women, with three terraces, each on its own level, and a pool. It centers LGBTQ+ women and Black women travelers, takes groups of up to 18, and opens its pool for community events like floating sound baths.
   - Own pages: https://casaterzapv.com/en https://www.instagram.com/casaterzapv/
@@ -1376,7 +1376,7 @@
   - When: Cruise Oct 9-16, 2027, ship in Puerto Vallarta Wednesday Oct 13, 2027, 8am-5pm
   - Bear group cruise on Virgin Voyages Brilliant Lady from Los Angeles via Cabo San Lucas. Sold through Happy Gay Travel.
   - Sources: https://happygaytravel.com/cruises/BearCruise/Mexican_Riviera_Gay_Bears_Cruise.html https://happygaytravel.com/North_America_Gay_Tours_Cruises.html
-- **Bearadise Love Boat at Majahuitas** (5/5) · Majahuitas Beach Club · South Shore & Mismaloya
+- **Bearadise Love Boat at Majahuitas** (5/5) · Majahuitas Beach Club · Yelapa & boat-only beaches
   - When: One sailing; the next is Mon Jan 25, 2027, 2:30 to 7:30pm, during Bear Week. Forty spots, men only.
   - Boat ride to Majahuitas Beach Club, clothing optional on board and at the pool party, clothing required once on land at Majahuitas.
   - Sources: https://gaypv.com/?p=75375 https://www.tickettailor.com/events/paradisr/1478392 https://outandaboutpv.com/bite-my-turkey-discover-bearadise/
@@ -1434,11 +1434,11 @@
   - When: Pride week; separate 3-hour LGBT+ sunset sail from Marina Vallarta also sold
   - Jet's Private Boat Tours has run a Pride sunset cruise. Vallarta Yacht Rentals separately sells a LGBT+ themed sunset sail.
   - Sources: https://outandaboutpv.com/?p=111245 https://www.eventbrite.com.mx/e/puerto-vallarta-gay-luxury-sunset-cruise-tickets-872313652617 https://outandaboutpv.com/directory/gay-sunset-cruise-vallarta-yacht-rentals/
-- **Vallarta Yacht Rentals LGBT+ Luxury Sunset Cruise** (5/5) · Check-in at Bruma Cafe & Cocktails · Zona Romántica
+- **Vallarta Yacht Rentals LGBT+ Luxury Sunset Cruise** (5/5) · Boards at Mástil 12, Marina Vallarta (GayGuide Vallarta's listing); Out & About PV gives the check-in as Bruma Cafe & Cocktails · Marina Vallarta
   - When: Thursdays 5 to 8pm in high season, from Nov 19, 2026 (its Friday sunset cruise is open to everyone)
   - Gay-owned and run by Philip Manly and Alfonso (Poncho) Vargas: a three-hour LGBTQ+ sunset cruise on the Escándalo, a 48-foot Sea Ray for up to 16 guests, from Marina Vallarta toward Los Arcos. Buy a single seat instead of chartering the boat.
   - Own pages: https://www.vallartayachtrentals.com
-  - Sources: https://outandaboutpv.com/vallarta-yacht-rentals-lgbtq-sunset-yacht-tour-returns-in-november/ https://outandaboutpv.com/float-your-boat-two-unforgettable-ways-to-cruise-queerly-through-puerto-vallarta/ https://outandaboutpv.com/directory/gay-sunset-cruise-vallarta-yacht-rentals/
+  - Sources: https://www.gayguidevallarta.com/calendar/event/10992 https://outandaboutpv.com/vallarta-yacht-rentals-lgbtq-sunset-yacht-tour-returns-in-november/ https://outandaboutpv.com/float-your-boat-two-unforgettable-ways-to-cruise-queerly-through-puerto-vallarta/ https://outandaboutpv.com/directory/gay-sunset-cruise-vallarta-yacht-rentals/
 - **Wet and Wild Gay Cruise** (5/5, closed) · Departed Los Muertos Pier · Zona Romántica
   - Former gay day cruise to Los Arcos, Las Animas and Caballitos, now permanently closed.
   - Sources: https://gaypv.com/places/topics/gay-boat-cruises/ https://thehomoculture.com/wet-and-wild-cruises-pv/
@@ -3177,9 +3177,9 @@
   - Sources: https://gaypv.com/people/brian-kent-defining-the-sound-and-spirit-of-puerto-vallarta/
 - **Bearadise MX (bear event organizer)** (5/5) · Meet at La Chachalaca Bar, boards at Los Muertos Pier · Zona Romántica
   - When: Bearadise Beach: Thu Jan 28 2027, boat 3:00 pm; Love Boat: Mon Jan 25 2027, boards 2:00 pm
-  - Organizer of men-only, clothing-optional bear boat and beach events (Bearadise Beach at Majahuitas, the Love Boat catamaran) during Bear Week and Bear Pride.
+  - Puerto Vallarta's bear events brand, running since 2019: the IBFF Bear Week, Bearsgiving, the Bear Pride bus, the Love Boat, Bearadise Beach at Majahuitas and pool parties. Its boat and beach events are men-only and clothing-optional.
   - Own pages: https://bearadisemx.com https://www.instagram.com/bearadisemx
-  - Sources: https://bearadisemx.com/en/bearadise-beach https://bearadisemx.com/en/love-boat https://bearadisemx.com
+  - Sources: https://bearadisemx.com/en/bearadise-beach https://bearadisemx.com/en/love-boat https://bearadisemx.com https://bearadisemx.com/en/ https://www.gaytravel4u.com/event/bearadise-puerto-vallarta-bear-weekend/
 - **Vallarta Medical Center, Zona Romántica urgent care clinic** (3/5) · Ignacio L. Vallarta 333, Interior 2 · Zona Romántica
   - Walk-in urgent care clinic in the Zona Romántica run by Vallarta Medical Center. It has a partnership with the Vallarta Gay+ Community Center that gives center clients a discount and offers sexual health, HIV care and hormone therapy.
   - Own pages: https://vmchospital.mx
