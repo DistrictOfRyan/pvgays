@@ -37,6 +37,7 @@ SECTIONS = {
     "History": "Historia",
 }
 AREAS = {
+    "Bay-wide & online": "Toda la bahía y en línea",
     "Zona Romantica": "Zona Romántica", "Zona Romántica": "Zona Romántica", "Centro": "Centro",
     "Amapas & Conchas Chinas": "Amapas y Conchas Chinas", "Versalles & 5 de Diciembre": "Versalles y 5 de Diciembre",
     "Hotel Zone": "Zona Hotelera", "Marina Vallarta": "Marina Vallarta", "Pitillal & east": "Pitillal y el oriente",
@@ -46,7 +47,7 @@ AREAS = {
     "Yelapa & boat-only beaches": "Yelapa y playas en lancha", "Mountains & day trips": "Sierra y paseos de un día",
 }
 CATS = {
-    "drag": "Drag y cabaret", "music": "Música en vivo", "party": "Fiestas y baile", "bar": "Noches de bar y happy hours",
+    "drag": "Drag", "cabaret": "Cabaret y tributos", "music": "Música en vivo", "party": "Fiestas y baile", "bar": "Noches de bar y happy hours",
     "pool": "Alberca y playa", "tour": "Barcos y tours", "community": "Comunidad y salud", "classes": "Clases y talleres",
     "fitness": "Deporte", "arts": "Arte, cine y teatro", "food": "Comida y brunch", "women": "Mujeres y sáficas",
     "trans": "Trans y no binarias", "bear": "Osos y leather", "charity": "Recaudaciones", "games": "Juegos, trivia y karaoke",
@@ -374,7 +375,8 @@ _EN_WORDS = re.compile(r"\b(the|and|of|for|with|only|men|women|beach|party|pool|
                        r"pastry|cove|boat|program|safety|police|now|fun|statue|liberty|distillery|magazine|directory|named|"
                        r"adopted|walk|crosswalk|march|office|directorate|visit|keynote|arrest|historic|disco|pop-up|weekend|"
                        r"circuit|soccer|clothing-optional|calendar|benefits)\b", re.I)
-NAME_ES = {"Municipal Office of Sexual Diversity (Oficina de Diversidad Sexual)": "Oficina de Diversidad Sexual (municipal)",
+NAME_ES = {"Bearadise MX (bear event organizer)": "Bearadise MX (organizador de eventos bear)",
+           "Municipal Office of Sexual Diversity (Oficina de Diversidad Sexual)": "Oficina de Diversidad Sexual (municipal)",
            "Jalisco Directorate of Sexual Diversity": "Dirección de Diversidad Sexual de Jalisco",
            # tour products named by what they are, not brand names (round-7 review: English titles on /es/)
            "Cuates LGBTQ+ Sunset Yacht Cruise": "Crucero LGBTQ+ al atardecer de Cuates",
@@ -394,7 +396,62 @@ def name_parts(e):
         return "paren", m.group(2)
     return None, None
 DATA_FIELDS = ("description", "when", "price", "day_pass", "score_reason", "unv_reason", "last_heard", "year_label")
-WEEK_FIELDS = ("description", "price", "score_reason")
+WEEK_FIELDS = ("description", "price", "score_reason", "note", "time_note")
+TITLES = os.path.join(DIR, "titles_es.json")  # English event title -> Spanish, shared by /es/ and /es/lesbianas/
+TITLE_SYSTEM = """You translate event titles for a Spanish-language weekly events guide in Puerto Vallarta, Mexico. Input: JSON {"items": [{"text": title, "venue": venue}, ...]}. Return JSON {"t": [...]}, one Spanish title per item, same order.
+Rules:
+- Keep proper names exactly as written: show titles, performers, bands, DJs, venues, brands, organizations and named parties ("The Girls From Paco's Ranch", "Miss Conception: Scream Kweeen", "Boys on Fire: Villains", "STUDS", "Bearadise").
+- Translate the generic words around them, in natural Mexican Spanish: "Karaoke Night" -> "Noche de karaoke", "Happy Hour" -> "Hora feliz", "Yoga" -> "Clase de yoga", "Drag Brunch at Blue Chairs" -> "Brunch drag en Blue Chairs", "Underwear Night" -> "Noche de ropa interior", "Michael Jackson Tribute" -> "Tributo a Michael Jackson", "Pool Party" -> "Fiesta en la alberca", "Industry Night" -> "Noche de la industria", "Free Wiener Fridays" -> "Viernes de salchichas gratis", "NFL Sundays" -> "Domingos de NFL", "Trivia" -> "Trivia".
+- Keep every number exactly. Keep words like drag, show, brunch, DJ, daddies, bear, jockstrap, leather as they are; they are used in Mexican queer Spanish.
+- Sentence case: capitalize only the first word and proper names. No em dashes.
+- If the whole title is a proper name, return it unchanged."""
+
+
+def titles_es(rows):
+    """Spanish titles for [(title, venue)], from data/i18n/titles_es.json, asking the translator only for new ones."""
+    cache = json.load(open(TITLES, encoding="utf-8")) if os.path.exists(TITLES) else {}
+    dirty = False
+    for t, v in rows:  # the model likes to add the venue the row already shows ("¡Díselo al drag! en La Catrina Cantina")
+        if t in cache and v and _fold(v) not in _fold(t) and _fold(v) in _fold(cache[t]):
+            fixed = re.sub(r"\s+(?:en|de|del)\s+" + re.escape(v) + r"\s*$", "", cache[t])
+            if _fold(v) in _fold(fixed):
+                cache.pop(t)
+            else:
+                cache[t] = fixed
+            dirty = True
+    todo = sorted({(t, v or "") for t, v in rows if t and t not in cache and needs(t)})
+    key = _creds("WORKER_API_KEY")
+    if todo and key:
+        from openai import OpenAI
+        client = OpenAI(api_key=key, base_url=_creds("WORKER_BASE_URL") or "https://api.deepseek.com", timeout=120)
+        model = _creds("WORKER_MODEL") or "deepseek-chat"
+
+        def work(chunk):
+            try:
+                r = client.chat.completions.create(model=model, temperature=0.1, response_format={"type": "json_object"},
+                                                   messages=[{"role": "system", "content": TITLE_SYSTEM}, {"role": "user", "content": json.dumps(
+                                                       {"items": [{"text": t, "venue": v} for t, v in chunk]}, ensure_ascii=False)}])
+                out = json.loads(r.choices[0].message.content).get("t") or []
+                return chunk, out if len(out) == len(chunk) else None
+            except Exception as e:
+                print("es titles: batch failed (%s)" % str(e)[:120], file=sys.stderr)
+                return chunk, None
+        with cf.ThreadPoolExecutor(6) as ex:
+            for chunk, out in ex.map(work, [todo[i:i + 25] for i in range(0, len(todo), 25)]):
+                for (t, v), o in zip(chunk, out or []):
+                    o = re.sub(r"\s*[—–]\s*", ", ", str(o)).strip()
+                    o = re.sub(r"\s+(?:en|de|del)\s+" + re.escape(v) + r"\s*$", "", o) if v and _fold(v) not in _fold(t) else o
+                    if not problems(t, o, [v] if v else []):
+                        cache[t] = o
+        dirty = True
+    if dirty:
+        json.dump(dict(sorted(cache.items())), open(TITLES, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=0)
+    return cache
+
+
+def title_es(t, cache):
+    t = (t or "").strip()
+    return gloss_es(TITLE_ES.get(t) or fix_es(cache.get(t)) or t)
 
 
 # Recurring night types and other descriptive title words, phrase by phrase (round-7 review: "Underwear Night",
@@ -435,6 +492,9 @@ def gloss_es(t, mid=False):
 
 
 TITLE_ES = {
+    "Yoga": "Clase de yoga", "Happy Hour": "Hora feliz", "Four Hours of Happy": "Cuatro horas felices",
+    "Monday Musical Mash-Up": "Monday Musical Mash-Up", "Monday Musical Mash-Up: Piano Bar & Open Mic": "Monday Musical Mash-Up: piano bar y micrófono abierto",
+    "Jet's Public Naked Beach Tour": "Tour público a la playa nudista de Jet's",
     "Sports on Screen": "Deportes en pantalla", "Live Music": "Música en vivo", "Free Rapid Tests": "Pruebas rápidas gratis",
     "Psychological Support": "Apoyo psicológico", "Nutritional Consulting": "Asesoría nutricional", "Big Drag Show": "Gran show de drag",
     "Live DJ": "DJ en vivo", "Shoe Drive": "Colecta de zapatos", "Private Spanish Class": "Clase privada de español",
@@ -449,7 +509,7 @@ TITLE_ES = {
     "Latin Music": "Música latina", "Support Group for Parents with LGBTQ+ Children": "Grupo de apoyo para madres y padres de hijes LGBTQ+",
     "Support Group for people living with HIV": "Grupo de apoyo para personas que viven con VIH",
     "Drawing for Beginners": "Dibujo para principiantes", "Drawing Class": "Clase de dibujo", "Yoga Class": "Clase de yoga",
-    "Yoga": "Yoga", "Zumba Classes": "Clases de zumba", "Spanish Conversation Class": "Clase de conversación en español",
+    "Zumba Classes": "Clases de zumba", "Spanish Conversation Class": "Clase de conversación en español",
     "Bachata & Salsa Dance Lessons": "Clases de bachata y salsa", "Board Game Club": "Club de juegos de mesa",
     "Movie Nights": "Noches de cine", "Toy Drive": "Colecta de juguetes", "Vallarta Botanical Gardens Hike": "Caminata en el Jardín Botánico de Vallarta",
     "Free Tequila Shot (purchase req.)": "Shot de tequila gratis (con consumo)", "El Tuito Walk": "Caminata en El Tuito",
@@ -498,6 +558,8 @@ def build_page(c):
                 T.want(t)
     sent = T.run()
     tr = T.get
+    TT = titles_es([(e.get("title"), e.get("venue")) for e in week]
+                   + [(p.get("title"), "") for rows in (config.get("day_picks") or {}).values() for p in rows])
 
     data_es = _cp.deepcopy(data)
     for e in data_es:
@@ -523,16 +585,16 @@ def build_page(c):
             e["neighborhood"] = AREAS.get(e["neighborhood"], e["neighborhood"])
     week_es = _cp.deepcopy(week)
     for e in week_es:
-        if e.get("title") in TITLE_ES:  # a descriptive title, not a show's name (round 5: "Free Rapid Tests" next to a flyer reading PRUEBAS RÁPIDAS GRATIS)
-            e["title"] = TITLE_ES[e["title"]]
-        e["title"] = gloss_es(e.get("title"))
+        # a descriptive title reads in Spanish, a show's name stays (round 5: "Free Rapid Tests" next to a flyer reading
+        # PRUEBAS RÁPIDAS GRATIS; round 8: 315 of 436 titles were still the English)
+        e["title"] = title_es(e.get("title"), TT)
         if e.get("venue") in NAME_ES:  # the agenda's venue reads like its directory card
             e["venue"] = NAME_ES[e["venue"]]
         if e.get("hh"):  # happy hour window in the page's own style, the special translated
             e["hh"] = {"window": e["hh"].get("window_es") or e["hh"]["window"], "deal": tr(e["hh"].get("deal", ""))}
         e.pop("line", None)  # the Spanish row gets the line written in Spanish, never the English one
         if e.get("line_es"):
-            e["line"] = gloss_es(e.pop("line_es"), mid=True)
+            e["line"] = fix_es(gloss_es(e.pop("line_es"), mid=True))
         for f in WEEK_FIELDS:
             if isinstance(e.get(f), str):
                 e[f] = tr(e[f])
@@ -545,7 +607,7 @@ def build_page(c):
     win = WK.window()
     dates = week_label(win)
     live = c["live"]
-    nsec, narea = len({e["section"] for e in live}), len({e.get("area") for e in live if e.get("area")})
+    nsec, narea = len({e["section"] for e in live}), len({e.get("area") for e in live if e.get("area") and e["area"] != "Bay-wide & online"})
     cf_ = _cp.deepcopy(config)
     cf_.update(lang="es", labels={**SECTIONS, **AREAS}, week_categories=CATS,
                tiers=[dict(t, label=TIER_LABELS[t["n"]], text=TIERS[t["n"]]) for t in config["tiers"]],
@@ -566,10 +628,7 @@ def build_page(c):
             if p.get("pitch"):
                 p["pitch"] = tr(p["pitch"])
             # a pick named for its activity reads in Spanish too ("Toy Drive at Apaches" -> "Colecta de juguetes en Apaches")
-            m_ = re.match(r"^(.*?)(?: at (.+))?$", p.get("title") or "")
-            if m_ and m_.group(1) in TITLE_ES:
-                p["title"] = TITLE_ES[m_.group(1)] + (" en " + m_.group(2) if m_.group(2) else "")
-            p["title"] = gloss_es(p.get("title"))
+            p["title"] = title_es(p.get("title"), TT)  # the same Spanish title as its row below
     for m in (cf_.get("ahead") or {}).get("months") or []:  # the months ahead, titles in Spanish where they describe
         for r in m["big"] + m["weekly"] + m["oneoff"]:
             for f in ("title", "name"):
@@ -621,7 +680,7 @@ def build_page(c):
         "BUILD_DATE": md(TODAY) + " de %d" % TODAY.year, "GALLERY": gallery, "EVERYDAY": every,
         "CARDS_KICKER": ("La portada, una tarjeta por día con nuestros tres favoritos, y el cierre. Toca una para verla en "
                          "grande, guárdala y mándala al chat del grupo."),
-        "WEEK_KICKER": (f"{c['wdrag']} noches de drag y cabaret, {c['wcomm']} eventos de comunidad, salud y recaudación, y todo lo "
+        "WEEK_KICKER": (f"{c['wdrag']} shows de drag, {c['wcab']} noches de cabaret y tributos, {c['wcomm']} eventos de comunidad, salud y recaudación, y todo lo "
                         f"de en medio. Elige un día para ver nuestros tres favoritos y la lista completa por hora, o busca en toda la semana."),
         "WEEK_NOTE": (f"Lo sacamos el {md(TODAY)} de los {len(c['whosts'])} calendarios de arriba. Dejamos fuera "
                       f"{st['promo_or_not_queer']} anuncios porque eran promociones de hoteles, ventas, o tours y happy hours en lugares "

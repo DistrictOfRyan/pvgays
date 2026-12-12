@@ -223,6 +223,18 @@
  ],
  "men_only": [
   {
+   "name": "Eagle Puerto Vallarta",
+   "category": "bar",
+   "what": "Leather and bear bar with daytime coffee, breakfast and showers. Its own schedule page calls the whole bar a men-only space.",
+   "sources": [
+    {
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "date": "2026-12-11",
+     "quote": "In addition to our full bar, we offer coffee, breakfast options, Wi-Fi, air conditioning and showers, in a men-only space."
+    }
+   ]
+  },
+  {
    "name": "BOYS PV Cruising Bar",
    "category": "bar",
    "what": "Cruising bar. The front bar is open to everyone; the back section is men only.",

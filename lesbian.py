@@ -149,9 +149,15 @@ def card(x, L, tr):
             + f'<p class="what">{esc(tr(x.get("what")))}</p>{source_link(x, L)}</article>')
 
 
+_TT = {}  # Spanish event titles, filled from es.titles_es() before the pages render
+import es as ES_  # noqa: E402
+
+
 def event_row(e, L, tr):
     d = date.fromisoformat(e["date"])
     line = e.get("line_es" if L["lang"] == "es" else "line") or e.get("line")
+    if L["lang"] == "es" and line:
+        line = ES_.fix_es(line)
     url = (e.get("sources") or [""])[0]
     tm = e.get("time_label") or ""
     if L["lang"] == "es":
@@ -160,7 +166,7 @@ def event_row(e, L, tr):
            f'<img src="/{esc(e["img"])}" alt="" loading="lazy" width="72" height="72"></a>') if e.get("img") else ""
     return (f'<li class="ev{" has-th" if pic else ""}"><div class="when"><b>{L["days"][d.weekday()]}</b><span>{d.day} {L["months"][d.month - 1]}</span>'
             f'<span class="t">{esc(tm)}</span></div><div class="body"><h3><a href="{esc(url)}" target="_blank" rel="noopener">'
-            f'{esc(tr(e["title"]))}</a></h3><p class="v">{esc(e.get("venue"))}</p>'
+            f'{esc(e["title"] if L["lang"] != "es" else ES_.title_es(e["title"], _TT))}</a></h3><p class="v">{esc(e.get("venue"))}</p>'
             + (f'<p class="ln">{esc(line)}</p>' if line else "") + f"</div>{pic}</li>")
 
 
@@ -229,7 +235,7 @@ h2{font:400 clamp(36px,5vw,56px)/1 var(--display);color:var(--cream);text-transf
 .spot .what{font:400 15.5px/1.5 var(--sans);color:var(--ink)}
 .src{margin-top:auto;padding-top:6px;font:500 12.5px/1.4 var(--sans);color:var(--muted);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
 .src:hover{color:var(--cream)}
-.men{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px 28px}
+.men{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:10px 28px}
 .men li{display:grid;gap:3px;padding:14px 0;border-bottom:1px solid var(--line)}
 .men b{color:var(--cream);font:700 16px/1.3 var(--sans)}.men .k{font:500 13.5px/1.4 var(--sans);color:var(--muted)}
 .men q{font:italic 500 16px/1.35 var(--serif);color:var(--ink)}
@@ -325,6 +331,7 @@ def build(week, master, site_url, papel_fn, log=print):
         T.want(e["title"], [e.get("venue")])
         T.want(e.get("time_label"))
     T.run()
+    _TT.update(ES.titles_es([(e["title"], e.get("venue")) for e in rows]))  # the same Spanish title the Spanish home page shows
     checked = W.get("checked", "")
     out = []
     for lang in ("en", "es"):

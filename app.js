@@ -231,13 +231,13 @@
       .replace(/(^|[^A-Za-z$])\$(?=\d)/g, "$1MX$"); // one price format site-wide: "MX$757", "US$159" (round-6 review)
     const shortPrice = price && price.length <= 26 ? price : "";
     const caps = [e.venue, (e.neighborhood || "").replace(/ /g, "\u00a0"), shortPrice].filter(Boolean).join(" · ");
-    const meta = [e.hh && e.hh.deal ? "" : detail, price && !shortPrice ? price : ""].filter(Boolean).join(" · ");
+    const meta = [e.hh && e.hh.deal ? "" : (detail || e.note), price && !shortPrice ? price : ""].filter(Boolean).join(" · ");
     const hosts = [...new Set(e.sources.map(host))];
     const title = e.url ? `<a class="title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(name)}</a>` : `<span class="title">${esc(name)}</span>`;
     return `<li class="ev" data-week-event data-d="${e.date}" data-c="${esc(e.category)}" data-s="${e.score}" data-r="${rank}" data-dr="${dayRank}"${e.pick ? " data-pick" : ""}
       data-q="${esc([e.title, e.venue, e.neighborhood, e.description, e.line, CATS[e.category]].join(" ").toLowerCase())}">
       ${timeBox(e.time_label)}
-      <div title="${esc(CATS[e.category] || "")}">${e.pick ? `<span class="pick">${t("Event of the week", "Evento de la semana")}</span>` : ""}${title}
+      <div title="${esc(CATS[e.category] || "")}">${e.pick ? `<span class="pick">${t("Event of the week", "Evento de la semana")}</span>` : ""}${title}${e.men_only ? ` <span class="mo">${t("Men only", "Solo hombres")}</span>` : ""}${e.projected ? ` <span class="mo proj" title="${t("Copied from the venue's schedule for last week; confirm with them", "Copiado del programa de la semana pasada; confírmalo con el lugar")}">${t("Last week's schedule, confirm", "Programa de la semana pasada, confirma")}</span>` : ""}
         ${e.line ? `<p class="ln">${esc(e.line)}</p>` : ""}${e.hh ? `<div class="hhw"><b>${t("Happy hour", "Happy hour")} ${esc(e.hh.window)}</b>${e.hh.deal ? ` · ${esc(e.hh.deal)}` : ""}</div>` : ""}${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
       <div class="rt">${(() => { const im = e.img ? e : VIMG[fz(e.venue)]; // no flyer: the venue's own picture from another night this week, else its initial (round 7)
         return im ? `<a class="th" href="${esc(im.img_src)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/${esc(im.img)}" alt="" loading="lazy" decoding="async" width="64" height="64"></a>`
@@ -279,7 +279,7 @@
         const link = e.url || e.sources[0];
         return `<article class="dpick${p.top ? " top" : ""}">${p.top ? `<span class="tag">${t("Top pick", "El favorito")}</span>` : ""}
           <div class="hd">${timeBox(e.time_label)}<span class="n">${String(k + 1).padStart(2, "0")}</span></div>
-          <h4><a href="${esc(link)}" target="_blank" rel="noopener">${titled(p.title || splitTitle(e.title, e.venue)[0])}</a></h4>
+          <h4><a href="${esc(link)}" target="_blank" rel="noopener">${titled(p.title || splitTitle(e.title, e.venue)[0])}</a>${e.men_only ? ` <span class="mo">${t("Men only", "Solo hombres")}</span>` : ""}</h4>
           ${where ? `<div class="vn">${esc(where)}</div>` : ""}<p>${esc(p.pitch || brief(e.description, 200))}</p>
           <div class="bot">${seahorses(e.score, e.score_reason)}${srcLinks([link], 1)}</div></article>`;
       }).join("");
@@ -335,11 +335,21 @@
     $("#wnone").hidden = any > 0;
     const s = $("#wsearching");
     s.hidden = !q;
-    if (q) s.innerHTML = t(`${any} ${any === 1 ? "match" : "matches"} for “${esc(q)}” across the whole week`, `${any} ${any === 1 ? "resultado" : "resultados"} para “${esc(q)}” en toda la semana`) +
+    // a type chip still narrows a search, so the message names it and offers the way out (round-8 review: "0 matches across
+    // the whole week" while Live music was on and 48 drag rows existed)
+    const catName = wCat ? (wCat === "other" ? t("Other", "Otros") : CATS[wCat] || wCat) : "";
+    if (q) s.innerHTML = (wCat
+      ? t(`${any} ${any === 1 ? "match" : "matches"} for “${esc(q)}” in ${esc(catName)} this week`, `${any} ${any === 1 ? "resultado" : "resultados"} para “${esc(q)}” en ${esc(catName)} esta semana`) +
+        ` <button type="button" class="clear" id="wallcats">${t("Search every type", "Buscar en todos los tipos")}</button>`
+      : t(`${any} ${any === 1 ? "match" : "matches"} for “${esc(q)}” across the whole week`, `${any} ${any === 1 ? "resultado" : "resultados"} para “${esc(q)}” en toda la semana`)) +
       ` <button type="button" class="clear" id="wclear">${t("Clear search", "Borrar búsqueda")}</button>`;
     renderPicks(!!day && !narrow);
   }
-  $("#wsearching").addEventListener("click", (ev) => { if (ev.target.closest("#wclear")) { $("#wq").value = ""; filterWeek(); $("#wq").focus(); } });
+  const setCat = (c) => { wCat = c; document.querySelectorAll("#wchips .chip").forEach((x) => x.setAttribute("aria-pressed", x.dataset.c === c ? "true" : "false")); };
+  $("#wsearching").addEventListener("click", (ev) => {
+    if (ev.target.closest("#wclear")) { $("#wq").value = ""; filterWeek(); $("#wq").focus(); }
+    if (ev.target.closest("#wallcats")) { setCat(""); filterWeek(); }
+  });
   $("#days").addEventListener("click", (ev) => {
     const b = ev.target.closest(".day-tab"); if (!b) return;
     wDay = b.dataset.d;
@@ -348,8 +358,7 @@
   });
   $("#wchips").addEventListener("click", (ev) => {
     const b = ev.target.closest(".chip"); if (!b) return;
-    wCat = b.dataset.c;
-    document.querySelectorAll("#wchips .chip").forEach((c) => c.setAttribute("aria-pressed", c === b ? "true" : "false"));
+    setCat(b.dataset.c && b.dataset.c === wCat ? "" : b.dataset.c);  // a second click on an active type turns it off
     filterWeek();
   });
   ["#wq", "#wmin"].forEach((s) => ["input", "change"].forEach((ev) => $(s).addEventListener(ev, filterWeek)));
@@ -384,7 +393,7 @@
   $("#hood").innerHTML += (CONFIG.areas || []).filter((a) => hoodCount[a]).map((a) => `<option value="${esc(a)}">${esc(L(a))} (${hoodCount[a]})</option>`).join("");
   $("#dir-kicker").textContent = CONFIG.dir_kicker;
 
-  function card(e) {
+  function card(e, more) {
     const area = e.area && !fz(e.address).includes(fz(e.area)) && !fz(e.address).includes(fz(L(e.area))) ? L(e.area) : "";
     const where = [e.venue_label && e.venue_label !== e.name ? e.venue_label : "", e.address, area].filter(Boolean).join(" · ");
     // a place (a beach, a village) is never "unconfirmed"; a business is, only with a reason a reader can check
@@ -394,7 +403,7 @@
     const tags = (e.obscure ? `<span class="tag cutt">${t("Deep cut", "Joya escondida")}</span>` : "") +
       (e.status === "unverified" && !placeLike && unvWhy ? `<button type="button" class="tag unv" aria-expanded="false" data-why="${esc(unvWhy)}">${t("Unconfirmed", "Sin confirmar")}</button>` : "") +
       (e.status === "moved" ? `<span class="tag unv">${t("Moved", "Se mudó")}</span>` : "");
-    return `<article class="card"><div class="top"><span class="sec">${esc(L(e.section))}</span>${seahorses(e.score, e.score_reason, true)}</div>
+    return `<article class="card${more ? " more" : ""}"><div class="top"><span class="sec">${esc(L(e.section))}</span>${seahorses(e.score, e.score_reason, true)}</div>
       <h4>${esc(e.name)}</h4>
       ${where ? `<div class="where">${esc(where)}</div>` : ""}${e.when ? `<div class="when">${esc(e.when)}</div>` : ""}
       ${e.day_pass ? `<div class="dp">${esc(e.day_pass)}</div>` : ""}
@@ -402,6 +411,7 @@
       <p>${esc(brief(e.description, 230))}</p>${ownLinks(e)}
       <div class="foot">${tags}${srcLinks(e.sources, 2)}</div></article>`;
   }
+  const DIR_CAP = 6, openSecs = new Set();
   function render() {
     const q = $("#q").value.trim().toLowerCase(), hood = $("#hood").value, min = +$("#minsh").value;
     const deep = $("#deeponly").checked;
@@ -412,13 +422,18 @@
     // Every card shows (no folds), grouped by section under a heading, with a jump index on top (round 5: 809 cards
     // in one run had no way to get to boats or beaches without scrolling the whole lot)
     const secs = order.filter((s) => rows.some((e) => e.section === s));
+    // Desktop shows each section's strongest cards and a button for the rest (round-8 review: the directory was 69% of the
+    // page and 287 one-seahorse places sat in it). Any filter or search shows every match. Phones keep the full sideways row.
+    const filtered = !!(q || hood || min || deep || active);
     const sid = (s) => "dir-s" + order.indexOf(s);
     $("#dirjump").innerHTML = secs.length > 1 ? secs.map((s) => `<a href="#${sid(s)}">${esc(L(s))}<span>${rows.filter((e) => e.section === s).length}</span></a>`).join("") : "";
     $("#grid").innerHTML = !rows.length ? `<div class="empty">${t("Nothing matches. Loosen a filter.", "Nada coincide. Quita algún filtro.")}</div>`
       : secs.length > 1 ? secs.map((s) => { const rs = rows.filter((e) => e.section === s);
           // phones: each section is one sideways row, every card still on the page (round-7 review: 78% of the phone page was directory)
           return `<h3 class="dir-h" id="${sid(s)}"><b>${esc(L(s))}</b><span>${rs.length}</span>${rs.length > 1 ? `<em class="swipe">${t("swipe", "desliza")} →</em>` : ""}<a href="#directory">${t("All sections ↑", "Secciones ↑")}</a></h3>` +
-            (s === "Women, trans & nonbinary" ? `<p class="dir-lz">${LZ_LINK}</p>` : "") + `<div class="dir-row">${rs.map(card).join("")}</div>`; }).join("")
+            (s === "Women, trans & nonbinary" ? `<p class="dir-lz">${LZ_LINK}</p>` : "") +
+            `<div class="dir-row${openSecs.has(s) ? " open" : ""}">${rs.map((e, i) => card(e, !filtered && i >= DIR_CAP)).join("")}</div>` +
+            (!filtered && rs.length > DIR_CAP && !openSecs.has(s) ? `<button type="button" class="dir-more" data-s="${esc(s)}">${t(`Show all ${rs.length} in ${esc(L(s))}`, `Ver los ${rs.length} de ${esc(L(s))}`)}</button>` : ""); }).join("")
       : rows.map(card).join("");
   }
   $("#chips").addEventListener("click", (ev) => {
@@ -428,6 +443,7 @@
     render();
   });
   ["#q", "#hood", "#minsh", "#deeponly"].forEach((s) => $(s).addEventListener("input", render));
+  $("#grid").addEventListener("click", (ev) => { const mb = ev.target.closest(".dir-more"); if (mb) { openSecs.add(mb.dataset.s); render(); } });
   $("#grid").addEventListener("click", (ev) => { // "Unconfirmed" opens its reason in place
     const pc = ev.target.closest(".card p"); if (pc && !ev.target.closest("a,button")) pc.closest(".card").classList.toggle("open"); // phones: tap a clipped blurb to read it all
     const t = ev.target.closest(".tag.unv[data-why]"); if (!t) return;
