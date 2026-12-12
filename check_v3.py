@@ -19,7 +19,17 @@ import time
 import urllib.request
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-PAGE = "file:///" + os.path.join(BASE, "docs", "index.html").replace("\\", "/")
+# Served over http, as the live site is: from file:// the page's root-relative image paths ("/img/...") cannot load,
+# and those misses read as console errors the real site never has (2026-12-12, round 10).
+def _serve():
+    import functools, http.server, socketserver, threading
+    class Q(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+    s = socketserver.TCPServer(("127.0.0.1", 0), functools.partial(Q, directory=os.path.join(BASE, "docs")))
+    threading.Thread(target=s.serve_forever, daemon=True).start()
+    return f"http://127.0.0.1:{s.server_address[1]}/"
+PAGE = _serve()
 sys.path.insert(0, BASE)
 import week as WK  # noqa: E402
 
@@ -73,7 +83,8 @@ def mode_agenda():
         out["day"] = await pg.evaluate("""() => { const d = document.querySelector('.day-tab[aria-selected=true]').dataset.d;
             const mine = [...document.querySelectorAll('[data-week-event]')].filter(li => li.dataset.d === d);
             return [mine.length, mine.filter(li => li.offsetParent !== null).length]; }""")
-        out["fold_buttons"] = await pg.evaluate("""() => [...document.querySelectorAll('button')].filter(b => b.offsetParent !== null &&
+        # the agenda itself never hides rows behind a "show more"; the directory's per-section "Show all" buttons are by design
+        out["fold_buttons"] = await pg.evaluate("""() => [...document.querySelectorAll('#week button')].filter(b => b.offsetParent !== null &&
             /show (more|fewer|all)|ver (m[aá]s|menos)/i.test(b.innerText)).length""")
         await pg.click('.day-tab[data-d=""]')
         await pg.wait_for_timeout(300)
@@ -93,7 +104,7 @@ def mode_errors():
     bad = []
     for w in (1440, 390):
         _, errs = asyncio.run(run_page("() => 0", width=w))
-        errs = [e for e in errs if "fonts.g" not in e]  # offline font fetches are not page faults
+        errs = [e for e in errs if "fonts.g" not in e and "google-analytics" not in e]  # offline fonts and the analytics beacon are not page faults
         print(w, errs[:5])
         bad += errs
     return not bad
