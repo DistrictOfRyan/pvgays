@@ -1,6 +1,6 @@
-# PV Gays master list (927 entries, built 2026-12-11)
+# PV Gays master list (930 entries, built 2026-12-11)
 
-## Bars & clubs (119)
+## Bars & clubs (121)
 
 - **Anónimo Video Bar** (5/5, deep cut) · Rodolfo Gómez 157 · Zona Romántica
   - When: Hours last posted: 4pm-2am
@@ -491,6 +491,14 @@
   - A private members' club taking shape in the Amapas villa that once belonged to actress and singer Connie Stevens: coffee, a pool table, a pool for swimming, with fitness and wellness added in stages. The public gets its first look at the Dec 15 Gay+ Mixer.
   - Own pages: https://theconnie.mx/ https://www.instagram.com/theconnie.mx/
   - Sources: https://outandaboutpv.com/the-connie-a-members-only-club-takes-shape-in-the-hills-of-amapas/ https://outandaboutpv.com/gay-mixer-to-offer-first-look-at-the-connie-puerto-vallartas-new-private-members-club-on-dec-15-2026-from-5-to-7-p-m/
+- **Papi PV** (5/5) · Rotating venues; no fixed address · Zona Romántica
+  - When: Peak weekends, from 4am. Next: UNCUT XL Thu Dec 31, 2026 and THICC Sat Jan 2, 2027, both 4am
+  - Adult after-hours parties for men, 18 and up, on the big weekends (New Year's, Presidents' Day, Semana Santa, Pride, Thanksgiving). The official afterparty partner of Industry and Mantamar, with international DJs and go-go boys. No phones or cameras in the play zones.
+  - Own pages: https://papipv.com/
+  - Sources: https://papipv.com/ https://gaypv.com/places/after-parties/papi-pv/
+- **Antropology** (5/5, closed) · Morelos 101 · Centro
+  - Puerto Vallarta's first gay strip club, in the same spot on Morelos for 25 years. Closed in November 2025. In July 2026 its next-door neighbor, the Vallarta Gay+ Community Center, leased the space, doubling the center from 2,000 to 4,000 square feet.
+  - Sources: https://outandaboutpv.com/vallarta-gay-community-center-to-expand-into-former-antropology-nightclub-space/ https://gaypv.com/places/gay-strip-club/antropology/
 
 ## Shows, cabaret & live music (52)
 
@@ -931,7 +939,7 @@
   - Beachfront club in Yelapa listed by the gay guide among its beach clubs.
   - Sources: https://www.gayguidevallarta.com/daylife
 
-## Stays & day passes (97)
+## Stays & day passes (98)
 
 - **Selva Romantica condos** (4/5, unverified) · Near Olas Altas and Playa Los Muertos · Zona Romántica
   - A condo complex two blocks from Los Muertos beach. GayGuide lists several gay-owned units, such as Iguana 6 and 7, offered through Paradise Properties.
@@ -1361,6 +1369,10 @@
   - Boutique hotel with a co-working space in the Old Town. It was the home of Collin Wynter's yoga classes, now dormant.
   - Own pages: https://hotels.cloudbeds.com/reservation/3G0ipg
   - Sources: https://gaypv.com/places/gay-friendly-hotels-and-resorts/joint-co-work-hotel/ https://hotels.cloudbeds.com/reservation/3G0ipg
+- **Piñata PV Hotel** (5/5) · Venustiano Carranza 322 · Zona Romántica
+  - Seven-room hotel for men in the middle of the Zona Romántica, owned and staffed by men, a block from the biggest cluster of gay bars and about ten minutes' walk to Los Muertos beach. Booked through its own site. Its Saturday pool parties ended in January 2026.
+  - Own pages: https://www.pinatapv.com/
+  - Sources: https://www.pinatapv.com/ https://gaypv.com/places/gay-hotels-resorts/pinata-pv-hotel/
 
 ## On the water (36)
 
