@@ -67,7 +67,13 @@
    }
   ],
   "checked": "2026-12-11",
-  "every_day": true
+  "every_day": true,
+  "end_by_day": {
+   "0": "19:00"
+  },
+  "tags": [
+   "Mondays to 7pm"
+  ]
  },
  {
   "venue": "STUDS Bear & Leather Bar",
@@ -217,7 +223,10 @@
    }
   ],
   "checked": "2026-12-12",
-  "every_day": true
+  "every_day": true,
+  "tags": [
+   "usually 5 to 7pm, per its website"
+  ]
  },
  {
   "venue": "The Red Door",

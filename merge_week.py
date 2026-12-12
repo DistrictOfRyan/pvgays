@@ -57,6 +57,19 @@ MEN_ONLY_TEXT = re.compile(r"\bmen[- ]only\b|\bonly men\b|\bsolo (?:para )?hombr
 # (3-8 PM daily) and on Mondays and Tuesdays until 10 PM." A row that starts inside those hours is open to everyone
 # (round-9 review: all 15 STUDS rows said men only, the Monday trivia pick and seven happy hours among them).
 OPEN_DOORS = [(re.compile(r"\bSTUDS\b"), {0: "22:00", 1: "22:00"}, "20:00")]
+# A men-only bar whose own page opens part of the building to everyone (round-10 review): eaglepuertovallarta.com, read
+# 2026-12-12, says the bar is "a men-only space" and "Our rooftop, a women- and pet-friendly space" with 4 pickleball courts.
+MEN_ONLY_EXCEPT = [(re.compile(r"\beagle\b", re.I), re.compile(r"\bpickleball\b", re.I))]
+# A short caveat shown under a row's name when its own sources disagree or tell readers to confirm (round-10 review)
+ROW_NOTES = [
+    (re.compile(r"meet the artist", re.I), re.compile(r"galleria dante", re.I),
+     "GayPV says to confirm the date on the gallery's own calendar"),  # GayPV FAQ, read 2026-12-12
+    (re.compile(r"\bar[nb]eda quartet\b", re.I), re.compile(r""), "Burly's list spells the band both Arneda and Arbeda"),
+    (re.compile(r"drag brunch", re.I), re.compile(r"blue chairs", re.I),
+     "Blue Chairs' own page says 9am; GayPV and GayGuide say 10am"),  # bluechairs.com/events, gaypv.com, GayGuide 9042
+    (re.compile(r"four hours of happy", re.I), re.compile(r"chachalaca", re.I),
+     "December hours, per its Instagram; its website lists 5 to 7pm"),  # IG Dg0Ts0Augzp, chachalacabar.com
+]
 # A boat trip whose listing gives the cruise's own name as its venue shows the operator and boat instead (round 9)
 VENUE_FIX = [(re.compile(r"LGBT\+? Luxury Sunset Cruise", re.I), re.compile(r"^LGBT\+? Luxury Sunset Cruise$", re.I),
               "Vallarta Yacht Rentals, the Escándalo"),
@@ -303,8 +316,15 @@ def tidy_title(s):
     return s
 
 
+def mend_cut(s):
+    """A feed excerpt cut mid-clause ("a new private members club being developed in Amapas that is expected.", round 10)."""
+    s = re.sub(r"\s+,", ",", s or "")  # "Villa Tita & Casitas , and hosted by"
+    return re.sub(r",?\s+(?:that|which|who)\s+(?:is|are|was|were|will be)\s+expected\s*(?:\.{1,3}|…)\s*$", ".", s).strip()
+
+
 def short_desc(s, cap=260):
     s = re.sub(r"\s+", " ", (s or "").strip())
+    s = mend_cut(s)
     if len(s) <= cap:
         return s
     cut = s[:cap]
@@ -954,6 +974,9 @@ def main():
             st0 = r.get("start_time") or ""
             if r.get("men_only") and drx.search(r.get("venue") or "") and "12:00" <= st0 < by_day.get(dt.date.fromisoformat(r["date"]).weekday(), shut):
                 r["men_only"] = False
+        for vrx, trx in MEN_ONLY_EXCEPT:
+            if r.get("men_only") and vrx.search(r.get("venue") or "") and trx.search(r.get("title") or ""):
+                r["men_only"] = False
         if not r.get("start_time") and em:  # the listing has no time but the directory card for the same event does
             mt = re.search(WEEKDAYS_PL[dt.date.fromisoformat(r["date"]).weekday()] + r"[^;.]*?\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?\s*m\b",
                            (master_by_name().get(em["name"]) or {}).get("when") or "", re.I)
@@ -969,6 +992,10 @@ def main():
         r["title"], note = clean_title(r["title"], r["venue"])
         if note and not re.search(r"(?i)men only", note):
             r["note"] = note[0].upper() + note[1:]
+        r["description"] = mend_cut(r.get("description") or "")
+        for trx, vrx, extra in ROW_NOTES:
+            if trx.search(r["title"]) and vrx.search(r.get("venue") or "") and extra not in (r.get("note") or ""):
+                r["note"] = (r["note"] + "; " if r.get("note") else "") + extra
         if not r["start_time"] and not re.search(r"all day", r.get("time_label") or "", re.I):
             r["time_note"] = "Time not posted on its listing"
         if re.search(r"\d\.\d\d", r.get("price") or ""):  # Eventbrite's fee-inclusive cents read as false precision

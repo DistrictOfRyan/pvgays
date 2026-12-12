@@ -781,7 +781,7 @@
   "kind": "venue",
   "neighborhood": "Zona Romantica",
   "address": "Francisca Rodriguez 136",
-  "when": "Happy hour every day 5 to 9pm in December; shows at 9pm with local talent, no cover (its Instagram); check-in point for Jet's naked beach tours",
+  "when": "Happy hour every day 5 to 9pm in December, per its Instagram (its website lists 5 to 7pm, its usual hours); shows at 9pm with local talent, no cover (its Instagram); check-in point for Jet's naked beach tours",
   "price": "",
   "description": "Gay video bar with rooftop views near the Los Muertos pier.",
   "queer_level": 5,
@@ -983,7 +983,7 @@
   "kind": "venue",
   "neighborhood": "Zona Romantica",
   "address": "Lazaro Cardenas 247",
-  "when": "2pm-3am; happy hour 2-9pm",
+  "when": "2pm-3am; happy hour 2-9pm, Mondays 2-7pm (its Dec 7 Instagram reel)",
   "price": "",
   "description": "Open-air tiki bar opened January 2016 on the corner of Lazaro Cardenas and Ignacio L. Vallarta.",
   "queer_level": 5,
@@ -5824,9 +5824,9 @@
   "kind": "venue",
   "neighborhood": "Zona Romantica",
   "address": "Basilio Badillo, restored colonial hacienda",
-  "when": "Hosts Meet the Artists evenings, often Saturdays 6 to 9pm during the South Side Shuffle; the El Centro Wednesday Art Walk is a separate event.",
+  "when": "Meet the Artist Nights every other Friday, 6 to 9pm, from Oct 30, 2026 to Apr 16, 2027, free, no reservation (GayPV); GayPV says to confirm each date on the gallery's own calendar.",
   "price": "",
-  "description": "Long-running gallery described as gay-owned and central to the Wednesday art walk.",
+  "description": "Long-running gallery on Basilio Badillo, described as gay-owned, with Di Vino Dante's wine and tapas in the same building.",
   "queer_level": 4,
   "queer_level_reason": "Described as gay-owned",
   "obscure": false,
@@ -5836,6 +5836,7 @@
   "instagram": "",
   "facebook": "",
   "sources": [
+   "https://gaypv.com/event-calendar/arts-culture/meet-the-artist-night-at-galleria-dante/",
    "https://outandaboutpv.com/antonio-barcena-headlines-meet-the-artists-at-galleria-dante/",
    "https://outxout.com/venue/galleriadantepuertovallarta"
   ],
@@ -30736,7 +30737,7 @@
   ],
   "id": "casa-terza",
   "section": "Stays & day passes",
-  "area": "Zona Romantica",
+  "area": "Alta Vista",
   "orig_category": "Stays & day passes",
   "score": 5,
   "score_reason": "Owned and operated by queer women; centers LGBTQ+ women travelers (its own site)",
@@ -31186,7 +31187,8 @@
   "score": 3,
   "score_reason": "Its first public look is a Gay+ Mixer (Out & About PV)",
   "added": "2026-12-11",
-  "lane": "nightlife"
+  "lane": "nightlife",
+  "opening": "spring 2027"
  },
  {
   "id": "canto-modern-cantonese-bistro",
@@ -31800,7 +31802,7 @@
   "subcategory": "Leather and fetish gear",
   "neighborhood": "Zona Romantica",
   "address": "Basilio Badillo 283, Zona Romántica",
-  "description": "The gear shop of STUDS, the men-only bear and leather bar on Basilio Badillo. STUDS also lists its gear for sale on its own website.",
+  "description": "The gear shop of STUDS, the bear and leather bar on Basilio Badillo that GayPV calls men-only outside happy hour (3 to 8pm daily) and Monday and Tuesday nights until 10pm. STUDS also lists its gear for sale on its own website.",
   "area": "Zona Romantica",
   "lanes": [
    "daytime"
