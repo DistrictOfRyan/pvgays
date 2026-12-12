@@ -457,9 +457,14 @@ def scrape_gaypv():
             if st != 200:
                 log_try(url, "GeoDirectory search HTML", "HTTP %s" % st)
                 break
-            found = re.findall(
-                r'geodir-entry-title[^>]*><a href="([^"]+)"[^>]*>(.*?)</a></h2>.{0,1800}?'
-                r'geodir-schedule-row[^>]*>([^<]+)<', t, flags=re.S)
+            # one card at a time: a single regex across the page let a card with no schedule row borrow the next
+            # card's, and swallowed that card (Paco's "Nightly Go-Go Boys" went missing every day, 2026-12-11)
+            found = []
+            for chunk in t.split("geodir-entry-title")[1:]:
+                m = re.match(r'[^>]*><a href="([^"]+)"[^>]*>(.*?)</a>', chunk, flags=re.S)
+                if m:
+                    sm = re.search(r'geodir-schedule-row[^>]*>([^<]+)<', chunk[:2500])
+                    found.append((m.group(1), m.group(2), sm.group(1) if sm else ""))
             new = 0
             for href, title, sched in found:
                 href = html.unescape(href)
