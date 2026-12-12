@@ -2113,7 +2113,7 @@
   "queer_level": 4,
   "queer_level_reason": "Lesbian social club meetup at a general lounge",
   "obscure": false,
-  "status": "active",
+  "status": "merged",
   "last_seen": "2026-12",
   "website": "",
   "instagram": "",
@@ -2133,8 +2133,8 @@
   "section": "Bars & clubs",
   "score": 4,
   "score_reason": "Lesbian social club meetup at a general lounge",
-  "unv_reason": "Only a May 2025 guide and an undated GayOut tag mention the women's meetup; nothing after June 2025 found.",
-  "area": "Zona Romantica"
+  "area": "Zona Romantica",
+  "merged_into": "pv-lesbian-social-club"
  },
  {
   "name": "Kooky Karaoke & Drinks",
@@ -7329,7 +7329,7 @@
   "subcategory": "Social groups",
   "kind": "organization",
   "neighborhood": "Zona Romantica",
-  "address": "Signature Lounge, Zona Romantica",
+  "address": "Signature Lounge, Pulpito 180 (inside the Pinnacle 180 lobby)",
   "when": "Weekly happy hour Thursdays 5:30 to 8pm at Signature Lounge, Pulpito 180",
   "price": "Free",
   "description": "An active Facebook group whose organizers hold weekly happy hour meetups at Signature Lounge, per Pink Ticket Travel. The same article says Elixir Mixology is a lesbian-owned bar building a women's scene.",
@@ -7344,7 +7344,8 @@
   "sources": [
    "https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/",
    "https://www.instagram.com/reel/DgVViy2N-oH/",
-   "https://www.instagram.com/reel/DgnqqsANDbm/"
+   "https://www.instagram.com/reel/DgnqqsANDbm/",
+   "https://www.gayout.com/usa-canada/mexico/puerto-vallarta/bars/signature-lounge-301"
   ],
   "lane": "obscure",
   "lanes": [
@@ -7357,8 +7358,8 @@
   "section": "Women, trans & nonbinary",
   "score": 5,
   "score_reason": "Lesbian social group.",
-  "unv_reason": "Only a May 2025 travel article mentions it, and no 2026 confirmation of the weekly meetups was found.",
-  "area": "Zona Romantica"
+  "area": "Zona Romantica",
+  "last_verified": "2026-12-11"
  },
  {
   "name": "Pink & Proud Puerto Vallarta",

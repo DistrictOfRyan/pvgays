@@ -265,7 +265,9 @@ def main():
     for e in data:
         if e.get("kind") in PLACE_KINDS and e.get("area") and e.get("status") not in ("closed", "merged"):
             DIRAREA.setdefault(AR.fold(re.sub(r"\s*\(.*?\)", "", e["name"])), e["area"])
-    VENUE_CANON = {"pez luna": ("Pez Luna Restaurante", "La Vena")}  # the event of the week's venue, one name everywhere
+    # the event of the week's venue, one name everywhere. The third field is the label the row shows: Lenchas' own post
+    # puts Pez Luna in La Vena, and the broad filter area ("Pitillal & east") read as the wrong part of town (review, 2026-12-11)
+    VENUE_CANON = {"pez luna": ("Pez Luna Restaurante", "La Vena", "La Vena")}
     def dir_area(venue):
         k = AR.fold(venue)
         if len(k) < 5:
@@ -278,12 +280,15 @@ def main():
         canon = VENUE_CANON.get(AR.fold(ev.get("venue") or ""))
         if canon:
             ev["venue"], ev["address"] = canon[0], ev.get("address") or canon[1]
+            ev["_hood"] = canon[2] if len(canon) > 2 else ""
         ev["description"] = scrub(ev.get("description") or "")
         for f in ("title", "venue", "address", "description", "price"):
             if isinstance(ev.get(f), str):
                 ev[f] = accent(ev[f])
         ev["neighborhood"] = accent(dir_area(ev.get("venue") or "") or AR.area_for("", ev.get("address") or "") or
                                     AR.area_for(ev.get("neighborhood") or "") or AR.area_for(ev.get("venue") or "") or "")
+        if ev.pop("_hood", ""):
+            ev["neighborhood"] = canon[2]
     for ev in week:  # one spelling of the neighborhood on the page
         for f in ("description", "title", "venue", "address"):
             if isinstance(ev.get(f), str):
