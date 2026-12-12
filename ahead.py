@@ -143,6 +143,12 @@ def ggv_days(days, cache):
     return rows
 
 
+CITY = {"", "puerto vallarta", "pv", "vallarta", "puerto vallarta jalisco", "puerto vallarta mexico"}
+CANON = [(r"\bAmy Amstrong\b", "Amy Armstrong"), (r"\bLatin Rythms\b", "Latin Rhythms"), (r"\bScream Kween\b", "Scream Kweeen"),
+         (r"\bArneda Quartet\b", "Arbeda Quartet")]
+NOT_QUEER = re.compile(r"\bcharro\b|\bcharreria\b", re.I)  # a city rodeo championship is not a queer calendar date
+
+
 def main():
     cache = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {}
     wk0 = WK.window()[0]
@@ -161,6 +167,26 @@ def main():
     # the venue's own calendar wins over the guide's copy of the same show
     own = {(r["date"], norm(r["venue"])[:8], norm(r["title"]).split(" ")[0]) for r in rows}
     rows += [r for r in g if (r["date"], norm(r["venue"])[:8], norm(r["title"]).split(" ")[0]) not in own]
+    # The agenda's cleanup applies here too, and the city is never a venue: fill the place from this week's agenda
+    # when it has the same show, otherwise drop the row (round-6 review, 2026-12-11: "Movie Picnic" at "Puerto Vallarta",
+    # "Chili Cook-Off" at "Chili Cook-Off", "Farmer´s", "Steven Retchless - Zona Romántica", "Amy Amstrong").
+    wk_path = os.path.join(HERE, "data", "week_events.json")
+    wk_venue = {norm(e["title"]): e["venue"] for e in (json.load(open(wk_path, encoding="utf-8")) if os.path.exists(wk_path) else [])
+                if e.get("venue") and norm(e["venue"]) not in CITY}
+    clean = []
+    for r in rows:
+        t = re.sub(r"[\u00b4`]", "'", r["title"])
+        t = re.sub(r"\s+[-\u2013]\s+(Zona Rom[a\u00e1]ntica|Puerto Vallarta|PV)$", "", t)
+        for rx, to in CANON:
+            t = re.sub(rx, to, t)
+        v = (r.get("venue") or "").strip()
+        if norm(v) in CITY or norm(v) == norm(t):
+            v = wk_venue.get(norm(t), "")
+        if not v or NOT_QUEER.search(t):
+            continue
+        clean.append(dict(r, title=t, venue=v))
+    print("ahead: %d rows kept of %d after cleanup" % (len(clean), len(rows)), file=sys.stderr)
+    rows = clean
     json.dump(cache, open(CACHE, "w", encoding="utf-8"))
 
     master = json.load(open(os.path.join(HERE, "data", "pv_master.json"), encoding="utf-8"))

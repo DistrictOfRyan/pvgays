@@ -112,13 +112,14 @@ def women_venues(W):
 def week_rows(week, W):
     """This week's women's events: the title says so, or the venue is run by queer women."""
     run = women_venues(W)
-    rows = [e for e in week if TITLE_RX.search(e.get("title", "")) or (e.get("venue") or "").lower() in run]
+    # the same set the weekly page files under women (round-6 review: the Acoustic Duo's Girls' Night was on one, not the other)
+    rows = [e for e in week if TITLE_RX.search(e.get("title", "")) or (e.get("venue") or "").lower() in run or e.get("category") == "women"]
     return sorted(rows, key=lambda e: (e["date"], e.get("start_time") or "99"))
 
 
 def counts(week, W, master):
-    bars = {r["name"].lower() for r in master if r.get("section") == "Bars & clubs"}  # the same count the weekly page uses
-    bars |= {x["name"].lower() for x in W.get("spots", []) if x.get("kind") == "venue" and x.get("women_focus") in WOMEN_RUN}
+    # exactly the count the weekly page's "Bars & clubs" chip shows (round 6 found 114 here against 113 there)
+    bars = {r["name"].lower() for r in master if r.get("section") == "Bars & clubs"}
     act = lambda k: [x for x in W.get(k, []) if x.get("status", "active") == "active"]
     return dict(n_week=len(week_rows(week, W)),
                 n_spots=len(act("spots")) + len(act("groups")),
@@ -235,7 +236,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font:500 14px/1.6 va
 footer a{color:var(--cream);text-decoration:underline;text-underline-offset:3px}
 .back{display:inline-flex;gap:8px;align-items:center;margin-top:30px;font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cream);border:1px solid var(--line-2);border-radius:999px;padding:12px 16px}
 .back:hover{border-color:var(--sun)}
-@media (max-width:700px){:root{--gut:18px}.topnav{display:none}.stats{grid-template-columns:1fr}.stats a{display:flex;align-items:baseline;gap:14px}.stats b{font-size:44px}
+@media (max-width:700px){:root{--gut:18px}.topnav{gap:16px;min-width:0}.lang{margin-left:auto}.stats{grid-template-columns:1fr}.stats a{display:flex;align-items:baseline;gap:14px}.stats b{font-size:44px}
 .ev,.ev.has-th{grid-template-columns:1fr;gap:8px}.ev .th{order:-1}.ev .th img{width:100%;height:150px}.ev .when{display:flex;gap:10px;align-items:baseline}.ev .when span{display:inline}.papel-top{height:84px}}
 """
 

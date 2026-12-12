@@ -397,7 +397,17 @@ TITLE_ES = {
     "Dark Room Open": "Cuarto oscuro abierto", "Gay Men 50+ Group": "Grupo de hombres gay de 50+",
     "LGBTQ 12-Step Meeting": "Reunión LGBTQ de 12 pasos", "Weekend Talent Brunch": "Brunch de talentos del fin de semana",
     "Banderas Bay Wildlife & Birdwatching Tour": "Tour de fauna y aves en Bahía de Banderas",
-    "Support Group Synchrodestiny Pride PV": "Grupo de apoyo Synchrodestiny Pride PV",
+    "Support Group Synchrodestiny Pride PV": "Grupo de apoyo Orgullo Sincrodestino PV",
+    "Orgullo Sincrodestino PV support group": "Grupo de apoyo Orgullo Sincrodestino PV",
+    # round 6: every title that names an activity, not a show
+    "Spanish for Beginners": "Español para principiantes", "English for Beginners": "Inglés para principiantes",
+    "Latin Music": "Música latina", "Support Group for Parents with LGBTQ+ Children": "Grupo de apoyo para madres y padres de hijes LGBTQ+",
+    "Support Group for people living with HIV": "Grupo de apoyo para personas que viven con VIH",
+    "Drawing for Beginners": "Dibujo para principiantes", "Drawing Class": "Clase de dibujo", "Yoga Class": "Clase de yoga",
+    "Yoga": "Yoga", "Zumba Classes": "Clases de zumba", "Spanish Conversation Class": "Clase de conversación en español",
+    "Bachata & Salsa Dance Lessons": "Clases de bachata y salsa", "Board Game Club": "Club de juegos de mesa",
+    "Movie Nights": "Noches de cine", "Toy Drive": "Colecta de juguetes", "Vallarta Botanical Gardens Hike": "Caminata en el Jardín Botánico de Vallarta",
+    "Free Tequila Shot (purchase req.)": "Shot de tequila gratis (con consumo)", "El Tuito Walk": "Caminata en El Tuito",
 }
 
 
@@ -505,6 +515,10 @@ def build_page(c):
         for p in rows:
             if p.get("pitch"):
                 p["pitch"] = tr(p["pitch"])
+            # a pick named for its activity reads in Spanish too ("Toy Drive at Apaches" -> "Colecta de juguetes en Apaches")
+            m_ = re.match(r"^(.*?)(?: at (.+))?$", p.get("title") or "")
+            if m_ and m_.group(1) in TITLE_ES:
+                p["title"] = TITLE_ES[m_.group(1)] + (" en " + m_.group(2) if m_.group(2) else "")
     for p in cf_.get("deep_picks") or []:
         p["why"] = tr(p.get("why"))
     for p in cf_.get("new_picks") or []:
