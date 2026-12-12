@@ -6,6 +6,7 @@
 - [Directory as a list](https://pvgays.com/PV_GAYS_MASTER_LIST.md): every place in the directory with its seahorse score (1 to 5, how queer, not how good).
 - [Directory as CSV](https://pvgays.com/pv_gays_master_list.csv)
 - [La guía en español](https://pvgays.com/es/): the same week and directory in Spanish.
+- [Lesbian Puerto Vallarta](https://pvgays.com/lesbian/): where queer women go, this week's women's events, and the men-only places to skip ([en español](https://pvgays.com/es/lesbianas/)).
 
 ## Notes
 
