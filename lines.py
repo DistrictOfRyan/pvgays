@@ -67,6 +67,11 @@ RESEARCH = re.compile(r"\b(check (with|their|the|its|instagram|facebook)|confirm
 RESEARCH_ES = re.compile(r"\b(confirma con|checa|revisa su|pregunta en el bar|sin hora publicada|sin cover mencionado)\b", re.I)
 DASH = re.compile(r"[—–]")
 DIG = re.compile(r"\d+")
+# a deal written the Mexican way ("2x1", "3x2") is the same fact as "BOGO" or "two-for-one" in English, so its digits
+# are not compared (round 10: the Opal line said "BOGO drinks until 9" and "2x1 hasta las 9")
+DEAL_NUM = re.compile(r"\b\d\s*(?:x|por|for|-for-)\s*\d\b", re.I)
+def nums(s):
+    return sorted(DIG.findall(DEAL_NUM.sub(" ", s or "")))
 # number words get the same rule as digits (2026-12-11: "Fourth season of chaos" for a bingo whose listing said only
 # "4-6pm"). "one"/"uno" are left out: "one voice", "en un solo bocado" are idioms, not counts.
 _NUMW = {2: "two second segund[oa] dos", 3: "three third tercer[oa]? tres", 4: "four fourth cuart[oa] cuatro",
@@ -178,7 +183,7 @@ def problems(e, en, es, src):
         bad.append(f"es research note: {RESEARCH_ES.search(es).group(0)}")
     if es and isinstance(es, str) and BANNED_ES.search(es):
         bad.append(f"es filler: {BANNED_ES.search(es).group(0)}")
-    if en and es and isinstance(es, str) and sorted(DIG.findall(en)) != sorted(DIG.findall(es)):
+    if en and es and isinstance(es, str) and nums(en) != nums(es):
         bad.append("en and es numbers differ")
     # an instruction the listing doesn't give is an invented fact ("Bring your paddle" for a pickleball night that never said so)
     for verb in re.findall(r"\b(bring|book|reserve|wear|rsvp|arrive)\b", en or "", re.I):
