@@ -256,6 +256,8 @@ def main():
             e["kind"] = "annual_event"
     data = [e for e in data if e.get("status") != "merged"]  # a merged record lives on inside the one it was folded into
     week = json.loads(rd("data", "week_events.json"))
+    import lines as LN  # one line per event, what it is and why you'd go (lines.py)
+    lines_report = LN.attach(week, log=lambda m: print(m, file=sys.stderr))
     PLACE_KINDS = {"venue", "business", "organization", "org", "experience"}
     DIRAREA = {}
     for e in data:
@@ -542,7 +544,7 @@ def main():
 
     copy.update(SITE_ROOT=URL, LOCALE="en_US", ALT=ES.alternates(URL), LANGSW=ES.switch(False))
     config["lang"] = "en"
-    html = page(rd("template.html"), copy, data, week, config)
+    html = page(rd("template.html"), copy, data, [{k: v for k, v in e.items() if k != "line_es"} for e in week], config)
     open(os.path.join(SITE, "index.html"), "w", encoding="utf-8").write(html)
 
     # The Spanish edition: same data, same layout, at /es/
@@ -584,7 +586,7 @@ def main():
             out.append(f"  - Sources: {' '.join(e['sources'])}")
         out.append("")
     open(os.path.join(SITE, "PV_GAYS_MASTER_LIST.md"), "w", encoding="utf-8").write("\n".join(out))
-    print(f"index.html {len(html)//1024} KB; es/index.html {len(es_html)//1024} KB ({es_report}); {len(data)} entries; "
+    print(f"index.html {len(html)//1024} KB; es/index.html {len(es_html)//1024} KB ({es_report}); {lines_report}; {len(data)} entries; "
           f"{len(live)} live; bars {bars}; week {len(week)} events from {len(whosts)} hosts")
 
 
