@@ -1,6 +1,6 @@
-# PV Gays master list (929 entries, built 2026-12-11)
+# PV Gays master list (928 entries, built 2026-12-11)
 
-## Bars & clubs (120)
+## Bars & clubs (119)
 
 - **Anónimo Video Bar** (5/5, deep cut) · Rodolfo Gómez 157 · Zona Romántica
   - When: 4pm-2am
@@ -268,10 +268,6 @@
   - Sleek craft-cocktail bar described as a new bar in town. Out & About lists it at the same address as The Social Club.
   - Own pages: https://www.instagram.com/tunnelbarpv/
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
-- **Women's happy hour meetup at Signature Lounge** (4/5) · Signature Lounge, Púlpito 180 (inside the Pinnacle 180 lobby) · Zona Romántica
-  - When: Thursdays 5:30 to 8pm
-  - Weekly happy hour run by the PV Lesbian Social Club in the Signature Lounge at Pinnacle 180, with hillside sunset views. Burly Bottom Designs' lists for Dec 1 to 6 and Dec 7 to 13, 2026 both show it Thursdays 5:30 to 8pm.
-  - Sources: https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/ https://www.gayout.com/usa-canada/mexico/puerto-vallarta/bars/signature-lounge-301 https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/
 - **Kooky Karaoke & Drinks** (3/5) · Lázaro Cárdenas 315-A · Zona Romántica
   - Karaoke bar below La Catrina Cantina, gay-friendly.
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
@@ -2926,10 +2922,10 @@
   - When: Nov 15-22, 2026, at Hotel Riviera Nayarit in Nuevo Vallarta
   - Lesbian resort week near Puerto Vallarta, not a cruise.
   - Sources: https://happygaytravel.com/lesbian_resorts.html https://happygaytravel.com/North_America_Gay_Tours_Cruises.html
-- **PV Lesbian Social Club** (5/5, deep cut) · Signature Lounge, Zona Romántica · Zona Romántica
+- **PV Lesbian Social Club** (5/5, deep cut) · Signature Lounge, Púlpito 180 (inside the Pinnacle 180 lobby) · Zona Romántica
   - When: Weekly happy hour Thursdays 5:30 to 8pm at Signature Lounge, Púlpito 180
   - An active Facebook group whose organizers hold weekly happy hour meetups at Signature Lounge,. The same article says Elixir Mixology is a lesbian-owned bar building a women's scene.
-  - Sources: https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/ https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/
+  - Sources: https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/ https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/ https://www.gayout.com/usa-canada/mexico/puerto-vallarta/bars/signature-lounge-301
 - **Pink & Proud Puerto Vallarta** (5/5, moved)
   - When: First women's party 2014 at El Arrayan
   - Women-only party and pride program founded in 2014 by Carmen Porras, Claudia Victoria, Estrella Velasco and Adriana Garcia. Planning passed to Ladies Touch and Madison the Promoter in 2022; the Pink & Proud name appears in 2022 Elixir events but not in 2026 coverage.
