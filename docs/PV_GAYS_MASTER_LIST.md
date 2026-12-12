@@ -1,6 +1,6 @@
-# PV Gays master list (930 entries, built 2026-12-11)
+# PV Gays master list (929 entries, built 2026-12-11)
 
-## Bars & clubs (121)
+## Bars & clubs (120)
 
 - **Anónimo Video Bar** (5/5, deep cut) · Rodolfo Gómez 157 · Zona Romántica
   - When: Hours last posted: 4pm-2am
@@ -45,10 +45,6 @@
   - When: Sundays at STUDS Bear Bar; a 2026 listing gives no start time (an older one said 8pm).
   - Sunday Daddies night at STUDS Bear & Leather Bar.
   - Sources: https://gaypv.com/event-calendar/partiescircuitbar-events/trivia-tacos-studs-puerto-vallarta/ https://thegaypassport.com/?p=6064271
-- **Diablos & Daddies** (5/5) · Basilio Badillo 329c · Zona Romántica
-  - When: Listed as open daily 6pm to 2am; hosts Bearadise's Tummy Tuesday on Dec 29, 4 to 6pm
-  - Bear bar on Basilio Badillo. Out & About PV now lists Diablos & Daddies at the same street number where Diablitos Cantina opened in October 2023. Tummy Tuesday is on the bear calendar for December 8, 2026.
-  - Sources: https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://thebearcalendar.com/events/ https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/
 - **Divas Bar** (5/5) · Francisco I. Madero 388 · Zona Romántica
   - When: Daily drag shows, open from 2pm
   - Small pop bar with daily drag shows and classic movie poster decor. Hosted a Las Más Divas de Vallarta show Aug 31, 2026.
@@ -181,7 +177,7 @@
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **The Playground (Banana Factory backroom)** (5/5) · Lázaro Cárdenas 341 · Zona Romántica
   - When: Fridays and Saturdays from 10pm
-  - Back bar and back room behind The Banana Factory, listed as a new area.
+  - Back bar and back room behind The Banana Factory.
   - Sources: https://outandaboutpv.com/going-bananas-puerto-vallartas-new-bar-brings-the-fun/ https://www.gayguidevallarta.com/nightlife
 - **The Top Sky Bar PV** (5/5) · Amapas 380 (Almar Resort) · Amapas & Conchas Chinas
   - When: Drag Thu-Sat; Sunday drag brunch
@@ -253,7 +249,7 @@
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife
 - **The Red Door** (4/5) · Hamburgo 156-C · Versalles & 5 de Diciembre
   - When: Open daily from 5pm; happy hour 5 to 8pm (from Nov 23, 2026); The Red Bingo with Wendy Warhol every Monday 6 to 8pm (from Nov 30); Karaoke Sundays at 8pm with Fernandrag
-  - Cocktail bar in Versalles listed as new.
+  - Cocktail bar in Versalles.
   - Own pages: https://thereddoorbar.com https://www.instagram.com/thereddoorbarversalles/
   - Sources: https://www.instagram.com/reel/Dgq3lAnNYwV/ https://www.instagram.com/p/DgIffTOkXwQ/ https://www.instagram.com/p/Dgn0uN4jUs5/ https://outandaboutpv.com/cocktails-community-and-conversation-at-the-red-door-bar/ https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **The Social Club PV** (4/5) · Basilio Badillo 447 / Lázaro Cárdenas 379 · Zona Romántica
@@ -261,7 +257,7 @@
   - Hidden-entrance speakeasy with jazz.
   - Sources: https://outandaboutpv.com/the-social-club-brings-live-jazz-and-craft-cocktails-to-puerto-vallarta-nights/ https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife
 - **Tommy's Bar & Lounge** (4/5) · Lázaro Cárdenas 324 · Zona Romántica
-  - Small friendly bar listed as new in the past year.
+  - Small, friendly neighborhood bar.
   - Own pages: https://www.instagram.com/tommys_barpv/
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **Tunnel Bar PV** (4/5, unverified) · Basilio Badillo 447 (corner of Jacarandas) · Zona Romántica
@@ -272,7 +268,7 @@
 - **Kooky Karaoke & Drinks** (3/5) · Lázaro Cárdenas 315-A · Zona Romántica
   - Karaoke bar below La Catrina Cantina, gay-friendly.
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
-- **Sayulita 'Drag and Disco Night' (weekly poster sighting)** (3/5, dormant, deep cut) · Venue not named · Sayulita
+- **Sayulita 'Drag and Disco Night'** (3/5, dormant, deep cut) · Venue not named · Sayulita
   - When: Weekly, on posters from May 2022
   - A San Francisco-area travel writer saw posters for a weekly drag and disco night, followed by Country Redneck Night at Garden Selinas. The same piece repeats secondhand talk of a lesbian bar in San Pancho, without naming it. Instinct Magazine says Sayulita has no official gay bar.
   - Sources: https://www.sgn.org/315764 https://instinctmagazine.com/sayulita-san-pancho-beach-riviera-nayarit/
@@ -285,11 +281,11 @@
   - Wine and tapas bar next to Galleria Dante, looking onto its sculpture garden. Mexican and Latin American wines, Mediterranean plates and house cocktails.
   - Own pages: http://www.divinodante.com https://www.instagram.com/divinodante/
   - Sources: https://wanderlog.com/place/details/1400886/di-vino-dante https://banderasnews.com/?p=42941 https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/
-- **Diablitos Cantina** (5/5) · Basilio Badillo 329 · Zona Romántica
-  - When: Daily; 2x1 happy hour afternoons, dark room 6pm to 2am
-  - Bear cantina with Mexican devil decor and an outdoor patio, opened in October 2023. Theme nights rotate through leather, vaqueros, beer bust and Bears, Jocks and COCKtails.
+- **Diablos & Daddies (Diablitos Cantina)** (5/5) · Basilio Badillo 329 · Zona Romántica
+  - When: Tue-Sun, dark room 6pm to 2am, closed Mondays; hosts Bearadise's Tummy Tuesday on Dec 29, 4 to 6pm
+  - Bear cantina on Basilio Badillo with Mexican devil decor and an outdoor patio. It opened in October 2023 as Diablitos Cantina and goes by Diablos & Daddies this season. Theme nights rotate through leather, vaqueros, beer bust and Bears, Jocks and COCKtails.
   - Own pages: https://www.instagram.com/diablitoscantinapv
-  - Sources: https://outxout.com/venue/diablitoscantinapuertovallarta https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/ https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/
+  - Sources: https://outxout.com/venue/diablitoscantinapuertovallarta https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/ https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://thebearcalendar.com/events/
 - **El Colibri Bar** (2/5) · Morelos 582 · Centro
   - When: From 8pm; closed Mondays and Tuesdays
   - Speakeasy-style cocktail bar a block off the Malecón, with a jungle-like open-air patio under a retractable roof. Cocktails made in house with Mexican spirits, and DJs some nights.
@@ -340,7 +336,7 @@
   - Sources: https://gaypv.com/puerto-vallarta-after-parties/
 - **La Huerta Bar & Grill (El Rio BBQ)** (3/5, unverified) · Felipe Angeles 245, Paso Ancho · Pitillal & east
   - When: Tribute show nights: gates 6:30 pm, show 8 pm
-  - A bar and grill in Paso Ancho that GayGuide lists as gay friendly. It hosts dinner tribute shows and the annual Chili Cook-Off for Banderas Bay charities.
+  - A gay-friendly bar and grill in Paso Ancho. It hosts dinner tribute shows and the annual Chili Cook-Off for Banderas Bay charities.
   - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2188.html https://www.gayguidevallarta.com/info/N/listinfo_3608.html
 - **Elizabeth Taylor Theatre** (4/5, unverified) · Zona Romántica
   - When: Daily 2 pm to 10 pm
@@ -544,14 +540,14 @@
   - Sources: https://www.gayguidevallarta.com/calendar/shows
 - **Drag Derby on Púlpito Street** (5/5, deep cut) · Zona Romántica
   - When: During Pride week in May; first held 2014
-  - Men in heels race with challenges set by Púlpito street restaurants, such as carrying a tray of hamburgers or finishing a beer. Started in 2014 as a fundraiser for the Amapas neighborhood association. The 2015 Pride program lists it on Thursday 21 May.
+  - Men in heels race with challenges set by Púlpito street restaurants, such as carrying a tray of hamburgers or finishing a beer. It started in 2014 as a fundraiser for the Amapas neighborhood association and has run during Pride week.
   - Sources: https://www.eluniversal.com.mx/historico/puerto-vallarta-en-tacones/ https://outandaboutpv.com/timeline-for-significant-gay-events-that-have-happened-in-puerto-vallarta/ https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride https://gaypv.com/puerto-vallarta-gay-pride/
 - **Drag bingo and loteria at Therapy Bar** (5/5, dormant) · Zona Romántica
   - When: Wednesdays 7-11pm (undated article)
   - Alternating bingo and loteria with drag queens.
   - Sources: https://outandaboutpv.com/drag-queens-sushi-at-1-2-price-bingo-and-loteria-at-therapy-bar-on-wednesday/
 - **El Secreto de la Muxe** (5/5, deep cut) · Morelos 685A · Centro
-  - When: Listings say Tuesday to Sunday from 9:30pm. Its own Thu Dec 10, 2026 poster: doors 9:30pm, show at 10:30pm sharp, open until 4am; reservations 322 157 8500 or Instagram DM
+  - When: Tue-Sun; doors 9:30pm, show 10:30pm sharp, open until 4am; reservations 322 157 8500 or Instagram DM
   - Nightly drag and cabaret honoring the Zapotec muxe tradition, with impressions of Mexican stars like Lola La Grande and Thalia. About 1 km north of the Zona Romántica. Call ahead for hours.
   - Own pages: https://www.instagram.com/elsecretodelamuxe/
   - Sources: https://www.instagram.com/p/Dgxx9zOtk6M/ https://thegaypassport.com/?p=6064279 https://gathryapp.com/venues/el-secreto-de-la-muxe https://wanderlog.com/place/details/4360964/el-secreto-de-la-muxe https://www.gayguidevallarta.com/nightlife https://outxout.com/venues/puerto-vallarta-mx/drag https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
@@ -662,7 +658,7 @@
   - Own pages: https://lunaloungebucerias.com/
   - Sources: https://fareharbor.com/embeds/book/lunaloungebucerias/items/761298/ https://lunaloungebucerias.com/shows/crazy-senoritas https://outxout.com/venues/puerto-vallarta-mx/drag
 - **Piano night with Salvatore Rodriguez at Garbo Piano Bar** (4/5) · Zona Romántica
-  - When: Salvatore Rodriguez, Garbo's pianist for 24 years, plays most nights; one listing shows Mondays at 8:30pm. Garbo is at Púlpito 142.
+  - When: Most nights at Garbo Piano Bar, Púlpito 142, with Salvatore Rodriguez, Garbo's pianist for 24 years
   - Piano performance.
   - Sources: https://outandaboutpv.com/?p=158832 https://thegaypassport.com/explore/gay-events-puerto-vallarta/
 - **The Palm Cabaret & Bar** (4/5) · Olas Altas 508 · Zona Romántica
@@ -750,7 +746,7 @@
   - The city's Sexual Diversity Sub-Directorate adopted the beach area around the Caballito sculpture to manage and clean it, plus social and sports activities using organic materials. Future events will be posted on the office's Facebook page. The Diversity Council (Cabildo de la Diversidad) attended the first cleanup.
   - Sources: https://outandaboutpv.com/photos-sexual-diversity-office-lgbtq-collectives-adopt-el-caballito-beach/
 - **Hotel Mercurio Sunday Beers, Boys and Burgers** (5/5, closed) · Zona Romántica
-  - Former Sunday pool party at Hotel Mercurio. A 2026 pool guide says the venue has closed.
+  - Former Sunday pool party at Hotel Mercurio, which has since closed.
   - Sources: https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/
 - **Mantamar Beach Club** (5/5) · Malecón 169 (Almar Resort) · Zona Romántica
   - When: DJ-hosted pool parties Fri to Sun in season; beach chairs, cabanas, day passes by reservation
@@ -771,7 +767,7 @@
   - Clothing-optional pool day.
   - Sources: https://outandaboutpv.com/local-trio-launches-cheeky-a-playful-new-clothing-optional-pool-club/ https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/
 - **NKD pool party at Casa Cúpula (The Pool Club PV)** (5/5) · Zona Romántica
-  - When: Saturdays 3-8pm, a men's clothing-optional pool afternoon (Eventbrite and GayPV's calendar, Dec 2026). GayPV's pool guide still lists it on Fridays; Friday's men's afternoon there is listed as the Temptation Pool Party.
+  - When: Saturdays 3-8pm, a men's clothing-optional pool afternoon at The Pool Club (Casa Cúpula)
   - Clothing-optional pool afternoon for men at Casa Cúpula's Pool Club.
   - Sources: https://gayguidevallarta.com/info/N/listinfo_2385.html https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/ https://www.eventbrite.com/e/n-k-d-pool-party-saturdays-3-8-pm-pool-club-pv-casa-cupula-tickets-1993471497913 https://gaypv.com/event-calendar/pool-party/nkd-saturday-pool-party-at-pool-club-pv/?gde=2026-12-19
 - **Piñata PV pool and steam parties** (5/5, closed) · Venustiano Carranza 322 · Zona Romántica
@@ -942,10 +938,10 @@
 ## Stays & day passes (98)
 
 - **Selva Romantica condos** (4/5, unverified) · Near Olas Altas and Playa Los Muertos · Zona Romántica
-  - A condo complex two blocks from Los Muertos beach. GayGuide lists several gay-owned units, such as Iguana 6 and 7, offered through Paradise Properties.
+  - A condo complex two blocks from Los Muertos beach with several gay-owned units, such as Iguana 6 and 7, offered through Paradise Properties.
   - Sources: https://www.gayguidevallarta.com/lodging/hotel/646 https://www.gayguidevallarta.com/lodging/hotel/1134
 - **Casa de la Torre** (2/5, unverified) · Guadalupe Sanchez 676, Centro · Centro
-  - A stone, open-air colonial-style luxury house on several levels, listed as a villa in GayGuide Vallarta.
+  - A stone, open-air colonial-style luxury villa on several levels.
   - Sources: https://www.gayguidevallarta.com/lodging/hotel/1131 https://www.gayguidevallarta.com/lodging/villas
 - **Casa Sueno Tropical** (2/5, unverified) · 194 Rinconada Madre Perla, Conchas Chinas · Amapas & Conchas Chinas
   - A hillside villa overlooking Banderas Bay in Conchas Chinas, listed in GayGuide Vallarta villas.
@@ -1061,7 +1057,7 @@
   - Sources: https://www.resortpass.com/experiences/day-pass-3239771 https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://gaypv.com/puerto-vallarta-gay-hotels/ https://gaypv.com/blog/get-a-room/puerto-vallarta-gay-hotels/ https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool
 - **Casa Velas** (3/5) · Calle Pelicanos 311, Marina Vallarta, 48354 · Marina Vallarta
   - When: Pool and day passes 9:00 am to 6:00 pm; Aqua Bar 11:00 am to 7:00 pm
-  - Day pass: all-inclusive day pass from $3,262 MXN (adults only); spa pass with hydrotherapy circuit from $791 MXN; Tau Beach Club pass from $2,373 MXN; all-inclusive plus Tau Beach Club from $4,053 MXN, book through ResortPass; the hotel's phone reservation was listed as (322) 226-8000 in a Visit Puerto Vallarta guide
+  - Day pass: all-inclusive day pass from $3,262 MXN (adults only); spa pass with hydrotherapy circuit from $791 MXN; Tau Beach Club pass from $2,373 MXN; all-inclusive plus Tau Beach Club from $4,053 MXN, book through ResortPass; hotel phone (322) 226-8000
   - Adults-only luxury hotel in Marina Vallarta with a gardens-and-pools day pass and a separate beach club.
   - Sources: https://www.resortpass.com/hotels/casa-velas https://visitpuertovallarta.com/blog/a-new-way-to-experience-puerto-vallarta-the-day-pass-guide https://gaypv.com/puerto-vallarta-gay-hotels/ https://nomadicboys.com/gay-resorts-puerto-vallarta/ https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/hotel-day-passes https://www.resortpass.com/s/mx/mx--jal/puerto-vallarta/pool https://outxout.com/blog/lgbtq-friendly-hotels-puerto-vallarta
 - **Hyatt Ziva Puerto Vallarta** (3/5) · Carretera a Barra de Navidad Km 3.5, Zona Hotelera Sur, 48390 · Amapas & Conchas Chinas
@@ -1308,17 +1304,17 @@
   - Own pages: https://quintamariacortez.com https://instagram.com/quintamariacortez/
   - Sources: https://quintamariacortez.com https://www.gayguidevallarta.com/lodging/hotels https://www.quintamariacortez.com/beach-club.html
 - **Hotel PV Pueblito Vallarta** (3/5, unverified) · Calle Aguacate 314A · Zona Romántica
-  - Small hotel in the Zona Romántica, near cobblestone streets and the gay bars, listed as gay-friendly with mixed clientele.
+  - Small, gay-friendly hotel in the Zona Romántica with a mixed clientele, near cobblestone streets and the gay bars.
   - Sources: https://www.gayguidevallarta.com/lodging/hotel/1846 https://www.gayguidevallarta.com/lodging/hotels
 - **Puerto de Luna** (3/5, unverified) · Blvd. Francisco Medina Asencio 2500 · Hotel Zone
-  - Four-star all-suites hotel in the Hotel Zone, about 10 minutes from the Malecón, listed as family and gay friendly. Takes pets and offers monthly rentals.
+  - Four-star all-suites hotel in the Hotel Zone, about 10 minutes from the Malecón. Family and gay friendly; takes pets and offers monthly rentals.
   - Sources: https://www.gayguidevallarta.com/lodging/hotel/1150 https://www.gayguidevallarta.com/lodging/hotels https://www.zonaturistica.com/en/hotels-in/jalisco/puerto-vallarta/puerto-de-luna
 - **Casa Dona Susana** (1/5) · Zona Romántica
   - Adults-only boutique hotel in the Zona Romántica with courtyard and rooftop pools, near the boardwalk, cathedral and pier. Sister property Playa Los Arcos is half a block away.
   - Own pages: https://www.casadonasusana.com
   - Sources: https://www.casadonasusana.com
 - **Hotel Posada de Roger** (3/5, unverified) · Basilio Badillo 237, Zona Romántica, Emiliano Zapata, Puerto Vallarta 48380 · Zona Romántica
-  - Small family-run hotel in the heart of the old town with a pool, listed as gay-friendly by Queer in the World.
+  - Small, gay-friendly, family-run hotel in the heart of the old town, with a pool.
   - Sources: https://queerintheworld.com/gay-resorts-in-puerto-vallarta/ https://au.trip.com/hotels/puerto-vallarta-hotel-detail-3066849/hotel-posada-de-roger
 - **Casa Terza** (5/5) · Calle Jacarandas 583, Alta Vista · Zona Romántica
   - When: Year-round; hosts LGBTQ+ women's events, including the Soul y Alma Women's Weekend each November
@@ -1444,7 +1440,7 @@
   - Own pages: https://www.vallartayachtrentals.com
   - Sources: https://outandaboutpv.com/vallarta-yacht-rentals-lgbtq-sunset-yacht-tour-returns-in-november/ https://outandaboutpv.com/float-your-boat-two-unforgettable-ways-to-cruise-queerly-through-puerto-vallarta/ https://outandaboutpv.com/directory/gay-sunset-cruise-vallarta-yacht-rentals/
 - **Wet and Wild Gay Cruise** (5/5, closed) · Departed Los Muertos Pier · Zona Romántica
-  - Former gay day cruise to Los Arcos, Las Animas and Caballitos. Listed as permanently closed.
+  - Former gay day cruise to Los Arcos, Las Animas and Caballitos, now permanently closed.
   - Sources: https://gaypv.com/places/topics/gay-boat-cruises/ https://thehomoculture.com/wet-and-wild-cruises-pv/
 - **Jet's Private Naked Boat Tour (Panga Plus)** (5/5) · Check-in/departure: Los Muertos Pier (Francisca Rodriguez 103 is the company office) · Zona Romántica
   - When: 11 am departure from Los Muertos Pier, 5 pm return (about 6 hours); no fixed days, availability on booking calendar
@@ -1462,12 +1458,12 @@
   - Own pages: https://jetsnakedbeach.com/private-charters/
   - Sources: https://jetsnakedbeach.com/private-charters/ https://jetsnakedbeach.com
 - **Jet's Private Boat Tours** (4/5) · Francisca Rodriguez 103, Puerto Vallarta 48380 · Zona Romántica
-  - When: GayGuide lists daily, 4 to 5 hours; private tours have no fixed schedule
+  - When: Daily private tours of 4 to 5 hours; no fixed schedule
   - Private and group boat tours of Banderas Bay (Yelapa, Marietas, Los Arcos, whale watching, sunset and plankton tours, fishing) run by an operator that also runs the naked beach tours. Lists LGBTQ among its audiences.
   - Own pages: https://jetsprivateboattours.com https://www.instagram.com/jetsprivateboats
   - Sources: https://jetsprivateboattours.com https://gaypv.com/places/boat-cruises/jets-private-boat-tours/ https://www.gayguidevallarta.com/daylife
 - **Bay of Pigs PV Tea Dance Boat Party (STUDS, Vallarta Pride)** (5/5) · Zona Romántica
-  - When: Saturday May 23, 3:30 pm to 9 pm
+  - When: Saturday of Pride week, 3:30 to 9pm; 2027 date not announced
   - A men-only boat party during Vallarta Pride, sold at STUDS Bear & Leather Bar and STUDS Studio. A discounted ticket is for local residents with an INE showing a Puerto Vallarta address.
   - Own pages: https://www.studsbarpv.com.mx/puerto-vallarta-pride-tea-dance
   - Sources: https://www.studsbarpv.com.mx/puerto-vallarta-pride-tea-dance https://gaypv.com/puerto-vallarta-gay-boat-tours/
@@ -1549,7 +1545,7 @@
   - All-LGBT soccer team founded in 2016, has won regional and national tournaments and hosted a 2.5K and 5K run in June 2024.
   - Sources: https://www.thegayagenda.fyi/puerto-vallarta/sports/puntis-puerto-vallarta-gay-sports-club/ https://outandaboutpv.com/lgbt-soccer-team-puntis-is-looking-for-new-member/
 - **Rainbow Race / Corre con Orgullo** (5/5, deep cut) · Agustin Flores Contreras Sports Complex start · Hotel Zone
-  - When: Held in mid-November; last run Sunday, Nov 16, 2025, 8am
+  - When: Held each November; the next date is not announced
   - A 2K or 5K run and walk along Boulevard Francisco Medina Ascencio, for ages 18 and up, drawing more than 1,000 participants. Officials from the sports council and sexual diversity office attended, and proceeds go to a local LGBTQ+ project.
   - Sources: https://outandaboutpv.com/photos-rainbow-race-brings-community-together/ https://visitpuertovallarta.com/events/1o-rainbow-race-in-puerto-vallarta https://outandaboutpv.com/rainbow-race-returns-for-a-cause-on-november-16-2025/ https://outandaboutpv.com/corre-con-orgullo-run-with-pride-celebrating-diversity-in-puerto-vallarta/ https://outandaboutpv.com/?p=136079 https://www.vallartadaily.com/puerto-vallarta-news/puerto-vallarta-pride-2025-kicks-off-with-march-against-homophobia-on-may-17/
 - **Vallarta Pride Games (functional fitness)** (5/5) · Daiquiri Dick's, Playa Los Muertos · Zona Romántica
@@ -2004,10 +2000,10 @@
   - Dessert shop opened July 2022 by a couple who also announced their engagement.
   - Sources: https://outandaboutpv.com/?p=113820
 - **Olas Altas Farmers Market** (2/5) · Lázaro Cárdenas Park esplanade · Zona Romántica
-  - When: Saturdays 9am to 2pm, November to early April; 2026-27 season dates not yet announced.
-  - Seasonal Saturday market with over 100 vendors selling produce, food and crafts, in the heart of the gay neighborhood.
+  - When: Saturdays 9am to 2pm, late October to May
+  - Saturday market with over 100 vendors selling produce, food and crafts in Lázaro Cárdenas Park, in the heart of the gay neighborhood. Free to enter; bring cash, since many vendors don't take cards.
   - Own pages: https://www.instagram.com/olasaltasfarmersmarket/
-  - Sources: https://visitpuertovallarta.com/events/olas-altas-farmers-market-2025-2026
+  - Sources: https://gaypv.com/event-calendar/arts-culture/olas-altas-farmers-market/ https://visitpuertovallarta.com/events/olas-altas-farmers-market-2025-2026
 - **Qulture** (2/5) · Venustiano Carranza 466 · Zona Romántica
   - When: Daily noon to 10pm; half-price wine Mondays, Scrabble Club Wednesdays
   - Art gallery, circle bar and restaurant in a former hotel, with artists' studios around the courtyard. Weekly regulars include half-price wine Mondays and a Wednesday Scrabble club.
@@ -2565,7 +2561,7 @@
   - A Yelapa breakfast spot known for strong coffee, homemade granola and chilaquiles, with patio seating overlooking the boats.
   - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://wanderlog.com/place/details/1601275
 - **Tacos Los Abuelos** (1/5, unverified) · Path behind the Yelapa Yacht Club, Yelapa · Yelapa & boat-only beaches
-  - When: Mon-Sat 5-10:30pm; closed Sun (one listing)
+  - When: Mon-Sat 5-10:30pm; closed Sun
   - A Yelapa taco spot known for blue corn tortillas handmade to order, with shrimp, fish, steak and al pastor, plus large burritos.
   - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/ https://wanderlog.com/place/details/1601280
 - **Pollo Bollo (Yelapa)** (1/5, unverified) · Yelapa & boat-only beaches
@@ -3037,7 +3033,7 @@
   - Human rights group giving legal guidance, community support and accompaniment to LGBTIQ+ people. Contact listed: contacto@moviimexico.org, WhatsApp +52 322 131 3707. Its president, Víctor Manuel Espíndola Villegas, received Jalisco's 2026 Human Rights Award from the CEDHJ on Dec 10, 2026.
   - Sources: https://es.outandaboutpv.com/victor-espindola-recibe-el-premio-de-derechos-humanos-de-jalisco-por-su-defensa-de-los-derechos-lgbtiq/ https://outandaboutpv.com/binder-project-for-transmasculine-begins-in-vallarta/ https://www.pvangels.com/charities/379/movii-mexico https://outandaboutpv.com/puerto-vallarta-marks-trans-day-with-walk-flag-painted-crossing/ https://outandaboutpv.com/trans-identity-puerto-vallarta-will-provide-support/
 - **Orgullo Sincrodestino PV** (5/5) · Vallarta Gay+ Community Center, Morelos 101 · Centro
-  - When: Fridays 9pm
+  - When: Tuesdays and Fridays 9pm
   - LGBTQ+ recovery-oriented group that meets at the community center. Also listed as a member of the Vallarta Diversity Network and a Trans Day of Visibility partner.
   - Sources: https://outandaboutpv.com/puerto-vallarta-marks-trans-day-with-walk-flag-painted-crossing/
 - **Puerto Vallarta Gays: Everything Gay You Need Or Want To Know (Facebook group)** (5/5)
@@ -3065,7 +3061,7 @@
   - Wednesday group for parents of LGBTQ+ children on the center's weekly calendar. No time or facilitator given.
   - Sources: https://www.gayguidevallarta.com/info/Health-and-Beauty/listinfo_3276.html
 - **VGCC weekly class and group calendar** (5/5, unverified) · Morelos 101, Local 3B, Centro · Centro
-  - When: Mon: salsa 6:30-8pm, legal advice. Tue: ballroom practice and drawing for beginners 6:30-8pm, game nights. Wed: English for beginners, Zumba, parents of LGBTQ+ children group. Thu: Beard Group 11am, ballroom. Fri: HIV support group, Spanish for beginners. Sat: yoga 10am-12pm, conversational Spanish. Queer Tea Circle bi-weekly (Dec 22 listed). Ballroom practice day varies by listing.
+  - When: Mon: salsa 6:30-8pm, legal advice. Tue: ballroom practice and drawing for beginners 6:30-8pm, game nights. Wed: English for beginners, Zumba, parents of LGBTQ+ children group. Thu: Beard Group 11am, ballroom. Fri: HIV support group, Spanish for beginners. Sat: yoga 10am-12pm, conversational Spanish. Queer Tea Circle bi-weekly (Dec 22 listed).
   - Listing of the center's weekly activities including salsa, ballroom, drawing, yoga, language classes, a support group for people living with HIV, and a support group for parents of LGBTQ+ children. Schedule is from a December listing with no year shown.
   - Own pages: https://vallartagaycc.org/ https://www.instagram.com/vallartagaycc
   - Sources: https://www.gayguidevallarta.com/info/Health-and-Beauty/listinfo_3276.html
@@ -3228,11 +3224,11 @@
   - Free, donation-based spay and neuter clinic for dogs and cats, open Saturdays.
   - Sources: https://www.gayguidevallarta.com/services
 - **Centro Cultural Vallartense** (3/5, unverified) · Aquiles Serdan 437 (Isla Rio Cuale #33) · Zona Romántica
-  - Local cultural forum on the Rio Cuale island, more than three decades old, now being restored by volunteer artists. Listed as gay friendly.
+  - Local cultural forum on the Rio Cuale island, more than three decades old, now being restored by volunteer artists. Gay friendly.
   - Sources: https://www.gayguidevallarta.com//info/Z/listinfo_3007.html
 - **Los Mangos Library Cultural Center** (3/5, unverified) · Av. Francisco Villa 1001 · Pitillal & east
   - When: Friday art and craft market
-  - Library opened in 1996 that runs classes and a Friday art and craft market. Listed as gay friendly.
+  - Library opened in 1996 that runs classes and a Friday art and craft market. Gay friendly.
   - Own pages: http://www.bibliotecalosmangos.com/
   - Sources: https://www.gayguidevallarta.com//info/Z/listinfo_3450.html https://visitpuertovallarta.com/directory/cultural-centers http://www.galeriapacifico.com/ http://www.bibliotecalosmangos.com/
 - **The Gayborhood Puerto Vallarta Information Guide and Events (Facebook group)** (5/5) · Zona Romántica
@@ -3428,7 +3424,7 @@
   - Own pages: https://papipv.com https://www.instagram.com/papipv_official/
   - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-events/
 - **Posh PVR Escape** (5/5) · Zona Romántica
-  - When: Held in late July each year (2025: July 25 to 28 at Almar Resort).
+  - When: Held in late July each year; 2027 dates not announced
   - Weekend of DJs and pool and beach parties linked by the guide to Mantamar and Almar.
   - Sources: https://visitpuertovallarta.com/events/posh-pvr-escape https://www.almarresort.com/blog/puerto-vallarta-lgbtq-events-the-complete-annual-guide-to-the-best-festivals-weekends
 - **Presidents Day Weekend Puerto Vallarta 2027** (5/5) · Zona Romántica
@@ -3482,11 +3478,11 @@
   - Sources: https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride https://www.gaytravel4u.com/gay-puerto-vallarta-events/
 - **Vallarta Pride organizing committee** (5/5)
   - When: Annual festival, 13th edition held May 17-24, 2026
-  - Volunteer committee behind Vallarta Pride (parade May 21, 2026). Javier Jimenez ended his eight-year presidency in July 2026. Reported over 40,000 visitors in 2026 per organizers. GAYPV lists Cosme Alberto Alvarez as public relations contact.
+  - Volunteer committee behind Vallarta Pride (parade May 21, 2026). Javier Jimenez ended his eight-year presidency in July 2026. Organizers counted more than 40,000 visitors in 2026. Cosme Alberto Alvarez handles public relations.
   - Sources: https://gaypv.com/?p=75053 https://outandaboutpv.com/vallarta-pride-2026-draws-over-40000-visitors/ https://outandaboutpv.com/vallarta-pride-2026-arrives-check-out-our-full-guide-to-all-things-pride/
 - **World AIDS Day commemoration (COMUSIDA / SETAC)** (4/5) · Centro
   - When: Held every December 1: a commemorative walk and red lighting of Los Arcos and City Hall; the city announces each year's program.
-  - Walk, red lighting of Los Arcos and city hall, and free testing. 2025 program was by COMUSIDA.
+  - Held each December 1 with a walk, red lighting of Los Arcos and city hall, and free testing. COMUSIDA has organized it.
   - Sources: https://outandaboutpv.com/comusida-presents-2025-world-aids-day-program-of-activities/ https://www.vallartadaily.com/puerto-vallarta-arches-and-city-hall-light-up-in-red-for-world-aids-day
 - **Carnaval Puerto Vallarta 2027** (3/5, unverified) · Zona Romántica
   - When: Late February, dates not announced; gay stage on Ignacio L. Vallarta between Madero and Lázaro Cárdenas
@@ -3590,7 +3586,7 @@
   - One-of-a-kind jewelry in sterling silver and natural stones, made by silversmiths in Mexico, with an upstairs gallery of Cassandra Shaw's paintings.
   - Sources: https://www.gayguidevallarta.com/info/S/listinfo_203.html https://www.gayguidevallarta.com/shopping
 - **Flowers To Go** (4/5) · Francisca Rodriguez 280-1 · Zona Romántica
-  - Florist making arrangements for weddings and events, with delivery. Listed as gay owned.
+  - Gay-owned florist making arrangements for weddings and events, with delivery.
   - Own pages: https://flowerstogovallarta.com
   - Sources: https://www.gayguidevallarta.com/info/Shopping/listinfo_81.html https://www.gayguidevallarta.com/shopping https://flowerstogovallarta.com
 - **Mundo de Cristal** (3/5, unverified) · Insurgentes 333 · Zona Romántica
