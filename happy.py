@@ -15,6 +15,7 @@ import json
 import os
 import re
 import unicodedata
+from datetime import date
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 TABLE = os.path.join(BASE, "data", "happy_hours.json")
@@ -150,6 +151,9 @@ def for_event(e, table=None):
     r = find(e.get("venue", ""), table)
     if complete(r):  # the checked table wins: a listing's text can carry the all-day prices too (Nacho Daddy's $80 margarita)
         w, d, src = (hm(r["start"]), hm(r["end"]) or 24 * 60), r["specials"], "table"
+        ebd = (r.get("end_by_day") or {}).get(str(date.fromisoformat(e["date"]).weekday())) if e.get("date") else None
+        if ebd:  # "2-9PM Happy Hour MON 2-7" (Mr. Flamingo, Dec 7): one weekday ends early
+            w = (w[0], hm(ebd))
     else:
         w, d, src = window(text), deals(text), "listing"
     if not w:

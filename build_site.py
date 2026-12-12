@@ -623,6 +623,8 @@ def main():
         "BUILD_DATE": TODAY_TXT,
         "DATES": WK.label(),
         "WEEK_COUNT": str(len(week)),
+        # round-10 review: the headline counted rows copied from past weeks' schedules with no word about them
+        "WEEK_PROJ": (f" {sum(1 for e in week if e.get('projected'))} of them are copied from the last two weeks' schedules, because this week's list isn't out yet, and say so." if any(e.get("projected") for e in week) else ""),
         "WEEK_SOURCES": str(len(whosts)),
         "WEEK_KICKER": (f"{wdrag} drag shows, {wcab} cabaret and tribute nights, {wcomm} community, health and fundraising events, and everything "
                         f"in between. Pick a day for our three and the full list by time of day, or search the whole week."),
@@ -725,7 +727,7 @@ def main():
                 continue
             s_, e_ = HHM.hm(t["start"]), HHM.hm(t["end"]) or 24 * 60
             hh.append({"time": HHM.span(s_, e_), "time_es": HHM.span(s_, e_, "es"), "venues": [t["venue"]],
-                       "what": HHM.deal_text(t, 9), "tags": [] if t["days"] == "daily" else [t["days"]],
+                       "what": HHM.deal_text(t, 9), "tags": ([] if t["days"] == "daily" else [t["days"]]) + list(t.get("tags") or []),
                        "every_day": t.get("every_day", True)})
         # A fixture listed on fewer than seven nights says which ones: Burly's Dec 7 list puts Boys PV and Santos &
         # Pecadores under CLOSED on Monday, so "nightly" was wrong for both (round-6 review, 2026-12-11).

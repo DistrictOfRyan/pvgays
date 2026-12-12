@@ -225,12 +225,17 @@
   {
    "name": "Eagle Puerto Vallarta",
    "category": "bar",
-   "what": "Leather and bear bar with daytime coffee, breakfast and showers. Its own schedule page calls the whole bar a men-only space.",
+   "what": "Leather and bear bar with daytime coffee, breakfast and showers. Its homepage calls the bar a men-only space, and its rooftop, with four pickleball courts and a bar, a women- and pet-friendly space.",
    "sources": [
     {
      "url": "https://eaglepuertovallarta.com/en/schedule",
      "date": "2026-12-11",
      "quote": "In addition to our full bar, we offer coffee, breakfast options, Wi-Fi, air conditioning and showers, in a men-only space."
+    },
+    {
+     "url": "https://eaglepuertovallarta.com/",
+     "date": "2026-12-12",
+     "quote": "Our rooftop, a women- and pet-friendly space, is 7,000 square feet, with 4 pickleball courts"
     }
    ]
   },

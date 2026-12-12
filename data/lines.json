@@ -296,7 +296,7 @@
 },
 "clothing optional|cheeky pool club|": {
 "en": "Clothing optional at the pool club. Pack light, or don't pack much at all.",
-"es": "Clothing optional en el pool club. Empaca ligero, o casi nada.",
+"es": "Ropa opcional en el pool club. Empaca ligero, o casi nada.",
 "src": "84a6cc8793"
 },
 "coco s in control the janet jackson experience|coco cabaret|21:00": {
@@ -640,9 +640,9 @@
 "src": "89695bdb9c"
 },
 "happy hour|mr flamingo|14:00": {
-"en": "Two-for-one drinks from 2 to 9pm at the corner tiki bar. Pace yourself, it's a marathon.",
-"es": "Dos por uno de 2 a 9pm en el tiki de la esquina. Ve con calma, es maratón.",
-"src": "9ae5947053"
+"en": "Two-for-one drinks from 2 to 9pm at the open-air tiki corner spot. Math has never been this fun.",
+"es": "Dos por uno de 2 a 9pm en la esquina tiki al aire libre. Las matemáticas nunca fueron tan divertidas.",
+"src": "93d91ce9ea"
 },
 "happy hour|nacho daddy|16:00": {
 "en": "Beers at 25 pesos and margaritas at 40 from four to six, Monday through Friday.",
@@ -1070,8 +1070,8 @@
 "src": "74c53993c0"
 },
 "papi beach|muelle los muertos|15:00": {
-"en": "Catamaran to a private beach with DJ sets and live shows, passes from $99 USD. Sunday, upgraded.",
-"es": "Catamarán a playa privada con DJ y shows en vivo, pases desde $99 USD. Domingo, versión mejorada.",
+"en": "A catamaran to a private beach with DJ sets and live shows. Passes from $99 USD.",
+"es": "Catamarán a una playa privada con DJ y shows en vivo. Pases desde $99 USD.",
 "src": "849087b943"
 },
 "pink night|the swedes bar bistro|17:00": {

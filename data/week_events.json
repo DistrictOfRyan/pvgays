@@ -334,8 +334,8 @@
   "service": false,
   "projected": false,
   "hh": {
-   "window": "2 to 9pm",
-   "window_es": "2 a 9pm",
+   "window": "2 to 7pm",
+   "window_es": "2 a 7pm",
    "deal": "2x1 drinks"
   },
   "note": "2x1",
@@ -572,7 +572,7 @@
    "window_es": "5 a 9pm",
    "deal": "2x1 drinks"
   },
-  "note": "Extended happy hour",
+  "note": "Extended happy hour; December hours, per its Instagram; its website lists 5 to 7pm",
   "pick": false,
   "id": "2026-12-14-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -598,7 +598,7 @@
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
   "projected": true,
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-14-17-00-eagle-puerto-vallarta-rooftop-pickleball-first-serve"
  },
@@ -1313,7 +1313,7 @@
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
   "projected": true,
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-15-09-00-eagle-puerto-vallarta-rooftop-pickleball-brunch"
  },
@@ -2006,7 +2006,7 @@
   "lanes": [
    "aggregators"
   ],
-  "description": "The Dec. 15 Gay+ Mixer, presented by Villa Tita & Casitas , and hosted by Realtor Poncho Davalos , will give attendees an opportunity to get a first look at The Connie, a new private members club being developed in Amapas that is expected...",
+  "description": "The Dec. 15 Gay+ Mixer, presented by Villa Tita & Casitas, and hosted by Realtor Poncho Davalos, will give attendees an opportunity to get a first look at The Connie, a new private members club being developed in Amapas.",
   "category": "community",
   "score": 5,
   "score_reason": "The event itself is queer by its own title.",
@@ -2071,7 +2071,7 @@
    "window_es": "5 a 9pm",
    "deal": "2x1 drinks"
   },
-  "note": "Extended happy hour",
+  "note": "Extended happy hour; December hours, per its Instagram; its website lists 5 to 7pm",
   "pick": false,
   "id": "2026-12-15-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -3535,7 +3535,7 @@
    "window_es": "5 a 9pm",
    "deal": "2x1 drinks"
   },
-  "note": "Extended happy hour",
+  "note": "Extended happy hour; December hours, per its Instagram; its website lists 5 to 7pm",
   "pick": false,
   "id": "2026-12-16-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -3641,7 +3641,7 @@
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
   "projected": true,
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-16-17-00-eagle-puerto-vallarta-rooftop-pickleball-love-game"
  },
@@ -4656,7 +4656,7 @@
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
   "projected": true,
-  "note": "Jazz",
+  "note": "Jazz; Burly's list spells the band both Arneda and Arbeda",
   "time_note": "Time not posted on its listing",
   "pick": false,
   "id": "2026-12-16-garbo-piano-bar-arneda-quartet-jazz"
@@ -4710,7 +4710,7 @@
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
   "projected": true,
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-17-09-00-eagle-puerto-vallarta-rooftop-pickleball-brunch"
  },
@@ -5335,7 +5335,7 @@
    "window_es": "5 a 9pm",
    "deal": "2x1 drinks"
   },
-  "note": "Extended happy hour",
+  "note": "Extended happy hour; December hours, per its Instagram; its website lists 5 to 7pm",
   "pick": false,
   "id": "2026-12-17-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -6430,6 +6430,7 @@
   "score_reason": "Rated by where it happens: The Social Club PV (gay guide listing).",
   "service": false,
   "projected": true,
+  "note": "Burly's list spells the band both Arneda and Arbeda",
   "pick": false,
   "id": "2026-12-17-22-00-social-club-pv-arbeda-quartet"
  },
@@ -7238,7 +7239,7 @@
    "window_es": "5 a 9pm",
    "deal": "2x1 drinks"
   },
-  "note": "Extended happy hour",
+  "note": "Extended happy hour; December hours, per its Instagram; its website lists 5 to 7pm",
   "pick": false,
   "id": "2026-12-18-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -7293,7 +7294,7 @@
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
   "projected": true,
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-18-17-00-eagle-puerto-vallarta-rooftop-pickleball-jockstrap-pickleball"
  },
@@ -7397,6 +7398,7 @@
   "score_reason": "Rated by where it happens: Galleria Dante (described as gay-owned).",
   "service": false,
   "projected": false,
+  "note": "GayPV says to confirm the date on the gallery's own calendar",
   "pick": false,
   "id": "2026-12-18-18-00-galleria-dante-meet-the-artist-night-at-galleria-dante"
  },
@@ -8303,7 +8305,7 @@
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
   "projected": true,
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-19-09-00-eagle-puerto-vallarta-rooftop-pickleball-brunch"
  },
@@ -9036,7 +9038,7 @@
    "window_es": "5 a 9pm",
    "deal": "2x1 drinks"
   },
-  "note": "Extended happy hour",
+  "note": "Extended happy hour; December hours, per its Instagram; its website lists 5 to 7pm",
   "pick": false,
   "id": "2026-12-19-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -9062,7 +9064,7 @@
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
   "projected": true,
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-19-17-00-eagle-puerto-vallarta-rooftop-pickleball-sunset-dinks"
  },
@@ -10032,6 +10034,7 @@
   "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
   "service": false,
   "projected": false,
+  "note": "Blue Chairs' own page says 9am; GayPV and GayGuide say 10am",
   "pick": false,
   "id": "2026-12-20-10-00-blue-chairs-sunday-drag-brunch-at-blue-chairs"
  },
@@ -10919,7 +10922,7 @@
    "window_es": "5 a 9pm",
    "deal": "2x1 drinks"
   },
-  "note": "Extended happy hour",
+  "note": "Extended happy hour; December hours, per its Instagram; its website lists 5 to 7pm",
   "pick": false,
   "id": "2026-12-20-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
@@ -11432,6 +11435,7 @@
   "score_reason": "Rated by where it happens: The Social Club PV (gay guide listing).",
   "service": false,
   "projected": true,
+  "note": "Burly's list spells the band both Arneda and Arbeda",
   "pick": false,
   "id": "2026-12-20-22-00-social-club-pv-the-arbeda-quartet-featuring-montse"
  },

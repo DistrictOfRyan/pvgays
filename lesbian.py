@@ -50,6 +50,7 @@ U = {
         badge=dict(lesbian_owned="Lesbian-owned", women_owned="Women-owned", women_night="Women's night",
                    women_event="Women's event", women_group="Group", women_stay="Women's stay", welcomes_women="Welcomes women"),
         src="Source", checked="Checked {d}. Plans change, so check the source before you go.",
+        proj="Past weeks' schedule, confirm", proj_t="Copied from an earlier week's listing; this week's is not out yet. Confirm with the venue",
         insight="Our directory lists {bars} bars and clubs. {n_les_w} {verb} lesbian-owned, and {n_men_bars} keep some or all of the night men-only.",
         verb1="is", verbn="are", foot="Part of PV Gays, Puerto Vallarta's weekly queer guide.", nav_other="ES",
         months=["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
@@ -77,6 +78,7 @@ U = {
                    women_event="Evento de mujeres", women_group="Grupo", women_stay="Hospedaje para mujeres",
                    welcomes_women="Bienvenidas"),
         src="Fuente", checked="Revisado el {d}. Los planes cambian, así que confirma con la fuente antes de ir.",
+        proj="Programa de semanas pasadas, confirma", proj_t="Copiado de una semana anterior; la de esta semana aún no sale. Confírmalo con el lugar",
         insight="Nuestro directorio tiene {bars} bares y antros. {n_les_w} {verb} de lesbianas, y {n_men_bars} son solo para hombres toda la noche o parte de ella.",
         verb1="es", verbn="son", foot="Parte de PV Gays, la guía queer semanal de Puerto Vallarta.", nav_other="EN",
         months=["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"],
@@ -166,7 +168,10 @@ def event_row(e, L, tr):
            f'<img src="/{esc(e["img"])}" alt="" loading="lazy" width="72" height="72"></a>') if e.get("img") else ""
     return (f'<li class="ev{" has-th" if pic else ""}"><div class="when"><b>{L["days"][d.weekday()]}</b><span>{d.day} {L["months"][d.month - 1]}</span>'
             f'<span class="t">{esc(tm)}</span></div><div class="body"><h3><a href="{esc(url)}" target="_blank" rel="noopener">'
-            f'{esc(e["title"] if L["lang"] != "es" else ES_.title_es(e["title"], _TT))}</a></h3><p class="v">{esc(e.get("venue"))}</p>'
+            f'{esc(e["title"] if L["lang"] != "es" else ES_.title_es(e["title"], _TT))}</a>'
+            # round-10 review: the main agenda marks rows copied from past weeks, and this page dropped the label
+            + (f' <span class="proj" title="{esc(L["proj_t"])}">{esc(L["proj"])}</span>' if e.get("projected") else "")
+            + f'</h3><p class="v">{esc(e.get("venue"))}</p>'
             + (f'<p class="ln">{esc(line)}</p>' if line else "") + f"</div>{pic}</li>")
 
 
@@ -233,6 +238,7 @@ h2{font:400 clamp(36px,5vw,56px)/1 var(--display);color:var(--cream);text-transf
 .b-women_night,.b-women_event{color:var(--orchid);border-color:var(--orchid)}
 .spot .meta{font:600 13px/1.45 var(--sans);color:var(--sun)}
 .spot .what{font:400 15.5px/1.5 var(--sans);color:var(--ink)}
+.proj{display:inline-block;vertical-align:2px;margin-left:6px;font:600 10.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#f2b8c6;border:1px solid rgba(255,45,111,.45);border-radius:999px;padding:4px 8px;max-width:100%;overflow-wrap:anywhere}
 .src{margin-top:auto;padding-top:6px;font:500 12.5px/1.4 var(--sans);color:var(--muted);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
 .src:hover{color:var(--cream)}
 .men{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:10px 28px}

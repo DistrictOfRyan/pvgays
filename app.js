@@ -301,7 +301,7 @@
     document.querySelectorAll("#wchips .chip").forEach((c) => {
       const k = c.dataset.c, n = k ? per[k] || 0 : pool.length;
       c.querySelector(".c").textContent = n;
-      c.classList.toggle("zero", !n && k !== wCat);
+      c.classList.toggle("zero", !n && k !== wCat && k !== "women");  // the women's chip stays, at 0, so the filter is never missing (round 10)
     });
     // and each day tile counts that day's events of the type and score picked ("4 live music" on a quiet Monday)
     const perDay = {}; let all = 0;
@@ -338,11 +338,15 @@
     // a type chip still narrows a search, so the message names it and offers the way out (round-8 review: "0 matches across
     // the whole week" while Live music was on and 48 drag rows existed)
     const catName = wCat ? (wCat === "other" ? t("Other", "Otros") : CATS[wCat] || wCat) : "";
-    if (q) s.innerHTML = (wCat
+    // the message is rebuilt only when it changes: a blur re-runs this, and replacing the buttons between mousedown and
+    // click swallowed the first tap on "Search every type" and "Clear search" (round-10 review)
+    const msg = !q ? "" : (wCat
       ? t(`${any} ${any === 1 ? "match" : "matches"} for “${esc(q)}” in ${esc(catName)} this week`, `${any} ${any === 1 ? "resultado" : "resultados"} para “${esc(q)}” en ${esc(catName)} esta semana`) +
         ` <button type="button" class="clear" id="wallcats">${t("Search every type", "Buscar en todos los tipos")}</button>`
       : t(`${any} ${any === 1 ? "match" : "matches"} for “${esc(q)}” across the whole week`, `${any} ${any === 1 ? "resultado" : "resultados"} para “${esc(q)}” en toda la semana`)) +
       ` <button type="button" class="clear" id="wclear">${t("Clear search", "Borrar búsqueda")}</button>`;
+    if (q && s.dataset.msg !== msg) { s.innerHTML = msg; s.dataset.msg = msg; }
+    if (!q) s.dataset.msg = "";
     renderPicks(!!day && !narrow);
   }
   const setCat = (c) => { wCat = c; document.querySelectorAll("#wchips .chip").forEach((x) => x.setAttribute("aria-pressed", x.dataset.c === c ? "true" : "false")); };
@@ -361,7 +365,8 @@
     setCat(b.dataset.c && b.dataset.c === wCat ? "" : b.dataset.c);  // a second click on an active type turns it off
     filterWeek();
   });
-  ["#wq", "#wmin"].forEach((s) => ["input", "change"].forEach((ev) => $(s).addEventListener(ev, filterWeek)));
+  $("#wq").addEventListener("input", filterWeek);  // typing; "change" on blur only re-ran the same filter
+  ["input", "change"].forEach((ev) => $("#wmin").addEventListener(ev, filterWeek));
   filterWeek();
 
   /* ---------- new on the scene ---------- */
@@ -419,7 +424,8 @@
       (!deep || e.obscure) &&
       (!q || [e.name, e.description, e.when, e.neighborhood, e.area, L(e.area), e.day_pass, e.address, e.section, L(e.section), e.subcategory, (e.nights || []).join(" ")].join(" ").toLowerCase().includes(q)));
     // within a section: places hosting this week's picks first, then the queerest, then the busiest this week (round 9)
-    rows.sort((a, b) => order.indexOf(a.section) - order.indexOf(b.section) || (b.hot || 0) - (a.hot || 0) || b.score - a.score ||
+    // a place that hasn't opened yet follows the open ones in its section (round-10 review: The Connie, opening spring 2027, sat in the top six)
+    rows.sort((a, b) => order.indexOf(a.section) - order.indexOf(b.section) || !!a.opening - !!b.opening || (b.hot || 0) - (a.hot || 0) || b.score - a.score ||
       (b.wk || 0) - (a.wk || 0) || (a.status === "unverified") - (b.status === "unverified") || a.name.localeCompare(b.name));
     // Every card shows (no folds), grouped by section under a heading, with a jump index on top (round 5: 809 cards
     // in one run had no way to get to boats or beaches without scrolling the whole lot)

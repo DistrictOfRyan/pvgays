@@ -174,6 +174,17 @@ def fix_es(t):
     t = re.sub(r"\b(de|a) la happy hour\b", lambda m: {"de": "del", "a": "al"}[m.group(1)] + " happy hour", t)
     t = re.sub(r"\b([Ll])a happy hour\b", lambda m: ("E" if m.group(1) == "L" else "e") + "l happy hour", t)
     t = re.sub(r"\buna happy hour\b", "un happy hour", t)
+    # round-10 review: titles said "Hora feliz" under lines that say "el happy hour"; the page uses happy hour, as Mexico does
+    t = re.sub(r"\b(de|a) la hora feliz\b", lambda m: {"de": "del", "a": "al"}[m.group(1)] + " happy hour", t)
+    t = re.sub(r"\b([Ll])a hora feliz\b", lambda m: ("E" if m.group(1) == "L" else "e") + "l happy hour", t)
+    t = re.sub(r"\buna hora feliz\b", "un happy hour", t)
+    t = re.sub(r"\bHora feliz extendida\b", "Happy hour extendido", t)
+    t = re.sub(r"\bhora feliz extendida\b", "happy hour extendido", t)
+    t = re.sub(r"\bHora feliz\b", "Happy hour", t)
+    t = re.sub(r"\bhora feliz\b", "happy hour", t)
+    t = re.sub(r"\bMeet the Artist Nights\b", "Noches para conocer al artista", t)  # the gallery card's "when" (round 10)
+    t = re.sub(r"\bMeet the Artist Night\b", "Noche para conocer al artista", t)
+    t = re.sub(r"\b[Cc]lothing optional\b", lambda m: "Ropa opcional" if m.group(0)[0] == "C" else "ropa opcional", t)
     return t
 
 
@@ -456,7 +467,7 @@ def titles_es(rows):
 
 def title_es(t, cache):
     t = (t or "").strip()
-    return gloss_es(TITLE_ES.get(t) or fix_es(cache.get(t)) or t)
+    return gloss_es(fix_es(TITLE_ES.get(t)) or fix_es(cache.get(t)) or t)
 
 
 # Recurring night types and other descriptive title words, phrase by phrase (round-7 review: "Underwear Night",
@@ -497,7 +508,7 @@ def gloss_es(t, mid=False):
 
 
 TITLE_ES = {
-    "Yoga": "Clase de yoga", "Happy Hour": "Hora feliz", "Four Hours of Happy": "Cuatro horas felices",
+    "Yoga": "Clase de yoga", "Happy Hour": "Happy hour", "Four Hours of Happy": "Cuatro horas felices",
     "Rhythm on the Rocks Line Dance": "Baile en línea: Rhythm on the Rocks",
     "Monday Musical Mash-Up": "Monday Musical Mash-Up", "Monday Musical Mash-Up: Piano Bar & Open Mic": "Monday Musical Mash-Up: piano bar y micrófono abierto",
     "Jet's Public Naked Beach Tour": "Tour público a la playa nudista de Jet's",
@@ -710,6 +721,8 @@ def build_page(c):
                        "fecha publicada espera al final hasta que la tenga."),
         "HIST_KICKER": ("De Los Balcones en 1982 al centro comunitario que se queda con un espacio de antro que abrió en 1995, más "
                         "los bares que cerraron en el camino y los grupos y noches que se apagaron."),
+        "WEEK_PROJ": (f" {sum(1 for e in c['week'] if e.get('projected'))} de ellos están copiados de los programas de las dos semanas "
+                      "pasadas, porque la lista de esta semana aún no sale, y lo indican." if any(e.get("projected") for e in c["week"]) else ""),
         "EVERY_KICKER": ((f"{c['n_hh']} happy hours, " + (f"{c['n_every']} de ellos todos los días, " if c["n_every"] < c["n_hh"]
                                                    else "todos ellos a diario, ")
                           + f"y {c['n_shows']} shows y noches fijas, antes de llegar siquiera a la agenda de hoy.")
