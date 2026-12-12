@@ -56,6 +56,13 @@ def ordinals(s):
     return {n for n, rx in _ORDRE.items() if rx.search(s or "")}
 
 
+_PRICE_RX = re.compile(r"(?:mx\$|\$)\s?(\d+)|(\d+)\s*(?:pesos|mxn|usd)\b", re.I)
+
+
+def _prices(s):
+    return [a or b for a, b in _PRICE_RX.findall(s or "")]
+
+
 def number_words(s):
     return {n for n, rx in _NUMRE.items() if rx.search(s or "")}
 
@@ -77,6 +84,8 @@ Hard rules:
 4. Don't repeat the title word for word, and don't start with the venue's name.
 5. Services (health testing, counseling, nutrition, legal help, support groups, donation drives, church services):
    warm and plain, say what you get and that it's free if the item says so. No jokes about them.
+5b. If the item has happy_hour_checked, that is the verified window and special. Any price or time you mention must come
+   from it, never from the description (descriptions mix in regular menu prices).
 6. Don't tell people to bring, book, reserve, wear or RSVP anything, or to arrive at a set time, unless the item says so.
 7. La Catrina Cantina is a live music bar, Mexican cantina and cabaret, LGBT+ friendly, everyone welcome. Never call it
    a gay bar.
@@ -113,8 +122,11 @@ def problems(e, en, es, src):
             bad.append(f"{lang} length {len(s)}")
         if DASH.search(s):
             bad.append(f"{lang} dash")
-        extra = set(DIG.findall(s)) - set(DIG.findall(src))
-        srcn = {int(x) for x in DIG.findall(src)} | number_words(src)
+        hh_txt = f'{e["hh"]["window"]} {e["hh"]["deal"]}' if e.get("hh") else ""
+        extra = set(DIG.findall(s)) - set(DIG.findall(src + " " + hh_txt))
+        if hh_txt:  # a happy hour's PRICES come from its checked special, never the listing's regular menu prices
+            extra |= {x + "(price not in the checked special)" for x in set(_prices(s)) - set(_prices(hh_txt) + DIG.findall(e["hh"]["deal"]))}
+        srcn = {int(x) for x in DIG.findall(src + " " + hh_txt)} | number_words(src + " " + hh_txt)
         extra |= {str(n) + "(word)" for n in number_words(s) - srcn}
         extra |= {str(n) + "(ordinal)" for n in ordinals(s) - ordinals(src)}
         if extra:
@@ -192,7 +204,8 @@ def attach(week, force=False, workers=8, batch=16, log=print):
             def item(i, e):
                 return {"i": i, "title": e["title"], "venue": e.get("venue"), "when": e.get("time_label"),
                         "price": e.get("price") or "", "category": e.get("category"), "service": bool(e.get("service")),
-                        "description": (e.get("description") or "")[:600], "about_venue": about.get(e.get("venue", ""), "")}
+                        "description": (e.get("description") or "")[:600], "about_venue": about.get(e.get("venue", ""), ""),
+                        **({"happy_hour_checked": f'{e["hh"]["window"]}: {e["hh"]["deal"]}'} if e.get("hh") else {})}
 
             def call(chunk, note=""):
                 body = json.dumps({"items": [item(i, e) for i, e in chunk]}, ensure_ascii=False)

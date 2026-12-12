@@ -410,6 +410,13 @@ cabaret theater theatre lounge club bar resort hotel""".split())
 # gaypv's standing pages ("Drag Shows at La Noche Puerto Vallarta") and GayGuide's named show ("Queens Of The Night")
 # are one show when they sit at the same venue and the same minute and the named one is the same kind of thing.
 GEN_KIND = re.compile(r"^(?:nightly |daily |weekly )?(drag shows?|go-?go boys?|karaoke|live music) at ", re.I)
+HHT = re.compile(r"happy\s*hour", re.I)
+
+
+def same_kind(q, r):
+    """A happy hour and a party at the same bar at the same hour are two things (2026-12-11: Paco's Ranch's posada on
+    Dec 14 was folded into its daily 10pm happy hour row because both started at 10pm)."""
+    return bool(HHT.search(q["title"])) == bool(HHT.search(r["title"]))
 KIND_WORDS = {"drag": r"drag|queen|diva|show|girls|cabaret", "go": r"go-?go|boys|dancer", "kar": r"karaoke", "liv": r"music|band|live|sing"}
 
 
@@ -584,7 +591,7 @@ def main():
             close = not q["start_time"] or not r["start_time"] or abs(
                 (int(q["start_time"][:2]) * 60 + int(q["start_time"][3:])) - (int(r["start_time"][:2]) * 60 + int(r["start_time"][3:]))) <= 60
             exact = q["start_time"] and q["start_time"] == r["start_time"]
-            if same_v and (sim >= 0.6 and close or exact and names(q) & names(r) or near and kind_twin(q, r)):
+            if same_v and same_kind(q, r) and (sim >= 0.6 and close or exact and names(q) & names(r) or near and kind_twin(q, r)):
                 hit = q
                 break
         if hit:
@@ -686,7 +693,7 @@ def main():
                 vt = tokens(r["venue"]) | tokens(q["venue"])
                 a, b = tokens(q["title"]) - vt, tokens(r["title"]) - vt
                 sim = len(a & b) / max(1, min(len(a), len(b))) if a and b else 0
-                if (q["date"] == r["date"] and q["start_time"] and vkey(q["venue"]) == vkey(r["venue"])
+                if (q["date"] == r["date"] and q["start_time"] and vkey(q["venue"]) == vkey(r["venue"]) and same_kind(q, r)
                         and circ(q["start_time"], r["start_time"]) <= 15
                         and (sim >= 0.5 or GEN_KIND.match(q["title"]) or GEN_KIND.match(r["title"]))):
                     tw = q
@@ -740,6 +747,32 @@ def main():
             canon[k] = canon[max(base, key=len)]
     for r in merged:
         r["venue"] = canon.get(vkey(r["venue"]), r["venue"])
+    # Happy hours say when they start, when they end and what the specials are, or they don't run as happy hours
+    # (William, 2026-12-11). happy.py reads both from the listing first, then data/happy_hours.json.
+    import happy as HH
+    hh_table = HH.load()
+    before = len(merged)
+    kept_rows = []
+    for r in merged:
+        x = HH.for_event(r, hh_table)
+        if x and "drop" in x:
+            drops["happy hour: " + x["drop"]] += 1
+            continue
+        if x:
+            r["hh"] = {"window": x["window"], "window_es": x["window_es"], "deal": x["deal"]}
+        kept_rows.append(r)
+    merged = kept_rows
+    events_at = collections.defaultdict(list)
+    for r in merged:
+        events_at[(vkey(r["venue"]), r["date"])].append(r)
+    off = set()
+    for r in merged:
+        t = r.get("hh") and HH.find(r["venue"], hh_table)
+        if t and "special event" in t.get("days", "") and any(o is not r and not o.get("hh") and o["score"] >= 4
+                                                                 for o in events_at[(vkey(r["venue"]), r["date"])]):
+            off.add(id(r))  # Paco's Ranch: "does not apply on holidays or special events", and the posada is one
+    merged = [r for r in merged if id(r) not in off]
+    drops["happy hour: off for the bar's special event that night"] += len(off)
     # event of the week flag
     for r in merged:
         r["pick"] = False  # build_site.py marks the event of the week from data/picks/<monday>.json
@@ -753,7 +786,8 @@ def main():
     json.dump(merged, open(os.path.join(BASE, "data", "week_events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     promo = sum(v for k, v in drops.items() if "promo" in k or "non-queer" in k or "no queer basis" in k)
     json.dump({"raw": sum(len(v) for v in lanes.values()), "kept": len(merged), "promo_or_not_queer": promo,
-               "merged_duplicates": sum(v for k, v in drops.items() if k.startswith("merged duplicate")),  # both kinds, so the card adds up "lanes": {k: len(v) for k, v in lanes.items()},
+               "merged_duplicates": sum(v for k, v in drops.items() if k.startswith("merged duplicate")),
+               "hh_incomplete": sum(v for k, v in drops.items() if k.startswith("happy hour:")),  # both kinds, so the card adds up "lanes": {k: len(v) for k, v in lanes.items()},
                "drops": dict(drops)}, open(os.path.join(BASE, "data", "week_stats.json"), "w", encoding="utf-8"), indent=1)
 
     print(f"raw {sum(len(v) for v in lanes.values())} from lanes {[(k, len(v)) for k, v in lanes.items()]}")

@@ -420,11 +420,15 @@ def main():
     lane = json.load(open(lane_p, encoding="utf-8")) if os.path.exists(lane_p) else {}
     fixtures = lane.get("nightly", []) if lane.get("week") == START_.isoformat() else []
     def tag_txt(t):
-        return " ".join(w.capitalize() if re.fullmatch(r"[A-Z]{3,}", w) else w for w in re.split(r"(\s|-)", t))
-    def hh_row(r, tr=lambda x: x):
+        return "".join(w.capitalize() if re.fullmatch(r"[A-Z]{3,}", w) else w for w in re.split(r"(\s|-)", t))  # split keeps the separators
+    def _same(x):
+        return x
+
+    def hh_row(r, tr=_same):
         detail = tr(re.sub(r"^happy hour(\s*\+\s*|[,.]\s*|$)", "", r["what"].strip(), flags=re.I).strip())
         tags = "".join(f'<span class="tag">{_h.escape(tr(tag_txt(t)))}</span>' for t in r.get("tags", []))
-        tm = tr(re.sub(r"(\d{1,2}):00\s*([ap])\.?m\.?", r"\1\2m", r["time"], flags=re.I).lower())
+        tm = (r["time_es"] if tr is not _same and r.get("time_es") else
+              tr(re.sub(r"(\d{1,2}):00\s*([ap])\.?m\.?", r"\1\2m", r["time"], flags=re.I).lower()))
         return (f'<div class="hh"><span class="t">{_h.escape(tm)}</span><div><b>'
                 f'{_h.escape(" · ".join(accent(v) for v in r["venues"]))}</b>{tags}'
                 + (f'<small>{_h.escape(detail)}</small>' if detail else "") + "</div></div>")
@@ -465,13 +469,23 @@ def main():
             if BB.norm(r["venues"][0]) in show_bars:  # its shows are listed once, under shows
                 r = dict(r, what=re.split(r"\s*\+\s*", r["what"])[0])
             hh.append(r)
-        hh = sorted(hh, key=lambda r: (BB.start_time(r["time"]) or "99", ends(r["time"]), r["venues"][0]))
+        # The happy hours themselves come from data/happy_hours.json: a bar is listed only with a start, an end and a
+        # special a source names (William, 2026-12-11). The weekly list above still supplies the shows.
+        import happy as HHM
+        hh = []
+        for t in sorted(HHM.load(), key=lambda t: (t["start"], HHM.hm(t["end"]) or 1440, t["venue"])):
+            if not HHM.complete(t):
+                continue
+            s_, e_ = HHM.hm(t["start"]), HHM.hm(t["end"]) or 24 * 60
+            hh.append({"time": HHM.span(s_, e_), "time_es": HHM.span(s_, e_, "es"), "venues": [t["venue"]],
+                       "what": HHM.deal_text(t, 9), "tags": [] if t["days"] == "daily" else [t["days"]],
+                       "every_day": t.get("every_day", True)})
         shows += [{"time": "nightly" if f["time"].upper() in ("TONIGHT", "TODAY") else f["time"], "venues": f["venues"], "what": f["what"], "tags": []} for f in fixtures]
         know = [r for r in st["rows"] if r["kind"] == "standing" and "burly" not in BB.norm(" ".join(r["venues"])) and still_on(r)]
         n_hh, n_shows = len(hh), len(shows)
         # "MON-SAT", "MON-FRI", "NOT TUE": not every day, so the kicker counts them apart (2026-12-11 review)
         PART = re.compile(r"\b(MON|TUE|WED|THU|FRI|SAT|SUN)\s*-\s*(MON|TUE|WED|THU|FRI|SAT|SUN)\b|\bNOT\s+[A-Z]{3}", re.I)
-        n_every = sum(1 for r in hh if not any(PART.search(t) for t in r.get("tags", [])))
+        n_every = sum(1 for r in hh if r.get("every_day"))
         EVERY = {"hh": hh, "shows": shows, "know": know, "source": st["source"], "profile": BB.PROFILE, "row": hh_row,
                  "detail": lambda r: re.sub(r"^happy hour(\s*\+\s*|[,.]\s*|$)", "", r["what"].strip(), flags=re.I).strip(),
                  "tags": lambda r: [tag_txt(t) for t in r.get("tags", [])],
@@ -484,7 +498,9 @@ def main():
             '<div class="side"><h3 class="colh">Shows every night</h3>' + "".join(hh_row(r) for r in shows)
             + ('<h3 class="colh next">Good to know</h3>' + "".join(hh_row(r) for r in know) if know else "")
             + "</div></div>"
-            f'<p class="credit">From <a href="{_h.escape(st["source"])}" target="_blank" rel="noopener">Burly Bottom Designs</a>\' '
+            '<p class="credit">Happy hours: times and specials from each bar\'s own listing or post, checked December 11. '
+            'A bar that doesn\'t post its specials isn\'t listed. '
+            f'Shows: from <a href="{_h.escape(st["source"])}" target="_blank" rel="noopener">Burly Bottom Designs</a>\' '
             f'weekly list. They\'re a gift shop at Aquiles Serdán 265-D in Zona Romántica, and every Sunday '
             f'<a href="{BB.PROFILE}" target="_blank" rel="noopener">their Instagram</a> lists the week\'s happy hours and shows. '
             "Bars change their hours, so check with the bar before you go.</p>")

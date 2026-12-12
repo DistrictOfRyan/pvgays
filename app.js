@@ -229,7 +229,7 @@
       data-q="${esc([e.title, e.venue, e.neighborhood, e.description, e.line, CATS[e.category]].join(" ").toLowerCase())}">
       ${timeBox(e.time_label)}
       <div title="${esc(CATS[e.category] || "")}">${e.pick ? `<span class="pick">${t("Event of the week", "Evento de la semana")}</span>` : ""}${title}
-        ${e.line ? `<p class="ln">${esc(e.line)}</p>` : ""}${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
+        ${e.line ? `<p class="ln">${esc(e.line)}</p>` : ""}${e.hh ? `<div class="hhw"><b>${t("Happy hour", "Happy hour")} ${esc(e.hh.window)}</b>${e.hh.deal ? ` · ${esc(e.hh.deal)}` : ""}</div>` : ""}${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
       <div class="rt">${seahorses(e.score, e.score_reason)}${hosts.length > 1 ? `<span class="n-src" title="${t("Listed on", "Publicado en")} ${esc(hosts.join(", "))}">${t(`On ${hosts.length} calendars`, `En ${hosts.length} calendarios`)}</span>` : ""}</div></li>`;
   };
   let agendaHTML = "";

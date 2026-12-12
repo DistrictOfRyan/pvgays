@@ -55,7 +55,8 @@ def mode_features():
       };
     }"""
     r, _ = asyncio.run(run_page(js))
-    missing = [s for s in r["imgs"] if not os.path.exists(os.path.join(BASE, "docs", s))]
+    # the gallery adds a ?v= stamp so phones refetch new cards; the file on disk has no query (2026-12-11)
+    missing = [s for s in r["imgs"] if not os.path.exists(os.path.join(BASE, "docs", s.split("?")[0]))]
     touch_ok = bool(r["touch"]) and os.path.exists(os.path.join(BASE, "docs", r["touch"]))
     print({k: v for k, v in r.items() if k != "imgs"}, "gallery", len(r["imgs"]), "missing files", missing, "touch file", touch_ok)
     return r["flags"] >= 10 and r["mark"] and r["picks"] == 3 and len(r["imgs"]) == 9 and not missing and touch_ok and r["eotw"]
@@ -118,7 +119,7 @@ def get(url):
 def mode_live():
     st, _, body = get("https://pvgays.com/?v=%d" % time.time())
     html = body.decode("utf-8", "replace")
-    thumbs = re.findall(r'src="(cards/[^"]+\.webp)"', html)
+    thumbs = re.findall(r'src="(cards/[^"?]+\.webp)(?:\?[^"]*)?"', html)
     touch = re.search(r'rel="apple-touch-icon" href="([^"]+)"', html)
     ok = st == 200 and 'class="papel' in html and 'id="gallery"' in html and len(thumbs) == 9 and touch
     print("page", st, "papel", 'class="papel' in html, "gallery", 'id="gallery"' in html, "thumbs", len(thumbs), "touch", bool(touch))
