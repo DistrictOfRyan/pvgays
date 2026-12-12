@@ -106,7 +106,7 @@ def inline(s):
         out.append(f'<a href="{esc(url)}"' + (' target="_blank" rel="noopener"' if ext else "") + f">{esc(m.group(1))}</a>")
         i = m.end()
     out.append(esc((s or "")[i:]))
-    return "".join(out)
+    return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", "".join(out))  # **bold** lead-ins
 
 
 def nice_date(iso, lang):
@@ -229,6 +229,18 @@ def index_page(gs, lang):
             + footer(lang).replace("../" * L[lang]["root_rel"], root))
     return (head(lang, L[lang]["index_title"], L[lang]["index_lede"], url, SITE + L["en"]["base"], SITE + L["es"]["base"], ld, "website")
             .replace("../" * L[lang]["root_rel"], root) + f"<body>{body}</body></html>")
+
+
+def strip(lang):
+    """Homepage link row under Plan ahead, relative to that language's homepage."""
+    gs = load()
+    if not gs:
+        return ""
+    base = L[lang]["base"][len(L[lang]["home"]):]
+    label = "Long reads" if lang == "en" else "Para leer con calma"
+    links = "".join(f'<a href="{base}{g[lang]["slug"]}/">{esc(g[lang]["h1"])} {esc(g[lang]["h1em"])}</a>' for g in gs)
+    return (f'<div class="guide-strip"><span>{label}</span>{links}'
+            f'<a class="all" href="{base}">{L[lang]["all"]} \u2192</a></div>')
 
 
 def pages():
