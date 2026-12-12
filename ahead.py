@@ -1,0 +1,220 @@
+"""Months at a glance: what is already on the calendar one to four months out (2026-12-11).
+
+William, for a friend arriving in mid-January: "are there things that are CONSISTENT unchanging on the calendar? That
+maybe could be put into like FUTURE MONTHS AT A GLANCE ... for long range planning ... something he can peek at that's
+gonna be reliably there a month or so out."
+
+Nothing here is a guess. Every row is a date a source has already published for that month:
+  * The Palm Cabaret and Coco Cabaret: their own show calendars (The Events Calendar REST API), which book the season
+    months ahead.
+  * GayGuide Vallarta: its day-by-day calendar (/calendar/day?eventDayDate=), which carries the long-run shows, markets
+    and nights its venues have entered for future dates.
+  * The season calendar in data/pv_master.json (BeefDip, Bearadise and the other dated events).
+
+"Every week" means a source lists the same show at the same venue and time on at least 3 of that month's same
+weekdays (and on all but at most one of them). Everything else is a dated one-off. Happy hours, hotel deals, gift
+cards and service listings are left out; happy hours have their own section.
+
+Writes data/ahead.json. Re-reads a source page only after 3 days (cache in data/ahead_cache.json).
+"""
+import calendar
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, timedelta
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "scrapers"))
+sys.path.insert(0, HERE)
+import week as WK  # noqa: E402
+
+OUT = os.path.join(HERE, "data", "ahead.json")
+CACHE = os.path.join(HERE, "data", "ahead_cache.json")
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+GGV = "https://www.gayguidevallarta.com"
+TRIBE = [("thepalmcabaret.com", "The Palm Cabaret & Bar"), ("coco-cabaret.com", "Coco Cabaret")]
+GGV_KEEP = {"show", "live music", "party", "special event", "film screening", "sale!"}
+GGV_DROP = re.compile(r"gift certificate|high season hours|deals?\b|rapid test|appreciation day|happy hour|"
+                      r"psycholog|nutrition|consult|support group|clinic|massage|\bspa\b|menu|brunch special|"
+                      r"new season|sea turtle|whale watch", re.I)
+MONTHS = 4
+
+
+def get(u, cache, max_age_days=3):
+    c = cache.get(u)
+    if c and time.time() - c["t"] < max_age_days * 86400:
+        return c["s"], c["b"]
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=40)
+        s, b = r.status, r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        s, b = e.code, ""
+    except Exception:
+        return 0, ""
+    cache[u] = {"t": time.time(), "s": s, "b": b}
+    return s, b
+
+
+def norm(s):
+    s = html.unescape(s or "").lower().replace("&", "and")
+    s = re.sub(r"[‘’']", "", s)
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+def months_ahead(today):
+    """The next MONTHS calendar months after the one the guide's week sits in."""
+    y, m = today.year, today.month
+    out = []
+    for _ in range(MONTHS):
+        m += 1
+        if m > 12:
+            y, m = y + 1, 1
+        out.append((y, m))
+    return out
+
+
+def t24(label):
+    m = re.match(r"\s*(\d{1,2})(?::(\d\d))?\s*([ap])\.?m", label or "", re.I)
+    if not m:
+        return ""
+    h = int(m.group(1)) % 12 + (12 if m.group(3).lower() == "p" else 0)
+    return "%02d:%s" % (h, m.group(2) or "00")
+
+
+def nice(t):
+    if not t:
+        return ""
+    h, mi = int(t[:2]), t[3:5]
+    return "%d%s%s" % (h % 12 or 12, "" if mi == "00" else ":" + mi, "am" if h < 12 else "pm")
+
+
+def tribe(host, venue, start, end, cache):
+    rows, page = [], 1
+    while page < 12:
+        u = ("https://%s/wp-json/tribe/events/v1/events?start_date=%s&end_date=%s%%2023:59&per_page=50&page=%d"
+             % (host, start.isoformat(), end.isoformat(), page))
+        s, b = get(u, cache)
+        if s != 200:
+            break
+        d = json.loads(b)
+        for e in d.get("events", []):
+            title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", e["title"]))).strip()
+            rows.append({"date": e["start_date"][:10], "time": e["start_date"][11:16], "title": title, "venue": venue,
+                         "url": e["url"], "source": host})
+        if page >= d.get("total_pages", 1):
+            break
+        page += 1
+    return rows
+
+
+def ggv_days(days, cache):
+    import ggv
+    def one(d):
+        s, b = get("%s/calendar/day?eventDayDate=%s" % (GGV, d.isoformat()), cache)
+        return d, (ggv.parse_day(d.isoformat(), b) if s == 200 else [])
+    rows = []
+    with ThreadPoolExecutor(4) as ex:
+        for d, got in ex.map(one, days):
+            for r in got:
+                cat = (r.get("site_category") or "").lower()
+                title = re.sub(r"\s+", " ", html.unescape(r.get("title") or "")).strip()
+                if cat not in GGV_KEEP or GGV_DROP.search(title) or not title:
+                    continue
+                if (r.get("time_label") or "").lower().startswith("all day"):
+                    continue
+                tm = t24(r.get("time_label") or "")
+                # A night show posted before 9am is a slip on the guide: "Come Blow Your Horn - Open Mic" is listed at
+                # 7:00 am while its own blurb says 7:30 PM. Take the evening time from the listing's own text, else drop it.
+                if tm and tm < "09:00" and not re.search(r"brunch|breakfast|market|yoga|walk|tour|hike|swim", title, re.I):
+                    bm = re.search(r"\b(\d{1,2}(?::\d\d)?\s*[pP]\.?\s*[mM])", r.get("blurb") or "")
+                    if bm:
+                        tm = t24(bm.group(1).replace(" ", ""))
+                    elif re.search(r"show|drag|open mic|karaoke|concert|cabaret|bingo|party|music", title + " " + cat, re.I):
+                        continue
+                rows.append({"date": d.isoformat(), "time": tm, "title": title,
+                             "venue": html.unescape(r.get("venue") or ""), "url": "%s/calendar/event/%s" % (GGV, r["id"]),
+                             "source": "gayguidevallarta.com"})
+    return rows
+
+
+def main():
+    cache = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {}
+    wk0 = WK.window()[0]
+    months = months_ahead(wk0)
+    start = date(months[0][0], months[0][1], 1)
+    end = date(months[-1][0], months[-1][1], calendar.monthrange(*months[-1])[1])
+    days = [start + timedelta(i) for i in range((end - start).days + 1)]
+
+    rows = []
+    for host, venue in TRIBE:
+        got = tribe(host, venue, start, end, cache)
+        print(host, len(got), file=sys.stderr)
+        rows += got
+    g = ggv_days(days, cache)
+    print("gayguidevallarta.com", len(g), file=sys.stderr)
+    # the venue's own calendar wins over the guide's copy of the same show
+    own = {(r["date"], norm(r["venue"])[:8], norm(r["title"]).split(" ")[0]) for r in rows}
+    rows += [r for r in g if (r["date"], norm(r["venue"])[:8], norm(r["title"]).split(" ")[0]) not in own]
+    json.dump(cache, open(CACHE, "w", encoding="utf-8"))
+
+    master = json.load(open(os.path.join(HERE, "data", "pv_master.json"), encoding="utf-8"))
+    big = [r for r in master if r.get("kind") in ("annual_event", "dated_event") and r.get("status") == "active"
+           and r.get("date_start") and r["date_start"] <= end.isoformat() and (r.get("date_end") or r["date_start"]) >= start.isoformat()]
+
+    out = {"built": date.today().isoformat(), "sources": ["thepalmcabaret.com", "coco-cabaret.com", "gayguidevallarta.com", "pv_master season calendar"],
+           "months": []}
+    for (y, m) in months:
+        first, last = date(y, m, 1), date(y, m, calendar.monthrange(y, m)[1])
+        mrows = [r for r in rows if first.isoformat() <= r["date"] <= last.isoformat()]
+        n_wd = {wd: sum(1 for d in range(1, last.day + 1) if date(y, m, d).weekday() == wd) for wd in range(7)}
+        series = defaultdict(list)
+        for r in mrows:
+            wd = date.fromisoformat(r["date"]).weekday()
+            series[(norm(r["title"]), norm(r["venue"]), wd, r["time"])].append(r)
+        weekly, oneoff = [], []
+        for (nt, nv, wd, tm), rs in series.items():
+            dates = sorted({r["date"] for r in rs})
+            if len(dates) >= 3 and len(dates) >= n_wd[wd] - 1:
+                r0 = rs[0]
+                weekly.append({"wd": wd, "time": tm, "time_label": nice(tm), "title": r0["title"], "venue": r0["venue"],
+                               "url": r0["url"], "source": r0["source"], "dates": dates, "of": n_wd[wd]})
+            else:
+                for r in rs:
+                    oneoff.append({"date": r["date"], "time": r["time"], "time_label": nice(r["time"]), "title": r["title"],
+                                   "venue": r["venue"], "url": r["url"], "source": r["source"]})
+        # a title that is weekly on some nights is not also a one-off on the others
+        wk_titles = {(norm(w["title"]), norm(w["venue"])) for w in weekly}
+        extra = [o for o in oneoff if (norm(o["title"]), norm(o["venue"])) in wk_titles]
+        oneoff = [o for o in oneoff if (norm(o["title"]), norm(o["venue"])) not in wk_titles]
+        for w in weekly:
+            w["also"] = sorted({o["date"] for o in extra if norm(o["title"]) == norm(w["title"]) and norm(o["venue"]) == norm(w["venue"])})
+        weekly.sort(key=lambda w: (w["wd"], w["time"] or "99", w["title"]))
+        # a show booked on several scattered nights is one line with its dates, not one line per night
+        runs = defaultdict(list)
+        for o in oneoff:
+            runs[(norm(o["title"]), norm(o["venue"]))].append(o)
+        oneoff = []
+        for rs in runs.values():
+            rs.sort(key=lambda o: (o["date"], o["time"] or "99"))
+            times = sorted({o["time_label"] for o in rs if o["time_label"]})
+            oneoff.append({**rs[0], "dates": sorted({o["date"] for o in rs}), "times": times})
+        oneoff.sort(key=lambda o: (o["date"], o["time"] or "99", o["title"]))
+        bigm = sorted(({"id": r["id"], "name": r["name"], "date_start": r["date_start"], "date_end": r.get("date_end") or r["date_start"],
+                        "url": (r.get("sources") or [""])[0]}
+                       for r in big if r["date_start"] <= last.isoformat() and (r.get("date_end") or r["date_start"]) >= first.isoformat()),
+                      key=lambda b: b["date_start"])
+        out["months"].append({"ym": "%d-%02d" % (y, m), "big": bigm, "weekly": weekly, "oneoff": oneoff,
+                              "n_rows": len(mrows)})
+        print("%d-%02d: %d rows, %d weekly, %d one-off, %d big" % (y, m, len(mrows), len(weekly), len(oneoff), len(bigm)), file=sys.stderr)
+    json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return out
+
+
+if __name__ == "__main__":
+    main()

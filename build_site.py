@@ -4,6 +4,7 @@ Inputs: template.html, app.js, site/skyline.svg, data/pv_master.json, data/pv_so
 Every number in the copy below is computed from those files at build time, never typed in.
 """
 import csv
+import datetime
 import json
 import sys
 import os
@@ -27,6 +28,30 @@ def rd(*p):
 
 def js(obj):
     return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+
+
+def big_name(m, es=False):
+    """The two longest big dates that start inside the month (Bearadise and BeefDip in January), year dropped."""
+    inside = [b for b in m["big"] if b["date_start"][:7] == m["ym"]] or m["big"]
+    span = lambda b: (datetime.date.fromisoformat(b["date_end"]) - datetime.date.fromisoformat(b["date_start"])).days
+    top = sorted(inside, key=lambda b: (-span(b), b["date_start"]))[:2]
+    names = [re.sub(r"\s+20\d\d$", "", b["name"].split(" / ")[0]) for b in top]
+    return (" y " if es else " and ").join(names)
+
+
+def ahead_kicker(A, es=False):
+    """One factual line from the planner's own numbers: the first month's weekly shows and booked nights."""
+    m = A["months"][0]
+    mo = int(m["ym"][5:7])
+    big = sorted({b["name"] for b in m["big"]})
+    if es:
+        name = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"][mo - 1]
+        return (f"¿Planeas venir más adelante en la temporada? Para {name} ya hay {len(m['weekly'])} shows que se repiten cada semana "
+                f"y {len(m['oneoff'])} con fecha fija en los calendarios de los lugares" + (f", más {len(big)} fechas grandes como {big_name(m, True)}" if big else "")
+                + ". Elige un mes.")
+    return (f"Coming later in the season? {WK.MONTHS[mo - 1]} already has {len(m['weekly'])} shows running every week and "
+            f"{len(m['oneoff'])} more booked for set nights on the venues' own calendars" + (f", plus {len(big)} big dates like {big_name(m)}" if big else "")
+            + ". Pick a month.")
 
 
 def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92, colors=("var(--pink)", "var(--cream)")):
@@ -327,7 +352,18 @@ def main():
     TODAY = WK.today_pv()
     TODAY_TXT = "%s %d, %d" % (WK.MONTHS[TODAY.month - 1], TODAY.day, TODAY.year)
 
+    # Months at a glance (ahead.py): only months after this week's, only if read in the last 8 days
+    AHEAD = {}
+    ap = os.path.join(BASE, "data", "ahead.json")
+    if os.path.exists(ap):
+        A = json.load(open(ap, encoding="utf-8"))
+        wk_ym = WK.window()[0].isoformat()[:7]
+        fresh = (TODAY - datetime.date.fromisoformat(A["built"])).days <= 8
+        months = [m for m in A["months"] if m["ym"] > wk_ym and (m["weekly"] or m["oneoff"] or m["big"])]
+        if fresh and months:
+            AHEAD = {"built": A["built"], "months": months}
     config = {
+        "ahead": AHEAD,
         "preview_date": TODAY.isoformat(),
         "week_start": WK.week_start().isoformat(),
         "eotw": eotw,
@@ -409,6 +445,7 @@ def main():
         "SCORE_NOTE": "A low score isn't a knock. Plenty of twos and threes are worth a night out.",
         "DEEP_KICKER": ("What most guides skip: a first gay bar opened by a young lesbian in 1982, a trans flag crosswalk "
                         "the city refreshes every March 31, a pageant inside Independence Day. Each pick says why it's here."),
+        "AHEAD_KICKER": (ahead_kicker(AHEAD) if AHEAD else ""),
         "CAL_KICKER": ("Big weekends and annual events with confirmed dates, in order. Anything without a posted date "
                        "waits at the bottom until it has one."),
         "HIST_KICKER": ("From Los Balcones in 1982 to the community center taking over a disco space that opened in "
@@ -575,7 +612,7 @@ def main():
         tpl=rd("template.html"), page=page, data=data, week=week, sources=sources, config=config, copy=copy, URL=URL,
         WK=WK, TODAY=TODAY, whosts=whosts, wdrag=wdrag, wcomm=wcomm, wstats=wstats, live=live, multi=multi,
         n_hh=n_hh, n_shows=n_shows, n_every=n_every, EVERY=EVERY, festive=festive, STAMP=STAMP, CARD_FILES=CARD_FILES,
-        top_ids=top_ids, NAMED=NAMED, ld_event=ld_event))
+        top_ids=top_ids, NAMED=NAMED, ld_event=ld_event, ahead_kicker=ahead_kicker))
     os.makedirs(os.path.join(SITE, "es"), exist_ok=True)
     open(os.path.join(SITE, "es", "index.html"), "w", encoding="utf-8").write(es_html)
 

@@ -459,6 +459,58 @@
   };
   calHeads();
 
+  /* ---------- months at a glance: what the venues have already booked, one to four months out ---------- */
+  const AH = (CONFIG.ahead || {}).months || [];
+  if (AH.length) {
+    const ahMonth = (m) => { const [y, mo] = m.ym.split("-").map(Number); return { y, mo }; };
+    const dayList = (dates) => { // "Jan 4, 7, 9" / "4, 7, 9 ene"
+      const d0 = parseISO(dates[0]), mon = MONTHS[d0.getUTCMonth()].slice(0, 3), ds = dates.map((x) => +x.slice(8)).join(", ");
+      return ES ? `${ds} ${mon}` : `${cap(mon)} ${ds}`;
+    };
+    const range = (a, b) => (a === b ? fmtShort(parseISO(a)) : `${fmtShort(parseISO(a))} ${t("to", "al")} ${fmtShort(parseISO(b))}`);
+    const ahTab = (k) => {
+      const m = AH[k], { mo, y } = ahMonth(m);
+      return `<button class="ah-tab" role="tab" type="button" data-k="${k}" aria-selected="${k === 0}"><b>${cap(MONTHS[mo - 1])}</b>` +
+        `<span>${m.weekly.length} ${t("weekly", "semanales")} · ${m.oneoff.length} ${t("set nights", "con fecha")}${m.big.length ? ` · ${m.big.length} ${t("big dates", "fechas grandes")}` : ""}</span></button>`;
+    };
+    const ahBody = (k) => {
+      const m = AH[k], { mo, y } = ahMonth(m), mname = cap(MONTHS[mo - 1]);
+      let h = "";
+      if (m.big.length) {
+        h += `<h3 class="ah-h">${t("Big dates", "Fechas grandes")}</h3><div class="ah-big">` + m.big.map((b) =>
+          `<a class="ah-big-i" href="${esc(b.url)}" target="_blank" rel="noopener"><span class="d">${range(b.date_start, b.date_end)}</span><b>${esc(b.name)}</b></a>`).join("") + `</div>`;
+      }
+      if (m.weekly.length) {
+        h += `<h3 class="ah-h">${t(`Every week in ${mname}`, `Cada semana de ${MONTHS[mo - 1]}`)}</h3>` +
+          `<p class="ah-note">${t("Each one is on its venue's or GayGuide Vallarta's calendar on every, or all but one, of that weekday's dates this month.",
+            "Cada uno aparece en el calendario del lugar o de GayGuide Vallarta en todas, o todas menos una, de las fechas de ese día este mes.")}</p><div class="ah-wk">` +
+          DOW.map((dn, wd) => {
+            const items = m.weekly.filter((w) => w.wd === wd);
+            return `<div class="ah-day"><h4>${dn}</h4>` + (items.length ? items.map((w) =>
+              `<a class="ah-wk-i" href="${esc(w.url)}" target="_blank" rel="noopener" title="${esc(t(`Listed ${w.dates.length} of ${w.of} ${dn}s`, `En ${w.dates.length} de ${w.of} ${dn.toLowerCase()}`))}"><span class="tm">${esc(w.time_label)}</span><b>${esc(w.title)}</b><span class="vn2">${esc(w.venue)}</span></a>`).join("")
+              : `<p class="ah-note">${t("Nothing weekly listed yet.", "Nada semanal todavía.")}</p>`) + `</div>`;
+          }).join("") + `</div>`;
+      }
+      if (m.oneoff.length) {
+        h += `<h3 class="ah-h">${t("Booked for set nights", "Con fecha fija")}</h3><ul class="ah-runs">` + m.oneoff.map((o) =>
+          `<li class="ah-run"><span class="d">${dayList(o.dates)}</span><span><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a>` +
+          `<span class="vn2">${esc(o.venue)}${o.times.length ? " · " + esc(o.times.join(", ")) : ""}</span></span></li>`).join("") + `</ul>`;
+      }
+      h += `<p class="ah-src">${t(`From the venues' own calendars (The Palm Cabaret, Coco Cabaret) and GayGuide Vallarta's, read ${fmtShort(parseISO(CONFIG.ahead.built))}. Shows can still change, so check the venue's page before you book.`,
+        `De los calendarios de los propios lugares (The Palm Cabaret, Coco Cabaret) y el de GayGuide Vallarta, leídos el ${fmtShort(parseISO(CONFIG.ahead.built))}. Los shows pueden cambiar, así que revisa la página del lugar antes de reservar.`)}</p>`;
+      return h;
+    };
+    $("#ahtabs").innerHTML = AH.map((m, k) => ahTab(k)).join("");
+    $("#ahbody").innerHTML = ahBody(0);
+    $("#ahtabs").addEventListener("click", (ev) => {
+      const b = ev.target.closest(".ah-tab"); if (!b) return;
+      document.querySelectorAll(".ah-tab").forEach((x) => x.setAttribute("aria-selected", x === b ? "true" : "false"));
+      $("#ahbody").innerHTML = ahBody(+b.dataset.k);
+    });
+  } else {
+    $("#ahead").hidden = true;
+  }
+
   /* ---------- history + last call ---------- */
   const hist = DATA.filter((e) => e.kind === "history").sort((a, b) => (a.year || 9999) - (b.year || 9999));
   $("#hist").innerHTML = hist.map((e) => {

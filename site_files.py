@@ -45,6 +45,9 @@ def main():
     hosts = sorted({u.split("/")[2].replace("www.", "") for e in week for u in e["sources"]})
     today = WK.today_pv().isoformat()
     w(".nojekyll", "")
+    # Google Search Console ownership file for https://pvgays.com/ (verified 2026-12-11).
+    # Removing it un-verifies the property, so every build writes it back.
+    w("googlef8cc845c09552688.html", "google-site-verification: googlef8cc845c09552688.html")
     w("robots.txt", "User-agent: *\nAllow: /\n\n"
       + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ("GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended", "OAI-SearchBot"))
       + f"Sitemap: {URL}sitemap.xml\n")
