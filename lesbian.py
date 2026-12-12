@@ -84,6 +84,9 @@ U = {
 }
 
 
+GA4 = ('<!-- Google Analytics 4: property "PV Gays" (569401670) in the William Hunt Personal account. A measurement ID is public by design. --><script async src="https://www.googletagmanager.com/gtag/js?id=G-31TKKTYS37"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-31TKKTYS37");</script>')
+
+
 def load():
     return json.load(open(DATA, encoding="utf-8")) if os.path.exists(DATA) else {}
 
@@ -283,7 +286,7 @@ def page(lang, week, W, master, dates, tr, papel, site_url, checked):
                                                     f'<p class="checked">{L["checked"].format(d=checked)}</p>' if W.get("men_only") else ""))
         + f'<footer><div class="wrap">{L["foot"]} <a href="{L["root"] + ("" if lang == "en" else "es/")}">{L["back"]}</a></div></footer>')
     desc = L["desc"].format(dates=dates, **c)
-    return (f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8">'
+    return (f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8">' + GA4 +
             f'<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">'
             f'<title>{esc(L["title"])} · PV Gays</title><meta name="description" content="{esc(desc)}">'
             f'<link rel="canonical" href="{url}"><link rel="alternate" hreflang="en" href="{alt_en}">'
