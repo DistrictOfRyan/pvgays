@@ -285,13 +285,12 @@ TEMPLATE = [
     ('aria-label="PV Gays, back to the top"', 'aria-label="PV Gays, volver arriba"'),
     ('aria-label="Sections"', 'aria-label="Secciones"'),
     ('<a href="#week">This week</a>', '<a href="#week">Esta semana</a>'),
-    ('<a href="lesbian/">Lesbian PV</a>', '<a href="lesbianas/">PV lésbico</a>'),
+    ('<a class="nl" href="lesbian/">Lesbian PV</a>', '<a class="nl" href="lesbianas/">PV lésbico</a>'),
     ('<a href="#everyday">Every day</a>', '<a href="#everyday">Todos los días</a>'),
     ('<a href="#new">New</a>', '<a href="#new">Lo nuevo</a>'),
     ('<a href="#directory">Directory</a>', '<a href="#directory">Directorio</a>'),
     ('<a href="#deep">Deep cuts</a>', '<a href="#deep">Joyas</a>'),
-    ('<a href="#ahead">Months ahead</a>', '<a href="#ahead">Próximos meses</a>'),
-    ('<a href="#calendar">Calendar</a>', '<a href="#calendar">Calendario</a>'),
+    ('<a href="#ahead">Plan ahead</a>', '<a href="#ahead">Planea</a>'),
     ('<a href="#history">History</a>', '<a href="#history">Historia</a>'),
     ('<a href="#sources">Sources</a>', '<a href="#sources">Fuentes</a>'),
     ('<a class="flag-pill" href="#week">This week</a>', '<a class="flag-pill" href="#week">Esta semana</a>'),
@@ -390,6 +389,18 @@ DATA_FIELDS = ("description", "when", "price", "day_pass", "score_reason", "unv_
 WEEK_FIELDS = ("description", "price", "score_reason")
 
 
+TITLE_ES = {
+    "Sports on Screen": "Deportes en pantalla", "Live Music": "Música en vivo", "Free Rapid Tests": "Pruebas rápidas gratis",
+    "Psychological Support": "Apoyo psicológico", "Nutritional Consulting": "Asesoría nutricional", "Big Drag Show": "Gran show de drag",
+    "Live DJ": "DJ en vivo", "Shoe Drive": "Colecta de zapatos", "Private Spanish Class": "Clase privada de español",
+    "Half Price Wine": "Vino a mitad de precio", "Salsa Class": "Clase de salsa", "Free Slice of Pizza": "Rebanada de pizza gratis",
+    "Dark Room Open": "Cuarto oscuro abierto", "Gay Men 50+ Group": "Grupo de hombres gay de 50+",
+    "LGBTQ 12-Step Meeting": "Reunión LGBTQ de 12 pasos", "Weekend Talent Brunch": "Brunch de talentos del fin de semana",
+    "Banderas Bay Wildlife & Birdwatching Tour": "Tour de fauna y aves en Bahía de Banderas",
+    "Support Group Synchrodestiny Pride PV": "Grupo de apoyo Synchrodestiny Pride PV",
+}
+
+
 def build_page(c):
     """The Spanish page from the English build's own data. Returns (html, one-line report)."""
     import copy as _cp
@@ -455,6 +466,8 @@ def build_page(c):
             e["neighborhood"] = AREAS.get(e["neighborhood"], e["neighborhood"])
     week_es = _cp.deepcopy(week)
     for e in week_es:
+        if e.get("title") in TITLE_ES:  # a descriptive title, not a show's name (round 5: "Free Rapid Tests" next to a flyer reading PRUEBAS RÁPIDAS GRATIS)
+            e["title"] = TITLE_ES[e["title"]]
         if e.get("hh"):  # happy hour window in the page's own style, the special translated
             e["hh"] = {"window": e["hh"].get("window_es") or e["hh"]["window"], "deal": tr(e["hh"].get("deal", ""))}
         e.pop("line", None)  # the Spanish row gets the line written in Spanish, never the English one
@@ -502,7 +515,7 @@ def build_page(c):
     if E:
         row = lambda r: E["row"](r, tr)
         every = ('<div class="every"><div><h3 class="colh">Happy hours</h3>' + "".join(row(r) for r in E["hh"]) + "</div>"
-                 '<div class="side"><h3 class="colh">Shows todas las noches</h3>' + "".join(row(r) for r in E["shows"])
+                 '<div class="side"><h3 class="colh">Shows y noches fijas</h3>' + "".join(row(r) for r in E["shows"])
                  + ('<h3 class="colh next">Bueno saberlo</h3>' + "".join(row(r) for r in E["know"]) if E["know"] else "")
                  + "</div></div>"
                  '<p class="credit">Happy hours: horarios y promociones de la publicación de cada bar, revisados el 11 de diciembre. '
@@ -558,7 +571,7 @@ def build_page(c):
                         "los bares que cerraron en el camino y los grupos y noches que se apagaron."),
         "EVERY_KICKER": ((f"{c['n_hh']} happy hours, " + (f"{c['n_every']} de ellos todos los días, " if c["n_every"] < c["n_hh"]
                                                    else "todos ellos a diario, ")
-                          + f"y {c['n_shows']} shows cada noche, antes de llegar siquiera a la agenda de hoy.")
+                          + f"y {c['n_shows']} shows y noches fijas, antes de llegar siquiera a la agenda de hoy.")
                          if E else "Los happy hours fijos y los shows de cada noche en los bares."),
         "FOOTER": ("Se actualiza cada semana. Cada lugar y evento enlaza a la página pública de donde salió, así que revisa ahí "
                    "antes de ir."),
