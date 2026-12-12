@@ -92,7 +92,7 @@
   - Own pages: https://www.instagram.com/jorgesbarpv/
   - Sources: https://www.instagram.com/p/DgNl7Oswj3z/ https://www.gayguidevallarta.com/es/calendar/day https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/jorges-bar-brings-a-personal-touch-to-vallarta-nights/
 - **La Chachalaca Bar** (5/5) · Francisca Rodriguez 136 · Zona Romántica
-  - When: Happy hour every day 5 to 9pm in December; shows at 9pm with local talent, no cover (its Instagram); check-in point for Jet's naked beach tours
+  - When: Happy hour every day 5 to 9pm in December, its usual hours); shows at 9pm with local talent, no cover (its Instagram); check-in point for Jet's naked beach tours
   - Gay video bar with rooftop views near the Los Muertos pier.
   - Own pages: https://www.chachalacabar.com/ https://www.instagram.com/chachalacabar/
   - Sources: https://www.instagram.com/p/DgttIrix6w3/ https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
@@ -119,7 +119,7 @@
   - Own pages: https://blondiespv.com/ https://www.instagram.com/blondiespvbar/
   - Sources: https://www.instagram.com/p/Dgx_ademHWW/ https://gaypv.com/puerto-vallarta-gay-bars/
 - **Mr. Flamingo** (5/5) · Lázaro Cárdenas 247 · Zona Romántica
-  - When: 2pm-3am; happy hour 2-9pm
+  - When: 2pm-3am; happy hour 2-9pm, Mondays 2-7pm (its Dec 7 Instagram reel)
   - Open-air tiki bar opened January 2016 on the corner of Lázaro Cárdenas and Ignacio L. Vallarta.
   - Own pages: https://www.instagram.com/mrflamingopv/
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife
@@ -1316,7 +1316,7 @@
 - **Hotel Posada de Roger** (3/5, unverified) · Basilio Badillo 237, Zona Romántica, Emiliano Zapata, Puerto Vallarta 48380 · Zona Romántica
   - Small, gay-friendly, family-run hotel in the heart of the old town, with a pool.
   - Sources: https://queerintheworld.com/gay-resorts-in-puerto-vallarta/ https://au.trip.com/hotels/puerto-vallarta-hotel-detail-3066849/hotel-posada-de-roger
-- **Casa Terza** (5/5) · Calle Jacarandas 583, Alta Vista (postal code 48380, shared with the Zona Romántica's Emiliano Zapata), five minutes from the Zona Romántica · Zona Romántica
+- **Casa Terza** (5/5) · Calle Jacarandas 583, Alta Vista (postal code 48380, shared with the Zona Romántica's Emiliano Zapata), five minutes from the Zona Romántica · Alta Vista
   - When: Year-round; hosts LGBTQ+ women's events, including the Soul y Alma Women's Weekend each November
   - A modern 9-studio villa near the Zona Romántica, owned and run by queer women, with three terraces, each on its own level, and a pool. It centers LGBTQ+ women and Black women travelers, takes groups of up to 18, and opens its pool for community events like floating sound baths.
   - Own pages: https://casaterzapv.com/en https://www.instagram.com/casaterzapv/
@@ -1801,9 +1801,9 @@
   - Gallery opened in 2018 by David Brown and Santiago Redmond, a gay couple from Chicago known as the Art Boys. On the 2025 to 26 ArtWalk route.
   - Sources: https://outxout.com/venue/galeriabrownepuertovallarta https://outandaboutpv.com/photos-vallarta-artwalk-kicks-off-2025-2026-season/
 - **Galleria Dante** (4/5) · Basilio Badillo, restored colonial hacienda · Zona Romántica
-  - When: Hosts Meet the Artists evenings, often Saturdays 6 to 9pm during the South Side Shuffle; the El Centro Wednesday Art Walk is a separate event.
-  - Long-running gallery described as gay-owned and central to the Wednesday art walk.
-  - Sources: https://outandaboutpv.com/antonio-barcena-headlines-meet-the-artists-at-galleria-dante/ https://outxout.com/venue/galleriadantepuertovallarta
+  - When: Meet the Artist Nights every other Friday, 6 to 9pm, from Oct 30, 2026 to Apr 16, 2027, free, no reservation (GayPV); GayPV says to confirm each date on the gallery's own calendar.
+  - Long-running gallery on Basilio Badillo, described as gay-owned, with Di Vino Dante's wine and tapas in the same building.
+  - Sources: https://gaypv.com/event-calendar/arts-culture/meet-the-artist-night-at-galleria-dante/ https://outandaboutpv.com/antonio-barcena-headlines-meet-the-artists-at-galleria-dante/ https://outxout.com/venue/galleriadantepuertovallarta
 - **La Gata Foro Bar** (4/5, deep cut) · Matamoros 869-A, near Allende · Centro
   - When: Event nights; check venue
   - Downtown cabaret and theater founded in 2015 by Coral Arroyo, with Spanish-language plays, stand-up, poetry and film, programmed mainly for Mexicans, tourists welcome. Hosted Conversatrans and the Noche de Lenchas anniversary.
@@ -3689,7 +3689,7 @@
   - Thursday evening market on the Marina Vallarta boardwalk with art and craft booths.
   - Sources: https://visitpuertovallarta.com/blog/these-three-seasonal-farmers-markets-bring-puerto-vallarta-to-life https://visitpuertovallarta.com/events/art-market-marina-vallarta-2025-2026
 - **The Gear Shop by STUDS** (5/5) · Basilio Badillo 283, Zona Romántica · Zona Romántica
-  - The gear shop of STUDS, the men-only bear and leather bar on Basilio Badillo. STUDS also lists its gear for sale on its own website.
+  - The gear shop of STUDS, the bear and leather bar on Basilio Badillo that GayPV calls men-only outside happy hour (3 to 8pm daily) and Monday and Tuesday nights until 10pm. STUDS also lists its gear for sale on its own website.
   - Own pages: https://studsbarpv.com.mx/
   - Sources: https://gaypv.com/places/shopping/the-gear-shop-by-studs/ https://studsbarpv.com.mx/
 - **Mercado Ollin** (2/5) · Lázaro Cárdenas 205, Zona Romántica · Zona Romántica
