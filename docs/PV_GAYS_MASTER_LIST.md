@@ -3013,7 +3013,7 @@
   - Sources: https://outandaboutpv.com/vallarta-gay-community-center-introduces-peer-support-group-for-older-gay-men/
 - **Gay+ Mixers (Out & About PV)** (5/5) · Rotating bars, hotels and galleries in Zona Romántica, Centro and Versalles · Versalles & 5 de Diciembre
   - When: Tuesdays 6-8pm, Sept 29, 2026 to May 25, 2027; Dec 22 at Pool Club at Casa Cúpula, Dec 29 at Cheeky Lounge
-  - Free weekly social mixer rotating through bars and restaurants. Dec 8 The Red Door, Dec 15 Poncho Davalos, Jan 5 Lalo Karaoke Bar, Jan 12 Villa Seville, Jan 19 Bruma. Full venue list on the Out & About PV article.
+  - Free weekly social mixer rotating through bars and restaurants. Dec 8 The Red Door, Dec 15 a first look at The Connie (hosted by realtor Poncho Davalos), Jan 5 Lalo Karaoke Bar, Jan 12 Villa Seville, Jan 19 Bruma. Full venue list on the Out & About PV article.
   - Own pages: https://www.instagram.com/outandaboutpv
   - Sources: https://outandaboutpv.com/gay-mixers-mark-five-years-with-biggest-lineup-yet-36-mixers-15-new-venues/ https://visitpuertovallarta.com/events/puerto-vallarta-gay-mixers-2026
 - **LGBTQ+ Game Night Group (Meetup)** (5/5) · Venue varies: La Catrina Cantina (Lázaro Cárdenas 315B) or the organizer's home in Cinco de Diciembre · Versalles & 5 de Diciembre
