@@ -112,22 +112,7 @@
   const wById = Object.fromEntries(WEEK.map((e) => [e.id, e]));
 
 
-  /* long lists open short, with one button to show the rest */
-  function fold(box, sel, keep, label, after) {
-    const items = [...box.querySelectorAll(sel)];
-    if (items.length <= keep + 2) return;
-    const btn = document.createElement("button");
-    btn.className = "more"; btn.type = "button";
-    let opened = false;
-    const apply = () => {
-      items.forEach((el, k) => { el.hidden = !opened && k >= keep; });
-      if (after) after();
-      btn.textContent = opened ? t("Show fewer", "Ver menos") : `${label} (${items.length - keep} ${t("more", "más")})`;
-      btn.setAttribute("aria-expanded", opened ? "true" : "false");
-    };
-    btn.addEventListener("click", () => { opened = !opened; apply(); if (!opened) box.scrollIntoView({ block: "start" }); });
-    box.after(btn); apply();
-  }
+  /* every list shows in full: no Show more / Show fewer (William, 2026-12-11: "it hides some events") */
 
   /* ---------- stats: computed from the data, never typed in ---------- */
   const stat = (n, l) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`;
@@ -230,7 +215,7 @@
       ${timeBox(e.time_label)}
       <div title="${esc(CATS[e.category] || "")}">${e.pick ? `<span class="pick">${t("Event of the week", "Evento de la semana")}</span>` : ""}${title}
         ${e.line ? `<p class="ln">${esc(e.line)}</p>` : ""}${e.hh ? `<div class="hhw"><b>${t("Happy hour", "Happy hour")} ${esc(e.hh.window)}</b>${e.hh.deal ? ` · ${esc(e.hh.deal)}` : ""}</div>` : ""}${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
-      <div class="rt">${seahorses(e.score, e.score_reason)}${hosts.length > 1 ? `<span class="n-src" title="${t("Listed on", "Publicado en")} ${esc(hosts.join(", "))}">${t(`On ${hosts.length} calendars`, `En ${hosts.length} calendarios`)}</span>` : ""}</div></li>`;
+      <div class="rt">${e.img ? `<a class="th" href="${esc(e.img_src)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/${esc(e.img)}" alt="" loading="lazy" decoding="async" width="64" height="64"></a>` : ""}${seahorses(e.score, e.score_reason)}${hosts.length > 1 ? `<span class="n-src" title="${t("Listed on", "Publicado en")} ${esc(hosts.join(", "))}">${t(`On ${hosts.length} calendars`, `En ${hosts.length} calendarios`)}</span>` : ""}</div></li>`;
   };
   let agendaHTML = "";
   for (const { d, iso, i } of days) {
@@ -248,9 +233,9 @@
       const list = groups.get(b);
       const rank = new Map(list.slice().sort(strength).map((e, k) => [e.id, k]));
       agendaHTML += `<div class="blk" data-blk="${iso}|${b}"><div class="block-h">${b}${SPAN[b] ? `<span>${SPAN[b]}</span>` : ""}</div><div><ul class="evlist">` +
-        list.map((e) => evRow(e, rank.get(e.id), dayRank.get(e.id))).join("") + `</ul><button class="blk-more" type="button" aria-expanded="false" hidden></button></div></div>`;
+        list.map((e) => evRow(e, rank.get(e.id), dayRank.get(e.id))).join("") + `</ul></div></div>`;
     }
-    agendaHTML += (groups.size ? `<button class="day-more" type="button" data-go="${iso}" hidden>${t(`All ${rows.length} ${DOW[i]} events`, `Los ${rows.length} eventos del ${DOW[i].toLowerCase()}`)}</button>` : `<p class="empty">${t("Nothing listed yet.", "Todavía no hay nada.")}</p>`) + "</div>";
+    agendaHTML += (groups.size ? "" : `<p class="empty">${t("Nothing listed yet.", "Todavía no hay nada.")}</p>`) + "</div>";
   }
   $("#agenda").innerHTML = agendaHTML + `<p class="empty" id="wnone" hidden>${t("Nothing matches. Loosen a filter.", "Nada coincide. Quita algún filtro.")}</p>`;
 
@@ -274,16 +259,13 @@
       }).join("");
   }
 
-  /* ---------- filters: a day opens short (the best of each time block), "show all" opens a block ---------- */
-  const open = new Set();
+  /* ---------- filters: a day, a type, a score and a search narrow the list; nothing is folded away ---------- */
   function filterWeek() {
     const q = $("#wq").value.trim().toLowerCase(), min = +$("#wmin").value;
     // filters stack: a day, then a type, then a score (2026-12-11: picking "Live music" used to drop the day you'd picked).
     // Only a search reaches across the whole week.
     const day = q ? "" : wDay;
     const narrow = !!(q || wCat || min);
-    const allWeek = !day && !narrow; // the whole week opens as each day's best three, with a door into each day
-    const limit = 6;
     // one state at a time: while searching, no day tile is selected
     document.querySelectorAll(".day-tab").forEach((t) => t.setAttribute("aria-selected", !q && t.dataset.d === wDay ? "true" : "false"));
     // each type chip counts what it would show for the day and score already picked
@@ -313,33 +295,16 @@
         const lis = [...blk.querySelectorAll("[data-week-event]")];
         const hits = lis.filter((li) => (!day || li.dataset.d === day) && (!wCat || catOf(li.dataset.c) === wCat) && +li.dataset.s >= min && (!q || li.dataset.q.includes(q)));
         total += hits.length;
-        let keep;
-        if (allWeek) keep = new Set(hits.filter((li) => +li.dataset.dr < 3));
-        else {
-          const full = narrow || open.has(blk.dataset.blk) || hits.length <= limit + 1;
-          keep = new Set(full ? hits : hits.slice().sort((a, b) => a.dataset.r - b.dataset.r).slice(0, limit));
-        }
+        const keep = new Set(hits);
         lis.forEach((li) => { li.hidden = !keep.has(li); });
-        const btn = blk.querySelector(".blk-more");
-        const canFold = !narrow && !allWeek && hits.length > limit + 1;
-        btn.hidden = !canFold;
-        if (canFold) {
-          const name = blk.dataset.blk.split("|")[1].toLowerCase();
-          const expanded = open.has(blk.dataset.blk);
-          btn.setAttribute("aria-expanded", expanded ? "true" : "false");
-          btn.textContent = expanded ? t("Show fewer", "Ver menos") : (name === NOTIME.toLowerCase() ? t(`Show all ${hits.length} without a time`, `Ver los ${hits.length} sin hora`)
-            : t(`Show all ${hits.length} ${name} events`, `Ver los ${hits.length} eventos ${name === "al atardecer" ? name : "de la " + name}`));
-        }
         blk.hidden = !keep.size; n += keep.size;
       });
-      const more = dayEl.querySelector(".day-more");
-      if (more) more.hidden = !allWeek;
       const cnt = dayEl.querySelector("h3 .n"), tot = +cnt.dataset.total, hd = dayEl.querySelector("h3 .hd");
       cnt.textContent = narrow ? `${n} ${t("of", "de")} ${tot}` : `${tot} ${t("events", "eventos")}`;
       const picked = !!day && !narrow && ((CONFIG.day_picks || {})[day] || []).length > 0 && dayEl.dataset.day === day;
       if (!hd.dataset.orig) hd.dataset.orig = hd.innerHTML;
       hd.innerHTML = picked ? t(`The full ${esc(dayEl.dataset.dow)} list`, `La lista completa del ${esc(dayEl.dataset.dow.toLowerCase())}`) : hd.dataset.orig;
-      dayEl.hidden = !n; any += allWeek ? total : n;
+      dayEl.hidden = !n; any += n;
     });
     $("#wnone").hidden = any > 0;
     const s = $("#wsearching");
@@ -349,14 +314,6 @@
     renderPicks(!!day && !narrow);
   }
   $("#wsearching").addEventListener("click", (ev) => { if (ev.target.closest("#wclear")) { $("#wq").value = ""; filterWeek(); $("#wq").focus(); } });
-  $("#agenda").addEventListener("click", (ev) => {
-    const go = ev.target.closest(".day-more");
-    if (go) { wDay = go.dataset.go; filterWeek(); $("#days").scrollIntoView({ block: "start" }); return; } // land on the tiles, the day's three right below
-    const b = ev.target.closest(".blk-more"); if (!b) return;
-    const key = b.closest(".blk").dataset.blk;
-    if (open.has(key)) open.delete(key); else open.add(key);
-    filterWeek();
-  });
   $("#days").addEventListener("click", (ev) => {
     const b = ev.target.closest(".day-tab"); if (!b) return;
     wDay = b.dataset.d;
@@ -418,8 +375,6 @@
       <p>${esc(brief(e.description, 230))}</p>${ownLinks(e)}
       <div class="foot">${tags}${srcLinks(e.sources, 2)}</div></article>`;
   }
-  const PAGE = innerWidth < 700 ? 10 : 24;
-  let shown = PAGE;
   function render() {
     const q = $("#q").value.trim().toLowerCase(), hood = $("#hood").value, min = +$("#minsh").value;
     const deep = $("#deeponly").checked;
@@ -433,18 +388,15 @@
       for (let k = 0; dealt.length < rows.length; k++) piles.forEach((p) => p[k] && dealt.push(p[k]));
       rows.splice(0, rows.length, ...dealt);
     }
-    $("#grid").innerHTML = rows.length ? rows.slice(0, shown).map(card).join("") : `<div class="empty">${t("Nothing matches. Loosen a filter.", "Nada coincide. Quita algún filtro.")}</div>`;
-    $("#more").hidden = rows.length <= shown;
-    $("#more").textContent = t(`Show more (${rows.length - shown} left)`, `Ver más (quedan ${rows.length - shown})`);
+    $("#grid").innerHTML = rows.length ? rows.map(card).join("") : `<div class="empty">${t("Nothing matches. Loosen a filter.", "Nada coincide. Quita algún filtro.")}</div>`;
   }
   $("#chips").addEventListener("click", (ev) => {
     const b = ev.target.closest(".chip"); if (!b) return;
-    active = b.dataset.s; shown = PAGE;
+    active = b.dataset.s;
     document.querySelectorAll("#chips .chip").forEach((c) => c.setAttribute("aria-pressed", c === b ? "true" : "false"));
     render();
   });
-  ["#q", "#hood", "#minsh", "#deeponly"].forEach((s) => $(s).addEventListener("input", () => { shown = PAGE; render(); }));
-  $("#more").addEventListener("click", () => { shown += PAGE; render(); });
+  ["#q", "#hood", "#minsh", "#deeponly"].forEach((s) => $(s).addEventListener("input", render));
   $("#grid").addEventListener("click", (ev) => { // "Unconfirmed" opens its reason in place
     const t = ev.target.closest(".tag.unv[data-why]"); if (!t) return;
     const card = t.closest(".card"), had = card.querySelector(".unv-why");
@@ -505,7 +457,7 @@
     });
     if (head) head.hidden = !seen;
   };
-  fold($("#cal"), ".cal-i", 12, t("Show the whole season", "Ver toda la temporada"), calHeads);
+  calHeads();
 
   /* ---------- history + last call ---------- */
   const hist = DATA.filter((e) => e.kind === "history").sort((a, b) => (a.year || 9999) - (b.year || 9999));
@@ -529,9 +481,6 @@
     : `<div class="hi"><div class="y${closedYear(e) ? "" : " dim"}">${esc(closedYear(e) || t("Closed", "Cerró"))}</div>
     <div><h4>${esc(e.name)}</h4><p>${esc(e.description)}</p>${srcLinks(e.sources, 2)}</div></div>`).join("");
 
-  fold($("#hist"), ".hi", 8, t("Show the whole story", "Ver toda la historia"));
-  fold($("#closed"), ".hi", 8, t("Show every last call", "Ver todos los cierres"));
-  fold($("#deepgrid"), ".cut", 10, t("Show all the deep cuts", "Ver todas las joyas"));
 
   /* ---------- sources ---------- */
   $("#src-kicker").textContent = CONFIG.src_kicker;
@@ -542,7 +491,6 @@
     <a href="${esc((CONFIG.feed_urls || {})[h] || "https://" + h + "/")}" target="_blank" rel="noopener">${esc(nameFor(h))}<small>${esc(h)}</small></a><b>${n}</b></div>`).join("");
   $("#dirsrc").innerHTML = SOURCES.slice().sort((a, b) => a.name.localeCompare(b.name)).map((s) =>
     `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}<span>${esc(host(s.url))}</span></a>`).join("");
-  fold($("#dirsrc"), "a", 12, t("Show every source", "Ver todas las fuentes"));
 
   /* ---------- back to top, once the hero is out of view ---------- */
   const tt = $("#totop");
