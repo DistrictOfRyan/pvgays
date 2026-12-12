@@ -25,6 +25,36 @@ import unicodedata
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(BASE, "data", "lines.json")
+
+# One price format site-wide (round-6 review): MX$ for pesos, US$ for dollars, and fee-inclusive
+# Eventbrite decimals stay in the labeled price tag, never in the line.
+N = r"\d[\d,]*"
+D = N + r"(?:\.\d\d)?"
+FEE = re.compile(r"(?:,\s*|\s+|^)(?:for |por |de |desde |at |a )?\$?" + N + r"\.\d\d(?:\s*(?:to|a|-)\s*\$?" + N + r"\.\d\d)?\s*(?:USD|MXN)\b", re.I)
+RANGE_MX = re.compile(r"\$?(" + D + r")\s*(to|a|-)\s*\$?(" + D + r")\s*(?:MXN|pesos)\b", re.I)
+ONE_MX = re.compile(r"(?<![\w$.,])\$?(" + D + r")\s*(?:MXN|pesos)\b", re.I)
+RANGE_US = re.compile(r"\$?(" + D + r")\s*(to|a|-)\s*\$?(" + D + r")\s*USD\b")
+ONE_US = re.compile(r"(?<![\w$.,])\$?(" + D + r")\s*USD\b")
+def price_norm(s, fee=False, default=None):
+    """One price form: MX$ for pesos, US$ for dollars. Text with no price comes back untouched.
+    fee=True drops fee-inclusive cents (event lines only; the labeled price tag keeps them).
+    A bare $ takes the currency its own string names; with none named it takes `default` (or stays)."""
+    if not s or not re.search(r"\d\s*(?:MXN|USD|pesos)\b|\$\d", s, re.I):
+        return s
+    usd = bool(re.search(r"\bUSD\b|\bdollars?\b|\bDlls\b", s, re.I)); mxn = bool(re.search(r"\bMXN\b|\bpesos\b", s, re.I))
+    bare = "US$" if usd and not mxn else "MX$" if mxn and not usd else None if (usd or mxn) else {"US": "US$", "MX": "MX$"}.get(default)
+    t = FEE.sub("", s) if fee else s
+    cut = t != s
+    t = RANGE_MX.sub(lambda m: f"MX${m[1]}{'-' if m[2] == '-' else ' ' + m[2] + ' '}MX${m[3]}", t)
+    t = ONE_MX.sub(lambda m: f"MX${m[1]}", t)
+    t = RANGE_US.sub(lambda m: f"US${m[1]}{'-' if m[2] == '-' else ' ' + m[2] + ' '}US${m[3]}", t)
+    t = ONE_US.sub(lambda m: f"US${m[1]}", t)
+    if bare:
+        t = re.sub(r"(?<![A-Za-z$])\$(?=\d)", bare, t)
+    if cut:  # tidy only where a fee clause came out
+        t = re.sub(r"\s+([.,])", r"\1", t); t = re.sub(r",\s*\.", ".", t); t = re.sub(r"^[.,]\s*", "", t).strip()
+    return t
+
 sys.path.insert(0, BASE)
 
 BANNED = re.compile(r"\b(vibes?|vibrant|unforgettable|don'?t miss|must[- ]see|elevate[sd]?|immerse|nestled|hidden gem|"
@@ -190,7 +220,7 @@ def attach(week, force=False, workers=8, batch=16, log=print):
         k, src = key(e), source_text(e, about)
         c = cache.get(k)
         if c and not force and not problems(e, c.get("en"), c.get("es"), src):
-            e["line"], e["line_es"] = c["en"], c["es"]
+            e["line"], e["line_es"] = (price_norm(c[k], True, "US" if "USD" in str(e.get("price") or "") else "MX") for k in ("en", "es"))
             kept += 1
         else:
             todo.append(e)
@@ -268,7 +298,7 @@ def attach(week, force=False, workers=8, batch=16, log=print):
         if "line" not in e and key(e) in cache:
             c = cache[key(e)]
             if not problems(e, c.get("en"), c.get("es"), source_text(e, about)):
-                e["line"], e["line_es"] = c["en"], c["es"]
+                e["line"], e["line_es"] = (price_norm(c[k], True, "US" if "USD" in str(e.get("price") or "") else "MX") for k in ("en", "es"))
     have = sum(1 for e in week if e.get("line"))
     return f"lines {have}/{len(week)} (cached {kept}, new {wrote}, dropped {dropped}{' ' + json.dumps(reasons) if reasons else ''})"
 

@@ -250,11 +250,14 @@ def master_index():
     data = json.load(open(os.path.join(BASE, "data", "pv_master.json"), encoding="utf-8"))
     idx = []
     for e in data:
-        if e.get("kind") == "history" or e.get("status") == "closed":
+        if e.get("kind") == "history" or e.get("status") in ("closed", "merged"):
             continue
         AREA[e["name"]] = hood(e.get("neighborhood") or e.get("area") or "", e.get("address") or "")
         if e.get("kind") in PLACE_KINDS:
-            for nm in {e["name"], e.get("venue_label") or "", e.get("short_name") or ""}:
+            # "Diablos & Daddies (Diablitos Cantina)": the name in brackets is the same room under its other name
+            alts = [a for a in re.findall(r"\(([^()]+)\)", e["name"])  # a business's other name, never a place it sits in
+                    if re.search(r"(?i)\b(cantina|bar|club|cabaret|lounge|caf[eé]|restaurante?|sauna|disco|antro)\b", a)]
+            for nm in {e["name"], e.get("venue_label") or "", e.get("short_name") or "", *alts}:
                 k = vkey(re.sub(r"\(.*?\)", "", nm))
                 if len(k) >= 4:
                     idx.append((k, e["score"], e["name"], "place"))
@@ -332,9 +335,25 @@ def queer_text(s):
     return bool(QUEER.search(s2))
 
 
+_WOMEN_RUN = None
+
+
+def women_run_venues():
+    """Venues run by queer women (data/women_pv.json): a night there is a women's night on every page (round 7:
+    the women's page counted COSMOSIS at Elixir and the home page's women filter didn't)."""
+    global _WOMEN_RUN
+    if _WOMEN_RUN is None:
+        W = json.load(open(os.path.join(BASE, "data", "women_pv.json"), encoding="utf-8"))
+        _WOMEN_RUN = {n.lower() for x in W.get("spots", []) if x.get("women_focus") in ("lesbian_owned", "women_owned")
+                      for n in [x["name"]] + x.get("aliases", [])}
+    return _WOMEN_RUN
+
+
 def category(e, text):
     t = text.lower()
     if re.search(r"lesbian|sapphic|s[aá]fica|lenchas|women'?s night|queer women|girls'? night", t):
+        return "women"
+    if (e.get("venue") or "").lower() in women_run_venues():
         return "women"
     if re.search(r"\btrans(gender)?\b|nonbinary|non-binary|muxe", t):
         return "trans"
@@ -343,8 +362,10 @@ def category(e, text):
     if re.search(r"fundrais|benefit|toy drive|donat|charity", t):
         return "charity"
     title = (e.get("title") or "").lower()
+    # a concert that invites the room to sing along is still a concert (round 7: "Branden & James" filed under games)
+    concert = e.get("site_category") in ("Live Music", "Concert") or (e.get("category_hint") or "") == "music"
     if re.search(r"game night|trivia|bingo|jeopardy|karaoke|tournament", t) or re.search(r"sing.?along|showtune", title) \
-            or (re.search(r"sing.?along|showtunes?|music videos?", t) and "starring" not in t):
+            or (re.search(r"sing.?along|showtunes?|music videos?", t) and "starring" not in t and not concert):
         return "games"
     if re.search(r"\bnfl\b|sports on screen|football|game day|\bufc\b", t):
         return "bar"
@@ -368,8 +389,8 @@ def category(e, text):
         return "arts"
     if re.search(r"conversation club|language exchange|lessons?\b|workshop|\bclass(es)?\b", t):
         return "classes"
-    if re.search(r"\b(voice|singer|sings|band|blues|jazz|live music|concert|musical|motown|piano|guitar|acoustic|"
-                 r"open mic|open stage|trio|mariachi|unplugged|reimagined)\b", t):
+    if re.search(r"\b(voice|vocals|singer|sings|band|blues|jazz|live music|concert|musical|motown|piano|guitar|acoustic|"
+                 r"open mic|open stage|trio|mariachi|unplugged|reimagined|r ?& ?b)\b", t):
         return "music"
     if re.search(r"brunch|dinner|lunch|breakfast", title) or (re.search(r"brunch|dinner|lunch|breakfast", t)
                                                                 and not re.search(r"taking over|takeover|perform", t)):
@@ -724,12 +745,16 @@ def main():
     merged = keep
     # When the venue's own page states the time, it wins over every listing. Blue Chairs' events page (read 2026-12-11):
     # "Sunday Drag Brunch: Every Sunday from 9:00 AM to 2:00 PM"; GayPV lists 10 AM and Months at a glance said 9 (round-6 review).
-    OWN_TIME = [(re.compile(r"blue chairs", re.I), re.compile(r"drag brunch", re.I), "09:00")]
+    # Re-read 2026-12-11 for the round-7 review: still "Every Sunday from 9:00 AM to 2:00 PM with live drag shows".
+    OWN_TIME = [(re.compile(r"blue chairs", re.I), re.compile(r"drag brunch", re.I), "09:00", "https://www.bluechairs.com/events/")]
     for r in merged:
-        for vrx, trx, t in OWN_TIME:
-            if vrx.search((r.get("venue") or "") + " " + r["title"]) and trx.search(r["title"]) and r["start_time"] != t:
-                r["start_time"], r["time_label"] = t, label(t)
-                drops["(kept) start time taken from the venue's own page"] += 1
+        for vrx, trx, t, own in OWN_TIME:
+            if vrx.search((r.get("venue") or "") + " " + r["title"]) and trx.search(r["title"]):
+                if own not in r["sources"]:  # the reader can open the page the time came from
+                    r["sources"] = [own] + r["sources"]
+                if r["start_time"] != t:
+                    r["start_time"], r["time_label"] = t, label(t)
+                    drops["(kept) start time taken from the venue's own page"] += 1
     # A low-scored tour or class that runs every day ("Banderas Bay Wildlife & Birdwatching Tour" ALL DAY, "9 AM Private
     # Spanish Class") is listed once, on its first day, instead of opening all seven days (2026-12-11 third review).
     runs = collections.defaultdict(list)

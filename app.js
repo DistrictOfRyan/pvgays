@@ -119,14 +119,14 @@
   const stat = (n, l) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`;
   $("#stats").innerHTML =
     stat(new Set(WEEK.map((e) => e.venue.toLowerCase())).size, t("venues this week", "lugares esta semana")) +
-    stat(WEEK.filter((e) => e.score >= 5).length, t("súper gay nights", "noches súper gay")) +
+    stat(WEEK.filter((e) => e.score >= 5).length, t("totally gay events", "eventos totalmente gay")) + // the scale's own name for a five (round-7 review)
     stat(live.length, t("places in the directory", "lugares en el directorio")) +
     stat(live.filter((e) => e.obscure).length, t("deep cuts in the directory", "joyas escondidas en el directorio")); // the same set "Deep cuts only" shows (round-6 review: 53 vs 20)
 
   /* ---------- event of the week, laid out like the cover card ---------- */
   const E = CONFIG.eotw;
   // the women's page is one tap from the places a reader looks for it (round-6 review: only the 7th nav item linked it)
-  const LZ_LINK = `<a class="lz-more" href="${t("lesbian/", "lesbianas/")}">${t("More for women: Lesbian PV", "Más para mujeres: Lesbian PV")} →</a>`;
+  const LZ_LINK = `<a class="lz-more" href="${t("lesbian/", "lesbianas/")}">${t("More for women: Lesbian PV", "Más para mujeres: PV lésbico")} →</a>`;
   if (E) {
     $("#eotw").innerHTML = `<div class="eotw"><span class="badge">${t("Event of the week", "Evento de la semana")}</span><div class="l"><h3>${titled(E.name)}</h3>
       <div class="when">${esc(E.where)} · ${esc(E.when)}</div><p class="d">${esc(E.description)}</p>
@@ -185,6 +185,7 @@
     });
   };
   const fz = (x) => String(x || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, "").trim();
+  const VIMG = {}; WEEK.forEach((e) => { if (e.img && !VIMG[fz(e.venue)]) VIMG[fz(e.venue)] = e; }); // a venue's picture from another night this week
   // Drop a trailing venue name ("Monday Disco Night Studs" -> "Monday Disco Night"), never a real part of the title.
   // Round 5 caught the old rule cutting "The Girls From Paco's Ranch" to "The Girls From": now the tail has to BE the
   // venue (or its short name), and the title that's left can't end on a dangling word or an open bracket.
@@ -214,7 +215,7 @@
   };
   // "Meet The Artist Night" -> "Meet the Artist Night", but a word right after a colon or dash keeps its capital
   // ("Freddie: A Legendary Tribute", as The Palm prints it)
-  const smallWords = (t) => t.replace(/(\S)\s+(At|Of|And|In|On|With|For|To|A|The)\s+(?=\S)/g, (w, a, b) => (/[:\-–—|(!?]/.test(a) ? w : `${a} ${b.toLowerCase()} `))
+  const smallWords = (t) => t.replace(/(\S)\s+(At|Of|And|In|On|With|For|To|A|The)\s+(?=\S)/g, (w, a, b) => (/[:\-–—|(!?&]/.test(a) ? w : `${a} ${b.toLowerCase()} `)) // '&' keeps band names: 'Mama Tits & The Underwires'
     .replace(/([!?]\s+)([a-z])/g, (w, a, b) => a + b.toUpperCase()); // "Absolutely Divine! The Legendary..." (round-6 review)
   const splitTitle = (t, venue) => { // "Ladies Night. 2x1 Wings, 3x2 Beer 8-9" -> a clean name, and the deal as the detail line
     t = smallWords(dropVenue(tidy(ACCENT.reduce((s, [a, b]) => s.replace(a, b), String(t || ""))), venue));
@@ -226,7 +227,8 @@
     let price = String(e.price || "");
     if (/^\$[\d,]+(\.\d\d)?(-\$[\d,]+(\.\d\d)?)? (MXN|USD)$/.test(price) && e.sources.some((u) => /eventbrite/.test(u)) &&
         (/\.\d\d/.test(price) || +price.replace(/[^\d]/g, "").slice(0, 6) % 5)) price += t(" with fees (Eventbrite)", " con cargos (Eventbrite)");
-    price = price.replace(/ (MXN|USD)\b/g, "\u00a0$1"); // "$757 MXN" never splits across lines
+    price = price.replace(/\$([\d,]+(?:\.\d\d)?)(?:-\$([\d,]+(?:\.\d\d)?))? (MXN|USD)\b/g, (m, a, b, c) => { const k = c === "MXN" ? "MX$" : "US$"; return k + a + (b ? "-" + k + b : ""); })
+      .replace(/(^|[^A-Za-z$])\$(?=\d)/g, "$1MX$"); // one price format site-wide: "MX$757", "US$159" (round-6 review)
     const shortPrice = price && price.length <= 26 ? price : "";
     const caps = [e.venue, (e.neighborhood || "").replace(/ /g, "\u00a0"), shortPrice].filter(Boolean).join(" · ");
     const meta = [e.hh && e.hh.deal ? "" : detail, price && !shortPrice ? price : ""].filter(Boolean).join(" · ");
@@ -237,7 +239,9 @@
       ${timeBox(e.time_label)}
       <div title="${esc(CATS[e.category] || "")}">${e.pick ? `<span class="pick">${t("Event of the week", "Evento de la semana")}</span>` : ""}${title}
         ${e.line ? `<p class="ln">${esc(e.line)}</p>` : ""}${e.hh ? `<div class="hhw"><b>${t("Happy hour", "Happy hour")} ${esc(e.hh.window)}</b>${e.hh.deal ? ` · ${esc(e.hh.deal)}` : ""}</div>` : ""}${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
-      <div class="rt">${e.img ? `<a class="th" href="${esc(e.img_src)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/${esc(e.img)}" alt="" loading="lazy" decoding="async" width="64" height="64"></a>` : ""}${seahorses(e.score, e.score_reason)}${hosts.length > 1 ? `<span class="n-src" title="${t("Listed on", "Publicado en")} ${esc(hosts.join(", "))}">${t(`On ${hosts.length} calendars`, `En ${hosts.length} calendarios`)}</span>` : ""}</div></li>`;
+      <div class="rt">${(() => { const im = e.img ? e : VIMG[fz(e.venue)]; // no flyer: the venue's own picture from another night this week, else its initial (round 7)
+        return im ? `<a class="th" href="${esc(im.img_src)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/${esc(im.img)}" alt="" loading="lazy" decoding="async" width="64" height="64"></a>`
+          : `<span class="th th-ph" aria-hidden="true">${esc((String(e.venue || e.title).replace(/^(the|la|el|los|las)\s+/i, "").match(/[\p{L}\d]/u) || ["·"])[0].toUpperCase())}</span>`; })()}${seahorses(e.score, e.score_reason)}${hosts.length > 1 ? `<span class="n-src" title="${t("Listed on", "Publicado en")} ${esc(hosts.join(", "))}">${t(`On ${hosts.length} calendars`, `En ${hosts.length} calendarios`)}</span>` : ""}</div></li>`;
   };
   let agendaHTML = "";
   for (const { d, iso, i } of days) {
@@ -394,6 +398,7 @@
       <h4>${esc(e.name)}</h4>
       ${where ? `<div class="where">${esc(where)}</div>` : ""}${e.when ? `<div class="when">${esc(e.when)}</div>` : ""}
       ${e.day_pass ? `<div class="dp">${esc(e.day_pass)}</div>` : ""}
+      ${e.nights && e.nights.length ? `<div class="nights"><b>${t("Regular nights", "Noches fijas")}</b> ${esc(e.nights.join(" · "))}</div>` : ""}
       <p>${esc(brief(e.description, 230))}</p>${ownLinks(e)}
       <div class="foot">${tags}${srcLinks(e.sources, 2)}</div></article>`;
   }
@@ -402,7 +407,7 @@
     const deep = $("#deeponly").checked;
     const rows = live.filter((e) => (!active || e.section === active) && (!hood || e.area === hood) && e.score >= min &&
       (!deep || e.obscure) &&
-      (!q || [e.name, e.description, e.when, e.neighborhood, e.area, L(e.area), e.day_pass, e.address, e.section, L(e.section), e.subcategory].join(" ").toLowerCase().includes(q)));
+      (!q || [e.name, e.description, e.when, e.neighborhood, e.area, L(e.area), e.day_pass, e.address, e.section, L(e.section), e.subcategory, (e.nights || []).join(" ")].join(" ").toLowerCase().includes(q)));
     rows.sort((a, b) => order.indexOf(a.section) - order.indexOf(b.section) || b.score - a.score || (a.status === "unverified") - (b.status === "unverified") || a.name.localeCompare(b.name));
     // Every card shows (no folds), grouped by section under a heading, with a jump index on top (round 5: 809 cards
     // in one run had no way to get to boats or beaches without scrolling the whole lot)
@@ -411,8 +416,9 @@
     $("#dirjump").innerHTML = secs.length > 1 ? secs.map((s) => `<a href="#${sid(s)}">${esc(L(s))}<span>${rows.filter((e) => e.section === s).length}</span></a>`).join("") : "";
     $("#grid").innerHTML = !rows.length ? `<div class="empty">${t("Nothing matches. Loosen a filter.", "Nada coincide. Quita algún filtro.")}</div>`
       : secs.length > 1 ? secs.map((s) => { const rs = rows.filter((e) => e.section === s);
-          return `<h3 class="dir-h" id="${sid(s)}"><b>${esc(L(s))}</b><span>${rs.length}</span><a href="#directory">${t("All sections ↑", "Secciones ↑")}</a></h3>` +
-            (s === "Women, trans & nonbinary" ? `<p class="dir-lz">${LZ_LINK}</p>` : "") + rs.map(card).join(""); }).join("")
+          // phones: each section is one sideways row, every card still on the page (round-7 review: 78% of the phone page was directory)
+          return `<h3 class="dir-h" id="${sid(s)}"><b>${esc(L(s))}</b><span>${rs.length}</span>${rs.length > 1 ? `<em class="swipe">${t("swipe", "desliza")} →</em>` : ""}<a href="#directory">${t("All sections ↑", "Secciones ↑")}</a></h3>` +
+            (s === "Women, trans & nonbinary" ? `<p class="dir-lz">${LZ_LINK}</p>` : "") + `<div class="dir-row">${rs.map(card).join("")}</div>`; }).join("")
       : rows.map(card).join("");
   }
   $("#chips").addEventListener("click", (ev) => {
@@ -423,6 +429,7 @@
   });
   ["#q", "#hood", "#minsh", "#deeponly"].forEach((s) => $(s).addEventListener("input", render));
   $("#grid").addEventListener("click", (ev) => { // "Unconfirmed" opens its reason in place
+    const pc = ev.target.closest(".card p"); if (pc && !ev.target.closest("a,button")) pc.closest(".card").classList.toggle("open"); // phones: tap a clipped blurb to read it all
     const t = ev.target.closest(".tag.unv[data-why]"); if (!t) return;
     const card = t.closest(".card"), had = card.querySelector(".unv-why");
     if (had) { had.remove(); t.setAttribute("aria-expanded", "false"); return; }
@@ -447,7 +454,7 @@
   }).join("");
 
   /* ---------- the season calendar ---------- */
-  const upcoming = (e) => (e.kind === "annual_event" || e.kind === "dated_event") && e.status !== "closed" && e.status !== "moved" && e.status !== "dormant" &&
+  const upcoming = (e) => (e.kind === "annual_event" || e.kind === "dated_event" || e.season) && e.status !== "closed" && e.status !== "moved" && e.status !== "dormant" &&
     e.date_start && (e.date_end || e.date_start) >= CONFIG.week_start;
   const ann = DATA.filter(upcoming).sort((a, b) => a.date_start.localeCompare(b.date_start));
   let cal = "", lastM = "";

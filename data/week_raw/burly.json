@@ -7,7 +7,8 @@
   "venue has its own calendar": 84,
   "outside week": 71,
   "every-night fixture": 6,
-  "already in his every-day list": 3
+  "already in his every-day list": 3,
+  "his CLOSED row names the venue that day": 1
  },
  "nightly": [
   {
@@ -41,22 +42,6 @@
    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
    "source": "instagram.com/burly_bottom_designs",
    "description": "Qulture, 12-10pm: Half Price Wine. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Nov 30 and Dec 7.",
-   "queer_basis": "Burly Bottom Designs weekly gay guide",
-   "site_schedule": true,
-   "burly_mode": "projected"
-  },
-  {
-   "title": "Bears, Jocks and COCKtails 2x1 Happy Hour. Dark Room open 6-2",
-   "date": "2026-12-14",
-   "start_time": "14:00",
-   "time_label": "2-6PM",
-   "venue": "Diablitos Cantina",
-   "address": "",
-   "neighborhood": "",
-   "price": "",
-   "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
-   "source": "instagram.com/burly_bottom_designs",
-   "description": "Diablitos Cantina, 2-6pm: Bears, Jocks and COCKtails 2x1 Happy Hour. Dark Room open 6-2. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Nov 30 and Dec 7.",
    "queer_basis": "Burly Bottom Designs weekly gay guide",
    "site_schedule": true,
    "burly_mode": "projected"
@@ -462,7 +447,7 @@
    "burly_mode": "projected"
   },
   {
-   "title": "then Arbeda Quartet",
+   "title": "Arbeda Quartet",
    "date": "2026-12-17",
    "start_time": "22:00",
    "time_label": "10PM",
@@ -542,7 +527,7 @@
    "burly_mode": "projected"
   },
   {
-   "title": "Faith Frequency with Valerie Branch (Facebook Live)",
+   "title": "Faith Frequency With Valerie Branch (Facebook Live)",
    "date": "2026-12-18",
    "venue_note": "online",
    "start_time": "07:00",
@@ -607,7 +592,7 @@
    "burly_mode": "projected"
   },
   {
-   "title": "then The Socialites Hard Bop Society",
+   "title": "The Socialites Hard Bop Society",
    "date": "2026-12-18",
    "start_time": "22:00",
    "time_label": "10PM",

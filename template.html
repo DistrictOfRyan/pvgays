@@ -167,6 +167,7 @@ h2 em{font:italic 600 1.1em/1 var(--serif);text-transform:none;color:var(--pink)
 .meter-pop .mlink{display:inline-block;margin-top:14px;font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--pink);text-decoration:none}
 @media (max-width:699px){.meter-pop{position:fixed;left:10px;right:10px;bottom:10px;top:auto;width:auto;padding-bottom:calc(18px + env(safe-area-inset-bottom))}}
 .chip.zero,.day-tab.zero{opacity:.4}
+.ev .th.th-ph{display:grid;line-height:1;width:64px;height:64px;border-radius:10px;border:1px solid var(--line-2);background:radial-gradient(circle at 30% 25%,rgba(255,45,111,.22),transparent 60%),var(--surface-2);display:grid;place-items:center;font:400 28px/1 var(--display,Anton),sans-serif;color:rgba(246,239,228,.72);line-height:1}
 .ev .th{display:block;line-height:0}.ev .th img{width:64px;height:64px;border-radius:10px;object-fit:cover;border:1px solid var(--line-2);background:var(--surface-2);transition:transform .2s,border-color .2s}
 .ev .th:hover img{transform:scale(1.04);border-color:var(--pink)}
 .ev .hhw{margin:2px 0 6px;font:500 13.5px/1.4 var(--sans);color:var(--ink)}.ev .hhw b{color:var(--cream);font-weight:700}
@@ -310,6 +311,23 @@ h2 em{font:italic 600 1.1em/1 var(--serif);text-transform:none;color:var(--pink)
 .card .when{font-size:13px;color:var(--muted)}
 .card p{font-size:14.5px;line-height:1.58;color:var(--ink);margin-top:2px}
 .card .dp{font:600 13px/1.4 var(--sans);color:var(--cream)}
+.card .nights{font-size:13px;line-height:1.5;color:var(--ink)}
+.card .nights b{font:700 10.5px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+/* phones: every card still shows (nothing folds away). Each section is one sideways row, so the directory isn't three
+   quarters of the page; desktop keeps the grid (the row wrapper disappears) */
+.dir-row{display:contents}.dir-h .swipe{display:none}
+@media (max-width:640px){
+  .dir-row{display:flex;align-items:flex-start;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:2px 2px 14px;grid-column:1/-1;min-width:0}
+  .dir-row>.card{flex:0 0 84%;max-width:84%;scroll-snap-align:start}
+  .dir-row>.card:hover{transform:none}
+  .dir-h{flex-wrap:wrap;gap:6px 12px}.dir-h b{font-size:24px;width:100%}.dir-h a{margin-left:auto}
+  .dir-h .swipe{display:inline;font:600 11px/1 var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .card{padding:14px 16px 12px;gap:6px;border-radius:14px}
+  .card h4{font-size:16.5px}
+  .card p{font-size:13.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .card.open p{display:block;-webkit-line-clamp:unset}
+  .card .foot{padding-top:8px}
+}
 .card .own{display:flex;gap:var(--s4);flex-wrap:wrap}
 .card .own a{font:600 13px/1.2 var(--sans);color:var(--cream);border-bottom:1px solid rgba(255,45,111,.5);padding-bottom:2px;transition:color .2s}
 .card .own a:hover{color:var(--pink)}
@@ -491,7 +509,7 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
   .ev:has(.th){grid-template-columns:56px 1fr 54px}
   .ev:has(.th) .rt{display:contents}
   .ev:has(.th) .rt > :not(.th){grid-column:2;grid-row:2;justify-self:start;margin-top:-2px}
-  .ev .th{grid-column:3;grid-row:1}.ev .th img{width:54px;height:54px;border-radius:9px}
+  .ev .th{grid-column:3;grid-row:1}.ev .th img{width:54px;height:54px;border-radius:9px}.ev .th.th-ph{width:54px;height:54px;border-radius:9px;font-size:24px}
   .tm b{font-size:23px}
   .ev .title{display:inline;padding:7px 0}
   .agenda-day>h3{font-size:34px}.agenda-day>h3 small{font-size:23px}
@@ -516,8 +534,8 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
 <header class="topbar"><div class="wrap">
   <a class="brand" href="#top" aria-label="PV Gays, back to the top"><svg class="mark" viewBox="0 0 24 32" aria-hidden="true"><use href="#sh"/></svg><span>PV <span class="g">GAYS</span></span></a>
   <nav class="topnav" aria-label="Sections">
-    <a href="#everyday">Every day</a><a href="#new">New</a><a href="#directory">Directory</a><a href="#deep">Deep cuts</a>
-    <a href="#ahead">Plan ahead</a><a href="#history">History</a><a class="nl" href="lesbian/">Lesbian PV</a>
+    <a href="#everyday">Every day</a><a class="nl" href="lesbian/">Lesbian PV</a><a href="#new">New</a><a href="#directory">Directory</a>
+    <a href="#deep">Deep cuts</a><a href="#ahead">Plan ahead</a><a href="#history">History</a>
   </nav>
   %%LANGSW%%
   <a class="flag-pill" href="#week">This week</a>
