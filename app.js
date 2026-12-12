@@ -193,7 +193,7 @@
     }
     return t;
   };
-  const smallWords = (t) => t.replace(/(\S)\s+(At|Of|And|In|On|With|For|To|A)\s+(?=\S)/g, (w, a, b) => `${a} ${b.toLowerCase()} `);
+  const smallWords = (t) => t.replace(/(\S)\s+(At|Of|And|In|On|With|For|To|A|The)\s+(?=\S)/g, (w, a, b) => `${a} ${b.toLowerCase()} `);
   const splitTitle = (t, venue) => { // "Ladies Night. 2x1 Wings, 3x2 Beer 8-9" -> a clean name, and the deal as the detail line
     t = smallWords(dropVenue(tidy(ACCENT.reduce((s, [a, b]) => s.replace(a, b), String(t || ""))), venue));
     const m = t.match(/^(.{6,}?[a-z)!])\.\s+(.{3,90})$/);
@@ -243,7 +243,7 @@
   function renderPicks(show) {
     const box = $("#daypicks");
     const rows = show ? ((CONFIG.day_picks || {})[wDay] || []).map((p) => ({ p, e: wById[p.id] })).filter((x) => x.e)
-      .sort((a, b) => (a.e.start_time || "99").localeCompare(b.e.start_time || "99")) : [];
+      .sort((a, b) => sortKey(a.e.start_time).localeCompare(sortKey(b.e.start_time))) : [];  // same clock as the list below
     if (!rows.length) { box.hidden = true; box.innerHTML = ""; return; }
     const d = parseISO(wDay), n = WEEK.filter((e) => e.date === wDay).length;
     box.hidden = false;

@@ -3,8 +3,9 @@ look highly professional and very PV, use the images you made yesterday"). Exit 
 
   features  rendered page: papel picado across the hero, the seahorse mark in the top bar, the day's three picks,
             all nine of this week's cards in the gallery (each image file on disk), an apple-touch-icon
-  agenda    every scraped event is in the agenda; a day opens short (top of each time block) with a working
-            "show all" per block; search reaches across the whole week (finds Friday's event of the week from Monday)
+  agenda    every scraped event is in the agenda; nothing is folded (William 2026-12-11: "I don't think we should have
+            the Show more and Show fewer on the site... it hides some events"), so the opening day shows every one of
+            its events, All week shows the whole week, there is no fold button; search reaches across the whole week
   errors    no page errors or console errors at desktop (1440) or phone (390) width
   build     the last run_week.py build passed every stage and check, and ran after the last template/app/builder edit
   live      https://pvgays.com/ serves the new page (papel picado + gallery) and its card thumbnails and touch icon load
@@ -69,23 +70,23 @@ def mode_agenda():
 
     async def act(pg, first):
         out = dict(first)
-        out["visible0"] = await pg.evaluate(vis)
-        out["buttons"] = await pg.evaluate("() => [...document.querySelectorAll('.blk-more')].filter(b => b.offsetParent !== null).length")
-        out["blocks_hiding"] = await pg.evaluate("""() => [...document.querySelectorAll('.blk')].filter(b => b.offsetParent !== null &&
-            [...b.querySelectorAll('[data-week-event]')].some(li => li.hidden)).length""")
-        btn = await pg.query_selector(".blk-more:visible")
-        if btn:
-            await btn.click()
-            await pg.wait_for_timeout(200)
-        out["visible1"] = await pg.evaluate(vis)
+        out["day"] = await pg.evaluate("""() => { const d = document.querySelector('.day-tab[aria-selected=true]').dataset.d;
+            const mine = [...document.querySelectorAll('[data-week-event]')].filter(li => li.dataset.d === d);
+            return [mine.length, mine.filter(li => li.offsetParent !== null).length]; }""")
+        out["fold_buttons"] = await pg.evaluate("""() => [...document.querySelectorAll('button')].filter(b => b.offsetParent !== null &&
+            /show (more|fewer|all)|ver (m[aá]s|menos)/i.test(b.innerText)).length""")
+        await pg.click('.day-tab[data-d=""]')
+        await pg.wait_for_timeout(300)
+        out["all_week"] = await pg.evaluate(vis)
+        await pg.click('.day-tab[data-d]:not([data-d=""])')
         await pg.fill("#wq", "lenchas")
         await pg.wait_for_timeout(300)
         out["pick_found"] = await pg.evaluate("() => [...document.querySelectorAll('[data-week-event][data-pick]')].filter(li => li.offsetParent !== null).length")
         return out
     r, _ = asyncio.run(run_page("() => ({total: document.querySelectorAll('[data-week-event]').length})", actions=act))
     print("events json", n, r)
-    return (r["total"] == n and 10 <= r["visible0"] <= 70 and r["buttons"] >= 1 and r["buttons"] >= r["blocks_hiding"]
-            and r["visible1"] > r["visible0"] and r["pick_found"] >= 1)
+    return (r["total"] == n and r["day"][0] >= 10 and r["day"][0] == r["day"][1] and r["fold_buttons"] == 0
+            and r["all_week"] == n and r["pick_found"] >= 1)
 
 
 def mode_errors():
