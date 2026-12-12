@@ -1,0 +1,477 @@
+[
+ {
+  "venue": "Cheeky Lounge",
+  "days": "daily",
+  "start": "12:00",
+  "end": "19:00",
+  "specials": [
+   "MX$60 house wine",
+   "MX$40 Pacífico",
+   "MX$60 cocktail of the day"
+  ],
+  "sources": [
+   {
+    "url": "https://outandaboutpv.com/cheeky-lounge-keeps-zona-romantica-cool-with-expanded-happy-hour/",
+    "quote": "seven-hour happy hour running daily from 12 to 7 p.m. (House wine 60 pesos, Pacifico beer 40 pesos, fresh guacamole with chips 60 pesos, rotating daily cocktail 60 pesos)",
+    "date": "2026-07-01",
+    "what": "both"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+    "quote": "12-7PM Happy Hour",
+    "date": "2026-12-07",
+    "what": "times"
+   },
+   {
+    "url": "https://outandaboutpv.com/cheeky-lounge-keeps-zona-romantica-cool-with-expanded-happy-hour/",
+    "quote": "house wine is 60 pesos, Pacifico beers are 40 pesos and fresh guacamole with chips is just 60 pesos. The lineup also features a rotating daily cocktail for 60 pesos.",
+    "date": "2026-07-01",
+    "what": "specials (read via the site's posts API)"
+   }
+  ],
+  "checked": "2026-12-11",
+  "specials_as_of": "July",
+  "every_day": true
+ },
+ {
+  "venue": "Mr. Flamingo",
+  "days": "daily (Mondays until 7pm)",
+  "start": "14:00",
+  "end": "21:00",
+  "specials": [
+   "2x1 drinks"
+  ],
+  "sources": [
+   {
+    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+    "quote": "2-9PM Happy Hour MON 2-7",
+    "date": "2026-12-07",
+    "what": "times"
+   },
+   {
+    "url": "https://www.instagram.com/p/DgJP9CFBod0/",
+    "quote": "2pm 2x1 Happy Hour: Two-for-one drinks every afternoon into the evening at Mr. Flamingo",
+    "date": "undated (quoted from our existing snippet, not re-fetched)",
+    "what": "specials"
+   },
+   {
+    "url": "https://gaypv.com/puerto-vallarta-gay-bars/",
+    "quote": "Mr. Flamingo | 2-9 PM (gaypv table via ?p=41175 lists 'Sunset cocktails and open-air street vibes')",
+    "date": "Last reviewed October 2026",
+    "what": "times"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": true
+ },
+ {
+  "venue": "STUDS Bear & Leather Bar",
+  "aliases": [
+   "Studs Bear & Leather Bar",
+   "Studs",
+   "STUDS"
+  ],
+  "days": "daily",
+  "start": "15:00",
+  "end": "20:00",
+  "specials": [
+   "2x1 beer, wine, house cocktails and frozen drinks"
+  ],
+  "sources": [
+   {
+    "url": "https://gaypv.com/event-calendar/bear-and-leather/happy-hour-studs/?gde=2026-12-14",
+    "quote": "Happy Hour STUDS is NOW EVERYDAY! 3pm - 8pm ... 2 x 1 Beer, Wine House Cocktails and Frozen Drinks ... 2 Flavors everyday (listed as running Nov 24 to Dec 31, 2026)",
+    "date": "2026-11-24 (promo start)",
+    "what": "both"
+   },
+   {
+    "url": "https://gaypv.com/puerto-vallarta-gay-bars/",
+    "quote": "STUDS Bear Bar | 3-8 PM | Every day | 2-for-1 national beer and house cocktails (listed under SPONSORED too)",
+    "date": "Last reviewed October 2026",
+    "what": "both"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+    "quote": "3-8PM Happy Hour",
+    "date": "2026-12-07",
+    "what": "times"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": true
+ },
+ {
+  "venue": "Lalo's Bar",
+  "days": "daily",
+  "start": "15:00",
+  "end": "21:00",
+  "specials": [
+   "2x1 house cocktails and well drinks"
+  ],
+  "sources": [
+   {
+    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+    "quote": "3-9PM Happy Hour + Karaoke / Open Mic 2x1",
+    "date": "2026-12-07",
+    "what": "both"
+   },
+   {
+    "url": "https://outandaboutpv.com/lalos-bar-offers-daily-happy-hour-and-late-night-karaoke/",
+    "quote": "kicks off each day with a lengthy happy hour running from 3 to 9 p.m. ... two-for-one specials on house cocktails and well drinks",
+    "date": "2026-07-02",
+    "what": "both"
+   },
+   {
+    "url": "https://outandaboutpv.com/lalos-bar-debuts-a-coolworld-in-the-romantic-zone/",
+    "quote": "Happy Hour on all drinks, available daily from 7:00 p.m. to 9:00 p.m.",
+    "date": "2026-02-16",
+    "what": "times"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": true
+ },
+ {
+  "venue": "Anonimo Video Bar",
+  "aliases": [
+   "Anónimo"
+  ],
+  "days": "daily",
+  "start": "16:00",
+  "end": "19:00",
+  "specials": [
+   "MX$30 national beer (first floor)"
+  ],
+  "sources": [
+   {
+    "url": "https://gaypv.com/puerto-vallarta-gay-bars/",
+    "quote": "Anónimo | 4-7 PM | $30 MXN national beers (first floor)",
+    "date": "Last reviewed October 2026",
+    "what": "both"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+    "quote": "4-7PM Happy Hour",
+    "date": "2026-12-07",
+    "what": "times"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": true
+ },
+ {
+  "venue": "Nacho Daddy",
+  "days": "Mon-Fri",
+  "start": "16:00",
+  "end": "18:00",
+  "specials": [
+   "MX$25 Corona or Pacífico",
+   "MX$40 house margarita"
+  ],
+  "sources": [
+   {
+    "url": "https://www.gayguidevallarta.com/calendar/event/10684",
+    "quote": "4:00 - 6:00 pm Every Monday, Tuesday, Wednesday, Thursday, Friday ... Corona / Pacifico: $25 pesos; House Margarita: $40 pesos ... House Margaritas at $80 pesos and Pacifico or Corona beer at $50 pesos available all day, every day",
+    "date": "undated",
+    "what": "both"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+    "quote": "4-6PM Happy Hour MON-FRI",
+    "date": "2026-12-07",
+    "what": "times"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": false
+ },
+ {
+  "venue": "La Chachalaca Bar",
+  "aliases": [
+   "Chachalaca Bar",
+   "Chachalaca"
+  ],
+  "days": "daily in December",
+  "start": "17:00",
+  "end": "21:00",
+  "specials": [
+   "2x1 drinks"
+  ],
+  "sources": [
+   {
+    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+    "quote": "5-7PM Happy Hour 2x1",
+    "date": "2026-12-07",
+    "what": "both"
+   },
+   {
+    "url": "https://www.instagram.com/p/Dg0Ts0Augzp/",
+    "quote": "Four Hours of Happy (extended happy hour): Chachalaca stretched its happy hour to four hours every day in December (our existing snippet; direct fetch needs login)",
+    "date": "December 2026 (post undated)",
+    "what": "times"
+   },
+   {
+    "url": "https://outandaboutpv.com/?p=157613",
+    "quote": "2 x 1 happy hour daily from 4 to 9 p.m.",
+    "date": "2025-11-14",
+    "what": "both"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": true
+ },
+ {
+  "venue": "The Red Door",
+  "days": "daily",
+  "start": "17:00",
+  "end": "20:00",
+  "specials": [
+   "2x1 on selected drinks"
+  ],
+  "sources": [
+   {
+    "url": "https://outandaboutpv.com/cocktails-community-and-conversation-at-the-red-door-bar/",
+    "quote": "2-for-1 Happy Hour offered daily from 6 to 8 p.m. on selected drinks",
+    "date": "2026-07-02",
+    "what": "both"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+    "quote": "6-8PM Happy Hour. Bolita: $60 Margaritas, House Vodka 2x1, $30 Beer",
+    "date": "2026-12-07",
+    "what": "times"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dgq3lAnNYwV/",
+    "quote": "Open daily from 5pm; happy hour 5 to 8pm (from Nov 23, 2026) (our existing directory snippet, not re-fetched)",
+    "date": "2026-11 (from Nov 23)",
+    "what": "times"
+   },
+   {
+    "url": "https://outandaboutpv.com/cocktails-community-and-conversation-at-the-red-door-bar/",
+    "quote": "Happy Hour: Daily from 6 to 8 p.m. with 2-for-1 pricing on selected drinks.",
+    "date": "2026-07-02",
+    "what": "specials (read via the site's posts API)"
+   }
+  ],
+  "checked": "2026-12-11",
+  "specials_as_of": "July",
+  "every_day": true
+ },
+ {
+  "venue": "Bolita Vaqueros Bar",
+  "aliases": [
+   "Bolita"
+  ],
+  "days": "daily",
+  "start": "18:00",
+  "end": "20:00",
+  "specials": [
+   "MX$60 margaritas",
+   "2x1 house vodka",
+   "MX$30 beer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+    "quote": "6-8PM Happy Hour. Bolita: $60 Margaritas, House Vodka 2x1, $30 Beer",
+    "date": "2026-12-07",
+    "what": "both"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": true
+ },
+ {
+  "venue": "Paco's Ranch",
+  "days": "daily, not on holidays or special events",
+  "start": "22:00",
+  "end": "00:00",
+  "specials": [
+   "MX$30 beer",
+   "MX$40 house drinks",
+   "MX$80 mega caguama"
+  ],
+  "sources": [
+   {
+    "url": "https://www.gayguidevallarta.com/calendar/event/4563",
+    "quote": "10:00 pm - 12:00 am Every Day ... Regular beer for only $30 pesos; House drinks for $40 pesos; Mega caguama for $80 pesos ... Does not apply on holidays or special events",
+    "date": "undated",
+    "what": "both"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+    "quote": "10PM-12AM Happy Hour + Paco's Show 12 & 3",
+    "date": "2026-12-07",
+    "what": "times"
+   },
+   {
+    "url": "https://thegaypassport.com/explore/gay-events-puerto-vallarta/",
+    "quote": "Monday: Happy Hour - 10:00 pm to 12:00 am",
+    "date": "Updated 2026",
+    "what": "times"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": true
+ },
+ {
+  "venue": "The Swedes Bar & Bistro",
+  "aliases": [
+   "The Swedes"
+  ],
+  "days": "daily",
+  "start": "12:00",
+  "end": "17:00",
+  "specials": [
+   "2x1 frosé, margaritas, cosmopolitans and Mexican beer"
+  ],
+  "sources": [
+   {
+    "url": "https://outandaboutpv.com/the-swedes-introduces-summer-lunch-service-and-afternoon-happy-hour/",
+    "quote": "daily happy hour from noon to 5 p.m. ... summary: Daily (except Sunday), Noon-5 p.m. ... 2-for-1 deal covers Froze, house wines, margaritas, cosmopolitans, and Mexican beers",
+    "date": "2026-06-30",
+    "what": "both"
+   },
+   {
+    "url": "https://www.gayguidevallarta.com/calendar/event/11471",
+    "quote": "12:00 - 5:00 pm Every Day ... available daily from 12:00 PM to 5:00 PM",
+    "date": "undated",
+    "what": "times"
+   },
+   {
+    "url": "https://outandaboutpv.com/the-swedes-introduces-summer-lunch-service-and-afternoon-happy-hour/",
+    "quote": "Happy Hour: Daily (except Sunday), Noon–5 p.m., featuring 2-for-1 Frozé, margaritas, cosmopolitans and Mexican beers.",
+    "date": "2026-06-30",
+    "what": "specials (read via the site's posts API)"
+   }
+  ],
+  "checked": "2026-12-11",
+  "specials_as_of": "June",
+  "every_day": true
+ },
+ {
+  "venue": "The Banana Factory",
+  "days": "Mon-Thu from 2pm, Fri-Sun from 11am",
+  "start": "14:00",
+  "end": "21:00",
+  "specials": [
+   "2x1 on all drinks"
+  ],
+  "sources": [
+   {
+    "url": "https://www.gayguidevallarta.com/calendar/event/10348",
+    "quote": "2:00 - 9:00 pm Every Monday, Tuesday, Wednesday, Thursday ... 11:00 am - 9:00 pm Every Sunday, Friday, Saturday ... 2-for-1 promotion on all drinks",
+    "date": "undated",
+    "what": "both"
+   },
+   {
+    "url": "https://outandaboutpv.com/the-banana-factory-cools-off-summer-with-2x1-happy-hour/",
+    "quote": "Monday-Thursday, 2-9 p.m.; Friday-Sunday, 11 a.m.-9 p.m. ... two-for-one drink specials ... the largest happy hour in town",
+    "date": "2026-06-30",
+    "what": "both"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": true
+ },
+ {
+  "venue": "Bar Frida & Restaurante",
+  "aliases": [
+   "Bar Frida"
+  ],
+  "days": "daily",
+  "start": "15:00",
+  "end": "19:00",
+  "specials": [
+   "tequila shots: 1 for MX$35, 2 for MX$65, 3 for MX$100",
+   "domestic beer at happy hour prices"
+  ],
+  "sources": [
+   {
+    "url": "https://www.gayguidevallarta.com/calendar/event/11465",
+    "quote": "3:00 - 7:00 pm Every Day ... get 1 shot for $35, 2 for $65, 3 for $100 ... Ian's Special - 10 shots for $300 pesos",
+    "date": "undated (25th anniversary promotion)",
+    "what": "both"
+   },
+   {
+    "url": "https://www.gayguidevallarta.com/calendar/event/10478",
+    "quote": "Daily, 3:00 to 7:00 pm ... Domestic beers at special prices",
+    "date": "undated",
+    "what": "both"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": true
+ },
+ {
+  "venue": "Trovasi Cafe",
+  "days": "daily",
+  "start": "15:00",
+  "end": "18:00",
+  "specials": [
+   "half-price drinks"
+  ],
+  "sources": [
+   {
+    "url": "https://www.gayguidevallarta.com/calendar/event/10663",
+    "quote": "3:00 - 6:00 pm Every Day ... Enjoy your favorite beverage at half price during Happy Hour",
+    "date": "undated",
+    "what": "both"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": true
+ },
+ {
+  "venue": "El Soñador",
+  "aliases": [
+   "El Sonador Bar",
+   "El Sonador"
+  ],
+  "days": "Sun-Thu",
+  "start": "18:00",
+  "end": "21:00",
+  "specials": [
+   "MX$75 palomas and margaritas",
+   "5 beers for MX$200",
+   "MX$100 Don Julio 70 shots"
+  ],
+  "sources": [
+   {
+    "url": "https://www.gayguidevallarta.com/calendar/event/11251",
+    "quote": "6:00 - 9:00 pm Every Sunday, Monday, Tuesday, Wednesday, Thursday ... classic Palomas and Margaritas for $75 pesos, 5 beers for $200 pesos, and Don Julio 70 shots for $100 pesos",
+    "date": "undated",
+    "what": "both"
+   },
+   {
+    "url": "https://outandaboutpv.com/el-sonador-gets-lgbtq-and-sports-bar-vibe-with-new-owners/",
+    "quote": "Happy hour 5-9pm Sun-Thu (our existing directory snippet, not re-fetched)",
+    "date": "2026-05 (new owners from 1 May 2026)",
+    "what": "times"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": false
+ },
+ {
+  "venue": "Santos & Pecadores",
+  "days": "nightly",
+  "start": "20:00",
+  "end": "21:00",
+  "specials": [
+   "2x1 wings",
+   "3x2 beer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+    "quote": "8pm Ladies Night. 2x1 Wings, 3x2 Beer 8-9 (and the same '2x1 Wings, 3x2 Beer 8-9' on each night's show listing)",
+    "date": "2026-12",
+    "what": "both"
+   }
+  ],
+  "checked": "2026-12-11",
+  "every_day": true
+ }
+]

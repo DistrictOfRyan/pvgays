@@ -57,9 +57,11 @@ S = {  # the card chrome, by hand in both languages
                    "Cada show de drag, pool party, noche de bingo y grupo de apoyo que encontramos de lunes a domingo, cada uno con el enlace a la página de donde salió."),
     # every listing read is accounted for, so the numbers on the card add up to {raw} (2026-12-11 review: 31 were missing)
     "fine": ("We read {raw} listings to get here. {promo} were ads, or tours and classes at places that aren't queer. {dup} were the same event "
-             "listed twice, and {other} were venue pages, booking pages, online-only or a daily tour we list once.",
+             "listed twice, {hh} were happy hours with no posted end time or special, and {other} were venue pages, booking pages, "
+             "online-only or a daily tour we list once.",
              "Leímos {raw} anuncios para llegar aquí. {promo} eran promociones, o tours y clases en lugares que no son queer. {dup} eran el mismo "
-             "evento publicado dos veces, y {other} eran páginas de un lugar, de reservas, eventos en línea o un tour diario que listamos una vez."),
+             "evento publicado dos veces, {hh} eran happy hours sin hora de cierre ni promoción publicada, y {other} eran páginas de un lugar, "
+             "de reservas, eventos en línea o un tour diario que listamos una vez."),
     "send": ("Save this. Send it to whoever lands Thursday.", "Guárdala. Mándasela a quien llega el jueves."),
 }
 L = lambda k: S[k][1 if ES else 0]
@@ -184,7 +186,7 @@ def build():
   <div class="eyebrow">{L("close_eyebrow")}</div>
   <h2 class="big">{L("big").format(total=total, hosts=hosts)}</h2>
   <p class="lede">{L("close_lede")}</p>
-  <p class="fine">{L("fine").format(raw=stats["raw"], promo=stats["promo_or_not_queer"], dup=dup, other=stats["raw"] - stats["kept"] - stats["promo_or_not_queer"] - dup)}</p>
+  <p class="fine">{L("fine").format(raw=stats["raw"], promo=stats["promo_or_not_queer"], dup=dup, hh=stats.get("hh_incomplete", 0), other=stats["raw"] - stats["kept"] - stats["promo_or_not_queer"] - dup - stats.get("hh_incomplete", 0))}</p>
   <p class="send">{L("send")}</p>
   {SKY}
 </section>''')

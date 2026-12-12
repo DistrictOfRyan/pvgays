@@ -157,6 +157,8 @@ def fix_es(t):
     t = re.sub(r"\b(%s),? ((?:19|20)\d\d)\b" % _MONTH_NAMES, r"\1 de \2", t)
     t = re.sub(r"\b(\d{1,2} de (?:%s)), ((?:19|20)\d\d)\b" % _MONTH_NAMES, r"\1 de \2", t)
     t = re.sub(r"\blos ((?:19|20)\d0)s\b", r"la década de \1", t)
+    # "(as of July)" on a happy hour special means the price was last posted in July, not that it starts in July
+    t = re.sub(r"\((?:a partir de|desde|vigente desde|a fecha de) (%s)\)" % _MONTH_NAMES, r"(publicado en \1)", t)
     t = re.sub(r"(^|\. )((?:19|20)\d0)s\b", lambda m: m.group(1) + "La década de " + m.group(2), t)
     t = re.sub(r"\b((?:19|20)\d0)s\b", r"la década de \1", t)
     t = re.sub(r"\bseahorses?\b", "caballitos de mar", t)
@@ -404,6 +406,8 @@ def build_page(c):
             T.want(e["address"], k)
     for e in week:
         k = [e.get("title"), e.get("venue")]
+        if e.get("hh", {}).get("deal"):
+            T.want(e["hh"]["deal"])
         for f in WEEK_FIELDS:
             T.want(e.get(f), k)
         if _EN_ADDR.search(e.get("address") or ""):
@@ -449,6 +453,8 @@ def build_page(c):
             e["neighborhood"] = AREAS.get(e["neighborhood"], e["neighborhood"])
     week_es = _cp.deepcopy(week)
     for e in week_es:
+        if e.get("hh"):  # happy hour window in the page's own style, the special translated
+            e["hh"] = {"window": e["hh"].get("window_es") or e["hh"]["window"], "deal": tr(e["hh"].get("deal", ""))}
         e.pop("line", None)  # the Spanish row gets the line written in Spanish, never the English one
         if e.get("line_es"):
             e["line"] = e.pop("line_es")
@@ -497,7 +503,9 @@ def build_page(c):
                  '<div class="side"><h3 class="colh">Shows todas las noches</h3>' + "".join(row(r) for r in E["shows"])
                  + ('<h3 class="colh next">Bueno saberlo</h3>' + "".join(row(r) for r in E["know"]) if E["know"] else "")
                  + "</div></div>"
-                 f'<p class="credit">De la lista semanal de <a href="{_h.escape(E["source"])}" target="_blank" rel="noopener">Burly '
+                 '<p class="credit">Happy hours: horarios y promociones de la publicación de cada bar, revisados el 11 de diciembre. '
+                 'Si un bar no publica sus promociones, no aparece. '
+                 f'Shows: de la lista semanal de <a href="{_h.escape(E["source"])}" target="_blank" rel="noopener">Burly '
                  f'Bottom Designs</a>. Es una tienda de regalos en Aquiles Serdán 265-D, en la Zona Romántica, y cada domingo '
                  f'<a href="{E["profile"]}" target="_blank" rel="noopener">su Instagram</a> publica los happy hours y shows de la '
                  "semana. Los bares cambian sus horarios, así que confirma con el bar antes de ir.</p>")
