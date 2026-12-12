@@ -1,336 +1,377 @@
 {
-  "reviewer": "independent subagent, round 7",
-  "reviewed_at": "2026-12-11T21:34:43-06:00",
-  "score": 7.8,
+  "reviewer": "independent subagent, round 8",
+  "reviewed_at": "2026-12-11T23:08:00-06:00",
+  "at": "2026-12-11T23:08:00-06:00",
+  "score": 7.7,
   "verdict": "fail",
+  "summary": "Round 8 is a real step up, and the arithmetic is honest. The hero's 436 events, 140 totally gay events, 760 places and 19 deep cuts all match the embedded data and the rendered chips (Mon 47, Tue 61, Wed 67, Thu 69, Fri 67, Sat 64, Sun 61). The score filter also matches: 5 only gives 140, 4 and up gives 359, 3 and up gives 405. The phone page fell from 331,425 px to 79,978 px at 390 wide. There are no console errors and no sideways overflow at 390 or 1366, and all nine contradictions round 7 named are gone. All seven daily top picks and the Event of the Week match the venue's or the guide's own page for date, time and venue. It still fails the skeptical-stranger test, and the reasons are new. The women's page promises 'the doors that will turn you away' but leaves out the Eagle, which its own page calls a men-only space. Tuesday's featured Bearadise pool party and Friday's Temptation party at Casa Cupula are men only by their own pages, yet neither the pick nor the agenda says so. The page's own key ('Drag gets five seahorses wherever it plays') is broken by seven drag rows rated 4 or 2. The search line reports '0 matches for drag across the whole week' while 111 rows match, because a type chip is still silently on. On top of that: a fresh crop of cross-section contradictions (Mantamar New Year dates, the Love Boat, which day NKD runs, Papi Beach), raw scraped titles such as 'Tuesday Sessions, 2x1 Signature Drinks. Dark Room open 6-2', content clipped at 320 px, and about 185 of 265 Spanish titles still in English. Screenshots cited below are in C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review8\\.",
+  "vs_gaypv": "GayPV wins on trip planning and authority. It covers hotels, restaurants with 'Open now' badges, real estate and health, and it has a category-and-date event planner and a print magazine (its pride page cites its '45th Edition, Winter 2026-2027'). Its phone home page is short: 9,778 px at 390 wide, measured. But its event layer is thin and mostly evergreen. On Dec 11, the 'Gay Events Tonight' list on gaypv.com/events/ had about 12 items, mostly nightly fixtures like 'Nightly Drag Shows at Paco's Ranch'. Two of them were dated December 18 ('Temptation NKD Friday Pool Party', 'Friday Jockstrap Night At Studs') yet sat under the 'Tonight' heading. The same page is 1,385 px wide in a 1,366 px window. PV Gays wins on what a visitor comes for this week. It has 436 dated rows for Dec 14 to 20, each with its own source links. Its three picks a day checked out 7 for 7, its filter counts match what they show, and it has a Spanish edition, a women's page and a sourced history. It loses on length (79,978 px on a phone against GayPV's 9,778). It also loses on trust details that GayPV avoids by saying less: men-only events with no flag, ratings that break its own rule, and English left on the Spanish page.",
   "issues": [
     {
       "severity": "high",
-      "area": "Accuracy: the site still contradicts itself across sections",
-      "problem": "Round 6's named contradictions are mostly gone, but a reader who checks two sections still gets two answers on these. (1) Antropology: the History entry for 1995 says the Morelos 101 space 'later became Antropology, PV's oldest gay male strip club, which closed in March 2026', while the Last Call card for the same club says 'Closed in November 2025.' Out & About PV (Jul 13, 2026): 'Antropology closed its doors in March 2026.' (2) Diablos & Daddies: its directory card says 'Tue-Sun, dark room 6pm to 2am, closed Mondays' and Every Day says tue-sun, yet the agenda opens Monday Dec 14 at 2pm with 'Bears, Jocks and COCKtails 2x1 Happy Hour' there. The project's own transcription of the Burly reel puts Diablos & Daddies in that Monday's CLOSED row and lists the same happy hour under 'Diablitos Cantina', so the source contradicts itself and the build published both halves. (3) La Noche: Every Day says 'Drag 9 & 11:30, Go-Go's 10:30 & 1', while the agenda lists 'Go-Go Boys' nightly at 9:45pm with 'Three go-go sets' (GayPV: 9:45 PM, 11:00 PM, 12:15 AM). (4) El Soñador: Every Day says 'UNTIL 3AM ... Sports on TV, drink specials, games (Mon & Wed)'; its directory card says 'Sun-Thu 5pm-2am'. (5) STUDS: the agenda says 'Three floors of disco at STUDS'; History says 'STUDS expanded to two floors afterward.' (6) Vallarta Lesbian Pride 2027: the lesbian page says 'May 22 to 24, 2027 · Puerto Vallarta, during Pride' (matches GayGuide event 11054), but the Season section files it under 'Every year, next date not posted yet' with '2026 program listed May 20 to 25'. (7) Olivia: the directory card says 'October 24 to 31, 2027' at Hard Rock (matches olivia.com), while the Season section, under the same 'next date not posted yet' heading, shows only 'Olivia Unico Puerto Vallarta All-Lesbian Resort II, Nov 15-22, 2026', a trip that ended before this guide was pulled. (8) The Night of the Iguana: the Mismaloya card says '(1963)', the Casa Kimberly card says 'The 1964 Night of the Iguana shoot.' Filming began in September 1963 (Wikipedia). (9) El Secreto de la Muxe: one card says 'Tue-Sun' and 'Nightly drag and cabaret ... Call ahead for hours' in the same card; a second card says 'Nightly, no cover'.",
-      "fix": "Keep one record per venue and per fact, and render it everywhere from that record. Add a build check that flags an agenda row on a day the venue's directory card marks closed. Delete 'Closed in November 2025'. Move Lesbian Pride 2027 and Olivia 2027 into the dated part of the Season section and drop the past Olivia Unico trip. Use 1963 for the shoot. Merge the two Muxe cards and pick one schedule."
+      "area": "Women's page and men-only flags",
+      "problem": "The women's page promises 'the doors that will turn you away' and says each men-only place is listed 'by its own page', but it misses a venue and events that call themselves men only. Two of them are in this week's agenda with no flag, and one is a featured day pick.",
+      "evidence": "Eagle: eaglepuertovallarta.com/en/schedule says it offers coffee, breakfast and showers 'in a men-only space'. The Eagle is not among the 8 men-only places on /lesbian/ (txt_root_lesbian_.txt), and its directory card says only 'men's social club'. Tue Dec 15 pick 'Bearadise Posada Pool Party': cheekypv.com/cheeky-events/bearadise-posada-pool-party/ lists 'Men Only Clothing-Optional', but neither the pitch nor the agenda row 'Christmas Pool Party · Tummy Tuesday' says men only. Fri Dec 18 'Temptation Pool Party': gayguidevallarta.com/calendar/event/11449 says 'In an exclusive, men-only setting', but the public line only says 'resident DJs and Alan Cabrera'.",
+      "fix": "Add the Eagle to the men-only list. Show a 'Men only' tag on any agenda row or pick whose own source says so (the Cheeky Bearadise posada, Temptation, Papi Beach, the Bearadise boat and beach days), and drive the women's page count from that same tag."
     },
     {
       "severity": "high",
-      "area": "01 This Week agenda: ratings break the site's own rule, and parsing leftovers in titles",
-      "problem": "Sources says: 'Seahorses start from the venue's score in the directory ... a regular night at a gay bar gets four.' Diablos & Daddies has 5 seahorses in the directory ('Out x Out lists it as a bear bar'), yet five of its seven agenda rows, 'Tuesday Sessions, 2x1 Signature Drinks', 'Dark Room Open' (Wed and Thu), 'Vaqueros Night' and 'Beer Bust', are rated 2 of 5, 'Mixed crowd', with the reason 'General listing with a queer angle in its text.' The other two Diablos rows, 'Bears, Jocks and COCKtails' and 'Cuero / Leather Night', are rated 5. All seven come from the same Burly reel. Telling readers that a bear bar's dark room night is a mixed crowd is the kind of error a local laughs at. Two titles still carry the source's connective: Thu 10pm 'then Arbeda Quartet' and Fri 10pm 'then the Socialites Hard Bop Society' at Social Club PV, split from 'The Bourbon Affair, then Arbeda Quartet at 10'. The nightly 'Queens of The Night' line reads 'The hottest queens in town, never like you'll see them here at 9pm.' 'Branden & James' is filed under games and 'Diana Villamonte' under food.",
-      "fix": "Make an event at a scored venue inherit that score (floor of 4 for a regular night at a gay or bear bar) unless a named rule raises it. Strip a leading 'then' when splitting combined slides. Rewrite the La Noche line. Re-run the category pass on performer names."
+      "area": "Ratings against the page's own key",
+      "problem": "The key says 'Drag gets five seahorses wherever it plays', yet seven drag rows score lower, three of them 2 ('Mixed crowd'). The 'Drag & cabaret' type also holds ballet, a family acrobatics show and rock tributes, which inflates the hero's '103 drag and cabaret nights'. One 5 is a keyword misfire.",
+      "evidence": "Rows rated below 5 (week_en.txt): 'Tell It to the Drag!' (La Catrina, Fri 11pm), cat=drag, s=4. 'Sundays Fundays' (line: 'strippers and drag'), s=4. 'A Very Diva Christmas 2', s=4, while 'Diva! - 3 Times a Broad!' with the same cast gets s=5. 'Crazy Señoritas: Surviving 2026' ('Drag comedy'), s=4. Black Mirror's 'Kennedy Morgan - Holiday Spirits', 'Just Between Us - Robert Ryan' and 'Christmas at Black Mirror', cat=drag, s=2. Non-drag shows filed as drag: 'Gala de los Ballets Rusos de Diaghilev', 'Circoncierto by Tromba Vetusta' (line: 'para toda la familia'), 'Bruce Springsteen Tribute', 'Abba: Golden'. Misfire: 'Delilah Beaucoup - Love, Lies & The Lush Life at Daddy's' gets s=5 with the reason 'queer by its own title', which matches only 'Daddy's' (Nacho Daddy).",
+      "fix": "Apply the drag rule after the venue rule so every drag row scores 5. Move ballet, acrobatics and tribute concerts to Arts or Live music, and recompute the hero count. Stop the title rule from matching venue names like Nacho Daddy."
     },
     {
       "severity": "medium",
-      "area": "05 Directory: events listed as places, and the phone scroll (not fixed)",
-      "problem": "The directory is 260,269 px of a 331,425 px page at 390 wide (78.5%) and 92,043 of 131,489 px at 1366 (70%), the same share as round 6. Event and show cards are back or more numerous: 'Mama Tits: Sweet Release at Coco Cabaret', 'Gaga: A Confession with Maru Prado', 'Hot Gogos at Blue Chairs' and 'Big Drag Show at Blue Chairs' (Blue Chairs now has five cards), 'Strip Down Bingo at STUDS', '8-Ball Pool Tournament at El Soñador', 'Happy Hour Trivia at Nacho Daddy', 'Daddies night at STUDS', 'Happy hour at CC Slaughters', and Brian Kent Productions under Bars & clubs. 28 cards carry no location at all, and the area chips account for 763 of the 800 places.",
-      "fix": "Fold show and night cards into their venue card as a 'regular nights' line, keep the directory to places and groups, and collapse each section behind its heading on phones so the reader can reach the end of the page without 260,000 px of scrolling."
+      "area": "Filters: search state",
+      "problem": "With a type chip on, the search line says '0 matches for drag across the whole week' while the chips under it read 'All types 111' and 'Drag & cabaret 103'. The type filter is still applied, but the message says the search covers everything. Clicking an active chip a second time does not turn it off, so a visitor cannot tell why nothing matches.",
+      "evidence": "i_search_lies.png (1366 wide): after clicking 'Live music' and typing 'drag', #wsearching reads '0 MATCHES FOR “DRAG” ACROSS THE WHOLE WEEK' while the chip row shows 'All types 111'. In interact3.py, the Live music chip's aria-pressed stays 'true' after a second click.",
+      "fix": "Clear the type and score filters when a search starts, or have the line say 'in Live music'. Let a second click on an active chip return to All types."
     },
     {
       "severity": "medium",
-      "area": "05 Directory: 'Unconfirmed' tags contradict this week's agenda",
-      "problem": "The directory defines the tag as 'Unconfirmed means we couldn't find a 2025 or 2026 listing that proves it's still going', and 37 cards carry it. Several are on this week's agenda: The Swedes Bar & Bistro is Unconfirmed while the agenda has its daily happy hour and Pink Night; Tunnel Bar PV is Unconfirmed while the agenda has Industry Night and Movie Nights there; 'Support group for parents of LGBTQ+ children (VGCC)' is Unconfirmed while the agenda lists it Wednesday 6pm; 'VGCC weekly class and group calendar' is Unconfirmed while dozens of VGCC sessions are in the agenda; Casa Tranquila Bucerías is Unconfirmed while the lesbian page cites 'gaymexicomap.com · Mar 2026'.",
-      "fix": "Clear the tag automatically when a venue or group has a dated listing in the current week's pull, and re-check the rest against the same calendars."
+      "area": "Cross-section consistency",
+      "problem": "Round 7's named contradictions are fixed, but new ones of the same kind turned up: an event with two start dates, two ticket outlets or two sailing schedules, and directory cards that contradict the agenda.",
+      "evidence": "Mantamar New Year: the calendar says 'DEC 28 TO JAN 3 ... Tickets through AlmarTickets.com' (cal_en.txt), the NYE guide says 'Tuesday, December 29 to Sunday, January 3 ... Eventbrite lists tickets from US$157.34'. Love Boat: the calendar says it 'Runs once a year during Bearsgiving weekend', while the directory and Bear Week guide say 'Mon Jan 25'; bearadisemx.com/en/love-boat says 'One sailing per festival'. NKD: the Pool Club card says 'Friday NKD', but the agenda has Fri 'Temptation Pool Party' and Sat 'NKD Pool Party', the women's page has 'NKD Saturday', and gayguidevallarta.com/calendar/event/8541 says it is 'held every Saturday'. Papi Beach: the card says 'Thursdays 12, 19 and Nov 26 ... December dates not posted yet', yet the agenda lists it Sun Dec 20 at 3pm and gayguidevallarta.com/calendar/event/11425 says 'Every Sunday'. The Tryst Rooftop Bar is tagged 'Amapas & Conchas Chinas', while the calendar says 'The Tryst hotel in the Zona Romántica'.",
+      "fix": "Add a pass that checks each venue's dated rows against its directory card and the calendar, and have the guides read from the same record as the calendar."
     },
     {
       "severity": "medium",
-      "area": "Copy: research notes and hedges still published",
-      "problem": "Fewer than in round 6, but these remain in public copy: 'Sundays at STUDS Bear Bar; a 2026 listing gives no start time (an older one said 8pm).' (and that card's source link is a GayPV Trivia & Tacos page); 'Every Tuesday, first game at 8:30pm (STUDS's own reel of Oct 7, 2026; its Nov 4 post thanks the bingo sponsors)'; 'A 2026 listing says it returned October 11, 2026'; 'Reported cash only.'; 'Guides say marriage equality applies in Jalisco.'; 'Headline reported it closing for now.'; BackdoorXL 'but no later edition found'; Opal 'Nightly; check venue'; Sanctuary PV 'nights not published' while the agenda lists two Sanctuary nights; Blondies 'The shared Instagram (@blondiespvbar) posts...'; Lalo's '(Out & About's season schedule lists it as Lalo Karaoke Bar)'; and the Sayulita 'weekly poster sighting' entry in both editions.",
-      "fix": "State the fact or cut it. Move provenance into the source links and the tap-for-why panel, and fix the STUDS card's link."
+      "area": "Agenda titles",
+      "problem": "Many titles are still raw slide or deal text, editorial notes in brackets, or the venue named twice. The Spanish glossary carries this over and cuts one title off mid-phrase.",
+      "evidence": "Deal text (week_en.txt): 'Tuesday Sessions, 2x1 Signature Drinks. Dark Room open 6-2'; 'Ladies Night. 2x1 Wings, 3x2 Beer 8-9', and the same tail on 'Back in Time.', 'Comedy Queen.', 'Noches de Banda.', 'Super Show.' and 'Karaoke Miga Jero.'; 'Cuero / Leather Night. Dark Room always open'. Bracketed notes: 'Four Hours of Happy (extended happy hour)', 'Free Tequila Shot (purchase req.)'. Venue named twice: 'Cuates · LGBTQ+ Sunset Yacht Cruise @ Cuates LGBTQ+ Sunset Yacht Cruise'. Typo: 'Spanish & Connnections' (three n's), under a pick titled 'Spanish & Connections'. Spanish cut-off (es_titles.txt): 'Sesiones del martes, tragos de la casa 2x1. cuarto oscuro abierto de 6'. Twelve rows have no time, e.g. Tue 'Industry Night' at Tunnel and Sat/Sun 'Weekend Talent Brunch'.",
+      "fix": "Move deals into the line and keep the title to the event name. Drop bracketed notes. Hide the venue when it repeats the title. Give a time, or say 'time not posted' instead of leaving a blank."
     },
     {
       "severity": "medium",
-      "area": "Same show or person under two names (carried over, partly)",
-      "problem": "Directory 'Gaga: A Confession with Maru Prado' vs agenda 'Starring'; 'Madonna Tribute with Waleska' vs 'Madonna - Tribute Starring Waleska' (Coco's own page uses 'Starring'); 'Monday Musical Mash-Up Piano Bar and Open Mic at Act2PV' vs 'Monday Musical Mashup'; 'AirOtic Soiree' vs 'Soirée'; Months 'The Streisand Effect Starring Partiz' vs 'Patriz' in the agenda and on The Palm's own pages; Months 'Mama Tits & the Underwires: Sweet Release' vs 'Mama Tits: Sweet Release'; Months 'Tina Burner – For The Gays: An Honorable Discharge' vs agenda 'Tina Burner: For The Gays: An Honorable Discharge'; agenda title 'Miss Conception' vs 'Miss Concepción' in its own line; 'Leather night at Diablitos' under the venue name 'Diablos & Daddies'; Opal 'Owned by Pedro Aviles' while Out & About's Opal profile names 'Pedro Avilez'; home 'N K D' vs lesbian page 'NKD Saturday at Casa Cupula' (no accent, while other sections write Casa Cúpula).",
-      "fix": "Use the venue's own billing for show titles and run one name table across the agenda, directory, Months and the lesbian page."
+      "area": "Spanish edition",
+      "problem": "About 185 of 265 distinct Spanish agenda titles are word-for-word English, including generic ones a glossary should catch. The two Spanish pages give the same events different titles, and some card names and picks stay in English.",
+      "evidence": "es_titles.txt (Spanish titles compared with English): unchanged are 'Happy Hour', 'Karaoke', 'Yoga', 'Clothing Optional', 'Pink Night', 'Kinky Karaoke', 'NFL Sundays', 'Free Wiener Fridays', 'Thursday Fetish Night At STUDS' and 'Sunday Daddies Night At STUDS'; half-translated is 'Friday Noche de jockstrap en STUDS'. The ES home page has 'The Acoustic Duo - Jordan & Dashs' and 'Women's Wednesday BOGO until 9 & BurritoX Ladies Special', while /es/lesbianas/ has 'El Dúo Acústico - Jordan & Dashs' and 'Miércoles de mujeres: 2x1 hasta las 9...'. The ES pick reads 'Trivia & Tacos at STUDS' (z320_es.png), the ES card reads 'Bearadise MX (bear event organizer)' (text_es.json directory), and the ES line reads 'Las ladies se apoderan de Opal ... con BOGO'.",
+      "fix": "Run the glossary over every generic title, and render both Spanish pages from one translated title per event. Translate card names and pick titles, and replace 'BOGO' and 'ladies' with '2x1' and 'chicas'."
     },
     {
       "severity": "medium",
-      "area": "Spanish edition: generic titles still in English",
-      "problem": "Every title named in round 6 is now translated. These remain in English on /es/: 'The Night of the Great Miracle - A Traditional Mexican Nativity Play' (a pastorela, which a Spanish reader would least expect in English), 'Sunday Worship', 'Sunset Yacht Cruise', 'Ladies Night', 'Game Nights', 'Karaoke Night', 'Live DJ Nights', 'Salsa Night', 'Underwear Night', 'Leather Night', 'Beer Bust', 'Meet the Artist Night', 'Live Salsa Fridays', 'Scrabble Club', 'Beard Group', 'Ball Room Community Practices', 'Trans Support Group (Grupo de Apoyo...)', 'Michael Jackson Tribute', 'Sunday Drag Brunch', '8-Ball Pool Tournament', 'Left Right Center Game'. Also 'con lineup completo', the 'More for women: Lesbian PV' link left in English on the Spanish home page, and the Spanish lesbian page line 'Las ladies se apoderan de Opal... con BOGO'.",
-      "fix": "Translate descriptive titles (keep proper names), with a small glossary for recurring night types, and translate the women's-page link text."
+      "area": "Layout at 320 px",
+      "problem": "At 320 wide the page is wider than the screen. Because body overflow-x is hidden, nothing scrolls sideways; the right edge is clipped instead, cutting off agenda thumbnails, pick card borders and a source link.",
+      "evidence": "s320.py: scrollWidth is 349 against a 320 viewport on /, 355 on /es/ and 338 on /lesbian/; one agenda row measures 330.6 px wide and an ES pick card 337.3 px. z320_en_agenda.png shows the thumbnail beside 'Free Rapid Tests' cut off at the edge and 'THE FULL MONDAY LIST' flush against x=0. z320_es.png shows the pick card's right border missing. measure.json lists the overflowing elements: DIV.dp-head and ARTICLE.dpick (right edge 334), UL.evlist, LI.ev and A.th (right edge 349).",
+      "fix": "Give .dpick and .ev rows min-width:0 and box-sizing:border-box, narrow the thumbnail column below 360 px, and re-measure scrollWidth at 320."
     },
     {
       "severity": "medium",
-      "area": "Season and History: past-year details and a closed charity as a 2027 beneficiary",
-      "problem": "'Last New Year's Eve the Zona Romántica had...' describes the 2025 program; Gay Queen of the Fiestas Patrias gives only 2025 details; Sayulita Pride '2025 edition was June 12 to 15'; Fiestas Guadalupanas 'In 2024 ... 455 pilgrimages'. The 2027 BeefDip Tidal Wave entry says 'Benefits SETAC and local charities', and Jet's Pride cruise is described as 'benefiting SETAC Community Center', while History lists SETAC as closed. Out & About (Nov 13, 2025) wrote that SETAC closed 'nearly two years ago', and the 2026 Tidal Wave benefited Vallarta Cares (Out & About, Jan 20, 2026).",
-      "fix": "Replace past-year programs with the current edition or a one-line 'held every December' note, and drop SETAC as a current beneficiary."
-    },
-    {
-      "severity": "medium",
-      "area": "Blue Chairs Sunday Drag Brunch time",
-      "problem": "The site now says 9am everywhere ('Sundays 9am to 2pm'), which fixes round 6's two-answer problem, but the sources lean the other way: GayPV's calendar lists 10:00 AM for every Sunday from Dec 13 to Jan 17, and GayGuide event 9042's body says 'Starting at 10:00 AM' even though its header says 9:00 am. A visitor who arrives at 9 may find it has not started.",
-      "fix": "Confirm with Blue Chairs' own channel; if that is not possible, use 10am, which two of the three source statements give."
+      "area": "Directory",
+      "problem": "The phone fix worked, but the directory is still most of the desktop page. More than a third of the '760 places' are rated 'Not queer', and some venues still appear twice, once as a venue card and once as a show card.",
+      "evidence": "measure.json: the directory is 88,348 of 127,925 px at 1366 (69%), and 8,467 of 79,978 px at 390 (10.6%). Of the 760 live records, 287 score 1 and 142 score 2 (data_en.json); for example 'Hotel Riu Vallarta', 'Hotel Villa Varadero' and 'Iberostar Selection Playa Mita' get one seahorse each (v_en_1366_001_40840.png). Duplicates: 'The Tryst Rooftop Bar' and 'The Tryst rooftop pool party and drag brunch' are separate cards in different areas, and 'Blue Chairs Cotton Candy Sunday Drag Brunch' has its own card while the Blue Chairs Rooftop Bar card lists 'Hot Gogos · Big Drag Show'. 'Rainbow Ride PV (LGBTQ+ double-decker bus tour)' is filed under Food & brunch.",
+      "fix": "Put one-seahorse places behind a 'Mixed and straight spots' toggle, or leave them out of the headline count. Use swipe rows or a 'show more' button per section on desktop too. Fold the remaining Tryst and Blue Chairs show cards into their venue cards."
     },
     {
       "severity": "low",
-      "area": "Areas and map details",
-      "problem": "Jet's Naked Beach Tour card: 'Check-in at La Chachalaca, Francisca Rodriguez 136 (by Los Muertos Pier) · Marina Vallarta' puts a Zona Romántica address under the Marina Vallarta chip, and the agenda tags Jet's tours the same way. 'La Cantina Margarita' (Soul Line Dancing) still shows no area.",
-      "fix": "Derive the area chip from the meeting point, and fill the missing area."
+      "area": "Unsourced week projection",
+      "problem": "The Eagle's own schedule covers only Dec 7 to 13, but the agenda lists the identical program for Dec 14 to 20, including a Saturday frat party that may be a one-off, with no note that the week is projected.",
+      "evidence": "eaglepuertovallarta.com/en/schedule is headed 'This week, Dec 7–13', and its Saturday reads 'ΑΔΩ Frat Party Alpha Daddy Omega'. week_en.txt has 'ΑΔΩ Frat Party @ Eagle' on Sat Dec 19 and the same Monday-to-Sunday sequence as the source week.",
+      "fix": "Mark rows copied from a previous week's schedule as 'weekly, confirm', or hold one-off titles until the venue posts the new week."
     },
     {
       "severity": "low",
-      "area": "Prices written several ways (carried over, not fixed)",
-      "problem": "'Martinis at $25 pesos', 'Beers at 25 pesos', Every Day 'MX$25', '757 pesos', '$75 pesos', '649 pesos', '$1,500 MXN', and fee-inclusive cents in agenda lines: Temptation Pool Party 'Casa Cupula ... $23.18 USD', N K D '$40.25 USD', Big Gay Drag Brunch '$62.97 to $73.34 USD'.",
-      "fix": "One format per currency ('$25 MXN', '$40 USD'), base prices without ticketing fees."
+      "area": "Picks vs agenda",
+      "problem": "Some picks use a different name, or a cleaned-up spelling, from the row they point to, so a reader cannot find the pick in the list.",
+      "evidence": "CONFIG.day_picks: Tue 'Bearadise Posada Pool Party' points to the row 'Christmas Pool Party · Tummy Tuesday'; Wed 'Spanish & Connections' points to 'Spanish & Connnections'; Wed 'Sunset Social' points to 'SUNSET SOCIAL at Casa Cúpula Gay+ Infinity Pool Area - Mixers evening'.",
+      "fix": "Give each row one display title and use it in both the pick and the list."
     },
     {
       "severity": "low",
-      "area": "Titles: capitals and typos (carried over, partly fixed)",
-      "problem": "'Absolutely Divine! The...' is fixed. Still present: 'Queens of The Night', 'Sarah Joy to The World', 'Sunday Pool Party the Tryst', 'Nomad Rythms', 'Madera Strings - An Infiltered Musical Journey', 'Brenda Gaviño - Cancionero Mexicana', 'Three hens & a Rooster Market', 'Olas Altas Farmer's Market' in Months vs 'Olas Altas Farmers Market' elsewhere, History 'Miss Trans Beauty Mexico 2019,.' and 'renamed Por Qué No. / Why Not. In June 1997.', and Cheeky Lounge 'frozen rose' (rosé).",
-      "fix": "Run a title-case and punctuation pass, keeping the venues' own spellings only where they are deliberate."
+      "area": "Facts vs sources",
+      "problem": "A few claims disagree with the source they cite, or the source disagrees with itself and the site silently picks one side.",
+      "evidence": "Drag Derby 'first held 2014': gaypv.com/puerto-vallarta-gay-pride/ says 'first introduced during Vallarta Pride 2015', and the cited El Universal piece (dated 05-05-15) gives no earlier year. VGCC address: the site says 'Morelos 101, Local 3B', vallartagaycc.org says 'Morelos #101 Local 7'. Blue Chairs brunch: shown at 9am, but the body of gayguidevallarta.com/calendar/event/9042 says 'Starting at 10:00 AM', and the site's own row id is '2026-12-20-10-00-blue-chairs-...'.",
+      "fix": "Correct the Derby year to 2015 or hedge it, update the VGCC suite number, and print '9 or 10am, confirm' where a source contradicts itself."
     },
     {
       "severity": "low",
-      "area": "Lesbian page counts and phone nav",
-      "problem": "The lesbian page header says '5 women's events this week', which counts COSMOSIS at Elixir; the home agenda's women's filter has 4. It says 'Our directory lists 111 bars and clubs. One is lesbian-owned, and 4 keep some or all of the night men-only', while its own men-only list shows five directory bars and clubs (Boys PV, STUDS, Wet Dreams, B-Mine, Spartacus Sauna). On the home page at 390 wide, 'Lesbian PV' sits at x 562-643 in the nav scroller, off-screen until the reader swipes.",
-      "fix": "Count from the same filter the home page uses, recount men-only bars from the list itself, and consider putting 'Lesbian PV' earlier in the phone nav."
+      "area": "Prices",
+      "problem": "Fee-inclusive cents and bare dollar signs remain, so prices are written several ways.",
+      "evidence": "Prices in week_en.txt: '$23.18 USD' (Temptation), '$40.25 USD' (NKD), '$62.97-$73.34 USD' (Big Gay Drag Brunch). The NYE guide says 'Eventbrite lists US$108.09 to US$693.84'. The title 'Clothing Optional + $60 Pink Drinks' gives no currency.",
+      "fix": "Round to whole units with 'plus fees', and write the currency in titles as MX$."
     },
     {
       "severity": "low",
-      "area": "Hero, Deep Cuts and images",
-      "problem": "The hero stat '140 SÚPER GAY NIGHTS' uses a label the rating scale never uses (level 5 is 'Totally gay'), and the 140 includes afternoon events such as the 2pm and 3pm happy hours. The Deep Cuts intro promises 'a first gay bar opened by a young lesbian in 1982', which is Los Balcones in History, not one of the 13 deep cuts. 147 of the 437 agenda rows have no image.",
-      "fix": "Label the stat with the scale's own name (or count only evening events if 'nights' stays), match the Deep Cuts intro to its picks, and add venue fallback images."
+      "area": "Stale details",
+      "problem": "A few cards still carry last year's or last month's specifics, or an area that contradicts the address.",
+      "evidence": "Deep cut: 'The 2025 queen was a 28-year-old surgical nurse' (text_en.json deep). The Papi Beach card lists 'Thursdays 12, 19 and Nov 26, 2026'. 'Bears Cruising PV' has an Alta Vista address but a Zona Romántica chip. 37 live directory cards have no area.",
+      "fix": "Date or drop past-year details, and fill in the missing areas."
     }
   ],
   "strengths": [
-    "Technically clean on all four pages: 0 console errors, 0 broken images (299 on the English home page), and no horizontal overflow on EN, ES or either lesbian page at 1366 or 390. The lesbian page now has a working nav scroller on phones.",
-    "Of 34 claims checked against venue, organizer or news sources, 27 matched outright, including hard ones: the Dec 14 Monday Musical Mashup at 9pm (Act2PV: 'except December 14 which begins at 9:00PM'), Latina Royale on Tuesday Dec 15 even though Act2PV's own header says 'Mondays, Thursdays, Saturdays' (its listed dates are Tuesdays, Thursdays and Saturdays), Tummy Tuesday's rotating bars (Reinas Bar Dec 22, Diablos and Daddies Dec 29), and the Gay+ Mixer at The Connie starting an hour early at 5pm. Four more were right in one section and wrong in another, one was a spelling mismatch, and two did not match.",
-    "Round 6's high-severity Burly misreads are fixed: 'Rocking Party with Velvet Storm' 3pm, 'Bingo Bitch' 7pm, 'LCR Game' 4pm, 'Pizza & Anime' 6pm, 'Dubbing Night' 8pm and 'Smart-Ass Trivia with AJ' at 7pm now each stand alone, and the Tina Burner title is complete.",
-    "Hero numbers now match the page: 437 agenda rows, 73 distinct venues, 800 directory places, 20 Deep cut tags, 103 drag and cabaret, 42 community, health and fundraising, and Every Day's '16 happy hours, 14 of them every day'.",
-    "Months at a glance is now usable: every one of the 84 January rows links to its source, the February, March and April tabs load with their own rows and counts, and the placeholder 'Puerto Vallarta' venues, charro and Chili Cook-Off rows are gone.",
-    "The Event of the Week is a strong, verified pick: Noche de Lenchas' holiday posada at Pez Luna (GayGuide 10319), with an accurate 'running since August 2025' and 'last-Friday home at La Terraza 122' (Out & About's first-anniversary story).",
-    "A real Puerto Vallarta identity: the El Caballito seahorse scale with tap-for-why reasons, Spanish section eyebrows, and a women's page that maps where queer women can go and which doors will turn them away."
+    "Counts are honest. The hero's 436 events, 140 totally gay events, 760 places and 19 deep cuts equal the data (436 WEEK rows, 140 at score 5, 760 live records, 19 obscure). Live filter tests matched too: Fri 67, Fri + Drag 15, Fri + Women 1, the whole week at 5 only 140, Sat + Bears 2 (interact.json, interact2.py).",
+    "Search returns what it says when no type chip is on: 'bingo' gives 8 rows, all bingo nights (interact2.py).",
+    "The phone page dropped from 331,425 px in round 7 to 79,978 px at 390 wide, and the phone directory is now 10.6% of it (measure.json).",
+    "No console errors, no broken images, and no sideways overflow at 390 or 1366 on /, /es/, /lesbian/ and the guides (measure.json).",
+    "All seven top picks and the Event of the Week match their own pages: Vampire Mon 7pm and Hedda Thu 7pm (coco-cabaret.com), Latina Royale Tue 9:30pm (act2pv.com), Shangela Wed 9pm and Diva! Sat 7pm (thepalmcabaret.com), and Noche de Lenchas Fri 8pm to 2am at Pez Luna and the Toy Drive Sun 4pm at Apaches (gayguidevallarta.com).",
+    "Plan-ahead dates check out: Olivia Oct 24 to 31, 2027 from US$1,999 plus US$299; BeefDip Jan 24 to 31 with a Jan 23 pre-party; Fairyland Mar 11 to 14; Bearadise Jan 22 to 31; Lesbian Pride May 22 to 24; Bearadise Beach Jan 28 at US$275.",
+    "The women's page is internally consistent. Its 5 events this week equal the home page's Women filter (5 rows), its 7 places are the 5 'Made for women' entries plus 2 groups, and 'Lesbian PV' now sits inside the 390 px nav, at 116 to 197 px (i_m_top.png).",
+    "The Bear Week guide matches its sources, down to the Love Boat's 'US$235 until January 10' (bearadisemx.com/en/love-boat).",
+    "The design is distinctive and easy to read: a papel picado hero, a clear seahorse key, and day tiles that show how many events each day holds (v_en_1366_000_0.png, v_en_1366_002_1680.png)."
   ],
   "previous_issues": [
     {
-      "issue": "One fact, two answers (Olas Altas season, Blue Chairs brunch time, Boys PV nights, Diablos daily vs tue-sun and the Dec 8 date, Event of the Week area, 53 deep cuts)",
-      "status": "partly fixed",
-      "evidence": "Fixed: Olas Altas now reads 'Saturdays 9am to 2pm, late October to May'; Boys PV is tue-sun everywhere; Diablos is one card with the Dec 8 date gone; the brunch is 9am in every section; the Event of the Week area matches its agenda row (Pez Luna Restaurante, La Vena); the hero now says '20 deep cuts in the directory', matching 20 tags. New pairs have replaced them (Antropology March 2026 vs November 2025, Diablos' Monday row vs 'closed Mondays', La Noche go-go times, El Soñador 3am vs 2am, STUDS two vs three floors, Lesbian Pride and Olivia 2027)."
+      "issue": "Cross-section contradictions (Antropology, Diablos Monday, La Noche times, El Soñador hours, STUDS floors, Lesbian Pride 2027, Olivia 2027, Night of the Iguana year, Muxe two cards)",
+      "status": "fixed",
+      "evidence": "Both History entries now say Antropology 'closed in March 2026' (text_en.json history). There is no Monday Diablos row, and the card says 'closed Mondays'. El Soñador's 'Mon-Sat 5pm-3am, Sunday 11am-3am' matches Every Day. History says STUDS has 'three levels', consistent with gaypv.com's 'Three floors'. Lesbian Pride and Olivia are now dated in cal_en.txt. The Iguana shoot shows 1963 everywhere. Only one Muxe card renders, because the nightly card is hidden from the directory. New contradictions of the same kind are logged as a new issue."
     },
     {
-      "issue": "Agenda titles misread from Burly text (Velvet Storm 3 / Bingo Bitch 7, LCR Game 4, Dubbing Night 8, Smart-Ass Trivia at 7, Tina Burner truncation)",
+      "issue": "Agenda ratings break the site's rule; 'then Arbeda Quartet'; La Noche line; Branden & James under games; Diana Villamonte under food",
       "status": "partly fixed",
-      "evidence": "Every named title is now split correctly and the Tina Burner title is complete. The same splitter now leaves 'then Arbeda Quartet' (Thu 10pm) and 'then the Socialites Hard Bop Society' (Fri 10pm) as titles."
+      "evidence": "Fixed: Diablos rows now score 4 as a 'regular night'; titles read 'Arbeda Quartet' and 'The Socialites Hard Bop Society'; the La Noche line was rewritten; Branden & James and Diana Villamonte are now cat=music (week_en.txt). Not fixed: seven drag rows still score 4 or 2, e.g. 'Tell It to the Drag!' at s=4 and three Black Mirror drag rows at s=2."
     },
     {
-      "issue": "Research notes and hedges in public copy",
+      "issue": "Directory event cards and phone scroll length (78.5% of the page)",
       "status": "partly fixed",
-      "evidence": "Gone: 'pool guide', 'Listings say', '(one listing)', 'varies by listing', 'check Instagram', 'just show up', 'Eagle's page'. Still there: 'a 2026 listing gives no start time (an older one said 8pm)', 'STUDS's own reel of Oct 7, 2026', 'Reported cash only.', 'Guides say marriage equality applies in Jalisco.', 'but no later edition found', 'Nightly; check venue'."
+      "evidence": "Phone: the directory is 8,467 of 79,978 px (10.6%), and show cards are folded into their venue cards as 'REGULAR NIGHTS' lines (the STUDS, Coco and The Palm cards in dircards.txt). Desktop: the directory is still 88,348 of 127,925 px (69%), and 35 recurring-event cards still render, including the Tryst and Blue Chairs show cards."
     },
     {
-      "issue": "Same place under two names (Diablitos/Diablos, Spartacus variants, Amstrong, Synchrodestiny variants, show prices)",
-      "status": "partly fixed",
-      "evidence": "Spartacus is consistently 'Spartacus Sauna for Men', 'Amstrong' is gone, 'Sincrodestino' is used throughout, and Diablos is one card. Still split: 'Leather night at Diablitos' under Diablos & Daddies, Partiz/Patriz, 'with' vs 'Starring' show titles, Mash-Up/Mashup, Soiree/Soirée, and Mama Tits with and without 'the Underwires'."
+      "issue": "Unconfirmed tags contradict the agenda (Swedes, Tunnel, VGCC parents, VGCC calendar, Casa Tranquila)",
+      "status": "fixed",
+      "evidence": "All five records now have status active in data_en.json, so no tag shows. Only 24 live records still carry an Unconfirmed reason."
     },
     {
-      "issue": "Months at a glance: no links, 'Puerto Vallarta' as venue, Chili Cook-Off, Farmer´s, Steven Retchless - Zona Romántica, charro, Partiz",
+      "issue": "Research notes in public copy",
       "status": "partly fixed",
-      "evidence": "All 84 January rows link to sources; the placeholder venues, Chili Cook-Off, charro row and 'Farmer´s' are gone; 'Steven Retchless' stands alone. 'The Streisand Effect Starring Partiz', 'Nomad Rythms' and 'Three hens & a Rooster Market' remain."
+      "evidence": "The old notes are gone, but editorial brackets survive in titles such as 'Four Hours of Happy (extended happy hour)', 'Christmas Wishes 2026 (fundraiser at Villa Tita)' and 'Dirty Bitches (nightly drag show)' (week_en.txt). A card still reads 'Coco Cabaret ... opened 2024 or 2025' (dircards.txt)."
     },
     {
-      "issue": "Directory: events listed as places, and the phone scroll",
-      "status": "not fixed",
-      "evidence": "The directory is still 78.5% of the phone page (260,269 of 331,425 px) and 70% at 1366. Show and night cards are back in number: Blue Chairs alone has five cards, plus Mama Tits, Gaga, Strip Down Bingo, 8-Ball at El Soñador, Happy Hour Trivia at Nacho Daddy and Daddies night at STUDS."
+      "issue": "The same show under two names",
+      "status": "partly fixed",
+      "evidence": "Show names are now consistent within the agenda, but picks and rows still differ ('Bearadise Posada Pool Party' vs 'Christmas Pool Party · Tummy Tuesday'), and the two Spanish pages title the same events differently ('El Dúo Acústico' vs 'The Acoustic Duo')."
     },
     {
       "issue": "Spanish titles left in English",
       "status": "partly fixed",
-      "evidence": "All titles named in round 6 are translated. Generic night titles remain in English ('Ladies Night', 'Karaoke Night', 'Beer Bust', 'Leather Night', 'Sunday Drag Brunch', 'Scrabble Club', 'Beard Group') and so does the pastorela, 'The Night of the Great Miracle - A Traditional Mexican Nativity Play'."
+      "evidence": "About 80 generic titles are now translated ('Pruebas rápidas gratis', 'Colecta de juguetes', 'Noche de cuero'), but about 185 of 265 distinct Spanish titles are unchanged, including 'Happy Hour', 'Karaoke', 'Yoga' and 'Pink Night' (es_titles.txt)."
     },
     {
-      "issue": "Title capitals and typos (Absolutely Divine! the, Queens of The Night, Sarah Joy to The World, Sunday Pool Party the Tryst, Mama Tits, Rythms, Dashs)",
+      "issue": "Past-year Season/History details and SETAC as a beneficiary",
       "status": "partly fixed",
-      "evidence": "'Absolutely Divine! The...' is fixed, and 'Dashs' is the source's own spelling (GayGuide 11521). 'Queens of The Night', 'Sarah Joy to The World', 'Sunday Pool Party the Tryst' and 'Nomad Rythms' are unchanged."
+      "evidence": "Fixed: the NYE entry is rewritten for 2026, the Guadalupanas 2024 figure is gone, Sayulita Pride is now the 2026 edition, and the Tidal Wave entry now says it 'Raises money for local charities'. Still there: the deep cut 'The 2025 queen was a 28-year-old surgical nurse', and the Papi Beach card's 'Nov 26, 2026'."
     },
     {
-      "issue": "Prices written several ways",
+      "issue": "Blue Chairs brunch 9am vs 10am",
       "status": "not fixed",
-      "evidence": "'Martinis at $25 pesos', 'Beers at 25 pesos', 'MX$25', '757 pesos', '$1,500 MXN', and fee-inclusive cents such as '$23.18 USD' and '$62.97 to $73.34 USD' all still appear."
+      "evidence": "The agenda still shows 9am and the directory 'Sundays 9am to 2pm', while the row id contains '10-00' and the body of gayguidevallarta.com/calendar/event/9042 says 'Starting at 10:00 AM' (its header says 9:00 am). bluechairs.com/entertainment returned 404."
     },
     {
-      "issue": "Past-year calendar details",
-      "status": "partly fixed",
-      "evidence": "Rainbow Race, Posh, World AIDS Day and the Bay of Pigs entries were reworded. Still describing a past edition: New Year's Eve ('Last New Year's Eve...'), Gay Queen of the Fiestas Patrias (2025), Sayulita Pride ('2025 edition was June 12 to 15'), Fiestas Guadalupanas ('In 2024 ... 455 pilgrimages')."
+      "issue": "Areas (Jet's tour under Marina Vallarta, La Cantina Margarita with no area)",
+      "status": "fixed",
+      "evidence": "Jet's tours and the La Cantina Margarita row are now tagged Zona Romántica (week_en.txt). The new area slips (The Tryst Rooftop Bar in Amapas, Bears Cruising PV) are logged under Cross-section consistency and Stale details."
     },
     {
-      "issue": "Lesbian page nav, bar count, Jordan & Dashs, links to it",
+      "issue": "Prices written several ways and fee-inclusive cents",
       "status": "partly fixed",
-      "evidence": "Fixed: the phone nav scroller renders, the bar count reads 111 to match the directory, Jordan & Dashs is listed, and 'More for women: Lesbian PV →' now sits under the Event of the Week. Remaining: the '5 women's events' and '4 ... men-only' counts disagree with the page's own lists, the Spanish home page shows that link in English, and on phones 'Lesbian PV' is off-screen in the nav until swiped."
+      "evidence": "Agenda lines now use MX$ consistently ('MX$757 with fees (Eventbrite)'), but '$23.18 USD', '$40.25 USD', '$62.97-$73.34 USD' and a bare '$60' in a title remain."
     },
     {
-      "issue": "Day view, Every Day and hero details (Private Spanish Class, missing areas, El Soñador, Comedy Queen 'then', 433 events and no-image rows)",
+      "issue": "Title capitals and typos",
       "status": "partly fixed",
-      "evidence": "Fixed: Monday no longer opens with Private Spanish Class; Botanical Garden, Walking Adventures and Pinnacle have areas; Comedy Queen has no 'then'; the hero count (437) matches the rows. Still there: El Soñador 'UNTIL 3AM' in Every Day, no area for La Cantina Margarita, and 147 of 437 rows without an image."
+      "evidence": "'Queens of the Night' is fixed. 'Sarah Joy To The World', 'Sunday Pool Party The Tryst', 'Spanish & Connnections' and the all-caps 'LATINA ROYALE XMAS XTRAVAGANZA with Alexis Mateo & Xunami Muse' remain (week_en.txt)."
+    },
+    {
+      "issue": "Lesbian page counts (5 vs 4 women's events, 111 bars / 4 vs 5 men-only) and Lesbian PV off-screen in the phone nav",
+      "status": "fixed",
+      "evidence": "The hero says 5 women's events and lists 5, equal to the home page's Women filter (interact.json week_women = 5). '102 bars and clubs ... 5 keep some or all of the night men-only' matches the five bar entries in the list. At 390 wide the Lesbian PV link sits at 116 to 197 px (interact.json m_nav). The missing Eagle is logged as a new issue."
+    },
+    {
+      "issue": "Hero 'SÚPER GAY NIGHTS' label, Deep Cuts intro, 147 rows without images",
+      "status": "partly fixed",
+      "evidence": "The stat label now reads 'TOTALLY GAY EVENTS', and the Deep Cuts intro matches its picks (crosswalk, muxe, Fiestas Patrias pageant). Image coverage was not re-counted this round."
     }
   ],
   "fact_checks": [
     {
-      "claim": "Event of the Week: Noche de Lenchas: Posada Sáfica at Pez Luna, La Vena, Friday Dec 18, 8pm to 2am, tickets by WhatsApp",
-      "source": "https://www.gayguidevallarta.com/calendar/event/10319",
+      "claim": "Event of the Week: Noche de Lenchas: Posada Sáfica, Fri Dec 18, 8pm to 2am, Pez Luna in La Vena; the regular night returns Jan 29 at Terraza 122",
+      "source": "https://www.gayguidevallarta.com/calendar/event/10319 ('from 8:00 p.m. to 2:00 a.m. at Pez Luna Restaurante'; '@ Terraza 122 12:00 am 29 January')",
       "result": "match"
     },
     {
-      "claim": "Noche de Lenchas has run since August 2025 and its usual home is the last Friday at La Terraza 122",
-      "source": "https://outandaboutpv.com/noche-de-lenchas-celebrates-its-first-anniversary-by-honoring-women-who-strengthen-puerto-vallartas-diverse-community/",
-      "result": "match ('the project's launch in August 2025'; 'the last Friday of every month at La Terraza 122')"
+      "claim": "Noche de Lenchas has run since August 2025",
+      "source": "https://outandaboutpv.com/noche-de-lenchas-celebrates-its-first-anniversary-by-honoring-women-who-strengthen-puerto-vallartas-diverse-community/ (HTTP 403, bot check)",
+      "result": "unverifiable"
     },
     {
-      "claim": "Paco's Ranch posada, Monday Dec 14, 10pm",
-      "source": "https://www.gayguidevallarta.com/calendar/event/11524",
+      "claim": "Mon top pick: The Vampire: Steven Retchless, Coco Cabaret, Dec 14, 7pm",
+      "source": "https://coco-cabaret.com/event/the-vampire-steven-retchless-6/ ('December 14 @ 7:00 pm - 8:00 pm')",
       "result": "match"
     },
     {
-      "claim": "Big Drag Show at Blue Chairs, Thursday to Monday 8pm, no cover",
-      "source": "https://www.gayguidevallarta.com/calendar/event/11409",
+      "claim": "Steven Retchless is an America's Got Talent finalist",
+      "source": "https://www.gayguidevallarta.com/calendar/event/11364 ('a finalist on America's Got Talent')",
       "result": "match"
     },
     {
-      "claim": "Blue Chairs Sunday Drag Brunch at 9am ('Sundays 9am to 2pm')",
-      "source": "https://gaypv.com/event-calendar/drag-brunch/sunday-drag-brunch-at-blue-chairs/?gde=2026-12-20 and https://www.gayguidevallarta.com/calendar/event/9042",
-      "result": "does not match: GayPV lists 10:00 AM for every Sunday Dec 13 to Jan 17; GayGuide's header says 9:00 am but its body says 'Starting at 10:00 AM'"
-    },
-    {
-      "claim": "The Acoustic Duo - Jordan & Dashs, Thursday 8pm, Girls' Night with a welcome drink",
-      "source": "https://www.gayguidevallarta.com/calendar/event/11521",
-      "result": "match (the source spells it 'Dashs')"
-    },
-    {
-      "claim": "LGBT+ Luxury Sunset Cruise, Thursday 5 to 8pm on the 48-foot Escándalo from Marina Vallarta",
-      "source": "https://www.gayguidevallarta.com/calendar/event/10992",
+      "claim": "Tue top pick: Latina Royale Xmas Xtravaganza, Act2PV, Dec 15, 9:30pm",
+      "source": "https://act2pv.com/shows/latinaroyale/ ('DECEMBER 1, 3, 5, 8, 10, 12 15 9:30PM')",
       "result": "match"
     },
     {
-      "claim": "Cuates sunset cruise, Thursdays, 48-foot yacht, $159",
-      "source": "https://sailorgay.com/book/cuates/?date=2026-12-17",
-      "result": "match ($40 deposit plus $119 balance; 48-ft private yacht; 12 guests)"
+      "claim": "Latina Royale tickets cost MX$865",
+      "source": "https://www.eventbrite.com.mx/e/latina-royale-xmas-xtravaganza-with-alexis-mateo-xunami-muse-tickets-2003998623830 (no price in the static page)",
+      "result": "unverifiable"
     },
     {
-      "claim": "Naughty Press Party at Burly Bottom Designs, daily 11am, $1,500 MXN per person, private",
-      "source": "https://www.gayguidevallarta.com/calendar/event/11101",
-      "result": "match (the source adds that it is for groups of 5 to 10, which the agenda line leaves out)"
-    },
-    {
-      "claim": "Queens of the Night at La Noche, nightly 9pm",
-      "source": "https://www.gayguidevallarta.com/calendar/event/7435",
-      "result": "match on time; the site's line garbles the source's sentence"
-    },
-    {
-      "claim": "Go-Go Boys at La Noche, nightly from 9:45pm, three sets, no cover, 18+",
-      "source": "https://gaypv.com/event-calendar/go-go-boys/go-go-boys-at-la-noche/?gde=2026-12-14",
-      "result": "match (sets at 9:45 PM, 11:00 PM, 12:15 AM); the site's Every Day line 'Go-Go's 10:30 & 1' contradicts it"
-    },
-    {
-      "claim": "Live DJ at Spartacus, Thursday to Sunday 8pm to 2am, Lázaro Cárdenas 240",
-      "source": "https://www.gayguidevallarta.com/calendar/event/9541",
+      "claim": "Wed top pick: Shangela in Star Struck, The Palm, Dec 16, 9pm",
+      "source": "https://thepalmcabaret.com/event/shangela-in-star-struck-4/ ('December 16 @ 9:00 pm - 10:00 pm')",
       "result": "match"
     },
     {
-      "claim": "Toy Drive at Apaches, Sunday Dec 20, 4pm, with Vallarta Cares",
-      "source": "https://www.gayguidevallarta.com/calendar/event/11512",
+      "claim": "Thu top pick: Hedda Lettuce in Hedda's Here!, Coco Cabaret, Dec 17, 7pm",
+      "source": "https://coco-cabaret.com/event/hedda-lettuce-in-heddas-here-7/ ('December 17 @ 7:00 pm - 8:00 pm')",
       "result": "match"
     },
     {
-      "claim": "Papi Beach, Sundays, check-in 3pm at the Los Muertos pier, from $99 USD, men only",
-      "source": "https://www.gayguidevallarta.com/calendar/event/11425",
+      "claim": "Sat top pick: Diva! 3 Times a Broad, The Palm, Dec 19, 7pm, fourth season",
+      "source": "https://thepalmcabaret.com/event/diva-15/ ('December 19 @ 7:00 pm'; 'Now in Its 4th Year!')",
       "result": "match"
     },
     {
-      "claim": "Miss Conception: Scream Kweeen at The Palm, Monday Dec 14, 9pm",
-      "source": "https://thepalmcabaret.com/event/miss-conception-scream-kween-6/",
+      "claim": "Sun top pick: Toy Drive at Apaches, Dec 20, 4pm, with Vallarta Cares",
+      "source": "https://www.gayguidevallarta.com/calendar/event/11512 ('Sunday, December 20, at 4:00 p.m. at Apaches'; 'alongside Vallarta Cares')",
       "result": "match"
     },
     {
-      "claim": "Monday Musical Mashup at Act2PV starts at 9pm on Dec 14, no cover, David Maiocco",
-      "source": "https://act2pv.com/shows/open-mic-with-david-maiocco/",
-      "result": "match ('Mondays at 7:30PM (except December 14 which begins at 9:00PM)')"
+      "claim": "Tue pick: Bearadise Posada Pool Party at Cheeky, 3 to 8pm, US$20 (no men-only flag)",
+      "source": "https://cheekypv.com/cheeky-events/bearadise-posada-pool-party/ ('Dec 15 2026', '3:00 pm - 8:00 pm', 'Cost $20.00', 'Men Only Clothing-Optional')",
+      "result": "mismatch (date, time and price match; the pick leaves out the source's 'Men Only')"
     },
     {
-      "claim": "Latina Royale Xmas Xtravaganza, Tuesday Dec 15, 9:30pm, Alexis Mateo and Xunami Muse",
-      "source": "https://act2pv.com/shows/latinaroyale/",
-      "result": "match on date, time and cast (Act2PV's header says Mondays, Thursdays, Saturdays, but its dates include Tuesday Dec 15); the $865 MXN price was not on that page, so it is unverified"
+      "claim": "Fri Temptation Pool Party at Casa Cúpula, 3 to 8pm (no men-only flag)",
+      "source": "https://www.gayguidevallarta.com/calendar/event/11449 ('from 3:00 p.m. to 8:00 p.m.'; 'In an exclusive, men-only setting')",
+      "result": "mismatch (time matches; the row leaves out 'men-only')"
     },
     {
-      "claim": "Tina Burner: For The Gays: An Honorable Discharge, Coco Cabaret, Sunday Dec 20, 7pm",
-      "source": "https://coco-cabaret.com/event/tina-burner-for-the-gays-an-honorable-discharge/",
-      "result": "match (Coco titles it with a dash, as Months does)"
+      "claim": "NKD Pool Party is on Saturdays, 3 to 8pm (agenda and women's page)",
+      "source": "https://www.gayguidevallarta.com/calendar/event/8541 ('held every Saturday from 3:00 p.m. to 8:00 p.m.')",
+      "result": "match (but the site's Pool Club card says 'Friday NKD')"
     },
     {
-      "claim": "Gay+ Mixer at The Connie, Tuesday Dec 15, 5pm",
-      "source": "https://outandaboutpv.com/gay-mixer-to-offer-first-look-at-the-connie-puerto-vallartas-new-private-members-club-on-dec-15-2026-from-5-to-7-p-m/",
-      "result": "match (5 to 7pm, an hour earlier than usual)"
+      "claim": "Papi Beach, Sun Dec 20, 3pm from Los Muertos pier, passes from US$99",
+      "source": "https://www.gayguidevallarta.com/calendar/event/11425 ('@ Muelle los Muertos 3:00 - 9:00 pm Every Sunday'; 'starting at $99 USD')",
+      "result": "match (this contradicts the directory card's 'December dates not posted yet')"
     },
     {
-      "claim": "The Connie: private members' club in Connie Stevens' former Amapas villa, pool table, fitness and wellness added in stages",
-      "source": "https://outandaboutpv.com/the-connie-a-members-only-club-takes-shape-in-the-hills-of-amapas/",
+      "claim": "Blue Chairs Sunday Drag Brunch starts at 9am",
+      "source": "https://www.gayguidevallarta.com/calendar/event/9042 (header '9:00 am Every Sunday', body 'Starting at 10:00 AM'); https://bluechairs.com/entertainment returned 404",
+      "result": "unverifiable (the source contradicts itself)"
+    },
+    {
+      "claim": "Eagle hours: Mon to Sat 9am to 2am, Sun 9am to midnight; Thu to Sat MX$100 with a drink",
+      "source": "https://eaglepuertovallarta.com/en/schedule ('Monday–Saturday, 9 AM to 2 AM; Sunday, 9 AM to midnight'; 'Thursday–Saturday 100 MXN, drink included')",
       "result": "match"
     },
     {
-      "claim": "Gay+ Mixers: Tuesdays 6 to 8pm, Sept 29, 2026 to May 25, 2027; Dec 22 at Pool Club at Casa Cúpula, Dec 29 at Cheeky Lounge",
-      "source": "https://outandaboutpv.com/seasons-first-gay-mixer-at-margaritapv-set-for-tuesday-sept-29/",
+      "claim": "Eagle program for Dec 14 to 20, including Sat 'ΑΔΩ Frat Party'",
+      "source": "https://eaglepuertovallarta.com/en/schedule (covers only 'This week, Dec 7–13')",
+      "result": "unverifiable"
+    },
+    {
+      "claim": "STUDS: daily from 3pm, 18+, dark room on the first floor; men only except happy hour and Mon/Tue until 10pm",
+      "source": "https://gaypv.com/puerto-vallarta-gay-bars/ ('Open daily from 3 PM, 18+, with a dark room on the first floor'; 'Men-only, except during happy hour (3–8 PM daily)')",
       "result": "match"
     },
     {
-      "claim": "Opal Bar PV opened Apr 1, 2026; 'Owned by Pedro Aviles'",
-      "source": "https://outandaboutpv.com/opal-bar-pv-a-sophisticated-new-gem-in-the-nightlife-scene/",
-      "result": "partial: the date matches; the article spells the name 'Pedro Avilez' and describes him as the businessman leading the concept"
+      "claim": "Paco's Ranch: nightly drag at midnight and 3am",
+      "source": "https://gaypv.com/puerto-vallarta-gay-clubs/ ('nightly Spanish-language drag shows (usually starting around 12:30 AM)')",
+      "result": "match (the first show time roughly matches; the 3am show and 'since 1989' are not on this page)"
     },
     {
-      "claim": "B-Mine PLUS Bar & Lounge opened Nov 21, 2026, on B-Mine's second anniversary",
-      "source": "https://es.outandaboutpv.com/b-mine-plus-bar-lounge-abre-en-lazaro-cardenas/",
+      "claim": "Pool Club at Casa Cúpula: Monday Recovery Day, Thursday Thrifty Thursday with no cover",
+      "source": "https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/ ('Monday Casa Cupula Recovery Day'; 'Thursday Casa Cupula Thrifty Thursday NO COVER')",
       "result": "match"
     },
     {
-      "claim": "Boys PV opened Mar 14, 2026, at Ignacio L. Vallarta 264, below Spartacus Sauna",
-      "source": "https://outandaboutpv.com/boys-pv-cruising-bar-opens-mar-14-2026-in-zona-romantica/ (read through the site's WordPress API)",
+      "claim": "Spartacus Sauna is men only, 18+",
+      "source": "https://www.spaspartacus.com/ ('MEN ONLY • 18+ • ZONA ROMÁNTICA')",
       "result": "match"
     },
     {
-      "claim": "Antropology closing date: History says 'closed in March 2026'; Last Call says 'Closed in November 2025'",
-      "source": "https://outandaboutpv.com/vallarta-gay-community-center-to-expand-into-former-antropology-nightclub-space/",
-      "result": "History matches; the Last Call card does not: 'Antropology closed its doors in March 2026'"
-    },
-    {
-      "claim": "Fairyland 2027: Mar 11 to 14 at Mantamar, four-day pass $205 plus fee through Dec 31, 2026",
-      "source": "https://outandaboutpv.com/fairylands-2027-lineup-brings-a-grammy-nominated-pop-star-house-music-royalty-and-a-circuit-party-icon-to-puerto-vallarta/",
+      "claim": "The Blue Chairs hotel started Blue Chairs Beach Club in the 1980s",
+      "source": "https://gaypv.com/blog/lgbt-travel/gay-beach-club-puerto-vallarta/ ('established by Blue Chairs Hotel in the 1980's')",
       "result": "match"
     },
     {
-      "claim": "Tummy Tuesday: Dec 22 at Reinas Bar and Dec 29 at Diablos & Daddies, 4 to 6pm",
-      "source": "https://bearadisemx.com/en/tummy-tuesday",
+      "claim": "VGCC is at Morelos 101, Local 3B; open Mon to Fri 10am to 8pm, Sat 10am to 4pm",
+      "source": "https://vallartagaycc.org/ ('Morelos #101 Local 7'; 'Monday - Friday 10:00am - 8:00pm Saturday 10:00am - 4:00pm')",
+      "result": "mismatch (the hours match; the suite number differs)"
+    },
+    {
+      "claim": "Olivia at Hard Rock Hotel Vallarta, Oct 24 to 31, 2027, from US$1,999 plus US$299 fees",
+      "source": "https://www.olivia.com/explore-trips/2027-hard-rock-hotel-vallarta ('Oct 24, 2027 - Oct 31, 2027'; 'Standard Double $1,999 / person'; 'Per-person NDA of $299')",
       "result": "match"
     },
     {
-      "claim": "Bearadise Posada Pool Party, Tuesday Dec 15, 3pm, Cheeky Pool Club",
-      "source": "https://allevents.in/puerto-vallarta/christmas-pool-party-·-tummy-tuesday/200031098897908 (linked from bearadisemx.com)",
-      "result": "match (3 to 8pm)"
-    },
-    {
-      "claim": "IBFF Bear Week 2027, Jan 22 to 31",
-      "source": "https://bearadisemx.com/",
+      "claim": "BeefDip Bear Week 2027 runs Jan 24 to 31, with a pre-welcome party on Jan 23",
+      "source": "https://outxout.com/blog/beefdip-bear-week-2027 ('Dates: January 24–31, 2027 (pre-welcome party Saturday, January 23)')",
       "result": "match"
     },
     {
-      "claim": "Vallarta Lesbian Pride Weekend 2027, May 22 to 24",
-      "source": "https://www.gayguidevallarta.com/calendar/event/11054/",
-      "result": "the lesbian page matches; the Season section's 'next date not posted yet' entry with 2026 dates does not"
+      "claim": "Fairyland Music Festival 2027, March 11 to 14",
+      "source": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/ ('From: Mar. 11.2027 - To: Mar. 14.2027')",
+      "result": "match"
     },
     {
-      "claim": "Olivia at Hard Rock Hotel Vallarta, Oct 24 to 31, 2027",
-      "source": "https://www.olivia.com/explore-trips/2027-hard-rock-hotel-vallarta",
-      "result": "the directory card and lesbian page match; the Season section omits it and shows a past Nov 2026 trip under 'next date not posted yet'"
+      "claim": "Bearadise / IBFF 2027 runs Jan 22 to 31",
+      "source": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/ ('Bearadise Vallarta Bear Week Pool Parties 2027 From: Jan. 22.2027 - To: Jan. 31.2027')",
+      "result": "match"
     },
     {
-      "claim": "El Caballito beach area adopted by the city's Sexual Diversity Sub-Directorate",
-      "source": "https://outandaboutpv.com/photos-sexual-diversity-office-lgbtq-collectives-adopt-el-caballito-beach/",
-      "result": "match (official Jun 20, 2026, with a SEMARNAT adoption certificate)"
+      "claim": "Bearadise Beach: Thu Jan 28, boat at 3pm, US$275 (US$299 from Jan 11)",
+      "source": "https://bearadisemx.com/en/bearadise-beach ('Board 3:00 PM $ 275 USD'; '$299 USD from January 11')",
+      "result": "match"
     },
     {
-      "claim": "'The 1964 Night of the Iguana shoot' (Casa Kimberly card) and 'The Night of the Iguana (1963)' (Mismaloya card)",
-      "source": "https://en.wikipedia.org/wiki/The_Night_of_the_Iguana_(film)",
-      "result": "the Mismaloya card matches; the Casa Kimberly card does not: principal photography in Mismaloya began in September 1963 and ran 72 days"
+      "claim": "Calendar: the Bearadise Love Boat 'Runs once a year during Bearsgiving weekend'",
+      "source": "https://bearadisemx.com/en/love-boat ('One sailing per festival'; 'IBFF 2027 Mon Jan 25 2:30 PM - 7:30 PM')",
+      "result": "mismatch"
     },
     {
-      "claim": "2027 BeefDip Tidal Wave 'Benefits SETAC and local charities'",
-      "source": "https://outandaboutpv.com/beyond-business-poncho-davalos-leads-the-way-in-community-advocacy/ and https://outandaboutpv.com/beefdip-bear-week-marks-24-years-in-puerto-vallarta/",
-      "result": "does not match: SETAC closed about two years before Nov 2025, and the 2026 Tidal Wave benefited Vallarta Cares"
+      "claim": "Vallarta Pride 2027 is listed as May 23 to 31 (GayTravel4u)",
+      "source": "https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride ('From: Sunday, May 23, 2027 To: Monday, May 31, 2027')",
+      "result": "match"
+    },
+    {
+      "claim": "Vallarta Lesbian Pride Weekend 2027, May 22 to 24 (the women's page adds 'during Pride')",
+      "source": "https://www.gayguidevallarta.com/info/Daylife/listinfo_3471.html ('from May 22-24, 2027')",
+      "result": "match (the dates match, but the weekend starts the day before the May 23 Pride dates the site itself cites)"
+    },
+    {
+      "claim": "BeefDip Tidal Wave fundraiser: Thu Jan 28, 2027, noon to 6pm at Hotel Delfin; over CA$145,000 raised",
+      "source": "https://outxout.com/event/beefdip-tidal-wave-fundraiser-pool-party-2027 ('Thursday January 28, 2027, noon to 6 PM'; 'raised over $145,000 CAD')",
+      "result": "match"
+    },
+    {
+      "claim": "History: the Drag Derby on Púlpito was first held in 2014",
+      "source": "https://gaypv.com/puerto-vallarta-gay-pride/ ('first introduced during Vallarta Pride 2015'); https://www.eluniversal.com.mx/historico/puerto-vallarta-en-tacones/ (dated 05-05-15, no earlier year)",
+      "result": "mismatch"
+    },
+    {
+      "claim": "History: Coral Arroyo founded La Gata Foro Bar in 2015",
+      "source": "https://outxout.com/venue/lagataforobarpuertovallarta ('Founded in 2015 by actress and producer Coral Arroyo')",
+      "result": "match"
+    },
+    {
+      "claim": "History: the Municipal Sexual Diversity Office was created Dec 18, 2024 and is now in Lázaro Cárdenas Park",
+      "source": "https://www.vallartadaily.com/puerto-vallarta-expands-lgbtq-friendly-health-services-through-sexual-diversity-office/ ('its reopening in Lázaro Cárdenas Park'); the outandaboutpv.com creation article returned 403",
+      "result": "unverifiable (the location matches; the creation date is not confirmed)"
+    },
+    {
+      "claim": "Deep cut: El Caballito beach was adopted on June 20, 2026",
+      "source": "https://outandaboutpv.com/photos-sexual-diversity-office-lgbtq-collectives-adopt-el-caballito-beach/ (HTTP 403, bot check)",
+      "result": "unverifiable"
+    },
+    {
+      "claim": "Season: the trans crosswalk is repainted every March 31",
+      "source": "https://outandaboutpv.com/puerto-vallarta-marks-trans-day-with-walk-flag-painted-crossing/ (HTTP 403, bot check)",
+      "result": "unverifiable"
+    },
+    {
+      "claim": "History: Los Balcones, Vallarta's first openly gay bar, opened in 1982",
+      "source": "https://gaypv.com/lgbtq-nightlife-puerto-vallarta-tourism/ (names Los Balcones among 1980s-90s hubs, gives no year); the outandaboutpv.com 1982 article returned 403",
+      "result": "unverifiable"
     }
-  ],
-  "at": "2026-12-11T21:34:43-06:00"
+  ]
 }

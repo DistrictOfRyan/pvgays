@@ -23,7 +23,7 @@ import week as WK  # noqa: E402
 WEEK = [d.isoformat() for d in WK.window()]
 
 CATS = {
-    "drag": "Drag & cabaret", "music": "Live music", "party": "Parties & dancing", "bar": "Bar nights & happy hours",
+    "drag": "Drag", "cabaret": "Cabaret & tributes", "music": "Live music", "party": "Parties & dancing", "bar": "Bar nights & happy hours",
     "pool": "Pool & beach", "tour": "Boats & tours", "community": "Community & health", "classes": "Classes & workshops",
     "fitness": "Sports & fitness", "arts": "Arts, film & theater", "food": "Food & brunch", "women": "Women & sapphic",
     "trans": "Trans & nonbinary", "bear": "Bears & leather", "charity": "Fundraisers", "games": "Games, trivia & karaoke", "holiday": "Holiday", "other": "More",
@@ -46,7 +46,16 @@ QUEER = re.compile(r"\b(drag|gay|gays|lgbt\w*|queer|lesbian\w*|sapphic|s[aá]fic
 # A drag show is five seahorses wherever it plays. The listings for PV's cabaret rooms often never say "drag" (Shangela's
 # says "a larger-than-life cabaret experience"), so the queens who headline them are named here. Add a name when a new
 # headliner's own listing or the venue's page calls them a drag queen; never add one on a guess.
-DRAG_TEXT = re.compile(r"\bdrag\b|drag race|rupaul|\bdrag queens?\b", re.I)
+DRAG_TEXT = re.compile(r"\bdrag\b|drag race|rupaul|\bdrag queens?\b|\bthe hit show diva!|\bdiva! ?[-–]", re.I)  # DIVA! bills itself "the award-winning live-singing drag show"
+# A show at a room the directory calls a drag venue ("drag dinner theater") is drag unless it's billed as a concert or tribute.
+CONCERT = re.compile(r"tribut|concert|concier|\bsings?\b|\bjazz\b|\bblues\b|live music|in concert|starring|aerial|acrobat|burlesque|"
+                     r"illusion|magician|\bmagic\b|vampire|\bdance\b|choreograph|multidisciplinary|cirque|circus|ballet", re.I)
+GOGO = re.compile(r"\bgo-?go|\bgogos?\b", re.I)
+# Men-only, by the event's own words, its venue's own words, or a source page read by hand (round-8 review, 2026-12-11).
+MEN_ONLY_TEXT = re.compile(r"\bmen[- ]only\b|\bonly men\b|\bsolo (?:para )?hombres\b|\bexclusive afternoon for men\b|\bmen'?s only\b", re.I)
+MEN_ONLY_PAGES = {  # page -> its own words, read 2026-12-11
+    "https://cheekypv.com/cheeky-events/bearadise-posada-pool-party/": "Men Only Clothing-Optional",
+}
 DRAG_STARS = re.compile(r"\b(shangela|sutton lee seymour|miss conception|tynomi banks|coco montrese|tina burner|alexis mateo|"
                         r"xunami muse|latina royale)\b", re.I)
 SERVICE = re.compile(r"\b(rapid tests?|pruebas?|testing|vih|hiv|consult(?:ing|as?)|asesor[ií]a|legal|psycholog\w*|psicol\w*|"
@@ -220,6 +229,43 @@ def seo_trim(s):
     return re.sub(r"\s+Tickets( and Show Dates)?\b.*$", "", s).strip()
 
 
+DEAL = re.compile(r"(?i)\b\d+x\d+\b|(?<![A-Za-z])\$\d|\bdark room\b|\bfree (?:shot|drink|tequila)|\bhappy hour\b|\bbogo\b")
+DEAL_MID = re.compile(r"(?i)\b\d+x\d+\b|(?<![A-Za-z])\$\d|\bbogo\b|\bfree (?:shot|drink|tequila)")
+KEEP_CAPS = {"BOGO", "STUDS", "LGBTQ", "LGBTQ+", "VGCC", "ABBA", "NKD", "UFC", "NFL", "HIV", "BBQ", "NYE", "VIP", "ATVS", "ODA", "DJ", "PV", "II", "III"}
+
+
+def clean_title(title, venue):
+    """A row's title is the event's name. Deal text, editorial notes and shouting move out of it (round-8 review:
+    "Tuesday Sessions, 2x1 Signature Drinks. Dark Room open 6-2", "Four Hours of Happy (extended happy hour)",
+    "LATINA ROYALE XMAS XTRAVAGANZA"). Returns (title, note); the note is shown under the name."""
+    t, notes = (title or "").strip(), []
+    t = t.replace("Connnections", "Connections")  # the listing's own typo (showmepv.com slug "spanish-connnections")
+    m = re.search(r"\s*\(([^)]*[a-z][^)]*)\)\s*$", t)
+    if m and not re.match(r"[A-Z][a-z]+ [A-Z]", m.group(1)):
+        notes.append(m.group(1)); t = t[:m.start()].strip()
+    for sep in (r"\.\s+", r",\s+", r"\s+\+\s+", r"\s+[-–]\s+"):
+        parts = re.split(sep, t, maxsplit=1)
+        if len(parts) == 2 and len(parts[0]) >= 6 and DEAL.search(parts[1]) and not DEAL.search(parts[0]):
+            notes.insert(0, parts[1]); t = parts[0].strip()
+    m = DEAL_MID.search(t)  # "Women's Wednesday BOGO until 9 & BurritoX Ladies Special"
+    if m and m.start() > 0 and len(t[:m.start()].split()) >= 2:
+        notes.insert(0, t[m.start():]); t = t[:m.start()].rstrip(" ,-")
+    m = re.match(r"(?i)((?:\d+x\d+)(?:\s*&\s*\d+x\d+)?)\s+(.{6,})$", t)  # "2x1 Happy Hour" -> "Happy Hour", deal "2x1"
+    if m:
+        notes.insert(0, m.group(1)); t = m.group(2)
+    t = " ".join(w.capitalize() if re.fullmatch(r"[A-Z]{4,}[!?.,:]*", w) and w.strip("!?.,:") not in KEEP_CAPS else w for w in t.split(" "))
+    vw = (venue or "").split()
+    for k in range(len(vw), 1, -1):  # "Sunday Pool Party The Tryst" at The Tryst Rooftop Bar
+        tail = " ".join(vw[:k])
+        head = t[:-len(tail)].rstrip(" -·") if t.lower().endswith(" " + tail.lower()) else ""
+        if head and len(re.sub(r"\s+(?:at|@|en)$", "", head, flags=re.I).split()) >= 2 and not re.search(r"(?i)\b(from|of|de|del|the|and|&|with|y|con|for|to|in|meets?|loves?)$", head):
+            t = re.sub(r"\s+(?:at|@|en)$", "", t[:-len(tail)].rstrip(" -·"), flags=re.I); break
+    note = "; ".join(n.strip().rstrip(".") for n in notes if n.strip())
+    note = re.sub(r"(?<![A-Za-z$])\$(\d)", r"MX$\1", note)  # PV bars price in pesos ("$60 Pink Drinks" at Cheeky)
+    note = re.sub(r"(?i)^purchase req$", "with a drink purchase", note)
+    return t, note
+
+
 def tidy_title(s):
     s = re.sub(r"\s+", " ", (s or "").strip())
     letters = [c for c in s if c.isalpha()]
@@ -330,6 +376,28 @@ def venue_match(venue, idx):
     return best
 
 
+def is_drag(text, m=None):
+    """Drag by the event's own listing, a named headliner, or a drag room's non-concert show."""
+    if DRAG_TEXT.search(text) or DRAG_STARS.search(text):
+        return True
+    return bool(m and m.get("how") == "place" and re.search(r"\bdrag\b", venue_what(m["name"]), re.I) and not CONCERT.search(text))
+
+
+_MO = None
+
+
+def men_only_places():
+    """Names of places that keep some or all nights men-only: the women's page list plus directory cards that say so."""
+    global _MO
+    if _MO is None:
+        W = json.load(open(os.path.join(BASE, "data", "women_pv.json"), encoding="utf-8"))
+        _MO = {vkey(x["name"]) for x in W.get("men_only", [])}
+        for e in json.load(open(os.path.join(BASE, "data", "pv_master.json"), encoding="utf-8")):
+            if MEN_ONLY_TEXT.search(" ".join([e.get("name", ""), e.get("description", ""), e.get("score_reason", "")])):
+                _MO.add(vkey(e["name"]))
+    return _MO
+
+
 def queer_text(s):
     s2 = NOT_QUEER_EXCEPTION.sub("", s or "")
     return bool(QUEER.search(s2))
@@ -361,6 +429,8 @@ def category(e, text):
         return "bear"
     if re.search(r"fundrais|benefit|toy drive|donat|charity", t):
         return "charity"
+    if re.search(r"\bballets?\b|\bcirco|\bcirque\b|acrobat|\bopera\b|orquesta|orchestra|symphon", t):
+        return "arts"  # round 8: Diaghilev's ballets and a family circus concert were filed as drag
     title = (e.get("title") or "").lower()
     # a concert that invites the room to sing along is still a concert (round 7: "Branden & James" filed under games)
     concert = e.get("site_category") in ("Live Music", "Concert") or (e.get("category_hint") or "") == "music"
@@ -553,9 +623,23 @@ def main():
                 h = int(mt.group(1)) % 12 + (12 if mt.group(3).lower() == "p" else 0)
                 st = f"{h:02d}:{mt.group(2)}"
             cat = category(e, text)
-            if cat == "drag" and (DRAG_TEXT.search(text) or DRAG_STARS.search(text)):
-                score, why = max(vs, 5), "A drag show. Drag gets five seahorses wherever it plays."
-            elif queer_text(e.get("title", "")):
+            # the venue's own name inside a title is not the event calling itself queer ("... at Daddy's" = Nacho Daddy)
+            own_title = re.sub(r"\s+(?:at|@|en)\s+.+$", "", e.get("title", ""))
+            for w in tokens(e.get("venue", "")):
+                own_title = re.sub(rf"\b{re.escape(w)}\w*", "", own_title, flags=re.I)
+            if is_drag(e.get("title", "") + " " + e.get("description", ""), m):
+                score, why = 5, "A drag show. Drag gets five seahorses wherever it plays."
+                cat = cat if cat in ("women", "trans", "bear", "charity", "games") else "drag"
+            elif cat == "drag":
+                cat = "party" if GOGO.search(e.get("title", "")) else "cabaret"
+                if queer_text(own_title):
+                    score, why = max(vs, 5), "The event itself is queer by its own title."
+                elif m and m["how"] == "place":
+                    what = venue_what(m["name"])
+                    score, why = vs, (f"Rated by where it happens: {m['name']} ({what[0].lower() + what[1:]})." if what else f"Rated by where it happens: {m['name']}.")
+                else:
+                    score, why = 2, "General listing with a queer angle in its text."
+            elif queer_text(own_title):
                 score, why = max(vs, 5), "The event itself is queer by its own title."
             elif em and em["score"] >= (m["score"] if m else 0):
                 score, why = em["score"], f"Matches a researched event in the directory: {em['name']}."
@@ -582,7 +666,7 @@ def main():
                 score, why = 3, "A tour from a gay-owned or gay-listed operator; the trip itself isn't a queer event."
             # La Catrina Cantina is a live music bar, Mexican cantina and cabaret, everyone welcome, and the site never
             # labels it a gay bar (hard rule). Its nights stay at four, "Very queer", never the "Super gay" top tier.
-            if re.search(r"catrina", fold(e.get("venue", ""))) and score > 4:
+            if re.search(r"catrina", fold(e.get("venue", ""))) and score > 4 and not why.startswith("A drag show"):
                 score, why = 4, "La Catrina Cantina: a live music bar, Mexican cantina and cabaret, LGBT+ friendly and everyone welcome."
             host = re.sub(r"^https?://(www\.)?", "", e.get("url") or "").split("/")[0]
             nb = (hood(e.get("neighborhood", ""), (e.get("address") or "") + " " + host + " " + (e.get("venue") or ""))
@@ -598,6 +682,7 @@ def main():
                 "price": "" if MENU(e.get("price")) else price_fmt(re.sub(r"\s*\((?:stated|per |listed)[^)]*\)", "", e.get("price") or "").strip()), "url": e["url"], "sources": [e["url"]], "lanes": [lane],
                 "description": desc if not MENU(e.get("price")) else (desc + " Prices: " + price_fmt(e.get("price")).rstrip(".") + ".").strip(),
                 "category": cat, "score": score, "score_reason": why, "service": service,
+                "projected": e.get("venue_site_mode") == "projected",
                 "_t0": st, "_title0": tidy_title(seo_trim(e["title"].split(" | ")[0])),
             })
     # cross-source dedupe
@@ -639,6 +724,7 @@ def main():
             if hit.get("category") in ("arts", "other") and r.get("category") not in ("arts", "other", None):
                 hit["category"] = r["category"]  # the drag listing says what the named show is
             hit["service"] = bool(hit.get("service") or r.get("service"))
+            hit["projected"] = bool(hit.get("projected") and r.get("projected"))  # a second, dated listing confirms it
             if "ggv" in r["lanes"] and "ggv" not in hit["lanes"][:1]:
                 pass
             # prefer the venue's own page over an aggregator as the headline link
@@ -810,6 +896,40 @@ def main():
             off.add(id(r))  # Paco's Ranch: "does not apply on holidays or special events", and the posada is one
     merged = [r for r in merged if id(r) not in off]
     drops["happy hour: off for the bar's special event that night"] += len(off)
+    # The rules that must hold on the finished rows, after every merge (round-8 review): drag is five wherever it plays,
+    # a cabaret show without drag in its billing is "Cabaret & tributes", men-only nights say so, and a venue's own page
+    # is the first source shown when it supplied the time.
+    for r in merged:
+        m = venue_match(r["venue"], idx)
+        txt = r["title"] + " " + (r.get("description") or "")
+        if is_drag(txt, m) or r["score_reason"].startswith("A drag show"):
+            if r["category"] not in ("women", "trans", "bear", "charity", "games"):
+                r["category"] = "drag"
+            if r["score"] < 5 or not r["score_reason"].startswith(("A drag show", "The event itself")):
+                r["score"], r["score_reason"] = 5, "A drag show. Drag gets five seahorses wherever it plays."
+        elif r["category"] == "drag":
+            r["category"] = "party" if GOGO.search(r["title"]) else "cabaret"
+        em = event_match(r["title"], eidx)
+        mo = men_only_places()
+        open_to_all = re.search(r"everyone welcome|all welcome|open to (?:everyone|all)|todos bienvenidos", txt, re.I)
+        if (MEN_ONLY_TEXT.search(txt) or any(u.rstrip("/") + "/" in MEN_ONLY_PAGES for u in r["sources"])
+                or not open_to_all and ((m and vkey(m["name"]) in mo) or (em and vkey(em["name"]) in mo) or vkey(r["venue"]) in mo)):
+            r["men_only"] = True
+        for vrx, trx, t, own in OWN_TIME:
+            if vrx.search((r.get("venue") or "") + " " + r["title"]) and trx.search(r["title"]):
+                r["sources"] = [own] + [u for u in r["sources"] if u != own]
+                r["url"] = own
+        # VGCC's own site: "Morelos #101 Local 7 Centro" (read 2026-12-11); listings still carry the old suite, 3B
+        r["address"] = re.sub(r"(?i)Morelos\s*#?\s*101\s*[-,]?\s*Local 3B", "Morelos 101, Local 7", r.get("address") or "")
+        r["title"], note = clean_title(r["title"], r["venue"])
+        if note and not re.search(r"(?i)men only", note):
+            r["note"] = note[0].upper() + note[1:]
+        if not r["start_time"] and not re.search(r"all day", r.get("time_label") or "", re.I):
+            r["time_note"] = "Time not posted on its listing"
+        if re.search(r"\d\.\d\d", r.get("price") or ""):  # Eventbrite's fee-inclusive cents read as false precision
+            r["price"] = "about " + re.sub(r"\$([\d,]+)\.(\d\d)", lambda m: "$" + format(round(float(m.group(1).replace(",", "") + "." + m.group(2))), ","), r["price"])
+            if any("eventbrite" in u for u in r["sources"]) and "fee" not in r["price"]:
+                r["price"] += " with fees"
     # event of the week flag
     for r in merged:
         r["pick"] = False  # build_site.py marks the event of the week from data/picks/<monday>.json

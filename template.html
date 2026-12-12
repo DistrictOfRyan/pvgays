@@ -126,7 +126,7 @@ svg.papel{display:block;width:100%;height:100%}
 
 /* sections */
 section.s{padding:var(--s9) 0 0}
-.shead{display:grid;gap:var(--s4);margin-bottom:var(--s7);max-width:800px}
+.shead{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s4);margin-bottom:var(--s7);max-width:800px}
 .snum{display:flex;align-items:center;gap:14px;font:600 12px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--pink)}
 .snum::before{content:"";width:30px;height:1px;background:var(--pink)}
 h2{font:400 clamp(46px,6.2vw,78px)/1.02 var(--display);color:var(--cream);text-transform:uppercase;letter-spacing:.005em;font-weight:400}
@@ -246,6 +246,7 @@ h2 em{font:italic 600 1.1em/1 var(--serif);text-transform:none;color:var(--pink)
 .agenda-day>h3 .n{margin-left:auto;font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .blk{display:grid;grid-template-columns:128px 1fr;gap:var(--s5);border-bottom:1px solid var(--line)}
 .blk:last-child{border-bottom:0}
+.blk>*,.ev>*,.dpick,.dp-head{min-width:0}.ev .title,.ev .vn,.ev .meta,.dpick h4{overflow-wrap:anywhere}
 .block-h{font:700 11px/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--pink);padding:var(--s5) 0;position:sticky;top:80px;align-self:start}
 .block-h span{display:block;margin-top:var(--s1);color:var(--faint);letter-spacing:.1em;text-transform:none;font-weight:600}
 .evlist{list-style:none}
@@ -262,6 +263,8 @@ h2 em{font:italic 600 1.1em/1 var(--serif);text-transform:none;color:var(--pink)
 .ev .meta{font:400 13.5px/1.45 var(--sans);color:var(--muted);margin-top:3px}
 .ev .rt{display:flex;flex-direction:column;align-items:flex-end;gap:7px;text-align:right;padding-top:4px}
 .ev .n-src{font:600 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);white-space:nowrap;cursor:help}
+.mo{display:inline-block;font:700 10px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--cream);border:1px solid currentColor;border-radius:4px;padding:3px 5px;vertical-align:3px;white-space:nowrap;opacity:.85}
+.mo.proj{letter-spacing:.04em;text-transform:none;font-weight:600;white-space:normal}
 .pick{display:inline-block;font:700 10px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--pink);border-radius:4px;padding:4px 6px;margin-right:var(--s2);vertical-align:3px}
 .empty{color:var(--muted);padding:var(--s6) 0;font:italic 500 24px var(--serif)}
 .note{font:400 14px/1.65 var(--sans);color:var(--faint);margin-top:var(--s4);max-width:84ch}
@@ -316,6 +319,10 @@ h2 em{font:italic 600 1.1em/1 var(--serif);text-transform:none;color:var(--pink)
 /* phones: every card still shows (nothing folds away). Each section is one sideways row, so the directory isn't three
    quarters of the page; desktop keeps the grid (the row wrapper disappears) */
 .dir-row{display:contents}.dir-h .swipe{display:none}
+@media (min-width:641px){.dir-row:not(.open) .card.more{display:none}}
+.dir-more{grid-column:1/-1;justify-self:start;margin:4px 0 var(--s2);font:700 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--pink);background:none;border:1px solid var(--line-2);border-radius:999px;padding:11px 16px;cursor:pointer}
+.dir-more:hover{border-color:var(--pink)}
+@media (max-width:640px){.dir-more{display:none}}
 @media (max-width:640px){
   .dir-row{display:flex;align-items:flex-start;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:2px 2px 14px;grid-column:1/-1;min-width:0}
   .dir-row>.card{flex:0 0 84%;max-width:84%;scroll-snap-align:start}
@@ -512,6 +519,7 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
   .ev .th{grid-column:3;grid-row:1}.ev .th img{width:54px;height:54px;border-radius:9px}.ev .th.th-ph{width:54px;height:54px;border-radius:9px;font-size:24px}
   .tm b{font-size:23px}
   .ev .title{display:inline;padding:7px 0}
+  .blk{grid-template-columns:minmax(0,1fr)}.ev{grid-template-columns:56px minmax(0,1fr)}.ev:has(.th){grid-template-columns:56px minmax(0,1fr) 54px}
   .agenda-day>h3{font-size:34px}.agenda-day>h3 small{font-size:23px}
   .feeds,.dirsrc{grid-template-columns:1fr}
   .ah-tabs{grid-template-columns:1fr 1fr} .ah-wk{grid-template-columns:1fr 1fr} .ah-tab b{font-size:24px}
@@ -523,6 +531,7 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
   .hh{grid-template-columns:92px 1fr;gap:var(--s3)}
   footer .brand{font-size:44px}
 }
+@media (max-width:360px){.shead h2{font-size:clamp(34px,11vw,44px);overflow-wrap:break-word}.ev{grid-template-columns:46px minmax(0,1fr);gap:10px}.ev:has(.th){grid-template-columns:46px minmax(0,1fr) 44px}.ev .th img,.ev .th.th-ph{width:44px;height:44px}.tm b{font-size:20px}.agenda-day>h3{font-size:30px}}
 </style>
 </head>
 <body>

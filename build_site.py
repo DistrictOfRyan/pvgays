@@ -202,7 +202,8 @@ def main():
              (r"\bMama Tits & the Underwires\b", "Mama Tits & The Underwires"),
              (r"\bPedro Aviles\b", "Pedro Avilez"), (r"\bN K D\b", "NKD"), (r"\bThree hens & a Rooster\b", "Three Hens & a Rooster"),
              (r"\b(Olas Altas|Bucer[ií]as) Farmer's Market\b", r"\1 Farmers Market"), (r"\bLeather night at Diablitos\b", "Leather night at Diablos & Daddies"),
-             (r"\bQueens Of The Night\b", "Queens of the Night"), (r"\bfrozen rose\b", "frozen rosé")]
+             (r"\bQueens Of The Night\b", "Queens of the Night"), (r"\bScream Kween\b", "Scream Kweeen"), (r"\bfrozen rose\b", "frozen rosé")]
+    NOWHERE = "Bay-wide & online"
     def accent(v):
         for a, b in ACCENTS + NAMES:
             v = re.sub(a, b, v)
@@ -384,6 +385,7 @@ def main():
     wvenues = len({e["venue"].lower() for e in week})
     multi = sum(1 for e in week if len({re.sub(r"^www\.", "", u.split("/")[2]) for u in e["sources"]}) >= 2)
     wdrag = sum(1 for e in week if e["category"] == "drag")
+    wcab = sum(1 for e in week if e["category"] == "cabaret")
     wcomm = sum(1 for e in week if e["category"] in ("community", "charity"))
 
     # Round-7 review: a show or a night ("Hot Gogos at Blue Chairs"; Blue Chairs had five cards) folds into its venue's
@@ -401,13 +403,22 @@ def main():
         if e["kind"] != "recurring_event" or e.get("dir_hide") or e["status"] in ("closed", "dormant"):
             continue
         m = re.match(r"^(.+?) at (.+?)(?: \((.+)\))?$", e["name"])
-        if not m:
+        if m:
+            vk = merge_week.vkey(m.group(2))
+            host = places.get(vk) or places.get(re.sub(r"(?<=\w)s\b", "", vk)) or next((p for k, p in places.items() if len(vk) >= 5 and (k.startswith(vk + " ") or vk.startswith(k + " "))), None)
+            night = m.group(1)
+        else:  # the venue leads the name: "Blue Chairs Cotton Candy Sunday Drag Brunch", "The Tryst rooftop pool party" (round 8)
+            ek, host, night = merge_week.vkey(e["name"]), None, ""
+            for k, p in sorted(places.items(), key=lambda kv: -len(kv[0])):
+                k2 = re.sub(r"\s+(?:resort|hotel|bar|club|cantina|rooftop bar|puerto vallarta|pv)$", "", k)
+                if p is not e and len(k2) >= 6 and len(k2.split()) >= 2 and ek.startswith(k2 + " "):
+                    words = e["name"].split()
+                    n = len(k2.split()) + (1 if words[0].lower() in ("the", "la", "el") else 0)
+                    host, night = p, " ".join(words[n:])
+                    break
+        if not host or host is e or not night:
             continue
-        vk = merge_week.vkey(m.group(2))
-        host = places.get(vk) or places.get(re.sub(r"(?<=\w)s\b", "", vk)) or next((p for k, p in places.items() if len(vk) >= 5 and (k.startswith(vk + " ") or vk.startswith(k + " "))), None)
-        if not host or host is e:
-            continue
-        night = re.sub(r"^(?:nightly|daily|weekly)\s+", "", m.group(1).strip(), flags=re.I)
+        night = re.sub(r"^(?:nightly|daily|weekly)\s+", "", night.strip(), flags=re.I)
         night = night[:1].upper() + night[1:]
         host.setdefault("nights", [])
         if night.lower() not in [n.lower() for n in host["nights"]]:
@@ -474,6 +485,12 @@ def main():
     for e in data:  # a production company is not a bar (round 7: Brian Kent Productions sat under Bars & clubs)
         if e["name"] == "Brian Kent Productions" and e.get("section") == "Bars & clubs":
             e["section"] = "Shows, cabaret & live music"
+    # A group, a crisis line or a news site has no street address, so it says so instead of showing a blank (round-8
+    # review: 48 live cards had no area). A card with an address and no area stays blank until someone places it.
+    for e in data:
+        offsite = re.search(r"(?i)^(nationwide|based in|los angeles|guadalajara)|\bbased\b", e.get("address") or "")
+        if not e.get("area") and (offsite or not (e.get("address") or "").strip()) and e.get("kind") in ("organization", "org", "media", "business"):
+            e["area"] = e["neighborhood"] = NOWHERE
     live = [e for e in data if e["status"] not in ("closed", "dormant") and e["kind"] != "history" and not e.get("dir_hide")
             and e["kind"] not in ("annual_event", "dated_event", "event")]  # events live in the season calendar
     bars = sum(1 for e in live if e["section"] == "Bars & clubs")
@@ -491,6 +508,12 @@ def main():
             full = re.sub(r"\s+[-\u2013]\s+", ": ", (BYID.get(p_["id"]) or {}).get("title") or "")
             if nm and len(full) > len(nm) and full.lower().startswith(nm.lower()) and full[len(nm):].lstrip()[:1] in (":", "-"):
                 p_["title"] = full
+    # A picked event then carries that hand-checked name in the list too, so the pick and its row agree (round-8 review:
+    # "Bearadise Posada Pool Party" above "Christmas Pool Party · Tummy Tuesday" for the same night).
+    for rows in (PF.get("days") or {}).values():
+        for p_ in rows:
+            if p_.get("title") and p_["id"] in BYID:
+                BYID[p_["id"]]["title"] = accent(p_["title"])
     wev = {e["id"]: e for e in week}
     if E["id"] not in wev:
         raise SystemExit("event of the week %s is not in this week's events" % E["id"])
@@ -533,7 +556,7 @@ def main():
         "week_start": WK.week_start().isoformat(),
         "eotw": eotw,
         "sections": SECTIONS,
-        "areas": [accent(a) for a in AR.AREAS],
+        "areas": [accent(a) for a in AR.AREAS] + [NOWHERE],
         "deep_picks": picks["deep"],
         "new_picks": picks["new"],
         "week_categories": merge_week.CATS,
@@ -545,7 +568,7 @@ def main():
             {"n": 1, "label": "Not queer", "text": "No queer angle at all. It's here because it's worth knowing."},
         ],
         "dir_kicker": (f"{len(live)} places across {len({e['section'] for e in live})} sections and "
-                       f"{len({e.get('area') for e in live if e.get('area')})} parts of the bay, from Sayulita to Yelapa: "
+                       f"{len({e.get('area') for e in live if e.get('area') and e['area'] != NOWHERE})} parts of the bay, from Sayulita to Yelapa: "
                        f"bars, resort day passes, beach clubs, support groups and sports leagues. Every card links the page it came from. Unconfirmed means "
                        f"we couldn't find a 2025 or 2026 listing that proves it's still going; tap the tag for the reason."),
         "src_kicker": (f"This week's {len(week)} events were read from {len(whosts)} event calendars. The number beside each "
@@ -595,7 +618,7 @@ def main():
         "DATES": WK.label(),
         "WEEK_COUNT": str(len(week)),
         "WEEK_SOURCES": str(len(whosts)),
-        "WEEK_KICKER": (f"{wdrag} drag and cabaret nights, {wcomm} community, health and fundraising events, and everything "
+        "WEEK_KICKER": (f"{wdrag} drag shows, {wcab} cabaret and tribute nights, {wcomm} community, health and fundraising events, and everything "
                         f"in between. Pick a day for our three and the full list by time of day, or search the whole week."),
         "WEEK_NOTE": (f"Pulled {WK.MONTHS[TODAY.month - 1]} {TODAY.day} from the {len(whosts)} calendars listed above. "
                       f"{wstats['promo_or_not_queer']} listings were left out because they were hotel deals, sales, or tours "
@@ -796,7 +819,7 @@ def main():
     # The Spanish edition: same data, same layout, at /es/
     es_html, es_report = ES.build_page(dict(
         tpl=rd("template.html"), page=page, data=data, week=week, sources=sources, config=config, copy=copy, URL=URL,
-        WK=WK, TODAY=TODAY, whosts=whosts, wdrag=wdrag, wcomm=wcomm, wstats=wstats, live=live, multi=multi,
+        WK=WK, TODAY=TODAY, whosts=whosts, wdrag=wdrag, wcab=wcab, wcomm=wcomm, wstats=wstats, live=live, multi=multi,
         n_hh=n_hh, n_shows=n_shows, n_every=n_every, EVERY=EVERY, festive=festive, STAMP=STAMP, CARD_FILES=CARD_FILES,
         top_ids=top_ids, NAMED=NAMED, ld_event=ld_event, ahead_kicker=ahead_kicker))
     os.makedirs(os.path.join(SITE, "es"), exist_ok=True)
