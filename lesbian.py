@@ -125,7 +125,9 @@ def counts(week, W, master):
                 n_spots=len(act("spots")) + len(act("groups")),
                 n_men=len(W.get("men_only", [])),
                 bars=len(bars),
-                n_men_bars=sum(1 for x in W.get("men_only", []) if x.get("category") == "bar"),
+                # counted from the men-only list itself against the directory's bars (round 7: the list showed five,
+                # Spartacus Sauna included, while the sentence said four)
+                n_men_bars=sum(1 for x in W.get("men_only", []) if any(b == x["name"].lower() or b.startswith(x["name"].lower() + " ") for b in bars)),
                 n_les=sum(1 for x in W.get("spots", []) if x.get("women_focus") == "lesbian_owned" and x.get("kind") == "venue"))
 
 

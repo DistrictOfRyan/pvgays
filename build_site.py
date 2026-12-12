@@ -30,6 +30,21 @@ def js(obj):
     return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
 
 
+_NO_MONEY = {"url", "href", "sources", "source", "image", "img", "thumb", "photo", "id", "slug", "key"}
+
+
+def money(o, skip=frozenset(), k=None):
+    """One price form across the page data (round-6/7 review): MX$ for pesos, US$ for dollars."""
+    import lines as _LN
+    if isinstance(o, str):
+        return o if (k in _NO_MONEY or k in skip) else _LN.price_norm(o)
+    if isinstance(o, list):
+        return [money(x, skip, k) for x in o]
+    if isinstance(o, dict):
+        return {kk: money(v, skip, kk) for kk, v in o.items()}
+    return o
+
+
 def big_name(m, es=False):
     """The two longest big dates that start inside the month (Bearadise and BeefDip in January), year dropped."""
     inside = [b for b in m["big"] if b["date_start"][:7] == m["ym"]] or m["big"]
@@ -150,11 +165,12 @@ def main():
     def scrub(v):
         v = clean(v)
         v = re.sub(r"\s*\([^()]*\)", lambda m: "" if DOUBT.search(m.group(0)) else m.group(0), v)
-        v = re.sub(r"\s*\bper (?:a|an|the|one|two|its|Out|search|older|listing|[A-Z][\w&/]*)\b[^.;,)]*", "", v)  # "per Atmosfy"
+        v = re.sub(r",?\s*\bper (?:a|an|the|one|two|its|Out|search|older|listing|[A-Z][\w&/]*)\b[^.;,)]*", "", v)  # "per Atmosfy"; its comma goes too ("2019,." round 7)
         v = re.sub(r"\(\s*\)", "", v)
         out = []
-        for sent in re.split(r"(?<=[.!?])\s+", v):
-            end = "." if re.search(r"[.!?]$", sent) else ""
+        # a "?" inside a name is not a sentence end ("renamed Por Qué No? / Why Not? in June 1997", round 7)
+        for sent in re.split(r"(?<=[.!?])\s+(?=[A-Z¿¡\"(\d])", v):
+            end = sent[-1] if re.search(r"[.!?]$", sent) else ""
             parts = []
             for part in re.split(r"\s*;\s*", sent.rstrip(".!? ") if end else sent):
                 cl = part.split(", ")
@@ -173,8 +189,22 @@ def main():
                (r"\bRomantic Zone\b", "Zona Romántica"), (r"\bZona Romantica\b", "Zona Romántica"), (r"\bAna Lomeli\b", "Ana Lomelí"),
                (r"\bVallarta Gay \+ ", "Vallarta Gay+ "), (r"\bDiablos and Daddies\b", "Diablos & Daddies"),
                (r"\bStuds\b", "STUDS"), (r"\bEscenicos\b", "Escénicos"), (r"\bCardenas\b", "Cárdenas")]
+    # one name per show, as the venue bills it (round-7 review; each re-read 2026-12-11 from the venue's or its ticket
+    # site's own page: nachodaddy.mx, The Palm's and Coco Cabaret's ticket pages, act2pv.com, Out & About on Opal)
+    NAMES = [(r"\bNomad Rythms\b", "Nomad Rhythms"), (r"\bAn Infiltered Musical\b", "An Unfiltered Musical"),
+             (r"\bStarring Partiz\b", "Starring Patriz"), (r"\bMiss Concepci[oó]n\b", "Miss Conception"),
+             (r"\bTina Burner\s*[-–:]\s*For The Gays\b", "Tina Burner – For The Gays"),
+             (r"(?i)\bMonday Musical Mash-?up\b", "Monday Musical Mash-Up"), (r"\bAirOtic Soiree\b", "AirOtic Soirée"),
+             (r"\bGaga: A Confession with Maru Prado\b", "Gaga: A Confession Starring Maru Prado"),
+             (r"\bMadonna Tribute with Waleska\b", "Madonna: Tribute Starring Waleska"),
+             (r"\bMadonna\s*-\s*Tribute Starring Waleska\b", "Madonna: Tribute Starring Waleska"),
+             (r"\bMama Tits: Sweet Release\b", "Mama Tits & The Underwires: Sweet Release"),
+             (r"\bMama Tits & the Underwires\b", "Mama Tits & The Underwires"),
+             (r"\bPedro Aviles\b", "Pedro Avilez"), (r"\bN K D\b", "NKD"), (r"\bThree hens & a Rooster\b", "Three Hens & a Rooster"),
+             (r"\b(Olas Altas|Bucer[ií]as) Farmer's Market\b", r"\1 Farmers Market"), (r"\bLeather night at Diablitos\b", "Leather night at Diablos & Daddies"),
+             (r"\bQueens Of The Night\b", "Queens of the Night"), (r"\bfrozen rose\b", "frozen rosé")]
     def accent(v):
-        for a, b in ACCENTS:
+        for a, b in ACCENTS + NAMES:
             v = re.sub(a, b, v)
         return v
     def clean(v):
@@ -251,6 +281,14 @@ def main():
     # "New Year's Week at STUDS runs Saturday Dec 26 to Friday Jan 1 (2026-27)": the record still carried last year's dates
     if "studs-new-year-s-week-festival" in byid:
         byid["studs-new-year-s-week-festival"].update(date_start="2026-12-26", date_end="2027-01-01")
+    # Olivia's own trip page: Hard Rock Hotel Vallarta, October 24 to 31, 2027. A trip with dates belongs in the dated
+    # Season list (round-7 review), and keeps its directory card in Women, trans & nonbinary.
+    # GayGuide event 11054 (re-read 2026-12-11): "Vallarta Lesbian Pride Weekend 2027", May 22 to 24, Ladies Touch
+    if "vallarta-lesbian-pride-weekend-2027-ladies-touch" in byid:
+        byid["vallarta-lesbian-pride-weekend-2027-ladies-touch"].update(date_start="2027-05-22", date_end="2027-05-24",
+                                                                         when="May 22 to 24, 2027, alongside Vallarta Pride")
+    if "olivia-travel-hard-rock-hotel-vallarta-2027" in byid:
+        byid["olivia-travel-hard-rock-hotel-vallarta-2027"].update(date_start="2027-10-24", date_end="2027-10-31", season=True)
     # Bearadise MX's own record: "Bearadise Beach: Thu Jan 28 2027, boat 3:00 pm"
     if "bearadise-beach-at-las-caletitas" in byid:
         byid["bearadise-beach-at-las-caletitas"].update(date_start="2027-01-28", date_end="2027-01-28", when="Thursday January 28, 2027, boat at 3pm")
@@ -304,7 +342,7 @@ def main():
                   "spartacus sauna": "Spartacus Sauna for Men", "botanical gardens pv": "Vallarta Botanical Garden"}
     # rows whose venue name is not a directory name, placed from the directory card they belong to (round 6: seven rows had no area)
     VENUE_AREA = {"signature lounge at pinnacle": "Amapas & Conchas Chinas",  # pinnacle-resorts-day-pass: Pulpito 180
-                  "puerto vallarta walking adventures": "Zona Romantica"}     # its Gay Tacos tour card
+                  "puerto vallarta walking adventures": "Zona Romantica", "la cantina margarita": "Zona Romantica"}     # its Gay Tacos tour card
     TITLE_CANON = [(r"\bScream Kween\b", "Scream Kweeen"), (r"^Freddie Mercury: ", "Freddie: "),
                    (r"\bAmy Amstrong\b", "Amy Armstrong"), (r"\bArneda Quartet\b", "Arbeda Quartet"),
                    (r"^Lenchas Night$", "Noche de Lenchas: Posada Sáfica"),
@@ -329,7 +367,7 @@ def main():
             ev["venue"], ev["address"] = canon[0], ev.get("address") or canon[1]
             ev["_hood"] = canon[2] if len(canon) > 2 else ""
         ev["description"] = scrub(ev.get("description") or "")
-        for f in ("title", "venue", "address", "description", "price"):
+        for f in ("title", "venue", "address", "description", "price", "line", "line_es"):
             if isinstance(ev.get(f), str):
                 ev[f] = accent(ev[f])
         ev["neighborhood"] = accent(dir_area(ev.get("venue") or "") or VENUE_AREA.get(AR.fold(ev.get("venue") or ""), "") or AR.area_for("", ev.get("address") or "") or
@@ -348,6 +386,94 @@ def main():
     wdrag = sum(1 for e in week if e["category"] == "drag")
     wcomm = sum(1 for e in week if e["category"] in ("community", "charity"))
 
+    # Round-7 review: a show or a night ("Hot Gogos at Blue Chairs"; Blue Chairs had five cards) folds into its venue's
+    # card as a "regular nights" line, so the directory lists places and groups. The night itself stays in the data for
+    # the agenda, picks and the season calendar.
+    places = {}
+    for e in data:
+        if e["kind"] in merge_week.PLACE_KINDS and e["status"] not in ("closed", "dormant"):
+            for nm in [e["name"], *re.findall(r"\(([^()]+)\)", e["name"])]:
+                k = merge_week.vkey(re.sub(r"\(.*?\)", "", nm))
+                if len(k) >= 4:
+                    places.setdefault(k, e)
+                    places.setdefault(re.sub(r"(?<=\w)s\b", "", k), e)  # "CC Slaughter's" card, "CC Slaughters" night
+    for e in data:
+        if e["kind"] != "recurring_event" or e.get("dir_hide") or e["status"] in ("closed", "dormant"):
+            continue
+        m = re.match(r"^(.+?) at (.+?)(?: \((.+)\))?$", e["name"])
+        if not m:
+            continue
+        vk = merge_week.vkey(m.group(2))
+        host = places.get(vk) or places.get(re.sub(r"(?<=\w)s\b", "", vk)) or next((p for k, p in places.items() if len(vk) >= 5 and (k.startswith(vk + " ") or vk.startswith(k + " "))), None)
+        if not host or host is e:
+            continue
+        night = re.sub(r"^(?:nightly|daily|weekly)\s+", "", m.group(1).strip(), flags=re.I)
+        night = night[:1].upper() + night[1:]
+        host.setdefault("nights", [])
+        if night.lower() not in [n.lower() for n in host["nights"]]:
+            host["nights"].append(night)
+        e["dir_hide"] = True
+    # "Unconfirmed" means no 2025 or 2026 listing proves it is still going. A dated listing in THIS week's agenda is
+    # that proof (round-7 review: The Swedes and Tunnel Bar were tagged while the agenda listed their nights), and so
+    # is a 2025+ dated source the women's page already cites (Casa Tranquila, GayMexicoMap, March 2026).
+    _idx, _eidx = merge_week.master_index(), merge_week.event_index()
+    on_agenda = {}
+    for ev in week:
+        vm = merge_week.venue_match(ev.get("venue", ""), _idx)
+        if vm and vm["how"] == "place":
+            on_agenda.setdefault(vm["name"], ev)
+        em = merge_week.event_match(ev.get("title", ""), _eidx)
+        if em:
+            on_agenda.setdefault(em["name"], ev)
+    vgcc_rows = [ev for ev in week if "community center" in merge_week.fold(ev.get("venue", "")) and "vallarta gay" in merge_week.fold(ev.get("venue", ""))]
+    women_dated = {src["url"] for lst in json.loads(rd("data", "women_pv.json")).values() if isinstance(lst, list) for w in lst if isinstance(w, dict) for src in (w.get("sources") or [])
+                   if isinstance(src, dict) and str(src.get("date", ""))[:4] >= "2025"}
+    for e in data:
+        if e.get("status") != "unverified":
+            continue
+        ev = on_agenda.get(e["name"]) or (vgcc_rows[0] if vgcc_rows and re.search(r"\bVGCC\b", e["name"]) else None)
+        if ev:
+            e["status"], e["last_seen"] = "active", f"On this week's agenda ({ev['date']})"
+            e.pop("unv_reason", None)
+        elif any(u in women_dated for u in e.get("sources") or []):
+            e["status"] = "active"
+            e.pop("unv_reason", None)
+    # Build check (round-7 review): no agenda row on a day its venue's own card says the place is closed. Diablos &
+    # Daddies' card said "closed Mondays" while Monday's agenda opened with a happy hour there.
+    DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
+    def closed_days(when):
+        w = (when or "").lower()
+        shut = {DAYS.index(m[:3]) for m in re.findall(r"closed (?:on )?(mon|tue|wed|thu|fri|sat|sun)\w*", w)}
+        # only an hours line reads as open days: "Tue-Sun 6pm-2am", "Mon, Wed & Fri 5pm" (not "Wednesday Mid-Week Chill")
+        D_ = r"(?:mon|tue|wed|thu|fri|sat|sun)\w*"
+        if re.match(rf"^{D_}(?:\s*(?:-|–|to|through|,|&|/|and)\s*{D_})*\s*[,:]?\s*\d", w) and not re.search(r"daily|nightly|every day|7 days", w):
+            open_ = set()
+            for a, b in re.findall(r"\b(mon|tue|wed|thu|fri|sat|sun)\w*\s*(?:-|–|to|through)\s*(mon|tue|wed|thu|fri|sat|sun)\w*", w):
+                i, j = DAYS.index(a), DAYS.index(b)
+                open_ |= {(i + k) % 7 for k in range((j - i) % 7 + 1)}
+            open_ |= {DAYS.index(d) for d in re.findall(r"\b(mon|tue|wed|thu|fri|sat|sun)", w)}
+            shut |= set(range(7)) - open_
+        return shut
+    byname = {**{merge_week.vkey(re.sub(r"\(.*?\)", "", e["name"])): e for e in data}, **{e["name"]: e for e in data}}
+    clash = []
+    for ev in week:
+        vm = merge_week.venue_match(ev.get("venue", ""), _idx)
+        card = (byname.get(vm["name"]) or byname.get(merge_week.vkey(re.sub(r"\(.*?\)", "", vm["name"])))) if vm and vm["how"] == "place" else None
+        # a special night the venue posts itself (Burly Bottom Designs' own Sunday party) is not a contradiction
+        own = [x for x in [card.get("website"), card.get("instagram"), card.get("facebook")] if x] if card else []
+        own = [re.sub(r"^https?://(www\.)?", "", x).rstrip("/").lower() for x in own]
+        if own and any(o and o in u.lower() for o in own for u in ev.get("sources") or []):
+            continue
+        core = re.sub(r"\s*\(.*?\)", "", card["name"]).strip() if card else ""
+        if core and re.search(rf"\bby {re.escape(core)}\b|\b{re.escape(core)} presents\b", ev.get("title", "") + " " + ev.get("description", ""), re.I):
+            continue  # "Burly Bottom Designs presents..." after the shop closes: the venue's own special night
+        if card and _dt.date.fromisoformat(ev["date"]).weekday() in closed_days(card.get("when")):
+            clash.append(f'{ev["date"]} {ev["title"]} at {card["name"]} (card: {card.get("when")})')
+    if clash:
+        raise SystemExit("agenda rows on a day the venue's card says it is closed:\n  " + "\n  ".join(clash))
+    for e in data:  # a production company is not a bar (round 7: Brian Kent Productions sat under Bars & clubs)
+        if e["name"] == "Brian Kent Productions" and e.get("section") == "Bars & clubs":
+            e["section"] = "Shows, cabaret & live music"
     live = [e for e in data if e["status"] not in ("closed", "dormant") and e["kind"] != "history" and not e.get("dir_hide")
             and e["kind"] not in ("annual_event", "dated_event", "event")]  # events live in the season calendar
     bars = sum(1 for e in live if e["section"] == "Bars & clubs")
@@ -394,6 +520,11 @@ def main():
         wk_ym = WK.window()[0].isoformat()[:7]
         fresh = (TODAY - datetime.date.fromisoformat(A["built"])).days <= 8
         months = [m for m in A["months"] if m["ym"] > wk_ym and (m["weekly"] or m["oneoff"] or m["big"])]
+        for m in months:  # the months ahead get the same one-name-per-show pass as the week
+            for r in m["big"] + m["weekly"] + m["oneoff"]:
+                for f in ("title", "name", "venue"):
+                    if isinstance(r.get(f), str):
+                        r[f] = accent(r[f])
         if fresh and months:
             AHEAD = {"built": A["built"], "months": months}
     config = {
@@ -422,7 +553,7 @@ def main():
                        f"duplicates get caught. The directory draws on {len(sources)} sources, from venue sites to the "
                        f"community center's own pages."),
         "today": TODAY.isoformat(),
-        "day_picks": {d: [{"id": p["id"], "title": p.get("title"), "pitch": p.get("pitch"), "top": bool(p.get("top"))} for p in rows]
+        "day_picks": {d: [{"id": p["id"], "title": accent(p.get("title") or ""), "pitch": p.get("pitch"), "top": bool(p.get("top"))} for p in rows]
                       for d, rows in (PF.get("days") or {}).items()},
         "feed_names": {"gayguidevallarta.com": "GayGuide Vallarta", "gaypv.com": "GayPV", "showmepv.com": "ShowMe PV",
                        "eventbrite.com": "Eventbrite", "eventbrite.com.mx": "Eventbrite México",
@@ -477,8 +608,8 @@ def main():
         "SCORE_KICKER": ("Every listing gets one to five seahorses for how queer it is, not how good it is. The seahorse "
                          "is El Caballito, Rafael Zamarripa's boy on a seahorse on the Malecón. Tap any rating on the page to see why it got its number."),
         "SCORE_NOTE": "A low score isn't a knock. Plenty of twos and threes are worth a night out.",
-        "DEEP_KICKER": ("What most guides skip: a first gay bar opened by a young lesbian in 1982, a trans flag crosswalk "
-                        "the city refreshes every March 31, a pageant inside Independence Day. Each pick says why it's here."),
+        "DEEP_KICKER": ("What most guides skip: a trans flag crosswalk the city refreshes every March 31, a drag stage built on "
+                        "the Zapotec muxe tradition, a pageant inside the Independence Day fiestas. Each pick says why it's here."),
         "AHEAD_KICKER": (ahead_kicker(AHEAD) if AHEAD else ""),
         "GUIDES": __import__("guides").strip("en"),
         "CAL_KICKER": ("Big weekends and annual events with confirmed dates, in order. Anything without a posted date "
@@ -499,6 +630,10 @@ def main():
         for r_ in st["rows"]:
             r_["venues"] = [VENUE_NAME.get(AR.fold(v), v) for v in r_["venues"]]
             r_["what"] = re.sub(r"(?<![A-Za-z$])\$(?=\d)", "MX$", r_["what"])  # Burly prices in pesos; the page writes MX$ (round 6)
+            # La Noche: GayPV's dated pages for this week give drag at 9pm and go-go at 9:45, 11 and 12:15; the reel's
+            # "Go-Go's 10:30 & 1" has no current source, and the agenda carries the dated times (round-7 review)
+            if any(re.search(r"\bla noche\b", AR.fold(v)) for v in r_["venues"]) and re.search(r"go-?go", r_["what"], re.I):
+                r_["what"] = "Drag at 9pm, go-go sets at 9:45, 11 and 12:15"
     lane_p = os.path.join(BASE, "data", "week_raw", "burly.json")
     lane = json.load(open(lane_p, encoding="utf-8")) if os.path.exists(lane_p) else {}
     fixtures = lane.get("nightly", []) if lane.get("week") == START_.isoformat() else []
@@ -616,7 +751,7 @@ def main():
 
     def ld_event(e):
         nd = lambda x: (x or "").replace("\u2014", ", ").replace("\u2013", "-")
-        o = {"@type": "Event", "name": nd(NAMED.get(e["id"]) or e["title"]), "url": e["sources"][0],
+        o = {"@type": "Event", "name": nd(accent(NAMED.get(e["id"]) or e["title"])), "url": e["sources"][0],
              "startDate": e["date"] + ("T" + e["start_time"] + ":00-06:00" if e.get("start_time") else ""),
              "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
              "location": {"@type": "Place", "name": nd(e["venue"]) or "Puerto Vallarta",
@@ -641,10 +776,10 @@ def main():
         for k, v in cp.items():
             html = html.replace(f"%%{k}%%", v)
         html = (html.replace("%%SKYLINE%%", svg)
-                    .replace("%%DATA%%", js(data_))
-                    .replace("%%WEEK%%", js(week_))
+                    .replace("%%DATA%%", js(money(data_)))
+                    .replace("%%WEEK%%", js(money(week_, {"price"})))  # app.js labels agenda price tags itself
                     .replace("%%SOURCES%%", js(sources))
-                    .replace("%%CONFIG%%", js(config_))
+                    .replace("%%CONFIG%%", js(money(config_, {"price"})))
                     .replace("%%APP_JS%%", rd("app.js")))
         left = re.findall(r"%%[A-Z_]+%%", html)
         if left:

@@ -143,6 +143,9 @@ ALIASES = {
     "tile park farmers market": "olas altas farmers market",
     "papi pv": "papi pv afterhours nye weekend 2026",
     "signature lounge at pinnacle": "womens happy hour meetup at signature lounge",
+    # the cantina opened as Diablitos Cantina (Oct 2023) and bills itself Diablos & Daddies this season; same room
+    "diablitos cantina": "diablos & daddies",
+    "diablos and daddies": "diablos & daddies",
 }
 STOP = {"the", "bar", "pv", "cafe", "restaurante", "y", "and", "de", "la", "el", "los", "lounge",
         "club", "&", "puerto", "vallarta", "mexico"}
@@ -566,6 +569,9 @@ def _timed_parts(text, row_time):
 
 def _title(venue, text):
     t = re.sub(r"^happy hour(\s*\+\s*|[,.]\s*)", "", text.strip(), flags=re.I).strip()
+    # "The Bourbon Affair, then Arbeda Quartet at 10" splits in two; the second act's title drops the connective
+    t = re.sub(r"^(?:and\s+)?(?:then|followed by|after that)\s+", "", t, flags=re.I).strip()
+    t = t[:1].upper() + t[1:] if t[:1].islower() and not re.match(r"[a-z]+[A-Z]", t) else t
     if re.match(r"with\b", t, re.I):
         t = venue + " " + t
     return t
@@ -593,7 +599,19 @@ def lane(target_week, write=True):
     st = standing(target_week)
     every = [r for r in (st["rows"] if st else []) if r["kind"] in ("daily", "nightly")]
     skipped = {"pure happy hour": 0, "venue has its own calendar": 0, "outside week": 0,
-               "every-night fixture": 0, "already in his every-day list": 0}
+               "every-night fixture": 0, "already in his every-day list": 0, "his CLOSED row names the venue that day": 0}
+    # A day's CLOSED row wins over a row at the same venue that day (round-7 review: Monday listed Diablos & Daddies
+    # as closed AND a happy hour at Diablitos Cantina, the same room; the directory card says closed Mondays too)
+    # Keyed by weekday, read from his transcribed guides of the last three weeks, so a projected week (no guide of its
+    # own yet) still knows Diablos & Daddies is shut on Mondays.
+    closed = {}
+    for f in sorted(glob.glob(os.path.join(BURLY_DIR, "20??-??-??.txt"))):
+        if not (0 <= (t0 - dt.date.fromisoformat(os.path.basename(f)[:10])).days <= 21):
+            continue
+        for r in parse(f):
+            if r["time"].upper() == "CLOSED" and r.get("dates"):
+                for d in r["dates"]:
+                    closed.setdefault(dt.date.fromisoformat(d).weekday(), set()).update(r["venues"])
     cand = []
     for r in rows:
         if r["kind"] not in ("dated", "range") or not r["dates"] or r["time"].upper() == "CLOSED":
@@ -607,6 +625,9 @@ def lane(target_week, write=True):
               for txt, tlabel, tstart in (_timed_parts(txt0, r["time"]) if txt0 else [("", r["time"], "")]):
                 if not txt or _is_pure_happy_hour(txt):
                     skipped["pure happy hour"] += 1
+                    continue
+                if any(matches(v, cv) for cv in closed.get(dt.date.fromisoformat(d).weekday(), ())):
+                    skipped["his CLOSED row names the venue that day"] += 1
                     continue
                 if any(matches(v, ov) for ov in others[d]):
                     skipped["venue has its own calendar"] += 1

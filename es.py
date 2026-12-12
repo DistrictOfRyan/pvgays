@@ -165,6 +165,9 @@ def fix_es(t):
     t = re.sub(r"\b(el|del|un) puntaje\b", lambda m: {"el": "la", "del": "de la", "un": "una"}[m.group(1)] + " puntuación", t)
     t = t.replace("Puntaje", "Puntuación").replace("puntaje", "puntuación")
     t = re.sub(r"^Day pass:\s*", "Pase de día: ", t)
+    # English that slipped into Spanish lines (round-7 review: "Las ladies ... con BOGO", "con lineup completo")
+    t = re.sub(r"\bLas ladies\b", "Las chicas", t); t = re.sub(r"\blas ladies\b", "las chicas", t)
+    t = re.sub(r"\bBOGO\b", "2x1", t); t = re.sub(r"\blineup completo\b", "cartel completo", t); t = re.sub(r"\blineup\b", "cartel", t)
     return t
 
 
@@ -372,7 +375,11 @@ _EN_WORDS = re.compile(r"\b(the|and|of|for|with|only|men|women|beach|party|pool|
                        r"adopted|walk|crosswalk|march|office|directorate|visit|keynote|arrest|historic|disco|pop-up|weekend|"
                        r"circuit|soccer|clothing-optional|calendar|benefits)\b", re.I)
 NAME_ES = {"Municipal Office of Sexual Diversity (Oficina de Diversidad Sexual)": "Oficina de Diversidad Sexual (municipal)",
-           "Jalisco Directorate of Sexual Diversity": "Dirección de Diversidad Sexual de Jalisco"}
+           "Jalisco Directorate of Sexual Diversity": "Dirección de Diversidad Sexual de Jalisco",
+           # tour products named by what they are, not brand names (round-7 review: English titles on /es/)
+           "Cuates LGBTQ+ Sunset Yacht Cruise": "Crucero LGBTQ+ al atardecer de Cuates",
+           "Estigo Tours Sunset Yacht Cruise": "Crucero al atardecer de Estigo Tours",
+           "Blue Chairs Cotton Candy Sunday Drag Brunch": "Brunch drag Cotton Candy del domingo en Blue Chairs"}
 
 
 def name_parts(e):
@@ -388,6 +395,43 @@ def name_parts(e):
     return None, None
 DATA_FIELDS = ("description", "when", "price", "day_pass", "score_reason", "unv_reason", "last_heard", "year_label")
 WEEK_FIELDS = ("description", "price", "score_reason")
+
+
+# Recurring night types and other descriptive title words, phrase by phrase (round-7 review: "Underwear Night",
+# "Sunday Worship", a pastorela left in English on /es/). Longest phrase first; proper names never appear here.
+GLOSS_ES = [
+    (r"The Night of the Great Miracle\s*-\s*A Traditional Mexican Nativity Play", "La Noche del Gran Milagro, pastorela tradicional mexicana"),
+    (r"Trans Support Group \(Grupo de Apoyo para Personas Trans\)", "Grupo de apoyo para personas trans"),
+    (r"Trans Support Group", "Grupo de apoyo para personas trans"),
+    (r"LGBTQ\+ Sunset Yacht Cruise", "Crucero LGBTQ+ en yate al atardecer"), (r"Sunset Yacht Cruise", "Crucero en yate al atardecer"),
+    (r"Ball ?Room Community Practices", "Prácticas de la comunidad ballroom"), (r"Meet the Artist Night", "Noche para conocer al artista"),
+    (r"Live Salsa Fridays", "Viernes de salsa en vivo"), (r"Live DJ Nights", "Noches de DJ en vivo"), (r"Game Nights?", "Noche de juegos"),
+    (r"Wednesday Underwear Night", "Noche de ropa interior del miércoles"), (r"Underwear Night", "Noche de ropa interior"),
+    (r"Cuero / Leather Night", "Noche de cuero"), (r"Leather Night", "Noche de cuero"), (r"Vaqueros Night", "Noche de vaqueros"),
+    (r"Jockstrap Night", "Noche de jockstrap"), (r"Fetish Sling Night", "Noche fetish de sling"),
+    (r"Karaoke Night", "Noche de karaoke"), (r"Salsa Night", "Noche de salsa"), (r"Ladies'? Night", "Noche de chicas"),
+    (r"Beer Bust", "Beer bust (cerveza sin límite)"), (r"Dark Room always open", "cuarto oscuro siempre abierto"),
+    (r"Dark Room open (\d)", r"cuarto oscuro abierto de \1"), (r"Sunday Drag Brunch", "Brunch drag del domingo"),
+    (r"Sunday Worship", "Culto dominical"), (r"Scrabble Club", "Club de Scrabble"), (r"Beard Group", "grupo de barbudos"),
+    (r"Michael Jackson Tribute", "Tributo a Michael Jackson"), (r"8-Ball Pool Tournament", "Torneo de billar de bola 8"),
+    (r"Left Right Center Game", "Juego de dados Left Right Center"), (r"2x1 Wings", "alitas 2x1"), (r"3x2 Beer", "cerveza 3x2"),
+    (r"2x1 Signature Drinks", "tragos de la casa 2x1"), (r"Tuesday Sessions", "Sesiones del martes"),
+]
+_GLOSS_RX = [(re.compile(r"\b" + a + r"(?![\w])"), b) for a, b in GLOSS_ES]
+
+
+def gloss_es(t, mid=False):
+    """Descriptive English inside a title or a Spanish line, in Spanish. A title starting "Salsa Night!" gets its "¡"."""
+    if not t:
+        return t
+    o = t
+    for rx, b in _GLOSS_RX:
+        t = rx.sub(lambda m: m.expand(b) if (m.start() == 0 or not mid) else m.expand(b)[0].lower() + m.expand(b)[1:], t)
+    if t != o:
+        t = re.sub(r"^(Noche de [a-záéíóú ]+)!", r"¡\1!", t)
+        t = re.sub(r"\b(at|At)\b (?=[A-Z])", "en ", t)
+        t = t[0].upper() + t[1:]
+    return t
 
 
 TITLE_ES = {
@@ -470,7 +514,9 @@ def build_page(c):
             e["name"] = f'{_NAME_PAREN.match(e["name"]).group(1)} ({tr(part)})'
         for f in DATA_FIELDS:
             if isinstance(e.get(f), str):
-                e[f] = tr(e[f])
+                e[f] = gloss_es(tr(e[f]), mid=True)  # "mar Underwear Night" inside a translated schedule
+        if e.get("nights"):
+            e["nights"] = [gloss_es(n) for n in e["nights"]]
         if _EN_ADDR.search(e.get("address") or ""):
             e["address"] = tr(e["address"])
         if e.get("neighborhood"):
@@ -479,11 +525,14 @@ def build_page(c):
     for e in week_es:
         if e.get("title") in TITLE_ES:  # a descriptive title, not a show's name (round 5: "Free Rapid Tests" next to a flyer reading PRUEBAS RÁPIDAS GRATIS)
             e["title"] = TITLE_ES[e["title"]]
+        e["title"] = gloss_es(e.get("title"))
+        if e.get("venue") in NAME_ES:  # the agenda's venue reads like its directory card
+            e["venue"] = NAME_ES[e["venue"]]
         if e.get("hh"):  # happy hour window in the page's own style, the special translated
             e["hh"] = {"window": e["hh"].get("window_es") or e["hh"]["window"], "deal": tr(e["hh"].get("deal", ""))}
         e.pop("line", None)  # the Spanish row gets the line written in Spanish, never the English one
         if e.get("line_es"):
-            e["line"] = e.pop("line_es")
+            e["line"] = gloss_es(e.pop("line_es"), mid=True)
         for f in WEEK_FIELDS:
             if isinstance(e.get(f), str):
                 e[f] = tr(e[f])
@@ -520,6 +569,14 @@ def build_page(c):
             m_ = re.match(r"^(.*?)(?: at (.+))?$", p.get("title") or "")
             if m_ and m_.group(1) in TITLE_ES:
                 p["title"] = TITLE_ES[m_.group(1)] + (" en " + m_.group(2) if m_.group(2) else "")
+            p["title"] = gloss_es(p.get("title"))
+    for m in (cf_.get("ahead") or {}).get("months") or []:  # the months ahead, titles in Spanish where they describe
+        for r in m["big"] + m["weekly"] + m["oneoff"]:
+            for f in ("title", "name"):
+                if r.get(f):
+                    r[f] = gloss_es(TITLE_ES.get(r[f], r[f]))
+            if r.get("venue") in NAME_ES:
+                r["venue"] = NAME_ES[r["venue"]]
     for p in cf_.get("deep_picks") or []:
         p["why"] = tr(p.get("why"))
     for p in cf_.get("new_picks") or []:
@@ -576,9 +633,9 @@ def build_page(c):
         "SCORE_KICKER": ("Cada lugar o evento lleva de uno a cinco caballitos según qué tan queer es, no qué tan bueno es. El caballito "
                          "es El Caballito, el niño sobre un caballito de mar de Rafael Zamarripa en el Malecón. Toca cualquier calificación para ver por qué tiene ese número."),
         "SCORE_NOTE": "Una calificación baja no es una crítica. Muchos dos y tres valen la salida.",
-        "DEEP_KICKER": ("Lo que la mayoría de las guías se salta: el primer bar gay, que abrió una joven lesbiana en 1982, un cruce "
-                        "peatonal con la bandera trans que la ciudad repinta cada 31 de marzo, un certamen dentro del Día de la "
-                        "Independencia. Cada uno dice por qué está aquí."),
+        "DEEP_KICKER": ("Lo que la mayoría de las guías se salta: un cruce peatonal con la bandera trans que la ciudad repinta "
+                        "cada 31 de marzo, un escenario drag basado en la tradición muxe zapoteca, un certamen dentro de las "
+                        "fiestas patrias. Cada uno dice por qué está aquí."),
         "AHEAD_KICKER": (c["ahead_kicker"](c["config"]["ahead"], es=True) if c["config"].get("ahead") else ""),
         "GUIDES": __import__("guides").strip("es"),
         "CAL_KICKER": ("Los fines de semana grandes y los eventos anuales con fecha confirmada, en orden. Lo que todavía no tiene "

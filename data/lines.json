@@ -94,6 +94,11 @@
 "es": "Delilah Beaucoup revive a Annie Lennox y Eurythmics en vivo, $757 MXN.",
 "src": "f3771018d6"
 },
+"arbeda quartet|social club pv|22:00": {
+"en": "The Arbeda Quartet at Social Club PV, 10pm, for a night of live music.",
+"es": "El Arbeda Quartet en Social Club PV, 10pm, para una noche de música en vivo.",
+"src": "eaf7873cb6"
+},
 "arneda quartet jazz|garbo piano bar|": {
 "en": "Jazz at a piano bar pouring since 2002, so the room knows its way around a standard.",
 "es": "Jazz en un piano bar que sirve desde 2002, así que la sala se sabe los estándares de memoria.",
@@ -985,8 +990,8 @@
 "src": "95ec8a5662"
 },
 "queens of the night|la noche|21:00": {
-"en": "The hottest queens in town, never like you'll see them here at 9pm.",
-"es": "Las reinas más candentes de la ciudad, como nunca las verás aquí a las 9pm.",
+"en": "The town's hottest queens take the stage at 9pm, three floors of martinis and rooftop garden included.",
+"es": "Las reinas más calientes del puerto suben al escenario a las 9pm, con tres pisos de martinis y jardín en la azotea.",
 "src": "9110071f90"
 },
 "raices coloridas|arte vallarta museo|11:00": {
@@ -1319,6 +1324,11 @@
 "es": "Wendy Warhol canta el bingo, happy hour de 5 a 8pm.",
 "src": "996328248d"
 },
+"the socialites hard bop society|social club pv|22:00": {
+"en": "Hard bop at 10pm, the kind of jazz that makes shy people suddenly interesting.",
+"es": "Hard bop a las 10pm, jazz del que vuelve interesante hasta al más tímido.",
+"src": "da1610705b"
+},
 "the tryst drag brunch|the tryst rooftop bar|12:00": {
 "en": "Noon drag brunch on the rooftop, then the pool party rolls right in. Pace yourself accordingly.",
 "es": "Brunch drag al mediodía en la terraza y luego sigue la fiesta en la alberca. Dosifica fuerzas.",
@@ -1424,6 +1434,11 @@
 "es": "Paul Fracassi interpreta a Frankie Valli y The Four Seasons. Cuatro estaciones de éxitos, una voz.",
 "src": "51ab42ea48"
 },
+"waterfall hike|lazaro cardenas park|10:00": {
+"en": "A guided trek to a Vallarta waterfall, wheels up from Lazaro Cardenas Park at 10am any day you like.",
+"es": "Caminata guiada a una cascada de Vallarta, saliendo del parque Lazaro Cardenas a las 10am cualquier día.",
+"src": "2c8b4807c2"
+},
 "wednesday underwear night at studs|studs bear leather bar|21:00": {
 "en": "Three floors of music in your underwear from 9pm to 3am. Pack light, dance heavy.",
 "es": "Tres pisos de música en calzones de 9pm a 3am. Empaca ligero, baila pesado.",
@@ -1438,6 +1453,11 @@
 "en": "Ladies take over Opal from 5, with BOGO till 9 and a BurritoX special to keep the night going.",
 "es": "Las ladies se apoderan de Opal desde las 5, con BOGO hasta las 9 y especial de BurritoX para alargar la noche.",
 "src": "5064808f5c"
+},
+"yelapa hike|lazaro cardenas park|08:00": {
+"en": "An 8am Tuesday hike to the secluded beach town of Yelapa, meeting at Lazaro Cardenas Park.",
+"es": "Caminata los martes a las 8am al pueblo playero de Yelapa, punto de reunión en el parque Lazaro Cardenas.",
+"src": "158b6cdf5c"
 },
 "yoga class|vallarta gay community center|10:00": {
 "en": "Yoga at Vallarta Gay+ Community Center, 10am Saturdays. A free space to breathe and reconnect.",

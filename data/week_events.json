@@ -271,35 +271,6 @@
   "id": "2026-12-14-13-30-bar-frida-and-restaurante-frida-s-bingo"
  },
  {
-  "title": "Bears, Jocks and COCKtails 2x1 Happy Hour. Dark Room open 6-2",
-  "date": "2026-12-14",
-  "start_time": "14:00",
-  "time_label": "2pm",
-  "venue": "Diablitos Cantina",
-  "address": "",
-  "neighborhood": "",
-  "price": "",
-  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
-  "sources": [
-   "https://www.instagram.com/reel/DgnqqsANDbm/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "Diablitos Cantina, 2-6pm: Bears, Jocks and COCKtails 2x1 Happy Hour. Dark Room open 6-2. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Nov 30 and Dec 7.",
-  "category": "bear",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "service": false,
-  "hh": {
-   "window": "2 to 6pm",
-   "window_es": "2 a 6pm",
-   "deal": "2x1"
-  },
-  "pick": false,
-  "id": "2026-12-14-14-00-diablitos-cantina-bears-jocks-and-cocktails-2x1-happy-hour-dark-room-open"
- },
- {
   "title": "2x1 Happy Hour",
   "date": "2026-12-14",
   "start_time": "14:00",
@@ -1795,7 +1766,7 @@
    "venues"
   ],
   "description": "Join us at Cheeky Lounge every Tuesday for MUSICAL MARTES! Showtunes on our 150″ screen from 3pm to 7pm, every Tuesday — belt it out, we won’t judge. Cold A/C, cold drinks, and a room full of people who know every word.",
-  "category": "games",
+  "category": "music",
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
@@ -1809,7 +1780,7 @@
   "time_label": "3pm",
   "venue": "Diablitos Cantina",
   "address": "",
-  "neighborhood": "",
+  "neighborhood": "Zona Romántica",
   "price": "",
   "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
   "sources": [
@@ -1820,8 +1791,8 @@
   ],
   "description": "Diablitos Cantina, 3-6pm: Tuesday Sessions, 2x1 Signature Drinks. Dark Room open 6-2. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 1 and Dec 8.",
   "category": "bar",
-  "score": 2,
-  "score_reason": "General listing with a queer angle in its text.",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
   "hh": {
    "window": "3 to 6pm",
@@ -2335,7 +2306,7 @@
    "ggv"
   ],
   "description": "Experience Beatles & Coldplay: Reimagined with Branden & James and Danny Zelibor at Coco Cabaret—an epic night featuring iconic songs reimagined! Come sing along and be moved as these classics are transformed live on stage.",
-  "category": "games",
+  "category": "music",
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
@@ -2367,6 +2338,30 @@
   "id": "2026-12-15-07-00-nacho-daddy-come-blow-your-horn-open-mic"
  },
  {
+  "title": "COSMOSIS: Tromba Vetusta live",
+  "date": "2026-12-15",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Elixir Mixology Bar",
+  "address": "Basilio Badillo 419",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/p/Dgvvm9MM4h0/",
+  "sources": [
+   "https://www.instagram.com/p/Dgvvm9MM4h0/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Costa Rican duo Alejandra Matus and Dabit Azofeifa mix tango, bolero, swing and folk with theater. Reservations encouraged by WhatsApp 322 267 0148.",
+  "category": "women",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Elixir Mixology Bar (lesbian-owned bar and safe space for queer women, open to all).",
+  "service": false,
+  "pick": false,
+  "id": "2026-12-15-20-00-elixir-mixology-bar-cosmosis-tromba-vetusta-live"
+ },
+ {
   "title": "Dirty Bitches (nightly drag show)",
   "date": "2026-12-15",
   "start_time": "20:00",
@@ -2389,30 +2384,6 @@
   "service": false,
   "pick": false,
   "id": "2026-12-15-20-00-blue-chairs-dirty-bitches-nightly-drag-show"
- },
- {
-  "title": "COSMOSIS: Tromba Vetusta live",
-  "date": "2026-12-15",
-  "start_time": "20:00",
-  "time_label": "8pm",
-  "venue": "Elixir Mixology Bar",
-  "address": "Basilio Badillo 419",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.instagram.com/p/Dgvvm9MM4h0/",
-  "sources": [
-   "https://www.instagram.com/p/Dgvvm9MM4h0/"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Costa Rican duo Alejandra Matus and Dabit Azofeifa mix tango, bolero, swing and folk with theater. Reservations encouraged by WhatsApp 322 267 0148.",
-  "category": "arts",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-15-20-00-elixir-mixology-bar-cosmosis-tromba-vetusta-live"
  },
  {
   "title": "Ladies Night. 2x1 Wings, 3x2 Beer 8-9",
@@ -3660,6 +3631,30 @@
   "id": "2026-12-16-18-00-casa-cupula-sunset-social-at-casa-cupula-gay-infinity-pool-area-mixers-ev"
  },
  {
+  "title": "Dark Room Open",
+  "date": "2026-12-16",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Diablitos Cantina",
+  "address": "",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Diablitos Cantina, 6pm-2am: Dark Room Open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9.",
+  "category": "bar",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "pick": false,
+  "id": "2026-12-16-18-00-diablitos-cantina-dark-room-open"
+ },
+ {
   "title": "Happy Hour",
   "date": "2026-12-16",
   "start_time": "18:00",
@@ -3711,30 +3706,6 @@
   "service": true,
   "pick": false,
   "id": "2026-12-16-18-00-vallarta-gay-community-center-support-group-for-parents-with-lgbtq-childr"
- },
- {
-  "title": "Dark Room Open",
-  "date": "2026-12-16",
-  "start_time": "18:00",
-  "time_label": "6pm",
-  "venue": "Diablitos Cantina",
-  "address": "",
-  "neighborhood": "",
-  "price": "",
-  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
-  "sources": [
-   "https://www.instagram.com/reel/DgnqqsANDbm/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "Diablitos Cantina, 6pm-2am: Dark Room Open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 2 and Dec 9.",
-  "category": "bar",
-  "score": 2,
-  "score_reason": "General listing with a queer angle in its text.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-16-18-00-diablitos-cantina-dark-room-open"
  },
  {
   "title": "Puerto Vallarta Art Walk 2026-27: Every Wednesday in Centro Histórico",
@@ -5356,6 +5327,30 @@
   "id": "2026-12-17-18-00-vallarta-gay-community-center-ball-room-community-practices"
  },
  {
+  "title": "Dark Room Open",
+  "date": "2026-12-17",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Diablitos Cantina",
+  "address": "",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Diablitos Cantina, 6pm-2am: Dark Room Open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 3 and Dec 10.",
+  "category": "bar",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "pick": false,
+  "id": "2026-12-17-18-00-diablitos-cantina-dark-room-open"
+ },
+ {
   "title": "Gala de los Ballets Rusos de Diaghilev",
   "date": "2026-12-17",
   "start_time": "18:00",
@@ -5407,30 +5402,6 @@
   },
   "pick": false,
   "id": "2026-12-17-18-00-el-sonador-happy-hour"
- },
- {
-  "title": "Dark Room Open",
-  "date": "2026-12-17",
-  "start_time": "18:00",
-  "time_label": "6pm",
-  "venue": "Diablitos Cantina",
-  "address": "",
-  "neighborhood": "",
-  "price": "",
-  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
-  "sources": [
-   "https://www.instagram.com/reel/DgnqqsANDbm/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "Diablitos Cantina, 6pm-2am: Dark Room Open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 3 and Dec 10.",
-  "category": "bar",
-  "score": 2,
-  "score_reason": "General listing with a queer angle in its text.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-17-18-00-diablitos-cantina-dark-room-open"
  },
  {
   "title": "Just Between Us - Robert Ryan",
@@ -6152,7 +6123,7 @@
   "id": "2026-12-17-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
  },
  {
-  "title": "then Arbeda Quartet",
+  "title": "Arbeda Quartet",
   "date": "2026-12-17",
   "start_time": "22:00",
   "time_label": "10pm",
@@ -6173,7 +6144,7 @@
   "score_reason": "Rated by where it happens: The Social Club PV (gay guide listing).",
   "service": false,
   "pick": false,
-  "id": "2026-12-17-22-00-social-club-pv-then-arbeda-quartet"
+  "id": "2026-12-17-22-00-social-club-pv-arbeda-quartet"
  },
  {
   "title": "Gogos Show",
@@ -7030,7 +7001,7 @@
   "time_label": "6pm",
   "venue": "Diablitos Cantina",
   "address": "",
-  "neighborhood": "",
+  "neighborhood": "Zona Romántica",
   "price": "",
   "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
   "sources": [
@@ -7819,7 +7790,7 @@
   "id": "2026-12-18-22-00-la-catrina-cantina-stella-rosas-latin-rythms"
  },
  {
-  "title": "then The Socialites Hard Bop Society",
+  "title": "The Socialites Hard Bop Society",
   "date": "2026-12-18",
   "start_time": "22:00",
   "time_label": "10pm",
@@ -7840,7 +7811,7 @@
   "score_reason": "Rated by where it happens: The Social Club PV (gay guide listing).",
   "service": false,
   "pick": false,
-  "id": "2026-12-18-22-00-social-club-pv-then-the-socialites-hard-bop-society"
+  "id": "2026-12-18-22-00-social-club-pv-the-socialites-hard-bop-society"
  },
  {
   "title": "Gogos Show",
@@ -8966,6 +8937,30 @@
   "id": "2026-12-19-19-00-social-club-pv-nina-simone-live-jazz"
  },
  {
+  "title": "Vaqueros Night. Dark Room always open",
+  "date": "2026-12-19",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Diablitos Cantina",
+  "address": "",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Diablitos Cantina, 7pm-2am: Vaqueros Night. Dark Room always open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 5 and Dec 12.",
+  "category": "bar",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "pick": false,
+  "id": "2026-12-19-19-00-diablitos-cantina-vaqueros-night-dark-room-always-open"
+ },
+ {
   "title": "Live Music",
   "date": "2026-12-19",
   "start_time": "19:00",
@@ -8988,30 +8983,6 @@
   "service": false,
   "pick": false,
   "id": "2026-12-19-19-00-river-cafe-live-music"
- },
- {
-  "title": "Vaqueros Night. Dark Room always open",
-  "date": "2026-12-19",
-  "start_time": "19:00",
-  "time_label": "7pm",
-  "venue": "Diablitos Cantina",
-  "address": "",
-  "neighborhood": "",
-  "price": "",
-  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
-  "sources": [
-   "https://www.instagram.com/reel/DgnqqsANDbm/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "Diablitos Cantina, 7pm-2am: Vaqueros Night. Dark Room always open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 5 and Dec 12.",
-  "category": "bar",
-  "score": 2,
-  "score_reason": "General listing with a queer angle in its text.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-19-19-00-diablitos-cantina-vaqueros-night-dark-room-always-open"
  },
  {
   "title": "Sarah Joy To The World",
@@ -10046,6 +10017,30 @@
   "id": "2026-12-20-14-00-mr-flamingo-2x1-happy-hour"
  },
  {
+  "title": "Beer Bust. Dark Room always open",
+  "date": "2026-12-20",
+  "start_time": "14:00",
+  "time_label": "2pm",
+  "venue": "Diablitos Cantina",
+  "address": "",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+  "sources": [
+   "https://www.instagram.com/reel/DgnqqsANDbm/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Diablitos Cantina, 2-5pm: Beer Bust. Dark Room always open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 6 and Dec 13.",
+  "category": "bar",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "pick": false,
+  "id": "2026-12-20-14-00-diablitos-cantina-beer-bust-dark-room-always-open"
+ },
+ {
   "title": "Shoe Drive",
   "date": "2026-12-20",
   "start_time": "14:00",
@@ -10068,30 +10063,6 @@
   "service": true,
   "pick": false,
   "id": "2026-12-20-14-00-reinas-shoe-drive"
- },
- {
-  "title": "Beer Bust. Dark Room always open",
-  "date": "2026-12-20",
-  "start_time": "14:00",
-  "time_label": "2pm",
-  "venue": "Diablitos Cantina",
-  "address": "",
-  "neighborhood": "",
-  "price": "",
-  "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
-  "sources": [
-   "https://www.instagram.com/reel/DgnqqsANDbm/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "Diablitos Cantina, 2-5pm: Beer Bust. Dark Room always open. Listed the same way in Burly Bottom Designs' gay guides for the weeks of Dec 6 and Dec 13.",
-  "category": "bar",
-  "score": 2,
-  "score_reason": "General listing with a queer angle in its text.",
-  "service": false,
-  "pick": false,
-  "id": "2026-12-20-14-00-diablitos-cantina-beer-bust-dark-room-always-open"
  },
  {
   "title": "Danza Folklórica",
@@ -10559,7 +10530,7 @@
    "aggregators"
   ],
   "description": "✨ Diana Villamonte is taking over La Catrina Cantina! ✨ Get ready for an electrifying night of R&B, Soul and powerhouse vocals as Diana brings her unique energy and captivating stage presence to Puerto Vallarta.",
-  "category": "food",
+  "category": "music",
   "score": 4,
   "score_reason": "Rated by where it happens: La Catrina Cantina (LGBT+ owned venue open to everyone).",
   "service": false,
