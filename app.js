@@ -107,7 +107,8 @@
   const dowOf = (d) => DOW[(d.getUTCDay() + 6) % 7];
   // places and groups only: annual and one-off events live in the season calendar, never as directory cards
   const EVENT_KINDS = new Set(["annual_event", "dated_event", "event"]);
-  const live = DATA.filter((e) => e.status !== "closed" && e.status !== "dormant" && e.kind !== "history" && !EVENT_KINDS.has(e.kind));
+  // dir_hide: a show's own run (ABBA at The Palm) already sits in the agenda under its venue; the directory is places and groups
+  const live = DATA.filter((e) => e.status !== "closed" && e.status !== "dormant" && e.kind !== "history" && !EVENT_KINDS.has(e.kind) && !e.dir_hide);
   const byId = Object.fromEntries(DATA.map((e) => [e.id, e]));
   const wById = Object.fromEntries(WEEK.map((e) => [e.id, e]));
 
@@ -182,18 +183,36 @@
     });
   };
   const fz = (x) => String(x || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, "").trim();
+  // Drop a trailing venue name ("Monday Disco Night Studs" -> "Monday Disco Night"), never a real part of the title.
+  // Round 5 caught the old rule cutting "The Girls From Paco's Ranch" to "The Girls From": now the tail has to BE the
+  // venue (or its short name), and the title that's left can't end on a dangling word or an open bracket.
+  const DANGLE = /\s(?:at|@|en|from|in|of|the|a|an|and|with|for|to|de|del|la|el|los|las|y|con|every|by|on|featuring|presents|&|\+)$/i;
+  const COMMONW = new Set(["black", "blue", "the", "la", "el", "casa", "club", "bar", "beach", "sky", "top", "red", "pink", "gold", "white", "green", "sun", "sunset", "ocean", "mar", "villa", "hotel", "cafe", "house"]);
+  const PLACEW = /^(?:puerto vallarta|vallarta|pv|mexico|beach club|rooftop(?: bar)?|bar|club)?$/;
   const dropVenue = (t, venue) => {
     const v = fz(venue);
     if (v.length < 4) return t;
     const w = t.split(/\s+/);
-    for (let k = 1; k < w.length; k++) { // the longest trailing run of words that is the venue's name
-      const head = w.slice(0, k).join(" ").replace(/\s+(?:at|@|en)$/i, "").replace(/[\s,:-]+$/, "");
+    for (let k = 1; k < w.length; k++) {
+      const raw = w.slice(0, k).join(" ");
+      const explicit = /\s(?:at|@|en)$/i.test(raw);
+      const head = raw.replace(/\s+(?:at|@|en)$/i, "").replace(/[\s,:|-]+$/, "");
       const tail = fz(w.slice(k).join(" ").replace(/^(?:at|@|en)\s+/i, ""));
-      if (head.length >= 4 && tail.length >= 4 && (v.startsWith(tail) || tail.startsWith(v))) return head;
+      if (head.length < 4 || tail.length < 4) continue;
+      let ok = false;
+      if (tail === v || (tail.startsWith(v + " ") && PLACEW.test(tail.slice(v.length).trim()))) ok = true;
+      else if (v.startsWith(tail + " ")) {
+        const first = v.split(" ")[0];
+        ok = explicit || tail.length >= 0.6 * v.length || (tail === first && first.length >= 5 && !COMMONW.has(first));
+      }
+      if (!ok || DANGLE.test(" " + head) || (head.match(/\(/g) || []).length !== (head.match(/\)/g) || []).length || head.split(" ").length < 2) continue;
+      return head;
     }
     return t;
   };
-  const smallWords = (t) => t.replace(/(\S)\s+(At|Of|And|In|On|With|For|To|A|The)\s+(?=\S)/g, (w, a, b) => `${a} ${b.toLowerCase()} `);
+  // "Meet The Artist Night" -> "Meet the Artist Night", but a word right after a colon or dash keeps its capital
+  // ("Freddie: A Legendary Tribute", as The Palm prints it)
+  const smallWords = (t) => t.replace(/(\S)\s+(At|Of|And|In|On|With|For|To|A|The)\s+(?=\S)/g, (w, a, b) => (/[:\-–—|(]/.test(a) ? w : `${a} ${b.toLowerCase()} `));
   const splitTitle = (t, venue) => { // "Ladies Night. 2x1 Wings, 3x2 Beer 8-9" -> a clean name, and the deal as the detail line
     t = smallWords(dropVenue(tidy(ACCENT.reduce((s, [a, b]) => s.replace(a, b), String(t || ""))), venue));
     const m = t.match(/^(.{6,}?[a-z)!])\.\s+(.{3,90})$/);
@@ -206,8 +225,8 @@
         (/\.\d\d/.test(price) || +price.replace(/[^\d]/g, "").slice(0, 6) % 5)) price += t(" with fees (Eventbrite)", " con cargos (Eventbrite)");
     price = price.replace(/ (MXN|USD)\b/g, "\u00a0$1"); // "$757 MXN" never splits across lines
     const shortPrice = price && price.length <= 26 ? price : "";
-    const caps = [e.venue, e.neighborhood, shortPrice].filter(Boolean).join(" · ");
-    const meta = [detail, price && !shortPrice ? price : ""].filter(Boolean).join(" · ");
+    const caps = [e.venue, (e.neighborhood || "").replace(/ /g, "\u00a0"), shortPrice].filter(Boolean).join(" · ");
+    const meta = [e.hh && e.hh.deal ? "" : detail, price && !shortPrice ? price : ""].filter(Boolean).join(" · ");
     const hosts = [...new Set(e.sources.map(host))];
     const title = e.url ? `<a class="title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(name)}</a>` : `<span class="title">${esc(name)}</span>`;
     return `<li class="ev" data-week-event data-d="${e.date}" data-c="${esc(e.category)}" data-s="${e.score}" data-r="${rank}" data-dr="${dayRank}"${e.pick ? " data-pick" : ""}
@@ -249,7 +268,7 @@
     box.hidden = false;
     box.innerHTML = `<div class="dp-head"><h3><b>${t("Our three", "Nuestros tres")}</b>${t(`for ${dowOf(d)}`, `del ${dowOf(d).toLowerCase()}`)}</h3><small>${fmtShort(d)}, ${t("chosen from the full list below", "elegidos de la lista completa de abajo")}</small></div>` +
       rows.map(({ p, e }, k) => {
-        const where = [e.venue, e.neighborhood].filter(Boolean).join(" · ");
+        const where = [e.venue, (e.neighborhood || "").replace(/ /g, "\u00a0")].filter(Boolean).join(" · "); // "Zona Romántica" never splits
         const link = e.url || e.sources[0];
         return `<article class="dpick${p.top ? " top" : ""}">${p.top ? `<span class="tag">${t("Top pick", "El favorito")}</span>` : ""}
           <div class="hd">${timeBox(e.time_label)}<span class="n">${String(k + 1).padStart(2, "0")}</span></div>
@@ -382,13 +401,15 @@
       (!deep || e.obscure) &&
       (!q || [e.name, e.description, e.when, e.neighborhood, e.area, L(e.area), e.day_pass, e.address, e.section, L(e.section), e.subcategory].join(" ").toLowerCase().includes(q)));
     rows.sort((a, b) => order.indexOf(a.section) - order.indexOf(b.section) || b.score - a.score || (a.status === "unverified") - (b.status === "unverified") || a.name.localeCompare(b.name));
-    if (!active && !q) { // deal sections like cards so the first screen isn't all bars
-      const piles = order.map((s) => rows.filter((e) => e.section === s));
-      const dealt = [];
-      for (let k = 0; dealt.length < rows.length; k++) piles.forEach((p) => p[k] && dealt.push(p[k]));
-      rows.splice(0, rows.length, ...dealt);
-    }
-    $("#grid").innerHTML = rows.length ? rows.map(card).join("") : `<div class="empty">${t("Nothing matches. Loosen a filter.", "Nada coincide. Quita algún filtro.")}</div>`;
+    // Every card shows (no folds), grouped by section under a heading, with a jump index on top (round 5: 809 cards
+    // in one run had no way to get to boats or beaches without scrolling the whole lot)
+    const secs = order.filter((s) => rows.some((e) => e.section === s));
+    const sid = (s) => "dir-s" + order.indexOf(s);
+    $("#dirjump").innerHTML = secs.length > 1 ? secs.map((s) => `<a href="#${sid(s)}">${esc(L(s))}<span>${rows.filter((e) => e.section === s).length}</span></a>`).join("") : "";
+    $("#grid").innerHTML = !rows.length ? `<div class="empty">${t("Nothing matches. Loosen a filter.", "Nada coincide. Quita algún filtro.")}</div>`
+      : secs.length > 1 ? secs.map((s) => { const rs = rows.filter((e) => e.section === s);
+          return `<h3 class="dir-h" id="${sid(s)}"><b>${esc(L(s))}</b><span>${rs.length}</span><a href="#directory">${t("All sections ↑", "Secciones ↑")}</a></h3>` + rs.map(card).join(""); }).join("")
+      : rows.map(card).join("");
   }
   $("#chips").addEventListener("click", (ev) => {
     const b = ev.target.closest(".chip"); if (!b) return;
@@ -529,7 +550,7 @@
     .sort((a, b) => +lastYear(b)[0] - +lastYear(a)[0] || a.name.localeCompare(b.name));
   $("#closed").innerHTML = closed.map((e) => e.status === "dormant"
     ? `<div class="hi"><div class="y dim">${esc(e.last_heard || t("Quiet", "Sin noticias"))}</div>
-    <div><h4>${esc(e.name)}</h4>${e.last_heard ? `<p class="lh">${t(`Last heard of in ${esc(e.last_heard)}; nothing newer turned up.`, `Lo último que se supo fue en ${esc(e.last_heard)}; no apareció nada más reciente.`)}</p>` : `<p class="lh">${t("Nothing recent turned up.", "No apareció nada reciente.")}</p>`}<p>${esc(e.description)}</p>${srcLinks(e.sources, 2)}</div></div>`
+    <div><h4>${esc(e.name)}</h4>${e.last_heard ? `<p class="lh">${t(`Quiet since ${esc(e.last_heard)}.`, `Sin actividad desde ${esc(e.last_heard)}.`)}</p>` : `<p class="lh">${t("No recent activity.", "Sin actividad reciente.")}</p>`}<p>${esc(e.description)}</p>${srcLinks(e.sources, 2)}</div></div>`
     : `<div class="hi"><div class="y${closedYear(e) ? "" : " dim"}">${esc(closedYear(e) || t("Closed", "Cerró"))}</div>
     <div><h4>${esc(e.name)}</h4><p>${esc(e.description)}</p>${srcLinks(e.sources, 2)}</div></div>`).join("");
 

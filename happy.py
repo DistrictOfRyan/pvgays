@@ -128,9 +128,11 @@ def hm(s):
 
 
 def deal_text(r, n=3):
-    """The specials as one line, with how old they are when the newest source is a past season's article."""
-    d = "; ".join(r["specials"][:n])
-    return d + (f' (as of {r["specials_as_of"]})' if r.get("specials_as_of") else "")
+    """The specials as one line. Specials last seen in a past season's article (specials_as_of set) are left off:
+    the hours are re-checked, but a June price list is not this week's, and round 5 read "(as of July)" as a research note."""
+    if r.get("specials_as_of"):
+        return ""
+    return "; ".join(r["specials"][:n])
 
 
 def complete(r):

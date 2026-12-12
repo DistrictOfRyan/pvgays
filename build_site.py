@@ -114,7 +114,7 @@ def main():
         (r",? no fetched page dated June 2025 or later\.", "; nothing newer turned up."),
         (r"\bfetched\s+", ""),
         (r", so verify\.", "."),
-        (r"Hours conflict across listings, so confirm\.", "Listings give different hours."),
+        (r"Hours conflict across listings, so confirm\.", "Call ahead for hours."),
         (r", so confirm the 2027 date and route\.", "; the 2027 date and route aren't posted yet."),
         (r" per one guide\.", ", according to one guide."),
         (r"Address overlaps with an Out & About listing for ([^,.]+), so verify\.?", r"One listing gives it the same address as \1."),
@@ -293,6 +293,14 @@ def main():
     # the event of the week's venue, one name everywhere. The third field is the label the row shows: Lenchas' own post
     # puts Pez Luna in La Vena, and the broad filter area ("Pitillal & east") read as the wrong part of town (review, 2026-12-11)
     VENUE_CANON = {"pez luna": ("Pez Luna Restaurante", "La Vena", "La Vena")}
+    # One spelling per venue and show across the page (round 5 found the same thing under two names).
+    # The venue's own page wins: The Palm prints "Scream Kweeen" and "Freddie: A Legendary Tribute" on every night,
+    # GayGuide 11337's own body text spells Amy Armstrong, Burly's reel spells the quartet "Arbeda" two times of three,
+    # and GayGuide 10319 ("Lenchas Night") is the Noche de Lenchas December posada.
+    VENUE_NAME = {"the palm cabaret and bar": "The Palm Cabaret & Bar", "anonimo": "Anónimo Video Bar"}
+    TITLE_CANON = [(r"\bScream Kween\b", "Scream Kweeen"), (r"^Freddie Mercury: ", "Freddie: "),
+                   (r"\bAmy Amstrong\b", "Amy Armstrong"), (r"\bArneda Quartet\b", "Arbeda Quartet"),
+                   (r"^Lenchas Night$", "Noche de Lenchas: Posada Sáfica")]
     def dir_area(venue):
         k = AR.fold(venue)
         if len(k) < 5:
@@ -302,6 +310,9 @@ def main():
         hits = [a for n, a in DIRAREA.items() if n.startswith(k + " ") or k.startswith(n + " ")]
         return hits[0] if len(set(hits)) == 1 else ""
     for ev in week:
+        ev["venue"] = VENUE_NAME.get(AR.fold(ev.get("venue") or ""), ev.get("venue"))
+        for rx, to in TITLE_CANON:
+            ev["title"] = re.sub(rx, to, ev.get("title") or "")
         canon = VENUE_CANON.get(AR.fold(ev.get("venue") or ""))
         if canon:
             ev["venue"], ev["address"] = canon[0], ev.get("address") or canon[1]
@@ -326,7 +337,7 @@ def main():
     wdrag = sum(1 for e in week if e["category"] == "drag")
     wcomm = sum(1 for e in week if e["category"] in ("community", "charity"))
 
-    live = [e for e in data if e["status"] not in ("closed", "dormant") and e["kind"] != "history"
+    live = [e for e in data if e["status"] not in ("closed", "dormant") and e["kind"] != "history" and not e.get("dir_hide")
             and e["kind"] not in ("annual_event", "dated_event", "event")]  # events live in the season calendar
     bars = sum(1 for e in live if e["section"] == "Bars & clubs")
 
@@ -539,7 +550,7 @@ def main():
         span = f"{WK.MONTHS[a.month - 1]} {a.day} to " + (f"{b.day}" if b.month == a.month else f"{WK.MONTHS[b.month - 1]} {b.day}")
         every_html = (
             '<div class="every"><div><h3 class="colh">Happy hours</h3>' + "".join(hh_row(r) for r in hh) + "</div>"
-            '<div class="side"><h3 class="colh">Shows every night</h3>' + "".join(hh_row(r) for r in shows)
+            '<div class="side"><h3 class="colh">Shows and regular nights</h3>' + "".join(hh_row(r) for r in shows)
             + ('<h3 class="colh next">Good to know</h3>' + "".join(hh_row(r) for r in know) if know else "")
             + "</div></div>"
             '<p class="credit">Happy hours: times and specials from each bar\'s own listing or post, checked December 11. '
@@ -550,7 +561,7 @@ def main():
             "Bars change their hours, so check with the bar before you go.</p>")
     copy["EVERYDAY"] = every_html or '<p class="note">This week\'s standing list hasn\'t been read yet.</p>'
     copy["EVERY_KICKER"] = ((f"{n_hh} happy hours, " + (f"{n_every} of them every day, " if n_every < n_hh else "all of them every day, ")
-                             + f"and {n_shows} shows every night, before you even get to tonight's agenda.")
+                             + f"and {n_shows} shows and regular nights, before you even get to tonight's agenda.")
                             if every_html else "The bars' standing happy hours and nightly shows.")
 
     SITE_CFG = json.loads(rd("site.json"))

@@ -65,10 +65,11 @@ svg.papel{display:block;width:100%;height:100%}
 .topbar .wrap{display:flex;align-items:center;gap:var(--s7);height:64px}
 .brand{display:inline-flex;align-items:center;gap:10px;font:400 24px/1 var(--display);letter-spacing:.01em;white-space:nowrap;color:var(--cream)}
 .brand .g{color:var(--pink)}
-.topnav{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none;flex:1}
+.topnav{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;flex:1}
 .topnav::-webkit-scrollbar{display:none}
 .topnav a{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap;padding:var(--s2) 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
 .topnav a:hover{color:var(--cream);border-color:var(--pink)}
+.topnav a.nl{color:var(--pink)}
 .flag-pill{font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cream);border:1px solid var(--line-2);border-radius:999px;padding:8px 13px;white-space:nowrap;transition:border-color .2s}
 .flag-pill:hover{border-color:var(--pink)}
 .lang{display:flex;align-items:center;gap:2px;flex:none;border:1px solid var(--line-2);border-radius:999px;padding:3px}
@@ -336,6 +337,18 @@ button.tag{font-family:inherit}
 .cut .det{font-size:14px;color:var(--muted);line-height:1.6}
 
 /* calendar + history */
+/* directory jump index and section heads */
+.dir-jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 var(--s5);font:600 12.5px/1.6 var(--sans)}
+.dir-jump:empty{display:none}
+.dir-jump a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line-2)}
+.dir-jump a:hover{color:var(--pink);border-color:var(--pink)}
+.dir-jump a span{color:var(--faint);font-weight:500;margin-left:4px}
+.dir-h{grid-column:1/-1;display:flex;align-items:baseline;gap:14px;margin:var(--s6) 0 0;padding-bottom:8px;border-bottom:1px solid var(--line-2);scroll-margin-top:90px}
+.dir-h:first-child{margin-top:0}
+.dir-h b{font:italic 600 30px/1 var(--serif);color:var(--cream);font-weight:600}
+.dir-h span{font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dir-h a{margin-left:auto;font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.dir-h a:hover{color:var(--pink)}
 /* months at a glance */
 .ah-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s3);margin:0 0 var(--s6)}
 .ah-tab{text-align:left;background:transparent;border:1px solid var(--line-2);border-radius:14px;padding:14px 16px;cursor:pointer;color:var(--ink);transition:border-color .2s,background .2s}
@@ -499,8 +512,8 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
 <header class="topbar"><div class="wrap">
   <a class="brand" href="#top" aria-label="PV Gays, back to the top"><svg class="mark" viewBox="0 0 24 32" aria-hidden="true"><use href="#sh"/></svg><span>PV <span class="g">GAYS</span></span></a>
   <nav class="topnav" aria-label="Sections">
-    <a href="#week">This week</a><a href="#everyday">Every day</a><a href="#new">New</a><a href="#directory">Directory</a><a href="#deep">Deep cuts</a>
-    <a href="#ahead">Months ahead</a><a href="#calendar">Calendar</a><a href="#history">History</a><a href="#sources">Sources</a><a href="lesbian/">Lesbian PV</a>
+    <a href="#everyday">Every day</a><a href="#new">New</a><a href="#directory">Directory</a><a href="#deep">Deep cuts</a>
+    <a href="#ahead">Plan ahead</a><a href="#history">History</a><a class="nl" href="lesbian/">Lesbian PV</a>
   </nav>
   %%LANGSW%%
   <a class="flag-pill" href="#week">This week</a>
@@ -573,6 +586,7 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
       <label class="toggle"><input type="checkbox" id="deeponly"> Deep cuts only</label>
     </div>
     <div class="chips" id="chips"></div>
+    <nav class="dir-jump" id="dirjump" aria-label="Directory sections"></nav>
     <div class="grid" id="grid"></div>
   </section>
 
