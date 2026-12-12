@@ -103,7 +103,7 @@ def main():
         (r";\s*no article confirms it is a rename", ""),
         (r";?\s*price conflicting in the source", "; prices vary by listing"),
         (r"One nightlife guide calls a PV bar the only lesbian-owned bar but the passage does not clearly name Lalo's, so ownership is unconfirmed\.", ""),
-        (r"\s*Day of ballroom practice conflicts in the source, confirm\.", " Ballroom practice day varies by listing."),
+        (r"\s*Day of ballroom practice conflicts in the source, confirm\.", ""),
         (r"Treat 2026 as likely similar but unconfirmed\.", "The 2026 lineup hasn't been announced."),
         (r", successor not named in the source", "; a successor hasn't been announced"),
         (r"Most evidence is 2014 to 2017, current activity unconfirmed\.", "Most of its public record is from 2014 to 2017."),
@@ -297,10 +297,21 @@ def main():
     # The venue's own page wins: The Palm prints "Scream Kweeen" and "Freddie: A Legendary Tribute" on every night,
     # GayGuide 11337's own body text spells Amy Armstrong, Burly's reel spells the quartet "Arbeda" two times of three,
     # and GayGuide 10319 ("Lenchas Night") is the Noche de Lenchas December posada.
-    VENUE_NAME = {"the palm cabaret and bar": "The Palm Cabaret & Bar", "anonimo": "Anónimo Video Bar"}
+    VENUE_NAME = {"the palm cabaret and bar": "The Palm Cabaret & Bar", "anonimo": "Anónimo Video Bar",
+                  # round 6: one bar, one sauna, one name in every section
+                  "diablitos cantina": "Diablos & Daddies", "diablos and daddies": "Diablos & Daddies",
+                  "club-sauna spartacus": "Spartacus Sauna for Men", "club sauna spartacus": "Spartacus Sauna for Men",
+                  "spartacus sauna": "Spartacus Sauna for Men", "botanical gardens pv": "Vallarta Botanical Garden"}
+    # rows whose venue name is not a directory name, placed from the directory card they belong to (round 6: seven rows had no area)
+    VENUE_AREA = {"signature lounge at pinnacle": "Amapas & Conchas Chinas",  # pinnacle-resorts-day-pass: Pulpito 180
+                  "puerto vallarta walking adventures": "Zona Romantica"}     # its Gay Tacos tour card
     TITLE_CANON = [(r"\bScream Kween\b", "Scream Kweeen"), (r"^Freddie Mercury: ", "Freddie: "),
                    (r"\bAmy Amstrong\b", "Amy Armstrong"), (r"\bArneda Quartet\b", "Arbeda Quartet"),
-                   (r"^Lenchas Night$", "Noche de Lenchas: Posada Sáfica")]
+                   (r"^Lenchas Night$", "Noche de Lenchas: Posada Sáfica"),
+                   # round 6: GayGuide 9953's group is Orgullo Sincrodestino PV (its own name and the directory card's);
+                   # "Rythms" is a typo; The Tryst's Sunday party reads with its "at"
+                   (r"^Support Group Synchrodestiny Pride PV$", "Orgullo Sincrodestino PV support group"),
+                   (r"\bLatin Rythms\b", "Latin Rhythms"), (r"^Sunday Pool Party the Tryst$", "Sunday Pool Party at The Tryst")]
     def dir_area(venue):
         k = AR.fold(venue)
         if len(k) < 5:
@@ -321,7 +332,7 @@ def main():
         for f in ("title", "venue", "address", "description", "price"):
             if isinstance(ev.get(f), str):
                 ev[f] = accent(ev[f])
-        ev["neighborhood"] = accent(dir_area(ev.get("venue") or "") or AR.area_for("", ev.get("address") or "") or
+        ev["neighborhood"] = accent(dir_area(ev.get("venue") or "") or VENUE_AREA.get(AR.fold(ev.get("venue") or ""), "") or AR.area_for("", ev.get("address") or "") or
                                     AR.area_for(ev.get("neighborhood") or "") or AR.area_for(ev.get("venue") or "") or "")
         if ev.pop("_hood", ""):
             ev["neighborhood"] = canon[2]
@@ -345,6 +356,15 @@ def main():
     if not PF or not PF.get("eotw"):
         raise SystemExit("no picks file with an event of the week for %s: run `python picks.py --draft`" % WK.week_start())
     E = PF["eotw"]
+    # A pick's display name may tidy a title but never cut its subtitle: "Tina Burner: For The Gays" dropped
+    # "An Honorable Discharge", which Coco's own page and Months at a glance both print (round-6 review, 2026-12-11).
+    BYID = {e["id"]: e for e in week}
+    for rows in (PF.get("days") or {}).values():
+        for p_ in rows:
+            nm = p_.get("title") or ""
+            full = re.sub(r"\s+[-\u2013]\s+", ": ", (BYID.get(p_["id"]) or {}).get("title") or "")
+            if nm and len(full) > len(nm) and full.lower().startswith(nm.lower()) and full[len(nm):].lstrip()[:1] in (":", "-"):
+                p_["title"] = full
     wev = {e["id"]: e for e in week}
     if E["id"] not in wev:
         raise SystemExit("event of the week %s is not in this week's events" % E["id"])
@@ -360,6 +380,9 @@ def main():
                 "where": ev["venue"], "description": E.get("pitch") or ev["description"], "score": ev["score"],
                 "sources": ev["sources"], "why": E.get("why") or ""}
     eotw["id"] = E["id"]  # so the agenda row shows the same name as the box
+    import lesbian as _LZ  # a women's night gets a link to the women's page under its box (round-6 review)
+    _ev = next((x for x in week if x["id"] == E["id"]), {})
+    eotw["women"] = bool(_ev.get("category") == "women" or _LZ.TITLE_RX.search(eotw.get("name") or "") or _LZ.TITLE_RX.search(_ev.get("title") or ""))
     TODAY = WK.today_pv()
     TODAY_TXT = "%s %d, %d" % (WK.MONTHS[TODAY.month - 1], TODAY.day, TODAY.year)
 
@@ -471,6 +494,10 @@ def main():
     import burly as BB
     START_ = WK.window()[0]
     st = BB.standing(START_.isoformat())
+    if st:  # Burly's own spellings ("Club-Sauna Spartacus") map to the directory's names
+        for r_ in st["rows"]:
+            r_["venues"] = [VENUE_NAME.get(AR.fold(v), v) for v in r_["venues"]]
+            r_["what"] = re.sub(r"(?<![A-Za-z$])\$(?=\d)", "MX$", r_["what"])  # Burly prices in pesos; the page writes MX$ (round 6)
     lane_p = os.path.join(BASE, "data", "week_raw", "burly.json")
     lane = json.load(open(lane_p, encoding="utf-8")) if os.path.exists(lane_p) else {}
     fixtures = lane.get("nightly", []) if lane.get("week") == START_.isoformat() else []
@@ -535,7 +562,19 @@ def main():
             hh.append({"time": HHM.span(s_, e_), "time_es": HHM.span(s_, e_, "es"), "venues": [t["venue"]],
                        "what": HHM.deal_text(t, 9), "tags": [] if t["days"] == "daily" else [t["days"]],
                        "every_day": t.get("every_day", True)})
-        shows += [{"time": "nightly" if f["time"].upper() in ("TONIGHT", "TODAY") else f["time"], "venues": f["venues"], "what": f["what"], "tags": []} for f in fixtures]
+        # A fixture listed on fewer than seven nights says which ones: Burly's Dec 7 list puts Boys PV and Santos &
+        # Pecadores under CLOSED on Monday, so "nightly" was wrong for both (round-6 review, 2026-12-11).
+        WD = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
+        def fx_days(f):
+            wds = sorted({__import__("datetime").date.fromisoformat(d).weekday() for d in f.get("dates") or []})
+            if not wds or len(wds) == 7:
+                return ""
+            if wds == list(range(wds[0], wds[-1] + 1)):
+                return f"{WD[wds[0]]}-{WD[wds[-1]]}"
+            return ", ".join(WD[i] for i in wds)
+        shows += [{"time": (fx_days(f) or "nightly") if f["time"].upper() in ("TONIGHT", "TODAY") else f["time"], "venues": f["venues"],
+                   "what": f["what"], "tags": [fx_days(f).upper()] if fx_days(f) and f["time"].upper() not in ("TONIGHT", "TODAY") else []}
+                  for f in fixtures]
         know = [r for r in st["rows"] if r["kind"] == "standing" and "burly" not in BB.norm(" ".join(r["venues"])) and still_on(r)]
         n_hh, n_shows = len(hh), len(shows)
         # "MON-SAT", "MON-FRI", "NOT TUE": not every day, so the kicker counts them apart (2026-12-11 review)
@@ -659,6 +698,8 @@ def main():
     open(os.path.join(SITE, "PV_GAYS_MASTER_LIST.md"), "w", encoding="utf-8").write("\n".join(out))
     import lesbian as LZ
     lz_report = LZ.build(week, live, URL, papel_svg)
+    import guides as GD
+    lz_report += "; " + GD.build()
     print(f"index.html {len(html)//1024} KB; es/index.html {len(es_html)//1024} KB ({es_report}); {lines_report}; {lz_report}; {len(data)} entries; "
           f"{len(live)} live; bars {bars}; week {len(week)} events from {len(whosts)} hosts")
 

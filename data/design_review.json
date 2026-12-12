@@ -1,243 +1,161 @@
 {
-  "reviewer": "independent subagent, round 5",
-  "score": 7.4,
+  "reviewer": "independent subagent, round 6",
+  "score": 7.7,
   "verdict": "fail",
   "issues": [
     {
       "severity": "high",
-      "area": "01 This Week agenda: titles cut off mid-phrase (new regression)",
-      "problem": "The new trailing-venue cleanup cuts real words out of titles. Rendered title vs the title in the page's own data: 'The Girls From' (Paco's Ranch, the last row of every night Mon to Sun, 7 rows; data and GayGuide event 8400 say 'The Girls From Paco's Ranch'); 'Christmas Wishes 2026 (fundraiser' (Tue 6pm, bracket never closes; data 'Christmas Wishes 2026 (fundraiser at Villa Tita)'); 'Puerto Vallarta Art Walk 2026-27: Every Wednesday in' (Wed 6pm; data ends 'in Centro Histórico'); 'Christmas' (Black Mirror, Fri 7pm; data 'Christmas at Black Mirror'); 'Karaoke' (Anónimo, Wed 9pm; data 'Karaoke Anónimo'); 'Tina Burner: For The Gays' (Coco, Sun 7pm; data adds ': An Honorable Discharge'), so the row's line 'A discharge worth showing up for.' now jokes about nothing. A title ending in 'From', 'in' or an open bracket is the first thing a skeptical visitor notices.",
-      "fix": "Strip a trailing venue only when what is left is a complete title: never inside brackets, never when the cut leaves a trailing preposition or a single generic word, and never when the venue is part of the show's name. Add a build check that fails on rendered titles ending in a preposition, '(' or '-', or equal to one generic word (Christmas, Karaoke, Live Music).",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\rows_unique_en.txt, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\data_en.json, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\src\\ggv8400.txt"
+      "area": "Accuracy: one fact, two answers, in different sections",
+      "problem": "A visitor who reads two sections gets two answers. (1) Olas Altas Farmers Market: the directory card says 'Saturdays 9am to 2pm, November to early April; 2026-27 season dates not yet announced.' The agenda lists it Sat Dec 19, 9 AM ('Saturday morning farmers market in Zona Romántica, 9am. High season only.') and Months at a glance lists it every Saturday in January. GayPV's calendar says 'Every Saturday, late October – May, 9:00 AM – 2:00 PM'. (2) Sunday Drag Brunch at Blue Chairs: the agenda has it at 10 AM on Sun Dec 20; Months at a glance (January, Sunday column) has '9AM Sunday Drag Brunch, Blue Chairs Rooftop Bar'. The sources disagree too (GayPV 10:00 AM, GayGuide event 9042 9:00 am), and the page prints both times without saying which. (3) Boys PV: Every Day says 'nightly, Boys PV, Dark Room / Cruising'. The directory card says 'Tue-Sun 8pm to 4am, closed Mondays', and the Burly Bottom list that Every Day credits (data/burly/2026-12-07.txt) puts Boys PV under 'CLOSED' on Monday. The same list also has Santos & Pecadores closed on Monday, yet Every Day shows it as '8 to 9pm Santos & Pecadores NIGHTLY'. (4) Diablos & Daddies: the directory card says 'Listed as open daily 6pm to 2am', but Every Day says 'tue-sun Diablos & Daddies'. The same card says it 'hosts Bearadise's Tummy Tuesday on Dec 29, 4 to 6pm' and then 'Tummy Tuesday is on the bear calendar for December 8, 2026', a date that has already passed. bearadisemx.com lists Dec 22 at Reinas Bar and Dec 29 at Diablos and Daddies, 4–6 PM, so Dec 29 is right. (5) Event of the Week, 'Why this one': 'the holiday posada takes it out of the Zona Romántica to La Vena'. The box above says the usual home is 'La Terraza 122', and the Noche de Lenchas cards (directory and lesbian page) put that in 'Versalles', not the Zona Romántica. (6) The hero stat reads '53 DEEP CUTS', but the Deep Cuts section numbers 13 picks (01 to 13) and the directory's 'Deep cuts only' filter shows 20 cards. Nothing on the page adds up to 53.",
+      "fix": "Keep one record per venue and event (days, hours, season, area) and render every section from that record. Add a build check that fails when one entity gets two times, two day ranges or two areas. When the sources disagree (Blue Chairs), pick one, check it with the venue, and show it the same way everywhere. Compute the hero stats from the sections they describe."
     },
     {
       "severity": "high",
-      "area": "Accuracy: facts that contradict each other or the source",
-      "problem": "(1) Gay+ Mixers directory card says 'Dec 15 Poncho Davalos', but the agenda (Tue 5pm 'Gay+ Mixer', THE CONNIE) and The Connie's own card ('Tuesday Dec 15, 2026, 5 to 7pm') say The Connie, and so does the Out & About URL the agenda links ('gay-mixer-to-offer-first-look-at-the-connie... on-dec-15-2026-from-5-to-7-p-m'). (2) Tummy Tuesday Dec 29: Just opened says Cheeky Lounge 'Also hosts a Tummy Tuesday bear night on Dec 29, 2026', the Gay+ Mixers card says 'Dec 29 at Cheeky Lounge', the Tummy Tuesday card says 'Diablos & Daddies (Dec 29)', and the Diablos & Daddies card puts Tummy Tuesday on Dec 8. (3) BeefDip Bear Week 2027: the calendar date block says 'JAN 23 TO JAN 31'; beefdip.com, fetched today, says 'JANUARY 24 - 31', and the site's own organizer card agrees with Jan 24. (4) The Tryst New Year's: the Dec 25 to 31 calendar entry describes the 2026 NYE with Countess Luann while the Dec 31 entry says 'The 2026 lineup hasn't been announced'. (5) Facebook group card: description 'over 21,000 members in a November 2025 report', its own when-line 'about 6,200 members. The 21,000-member figure is from 2021 and no longer applies.' (6) Paco's drag: directory 'drag shows usually from about 12:30am' vs agenda and Every Day 'midnight and 3am' (GayGuide 8400: first show 12am, second 3am). (7) Mr. Flamingo: Every Day tag 'daily (Mondays until 7pm)' vs the Monday agenda row 'Happy hour 2 to 9pm'. (8) Noche de Lenchas has three areas: directory card 'Pitillal & east', agenda and EOTW 'La Vena' (December posada), lesbian page 'La Terraza 122, Versalles' (GayGuide 10319: monthly at Bar La Terraza 122, Colonia Versalles). (9) The Palm card still says the 'season began Oct 14, 2025... 26th season' in a December 2026 guide.",
-      "fix": "Store each fact (date, venue, area, show time, member count) once per entity and render it from that one record everywhere. Add a consistency pass that flags the same entity with two dates or areas. When sources disagree, take the organizer's own page (beefdip.com, thepalmcabaret.com, the venue) and drop the other.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\text_en.json (directory, new, calendar), C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\cal_en.txt, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\src\\beefdip.txt, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\src\\ggv10319.txt"
+      "area": "01 This Week agenda: titles and times built from misread source text",
+      "problem": "Rows taken from the Burly Bottom list read start times as part of the names. The source line (data/burly/2026-12-07.txt) is '2-5PM | Awaysis | Happy Hour, Rocking Party with Velvet Storm 3, Bingo Bitch 7'. The 3 and the 7 are start times; Bingo Bitch is a bingo host the same list shows elsewhere as 'Bingo Bitch at 2'. The site renders it as Wed 2PM 'Rocking Party with Velvet Storm 3, Bingo Bitch 7', with the line 'Velvet Storm 3 and Bingo Bitch 7 rock Awaysis, 2 to 5pm'. The same parsing produces Tue 2PM 'LCR Game 4, Karaoke' and Sat 6PM 'Pizza & Anime, Dubbing Night 8'. Sun 2PM 'Smart-Ass Trivia with AJ at 7' files a 7pm trivia night under 2PM. One truncation from round 5 also remains: Sun Dec 20 7PM 'Tina Burner: For The Gays' (line: 'A discharge worth showing up for.'). Coco Cabaret's own page and this site's Months at a glance both say 'Tina Burner – For The Gays: An Honorable Discharge'. The /es/ page has the same title.",
+      "fix": "Treat a trailing number or 'at N' after an item in a Burly line as a start time. Split each item into its own row at its own hour ('Velvet Storm, 3pm'; 'Bingo Bitch, 7pm'; 'LCR game, 4pm'; 'Smart-Ass Trivia with AJ, 7pm'). Never cut a subtitle that follows a colon or a dash."
     },
     {
       "severity": "medium",
-      "area": "Header nav: Sources and the Lesbian PV page are hidden on desktop",
-      "problem": "The top nav is a clipped horizontal scroller with no visible scroll cue. Measured with getBoundingClientRect against the overflow container: on EN at 1440 and 1280, 'SOURCES' is cut (it reads 'SOURCE') and 'LESBIAN PV' is fully hidden; at 1024 'HISTORY' is cut too. On ES at 1440 the nav ends at 'HIST(' with 'HISTORIA', 'FUENTES' and 'PV LÉSBICO' hidden. The home page has exactly one link to lesbian/, and it is the hidden one, so a whole sister page can't be found on desktop.",
-      "fix": "Drop the duplicate 'This week' link (the THIS WEEK button already sits at the right), shorten labels, or let the nav wrap. Put Lesbian PV as a visible pill next to EN/ES, and link it from the hero and from the 'Women & sapphic' chip area.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\d_i_chip_women.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\d_es_03_agenda.png"
+      "area": "Copy: research notes and hedges still published",
+      "problem": "Most of the round-5 phrases are gone ('as of June', '2009 listing', 'Zonaturistica', '240A', 'Last heard of'). These remain in copy a reader sees. Directory, Casa Cúpula N K D card: '(Eventbrite and GayPV's calendar, Dec 2026). GayPV's pool guide still lists it on Fridays; Friday's men's afternoon there is listed as the Temptation Pool Party.' Garbo: 'one listing shows Mondays at 8:30pm'. El Secreto de la Muxe: 'Listings say Tuesday to Sunday from 9:30pm. Its own Thu Dec 10, 2026 poster: ...'. A resort card: 'the hotel's phone reservation was listed as (322) 226-8000 in a Visit Puerto Vallarta guide'. A restaurant card: 'Mon-Sat 5-10:30pm; closed Sun (one listing)'. Community center: 'Ballroom practice day varies by listing.' Vallarta Pride: 'Reported over 40,000 visitors in 2026 per organizers.' Jet's: 'GayGuide lists daily, 4 to 5 hours'. Diablos & Daddies: 'Out & About PV now lists Diablos & Daddies at the same street number where Diablitos Cantina opened in October 2023.' Agenda lines: 'then check their page for the week's schedule' (Rooftop Pickleball, Mon); 'Check the Eagle's page for changes' (Daddy's House); 'Check with the bar.' (Ladies Night); 'Check their calendar first' (Alano Club 12-step); 'no start time posted, so check Instagram' (Weekend Talent Brunch); 'no cover mentioned, just show up' (Nina Simone). Deep cut 10: 'The 2015 Pride program lists it on Thursday 21 May.' History: an entry titled 'Sayulita 'Drag and Disco Night' (weekly poster sighting)', built on a travel writer seeing posters in 2022.",
+      "fix": "Pick one answer per fact and state it plainly. Let the source link carry the provenance. Cut entries and sentences that only describe how the research went."
     },
     {
       "severity": "medium",
-      "area": "Titles: wrong capitals after colons and dashes (new, and against the source)",
-      "problem": "The page's data has the right capitals; the rendering lowercases the first word after ':', '!' or ' - '. 'Freddie: a Legendary Tribute Starring Roy Cruz' (The Palm's own page: 'Freddie: A Legendary Tribute Starring Roy Cruz'), 'Purple: the Music of Prince Starring Joi Carter' (Coco's page: 'Purple: The Music of Prince'), 'Carlos Santana & the Gipsy Kings: a Tribute', 'Walk Like a Man: a Tribute', 'Sargento: the Biggest Broadway Sing Along on Earth', 'Garth: the Ultimate', 'Coco's in Control: the Janet Jackson Experience', 'Nacho Granados: on Demand', 'Absolutely Divine! the Legendary', 'The Night of the Great Miracle - a Traditional Mexican Nativity Play'. Meanwhile 'Queens of The Night' and 'Sarah Joy to The World' go the other way.",
-      "fix": "Capitalize the first word after ':', '!', '?', ' - ' and en dashes. Lowercase small words only mid-phrase. If the organizer's title is already mixed case, keep it as written.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\rows_unique_en.txt, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\src\\palm_miss.txt, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\src\\coco_vampire.txt"
+      "area": "Same place or show under two names (carried over, partly)",
+      "problem": "(1) The directory has two cards for one bar: 'Diablitos Cantina, Basilio Badillo 329 · Zona Romántica' and 'Diablos & Daddies, Basilio Badillo 329c · Zona Romántica'. The agenda uses 'Diablitos Cantina' and Every Day uses 'Diablos & Daddies'. (2) The same sauna is 'Spartacus Sauna for Men' in the directory, 'Club-Sauna Spartacus' twice in Every Day's 'Good to know', and 'Spartacus Sauna' on the lesbian page. (3) Months at a glance prints 'Amy Amstrong - Legends Of Rock' (Wednesdays 7:30PM); the agenda prints 'Amy Armstrong - Legends of Rock'. GayGuide event 11337 has the typo in its title and 'Armstrong' in its body. (4) The agenda title is 'Support Group Synchrodestiny Pride PV', its line says 'Pride Syncrodestino PV', and the directory card says 'Orgullo Sincrodestino PV, Fridays 9pm', while the agenda also lists it on Tuesday. (5) One show, two prices: Miss Conception Mon '$757 MXN with fees (Eventbrite)' vs Thu 'FROM $700 MXN'. The same pattern applies to Freddie (Tue vs Fri), Boys on Fire (Wed vs Sat) and AirOtic Soirée (Tue '$1,081–$1,297 with fees' vs Fri 'from $1,000').",
+      "fix": "Keep an alias table so every variant maps to one canonical name, with the venue's own page winning. Merge the two Diablitos/Diablos cards. Show one price form per show for the whole week."
     },
     {
       "severity": "medium",
-      "area": "Same show or place under two names",
-      "problem": "'Miss Conception: Scream Kweeen' (Mon) vs 'Miss Conception: Scream Kween' (Thu); The Palm's own pages for both nights spell it 'Kweeen', and the line says 'Miss Concepción'. 'Freddie: a Legendary Tribute...' (Tue, '$757 MXN with fees (Eventbrite)') vs 'Freddie Mercury: a Legendary Tribute...' (Fri, 'FROM $700 MXN'); The Palm's Dec 18 page says 'Freddie: A Legendary Tribute'. Sutton Lee Seymour and AirOtic Soirée also show a fee-inclusive price one night and 'from' another. 'Amy Amstrong - Legends of Rock' title over 'Amy Armstrong' in the same row (GayGuide 11337 has the typo in its title and the right spelling in its body). 'Arneda Quartet (Jazz)' at Garbo vs 'Arbeda Quartet' at Social Club, both from the same Burly reel DgnqqsANDbm. 'Lenchas Night' (lesbian page) vs 'Noche de Lenchas: Posada Sáfica' (home). Spartacus appears as 'Spartacus Sauna for Men', 'Spartacus Spa (rooftop pool, men only)' and 'Club-Sauna Spartacus'. 'Diablitos Cantina' (Basilio Badillo 329) vs 'Diablos & Daddies' (Every Day, and a directory card at 329c). 'The Palm Cabaret and Bar' (agenda) vs 'The Palm Cabaret & Bar' (directory); 'Anónimo' (agenda) vs 'Anónimo Video Bar'.",
-      "fix": "Keep an alias table that maps every variant to one canonical name and spelling, with the venue's own page winning. Show one price form per show across the week.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\src\\palm_kween7.txt, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\src\\palm_freddie8.txt, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\src\\ggv11337.txt, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\rows_unique_en.txt"
+      "area": "07 Months at a glance: placeholder venues and copied titles",
+      "problem": "The new section is useful, but its rows have no source links (only a footer credit, 'read Dec 11'), so errors cannot be traced. Five rows give the venue as just 'Puerto Vallarta': 'Art & Market Marina Vallarta', 'Movie Picnic' (the agenda gives Jardín Hotel Puerto de Luna), 'Olas Altas Farmer´s Market', 'Local Flavors Farmers Market' and 'Vallarta International Charro Championship 2027'. 'Chili Cook-Off' has the venue line 'Chili Cook-Off · 11:30am', repeating the title. 'Farmer´s' uses an acute accent as an apostrophe. 'Steven Retchless - Zona Romántica' (Jan 14, Nacho Daddy's Stage) reads like a neighborhood glued onto a performer's name. A charro championship with no queer angle sits in the big dates of a queer guide. 'The Streisand Effect Starring Partiz' differs from 'Patriz' everywhere else on the page.",
+      "fix": "Link each row to its source as the agenda does. Never print the city as a venue; fill in the real place or drop the row. Run the same title cleanup the agenda uses (apostrophes, venue-equals-title, stray neighborhoods). Apply the queer-relevance rule from the closing card."
     },
     {
       "severity": "medium",
-      "area": "Copy: research notes and hedges still published (carried over)",
-      "problem": "Every Day: '(as of June)', '(as of July)' twice, above a credit that says 'checked December 11'. Agenda lines: 'then check their page for the week's schedule', 'Check the Eagle's page for changes', 'no start time posted, so check Instagram'. Directory: 'Screening date and venue not announced (as of August 2024)', 'Hours differ across listings (one says...)', 'Lázaro Cárdenas 240 (some listings say 240A)', 'Mon-Sat 10am-9pm (2009 listing)', 'Closed Wednesdays (2019 article)', 'Approx daily 9am-11pm (Zonaturistica)', 'Mon-Sat 1:30 pm-10 pm, closed Sunday (Wanderlog); Gay Guide says 1-10 pm', 'GayGuide marks it gay friendly.', and about 15 'Last heard of in 20xx; nothing newer turned up.' Deep cut 05: 'Listings give different hours.' History: 'Per Out & About PV's timeline', 'Wikipedia still lists the status as unofficial.' Calendar: 'Many 2027 details are still provisional', 'May 23, 2026, 8 or 9am', 'Rainbow Race: Third edition was Sunday Nov 16, 2025'. Spanish directory: '(su bio de Instagram). The Gay Passport lista un Friday Speedo Night...'",
-      "fix": "Pick one answer per fact and state it plainly. Let the source link carry provenance instead of naming the source in the sentence. Re-verify or remove anything sourced from before 2025. Drop 'as of' notes when the section credit already dates the check.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\text_en.json, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\text_es.json"
+      "area": "05 Directory: events listed as places, and the phone scroll",
+      "problem": "The new jump index (14 section links with counts, plus 'ALL SECTIONS ↑') is a real improvement. The directory is still 92,696px of the 132,404px page at 1366 and 261,180px of 332,898px at 390, about 78% of the phone page. Cards for events, companies and products remain: 'Bananas Bingo at The Banana Factory', 'Brian Kent Productions', 'Live DJ at Spartacus Sauna for Men', 'Piano night with Salvatore Rodriguez at Garbo Piano Bar', 'Rooftop pool party at The Tryst', 'Producciones Noreste (Teatro Vallarta drag cabaret)', 'Men of Tita 2027 calendar', 'Gay Tacos, Tequila & Temptations Tour (Puerto Vallarta Walking Adventures)'.",
+      "fix": "Keep one card per venue, organizer or group, and leave recurring nights to the agenda and Every Day. Fold the event cards into their venue cards. Consider collapsing each section after its first rows behind its heading, so the phone page is a list of sections first."
     },
     {
       "severity": "medium",
-      "area": "05 Directory: shows and products listed as places, and an extreme scroll",
-      "problem": "Shows that are already in the agenda also have directory cards: 'ABBA: Golden at The Palm', 'The Vampire with Steven Retchless at Coco Cabaret', 'Tynomi Banks: She Works Hard for the Money at The Palm Cabaret & Bar', 'Freddie: A Legendary Tribute with Roy Cruz at The Palm Cabaret & Bar', 'Gogos Show and The Girls From Paco's Ranch at Paco's Ranch', plus 'Men of Tita 2027 calendar' and the Gay Tacos tour. All 809 cards render in one run with no group headings or jump links: the directory is 93,533px tall at 1440 and 261,604px at 390, which is 80% of the 327,191px phone page.",
-      "fix": "One card per venue, organizer or group; shows live in the agenda. Keep every card visible (no Show more), but add a sticky section index or group headings with anchors so a phone user can jump to Beaches or Groups without 250,000px of thumb work.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\m_12_dir.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\m_14_dir3.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\text_es.json"
-    },
-    {
-      "severity": "medium",
-      "area": "Spanish page: descriptive event titles left in English",
-      "problem": "On /es/ the lines are translated but generic titles are not: 'Private Spanish Class', 'Free Rapid Tests', 'Nutritional Consulting', 'Psychological Support', 'Sports on Screen' (Monday). The Vallarta Gay+ flyer printed right next to 'Free Rapid Tests' reads 'PRUEBAS RÁPIDAS GRATIS'. The Spanish lesbian page mixes registers: 'Miércoles de mujeres BOGO hasta las 9 & BurritoX Ladies Special', 'Las ladies se apoderan de Opal'.",
-      "fix": "Translate descriptive titles and keep show names as they are. When the organizer's source is in Spanish, use their Spanish title on /es/.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\d_es_03_agenda.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\m_lezes_01.png"
+      "area": "Spanish page: descriptive titles still in English (carried over, partly)",
+      "problem": "The five titles named in round 5 are now Spanish ('Clase privada de español', 'Pruebas rápidas gratis', 'Asesoría nutricional', 'Apoyo psicológico', 'Deportes en pantalla'). Others on /es/ are still English generic labels, not show names, and some sit over a Spanish line that translates them: 'Spanish for Beginners' (line: 'Español para Principiantes en el Centro Gay + Comunitario'), 'Latin Music' (line: 'Música Latina en Garbo Piano Bar'), 'Support Group for Parents with LGBTQ+ Children', 'Support Group for people living with HIV', 'Drawing for Beginners', 'Drawing Class', 'Yoga Class', 'Zumba Classes', 'Spanish Conversation Class', 'Bachata & Salsa Dance Lessons', 'Board Game Club', 'Movie Nights', 'Toy Drive', 'Vallarta Botanical Gardens Hike', 'Free Tequila Shot (purchase req.)'. The Spanish lesbian page still says 'Miércoles de mujeres BOGO hasta las 9 & BurritoX Ladies Special' and 'Las ladies se apoderan de Opal'. The Spanish history keeps '(weekly poster sighting)' in a title.",
+      "fix": "Translate any title that describes an activity (class, group, hike, drive, night type) and keep proper show names. When the organizer posts in Spanish (Vallarta Gay+ does), use their Spanish title."
     },
     {
       "severity": "low",
-      "area": "02 Every Day: 'Shows every night' still holds things that aren't shows",
-      "problem": "The kicker says '9 shows every night', but the list includes 'Kooky Karaoke & Drinks: Karaoke, every night', 'Onyx: Karaoke, every night but Tuesday', 'El Soñador: Sports on TV, drink specials, games (Mon & Wed)' (two nights, not every night) and 'Boys PV: Dark Room / Cruising'.",
-      "fix": "Rename the column to 'Every night' or split it into Shows and Karaoke & more, and move El Soñador's Mon and Wed item out.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\d_es_04_every.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\page_.html"
+      "area": "Titles: capitals and typos (carried over, mostly fixed)",
+      "problem": "Most colon capitals are fixed ('Freddie: A Legendary Tribute...', 'Purple: The Music of Prince...', 'Nacho Granados: On Demand'). These remain: 'Absolutely Divine! the Legendary Live Era of Bette Midler' (Thu 9pm, Coco), 'Queens of The Night' (La Noche, nightly 9pm), 'Sarah Joy to The World' (Sat 7:30pm), 'Sunday Pool Party the Tryst' (Sun 1pm), and 'Mama Tits & the Underwires: Sweet Release' in the agenda vs 'Mama Tits & The Underwires: Sweet Release' in Months at a glance. Typos: 'Stella Rosas: Latin Rythms' (Fri 10pm) and 'The Acoustic Duo - Jordan & Dashs' (Thu 8pm, also in Months).",
+      "fix": "Capitalize after '!' as after ':'. Lowercase 'The' mid-title unless the organizer writes it that way. Treat 'Sunday Pool Party at The Tryst' as the title. Fix the two typos at the source mapping."
     },
     {
       "severity": "low",
-      "area": "Prices written several ways",
-      "problem": "'MX$60' (Every Day), '$1,500 MXN' (agenda), '$25 pesos', '35 pesos', '300 MXN', '$80 Bloody Maria' with no currency. Price tags label fee figures well ('$23.18 USD with fees (Eventbrite)'), but the lines repeat them unlabeled: 'Temptation Pool Party at Casa Cupula... $23.18 USD' (Cúpula also loses its accent), 'Clothing optional, $40.25 USD', 'Drag brunch at the Pool Club, $62.97 to $73.34 USD'.",
-      "fix": "One format site-wide ($X MXN, with USD only where the seller prices in USD). Keep fee-inclusive figures in the labeled tag and out of the lines.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\rows_unique_en.txt"
+      "area": "Prices written several ways (carried over)",
+      "problem": "Every Day says 'MX$25 Corona or Pacífico' for Nacho Daddy, while the agenda line says 'Beers at 25 pesos'. Whiskey Kitchen: 'Martinis at $25 pesos'. ABBA's line says '757 pesos' next to the tag '$757 MXN with fees (Eventbrite)'. Every Day's 'Good to know' prints '$80 Bloody Maria' with no currency while the rows around it use MX$. Others: '300 MXN', '200 MXN'. Fee-inclusive figures are repeated unlabeled in lines: 'Temptation Pool Party at Casa Cupula ... $23.18 USD' (Cúpula also loses its accent), 'Clothing optional, $40.25 USD' (N K D Pool Party, Sat), 'Drag brunch at the Pool Club, $62.97 to $73.34 USD'.",
+      "fix": "Use one format site-wide ('MX$25' or '$25 MXN'), with USD only where the seller prices in USD. Keep fee-inclusive figures in the labeled tag and out of the line."
     },
     {
       "severity": "low",
-      "area": "Agenda rows that print the same deal twice",
-      "problem": "'Karaoke Miga Jero' (Santos & Pecadores, Sun) shows 'Happy hour 8 to 9pm · 2x1 wings; 3x2 beer' and then the raw note '2x1 Wings, 3x2 Beer 8-9' on the same row. Diablitos rows repeat 'Dark Room open 6-2' the same way.",
-      "fix": "When a deal is shown as a tag, drop the raw note.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\rows_unique_en.txt"
+      "area": "Calendar: past-year details in a December 2026 guide",
+      "problem": "Rainbow Race: 'last run Sunday, Nov 16, 2025'. Posh PVR Escape: '(2025: July 25 to 28 at Almar Resort)'. World AIDS Day: '2025 program was by COMUSIDA', although Dec 1, 2026 has already passed. Bay of Pigs: 'Saturday May 23, 3:30 pm to 9 pm', with no year, inside the 'next date not posted' list.",
+      "fix": "Replace each with the 2026 edition's date, or say plainly 'held each November; 2027 date not announced'. Drop past-year dates that cannot be confirmed."
     },
     {
       "severity": "low",
-      "area": "Hero count and missing row pictures",
-      "problem": "The hero says '433 events', but the week has 274 distinct rendered rows. 60 rows are happy hours, and several items repeat every day (Raíces Coloridas, Shoe Drive, Naughty Press Party, Sports on Screen, the Nativity play, Live Music: 7 each). The closing card's math is honest (970 - 323 - 149 - 35 - 30 = 433), so this is framing, not an error. 142 of 433 rows still have no picture, mostly regular bars: Eagle 19, STUDS 14, Diablitos 7, Mr. Flamingo 7, La Chachalaca 7, La Noche 7, Santos & Pecadores 6, Playroom 6.",
-      "fix": "Add 'N different things to do' next to the total, or count a daily repeat once. Give regular venues a stored venue photo as the fallback picture.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\rows_unique_en.txt, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\m_01_hero.png"
+      "area": "Lesbian page and links to it",
+      "problem": "At 390px the lesbian page's section nav (THIS WEEK, SPOTS, SEASON, GROUPS, MEN-ONLY, all visible at 1366) has zero width and there is no menu button, so the header shows only 'PV GAYS' and EN/ES. The page says 'Our directory lists 114 bars and clubs'; the home directory heading and chip say 'Bars & clubs 113'. It promises 'Every women's night on this week's calendars', but it leaves out 'The Acoustic Duo - Jordan & Dashs' (Thu 8pm, 'free welcome drink for Girls' Night'), which the home agenda files under women. On the home page the only link to lesbian/ is the seventh nav item. On a phone it sits off-screen in a nav scroller that runs to x=643 on a 390px screen. The Event of the Week, a women's night, does not link to it.",
+      "fix": "Give the lesbian page a phone nav (the same scroller as home). Count bars from the same list the home page uses. Feed the women's set from one list. Add a 'More for women: Lesbian PV' link under the Event of the Week and in the directory's 'Women, trans & nonbinary' section."
     },
     {
       "severity": "low",
-      "area": "Lesbian page and home 'Women & sapphic' chip disagree",
-      "problem": "Both say 4 women's events, but they're different sets. The home chip includes 'The Acoustic Duo - Jordan & Dashs' (Whiskey Kitchen, Thu 8pm; 'Dashs' looks like a typo) and leaves out COSMOSIS; the lesbian page, which promises 'Every women's night on this week's calendars', includes 'COSMOSIS: Tromba Vetusta live' (Elixir, Tue, filed under arts on home) and leaves out the Acoustic Duo.",
-      "fix": "Feed both from one women's list, and say plainly when an item is there because of the venue (Elixir is lesbian-owned) rather than because it is a women's night.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\d_lez_01.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\text_lez.json"
-    },
-    {
-      "severity": "low",
-      "area": "Day view details (carried over, partly)",
-      "problem": "Monday's full list still opens with 'Private Spanish Class' 9 AM, rated 3 because the school is 'tagged Gay Friendly on gayguidevallarta.com', while the closing card says the guide cut 'tours and classes at places that aren't queer'. Seven rows show no area (Botanical Gardens PV x4, Signature Lounge at Pinnacle, PV Walking Adventures, La Cantina Margarita). On phone the pick card venue line still breaks 'STUDS BEAR & LEATHER BAR · ZONA / ROMÁNTICA'.",
-      "fix": "Drop the class or rate it with the same rule the closing card states. Fill the missing areas. Keep the area name on one line (non-breaking space or white-space: nowrap on the area span).",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\m_03_days.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\m_04_agenda.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\review5\\d_i_rating.png"
+      "area": "Day view, Every Day and hero details (carried over)",
+      "problem": "Monday's full list still opens with 'Private Spanish Class', 9 AM, rated 3 (Queer-friendly). Seven agenda rows still show no area: Botanical Gardens PV ×4, Signature Lounge at Pinnacle, Puerto Vallarta Walking Adventures, La Cantina Margarita. Every Day's 'Shows and regular nights' still lists 'until 3am El Soñador, Sports on TV, drink specials, games (Mon & Wed)'. Comedy Queen's line reads 'Comedy at 8, then 2x1 wings and 3x2 beer from 8 to 9', so the 'then' points at the same hour. The hero still says '433 events' over 273 distinct title-plus-venue rows, and 142 of the 433 rows have no picture.",
+      "fix": "Rate the class by the closing card's rule or drop it. Fill the missing areas. Move El Soñador's Mon/Wed item to the agenda. Add 'N different things to do' beside the 433. Give regular venues a stored venue photo as a fallback."
     }
   ],
   "strengths": [
-    "It looks and feels like Puerto Vallarta: papel picado, the seahorse rating tied to the El Caballito statue, the Malecón skyline, Spanish section eyebrows, and a lesbian page with its own orange and pink palette and a strong 'WHERE THE WOMEN GO' hero.",
-    "It works cleanly: no console errors, no failed requests, no sideways scroll at 390 or 1440 on EN, ES and both lesbian pages, and 300 images with none broken. Search covers the whole week with per-day counts ('111 matches for \"drag\"', 'MONDAY 13 OF 49') and a Clear search button. Chips show live counts and dim at zero, and the empty state reads 'Nothing matches. Loosen a filter.'",
-    "The rating explains itself: the info button opens 'How queer it is, not how good it is' with the reason for that row ('Rated by where it happens: Spanish Experience Center (tagged Gay Friendly on gayguidevallarta.com)'), and on phone it is a tidy bottom sheet. Unconfirmed is down to 37 directory tags, each with its own specific reason shown inline (round 4 had 134, with 98 using one stock line).",
-    "9 of 13 facts I checked against the live source held: Paco's 12am and 3am (GayGuide 8400), STUDS Sunday Daddies 8pm (GayPV), Noche de Lenchas Fri Dec 18 8pm to 2am at Pez Luna, La Vena, with Ana Lomelí (GayGuide 10319), The Vampire Mon 7pm (Coco), Crazy Señoritas Tue Dec 15, $1,300 pesos dinner and show (Luna Lounge), Scream Kweeen Mon 9pm (The Palm), Spanish class 9am a block from the beach (GayGuide 10866), Martini Time $25 pesos Mon to Wed 12 to 4 with a main (GayGuide 11520), and Monday Musical Mashup at 9pm, matching Act2's own note that Dec 14 'begins at 9:00PM' instead of 7:30. That last one is the kind of catch a careful local editor makes. The 4 misses are listed above (BeefDip date, Kween spelling, Freddie title, Amstrong).",
-    "The share cards are current: the cover says 433 events and spells Ana Lomelí correctly, Friday's '+63 MORE FRIDAY' matches 66 events minus 3 picks, and the closing card's 970 to 433 breakdown adds up.",
-    "Most round-4 fixes landed: Paco's and STUDS doubles merged, Luna Lounge in Bucerías, Casa Cúpula in one area, Red Door no longer carries Bolita's prices, Every Day accents fixed, picks in time order, dated events moved to the dated calendar, the 'Other' chip gone, and Just opened down to 3 cards.",
-    "The copy has a real voice and a point of view: 'Smart is optional. Hungry is not.', 'No cover. Sing along from your seat... or take the open mic if the second drink insists.', and 'Save this. Send it to whoever lands Thursday.'"
+    "Technically clean: 0 console errors, 0 failed requests and 0 broken images (out of 300) on the English page; no horizontal overflow on EN, ES or the lesbian page at 1366 or 390.",
+    "A real Puerto Vallarta identity rather than a template: papel picado, Malecón skyline line art, and the El Caballito seahorse scale that explains what each rating means and why the guide counts seahorses.",
+    "Facts that held up against the venue or organizer's own page this round: Noche de Lenchas at Pez Luna, Dec 18, 8pm–2am, back at Terraza 122 Jan 29 (GayGuide 10319); The Vampire Dec 14 7pm (Coco); Miss Conception: Scream Kweeen Dec 17 7pm (The Palm); Big Drag Show Thu–Mon 8pm, no cover (GayGuide 11409); Monday Musical Mashup's Dec 14 9pm exception (Act2PV); Trivia & Tacos Mon 6pm (GayPV); Paco's shows at 12 and 3 (GayGuide 8400); Motown Magic from MX$1,100 (ShowMePV); El Soñador Sun–Thu 6–9pm, MX$75 palomas, 5 beers MX$200 (GayGuide 11251); Banana Factory 2x1 Mon–Thu 2–9, Fri–Sun 11–9 (GayGuide 10348); BeefDip Jan 24–31 and Bearadise Jan 22–31 (their own sites); The Tryst NYE with Countess Luann (gaytravel4u); the Dec 29, 2027 – Jan 8, 2028 cruise (Eventbrite).",
+    "Months at a glance is a new, genuinely useful planning tool: month tabs with weekly shows, set-date shows and big dates. Few PV guides offer this.",
+    "Round-5 fixes landed: every desktop nav link is visible, including Lesbian PV; the directory has a jump index; truncated titles are restored except one; most colon capitals are fixed; the five flagged Spanish titles are translated; the Connie mixer, BeefDip dates, Facebook count and Lenchas area are corrected; and about two dozen hedge phrases are gone.",
+    "The lesbian page is a distinctive asset none of the three competitors has: a men-only list that quotes each venue's own wording, lesbian-owned tags, and dated women's weeks coming up (Vallarta Lesbian Pride Weekend May 22–24, 2027; Olivia at Hard Rock Oct 24–31, 2027).",
+    "The writing is lively and specific ('Smart is optional. Hungry is not.'), and every listing links the public page it came from."
   ],
   "previous_issues": [
     {
-      "severity": "medium",
-      "area": "This Week agenda: the same show listed twice",
-      "problem": "Paco's Ranch's midnight show still shows up as two rows in every After midnight block, Monday through Sunday: 'The Girls From Paco's Ranch' at 12:00 AM, scored 4 (Bien queer), and 'Nightly Drag Shows at Paco’s Ranch' at 12:05 AM, scored 5 (Súper gay). The site's own Every Day list says 'Paco's Ranch 10pm-12am, Paco's Show 12 & 3', and the directory entry is 'Gogos Show and The Girls From Paco's Ranch'. That's one show with two scores, seven nights running. The 15-minute merge doesn't catch it because it needs the titles to match. There's a new duplicate on Sunday too: 'Daddy's Night' at STUDS at 8 PM (studsbarpv.com.mx) and 'Sunday Daddies Night at STUDS' at 9 PM (gaypv, '9 PM to 3 AM') are the same night with two start times. Paco's Happy Hour also scores 5 on Monday and 4 every other day.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_s06.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\m_crop_allday_midnight.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_i_spot_studs_sunday.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\rows.json (all 471 rendered rows)",
-      "fix": "Merge two rows at the same venue within 15 minutes when one title names the venue and both are drag or show rows, or keep an alias table (Paco's: 'The Girls From Paco's Ranch' = 'Nightly Drag Shows'). Keep the venue's own start time for STUDS Sunday or the later source's. Give a recurring row the same score every day.",
+      "issue": "Agenda titles cut off mid-phrase",
+      "status": "partly fixed",
+      "evidence": "These now render in full: 'The Girls From Paco's Ranch', 'Christmas Wishes 2026 (fundraiser at Villa Tita)', 'Puerto Vallarta Art Walk 2026-27: Every Wednesday in Centro Histórico', 'Christmas at Black Mirror', 'Karaoke Anónimo'. Still cut: Sun 7PM 'Tina Burner: For The Gays'; Coco's page and the site's own Months at a glance say '...: An Honorable Discharge'."
+    },
+    {
+      "issue": "Facts that contradict each other or the source",
+      "status": "partly fixed",
+      "evidence": "Fixed: the Gay+ Mixers card now says 'Dec 15 a first look at The Connie'; BeefDip is 'JAN 24 TO JAN 31', matching beefdip.com; the Cheeky Lounge card no longer claims Tummy Tuesday; the Facebook group shows 'about 6,200 members'; the Lenchas directory card says La Terraza 122, Versalles. Not fixed: the Diablos & Daddies card still says both 'Dec 29' and 'December 8, 2026'. New ones are listed in the first high issue (Olas Altas season, Blue Chairs brunch time, Boys PV nights, the '53 deep cuts' stat)."
+    },
+    {
+      "issue": "Header nav hides Sources and Lesbian PV on desktop",
       "status": "fixed",
-      "status_note": "Paco's and STUDS doubles are merged. The surviving Paco's row is now truncated to 'The Girls From' (new issue 1)."
+      "evidence": "At 1366, EVERY DAY through LESBIAN PV are all visible (Lesbian PV at x 818–899), and on /es/ 'PV LÉSBICO' is at x 843–926. Sources moved to the footer. The phone scroller still puts Lesbian PV off-screen (see the low issue)."
     },
     {
-      "severity": "medium",
-      "area": "Las Tarjetas: the published cards are stale",
-      "problem": "The cards the page serves from docs/cards are dated 16:14, from before the last build. The cover thumbnail in the gallery says '485 events this week' while the hero right above it says 471. It still reads 'Ana Lomeli' without the accent, and the Friday card says '+71 more Friday' when Friday has 71 events in total, so it should say +68. The Friday card also says 'FREE TO PLAY'. The regenerated set in C:\\Users\\willi\\pvgays\\cards\\ (16:59, which says 471 and 'Ana Lomelí') was never copied to docs/cards. These cards are what gets posted to the group chat, so they're the most widely seen part of the guide.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_s07.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_crop_cover_card.png, C:\\Users\\willi\\pvgays\\docs\\cards\\pv-gays-01-cover.png, C:\\Users\\willi\\pvgays\\docs\\cards\\pv-gays-06-friday.png",
-      "fix": "Make the build copy the regenerated cards into docs/cards and fail if the cover's event count doesn't equal WEEK.length. Add a cache-busting query string to the gallery's img src.",
-      "status": "fixed",
-      "status_note": "Cover says 433, 'Ana Lomelí' has its accent, Friday '+63' matches 66 minus 3 picks."
+      "issue": "Wrong capitals after colons and dashes",
+      "status": "partly fixed",
+      "evidence": "Fixed: 'Freddie: A Legendary Tribute Starring Roy Cruz', 'Purple: The Music of Prince Starring Joi Carter', 'Carlos Santana & the Gipsy Kings: A Tribute', 'Sargento: The Biggest Broadway Sing Along on Earth', 'Nacho Granados: On Demand', 'The Night of the Great Miracle - A Traditional Mexican Nativity Play'. Remaining: 'Absolutely Divine! the Legendary...', 'Queens of The Night', 'Sarah Joy to The World', 'Sunday Pool Party the Tryst'."
     },
     {
-      "severity": "medium",
-      "area": "Copy: research notes still in published text (carried over)",
-      "problem": "The round-3 examples were cleaned up, but the same kind of text is still on a lot of cards. Directory hours lines: '(OpenTable/AAA per search summaries)', '4:00-11:00 pm daily (OpenTable/GayPV per search summaries)', 'Dinner about 5:00-11:00 pm daily (AAA per search summary)', 'weekend lunch 9 am-2 pm per Casago (conflicting)', 'Mon-Wed 8:00 am-3:30 pm per Atmosfy; Thu-Sun not seen', 'one listing says noon, another 2pm', '(possibly outdated)', '(older sources: Venustiano Carranza 466)'. Directory descriptions: 'Daddies night at STUDS ... No standalone venue named only Daddies or Daddy's was found in 2025-2026 sources.', 'Summer Pool Parties at Casa Cúpula (per banner)', Gay Men's Chorus 'Current status unknown.', 'Start time varies by source.', Burly 'Planned opening was Mar 25, 2026.' (also deep cut 13). Calendar: Vallarta Pride 2027 'Dates differ by source, so treat as provisional', the cruise 'Some sources list Oct 9-16 for this group.', Posh 'other sources put the 2026 edition around July 24 to 27'. History: 'no Fidetur statement was found', 'No evidence found that it still operates', 'name unknown'. To a visitor this reads as the guide's working notes rather than a guide.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\expanded_text.json (directory, calendar and history text with every card and fold open), C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\notes_scan.txt, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_s19.png",
-      "fix": "Run the scrub over every directory 'when' and 'p' field, the calendar notes and the history copy, not only the week rows. Ban 'per ', 'search summar', 'sources differ', 'conflicting', 'not seen', 'was found', 'status unknown', 'possibly outdated', 'older sources' and 'varies by source'. Where the sources disagree, state the most recent first-party fact or leave the field blank.",
-      "status": "partly",
-      "status_note": "The round-4 phrases are gone, but many new ones remain (new issue 6)."
+      "issue": "Same show or place under two names",
+      "status": "partly fixed",
+      "evidence": "Fixed: 'Scream Kweeen' on both nights, 'Freddie: A Legendary Tribute' on both nights, 'Arbeda Quartet' at Garbo and Social Club, 'Amy Armstrong' in the agenda. Remaining: 'Amy Amstrong' in Months at a glance; Diablitos Cantina vs Diablos & Daddies (now two directory cards); Spartacus under three names; Synchrodestiny/Syncrodestino/Sincrodestino; a fee price on one night and a 'from' price on another for the same show."
     },
     {
-      "severity": "medium",
-      "area": "This Week agenda: wrong area for Luna Lounge, two areas for Casa Cúpula",
-      "problem": "Luna Lounge's rows say 'Luna Lounge · Nuevo Vallarta & Flamingos': 'Crazy Señoritas: Surviving 2026' on Tue at 6:30 PM ($1,300 MXN per person) and 'Motown Magic' on Wed at 8 PM. The directory card for the same venue gives 'Av. México 27, Centro, Bucerías', and Bucerías is in the area list (28 places). Someone taking a $1,300 MXN show would drive to the wrong town. Casa Cúpula is 'Zona Romántica' on 2 rows (Sunset Social Wed) and 'Amapas & Conchas Chinas' on 4 (N K D Pool Party Sat). The directory splits its Casa Cúpula sub-entries across both areas too. The Event of the Week venue shows no area at all on its agenda row ('Pez Luna ·').",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_i_spot_luna.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\m_i_spot_luna.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_i_dir_amapas.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_i_sat_picks.png",
-      "fix": "Look up a week row's area from the matched directory entry before falling back to a keyword guess. Pin Casa Cúpula (Callejón de la Igualdad 129) to one area everywhere. Give Pez Luna its La Vena / Versalles area.",
-      "status": "partly",
-      "status_note": "Luna Lounge is Bucerías, Casa Cúpula has one area, Pez Luna shows La Vena in the agenda. Noche de Lenchas still has three areas across pages (new issue 2)."
+      "issue": "Research notes and hedges published",
+      "status": "partly fixed",
+      "evidence": "These are gone (0 matches): 'as of June', 'as of July', '2009 listing', '2019 article', 'Approx daily', 'Zonaturistica', 'Wanderlog)', '240A', 'Hours differ', 'August 2024', 'marks it gay friendly', 'Last heard', 'nothing newer'. Remaining examples: 'one listing shows Mondays at 8:30pm', 'GayPV's pool guide still lists it on Fridays', 'varies by listing', 'per organizers', 'no start time posted, so check Instagram'."
     },
     {
-      "severity": "medium",
-      "area": "02 Every Day: missed the accent and alias pass, and one bar has another bar's deal",
-      "problem": "The agenda and directory now say 'Anónimo Video Bar', 'El Soñador' and 'STUDS Bear & Leather Bar'. Every Day still says 'Anonimo Video Bar', 'El Sonador' and 'Studs Bear & Leather Bar', so the same bar is spelled two ways a scroll apart. Splitting Burly's shared row '6-8PM | The Red Door / Bolita Vaqueros Bar | Happy Hour. Bolita: $60 Margaritas, House Vodka 2x1, $30 Beer' copied Bolita's prices onto The Red Door. Every Day now lists 'The Red Door 6-8pm, Bolita: $60 Margaritas, House Vodka 2x1, $30 Beer', which is a wrong fact about a real bar. Blue Chairs is still in both Happy hours ('Go-Go & Drag 3-11') and Shows. 'Garbo Piano Bar 2X1 Cosmos' is a drink deal sitting under Shows every night, next to karaoke, sports on TV and a dark room.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_s09.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\m_sheet_09_24.png (third and fourth panels), C:\\Users\\willi\\pvgays\\data\\burly\\2026-12-07.txt line 37",
-      "fix": "Run Every Day names through the same ACCENTS/alias map as the agenda. When splitting a multi-bar row, keep a note that names one bar ('Bolita: ...') only on that bar. Move drink-only deals to Happy hours and rename the second list 'Every night' if it keeps karaoke and sports.",
-      "status": "partly",
-      "status_note": "Accents fixed and Red Door no longer has Bolita's prices. 'Shows every night' still mixes karaoke, sports and a dark room, and the Spartacus and Diablos aliases remain."
+      "issue": "Directory lists shows as places, extreme scroll",
+      "status": "partly fixed",
+      "evidence": "Added: a 14-link jump index with counts and 'ALL SECTIONS ↑' links. The ABBA, Vampire, Tynomi and Freddie show cards are gone. Event and product cards remain ('Bananas Bingo at The Banana Factory', 'Live DJ at Spartacus Sauna for Men', 'Rooftop pool party at The Tryst', 'Men of Tita 2027 calendar'), and the directory is still 261,180px of the 332,898px phone page."
     },
     {
-      "severity": "medium",
-      "area": "07 Calendar: dated events sitting under 'next date not posted yet'",
-      "problem": "The four claimed fixes hold: the list starts Dec 18, STUDS NYE is Dec 26 to Jan 1, Bearadise Beach is Jan 28, and TDOV appears once. But the undated section titled 'Every year, next date not posted yet' holds events whose next date is known. 'BeefDip ATV Adventure by Wild Treks' says 'Thursday, January 28, 2027' in its own text. Trans Day of Visibility is a fixed date ('31 March each year'). The section opens with Fiestas Guadalupanas, 'Nightly pilgrimages into December 12 (in 2024 they ran November 30 to December 12)', which is happening right now and ends tomorrow, so 'next date not posted' is wrong for it this week.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_i_cal_tba.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\expanded_text.json (calendar)",
-      "fix": "Before an item goes to the undated list, check its text for a date in the future and for fixed-date holidays (March 31, December 12). Promote any it finds to the dated list. Show Fiestas Guadalupanas as on now (through Dec 12) or drop it once the date passes.",
-      "status": "fixed",
-      "status_note": "BeefDip ATV (Jan 28), TDOV and Fiestas Guadalupanas now sit in the dated list."
+      "issue": "Spanish page: descriptive titles left in English",
+      "status": "partly fixed",
+      "evidence": "The five named titles are translated ('Clase privada de español', 'Pruebas rápidas gratis', 'Asesoría nutricional', 'Apoyo psicológico', 'Deportes en pantalla'). Others are still English: 'Spanish for Beginners' over a line saying 'Español para Principiantes', 'Latin Music' over 'Música Latina', 'Support Group for Parents with LGBTQ+ Children', 'Yoga Class', 'Toy Drive'. The lesbian /es/ page still has 'BurritoX Ladies Special' and 'Las ladies se apoderan de Opal'."
     },
     {
-      "severity": "low",
-      "area": "Agenda titles: caps and trailing venue names",
-      "problem": "'Abba: Golden' is still in the agenda (the directory says 'ABBA: Golden at The Palm Cabaret & Bar'), along with 'Queens of The Night'. The trailing-venue cleanup misses many titles that end in the venue they sit under: 'Happy Hour STUDS', 'Monday Disco Night STUDS', 'Wednesday Underwear Night at STUDS', 'Sunday Pool Party The Tryst', 'DJ Pool Parties Mantamar Beach Club', 'Nightly Drag Shows at Paco’s Ranch', 'Toy Drive at Apaches', 'Go-Go Boys at La Noche Puerto Vallarta'. The agenda's venue name is 'The Palm Cabaret and Bar' while the directory has 'The Palm Cabaret & Bar'.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_i_spot_abba.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\rows.json",
-      "fix": "Apply KEEP_CAPS case-insensitively ('Abba' becomes 'ABBA'). Strip a trailing ' at <venue>' or ' <venue>' when it matches the row's venue or any of its aliases, after normalizing curly apostrophes. Use one venue name per place.",
-      "status": "partly",
-      "status_note": "ABBA caps fixed, but the new strip truncates titles and lowercases after colons (new issues 1 and 4)."
+      "issue": "Every Day 'Shows every night' holds things that aren't shows",
+      "status": "partly fixed",
+      "evidence": "The column is renamed 'Shows and regular nights' and the kicker reads '9 shows and regular nights'. It still lists El Soñador 'Sports on TV, drink specials, games (Mon & Wed)' under 'until 3am', and Boys PV as 'nightly' although the directory says closed Mondays."
     },
     {
-      "severity": "low",
-      "area": "Day picks order",
-      "problem": "Saturday's three picks run 11 AM, 7 PM, 3 PM ('Meet & Greet: Coco Montrese', 'Diva! 3 Times a Broad' marked TOP PICK, 'N K D Pool Party'), numbered 01 to 03. Every other day's picks are in time order. The Saturday cards read as a timeline that goes backwards.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_i_sat_picks.png",
-      "fix": "Sort picks by start time and mark the top pick in place, or always put the top pick in the middle slot by time.",
-      "status": "fixed",
-      "status_note": "Picks run in time order (Mon 6, 7, 9pm) and the duplicate count line is gone."
+      "issue": "Prices written several ways",
+      "status": "not fixed",
+      "evidence": "'MX$25 Corona or Pacífico' vs 'Beers at 25 pesos', 'Martinis at $25 pesos', '757 pesos', '$80 Bloody Maria', '300 MXN'. Unlabeled fee figures in lines: '$23.18 USD', '$40.25 USD', '$62.97 to $73.34 USD'."
     },
     {
-      "severity": "low",
-      "area": "Week type chip 'Other' (carried over)",
-      "problem": "'Other 2' is still a chip, and it holds two holiday cabaret shows ('A Very Gaga Holiday' Wed, 'Sarah Joy to The World' Sat). Both belong under Drag & cabaret or Arts, film & theater.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_i_chip_other.png",
-      "fix": "Classify both as cabaret and hide any chip under 3 items, or fold it into its nearest parent.",
-      "status": "fixed",
-      "status_note": "'Other' chip removed; chips now include Women & sapphic and Trans & nonbinary."
+      "issue": "Agenda rows print the same deal twice",
+      "status": "partly fixed",
+      "evidence": "The raw notes ('2x1 Wings, 3x2 Beer 8-9') no longer show beside the tag. Lines still repeat the tag's fee figures (Casa Cupula $23.18 USD, N K D $40.25 USD). Diablitos Cantina's Fri-Sun rows carry the tag 'Dark Room always open', while its Wed/Thu row says 'The dark room opens at 6pm and runs till 2am'."
     },
     {
-      "severity": "low",
-      "area": "Prices: fee-inclusive conversions",
-      "problem": "Now consistent ('MXN', 'Free', no menus, no wrapping). The deliberate exact figures are '$757 MXN' (37 rows), '$649 MXN', '$865 MXN', '$23.18 USD', '$40.25 USD' and '$62.97-$73.34 USD'. They're accurate to Eventbrite's checkout with fees, but nothing says so, so to a visitor they look like a converter's output or a typo. 'Free to play' (Jeopardy Live!) is the one free variant that didn't get normalized.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_i_spot_studs_sunday.png (Tina Burner, Selena Tribute rows), C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\rows.json",
-      "fix": "Keep the exact figure but label it, for example '$757 MXN with fees (Eventbrite)', or show the venue's own posted price when there is one. Map 'Free to play' to 'Free'.",
-      "status": "partly",
-      "status_note": "$757 and the USD figures are labeled 'with fees (Eventbrite)' in the price tag, but the lines repeat them unlabeled and price formats vary (new issue 10)."
+      "issue": "Hero count framing and rows without pictures",
+      "status": "not fixed",
+      "evidence": "The hero still reads '433 events' over 273 distinct title-plus-venue rows, and 142 of the 433 rows have no image (291 do)."
     },
     {
-      "severity": "low",
-      "area": "05 Directory: Unconfirmed tag and event entries (carried over, partly)",
-      "problem": "Unconfirmed is down to 134 of 809 cards from 216, and no beaches or villages carry it now. But 98 of the 134 use the same stock line, 'Only one listing names it, and we found nothing newer that does.' About 99 directory 'places' are events or products, not places: 'ABBA: Golden at The Palm Cabaret & Bar', 'Men of Tita 2027 calendar', 'Gay Tacos, Tequila & Temptations Tour', and four Casa Cúpula pool-party entries next to the hotel itself.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\cards.json (all 809 cards), C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_i_dir_amapas.png",
-      "fix": "Give each Unconfirmed card its own dated reason, or drop the line where it says nothing specific. Move recurring shows into their venue's card ('Shows: ABBA: Golden, Mondays') and take products and tours out of the place count.",
-      "status": "partly",
-      "status_note": "Unconfirmed down to 37 tags with specific reasons. Shows, a calendar and a tour still sit in the directory as places (new issue 7)."
+      "issue": "Lesbian page and home 'Women & sapphic' chip disagree",
+      "status": "partly fixed",
+      "evidence": "The lesbian page now explains COSMOSIS ('plus what's on at the lesbian-owned bar'). It still leaves out 'The Acoustic Duo - Jordan & Dashs' (Thu 8pm, Girls' Night), which the home agenda files under women, while promising 'Every women's night on this week's calendars'."
     },
     {
-      "severity": "low",
-      "area": "Event of the Week venue names",
-      "problem": "The copy is fixed ('In a guide this heavy on men's bars, a night built for women is the rarer find.'). The venue still has three names: 'Pez Luna Restaurante, La Vena' in the EOTW box, 'Pez Luna' with an empty area in the agenda, and 'Pez Luna, La Vena' on the cards.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_s02.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_i_sat_picks.png",
-      "fix": "Use one canonical name and area for the venue everywhere.",
-      "status": "partly",
-      "status_note": "Agenda now says Pez Luna, La Vena. The event is 'Lenchas Night' on the lesbian page and the directory card puts it in 'Pitillal & east'."
-    },
-    {
-      "severity": "low",
-      "area": "03 Lo nuevo and 04 Deep cuts: small leftovers",
-      "problem": "Just opened now holds 4 cards, all within 9 months, but on desktop the fourth sits alone on its own row. Deep cut 05 (El Secreto) repeats 'Zapotec muxe tradition' in its grey line. Deep cut 13's grey line is the research note 'Planned opening was Mar 25, 2026.'",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_s10.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\expanded_text.json (deepcuts)",
-      "fix": "Show 3 or 6 new places, or let the grid run 4 across. Rewrite the two grey lines so each adds one new fact.",
-      "status": "partly",
-      "status_note": "Just opened has 3 cards and 'Planned opening' is gone. Deep cut 05 El Secreto still repeats 'Zapotec muxe tradition' in both lines and adds 'Listings give different hours.'"
-    },
-    {
-      "severity": "low",
-      "area": "Day view details",
-      "problem": "Monday's full list still opens with 'Private Spanish Class' at 9 AM, scored 3, as the first row a visitor reads. 'Picked from 54 events on Dec 14' sits right above 'The full Monday list 54 events', so the count appears twice. On mobile the venue line wraps 'ZONA / ROMÁNTICA' across two lines on long venue names.",
-      "evidence": "C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\d_s05.png, C:\\Users\\willi\\AppData\\Local\\Temp\\claude\\s\\851659707428\\scratchpad\\pv_review4\\m_s05.png",
-      "fix": "Drop the count from the 'Picked from' line. Consider opening each day's list at its first 4-plus row, or mark sub-3 morning rows as lower-key.",
-      "status": "partly",
-      "status_note": "The count is no longer shown twice. Monday still opens with Private Spanish Class 9 AM rated 3, and 'ZONA / ROMÁNTICA' still wraps on phone."
+      "issue": "Day view details: Spanish class first, missing areas, area wrap",
+      "status": "partly fixed",
+      "evidence": "Fixed: on the phone the pick card now breaks 'STUDS BEAR & LEATHER BAR · / ZONA ROMÁNTICA', keeping the area on one line (screenshot at 390, Our Three for Monday). Not fixed: Monday still opens with 'Private Spanish Class' 9 AM rated 3, and the same seven rows have no area (Botanical Gardens PV ×4, Signature Lounge at Pinnacle, Puerto Vallarta Walking Adventures, La Cantina Margarita)."
     }
   ],
-  "at": "2026-12-11T20:05:00-06:00"
+  "at": "2026-12-11T20:50:00-06:00"
 }

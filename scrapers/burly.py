@@ -535,6 +535,35 @@ def _other_lane_venues(week_days):
     return by_day
 
 
+_TIMED = re.compile(r"^(?P<what>.*?\S)\s+(?:at\s+)?(?P<h>\d{1,2})(?::(?P<m>\d{2}))?\s*(?P<ap>am|pm)?$", re.I)
+
+
+def _timed_parts(text, row_time):
+    """Split a Burly line into items, giving an item its own hour when it ends with one.
+
+    'Rocking Party with Velvet Storm 3, Bingo Bitch 7' is two acts at 3pm and 7pm, not acts named
+    'Velvet Storm 3' and 'Bingo Bitch 7' (round-6 review). 'Smart-Ass Trivia with AJ at 7' is a 7pm
+    item even on a 2-5PM happy-hour row. A range ('Happy Hour 3-7') is a window, never an hour.
+    Returns [(text, time_label, start_time)], untimed items joined at the row's own time."""
+    untimed, timed = [], []
+    for c, sep in _clauses(text):
+        m = _TIMED.match(c)
+        is_range = re.search(r"\d\s*[-\u2013]\s*\d{1,2}(?::\d{2})?\s*(am|pm)?$", c, re.I)
+        numbered = m and re.search(r"\b(vol|volume|part|round|season|no|top|ep|episode|chapter)\.?$|#$", m.group("what"), re.I)
+        if m and not is_range and not numbered and 1 <= int(m.group("h")) <= 12:
+            h, mi, ap = int(m.group("h")), int(m.group("m") or 0), (m.group("ap") or "pm").lower()
+            hh = h + 12 if ap == "pm" and h != 12 else (0 if ap == "am" and h == 12 else h)
+            lab = f"{h}{':%02d' % mi if mi else ''}{ap.upper()}"
+            timed.append((m.group("what").strip(), lab, "%02d:%02d" % (hh, mi)))
+        else:
+            untimed.append((c, sep))
+    out = []
+    rest = _join(untimed)
+    if rest and not _is_pure_happy_hour(rest):
+        out.append((rest, row_time, start_time(row_time)))
+    return out + timed
+
+
 def _title(venue, text):
     t = re.sub(r"^happy hour(\s*\+\s*|[,.]\s*)", "", text.strip(), flags=re.I).strip()
     if re.match(r"with\b", t, re.I):
@@ -574,7 +603,8 @@ def lane(target_week, write=True):
             if d not in days:
                 skipped["outside week"] += 1
                 continue
-            for v, txt in texts.items():
+            for v, txt0 in texts.items():
+              for txt, tlabel, tstart in (_timed_parts(txt0, r["time"]) if txt0 else [("", r["time"], "")]):
                 if not txt or _is_pure_happy_hour(txt):
                     skipped["pure happy hour"] += 1
                     continue
@@ -585,16 +615,15 @@ def lane(target_week, write=True):
                     skipped["already in his every-day list"] += 1
                     continue
                 if r.get("projected"):
-                    basis = ("Listed the same way in Burly Bottom Designs' gay guides for the weeks of %s and %s. "
-                             "Weekly nights change, so check with the bar." % (_md(r["seen"][0]), _md(r["seen"][1])))
+                    basis = ("Listed the same way in Burly Bottom Designs' gay guides for the weeks of %s and %s." % (_md(r["seen"][0]), _md(r["seen"][1])))
                 else:
                     basis = "From Burly Bottom Designs' gay guide for this week."
                 cand.append({
                     "title": _title(v, txt), "date": d,
-                    **({"venue_note": "online"} if re.search(r"facebook live|zoom|online", txt, re.I) else {}), "start_time": start_time(r["time"]) or None,
-                    "time_label": r["time"], "venue": v, "address": "", "neighborhood": "",
+                    **({"venue_note": "online"} if re.search(r"facebook live|zoom|online", txt, re.I) else {}), "start_time": tstart or None,
+                    "time_label": tlabel, "venue": v, "address": "", "neighborhood": "",
                     "price": "", "url": r["source"], "source": "instagram.com/" + HANDLE,
-                    "description": "%s, %s: %s. %s" % (v, r["time"].lower(), txt.rstrip("."), basis),
+                    "description": "%s, %s: %s. %s" % (v, tlabel.lower(), txt.rstrip("."), basis),
                     "queer_basis": "Burly Bottom Designs weekly gay guide", "site_schedule": True,
                     "burly_mode": mode if r["kind"] == "dated" else "holiday",
                 })
@@ -607,8 +636,10 @@ def lane(target_week, write=True):
         k = (key(e["venue"]), norm(e["title"]))
         if k in fixtures:
             skipped["every-night fixture"] += 1
-            nightly.setdefault(k, {"time": e["time_label"], "venues": [e["venue"]], "what": e["title"],
-                                   "days": 0, "source": e["url"]})["days"] += 1
+            fx = nightly.setdefault(k, {"time": e["time_label"], "venues": [e["venue"]], "what": e["title"],
+                                        "days": 0, "dates": [], "source": e["url"]})
+            fx["days"] += 1
+            fx["dates"] = sorted(set(fx["dates"]) | {e["date"]})
             continue
         events.append(e)
     if write:

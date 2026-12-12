@@ -140,7 +140,8 @@
   ],
   "time_sort": 690,
   "time_label": "11:30am",
-  "area": "Zona Romantica"
+  "area": "Zona Romantica",
+  "dir_hide": true
  },
  {
   "name": "Blondies Loft + Slushbar",
@@ -363,7 +364,7 @@
   "queer_level": 5,
   "queer_level_reason": "Bear bar listed on gay guides and the bear event calendar",
   "obscure": false,
-  "status": "active",
+  "status": "merged",
   "last_seen": "2026-12-08",
   "website": "",
   "instagram": "",
@@ -382,7 +383,8 @@
   "section": "Bars & clubs",
   "score": 5,
   "score_reason": "Bear bar listed on gay guides and the bear event calendar",
-  "area": "Zona Romantica"
+  "area": "Zona Romantica",
+  "merged_into": "diablitos-cantina"
  },
  {
   "name": "Divas Bar",
@@ -553,7 +555,7 @@
   ],
   "time_sort": 960,
   "time_label": "4pm",
-  "unv_reason": "Only an undated 2026-updated listing shows Monday happy hour, and another listing for the same bar omits Monday.",
+  "unv_reason": "Monday happy hour is not confirmed by a dated source.",
   "area": "Zona Romantica"
  },
  {
@@ -872,7 +874,8 @@
   "days": [
    5
   ],
-  "area": "Zona Romantica"
+  "area": "Zona Romantica",
+  "dir_hide": true
  },
  {
   "name": "Los Amigos",
@@ -1426,7 +1429,7 @@
   "address": "Lazaro Cardenas 341",
   "when": "Fridays and Saturdays from 10pm",
   "price": "",
-  "description": "Back bar and back room behind The Banana Factory, listed as a new area.",
+  "description": "Back bar and back room behind The Banana Factory.",
   "queer_level": 5,
   "queer_level_reason": "Gay cruise-style back bar",
   "obscure": false,
@@ -1973,7 +1976,7 @@
   "address": "Hamburgo 156-C",
   "when": "Open daily from 5pm; happy hour 5 to 8pm (from Nov 23, 2026); The Red Bingo with Wendy Warhol every Monday 6 to 8pm (from Nov 30); Karaoke Sundays at 8pm with Fernandrag",
   "price": "",
-  "description": "Cocktail bar in Versalles listed as new.",
+  "description": "Cocktail bar in Versalles.",
   "queer_level": 4,
   "queer_level_reason": "Gay guide listing",
   "obscure": false,
@@ -2044,7 +2047,7 @@
   "address": "Lazaro Cardenas 324",
   "when": "",
   "price": "",
-  "description": "Small friendly bar listed as new in the past year.",
+  "description": "Small, friendly neighborhood bar.",
   "queer_level": 4,
   "queer_level_reason": "Gay guide listing",
   "obscure": false,
@@ -2173,7 +2176,7 @@
   "area": "Zona Romantica"
  },
  {
-  "name": "Sayulita 'Drag and Disco Night' (weekly poster sighting)",
+  "name": "Sayulita 'Drag and Disco Night'",
   "category": "Bars & clubs",
   "subcategory": "Riviera Nayarit",
   "kind": "recurring_event",
@@ -2590,7 +2593,7 @@
   "address": "",
   "when": "During Pride week in May; first held 2014",
   "price": "",
-  "description": "Men in heels race with challenges set by Pulpito street restaurants, such as carrying a tray of hamburgers or finishing a beer. Started in 2014 as a fundraiser for the Ampas neighborhood association. The 2015 Pride program lists it on Thursday 21 May.",
+  "description": "Men in heels race with challenges set by Pulpito street restaurants, such as carrying a tray of hamburgers or finishing a beer. It started in 2014 as a fundraiser for the Amapas neighborhood association and has run during Pride week.",
   "queer_level": 5,
   "queer_level_reason": "Drag event during Pride.",
   "obscure": true,
@@ -2663,7 +2666,7 @@
   "kind": "venue",
   "neighborhood": "Centro",
   "address": "Morelos 685A",
-  "when": "Listings say Tuesday to Sunday from 9:30pm. Its own Thu Dec 10, 2026 poster: doors 9:30pm, show at 10:30pm sharp, open until 4am; reservations 322 157 8500 or Instagram DM",
+  "when": "Tue-Sun; doors 9:30pm, show 10:30pm sharp, open until 4am; reservations 322 157 8500 or Instagram DM",
   "price": "No cover",
   "description": "Nightly drag and cabaret honoring the Zapotec muxe tradition, with impressions of Mexican stars like Lola La Grande and Thalia. About 1 km north of the Zona Romantica. Hours conflict across listings, so confirm.",
   "queer_level": 5,
@@ -3672,7 +3675,7 @@
   "kind": "recurring_event",
   "neighborhood": "Zona Romantica",
   "address": "",
-  "when": "Salvatore Rodriguez, Garbo's pianist for 24 years, plays most nights; one listing shows Mondays at 8:30pm. Garbo is at Pulpito 142.",
+  "when": "Most nights at Garbo Piano Bar, Pulpito 142, with Salvatore Rodriguez, Garbo's pianist for 24 years",
   "price": "",
   "description": "Piano performance.",
   "queer_level": 4,
@@ -3701,7 +3704,8 @@
   ],
   "time_sort": 1230,
   "time_label": "8:30pm",
-  "area": "Zona Romantica"
+  "area": "Zona Romantica",
+  "dir_hide": true
  },
  {
   "name": "The Palm Cabaret & Bar",
@@ -3988,7 +3992,7 @@
   "address": "",
   "when": "",
   "price": "",
-  "description": "Former Sunday pool party at Hotel Mercurio. A 2026 pool guide says the venue has closed.",
+  "description": "Former Sunday pool party at Hotel Mercurio, which has since closed.",
   "queer_level": 5,
   "queer_level_reason": "Gay hotel pool party",
   "obscure": false,
@@ -4166,7 +4170,7 @@
   "kind": "recurring_event",
   "neighborhood": "Zona Romantica",
   "address": "",
-  "when": "Saturdays 3-8pm, a men's clothing-optional pool afternoon (Eventbrite and GayPV's calendar, Dec 2026). GayPV's pool guide still lists it on Fridays; Friday's men's afternoon there is listed as the Temptation Pool Party.",
+  "when": "Saturdays 3-8pm, a men's clothing-optional pool afternoon at The Pool Club (Casa Cúpula)",
   "price": "",
   "description": "Clothing-optional pool afternoon for men at Casa Cupula's Pool Club.",
   "queer_level": 5,
@@ -4342,7 +4346,8 @@
   ],
   "time_sort": 780,
   "time_label": "1pm",
-  "area": "Zona Romantica"
+  "area": "Zona Romantica",
+  "dir_hide": true
  },
  {
   "name": "Summer Pool Parties at Casa Cupula",
@@ -5196,7 +5201,7 @@
   "address": "Departed Los Muertos Pier",
   "when": "",
   "price": "",
-  "description": "Former gay day cruise to Los Arcos, Las Animas and Caballitos. Listed as permanently closed.",
+  "description": "Former gay day cruise to Los Arcos, Las Animas and Caballitos, now permanently closed.",
   "queer_level": 5,
   "queer_level_reason": "Was a gay cruise",
   "obscure": false,
@@ -5299,7 +5304,7 @@
   "kind": "annual_event",
   "neighborhood": "Zona Hotelera / Medina Ascencio",
   "address": "Agustin Flores Contreras Sports Complex start",
-  "when": "Held in mid-November; last run Sunday, Nov 16, 2025, 8am",
+  "when": "Held each November; the next date is not announced",
   "price": "",
   "description": "A 2K or 5K run and walk along Boulevard Francisco Medina Ascencio, for ages 18 and up, drawing more than 1,000 participants. Officials from the sports council and sexual diversity office attended, and proceeds go to a local LGBTQ+ project.",
   "queer_level": 5,
@@ -6287,7 +6292,7 @@
   "section": "Food & brunch",
   "score": 4,
   "score_reason": "Tagged gay owned and gay staff",
-  "unv_reason": "Listings say it opened May 2025 but none carries a date after June 2025.",
+  "unv_reason": "Opened in May 2025; nothing dated after June 2025 shows it still open.",
   "area": "Zona Romantica"
  },
  {
@@ -6529,9 +6534,9 @@
   "kind": "recurring_event",
   "neighborhood": "Zona Romantica",
   "address": "Lazaro Cardenas Park esplanade",
-  "when": "Saturdays 9am to 2pm, November to early April; 2026-27 season dates not yet announced.",
+  "when": "Saturdays 9am to 2pm, late October to May",
   "price": "",
-  "description": "Seasonal Saturday market with over 100 vendors selling produce, food and crafts, in the heart of the gay neighborhood. 2026 to 27 dates not confirmed.",
+  "description": "Saturday market with over 100 vendors selling produce, food and crafts in Lázaro Cárdenas Park, in the heart of the gay neighborhood. Free to enter; bring cash, since many vendors don't take cards.",
   "queer_level": 2,
   "queer_level_reason": "General market in the gay district",
   "obscure": false,
@@ -6541,6 +6546,7 @@
   "instagram": "https://www.instagram.com/olasaltasfarmersmarket/",
   "facebook": "https://www.facebook.com/olasaltasfarmersmarket/",
   "sources": [
+   "https://gaypv.com/event-calendar/arts-culture/olas-altas-farmers-market/",
    "https://visitpuertovallarta.com/events/olas-altas-farmers-market-2025-2026"
   ],
   "lane": "daytime",
@@ -8175,7 +8181,7 @@
   "kind": "recurring_event",
   "neighborhood": "Centro",
   "address": "Vallarta Gay+ Community Center, Morelos 101",
-  "when": "Fridays 9pm",
+  "when": "Tuesdays and Fridays 9pm",
   "price": "",
   "description": "LGBTQ+ recovery-oriented group that meets at the community center. Also listed as a member of the Vallarta Diversity Network and a Trans Day of Visibility partner.",
   "queer_level": 5,
@@ -8424,7 +8430,7 @@
   "days": [
    2
   ],
-  "unv_reason": "The center's listing shows a Wednesday parents group but carries no dated event, and a dated search found only a Wednesday gay dads group.",
+  "unv_reason": "The center names a Wednesday parents group, but no dated meeting has been posted.",
   "area": "Centro"
  },
  {
@@ -9783,7 +9789,7 @@
   "kind": "annual_event",
   "neighborhood": "Zona Romantica",
   "address": "",
-  "when": "Held in late July each year (2025: July 25 to 28 at Almar Resort); other sources put the 2026 edition around July 24 to 27.",
+  "when": "Held in late July each year; 2027 dates not announced",
   "price": "",
   "description": "Weekend of DJs and pool and beach parties linked by the guide to Mantamar and Almar.",
   "queer_level": 5,
@@ -10240,7 +10246,7 @@
   "address": "",
   "when": "Annual festival, 13th edition held May 17-24, 2026",
   "price": "",
-  "description": "Volunteer committee behind Vallarta Pride (parade May 21, 2026). Javier Jimenez ended his eight-year presidency in July 2026. Reported over 40,000 visitors in 2026 per organizers. GAYPV lists Cosme Alberto Alvarez as public relations contact.",
+  "description": "Volunteer committee behind Vallarta Pride (parade May 21, 2026). Javier Jimenez ended his eight-year presidency in July 2026. Organizers counted more than 40,000 visitors in 2026. Cosme Alberto Alvarez handles public relations.",
   "queer_level": 5,
   "queer_level_reason": "Pride organizer",
   "obscure": false,
@@ -10274,7 +10280,7 @@
   "address": "",
   "when": "Held every December 1: a commemorative walk and red lighting of Los Arcos and City Hall; the city announces each year's program.",
   "price": "",
-  "description": "Walk, red lighting of Los Arcos and city hall, and free testing. 2025 program was by COMUSIDA. No 2026 program found.",
+  "description": "Held each December 1 with a walk, red lighting of Los Arcos and city hall, and free testing. COMUSIDA has organized it.",
   "queer_level": 4,
   "queer_level_reason": "HIV community event with strong queer participation",
   "obscure": false,
@@ -11270,15 +11276,15 @@
   "area": "Zona Romantica"
  },
  {
-  "name": "Diablitos Cantina",
+  "name": "Diablos & Daddies (Diablitos Cantina)",
   "category": "Bars & clubs",
   "subcategory": "Bear cantina",
   "kind": "venue",
   "neighborhood": "Zona Romantica",
   "address": "Basilio Badillo 329",
-  "when": "Daily; 2x1 happy hour afternoons, dark room 6pm to 2am",
+  "when": "Tue-Sun, dark room 6pm to 2am, closed Mondays; hosts Bearadise's Tummy Tuesday on Dec 29, 4 to 6pm",
   "price": "",
-  "description": "Bear cantina with Mexican devil decor and an outdoor patio, opened in October 2023. Theme nights rotate through leather, vaqueros, beer bust and Bears, Jocks and COCKtails.",
+  "description": "Bear cantina on Basilio Badillo with Mexican devil decor and an outdoor patio. It opened in October 2023 as Diablitos Cantina and goes by Diablos & Daddies this season. Theme nights rotate through leather, vaqueros, beer bust and Bears, Jocks and COCKtails.",
   "queer_level": 5,
   "queer_level_reason": "Out x Out lists it as a bear bar; Out & About PV calls it a gay bar",
   "obscure": false,
@@ -11291,7 +11297,9 @@
    "https://outxout.com/venue/diablitoscantinapuertovallarta",
    "https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/",
    "https://www.instagram.com/reel/DgVViy2N-oH/",
-   "https://www.instagram.com/reel/DgnqqsANDbm/"
+   "https://www.instagram.com/reel/DgnqqsANDbm/",
+   "https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/",
+   "https://thebearcalendar.com/events/"
   ],
   "lane": "nightlife",
   "lanes": [
@@ -14108,7 +14116,7 @@
   "when": "Tribute show nights: gates 6:30 pm, show 8 pm",
   "price": "",
   "day_pass": "",
-  "description": "A bar and grill in Paso Ancho that GayGuide lists as gay friendly. It hosts dinner tribute shows and the annual Chili Cook-Off for Banderas Bay charities.",
+  "description": "A gay-friendly bar and grill in Paso Ancho. It hosts dinner tribute shows and the annual Chili Cook-Off for Banderas Bay charities.",
   "queer_level": 3,
   "queer_level_reason": "Gay friendly per GayGuide Vallarta listings",
   "obscure": false,
@@ -15285,7 +15293,7 @@
   "when": "",
   "price": "",
   "day_pass": "",
-  "description": "A condo complex two blocks from Los Muertos beach. GayGuide lists several gay-owned units, such as Iguana 6 and 7, offered through Paradise Properties.",
+  "description": "A condo complex two blocks from Los Muertos beach with several gay-owned units, such as Iguana 6 and 7, offered through Paradise Properties.",
   "queer_level": 4,
   "queer_level_reason": "Units tagged gay owned in GayGuide Vallarta lodging",
   "obscure": false,
@@ -15320,7 +15328,7 @@
   "when": "",
   "price": "",
   "day_pass": "",
-  "description": "A stone, open-air colonial-style luxury house on several levels, listed as a villa in GayGuide Vallarta.",
+  "description": "A stone, open-air colonial-style luxury villa on several levels.",
   "queer_level": 2,
   "queer_level_reason": "Listed in GayGuide Vallarta villas",
   "obscure": false,
@@ -16528,7 +16536,7 @@
   "kind": "business",
   "neighborhood": "Office at Francisca Rodriguez 103",
   "address": "Francisca Rodriguez 103, Puerto Vallarta 48380",
-  "when": "GayGuide lists daily, 4 to 5 hours; private tours have no fixed schedule",
+  "when": "Daily private tours of 4 to 5 hours; no fixed schedule",
   "price": "Sunset 40 ft sailboat from $399; sunset and bioluminescent plankton from $369; Luxury Catamaran from $1,250 (symbol '$' as published)",
   "day_pass": "",
   "description": "Private and group boat tours of Banderas Bay (Yelapa, Marietas, Los Arcos, whale watching, sunset and plankton tours, fishing) run by an operator that also runs the naked beach tours. Lists LGBTQ among its audiences.",
@@ -16599,7 +16607,7 @@
   "kind": "recurring_event",
   "neighborhood": "Meeting point not published",
   "address": "",
-  "when": "Saturday May 23, 3:30 pm to 9 pm (year not stated on the page)",
+  "when": "Saturday of Pride week, 3:30 to 9pm; 2027 date not announced",
   "price": "",
   "day_pass": "",
   "description": "A men-only boat party during Vallarta Pride, sold at STUDS Bear & Leather Bar and STUDS Studio. A discounted ticket is for local residents with an INE showing a Puerto Vallarta address.",
@@ -17578,7 +17586,7 @@
   "when": "",
   "price": "",
   "day_pass": "",
-  "description": "Local cultural forum on the Rio Cuale island, more than three decades old, now being restored by volunteer artists. Listed as gay friendly.",
+  "description": "Local cultural forum on the Rio Cuale island, more than three decades old, now being restored by volunteer artists. Gay friendly.",
   "queer_level": 3,
   "queer_level_reason": "Listed as gay friendly on GayGuide Vallarta",
   "obscure": false,
@@ -17612,7 +17620,7 @@
   "when": "Friday art and craft market",
   "price": "",
   "day_pass": "",
-  "description": "Library opened in 1996 that runs classes and a Friday art and craft market. Listed as gay friendly.",
+  "description": "Library opened in 1996 that runs classes and a Friday art and craft market. Gay friendly.",
   "queer_level": 3,
   "queer_level_reason": "Listed as gay friendly on GayGuide Vallarta",
   "obscure": false,
@@ -18066,7 +18074,7 @@
   "when": "",
   "price": "",
   "day_pass": "",
-  "description": "Florist making arrangements for weddings and events, with delivery. Listed as gay owned.",
+  "description": "Gay-owned florist making arrangements for weddings and events, with delivery.",
   "queer_level": 4,
   "queer_level_reason": "Tagged Gay Friendly, Gay Owned on GayGuide Vallarta",
   "obscure": false,
@@ -19497,7 +19505,7 @@
   "address": "Calle Pelicanos 311, Marina Vallarta, 48354",
   "when": "Pool and day passes 9:00 am to 6:00 pm; Aqua Bar 11:00 am to 7:00 pm",
   "price": "",
-  "day_pass": "Day pass: all-inclusive day pass from MX$3,262 (adults only); spa pass with hydrotherapy circuit from MX$791; Tau Beach Club pass from MX$2,373; all-inclusive plus Tau Beach Club from MX$4,053, book through ResortPass; the hotel's phone reservation was listed as (322) 226-8000 in a Visit Puerto Vallarta guide",
+  "day_pass": "Day pass: all-inclusive day pass from MX$3,262 (adults only); spa pass with hydrotherapy circuit from MX$791; Tau Beach Club pass from MX$2,373; all-inclusive plus Tau Beach Club from MX$4,053, book through ResortPass; hotel phone (322) 226-8000",
   "description": "Adults-only luxury hotel in Marina Vallarta with a gardens-and-pools day pass and a separate beach club.",
   "queer_level": 3,
   "queer_level_reason": "gaypv.com and Nomadic Boys describe it as gay-friendly and welcoming",
@@ -29045,7 +29053,7 @@
   "kind": "business",
   "neighborhood": "Yelapa",
   "address": "Path behind the Yelapa Yacht Club, Yelapa",
-  "when": "Mon-Sat 5-10:30pm; closed Sun (one listing)",
+  "when": "Mon-Sat 5-10:30pm; closed Sun",
   "price": "",
   "day_pass": "",
   "description": "A Yelapa taco spot known for blue corn tortillas handmade to order, with shrimp, fish, steak and al pastor, plus large burritos.",
@@ -29570,7 +29578,7 @@
   "when": "",
   "price": "",
   "day_pass": "",
-  "description": "Small hotel in the Romantic Zone, near cobblestone streets and the gay bars, listed as gay-friendly with mixed clientele.",
+  "description": "Small, gay-friendly hotel in the Romantic Zone with a mixed clientele, near cobblestone streets and the gay bars.",
   "queer_level": 3,
   "queer_level_reason": "Tagged Gay Friendly on GayGuide Vallarta",
   "obscure": false,
@@ -29605,7 +29613,7 @@
   "when": "",
   "price": "",
   "day_pass": "",
-  "description": "Four-star all-suites hotel in the Hotel Zone, about 10 minutes from the Malecon, listed as family and gay friendly. Takes pets and offers monthly rentals.",
+  "description": "Four-star all-suites hotel in the Hotel Zone, about 10 minutes from the Malecon. Family and gay friendly; takes pets and offers monthly rentals.",
   "queer_level": 3,
   "queer_level_reason": "Tagged Gay Friendly on GayGuide Vallarta",
   "obscure": false,
@@ -29675,7 +29683,7 @@
   "when": "",
   "price": "",
   "day_pass": "",
-  "description": "Small family-run hotel in the heart of the old town with a pool, listed as gay-friendly by Queer in the World.",
+  "description": "Small, gay-friendly, family-run hotel in the heart of the old town, with a pool.",
   "queer_level": 3,
   "queer_level_reason": "Listed as gay-friendly by Queer in the World (page updated Dec 2026)",
   "obscure": false,
@@ -32620,7 +32628,8 @@
   "section": "Charity & fundraisers",
   "score": 5,
   "score_reason": "All proceeds go to the Vallarta Gay+ Community Center",
-  "added": "2026-12-11"
+  "added": "2026-12-11",
+  "dir_hide": true
  },
  {
   "id": "hyden-custom-furniture",

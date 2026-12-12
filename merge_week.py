@@ -473,6 +473,10 @@ def main():
             if re.search(r"/booking/", e.get("url", "")):
                 drops[f"{lane}: booking page for a day pass, not an event"] += 1
                 continue
+            # a private lesson booked one to one is a service, not a night out (round 6: Monday opened on "Private Spanish Class")
+            if re.match(r"(?i)private\s+\w+(\s+\w+)?\s+(class|lessons?)$", e["title"].strip()):
+                drops[f"{lane}: private lesson, not an event"] += 1
+                continue
             if e.get("site_category") in DROP_SITE:
                 drops[f"{lane}: promo category {e['site_category']}"] += 1
                 continue
@@ -718,6 +722,14 @@ def main():
         tw["start_time"] = min(tw["start_time"], r["start_time"])
         tw["time_label"] = label(tw["start_time"])
     merged = keep
+    # When the venue's own page states the time, it wins over every listing. Blue Chairs' events page (read 2026-12-11):
+    # "Sunday Drag Brunch: Every Sunday from 9:00 AM to 2:00 PM"; GayPV lists 10 AM and Months at a glance said 9 (round-6 review).
+    OWN_TIME = [(re.compile(r"blue chairs", re.I), re.compile(r"drag brunch", re.I), "09:00")]
+    for r in merged:
+        for vrx, trx, t in OWN_TIME:
+            if vrx.search((r.get("venue") or "") + " " + r["title"]) and trx.search(r["title"]) and r["start_time"] != t:
+                r["start_time"], r["time_label"] = t, label(t)
+                drops["(kept) start time taken from the venue's own page"] += 1
     # A low-scored tour or class that runs every day ("Banderas Bay Wildlife & Birdwatching Tour" ALL DAY, "9 AM Private
     # Spanish Class") is listed once, on its first day, instead of opening all seven days (2026-12-11 third review).
     runs = collections.defaultdict(list)

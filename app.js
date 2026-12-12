@@ -121,15 +121,17 @@
     stat(new Set(WEEK.map((e) => e.venue.toLowerCase())).size, t("venues this week", "lugares esta semana")) +
     stat(WEEK.filter((e) => e.score >= 5).length, t("súper gay nights", "noches súper gay")) +
     stat(live.length, t("places in the directory", "lugares en el directorio")) +
-    stat(DATA.filter((e) => e.obscure).length, t("deep cuts", "joyas escondidas"));
+    stat(live.filter((e) => e.obscure).length, t("deep cuts in the directory", "joyas escondidas en el directorio")); // the same set "Deep cuts only" shows (round-6 review: 53 vs 20)
 
   /* ---------- event of the week, laid out like the cover card ---------- */
   const E = CONFIG.eotw;
+  // the women's page is one tap from the places a reader looks for it (round-6 review: only the 7th nav item linked it)
+  const LZ_LINK = `<a class="lz-more" href="${t("lesbian/", "lesbianas/")}">${t("More for women: Lesbian PV", "Más para mujeres: Lesbian PV")} →</a>`;
   if (E) {
     $("#eotw").innerHTML = `<div class="eotw"><span class="badge">${t("Event of the week", "Evento de la semana")}</span><div class="l"><h3>${titled(E.name)}</h3>
       <div class="when">${esc(E.where)} · ${esc(E.when)}</div><p class="d">${esc(E.description)}</p>
       <div class="foot">${seahorses(E.score)}${srcLinks(E.sources, 3)}</div></div>
-      <div class="r"><span class="why-h">${t("Why this one", "Por qué este")}</span><p class="quote">${esc(E.why)}</p></div></div>`;
+      <div class="r"><span class="why-h">${t("Why this one", "Por qué este")}</span><p class="quote">${esc(E.why)}</p>${E.women ? LZ_LINK : ""}</div></div>`;
   }
 
   /* ---------- the week: every scraped event, grouped by day and time of day ---------- */
@@ -212,14 +214,15 @@
   };
   // "Meet The Artist Night" -> "Meet the Artist Night", but a word right after a colon or dash keeps its capital
   // ("Freddie: A Legendary Tribute", as The Palm prints it)
-  const smallWords = (t) => t.replace(/(\S)\s+(At|Of|And|In|On|With|For|To|A|The)\s+(?=\S)/g, (w, a, b) => (/[:\-–—|(]/.test(a) ? w : `${a} ${b.toLowerCase()} `));
+  const smallWords = (t) => t.replace(/(\S)\s+(At|Of|And|In|On|With|For|To|A|The)\s+(?=\S)/g, (w, a, b) => (/[:\-–—|(!?]/.test(a) ? w : `${a} ${b.toLowerCase()} `))
+    .replace(/([!?]\s+)([a-z])/g, (w, a, b) => a + b.toUpperCase()); // "Absolutely Divine! The Legendary..." (round-6 review)
   const splitTitle = (t, venue) => { // "Ladies Night. 2x1 Wings, 3x2 Beer 8-9" -> a clean name, and the deal as the detail line
     t = smallWords(dropVenue(tidy(ACCENT.reduce((s, [a, b]) => s.replace(a, b), String(t || ""))), venue));
     const m = t.match(/^(.{6,}?[a-z)!])\.\s+(.{3,90})$/);
     return m ? [m[1], m[2].replace(/\.$/, "")] : [t, ""];
   };
   const evRow = (e, rank, dayRank) => {
-    const [name, detail] = NAME[e.id] ? [dropVenue(NAME[e.id], e.venue), ""] : splitTitle(e.title, e.venue);
+    const [name, detail] = NAME[e.id] ? [smallWords(dropVenue(NAME[e.id], e.venue)), ""] : splitTitle(e.title, e.venue);
     let price = String(e.price || "");
     if (/^\$[\d,]+(\.\d\d)?(-\$[\d,]+(\.\d\d)?)? (MXN|USD)$/.test(price) && e.sources.some((u) => /eventbrite/.test(u)) &&
         (/\.\d\d/.test(price) || +price.replace(/[^\d]/g, "").slice(0, 6) % 5)) price += t(" with fees (Eventbrite)", " con cargos (Eventbrite)");
@@ -408,7 +411,8 @@
     $("#dirjump").innerHTML = secs.length > 1 ? secs.map((s) => `<a href="#${sid(s)}">${esc(L(s))}<span>${rows.filter((e) => e.section === s).length}</span></a>`).join("") : "";
     $("#grid").innerHTML = !rows.length ? `<div class="empty">${t("Nothing matches. Loosen a filter.", "Nada coincide. Quita algún filtro.")}</div>`
       : secs.length > 1 ? secs.map((s) => { const rs = rows.filter((e) => e.section === s);
-          return `<h3 class="dir-h" id="${sid(s)}"><b>${esc(L(s))}</b><span>${rs.length}</span><a href="#directory">${t("All sections ↑", "Secciones ↑")}</a></h3>` + rs.map(card).join(""); }).join("")
+          return `<h3 class="dir-h" id="${sid(s)}"><b>${esc(L(s))}</b><span>${rs.length}</span><a href="#directory">${t("All sections ↑", "Secciones ↑")}</a></h3>` +
+            (s === "Women, trans & nonbinary" ? `<p class="dir-lz">${LZ_LINK}</p>` : "") + rs.map(card).join(""); }).join("")
       : rows.map(card).join("");
   }
   $("#chips").addEventListener("click", (ev) => {
@@ -508,13 +512,13 @@
           DOW.map((dn, wd) => {
             const items = m.weekly.filter((w) => w.wd === wd);
             return `<div class="ah-day"><h4>${dn}</h4>` + (items.length ? items.map((w) =>
-              `<a class="ah-wk-i" href="${esc(w.url)}" target="_blank" rel="noopener" title="${esc(t(`Listed ${w.dates.length} of ${w.of} ${dn}s`, `En ${w.dates.length} de ${w.of} ${dn.toLowerCase()}`))}"><span class="tm">${esc(w.time_label)}</span><b>${esc(w.title)}</b><span class="vn2">${esc(w.venue)}</span></a>`).join("")
+              `<a class="ah-wk-i" href="${esc(w.url)}" target="_blank" rel="noopener" title="${esc(t(`Listed ${w.dates.length} of ${w.of} ${dn}s`, `En ${w.dates.length} de ${w.of} ${dn.toLowerCase()}`))}"><span class="tm">${esc(w.time_label)}</span><b>${esc(splitTitle(w.title, w.venue)[0])}</b><span class="vn2">${esc(w.venue)}</span></a>`).join("")
               : `<p class="ah-note">${t("Nothing weekly listed yet.", "Nada semanal todavía.")}</p>`) + `</div>`;
           }).join("") + `</div>`;
       }
       if (m.oneoff.length) {
         h += `<h3 class="ah-h">${t("Booked for set nights", "Con fecha fija")}</h3><ul class="ah-runs">` + m.oneoff.map((o) =>
-          `<li class="ah-run"><span class="d">${dayList(o.dates)}</span><span><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a>` +
+          `<li class="ah-run"><span class="d">${dayList(o.dates)}</span><span><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(splitTitle(o.title, o.venue)[0])}</a>` +
           `<span class="vn2">${esc(o.venue)}${o.times.length ? " · " + esc(o.times.join(", ")) : ""}</span></span></li>`).join("") + `</ul>`;
       }
       h += `<p class="ah-src">${t(`From the venues' own calendars (The Palm Cabaret, Coco Cabaret) and GayGuide Vallarta's, read ${fmtShort(parseISO(CONFIG.ahead.built))}. Shows can still change, so check the venue's page before you book.`,

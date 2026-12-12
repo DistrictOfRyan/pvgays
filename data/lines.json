@@ -169,6 +169,11 @@
 "es": "Brunch con drag en el Pool Club, de $62.97 a $73.34 USD. Alberca y reinas, el orden correcto del domingo.",
 "src": "39ab172f45"
 },
+"bingo bitch|awaysis|19:00": {
+"en": "Bingo Bitch at 7pm. Same cards, sharper tongue.",
+"es": "Bingo Bitch a las 7pm. Los mismos cartones, lengua más filosa.",
+"src": "3477893194"
+},
 "board game club|playroom gamer cafe bar|16:00": {
 "en": "Board games at the gamer cafe, 4 to 7pm. Show up solo, leave with a rival.",
 "es": "Juegos de mesa en el gamer cafe, de 4 a 7pm. Llega solo, vete con un rival.",
@@ -270,8 +275,8 @@
 "src": "fa54f0aff3"
 },
 "comedy queen 2x1 wings 3x2 beer 8 9|santos pecadores|20:00": {
-"en": "Comedy at 8, then 2x1 wings and 3x2 beer from 8 to 9. Laugh, then eat cheap.",
-"es": "Comedia a las 8, y de 8 a 9 alitas 2x1 y cerveza 3x2. Ríe y luego come barato.",
+"en": "Comedy at 8, with 2x1 wings and 3x2 beer from 8 to 9.",
+"es": "Comedia a las 8, con alitas 2x1 y cerveza 3x2 de 8 a 9.",
 "src": "998905101c"
 },
 "cool yule|act2pv|17:00": {
@@ -300,8 +305,8 @@
 "src": "71d5895643"
 },
 "daddy s house|eagle puerto vallarta|21:00": {
-"en": "Daddies over 45 drink free at 9pm. Check the Eagle's page for changes.",
-"es": "Los daddies mayores de 45 toman gratis a las 9pm. Checa la página del Eagle por cambios.",
+"en": "Over 45? Your first drink is on the house at this leather bar's daddy night.",
+"es": "¿Más de 45? La primera copa va por cuenta de la casa en la noche de daddies de este bar leather.",
 "src": "e780387551"
 },
 "danza folklorica|botanical gardens pv|14:00": {
@@ -354,6 +359,11 @@
 "es": "Saca al artista que llevas dentro en esta clase gratis de dibujo para principiantes.",
 "src": "c6a2e9ba2d"
 },
+"dubbing night|playroom gamer cafe bar|20:00": {
+"en": "Dubbing Night at 8pm. Come find out who voices whom, badly.",
+"es": "Dubbing Night a las 8pm. Ven a ver quién dobla a quién, y mal.",
+"src": "10ae791b5f"
+},
 "dueling pianos with david maiocco and alexis macias|act2pv|21:15": {
 "en": "Dueling pianos with requests, no cover at 9:15pm. Free reservations online, so reserve already.",
 "es": "Pianos a duelo con peticiones, sin cover a las 9:15pm. Reserva gratis en línea, así que ya.",
@@ -380,8 +390,8 @@
 "src": "83042cfccb"
 },
 "fantasia epica|playroom gamer cafe bar|20:00": {
-"en": "Fantasia Epica at Playroom, 8pm. Check with the bar since weekly nights change.",
-"es": "Fantasia Epica en Playroom, 8pm. Pregunta en el bar porque cambian las noches.",
+"en": "Fantasia Epica at Playroom Gamer Cafe & Bar, 8pm.",
+"es": "Fantasia Epica en Playroom Gamer Cafe & Bar, 8pm.",
 "src": "4a6e9a8c1b"
 },
 "fetish sling night|eagle puerto vallarta|21:00": {
@@ -619,6 +629,11 @@
 "es": "John Michael Dias a las 7 y luego hard bop con The Socialites a las 10. Noche completa sin moverte del asiento.",
 "src": "54f15da7f0"
 },
+"john michael dias|social club pv|19:00": {
+"en": "John Michael Dias sings at 7pm. A voice worth putting on a decent shirt for.",
+"es": "John Michael Dias canta a las 7pm. Una voz que merece que te pongas una camisa decente.",
+"src": "7c5dfb6e20"
+},
 "just between us robert ryan|black mirror|18:00": {
 "en": "Robert Ryan and pianist Bing Young on songs that laugh, love and sting, 6pm, $400 MXN.",
 "es": "Robert Ryan y el pianista Bing Young con canciones que ríen, enamoran y pican, 6pm, $400 MXN.",
@@ -644,6 +659,11 @@
 "es": "Fernandrag lleva el karaoke y una canción te gana un tequila gratis. Vale el riesgo.",
 "src": "549c72f699"
 },
+"karaoke|awaysis|14:00": {
+"en": "Happy hour and karaoke from 2 to 5. Liquid courage is included.",
+"es": "Happy hour y karaoke de 2 a 5. El valor líquido viene incluido.",
+"src": "8d41e39140"
+},
 "kennedy morgan holiday spirits|black mirror|19:00": {
 "en": "Kennedy Morgan's holiday show, $500 MXN. A message from someone you thought was out of reach.",
 "es": "El show navideño de Kennedy Morgan, $500 MXN. Un mensaje de alguien que creías inalcanzable.",
@@ -655,8 +675,8 @@
 "src": "a22d735064"
 },
 "ladies night 2x1 wings 3x2 beer 8 9|santos pecadores|20:00": {
-"en": "Ladies Night with 2x1 wings and 3x2 beer from 8 to 9. Check with the bar.",
-"es": "Noche de Ladies con alitas 2x1 y cerveza 3x2 de 8 a 9. Confirma con el bar.",
+"en": "Ladies Night with 2x1 wings and 3x2 beer from 8 to 9.",
+"es": "Noche de Ladies con alitas 2x1 y cerveza 3x2 de 8 a 9.",
 "src": "7308aeaa36"
 },
 "latin music|garbo piano bar|22:00": {
@@ -673,6 +693,11 @@
 "en": "Happy hour, LCR and karaoke from 2 to 5pm. Dice and mic, your call.",
 "es": "Happy hour, LCR y karaoke de 2 a 5pm. Dados o micrófono, tú decides.",
 "src": "496686ac24"
+},
+"lcr game|awaysis|16:00": {
+"en": "LCR at 4pm: roll the dice, keep your dignity if you can.",
+"es": "LCR a las 4pm: tira los dados y conserva la dignidad si puedes.",
+"src": "93a4300318"
 },
 "leather night|eagle puerto vallarta|21:00": {
 "en": "Harness, boots, jockstrap: the Eagle's Leather Night dress code is not subtle, and that's the point.",
@@ -700,8 +725,8 @@
 "src": "dcc56eaebf"
 },
 "lgbtq 12 step meeting|alano club|20:00": {
-"en": "An LGBTQ 12-step meeting at the Alano Club, free at 8pm. Check their calendar first.",
-"es": "Reunión LGBTQ de 12 pasos en el Alano Club, gratis a las 8pm. Revisa su calendario antes.",
+"en": "An LGBTQ 12-step meeting at the Alano Club, free, 8pm.",
+"es": "Reunión LGBTQ de 12 pasos en el Alano Club, gratis, 8pm.",
 "src": "844205cc77"
 },
 "live dj nights at el sonador|el sonador|22:00": {
@@ -855,8 +880,8 @@
 "src": "0218667e6c"
 },
 "nina simone live jazz|social club pv|19:00": {
-"en": "Live jazz at 7pm: Simone's songbook, no cover mentioned, just show up.",
-"es": "Jazz en vivo a las 7pm: el cancionero de Simone, sin cover mencionado, solo llega.",
+"en": "Live jazz at 7pm from Nina Simone's songbook.",
+"es": "Jazz en vivo a las 7pm con el cancionero de Nina Simone.",
 "src": "415e516516"
 },
 "noches de banda 2x1 wings 3x2 beer 8 9|santos pecadores|20:00": {
@@ -865,8 +890,8 @@
 "src": "19b9a86898"
 },
 "nutritional consulting|vallarta gay community center|10:00": {
-"en": "Free nutritional counseling to help you take care of your health. Just show up.",
-"es": "Asesoría nutricional gratis para que cuides tu salud. Solo llega.",
+"en": "Free nutritional counseling to help you take care of your health. No catch, just good advice.",
+"es": "Asesoría nutricional gratis para cuidar tu salud. Sin trucos, solo buenos consejos.",
 "src": "b0e57de3d1"
 },
 "oda by tromba vetusta|coco cabaret|17:00": {
@@ -915,9 +940,14 @@
 "src": "eb5afa4754"
 },
 "pizza anime dubbing night 8|playroom gamer cafe bar|18:00": {
-"en": "Pizza and anime dubbing at Playroom, 6pm. Check with the bar for changes.",
-"es": "Pizza y doblaje de anime en Playroom, 6pm. Confirma con el bar por cambios.",
+"en": "Pizza and anime at Playroom, 6pm.",
+"es": "Pizza y anime en Playroom, 6pm.",
 "src": "1d74abb646"
+},
+"pizza anime|playroom gamer cafe bar|18:00": {
+"en": "Pizza and anime at 6pm. Carbs and cartoons, the perfect pairing.",
+"es": "Pizza y anime a las 6pm. Carbohidratos y caricaturas, la pareja perfecta.",
+"src": "cfda0de74a"
 },
 "private spanish class|spanish experience center|09:00": {
 "en": "Daily Spanish classes in a renovated hacienda a block from the beach. Practical and fun.",
@@ -979,6 +1009,11 @@
 "es": "Velvet Storm 3 y Bingo Bitch 7 sacuden Awaysis, 2 a 5pm, con happy hour de por medio.",
 "src": "b5bd96b044"
 },
+"rocking party with velvet storm|awaysis|15:00": {
+"en": "Velvet Storm rocks the house from 3pm. Show up and let it shake you.",
+"es": "Velvet Storm sacude la casa desde las 3pm. Llega y deja que te mueva.",
+"src": "95f77f639c"
+},
 "rooftop happy hour|blue chairs|15:00": {
 "en": "Drinks with a view every day, then stay put for the go-go dancers and drag shows.",
 "es": "Tragos con vista todos los días, y te quedas para los go-go y los shows de drag.",
@@ -990,8 +1025,8 @@
 "src": "0cb368c652"
 },
 "rooftop pickleball first serve|eagle puerto vallarta|17:00": {
-"en": "Pickleball on the Eagle rooftop, beginners welcome, then check their page for the week's schedule.",
-"es": "Pickleball en la azotea del Eagle, principiantes bienvenidos, revisa su página para el horario de la semana.",
+"en": "Pickleball on the Eagle rooftop, beginners welcome.",
+"es": "Pickleball en la azotea del Eagle, principiantes bienvenidos.",
 "src": "c49527b7c1"
 },
 "rooftop pickleball jockstrap pickleball|eagle puerto vallarta|17:00": {
@@ -1084,6 +1119,11 @@
 "es": "Happy hour de 2 a 5 y luego trivia con AJ a las 7. Ven por la bebida, quédate a demostrar que sabes.",
 "src": "e5741037aa"
 },
+"smart ass trivia with aj|awaysis|19:00": {
+"en": "Trivia with AJ at 7pm, where being a smart-ass is finally the point.",
+"es": "Trivia con AJ a las 7pm, donde ser sabelotodo por fin suma puntos.",
+"src": "b3cef2f532"
+},
 "soul line dancing|la cantina margarita|17:00": {
 "en": "Soul line dancing, 5 to 7. No partner, no problem, just follow the line.",
 "es": "Soul line dancing de 5 a 7. Sin pareja no hay problema, solo sigue la fila.",
@@ -1128,6 +1168,11 @@
 "en": "Daddies and the men who like them, at the men-only bear and leather bar. Happy hour 3 to 8pm, so pace yourself.",
 "es": "Daddies y los que gustan de ellos, en el bar de osos y cuero solo para hombres. Happy hour de 3 a 8pm, ve con calma.",
 "src": "49958b414e"
+},
+"sunday drag brunch at blue chairs|blue chairs|09:00": {
+"en": "Drag brunch with all-you-can-eat buffet and unlimited mimosas on the rooftop. Bay views and bottomless bubbles.",
+"es": "Brunch drag con buffet libre y mimosas ilimitadas en la azotea. Vistas a la bahía y burbujas sin fondo.",
+"src": "58bcbebd47"
 },
 "sunday drag brunch at blue chairs|blue chairs|10:00": {
 "en": "All-you-can-eat buffet and unlimited mimosas on the rooftop, with the bay as the backdrop. Sundays through May.",
@@ -1195,8 +1240,8 @@
 "src": "d605c4132e"
 },
 "support group synchrodestiny pride pv|vallarta gay community center|21:00": {
-"en": "A free space for self-help and emotional support with Pride Syncrodestino PV, 9pm.",
-"es": "Un espacio gratis de autoayuda y apoyo emocional con Pride Syncrodestino PV, 9pm.",
+"en": "A free space for self-help and emotional support with Orgullo Sincrodestino PV, 9pm.",
+"es": "Un espacio gratis de autoayuda y apoyo emocional con Orgullo Sincrodestino PV, 9pm.",
 "src": "876becde2e"
 },
 "sutton lee seymour sasshole|the palm cabaret and bar|19:00": {
@@ -1249,6 +1294,11 @@
 "es": "Bourbon a las 7, y el Arbeda Quartet se apodera del lugar a las 10.",
 "src": "8d5bd65f5f"
 },
+"the bourbon affair|social club pv|19:00": {
+"en": "Bourbon and music at 7pm. A civilized way to start the trouble.",
+"es": "Bourbon y música a las 7pm. Una forma civilizada de empezar el desmadre.",
+"src": "83249f573e"
+},
 "the girls from paco s ranch|paco s ranch|00:00": {
 "en": "Midnight and 3 AM drag sets at the oldest gay club in town, running since 1989.",
 "es": "Drag a medianoche y a las 3 AM en el club gay más viejo de la ciudad, desde 1989.",
@@ -1278,6 +1328,16 @@
 "en": "Steven Retchless, AGT finalist, brings dark romance to the stage at 7pm.",
 "es": "Steven Retchless, finalista de AGT, trae romance oscuro al escenario a las 7pm.",
 "src": "1e58b56cec"
+},
+"then arbeda quartet|social club pv|22:00": {
+"en": "The Arbeda Quartet takes the late slot at 10. Jazz to keep you out past bedtime.",
+"es": "El Arbeda Quartet toma el turno de las 10. Jazz para quedarte despierto hasta tarde.",
+"src": "259d4f1abc"
+},
+"then the socialites hard bop society|social club pv|22:00": {
+"en": "Hard bop with The Socialites at 10pm. Smart jazz for a late night.",
+"es": "Hard bop con The Socialites a las 10pm. Jazz inteligente para una noche larga.",
+"src": "02ada8fc09"
 },
 "thrifty thursday pool party|casa cupula|15:00": {
 "en": "Free Thursday at 3pm: house DJs, pop and house hits, and a pool to cool off in.",
@@ -1370,8 +1430,8 @@
 "src": "64ba366d37"
 },
 "weekend talent brunch|jardin cafe lounge|": {
-"en": "Live music with weekend brunch, no start time posted, so check Instagram.",
-"es": "Música en vivo con el brunch de fin de semana, sin hora publicada, checa Instagram.",
+"en": "Live music with weekend brunch at Jardín Café Lounge.",
+"es": "Música en vivo con el brunch de fin de semana en Jardín Café Lounge.",
 "src": "0777c291fe"
 },
 "women s wednesday bogo until 9 burritox ladies special|opal bar pv|17:00": {

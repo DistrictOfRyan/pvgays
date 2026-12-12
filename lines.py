@@ -32,6 +32,9 @@ BANNED = re.compile(r"\b(vibes?|vibrant|unforgettable|don'?t miss|must[- ]see|el
                     r"embark|curated|seamless|bustling|indulge|treat yourself|gem|magic(al)?|unique)\b", re.I)
 BANNED_ES = re.compile(r"\b(experiencia|vibra|inolvidable|imperdible|no te lo pierdas|único|única|mágic[oa]|"
                        r"sumérgete|joya)\b", re.I)
+RESEARCH = re.compile(r"\b(check (with|their|the|its|instagram|facebook)|confirm (with|first)|no (start )?time (posted|listed)|"
+                      r"no cover mentioned|just show up|listings? (say|show)|one listing|per (the )?organizers)\b", re.I)
+RESEARCH_ES = re.compile(r"\b(confirma con|checa|revisa su|pregunta en el bar|sin hora publicada|sin cover mencionado)\b", re.I)
 DASH = re.compile(r"[—–]")
 DIG = re.compile(r"\d+")
 # number words get the same rule as digits (2026-12-11: "Fourth season of chaos" for a bingo whose listing said only
@@ -137,6 +140,12 @@ def problems(e, en, es, src):
             bad.append(f"{lang} punctuation")
     if en and BANNED.search(en):
         bad.append(f"en filler: {BANNED.search(en).group(0)}")
+    # a line describes the night; it never tells the reader to go check something (round-6 review, 2026-12-11:
+    # "Check with the bar", "check Instagram", "no cover mentioned, just show up")
+    if en and RESEARCH.search(en):
+        bad.append(f"en research note: {RESEARCH.search(en).group(0)}")
+    if es and isinstance(es, str) and RESEARCH_ES.search(es):
+        bad.append(f"es research note: {RESEARCH_ES.search(es).group(0)}")
     if es and isinstance(es, str) and BANNED_ES.search(es):
         bad.append(f"es filler: {BANNED_ES.search(es).group(0)}")
     if en and es and isinstance(es, str) and sorted(DIG.findall(en)) != sorted(DIG.findall(es)):

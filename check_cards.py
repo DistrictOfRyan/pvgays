@@ -140,7 +140,8 @@ if mode == "live":
                 h12, mm = int(e["start_time"][:2]) % 12 or 12, e["start_time"][3:]
                 ap = "p ?m" if int(e["start_time"][:2]) >= 12 else "a ?m"
                 tpat = rf"\b{h12}([: ]{mm})?\s*{ap}\b|\b{e['start_time'][:2]}[: ]{mm}\b"  # page text may lose the colon
-                vis = [u for u, t in pages.items() if any(re.search(p, t) for p in date_pats) and re.search(tpat, t.replace(".", ""))]
+                # a visible weekly statement with the time counts too: Blue Chairs' own page, "Every Sunday from 9:00 AM" (2026-12-11)
+                vis = [u for u, t in pages.items() if any(re.search(p, t) for p in date_pats + week_pats[:4]) and re.search(tpat, t.replace(".", ""))]
                 print("   hidden-data conflict:", conflict, "| visible page states the time:" if vis else "| NOT overruled", vis[:1])
                 if not vis: got = None
             report.append({"id": pid, "ok": bool(got), "how": got})
