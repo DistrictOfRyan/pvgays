@@ -169,6 +169,11 @@ def fix_es(t):
     # English that slipped into Spanish lines (round-7 review: "Las ladies ... con BOGO", "con lineup completo")
     t = re.sub(r"\bLas ladies\b", "Las chicas", t); t = re.sub(r"\blas ladies\b", "las chicas", t)
     t = re.sub(r"\bBOGO\b", "2x1", t); t = re.sub(r"\blineup completo\b", "cartel completo", t); t = re.sub(r"\blineup\b", "cartel", t)
+    # round-9 review: "2x1 en drinks de la casa", "Ladies Special", and both "la happy hour" and "el happy hour" on one page
+    t = re.sub(r"\bdrinks\b", "bebidas", t); t = re.sub(r"\b[Ll]adies [Ss]pecial\b", "especial para chicas", t)
+    t = re.sub(r"\b(de|a) la happy hour\b", lambda m: {"de": "del", "a": "al"}[m.group(1)] + " happy hour", t)
+    t = re.sub(r"\b([Ll])a happy hour\b", lambda m: ("E" if m.group(1) == "L" else "e") + "l happy hour", t)
+    t = re.sub(r"\buna happy hour\b", "un happy hour", t)
     return t
 
 
@@ -396,7 +401,7 @@ def name_parts(e):
         return "paren", m.group(2)
     return None, None
 DATA_FIELDS = ("description", "when", "price", "day_pass", "score_reason", "unv_reason", "last_heard", "year_label")
-WEEK_FIELDS = ("description", "price", "score_reason", "note", "time_note")
+WEEK_FIELDS = ("description", "price", "score_reason", "time_note")  # a row's note goes through the title translator
 TITLES = os.path.join(DIR, "titles_es.json")  # English event title -> Spanish, shared by /es/ and /es/lesbianas/
 TITLE_SYSTEM = """You translate event titles for a Spanish-language weekly events guide in Puerto Vallarta, Mexico. Input: JSON {"items": [{"text": title, "venue": venue}, ...]}. Return JSON {"t": [...]}, one Spanish title per item, same order.
 Rules:
@@ -493,6 +498,7 @@ def gloss_es(t, mid=False):
 
 TITLE_ES = {
     "Yoga": "Clase de yoga", "Happy Hour": "Hora feliz", "Four Hours of Happy": "Cuatro horas felices",
+    "Rhythm on the Rocks Line Dance": "Baile en línea: Rhythm on the Rocks",
     "Monday Musical Mash-Up": "Monday Musical Mash-Up", "Monday Musical Mash-Up: Piano Bar & Open Mic": "Monday Musical Mash-Up: piano bar y micrófono abierto",
     "Jet's Public Naked Beach Tour": "Tour público a la playa nudista de Jet's",
     "Sports on Screen": "Deportes en pantalla", "Live Music": "Música en vivo", "Free Rapid Tests": "Pruebas rápidas gratis",
@@ -559,6 +565,7 @@ def build_page(c):
     sent = T.run()
     tr = T.get
     TT = titles_es([(e.get("title"), e.get("venue")) for e in week]
+                   + [(e["note"], "") for e in week if e.get("note")]  # "BOGO until 9 & BurritoX Ladies Special" (round 9)
                    + [(p.get("title"), "") for rows in (config.get("day_picks") or {}).values() for p in rows])
 
     data_es = _cp.deepcopy(data)
@@ -592,6 +599,8 @@ def build_page(c):
             e["venue"] = NAME_ES[e["venue"]]
         if e.get("hh"):  # happy hour window in the page's own style, the special translated
             e["hh"] = {"window": e["hh"].get("window_es") or e["hh"]["window"], "deal": tr(e["hh"].get("deal", ""))}
+        if e.get("note"):
+            e["note"] = fix_es(title_es(e["note"], TT))
         e.pop("line", None)  # the Spanish row gets the line written in Spanish, never the English one
         if e.get("line_es"):
             e["line"] = fix_es(gloss_es(e.pop("line_es"), mid=True))

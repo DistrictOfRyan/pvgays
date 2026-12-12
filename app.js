@@ -237,7 +237,7 @@
     return `<li class="ev" data-week-event data-d="${e.date}" data-c="${esc(e.category)}" data-s="${e.score}" data-r="${rank}" data-dr="${dayRank}"${e.pick ? " data-pick" : ""}
       data-q="${esc([e.title, e.venue, e.neighborhood, e.description, e.line, CATS[e.category]].join(" ").toLowerCase())}">
       ${timeBox(e.time_label)}
-      <div title="${esc(CATS[e.category] || "")}">${e.pick ? `<span class="pick">${t("Event of the week", "Evento de la semana")}</span>` : ""}${title}${e.men_only ? ` <span class="mo">${t("Men only", "Solo hombres")}</span>` : ""}${e.projected ? ` <span class="mo proj" title="${t("Copied from the venue's schedule for last week; confirm with them", "Copiado del programa de la semana pasada; confírmalo con el lugar")}">${t("Last week's schedule, confirm", "Programa de la semana pasada, confirma")}</span>` : ""}
+      <div title="${esc(CATS[e.category] || "")}">${e.pick ? `<span class="pick">${t("Event of the week", "Evento de la semana")}</span>` : ""}${title}${e.men_only ? ` <span class="mo">${t("Men only", "Solo hombres")}</span>` : ""}${e.projected ? ` <span class="mo proj" title="${t("Copied from an earlier week's listing; this week's is not out yet. Confirm with the venue", "Copiado de una semana anterior; la de esta semana aún no sale. Confírmalo con el lugar")}">${t("Past weeks' schedule, confirm", "Programa de semanas pasadas, confirma")}</span>` : ""}
         ${e.line ? `<p class="ln">${esc(e.line)}</p>` : ""}${e.hh ? `<div class="hhw"><b>${t("Happy hour", "Happy hour")} ${esc(e.hh.window)}</b>${e.hh.deal ? ` · ${esc(e.hh.deal)}` : ""}</div>` : ""}${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
       <div class="rt">${(() => { const im = e.img ? e : VIMG[fz(e.venue)]; // no flyer: the venue's own picture from another night this week, else its initial (round 7)
         return im ? `<a class="th" href="${esc(im.img_src)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/${esc(im.img)}" alt="" loading="lazy" decoding="async" width="64" height="64"></a>`
@@ -418,7 +418,9 @@
     const rows = live.filter((e) => (!active || e.section === active) && (!hood || e.area === hood) && e.score >= min &&
       (!deep || e.obscure) &&
       (!q || [e.name, e.description, e.when, e.neighborhood, e.area, L(e.area), e.day_pass, e.address, e.section, L(e.section), e.subcategory, (e.nights || []).join(" ")].join(" ").toLowerCase().includes(q)));
-    rows.sort((a, b) => order.indexOf(a.section) - order.indexOf(b.section) || b.score - a.score || (a.status === "unverified") - (b.status === "unverified") || a.name.localeCompare(b.name));
+    // within a section: places hosting this week's picks first, then the queerest, then the busiest this week (round 9)
+    rows.sort((a, b) => order.indexOf(a.section) - order.indexOf(b.section) || (b.hot || 0) - (a.hot || 0) || b.score - a.score ||
+      (b.wk || 0) - (a.wk || 0) || (a.status === "unverified") - (b.status === "unverified") || a.name.localeCompare(b.name));
     // Every card shows (no folds), grouped by section under a heading, with a jump index on top (round 5: 809 cards
     // in one run had no way to get to boats or beaches without scrolling the whole lot)
     const secs = order.filter((s) => rows.some((e) => e.section === s));
@@ -426,7 +428,8 @@
     // page and 287 one-seahorse places sat in it). Any filter or search shows every match. Phones keep the full sideways row.
     const filtered = !!(q || hood || min || deep || active);
     const sid = (s) => "dir-s" + order.indexOf(s);
-    $("#dirjump").innerHTML = secs.length > 1 ? secs.map((s) => `<a href="#${sid(s)}">${esc(L(s))}<span>${rows.filter((e) => e.section === s).length}</span></a>`).join("") : "";
+    // one chip row: the section chips above filter, so the separate jump list is gone (round-9 review: two identical rows)
+    if (filtered) document.getElementById("directory").classList.add("open");  // a phone fold never hides what you asked for
     $("#grid").innerHTML = !rows.length ? `<div class="empty">${t("Nothing matches. Loosen a filter.", "Nada coincide. Quita algún filtro.")}</div>`
       : secs.length > 1 ? secs.map((s) => { const rs = rows.filter((e) => e.section === s);
           // phones: each section is one sideways row, every card still on the page (round-7 review: 78% of the phone page was directory)
@@ -591,6 +594,25 @@
     <a href="${esc((CONFIG.feed_urls || {})[h] || "https://" + h + "/")}" target="_blank" rel="noopener">${esc(nameFor(h))}<small>${esc(h)}</small></a><b>${n}</b></div>`).join("");
   $("#dirsrc").innerHTML = SOURCES.slice().sort((a, b) => a.name.localeCompare(b.name)).map((s) =>
     `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}<span>${esc(host(s.url))}</span></a>`).join("");
+
+  /* ---------- phones fold the long reference sections ---------- */
+  // Round-9 review: the phone page was 80,000 px tall and the season calendar alone 18,034. On phones each long section
+  // shows its opening stretch (the nearest months, the first places) with a button for the rest; a link into one, a
+  // directory filter or a search opens it. Desktop is unchanged.
+  const FOLD = { everyday: 1800, directory: 3200, deep: 2200, ahead: 2200, calendar: 2000, history: 1400, sources: 1200 };
+  Object.entries(FOLD).forEach(([id, h]) => {
+    const s = document.getElementById(id); if (!s) return;
+    s.classList.add("pf"); s.style.setProperty("--pf", h + "px");
+    const nm = (s.querySelector(".shead h2") || {}).textContent || "";
+    s.insertAdjacentHTML("beforeend", `<button type="button" class="pf-more" aria-label="${esc(t("Show all of ", "Ver todo: ") + nm)}">${t("Show the rest", "Ver el resto")}</button>`);
+  });
+  const pfOpen = (el) => { const s = el && el.closest ? el.closest(".s.pf") : null; if (s) s.classList.add("open"); };
+  document.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".pf-more"); if (b) pfOpen(b);
+    const a = ev.target.closest('a[href^="#"]');
+    if (a && a.getAttribute("href").length > 1) { try { pfOpen(document.querySelector(a.getAttribute("href"))); } catch (e) { /* not a selector */ } }
+  });
+  if (location.hash.length > 1) { try { pfOpen(document.querySelector(location.hash)); } catch (e) { /* not a selector */ } }
 
   /* ---------- back to top, once the hero is out of view ---------- */
   const tt = $("#totop");

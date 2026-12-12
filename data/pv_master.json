@@ -253,7 +253,7 @@
   "address": "Lazaro Cardenas 316",
   "when": "",
   "price": "",
-  "description": "Two-level men-focused strip club.",
+  "description": "Two-level strip club. GayPV calls it men-only, with some exceptions.",
   "queer_level": 5,
   "queer_level_reason": "Gay strip club",
   "obscure": false,
@@ -286,7 +286,7 @@
   "address": "Basilio Badillo 330-B",
   "when": "Closed Tuesdays",
   "price": "",
-  "description": "Sex-positive queer dance club from Jet De La Isla and ballroom figure Chaka Paradise, in the former Beefcakes space at Act II plaza. Its website domain has lapsed and its old Instagram handle is gone, so check it is open before you go.",
+  "description": "Sex-positive queer dance club from Jet De La Isla and ballroom figure Chaka Paradise, in the former Beefcakes space at Act II plaza. Its website domain has lapsed and its old Instagram handle is gone, so check it is open before you go. GayPV's bar guide (read 2026-12-12) calls it a men-only cruise club with themed nights, so the two sources disagree on who it is for.",
   "queer_level": 5,
   "queer_level_reason": "Men's cruise club",
   "obscure": true,
@@ -2453,7 +2453,7 @@
   "address": "Francisco I. Madero 289",
   "when": "Nightly drag and tribute shows",
   "price": "",
-  "description": "Sister stage to The Palm with nightly drag and tribute shows; opened 2024 or 2025 (sources conflict).",
+  "description": "Sister stage to The Palm with nightly drag and tribute shows.",
   "queer_level": 5,
   "queer_level_reason": "Drag cabaret",
   "obscure": false,
@@ -2929,19 +2929,23 @@
   "address": "",
   "when": "First PV ball 22 May 2023; later balls announced",
   "price": "",
-  "description": "Mother Culi (from Acapulco, trained in Mexico City with House of Mamis) leads the house, which held PV's first ball ('Call of Nature') at Industry Nightclub on 22 May 2023. In July 2024 a Mexa Machxs Kiki Ball at Beefcakes had a 120 peso cover with part funding travel for trans masc and nonbinary ballroom members to a Monterrey ball. Chaka Paradise, called father of the house, planned a weekly ballroom night.",
+  "description": "Mother Culi (from Acapulco, trained in Mexico City with House of Mamis) leads the house, which held PV's first ball ('Call of Nature') at Industry Nightclub on 22 May 2023. In July 2024 a Mexa Machxs Kiki Ball at Beefcakes had a 120 peso cover with part funding travel for trans masc and nonbinary ballroom members to a Monterrey ball. Chaka Paradise, called father of the house, planned a weekly ballroom night. The scene framed that first ball as an event for the trans, drag, nonbinary and queer community apart from commercial Pride, and co-organized the 2025 Trans Day of Visibility march.",
   "queer_level": 5,
   "queer_level_reason": "Ballroom house.",
   "obscure": true,
   "status": "active",
-  "last_seen": "2025-04",
+  "last_seen": "2026-04",
   "website": "",
   "instagram": "",
   "facebook": "",
   "sources": [
    "https://outandaboutpv.com/ballroom-voguing-evolves-and-emerges-in-puerto-vallarta/",
    "https://outandaboutpv.com/?p=137590",
-   "https://outandaboutpv.com/jet-de-la-isla-chaka-paradise-unleash-puerto-vallartas-most-daring-new-queer-nightlife-concept/"
+   "https://outandaboutpv.com/jet-de-la-isla-chaka-paradise-unleash-puerto-vallartas-most-daring-new-queer-nightlife-concept/",
+   "https://outandaboutpv.com/?p=120879",
+   "https://outandaboutpv.com/?p=146865",
+   "https://outandaboutpv.com/puerto-vallarta-marks-trans-day-with-walk-flag-painted-crossing/",
+   "https://www.gayguidevallarta.com/info/Health-and-Beauty/listinfo_3276.html"
   ],
   "lane": "obscure",
   "lanes": [
@@ -3741,15 +3745,15 @@
   "area": "Zona Romantica"
  },
  {
-  "name": "Bearadise Beach at Las Caletitas",
+  "name": "Bearadise Beach at Majahuitas",
   "category": "Beaches & pool parties",
   "subcategory": "Clothing-optional beach event",
   "kind": "annual_event",
   "neighborhood": "South coast, boat access from Los Muertos Pier",
-  "address": "Las Caletitas cove, reached by boat",
-  "when": "Thursday, January 28, 2027, boat at 3:00 pm",
-  "price": "",
-  "description": "All-inclusive men-only, clothing-optional beach takeover of a cove reachable only by water.",
+  "address": "Majahuitas Beach Club, a private cove reached by boat (meet at La Chachalaca Bar, board at the Los Muertos pier)",
+  "when": "Thursday, January 28, 2027: board at 3:00 pm, party 5 to 10pm at Majahuitas, boat back to Marina Vallarta",
+  "price": "US$275 all-inclusive, US$299 from January 11",
+  "description": "All-inclusive, men-only, clothing-optional party at Majahuitas Beach Club, a private cove you can only reach by boat, with an open bar, food and DJs.",
   "queer_level": 5,
   "queer_level_reason": "Men-only bear beach event",
   "obscure": false,
@@ -4737,7 +4741,7 @@
   "section": "On the water",
   "score": 5,
   "score_reason": "Bear community event",
-  "area": "South Shore & Mismaloya"
+  "area": "Yelapa & boat-only beaches"
  },
  {
   "name": "Delice PV Party Cruise",
@@ -5156,8 +5160,8 @@
   "category": "On the water",
   "subcategory": "Sunset cruise",
   "kind": "recurring_event",
-  "neighborhood": "Zona Romantica",
-  "address": "Check-in at Bruma Cafe & Cocktails",
+  "neighborhood": "Marina Vallarta",
+  "address": "Boards at Mástil 12, Marina Vallarta (GayGuide Vallarta's listing); Out & About PV gives the check-in as Bruma Cafe & Cocktails",
   "when": "Thursdays 5 to 8pm in high season, from Nov 19, 2026 (its Friday sunset cruise is open to everyone)",
   "price": "USD 139.99 per person, open bar, appetizers and port tax included",
   "description": "Gay-owned and run by Philip Manly and Alfonso (Poncho) Vargas: a three-hour LGBTQ+ sunset cruise on the Escándalo, a 48-foot Sea Ray for up to 16 guests, from Marina Vallarta toward Los Arcos. Buy a single seat instead of chartering the boat.",
@@ -5170,6 +5174,7 @@
   "instagram": "",
   "facebook": "",
   "sources": [
+   "https://www.gayguidevallarta.com/calendar/event/10992",
    "https://outandaboutpv.com/vallarta-yacht-rentals-lgbtq-sunset-yacht-tour-returns-in-november/",
    "https://outandaboutpv.com/float-your-boat-two-unforgettable-ways-to-cruise-queerly-through-puerto-vallarta/",
    "https://outandaboutpv.com/directory/gay-sunset-cruise-vallarta-yacht-rentals/"
@@ -5190,7 +5195,7 @@
   "time_sort": 1020,
   "time_label": "5pm",
   "grid": false,
-  "area": "Zona Romantica"
+  "area": "Marina Vallarta"
  },
  {
   "name": "Wet and Wild Gay Cruise",
@@ -6955,7 +6960,9 @@
   "section": "Women, trans & nonbinary",
   "score": 5,
   "score_reason": "Trans, nonbinary and queer ballroom scene",
-  "area": ""
+  "area": "",
+  "dir_hide": true,
+  "merged_into": "kiki-house-of-paradise-and-the-puerto-vallarta-ballroom-scen"
  },
  {
   "name": "Conversatrans",
@@ -15936,7 +15943,9 @@
   "score": 5,
   "score_reason": "Explicitly gay bear events brand",
   "area": "Zona Romantica",
-  "added": "2026-12-11"
+  "added": "2026-12-11",
+  "dir_hide": true,
+  "merged_into": "bearadise-mx-bear-event-organizer"
  },
  {
   "name": "Tummy Tuesday (Bearadise weekly happy hour)",
@@ -16683,7 +16692,7 @@
   "when": "Bearadise Beach: Thu Jan 28 2027, boat 3:00 pm; Love Boat: Mon Jan 25 2027, boards 2:00 pm",
   "price": "Bearadise Beach $275 USD ($299 from Jan 11); Love Boat $235 USD until Jan 10",
   "day_pass": "",
-  "description": "Organizer of men-only, clothing-optional bear boat and beach events (Bearadise Beach at Majahuitas, the Love Boat catamaran) during Bear Week and Bear Pride.",
+  "description": "Puerto Vallarta's bear events brand, running since 2019: the IBFF Bear Week, Bearsgiving, the Bear Pride bus, the Love Boat, Bearadise Beach at Majahuitas and pool parties. Its boat and beach events are men-only and clothing-optional.",
   "queer_level": 5,
   "queer_level_reason": "Men-only bear events; Bearadise Beach page states 'clothing optional, men only'",
   "obscure": false,
@@ -16695,7 +16704,9 @@
   "sources": [
    "https://bearadisemx.com/en/bearadise-beach",
    "https://bearadisemx.com/en/love-boat",
-   "https://bearadisemx.com"
+   "https://bearadisemx.com",
+   "https://bearadisemx.com/en/",
+   "https://www.gaytravel4u.com/event/bearadise-puerto-vallarta-bear-weekend/"
   ],
   "lane": "community",
   "lanes": [
@@ -30701,7 +30712,7 @@
   "subcategory": "Adults-only boutique hotel for LGBTQ+ women",
   "kind": "business",
   "neighborhood": "Alta Vista",
-  "address": "Calle Jacarandas 583, Alta Vista",
+  "address": "Calle Jacarandas 583, Alta Vista (postal code 48380, shared with the Zona Romántica's Emiliano Zapata), five minutes from the Zona Romántica",
   "when": "Year-round; hosts LGBTQ+ women's events, including the Soul y Alma Women's Weekend each November",
   "price": "",
   "day_pass": "",
@@ -30911,7 +30922,7 @@
   "neighborhood": "Zona Romantica",
   "address": "Lázaro Cárdenas 328 (ground floor; B-Mine Club is upstairs, Secrets Spa behind)",
   "when": "Opened Saturday, November 21, 2026",
-  "description": "A new bar and lounge in front of B-Mine, the men's strip club, opened the night the club marked its second anniversary. Same address, so it is an easy first drink before going upstairs or a calmer place to start the night.",
+  "description": "A new bar and lounge on the ground floor of B-Mine's building (the men's strip club is upstairs), opened the night the club marked its second anniversary. Same address, so it is an easy first drink before going upstairs or a calmer place to start the night.",
   "queer_level": 4,
   "queer_level_reason": "Lounge at B-Mine, a men's strip club; its opening was covered by Out & About PV",
   "status": "active",

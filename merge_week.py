@@ -53,6 +53,34 @@ CONCERT = re.compile(r"tribut|concert|concier|\bsings?\b|\bjazz\b|\bblues\b|live
 GOGO = re.compile(r"\bgo-?go|\bgogos?\b", re.I)
 # Men-only, by the event's own words, its venue's own words, or a source page read by hand (round-8 review, 2026-12-11).
 MEN_ONLY_TEXT = re.compile(r"\bmen[- ]only\b|\bonly men\b|\bsolo (?:para )?hombres\b|\bexclusive afternoon for men\b|\bmen'?s only\b", re.I)
+# STUDS' door rule, quoted on gaypv.com/puerto-vallarta-gay-bars/ (read 2026-12-12): "Men-only, except during happy hour
+# (3-8 PM daily) and on Mondays and Tuesdays until 10 PM." A row that starts inside those hours is open to everyone
+# (round-9 review: all 15 STUDS rows said men only, the Monday trivia pick and seven happy hours among them).
+OPEN_DOORS = [(re.compile(r"\bSTUDS\b"), {0: "22:00", 1: "22:00"}, "20:00")]
+# A boat trip whose listing gives the cruise's own name as its venue shows the operator and boat instead (round 9)
+VENUE_FIX = [(re.compile(r"LGBT\+? Luxury Sunset Cruise", re.I), re.compile(r"^LGBT\+? Luxury Sunset Cruise$", re.I),
+              "Vallarta Yacht Rentals, the Escándalo"),
+             (re.compile(r"."), re.compile(r"^Vallarta Yacht Rentals LGBT\+? Luxury Sunset Cruise$", re.I),
+              "Vallarta Yacht Rentals, the Escándalo"),  # the same Thursday cruise, listed by its directory card
+             (re.compile(r"\bCuates\b", re.I), re.compile(r"^Cuates LGBTQ\+? Sunset Yacht Cruise$", re.I),
+              "Cuates yacht, Marina Vallarta")]
+QUEER_WORD = re.compile(r"^(lgbt\w*|gay|queer|lesbian\w*)$", re.I)  # never stripped as "the venue's own name"
+WEEKDAYS_PL = ["Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays", "Sundays"]
+_MASTER = None
+
+
+def master_by_name():
+    global _MASTER
+    if _MASTER is None:
+        _MASTER = {e["name"]: e for e in json.load(open(os.path.join(BASE, "data", "pv_master.json"), encoding="utf-8"))}
+    return _MASTER
+
+
+def lc1(s):
+    """A venue's blurb inside a sentence: first letter lowered unless it opens an acronym ("LGBTQ+ friendly", "DJ bar")."""
+    return s if s[1:2].isupper() else s[:1].lower() + s[1:]
+
+
 MEN_ONLY_PAGES = {  # page -> its own words, read 2026-12-11
     "https://cheekypv.com/cheeky-events/bearadise-posada-pool-party/": "Men Only Clothing-Optional",
 }
@@ -616,6 +644,9 @@ def main():
                     else:
                         drops[f"{lane}: title names a different weekday than its date"] += 1
                         continue
+            for trx, vrx, nv in VENUE_FIX:
+                if trx.search(e.get("title", "")) and vrx.search((e.get("venue") or "").strip()):
+                    e = dict(e, venue=nv)
             st = e.get("start_time") or None
             tc = e.get("time_check") or ""
             mt = re.search(r"(\d{1,2}):(\d{2})\s*([ap])\.?m", tc, re.I)
@@ -626,6 +657,8 @@ def main():
             # the venue's own name inside a title is not the event calling itself queer ("... at Daddy's" = Nacho Daddy)
             own_title = re.sub(r"\s+(?:at|@|en)\s+.+$", "", e.get("title", ""))
             for w in tokens(e.get("venue", "")):
+                if QUEER_WORD.match(w):
+                    continue  # "LGBT+ Luxury Sunset Cruise" listed with itself as the venue is still queer by name
                 own_title = re.sub(rf"\b{re.escape(w)}\w*", "", own_title, flags=re.I)
             if is_drag(e.get("title", "") + " " + e.get("description", ""), m):
                 score, why = 5, "A drag show. Drag gets five seahorses wherever it plays."
@@ -636,7 +669,7 @@ def main():
                     score, why = max(vs, 5), "The event itself is queer by its own title."
                 elif m and m["how"] == "place":
                     what = venue_what(m["name"])
-                    score, why = vs, (f"Rated by where it happens: {m['name']} ({what[0].lower() + what[1:]})." if what else f"Rated by where it happens: {m['name']}.")
+                    score, why = vs, (f"Rated by where it happens: {m['name']} ({lc1(what)})." if what else f"Rated by where it happens: {m['name']}.")
                 else:
                     score, why = 2, "General listing with a queer angle in its text."
             elif queer_text(own_title):
@@ -645,7 +678,7 @@ def main():
                 score, why = em["score"], f"Matches a researched event in the directory: {em['name']}."
             elif m and m["how"] == "place":
                 what = venue_what(m["name"])
-                score, why = vs, (f"Rated by where it happens: {m['name']} ({what[0].lower() + what[1:] if what[:2] not in ('LG', 'DJ') else what})."
+                score, why = vs, (f"Rated by where it happens: {m['name']} ({lc1(what)})."
                                   if what else f"Rated by where it happens: {m['name']}, a {vs} in our directory.")
             elif m:
                 score, why = vs, f"The venue hosts a queer night in the directory: {m['name']}."
@@ -682,7 +715,9 @@ def main():
                 "price": "" if MENU(e.get("price")) else price_fmt(re.sub(r"\s*\((?:stated|per |listed)[^)]*\)", "", e.get("price") or "").strip()), "url": e["url"], "sources": [e["url"]], "lanes": [lane],
                 "description": desc if not MENU(e.get("price")) else (desc + " Prices: " + price_fmt(e.get("price")).rstrip(".") + ".").strip(),
                 "category": cat, "score": score, "score_reason": why, "service": service,
-                "projected": e.get("venue_site_mode") == "projected",
+                # a row copied from an earlier week (the Eagle's last schedule, or a line Burly listed the past two weeks
+                # before this week's list is out) says so (round-9 review: 51 Burly rows carried no label)
+                "projected": e.get("venue_site_mode") == "projected" or e.get("burly_mode") == "projected",
                 "_t0": st, "_title0": tidy_title(seo_trim(e["title"].split(" | ")[0])),
             })
     # cross-source dedupe
@@ -915,6 +950,16 @@ def main():
         if (MEN_ONLY_TEXT.search(txt) or any(u.rstrip("/") + "/" in MEN_ONLY_PAGES for u in r["sources"])
                 or not open_to_all and ((m and vkey(m["name"]) in mo) or (em and vkey(em["name"]) in mo) or vkey(r["venue"]) in mo)):
             r["men_only"] = True
+        for drx, by_day, shut in OPEN_DOORS:
+            st0 = r.get("start_time") or ""
+            if r.get("men_only") and drx.search(r.get("venue") or "") and "12:00" <= st0 < by_day.get(dt.date.fromisoformat(r["date"]).weekday(), shut):
+                r["men_only"] = False
+        if not r.get("start_time") and em:  # the listing has no time but the directory card for the same event does
+            mt = re.search(WEEKDAYS_PL[dt.date.fromisoformat(r["date"]).weekday()] + r"[^;.]*?\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?\s*m\b",
+                           (master_by_name().get(em["name"]) or {}).get("when") or "", re.I)
+            if mt:
+                r["start_time"] = f"{int(mt.group(1)) % 12 + (12 if mt.group(3).lower() == 'p' else 0):02d}:{mt.group(2) or '00'}"
+                r["time_label"] = label(r["start_time"])
         for vrx, trx, t, own in OWN_TIME:
             if vrx.search((r.get("venue") or "") + " " + r["title"]) and trx.search(r["title"]):
                 r["sources"] = [own] + [u for u in r["sources"] if u != own]

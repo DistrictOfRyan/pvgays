@@ -252,7 +252,7 @@
   "score": 2,
   "score_reason": "Rated by where it happens: Qulture (general venue; its weekly nights are on Burly Bottom Designs' weekly gay nightlife list).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-14-12-00-qulture-half-price-wine"
  },
@@ -394,7 +394,7 @@
    "window_es": "3 a 8pm",
    "deal": "2x1 beer, wine, house cocktails and frozen drinks"
   },
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-14-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -512,7 +512,7 @@
   "description": "Get ready to travel back in time to the golden age of pop and sing your heart out to the classics that defined generations!",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (lGBTQ+ friendly cabaret).",
+  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (LGBTQ+ friendly cabaret).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -648,7 +648,7 @@
   "description": "Five Vallarta performers sing numbers from more than 35 Broadway musicals.",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: Act2PV (lGBTQ+ friendly theater).",
+  "score_reason": "Rated by where it happens: Act2PV (LGBTQ+ friendly theater).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -728,7 +728,7 @@
   "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
   "service": false,
   "projected": false,
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-14-18-00-studs-bear-and-leather-bar-trivia-and-tacos-at-studs-puerto-vallarta"
  },
@@ -861,7 +861,7 @@
   "description": "The acclaimed show \"Amy Winehouse Forever\" returns to The Palm Cabaret & Bar! Starring the phenomenal Patriz and directed by Selena Luna, this live concert pays a moving, soulful tribute to a legend's legacy.",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (lGBTQ+ friendly cabaret).",
+  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (LGBTQ+ friendly cabaret).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -1077,7 +1077,7 @@
   "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
   "service": false,
   "projected": false,
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-14-20-00-studs-bear-and-leather-bar-monday-disco-night-studs"
  },
@@ -1680,7 +1680,7 @@
   "score": 3,
   "score_reason": "Rated by where it happens: Awaysis Bar & Restaurant (hosts PV's Women's Pride Party; on Burly Bottom Designs' weekly gay nightlife list).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-15-14-00-awaysis-karaoke"
  },
@@ -1739,7 +1739,7 @@
    "window_es": "3 a 8pm",
    "deal": "2x1 beer, wine, house cocktails and frozen drinks"
   },
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-15-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -1825,7 +1825,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Jardin Cafe Lounge (owned by a married same-sex couple, per Out & About PV).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-15-jardin-cafe-lounge-industry-staff-night-3-11"
  },
@@ -1875,7 +1875,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "hh": {
    "window": "3 to 6pm",
    "window_es": "3 a 6pm",
@@ -1884,6 +1884,31 @@
   "note": "2x1 Signature Drinks. Dark Room open 6-2",
   "pick": false,
   "id": "2026-12-15-15-00-diablitos-cantina-tuesday-sessions-2x1-signature-drinks-dark-room-open-6-"
+ },
+ {
+  "title": "Gay Men 50+ Group",
+  "date": "2026-12-15",
+  "start_time": "16:00",
+  "time_label": "4pm",
+  "venue": "Vallarta Gay + Community Center",
+  "address": "Morelos 101, Local 7",
+  "neighborhood": "Centro",
+  "price": "",
+  "url": "https://showmepv.com/events/gay-men-50-group",
+  "sources": [
+   "https://showmepv.com/events/gay-men-50-group"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "New friendships can begin at any age. 🌈 Join our Gay Men 50+ gathering and spend an afternoon connecting with others through conversation, community, and mutual support in a safe and inclusive space.",
+  "category": "community",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-15-16-00-vallarta-gay-community-center-gay-men-50-group"
  },
  {
   "title": "Game Nights",
@@ -1909,31 +1934,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-15-16-00-vallarta-gay-community-center-game-nights"
- },
- {
-  "title": "Gay Men 50+ Group",
-  "date": "2026-12-15",
-  "start_time": "16:00",
-  "time_label": "4pm",
-  "venue": "Vallarta Gay + Community Center",
-  "address": "Morelos 101, Local 7",
-  "neighborhood": "Centro",
-  "price": "",
-  "url": "https://showmepv.com/events/gay-men-50-group",
-  "sources": [
-   "https://showmepv.com/events/gay-men-50-group"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "New friendships can begin at any age. 🌈 Join our Gay Men 50+ gathering and spend an afternoon connecting with others through conversation, community, and mutual support in a safe and inclusive space.",
-  "category": "community",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-15-16-00-vallarta-gay-community-center-gay-men-50-group"
  },
  {
   "title": "Happy Hour",
@@ -1986,7 +1986,7 @@
   "score": 3,
   "score_reason": "Rated by where it happens: Awaysis Bar & Restaurant (hosts PV's Women's Pride Party; on Burly Bottom Designs' weekly gay nightlife list).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-15-16-00-awaysis-lcr-game"
  },
@@ -2096,7 +2096,7 @@
   "description": "Experience the magic, power, and theatrical genius of Queen’s legendary frontman live on stage!",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (lGBTQ+ friendly cabaret).",
+  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (LGBTQ+ friendly cabaret).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -2515,7 +2515,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "hh": {
    "window": "8 to 9pm",
    "window_es": "8 a 9pm",
@@ -2572,7 +2572,7 @@
   "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
   "service": false,
   "projected": false,
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-15-20-30-studs-bear-and-leather-bar-strip-down-bingo"
  },
@@ -2706,7 +2706,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Social Club PV (gay guide listing).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-15-21-00-social-club-pv-bahia-jazz-trio"
  },
@@ -2756,7 +2756,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-15-21-00-playroom-gamer-cafe-and-bar-epic-tuesday"
  },
@@ -2883,7 +2883,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Tunnel Bar PV (gay guide listing).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "time_note": "Time not posted on its listing",
   "pick": false,
   "id": "2026-12-15-tunnel-bar-pv-industry-night"
@@ -3141,7 +3141,7 @@
   "score": 2,
   "score_reason": "Rated by where it happens: Qulture (general venue; its weekly nights are on Burly Bottom Designs' weekly gay nightlife list).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-16-12-30-qulture-scrabble-club"
  },
@@ -3258,7 +3258,7 @@
    "window_es": "3 a 8pm",
    "deal": "2x1 beer, wine, house cocktails and frozen drinks"
   },
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-16-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -3344,7 +3344,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Jardin Cafe Lounge (owned by a married same-sex couple, per Out & About PV).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-16-jardin-cafe-lounge-industry-staff-night-3-11"
  },
@@ -3369,7 +3369,7 @@
   "score": 3,
   "score_reason": "Rated by where it happens: Awaysis Bar & Restaurant (hosts PV's Women's Pride Party; on Burly Bottom Designs' weekly gay nightlife list).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-16-15-00-awaysis-rocking-party-with-velvet-storm"
  },
@@ -3478,7 +3478,7 @@
   "score": 5,
   "score_reason": "Rated by where it happens: Opal Bar PV (gay-oriented lounge listed by gay guides).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "note": "BOGO until 9 & BurritoX Ladies Special",
   "pick": false,
   "id": "2026-12-16-17-00-opal-bar-pv-women-s-wednesday-bogo-until-9-and-burritox-ladies-special"
@@ -3613,7 +3613,7 @@
   "description": "Embark on a nostalgic and unforgettable journey through five decades of pure musical magic in Puerto Vallarta! Gina Ibarra, Daniel Celis, and the Mónaco Band PV will have you singing and dancing at The Palm Cabaret & Bar with an electrifying live trip through…",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (lGBTQ+ friendly cabaret).",
+  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (LGBTQ+ friendly cabaret).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -3689,7 +3689,7 @@
   "description": "Paul Fracassi performs Frankie Valli and The Four Seasons hits.",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: Act2PV (lGBTQ+ friendly theater).",
+  "score_reason": "Rated by where it happens: Act2PV (LGBTQ+ friendly theater).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -3741,7 +3741,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: One Six One PV (gay guide listing).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-16-17-30-one-six-one-pv-free-slice-of-pizza"
  },
@@ -3818,7 +3818,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-16-18-00-diablitos-cantina-dark-room-open"
  },
@@ -4057,7 +4057,7 @@
   "score": 3,
   "score_reason": "Rated by where it happens: Awaysis Bar & Restaurant (hosts PV's Women's Pride Party; on Burly Bottom Designs' weekly gay nightlife list).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-16-19-00-awaysis-bingo-bitch"
  },
@@ -4235,7 +4235,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "hh": {
    "window": "8 to 9pm",
    "window_es": "8 a 9pm",
@@ -4266,7 +4266,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-16-20-00-playroom-gamer-cafe-and-bar-gaymer-nights"
  },
@@ -4526,7 +4526,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-16-21-00-sanctuary-pv-sanctuary-sings-karaoke"
  },
@@ -4628,7 +4628,7 @@
   "score": 5,
   "score_reason": "Rated by where it happens: Cheeky Pool Club (clothing-optional gay pool club).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "note": "MX$60 Pink Drinks",
   "time_note": "Time not posted on its listing",
   "pick": false,
@@ -4655,7 +4655,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "note": "Jazz",
   "time_note": "Time not posted on its listing",
   "pick": false,
@@ -5083,7 +5083,7 @@
    "window_es": "3 a 8pm",
    "deal": "2x1 beer, wine, house cocktails and frozen drinks"
   },
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-17-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -5221,7 +5221,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-17-16-00-playroom-gamer-cafe-and-bar-board-game-club"
  },
@@ -5261,7 +5261,7 @@
   "date": "2026-12-17",
   "start_time": "17:00",
   "time_label": "5pm",
-  "venue": "Cuates LGBTQ+ Sunset Yacht Cruise",
+  "venue": "Cuates yacht, Marina Vallarta",
   "address": "Marina Vallarta (meeting point sent after booking)",
   "neighborhood": "Marina Vallarta",
   "price": "$159 USD per person",
@@ -5274,12 +5274,39 @@
   ],
   "description": "A curated LGBTQ+ sunset cruise for 12 guests on a 48-foot private yacht on Banderas Bay: welcome cocktail, premium open bar, bites made on board. Twelve places a sailing, LGBTQ+ and 18+; a USD 40 deposit holds a spot.",
   "category": "tour",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
   "service": false,
   "projected": false,
   "pick": false,
-  "id": "2026-12-17-17-00-cuates-lgbtq-sunset-yacht-cruise-cuates-lgbtq-sunset-yacht-cruise"
+  "id": "2026-12-17-17-00-cuates-yacht-marina-vallarta-cuates-lgbtq-sunset-yacht-cruise"
+ },
+ {
+  "title": "LGBT+ Luxury Sunset Cruise",
+  "date": "2026-12-17",
+  "start_time": "17:00",
+  "time_label": "5pm",
+  "venue": "Vallarta Yacht Rentals, the Escándalo",
+  "address": "Mástil 12",
+  "neighborhood": "Marina Vallarta",
+  "price": "about $140 USD per person (open bar, appetizers, port tax)",
+  "url": "https://www.gayguidevallarta.com/calendar/event/10992",
+  "sources": [
+   "https://www.gayguidevallarta.com/calendar/event/10992",
+   "https://outandaboutpv.com/vallarta-yacht-rentals-lgbtq-sunset-yacht-tour-returns-in-november/"
+  ],
+  "lanes": [
+   "ggv",
+   "venue_sites"
+  ],
+  "description": "Join fellow members of the LGBT+ community and their allies for a luxurious 3-hour Gay Sunset Cruise in Puerto Vallarta! Board your beautiful gay owned and operated 48-foot motor yacht “Escándalo” in Marina Vallarta where you will be offered a welcome aboard…",
+  "category": "tour",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-17-17-00-vallarta-yacht-rentals-the-escandalo-lgbt-luxury-sunset-cruise"
  },
  {
   "title": "Four Hours of Happy",
@@ -5389,7 +5416,7 @@
   "description": "Travel back in time to the most glamorous era of Las Vegas and immerse yourself in the sophistication of authentic swing! Four stunning voices join forces on the stage of The Palm Cabaret & Bar to elegantly revive the timeless charisma of Sinatra, Dean…",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (lGBTQ+ friendly cabaret).",
+  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (LGBTQ+ friendly cabaret).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -5446,33 +5473,6 @@
   "id": "2026-12-17-17-00-vidantaworld-cirque-du-soleil-ludo"
  },
  {
-  "title": "LGBT+ Luxury Sunset Cruise",
-  "date": "2026-12-17",
-  "start_time": "17:00",
-  "time_label": "5pm",
-  "venue": "LGBT Luxury Sunset Cruise",
-  "address": "Mástil 12",
-  "neighborhood": "Marina Vallarta",
-  "price": "about $140 USD per person (open bar, appetizers, port tax)",
-  "url": "https://www.gayguidevallarta.com/calendar/event/10992",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/10992",
-   "https://outandaboutpv.com/vallarta-yacht-rentals-lgbtq-sunset-yacht-tour-returns-in-november/"
-  ],
-  "lanes": [
-   "ggv",
-   "venue_sites"
-  ],
-  "description": "Join fellow members of the LGBT+ community and their allies for a luxurious 3-hour Gay Sunset Cruise in Puerto Vallarta! Board your beautiful gay owned and operated 48-foot motor yacht “Escándalo” in Marina Vallarta where you will be offered a welcome aboard…",
-  "category": "tour",
-  "score": 2,
-  "score_reason": "Listed on a gay guide's calendar; nothing in the listing itself is queer.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-17-17-00-lgbt-luxury-sunset-cruise-lgbt-luxury-sunset-cruise"
- },
- {
   "title": "PV Lesbian Social Club",
   "date": "2026-12-17",
   "start_time": "17:30",
@@ -5493,7 +5493,7 @@
   "score": 5,
   "score_reason": "The event itself is queer by its own title.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-17-17-30-signature-lounge-at-pinnacle-pv-lesbian-social-club"
  },
@@ -5518,7 +5518,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: One Six One PV (gay guide listing).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-17-17-30-one-six-one-pv-free-slice-of-pizza"
  },
@@ -5595,7 +5595,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-17-18-00-diablitos-cantina-dark-room-open"
  },
@@ -5833,7 +5833,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Social Club PV (gay guide listing).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-17-19-00-social-club-pv-the-bourbon-affair"
  },
@@ -5909,7 +5909,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: Tunnel Bar PV (gay guide listing).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-17-19-30-tunnel-bar-pv-movie-nights"
  },
@@ -6088,7 +6088,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "hh": {
    "window": "8 to 9pm",
    "window_es": "8 a 9pm",
@@ -6379,7 +6379,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-17-21-30-garbo-piano-bar-tonny-kenneth-soul-pop-classics"
  },
@@ -6429,7 +6429,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Social Club PV (gay guide listing).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-17-22-00-social-club-pv-arbeda-quartet"
  },
@@ -6479,7 +6479,7 @@
   "score": 5,
   "score_reason": "Rated by where it happens: Cheeky Pool Club (clothing-optional gay pool club).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "note": "With a drink purchase",
   "time_note": "Time not posted on its listing",
   "pick": false,
@@ -6900,7 +6900,7 @@
   "score": 3,
   "score_reason": "Rated by where it happens: Awaysis Bar & Restaurant (hosts PV's Women's Pride Party; on Burly Bottom Designs' weekly gay nightlife list).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-18-14-00-awaysis-live-music"
  },
@@ -6931,7 +6931,7 @@
    "window_es": "3 a 8pm",
    "deal": "2x1 beer, wine, house cocktails and frozen drinks"
   },
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-18-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -7180,7 +7180,7 @@
   "description": "Be moved by the power and elegance of one of the most extraordinary voices in music history during a completely revamped evening!",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (lGBTQ+ friendly cabaret).",
+  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (LGBTQ+ friendly cabaret).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -7343,7 +7343,7 @@
   "score": 5,
   "score_reason": "The event itself is queer by its own title.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "note": "Dark Room always open",
   "pick": false,
   "id": "2026-12-18-18-00-diablitos-cantina-cuero-leather-night-dark-room-always-open"
@@ -7502,7 +7502,7 @@
   "description": "Relive the boundless energy and unmatched talent of Queen’s frontman in a tribute that will give you goosebumps! With a stunning live voice and a commanding stage presence, Roy Cruz takes the stage at The Palm Cabaret & Bar to embody the charisma and timeless…",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (lGBTQ+ friendly cabaret).",
+  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (LGBTQ+ friendly cabaret).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -7529,7 +7529,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Social Club PV (gay guide listing).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-18-19-00-social-club-pv-john-michael-dias"
  },
@@ -7706,7 +7706,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-18-20-00-playroom-gamer-cafe-and-bar-fantasia-epica"
  },
@@ -7782,7 +7782,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "hh": {
    "window": "8 to 9pm",
    "window_es": "8 a 9pm",
@@ -7841,6 +7841,31 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-18-20-00-explanada-del-centro-cultural-cuale-the-night-of-the-great-miracle-a-trad"
+ },
+ {
+  "title": "Gay Tacos, Tequila & Temptations Tour",
+  "date": "2026-12-18",
+  "start_time": "20:30",
+  "time_label": "8:30pm",
+  "venue": "Puerto Vallarta Walking Adventures",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.gayguidevallarta.com/calendar/event/10024",
+  "sources": [
+   "https://www.gayguidevallarta.com/calendar/event/10024"
+  ],
+  "lanes": [
+   "ggv"
+  ],
+  "description": "Enjoy a tour exclusively for you! Discover all the hidden secrets and temptations of Puerto Vallarta!",
+  "category": "tour",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-18-puerto-vallarta-walking-adventures-gay-tacos-tequila-and-temptations-tour"
  },
  {
   "title": "Texas Embassy Blues Band",
@@ -8100,7 +8125,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-18-22-00-garbo-piano-bar-latin-music"
  },
@@ -8175,7 +8200,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Social Club PV (gay guide listing).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-18-22-00-social-club-pv-the-socialites-hard-bop-society"
  },
@@ -8228,32 +8253,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-18-23-00-la-catrina-cantina-tell-it-to-the-drag"
- },
- {
-  "title": "Gay Tacos, Tequila & Temptations Tour",
-  "date": "2026-12-18",
-  "start_time": null,
-  "time_label": "",
-  "venue": "Puerto Vallarta Walking Adventures",
-  "address": "",
-  "neighborhood": "",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/10024",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/10024"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Enjoy a tour exclusively for you! Discover all the hidden secrets and temptations of Puerto Vallarta!",
-  "category": "tour",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "service": false,
-  "projected": false,
-  "time_note": "Time not posted on its listing",
-  "pick": false,
-  "id": "2026-12-18-puerto-vallarta-walking-adventures-gay-tacos-tequila-and-temptations-tour"
  },
  {
   "title": "The Girls From Paco's Ranch",
@@ -8832,7 +8831,7 @@
    "window_es": "3 a 8pm",
    "deal": "2x1 beer, wine, house cocktails and frozen drinks"
   },
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-19-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -9140,7 +9139,7 @@
   "score": 2,
   "score_reason": "General listing with a queer angle in its text.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-19-17-00-la-cantina-margarita-soul-line-dancing"
  },
@@ -9192,7 +9191,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-19-18-00-playroom-gamer-cafe-and-bar-pizza-and-anime"
  },
@@ -9350,7 +9349,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Social Club PV (gay guide listing).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-19-19-00-social-club-pv-nina-simone-live-jazz"
  },
@@ -9375,7 +9374,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "note": "Dark Room always open",
   "pick": false,
   "id": "2026-12-19-19-00-diablitos-cantina-vaqueros-night-dark-room-always-open"
@@ -9426,7 +9425,7 @@
   "description": "Christmas is... magic! Christmas is... memories! Christmas is... family, laughter, love, and perhaps just a little holiday chaos!",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: Act2PV (lGBTQ+ friendly theater).",
+  "score_reason": "Rated by where it happens: Act2PV (LGBTQ+ friendly theater).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -9530,7 +9529,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-19-20-00-playroom-gamer-cafe-and-bar-dubbing-night"
  },
@@ -9631,7 +9630,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "hh": {
    "window": "8 to 9pm",
    "window_es": "8 a 9pm",
@@ -9823,7 +9822,7 @@
   "description": "By popular demand, Mother Mayhem: A Theatrical Tribute to Lady Gaga returns to The Palm Cabaret & Bar! Experience the talent of Maru Prado Conti in an evening packed with powerful vocal performances, avant-garde costumes, incredible choreography, and all the…",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (lGBTQ+ friendly cabaret).",
+  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (LGBTQ+ friendly cabaret).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -10475,7 +10474,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "note": "Dark Room always open",
   "pick": false,
   "id": "2026-12-20-14-00-diablitos-cantina-beer-bust-dark-room-always-open"
@@ -10588,7 +10587,7 @@
    "window_es": "3 a 8pm",
    "deal": "2x1 beer, wine, house cocktails and frozen drinks"
   },
-  "men_only": true,
+  "men_only": false,
   "pick": false,
   "id": "2026-12-20-15-00-studs-bear-and-leather-bar-happy-hour-studs"
  },
@@ -10831,7 +10830,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-20-16-30-playroom-gamer-cafe-and-bar-dungeons-and-dragons-play-a-game-get-a-drink"
  },
@@ -10887,7 +10886,7 @@
   "description": "Feel the full force of authentic American rock 'n' roll during a vibrant, unforgettable night! Mau Jiménez and his live band will electrify the stage at The Palm Cabaret & Bar, bringing to life the passion, energy, and greatest anthems of the legendary Bruce…",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (lGBTQ+ friendly cabaret).",
+  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (LGBTQ+ friendly cabaret).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -11083,7 +11082,7 @@
   "description": "Experience the ultimate tribute to the Queen of Tex-Mex with \"Como la Flor\" at The Palm Cabaret & Bar! Starring the talented Losanna alongside a team of dancers, this high-energy show will have you singing and dancing to unforgettable hits like \"Bidi Bidi Bom…",
   "category": "cabaret",
   "score": 4,
-  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (lGBTQ+ friendly cabaret).",
+  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (LGBTQ+ friendly cabaret).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -11110,7 +11109,7 @@
   "score": 3,
   "score_reason": "Rated by where it happens: Awaysis Bar & Restaurant (hosts PV's Women's Pride Party; on Burly Bottom Designs' weekly gay nightlife list).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-20-19-00-awaysis-smart-ass-trivia-with-aj"
  },
@@ -11240,7 +11239,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "hh": {
    "window": "8 to 9pm",
    "window_es": "8 a 9pm",
@@ -11432,7 +11431,7 @@
   "score": 4,
   "score_reason": "Rated by where it happens: The Social Club PV (gay guide listing).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "pick": false,
   "id": "2026-12-20-22-00-social-club-pv-the-arbeda-quartet-featuring-montse"
  },
@@ -11482,7 +11481,7 @@
   "score": 5,
   "score_reason": "Rated by where it happens: The Corner Bar (gay bar).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "time_note": "Time not posted on its listing",
   "pick": false,
   "id": "2026-12-20-the-corner-bar-80-s-night"
@@ -11508,7 +11507,7 @@
   "score": 5,
   "score_reason": "Rated by where it happens: Cheeky Pool Club (clothing-optional gay pool club).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "time_note": "Time not posted on its listing",
   "pick": false,
   "id": "2026-12-20-cheeky-pool-club-clothing-optional"
@@ -11534,7 +11533,7 @@
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
-  "projected": false,
+  "projected": true,
   "note": "70's-80's",
   "time_note": "Time not posted on its listing",
   "pick": false,
@@ -11587,7 +11586,7 @@
   "score": 2,
   "score_reason": "Rated by where it happens: Qulture (general venue; its weekly nights are on Burly Bottom Designs' weekly gay nightlife list).",
   "service": false,
-  "projected": false,
+  "projected": true,
   "time_note": "Time not posted on its listing",
   "pick": false,
   "id": "2026-12-20-qulture-45-peso-sliders"
