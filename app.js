@@ -2,14 +2,72 @@
   "use strict";
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const DOW = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
-  const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const ES = CONFIG.lang === "es"; // the Spanish page at /es/ runs this same file
+  const t = (en, es) => (ES ? es : en);
+  const L = (s) => (CONFIG.labels || {})[s] || s; // section and area names on the Spanish page
+  const EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const DOW = ES ? ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
+    : ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+  const MONTHS = ES ? ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"] : EN_MONTHS;
+  const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
+  const dayMonth = (d) => (ES ? `${d.getUTCDate()} de ${MONTHS[d.getUTCMonth()]}` : `${MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}`);
+  // the scale's words come from the page config, so each language carries its own (2026-12-11: "Bien queer" and
+  // "Abierto" on the English page read as a code nobody had the key to)
+  const TIER = Object.fromEntries((CONFIG.tiers || []).map((x) => [x.n, x]));
+  const LABEL = Object.fromEntries((CONFIG.tiers || []).map((x) => [x.n, x.label]));
 
-  function seahorses(n, label) {
+  /* the seahorse score, drawn the way the cards draw it: five glyphs and the Spanish label */
+  function seahorses(n, reason, noLabel) {
     n = Math.max(1, Math.min(5, n | 0));
-    return `<span class="sh s${n}" title="${n} of 5 seahorses${label ? ": " + esc(label) : ""}" aria-label="${n} of 5 seahorses">` +
-      `<svg viewBox="0 0 24 32" aria-hidden="true"><use href="#sh"/></svg>${n}</span>`;
+    const g = [0, 1, 2, 3, 4].map((i) => `<svg class="${i < n ? "on" : "off"}" viewBox="0 0 24 32" aria-hidden="true"><use href="#sh"/></svg>`).join("");
+    const of5 = t(`${n} of 5`, `${n} de 5`);
+    // a rating explains itself: tap it for the scale and the reason this one got its number (Hopper-style)
+    return `<span class="sh s${n}" role="button" tabindex="0" data-n="${n}" data-why="${esc(reason || "")}" title="${of5}: ${esc(LABEL[n])}"` +
+      ` aria-label="${t("How queer", "Qué tan queer")}: ${of5}, ${esc(LABEL[n])}. ${t("Tap for what it means", "Toca para ver qué significa")}">` +
+      `${g}${noLabel ? "" : `<b>${esc(LABEL[n])}</b>`}</span>`;
   }
+
+  /* the rating explainer: where this one sits on the scale, what that means, and why it got it */
+  const pop = document.createElement("div");
+  pop.className = "meter-pop"; pop.id = "meter-pop"; pop.setAttribute("role", "dialog"); pop.hidden = true;
+  document.body.appendChild(pop);
+  let popFor = null;
+  function openMeter(el) {
+    const n = +el.dataset.n, why = el.dataset.why, x = TIER[n] || {};
+    const segs = [1, 2, 3, 4, 5].map((k) => `<i class="g${k}${k <= n ? " on" : ""}${k === n ? " cur" : ""}"></i>`).join("");
+    pop.setAttribute("aria-label", `${n}/5 ${LABEL[n]}`);
+    pop.innerHTML = `<button type="button" class="x" aria-label="${t("Close", "Cerrar")}">×</button>
+      <div class="mh"><span class="mn s${n}">${n}<small>/5</small></span><div><b>${esc(LABEL[n])}</b><span>${t("How queer it is, not how good it is", "Qué tan queer es, no qué tan bueno es")}</span></div></div>
+      <div class="mbar">${segs}</div><div class="mends"><span>${esc(LABEL[1])}</span><span>${esc(LABEL[5])}</span></div>
+      <p class="mtxt">${esc(x.text || "")}</p>
+      ${why ? `<p class="mwhy"><b>${t("Why this one", "Por qué este")}:</b> ${esc(why)}</p>` : ""}
+      <a class="mlink" href="#score">${t("See the whole scale", "Ver la escala completa")} →</a>`;
+    pop.hidden = false; popFor = el;
+    if (matchMedia("(min-width: 700px)").matches) {
+      const r = el.getBoundingClientRect(), w = pop.offsetWidth || 330, vw = document.documentElement.clientWidth;
+      const below = r.bottom + 8 + pop.offsetHeight < innerHeight;
+      pop.style.left = Math.min(Math.max(12, r.left), vw - w - 12) + scrollX + "px";
+      pop.style.top = (below ? r.bottom + 8 : r.top - pop.offsetHeight - 8) + scrollY + "px";
+    } else { pop.style.left = ""; pop.style.top = ""; }
+    pop.querySelector(".x").focus({ preventScroll: true });
+  }
+  function closeMeter(back) {
+    if (pop.hidden) return;
+    pop.hidden = true;
+    if (back && popFor) popFor.focus({ preventScroll: true });
+    popFor = null;
+  }
+  document.addEventListener("click", (ev) => {
+    const s = ev.target.closest(".sh[data-n]");
+    if (s) { ev.preventDefault(); ev.stopPropagation(); if (popFor === s) closeMeter(true); else openMeter(s); return; }
+    if (!pop.hidden && (ev.target.closest(".meter-pop .x") || ev.target.closest(".meter-pop .mlink") || !ev.target.closest(".meter-pop"))) closeMeter(!!ev.target.closest(".meter-pop .x"));
+  }, true);
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key === "Escape") return closeMeter(true);
+    const s = ev.target.closest && ev.target.closest(".sh[data-n]");
+    if (s && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); openMeter(s); }
+  });
+  addEventListener("resize", () => closeMeter(false));
   function host(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return "source"; } }
   function srcLinks(arr, max) { // one link per site, never the same domain twice side by side
     const seen = new Map();
@@ -32,27 +90,60 @@
     for (const p of parts) { if (out && (out + p).length > n) break; out += p; }
     return out.trim() || s;
   }
+  function titled(t) { // "Lenchas Night: Sapphic Posada" -> the part after the colon in pink italics, as on the cover card
+    const m = String(t || "").match(/^(.{3,60}?):\s+(.{3,})$/);
+    return m ? `${esc(m[1])}: <em>${esc(m[2])}</em>` : esc(t);
+  }
+  function timeBox(label) { // "8:30pm" -> big 8:30 over a small PM, like the day cards
+    label = ({ midnight: "12:00am", noon: "12:00pm" })[String(label || "").toLowerCase()] || label;
+    if (/^all day$/i.test(String(label || ""))) return `<div class="tm"></div>`;
+    const m = String(label || "").match(/^(\d{1,2}(?::\d\d)?)\s*(am|pm)$/i);
+    if (m) return `<div class="tm"><b>${esc(m[1])}</b><small>${esc(m[2])}</small></div>`;
+    return `<div class="tm"><b class="w">${esc(label || t("TBA", "Sin hora"))}</b></div>`;
+  }
   function parseISO(s) { const [y, m, d] = s.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d)); }
   function addDays(d, n) { return new Date(d.getTime() + n * 86400000); }
-  function fmtShort(d) { return `${MONTHS[d.getUTCMonth()].slice(0, 3)} ${d.getUTCDate()}`; }
-  const live = DATA.filter((e) => e.status !== "closed" && e.status !== "dormant" && e.kind !== "history");
+  function fmtShort(d) { return ES ? `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()].slice(0, 3)}` : `${MONTHS[d.getUTCMonth()].slice(0, 3)} ${d.getUTCDate()}`; }
+  const dowOf = (d) => DOW[(d.getUTCDay() + 6) % 7];
+  // places and groups only: annual and one-off events live in the season calendar, never as directory cards
+  const EVENT_KINDS = new Set(["annual_event", "dated_event", "event"]);
+  const live = DATA.filter((e) => e.status !== "closed" && e.status !== "dormant" && e.kind !== "history" && !EVENT_KINDS.has(e.kind));
   const byId = Object.fromEntries(DATA.map((e) => [e.id, e]));
+  const wById = Object.fromEntries(WEEK.map((e) => [e.id, e]));
+
+
+  /* long lists open short, with one button to show the rest */
+  function fold(box, sel, keep, label, after) {
+    const items = [...box.querySelectorAll(sel)];
+    if (items.length <= keep + 2) return;
+    const btn = document.createElement("button");
+    btn.className = "more"; btn.type = "button";
+    let opened = false;
+    const apply = () => {
+      items.forEach((el, k) => { el.hidden = !opened && k >= keep; });
+      if (after) after();
+      btn.textContent = opened ? t("Show fewer", "Ver menos") : `${label} (${items.length - keep} ${t("more", "más")})`;
+      btn.setAttribute("aria-expanded", opened ? "true" : "false");
+    };
+    btn.addEventListener("click", () => { opened = !opened; apply(); if (!opened) box.scrollIntoView({ block: "start" }); });
+    box.after(btn); apply();
+  }
 
   /* ---------- stats: computed from the data, never typed in ---------- */
   const stat = (n, l) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`;
   $("#stats").innerHTML =
-    stat(WEEK.length, "events this week") +
-    stat(new Set(WEEK.map((e) => e.venue.toLowerCase())).size, "venues this week") +
-    stat(live.length, "places in the directory") +
-    stat(DATA.filter((e) => e.obscure).length, "deep cuts");
+    stat(new Set(WEEK.map((e) => e.venue.toLowerCase())).size, t("venues this week", "lugares esta semana")) +
+    stat(WEEK.filter((e) => e.score >= 5).length, t("súper gay nights", "noches súper gay")) +
+    stat(live.length, t("places in the directory", "lugares en el directorio")) +
+    stat(DATA.filter((e) => e.obscure).length, t("deep cuts", "joyas escondidas"));
 
-  /* ---------- event of the week ---------- */
+  /* ---------- event of the week, laid out like the cover card ---------- */
   const E = CONFIG.eotw;
   if (E) {
-    $("#eotw").innerHTML = `<div class="eotw"><div class="l"><div class="badge">Event of the week</div><h3>${esc(E.name)}</h3>
-      <div class="when">${esc(E.when)}</div><div class="where">${esc(E.where)}</div><p class="d">${esc(E.description)}</p>
+    $("#eotw").innerHTML = `<div class="eotw"><span class="badge">${t("Event of the week", "Evento de la semana")}</span><div class="l"><h3>${titled(E.name)}</h3>
+      <div class="when">${esc(E.where)} · ${esc(E.when)}</div><p class="d">${esc(E.description)}</p>
       <div class="foot">${seahorses(E.score)}${srcLinks(E.sources, 3)}</div></div>
-      <div class="r"><span class="why-h">Why this one</span><p class="quote">${esc(E.why)}</p></div></div>`;
+      <div class="r"><span class="why-h">${t("Why this one", "Por qué este")}</span><p class="quote">${esc(E.why)}</p></div></div>`;
   }
 
   /* ---------- the week: every scraped event, grouped by day and time of day ---------- */
@@ -61,66 +152,215 @@
   const CATS = CONFIG.week_categories;
   const catCount = {};
   WEEK.forEach((e) => (catCount[e.category] = (catCount[e.category] || 0) + 1));
-  let wDay = days[0].iso, wCat = "";
-  $("#days").innerHTML = [`<button class="day-tab" role="tab" data-d="" aria-selected="false"><span class="dn">All</span><span class="dd">Week</span><span class="dct">${WEEK.length} events</span></button>`]
-    .concat(days.map(({ d, iso, i }) => `<button class="day-tab" role="tab" data-d="${iso}" aria-selected="${i === 0}"><span class="dn">${DOW[i].slice(0, 3)}</span>
-      <span class="dd">${d.getUTCDate()}</span><span class="dct">${WEEK.filter((e) => e.date === iso).length} events</span></button>`)).join("");
-  $("#wchips").innerHTML = [`<button class="chip" data-c="" aria-pressed="true">All types<span class="c">${WEEK.length}</span></button>`]
-    .concat(Object.keys(CATS).filter((c) => catCount[c]).sort((a, b) => catCount[b] - catCount[a])
-      .map((c) => `<button class="chip" data-c="${esc(c)}" aria-pressed="false">${esc(CATS[c])}<span class="c">${catCount[c]}</span></button>`)).join("");
+  const today = days.find((x) => x.iso === CONFIG.today);
+  let wDay = (today || days[0]).iso, wCat = "";
+  $("#days").innerHTML = [`<button class="day-tab" role="tab" data-d="" aria-selected="false"><span class="dn">${t("All", "Toda")}</span><span class="dd">${t("Week", "la semana")}</span><span class="dct">${WEEK.length} ${t("events", "eventos")}</span></button>`]
+    .concat(days.map(({ d, iso, i }) => `<button class="day-tab" role="tab" data-d="${iso}" aria-selected="${iso === wDay}">${today && today.iso === iso ? '<span class="hoy">Hoy</span>' : ""}<span class="dn">${DOW[i].slice(0, 3)}</span>
+      <span class="dd">${d.getUTCDate()}</span><span class="dct">${WEEK.filter((e) => e.date === iso).length} ${t("events", "eventos")}</span></button>`)).join("");
+  // types with a handful of events fold into "Other", so the row stays one line of real choices
+  // who the night is for is never "Other": women's, trans, bear and drag keep their own chip at any size
+  const OWN = new Set(["women", "trans", "bear", "drag"]);
+  const SMALL = new Set(Object.keys(catCount).filter((c) => c !== "other" && !OWN.has(c) && catCount[c] < 6));
+  const otherN = (catCount.other || 0) + [...SMALL].reduce((n, c) => n + catCount[c], 0);
+  const catOf = (c) => (SMALL.has(c) ? "other" : c);
+  $("#wchips").innerHTML = [`<button class="chip" data-c="" aria-pressed="true">${t("All types", "Todo")}<span class="c">${WEEK.length}</span></button>`]
+    .concat(Object.keys(CATS).filter((c) => c !== "other" && catCount[c] && !SMALL.has(c)).sort((a, b) => catCount[b] - catCount[a])
+      .map((c) => `<button class="chip" data-c="${esc(c)}" aria-pressed="false">${esc(CATS[c])}<span class="c">${catCount[c]}</span></button>`))
+    .concat(otherN ? [`<button class="chip" data-c="other" aria-pressed="false">${t("Other", "Otros")}<span class="c">${otherN}</span></button>`] : []).join("");
 
-  const BLOCKS = [["Morning", "06:00", "11:59"], ["Afternoon", "12:00", "16:59"], ["Evening", "17:00", "20:59"], ["Late", "21:00", "23:59"], ["After midnight", "00:00", "05:59"]];
-  const blockOf = (t) => { if (!t) return "Time not posted"; for (const [n, a, b] of BLOCKS) if (t >= a && t <= b) return n; return "Time not posted"; };
+  const BLOCKS = ES
+    ? [["Mañana", "06:00", "11:59", "6am a mediodía"], ["Tarde", "12:00", "16:59", "Mediodía a 5pm"], ["Al atardecer", "17:00", "20:59", "5pm a 9pm"],
+      ["Noche", "21:00", "23:59", "9pm a medianoche"], ["Madrugada", "00:00", "05:59", "Medianoche a 6am"]]
+    : [["Morning", "06:00", "11:59", "6am to noon"], ["Afternoon", "12:00", "16:59", "Noon to 5pm"], ["Evening", "17:00", "20:59", "5pm to 9pm"],
+      ["Late", "21:00", "23:59", "9pm to midnight"], ["After midnight", "00:00", "05:59", "Midnight to 6am"]];
+  const ALLDAY = t("All day", "Todo el día"), NOTIME = t("Time not posted", "Sin hora publicada");
+  const SPAN = Object.fromEntries(BLOCKS.map((b) => [b[0], b[3]]));
+  const blockOf = (tm, label) => { if (!tm) return /all day/i.test(label || "") ? ALLDAY : NOTIME; for (const [n, a, b] of BLOCKS) if (tm >= a && tm <= b) return n; return NOTIME; };
   const sortKey = (t) => (!t ? "99" : t < "06:00" ? "3" + t : "1" + t);
   const GENERIC = /^(happy hour|rooftop happy hour|live music|live dj|karaoke( night)?|game nights?|yoga class|zumba classes)$/i;
-  const evRow = (e) => {
-    const generic = GENERIC.test(e.title) && e.venue;
-    const name = generic ? `${e.title} at ${e.venue}` : e.title;
-    const where = [generic ? "" : e.venue, e.neighborhood].filter(Boolean).join(" · ");
+  const ACCENT = [[/\bAsesoria\b/g, "Asesoría"], [/\bRomantica\b/g, "Romántica"], [/\bPsicologica\b/g, "Psicológica"]];
+  // one name per event on the whole page: the hand-written pick or event-of-the-week title wins over the scraped one
+  const NAME = {};
+  Object.values(CONFIG.day_picks || {}).forEach((l) => l.forEach((p) => { if (p.title) NAME[p.id] = p.title; }));
+  if (CONFIG.eotw && CONFIG.eotw.id) NAME[CONFIG.eotw.id] = CONFIG.eotw.name;
+  const KEEP_CAPS = /^(LGBTQ?\+?|LGBTQIA\+?|VGCC|RSVP|BBQ|HIV|VIH|ATV|NYE|USA|MXN|USD|DJS?|PV|SUP|UNICEF|COMUSIDA|SETAC|ABBA|STUDS)$/;
+  const tidy = (t) => { // "MONDAY MUSICAL MASHUP Piano Bar" -> "Monday Musical Mashup Piano Bar"; "Connnections" -> "Connections"
+    t = String(t || "").replace(/\b(\w*?)(\w)\2\2+(\w*)\b/g, (w, a, c, b) => (w.length >= 8 ? a + c + c + b : w));
+    t = t.replace(/\b(abba|studs|vgcc|lgbtq?|nye|atv|comusida)\b/gi, (w) => w.toUpperCase());
+    const shout = (t.match(/(?<!\p{L})\p{Lu}{4,}(?!\p{L})/gu) || []).filter((w) => !KEEP_CAPS.test(w));
+    if (shout.length < 2) return t;
+    const SMALLW = /^(de|del|la|las|los|el|y|en|con|of|the|and|at|in|on|with|for|to)$/i;
+    return t.replace(/(?<!\p{L})\p{Lu}[\p{Lu}']*(?!\p{L})/gu, (w, i) => {
+      if (KEEP_CAPS.test(w) || w.length < 2) return w;
+      if (i > 0 && SMALLW.test(w)) return w.toLowerCase();
+      return w[0] + w.slice(1).toLowerCase();
+    });
+  };
+  const fz = (x) => String(x || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, "").trim();
+  const dropVenue = (t, venue) => {
+    const v = fz(venue);
+    if (v.length < 4) return t;
+    const w = t.split(/\s+/);
+    for (let k = 1; k < w.length; k++) { // the longest trailing run of words that is the venue's name
+      const head = w.slice(0, k).join(" ").replace(/\s+(?:at|@|en)$/i, "").replace(/[\s,:-]+$/, "");
+      const tail = fz(w.slice(k).join(" ").replace(/^(?:at|@|en)\s+/i, ""));
+      if (head.length >= 4 && tail.length >= 4 && (v.startsWith(tail) || tail.startsWith(v))) return head;
+    }
+    return t;
+  };
+  const smallWords = (t) => t.replace(/(\S)\s+(At|Of|And|In|On|With|For|To|A)\s+(?=\S)/g, (w, a, b) => `${a} ${b.toLowerCase()} `);
+  const splitTitle = (t, venue) => { // "Ladies Night. 2x1 Wings, 3x2 Beer 8-9" -> a clean name, and the deal as the detail line
+    t = smallWords(dropVenue(tidy(ACCENT.reduce((s, [a, b]) => s.replace(a, b), String(t || ""))), venue));
+    const m = t.match(/^(.{6,}?[a-z)!])\.\s+(.{3,90})$/);
+    return m ? [m[1], m[2].replace(/\.$/, "")] : [t, ""];
+  };
+  const evRow = (e, rank, dayRank) => {
+    const [name, detail] = NAME[e.id] ? [dropVenue(NAME[e.id], e.venue), ""] : splitTitle(e.title, e.venue);
+    let price = String(e.price || "");
+    if (/^\$[\d,]+(\.\d\d)?(-\$[\d,]+(\.\d\d)?)? (MXN|USD)$/.test(price) && e.sources.some((u) => /eventbrite/.test(u)) &&
+        (/\.\d\d/.test(price) || +price.replace(/[^\d]/g, "").slice(0, 6) % 5)) price += t(" with fees (Eventbrite)", " con cargos (Eventbrite)");
+    price = price.replace(/ (MXN|USD)\b/g, "\u00a0$1"); // "$757 MXN" never splits across lines
+    const shortPrice = price && price.length <= 26 ? price : "";
+    const caps = [e.venue, e.neighborhood, shortPrice].filter(Boolean).join(" · ");
+    const meta = [detail, price && !shortPrice ? price : ""].filter(Boolean).join(" · ");
     const hosts = [...new Set(e.sources.map(host))];
     const title = e.url ? `<a class="title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(name)}</a>` : `<span class="title">${esc(name)}</span>`;
-    return `<li class="ev" data-week-event data-d="${e.date}" data-c="${esc(e.category)}" data-s="${e.score}"
+    return `<li class="ev" data-week-event data-d="${e.date}" data-c="${esc(e.category)}" data-s="${e.score}" data-r="${rank}" data-dr="${dayRank}"${e.pick ? " data-pick" : ""}
       data-q="${esc([e.title, e.venue, e.neighborhood, e.description, CATS[e.category]].join(" ").toLowerCase())}">
-      <span class="t">${esc(e.time_label || "")}</span>
-      <div>${e.pick ? '<span class="pick">Pick</span>' : ""}${title}
-        <div class="meta"><span class="cat">${esc(CATS[e.category] || "")}</span>${where ? " · " + esc(where) : ""}${e.price ? ` · <span class="pr">${esc(e.price)}</span>` : ""}</div></div>
-      <div class="rt">${seahorses(e.score, e.score_reason)}${hosts.length > 1 ? `<span class="n-src" title="Listed on ${esc(hosts.join(", "))}">On ${hosts.length} calendars</span>` : ""}</div></li>`;
+      ${timeBox(e.time_label)}
+      <div title="${esc(CATS[e.category] || "")}">${e.pick ? `<span class="pick">${t("Event of the week", "Evento de la semana")}</span>` : ""}${title}
+        ${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
+      <div class="rt">${seahorses(e.score, e.score_reason)}${hosts.length > 1 ? `<span class="n-src" title="${t("Listed on", "Publicado en")} ${esc(hosts.join(", "))}">${t(`On ${hosts.length} calendars`, `En ${hosts.length} calendarios`)}</span>` : ""}</div></li>`;
   };
   let agendaHTML = "";
   for (const { d, iso, i } of days) {
     const rows = WEEK.filter((e) => e.date === iso).sort((a, b) => sortKey(a.start_time).localeCompare(sortKey(b.start_time)) || b.score - a.score || a.title.localeCompare(b.title));
-    agendaHTML += `<div class="agenda-day" data-day="${iso}"><h3>${DOW[i]} <small>${fmtShort(d)}</small><span class="n">${rows.length} events</span></h3>`;
-    let last = null;
-    for (const e of rows) {
-      const b = blockOf(e.start_time);
-      if (b !== last) { agendaHTML += `${last === null ? "" : "</ul></div>"}<div class="blk"><div class="block-h" data-block>${b}</div><ul class="evlist">`; last = b; }
-      agendaHTML += evRow(e);
+    agendaHTML += `<div class="agenda-day" data-day="${iso}" data-dow="${DOW[i]}"><h3><span class="hd">${DOW[i]} <small>${dayMonth(d)}</small></span><span class="n" data-total="${rows.length}">${rows.length} ${t("events", "eventos")}</span></h3>`;
+    // strongest first: the day's hand picks, then nights out before services, then seahorses, then time
+    const pickIds = new Set(((CONFIG.day_picks || {})[iso] || []).map((p) => p.id));
+    const strength = (x, y) => (!!y.pick - !!x.pick) || (pickIds.has(y.id) - pickIds.has(x.id)) || (!!x.service - !!y.service) ||
+      y.score - x.score || sortKey(x.start_time).localeCompare(sortKey(y.start_time));
+    const dayRank = new Map(rows.slice().sort(strength).map((e, k) => [e.id, k]));
+    const groups = new Map();
+    const ORDER = [...BLOCKS.map((b) => b[0]), ALLDAY, NOTIME];
+    rows.forEach((e) => { const b = blockOf(e.start_time, e.time_label); if (!groups.has(b)) groups.set(b, []); groups.get(b).push(e); });
+    for (const b of ORDER.filter((x) => groups.has(x))) {
+      const list = groups.get(b);
+      const rank = new Map(list.slice().sort(strength).map((e, k) => [e.id, k]));
+      agendaHTML += `<div class="blk" data-blk="${iso}|${b}"><div class="block-h">${b}${SPAN[b] ? `<span>${SPAN[b]}</span>` : ""}</div><div><ul class="evlist">` +
+        list.map((e) => evRow(e, rank.get(e.id), dayRank.get(e.id))).join("") + `</ul><button class="blk-more" type="button" aria-expanded="false" hidden></button></div></div>`;
     }
-    agendaHTML += (last === null ? `<p class="empty">Nothing listed yet.</p>` : "</ul></div>") + "</div>";
+    agendaHTML += (groups.size ? `<button class="day-more" type="button" data-go="${iso}" hidden>${t(`All ${rows.length} ${DOW[i]} events`, `Los ${rows.length} eventos del ${DOW[i].toLowerCase()}`)}</button>` : `<p class="empty">${t("Nothing listed yet.", "Todavía no hay nada.")}</p>`) + "</div>";
   }
-  $("#agenda").innerHTML = agendaHTML + `<p class="empty" id="wnone" hidden>Nothing matches. Loosen a filter.</p>`;
+  $("#agenda").innerHTML = agendaHTML + `<p class="empty" id="wnone" hidden>${t("Nothing matches. Loosen a filter.", "Nada coincide. Quita algún filtro.")}</p>`;
 
+  /* ---------- the day's three: hand-written picks for the chosen day ---------- */
+  function renderPicks(show) {
+    const box = $("#daypicks");
+    const rows = show ? ((CONFIG.day_picks || {})[wDay] || []).map((p) => ({ p, e: wById[p.id] })).filter((x) => x.e)
+      .sort((a, b) => (a.e.start_time || "99").localeCompare(b.e.start_time || "99")) : [];
+    if (!rows.length) { box.hidden = true; box.innerHTML = ""; return; }
+    const d = parseISO(wDay), n = WEEK.filter((e) => e.date === wDay).length;
+    box.hidden = false;
+    box.innerHTML = `<div class="dp-head"><h3><b>${t("Our three", "Nuestros tres")}</b>${t(`for ${dowOf(d)}`, `del ${dowOf(d).toLowerCase()}`)}</h3><small>${fmtShort(d)}, ${t("chosen from the full list below", "elegidos de la lista completa de abajo")}</small></div>` +
+      rows.map(({ p, e }, k) => {
+        const where = [e.venue, e.neighborhood].filter(Boolean).join(" · ");
+        const link = e.url || e.sources[0];
+        return `<article class="dpick${p.top ? " top" : ""}">${p.top ? `<span class="tag">${t("Top pick", "El favorito")}</span>` : ""}
+          <div class="hd">${timeBox(e.time_label)}<span class="n">${String(k + 1).padStart(2, "0")}</span></div>
+          <h4><a href="${esc(link)}" target="_blank" rel="noopener">${titled(p.title || splitTitle(e.title, e.venue)[0])}</a></h4>
+          ${where ? `<div class="vn">${esc(where)}</div>` : ""}<p>${esc(p.pitch || brief(e.description, 200))}</p>
+          <div class="bot">${seahorses(e.score, e.score_reason)}${srcLinks([link], 1)}</div></article>`;
+      }).join("");
+  }
+
+  /* ---------- filters: a day opens short (the best of each time block), "show all" opens a block ---------- */
+  const open = new Set();
   function filterWeek() {
     const q = $("#wq").value.trim().toLowerCase(), min = +$("#wmin").value;
+    // filters stack: a day, then a type, then a score (2026-12-11: picking "Live music" used to drop the day you'd picked).
+    // Only a search reaches across the whole week.
+    const day = q ? "" : wDay;
+    const narrow = !!(q || wCat || min);
+    const allWeek = !day && !narrow; // the whole week opens as each day's best three, with a door into each day
+    const limit = 6;
+    // one state at a time: while searching, no day tile is selected
+    document.querySelectorAll(".day-tab").forEach((t) => t.setAttribute("aria-selected", !q && t.dataset.d === wDay ? "true" : "false"));
+    // each type chip counts what it would show for the day and score already picked
+    const pool = [...document.querySelectorAll("[data-week-event]")].filter((li) => (!day || li.dataset.d === day) && +li.dataset.s >= min && (!q || li.dataset.q.includes(q)));
+    const per = {};
+    pool.forEach((li) => { const c = catOf(li.dataset.c); per[c] = (per[c] || 0) + 1; });
+    document.querySelectorAll("#wchips .chip").forEach((c) => {
+      const k = c.dataset.c, n = k ? per[k] || 0 : pool.length;
+      c.querySelector(".c").textContent = n;
+      c.classList.toggle("zero", !n && k !== wCat);
+    });
+    // and each day tile counts that day's events of the type and score picked ("4 live music" on a quiet Monday)
+    const perDay = {}; let all = 0;
+    document.querySelectorAll("[data-week-event]").forEach((li) => {
+      if ((wCat && catOf(li.dataset.c) !== wCat) || +li.dataset.s < min) return;
+      perDay[li.dataset.d] = (perDay[li.dataset.d] || 0) + 1; all++;
+    });
+    document.querySelectorAll(".day-tab").forEach((tab) => {  // the type names run long ("Bar nights & happy hours"), so the tile keeps "events"
+      const n = tab.dataset.d ? perDay[tab.dataset.d] || 0 : all;
+      tab.querySelector(".dct").textContent = `${n} ${n === 1 ? t("event", "evento") : t("events", "eventos")}`;
+      tab.classList.toggle("zero", !n);
+    });
     let any = 0;
-    document.querySelectorAll(".agenda-day").forEach((day) => {
-      let n = 0;
-      day.querySelectorAll(".blk").forEach((blk) => {
-        let m = 0;
-        blk.querySelectorAll("[data-week-event]").forEach((li) => {
-          const ok = (!wDay || li.dataset.d === wDay) && (!wCat || li.dataset.c === wCat) && +li.dataset.s >= min && (!q || li.dataset.q.includes(q));
-          li.hidden = !ok; if (ok) m++;
-        });
-        blk.hidden = !m; n += m;
+    document.querySelectorAll(".agenda-day").forEach((dayEl) => {
+      let n = 0, total = 0;
+      dayEl.querySelectorAll(".blk").forEach((blk) => {
+        const lis = [...blk.querySelectorAll("[data-week-event]")];
+        const hits = lis.filter((li) => (!day || li.dataset.d === day) && (!wCat || catOf(li.dataset.c) === wCat) && +li.dataset.s >= min && (!q || li.dataset.q.includes(q)));
+        total += hits.length;
+        let keep;
+        if (allWeek) keep = new Set(hits.filter((li) => +li.dataset.dr < 3));
+        else {
+          const full = narrow || open.has(blk.dataset.blk) || hits.length <= limit + 1;
+          keep = new Set(full ? hits : hits.slice().sort((a, b) => a.dataset.r - b.dataset.r).slice(0, limit));
+        }
+        lis.forEach((li) => { li.hidden = !keep.has(li); });
+        const btn = blk.querySelector(".blk-more");
+        const canFold = !narrow && !allWeek && hits.length > limit + 1;
+        btn.hidden = !canFold;
+        if (canFold) {
+          const name = blk.dataset.blk.split("|")[1].toLowerCase();
+          const expanded = open.has(blk.dataset.blk);
+          btn.setAttribute("aria-expanded", expanded ? "true" : "false");
+          btn.textContent = expanded ? t("Show fewer", "Ver menos") : (name === NOTIME.toLowerCase() ? t(`Show all ${hits.length} without a time`, `Ver los ${hits.length} sin hora`)
+            : t(`Show all ${hits.length} ${name} events`, `Ver los ${hits.length} eventos ${name === "al atardecer" ? name : "de la " + name}`));
+        }
+        blk.hidden = !keep.size; n += keep.size;
       });
-      day.hidden = !n; any += n;
+      const more = dayEl.querySelector(".day-more");
+      if (more) more.hidden = !allWeek;
+      const cnt = dayEl.querySelector("h3 .n"), tot = +cnt.dataset.total, hd = dayEl.querySelector("h3 .hd");
+      cnt.textContent = narrow ? `${n} ${t("of", "de")} ${tot}` : `${tot} ${t("events", "eventos")}`;
+      const picked = !!day && !narrow && ((CONFIG.day_picks || {})[day] || []).length > 0 && dayEl.dataset.day === day;
+      if (!hd.dataset.orig) hd.dataset.orig = hd.innerHTML;
+      hd.innerHTML = picked ? t(`The full ${esc(dayEl.dataset.dow)} list`, `La lista completa del ${esc(dayEl.dataset.dow.toLowerCase())}`) : hd.dataset.orig;
+      dayEl.hidden = !n; any += allWeek ? total : n;
     });
     $("#wnone").hidden = any > 0;
+    const s = $("#wsearching");
+    s.hidden = !q;
+    if (q) s.innerHTML = t(`${any} ${any === 1 ? "match" : "matches"} for “${esc(q)}” across the whole week`, `${any} ${any === 1 ? "resultado" : "resultados"} para “${esc(q)}” en toda la semana`) +
+      ` <button type="button" class="clear" id="wclear">${t("Clear search", "Borrar búsqueda")}</button>`;
+    renderPicks(!!day && !narrow);
   }
+  $("#wsearching").addEventListener("click", (ev) => { if (ev.target.closest("#wclear")) { $("#wq").value = ""; filterWeek(); $("#wq").focus(); } });
+  $("#agenda").addEventListener("click", (ev) => {
+    const go = ev.target.closest(".day-more");
+    if (go) { wDay = go.dataset.go; filterWeek(); $("#days").scrollIntoView({ block: "start" }); return; } // land on the tiles, the day's three right below
+    const b = ev.target.closest(".blk-more"); if (!b) return;
+    const key = b.closest(".blk").dataset.blk;
+    if (open.has(key)) open.delete(key); else open.add(key);
+    filterWeek();
+  });
   $("#days").addEventListener("click", (ev) => {
     const b = ev.target.closest(".day-tab"); if (!b) return;
     wDay = b.dataset.d;
-    document.querySelectorAll(".day-tab").forEach((t) => t.setAttribute("aria-selected", t === b ? "true" : "false"));
+    if ($("#wq").value) $("#wq").value = "";
     filterWeek();
   });
   $("#wchips").addEventListener("click", (ev) => {
@@ -129,48 +369,63 @@
     document.querySelectorAll("#wchips .chip").forEach((c) => c.setAttribute("aria-pressed", c === b ? "true" : "false"));
     filterWeek();
   });
-  ["#wq", "#wmin"].forEach((s) => $(s).addEventListener("input", filterWeek));
+  ["#wq", "#wmin"].forEach((s) => ["input", "change"].forEach((ev) => $(s).addEventListener(ev, filterWeek)));
   filterWeek();
 
   /* ---------- new on the scene ---------- */
-  $("#newgrid").innerHTML = (CONFIG.new_picks || []).filter((p) => byId[p.id]).map((p) => {
+  const opened = (p) => { const m = String(p.label_en || p.label || "").match(/([A-Z][a-z]+) (\d{1,2}), (\d{4})/) || String(p.label_en || p.label || "").match(/([A-Z][a-z]+)() (\d{4})/);
+    return m ? `${m[3]}-${String(EN_MONTHS.indexOf(m[1]) + 1).padStart(2, "0")}-${String(m[2] || 1).padStart(2, "0")}` : ""; };
+  const newCut = addDays(ws, -274).toISOString().slice(0, 10);
+  const fresh = (CONFIG.new_picks || []).filter((p) => byId[p.id] && opened(p) && opened(p) >= newCut).sort((a, b) => (opened(b) || "0").localeCompare(opened(a) || "0"));
+  $("#newgrid").innerHTML = fresh.slice(0, fresh.length >= 6 ? 6 : Math.min(fresh.length, 3)).map((p) => { // full rows of three
     const e = byId[p.id];
     return `<article class="new"><span class="o">${esc(p.label)}</span><b>${esc(e.name)}</b><p>${esc(brief(e.description, 190))}</p>
-      <div class="bot">${seahorses(e.score)}${srcLinks(e.sources, 1)}</div></article>`;
+      <div class="bot">${seahorses(e.score, "", true)}${srcLinks(e.sources, 1)}</div></article>`;
   }).join("");
 
   /* ---------- seahorse legend ---------- */
-  $("#legend").innerHTML = CONFIG.tiers.map((t) => `<div class="tier">${seahorses(t.n)}<b>${esc(t.label)}</b><p>${esc(t.text)}</p></div>`).join("");
+  // one meter, left to right: less queer to more queer
+  $("#legend").innerHTML = CONFIG.tiers.slice().sort((a, b) => a.n - b.n).map((x) =>
+    `<div class="tier t${x.n}"><i class="seg"></i>${seahorses(x.n, "", true)}<b>${esc(x.label)}</b><p>${esc(x.text)}</p></div>`).join("");
+  $("#legend").insertAdjacentHTML("beforebegin", `<div class="meter-ends" aria-hidden="true"><span>← ${t("Less queer", "Menos queer")}</span><span>${t("More queer", "Más queer")} →</span></div>`);
 
   /* ---------- the directory ---------- */
   const order = CONFIG.sections;
   const counts = {};
   live.forEach((e) => (counts[e.section] = (counts[e.section] || 0) + 1));
   let active = "";
-  $("#chips").innerHTML = [`<button class="chip" data-s="" aria-pressed="true">Everything<span class="c">${live.length}</span></button>`]
-    .concat(order.filter((s) => counts[s]).map((s) => `<button class="chip" data-s="${esc(s)}" aria-pressed="false">${esc(s)}<span class="c">${counts[s]}</span></button>`)).join("");
+  $("#chips").innerHTML = [`<button class="chip" data-s="" aria-pressed="true">${t("Everything", "Todo")}<span class="c">${live.length}</span></button>`]
+    .concat(order.filter((s) => counts[s]).map((s) => `<button class="chip" data-s="${esc(s)}" aria-pressed="false">${esc(L(s))}<span class="c">${counts[s]}</span></button>`)).join("");
   const hoodCount = {};
   live.forEach((e) => { if (e.area) hoodCount[e.area] = (hoodCount[e.area] || 0) + 1; });
-  $("#hood").innerHTML += (CONFIG.areas || []).filter((a) => hoodCount[a]).map((a) => `<option value="${esc(a)}">${esc(a)} (${hoodCount[a]})</option>`).join("");
+  $("#hood").innerHTML += (CONFIG.areas || []).filter((a) => hoodCount[a]).map((a) => `<option value="${esc(a)}">${esc(L(a))} (${hoodCount[a]})</option>`).join("");
   $("#dir-kicker").textContent = CONFIG.dir_kicker;
 
   function card(e) {
-    const where = [e.venue_label && e.venue_label !== e.name ? e.venue_label : "", e.address, e.neighborhood || e.area].filter(Boolean).join(" · ");
-    return `<article class="card"><div class="top"><h4>${esc(e.name)}</h4>${seahorses(e.score, e.score_reason)}</div>
+    const area = e.area && !fz(e.address).includes(fz(e.area)) && !fz(e.address).includes(fz(L(e.area))) ? L(e.area) : "";
+    const where = [e.venue_label && e.venue_label !== e.name ? e.venue_label : "", e.address, area].filter(Boolean).join(" · ");
+    // a place (a beach, a village) is never "unconfirmed"; a business is, only with a reason a reader can check
+    const placeLike = /\b(beach|playa|village|pueblo|island|isla|cove|waterfall|cascada|botanical|parque|park|malec[oó]n|plaza|bay|bah[ií]a)\b/i.test(e.name) &&
+      !/\b(club|bar|hotel|restaurant|cantina|caf[eé]|spa|resort|grill|tours?)\b/i.test(e.name);
+    const unvWhy = e.unv_reason || "";
+    const tags = (e.obscure ? `<span class="tag cutt">${t("Deep cut", "Joya escondida")}</span>` : "") +
+      (e.status === "unverified" && !placeLike && unvWhy ? `<button type="button" class="tag unv" aria-expanded="false" data-why="${esc(unvWhy)}">${t("Unconfirmed", "Sin confirmar")}</button>` : "") +
+      (e.status === "moved" ? `<span class="tag unv">${t("Moved", "Se mudó")}</span>` : "");
+    return `<article class="card"><div class="top"><span class="sec">${esc(L(e.section))}</span>${seahorses(e.score, e.score_reason, true)}</div>
+      <h4>${esc(e.name)}</h4>
       ${where ? `<div class="where">${esc(where)}</div>` : ""}${e.when ? `<div class="when">${esc(e.when)}</div>` : ""}
       ${e.day_pass ? `<div class="dp">${esc(e.day_pass)}</div>` : ""}
       <p>${esc(brief(e.description, 230))}</p>${ownLinks(e)}
-      <div class="foot"><span class="tag">${esc(e.section)}</span>${e.obscure ? '<span class="tag cutt">Deep cut</span>' : ""}
-      ${e.status === "unverified" ? '<span class="tag unv" title="${esc(e.unv_reason || "Listings are thin or out of date.")}">Unconfirmed</span>' : ""}
-      ${e.status === "moved" ? '<span class="tag unv">Moved</span>' : ""}${srcLinks(e.sources, 2)}</div></article>`;
+      <div class="foot">${tags}${srcLinks(e.sources, 2)}</div></article>`;
   }
-  let shown = 30;
+  const PAGE = innerWidth < 700 ? 10 : 24;
+  let shown = PAGE;
   function render() {
     const q = $("#q").value.trim().toLowerCase(), hood = $("#hood").value, min = +$("#minsh").value;
     const deep = $("#deeponly").checked;
     const rows = live.filter((e) => (!active || e.section === active) && (!hood || e.area === hood) && e.score >= min &&
       (!deep || e.obscure) &&
-      (!q || [e.name, e.description, e.when, e.neighborhood, e.area, e.day_pass, e.address, e.section, e.subcategory].join(" ").toLowerCase().includes(q)));
+      (!q || [e.name, e.description, e.when, e.neighborhood, e.area, L(e.area), e.day_pass, e.address, e.section, L(e.section), e.subcategory].join(" ").toLowerCase().includes(q)));
     rows.sort((a, b) => order.indexOf(a.section) - order.indexOf(b.section) || b.score - a.score || (a.status === "unverified") - (b.status === "unverified") || a.name.localeCompare(b.name));
     if (!active && !q) { // deal sections like cards so the first screen isn't all bars
       const piles = order.map((s) => rows.filter((e) => e.section === s));
@@ -178,36 +433,51 @@
       for (let k = 0; dealt.length < rows.length; k++) piles.forEach((p) => p[k] && dealt.push(p[k]));
       rows.splice(0, rows.length, ...dealt);
     }
-    $("#grid").innerHTML = rows.length ? rows.slice(0, shown).map(card).join("") : `<div class="empty">Nothing matches. Loosen a filter.</div>`;
+    $("#grid").innerHTML = rows.length ? rows.slice(0, shown).map(card).join("") : `<div class="empty">${t("Nothing matches. Loosen a filter.", "Nada coincide. Quita algún filtro.")}</div>`;
     $("#more").hidden = rows.length <= shown;
-    $("#more").textContent = `Show more (${rows.length - shown} left)`;
+    $("#more").textContent = t(`Show more (${rows.length - shown} left)`, `Ver más (quedan ${rows.length - shown})`);
   }
   $("#chips").addEventListener("click", (ev) => {
     const b = ev.target.closest(".chip"); if (!b) return;
-    active = b.dataset.s; shown = 30;
+    active = b.dataset.s; shown = PAGE;
     document.querySelectorAll("#chips .chip").forEach((c) => c.setAttribute("aria-pressed", c === b ? "true" : "false"));
     render();
   });
-  ["#q", "#hood", "#minsh", "#deeponly"].forEach((s) => $(s).addEventListener("input", () => { shown = 30; render(); }));
-  $("#more").addEventListener("click", () => { shown += 30; render(); });
+  ["#q", "#hood", "#minsh", "#deeponly"].forEach((s) => $(s).addEventListener("input", () => { shown = PAGE; render(); }));
+  $("#more").addEventListener("click", () => { shown += PAGE; render(); });
+  $("#grid").addEventListener("click", (ev) => { // "Unconfirmed" opens its reason in place
+    const t = ev.target.closest(".tag.unv[data-why]"); if (!t) return;
+    const card = t.closest(".card"), had = card.querySelector(".unv-why");
+    if (had) { had.remove(); t.setAttribute("aria-expanded", "false"); return; }
+    const p = document.createElement("p"); p.className = "unv-why"; p.textContent = t.dataset.why;
+    card.querySelector(".foot").before(p); t.setAttribute("aria-expanded", "true");
+  });
   render();
 
   /* ---------- deep cuts: numbered, each with why it's here ---------- */
-  $("#deepgrid").innerHTML = CONFIG.deep_picks.filter((p) => byId[p.id]).map((p, k) => {
+  $("#deepgrid").innerHTML = CONFIG.deep_picks.filter((p) => byId[p.id] && byId[p.id].kind !== "history").map((p, k) => {
     const e = byId[p.id];
+    // a sentence that shares three telling words (or numbers) with the headline, or half its words, is a repeat
+    const toks = (x) => new Set(fz(x).split(" ").filter((w) => w.length > 4 || /^\d{2,}$/.test(w)));
+    const said = toks(p.why + " " + e.name);
+    const fresh = (String(e.description || "").match(/[^.!?]+[.!?]+(\s|$)/g) || []).filter((sn) => {
+      const w = [...toks(sn)], sh = w.filter((x) => said.has(x)).length;
+      return !(sh >= 3 || (w.length && sh / w.length >= 0.45));
+    }).join("").trim();
+    const det = brief(fresh, 210);
     return `<article class="cut"><span class="n">${String(k + 1).padStart(2, "0")}</span><div><h4>${esc(e.name)}</h4>
-      <p class="why">${esc(p.why)}</p><p class="det">${esc(brief(e.description, 210))}</p><div class="row">${seahorses(e.score)}${srcLinks(e.sources, 2)}</div></div></article>`;
+      <p class="why">${esc(p.why)}</p>${det ? `<p class="det">${esc(det)}</p>` : ""}<div class="row">${seahorses(e.score)}${srcLinks(e.sources, 2)}</div></div></article>`;
   }).join("");
 
   /* ---------- the season calendar ---------- */
   const upcoming = (e) => (e.kind === "annual_event" || e.kind === "dated_event") && e.status !== "closed" && e.status !== "moved" && e.status !== "dormant" &&
-    e.date_start && (e.date_end || e.date_start) >= CONFIG.preview_date;
+    e.date_start && (e.date_end || e.date_start) >= CONFIG.week_start;
   const ann = DATA.filter(upcoming).sort((a, b) => a.date_start.localeCompare(b.date_start));
   let cal = "", lastM = "";
   for (const e of ann) {
-    const d = parseISO(e.date_start), m = `${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+    const d = parseISO(e.date_start), m = `${cap(MONTHS[d.getUTCMonth()])} ${d.getUTCFullYear()}`;
     if (m !== lastM) { cal += `<div class="cal-m">${m}</div>`; lastM = m; }
-    const end = e.date_end && e.date_end !== e.date_start ? `<br>to ${fmtShort(parseISO(e.date_end))}` : "";
+    const end = e.date_end && e.date_end !== e.date_start ? `<br>${t("to", "al")} ${fmtShort(parseISO(e.date_end))}` : "";
     cal += `<div class="cal-i"><div class="d">${fmtShort(d)}${end}</div><div><h4>${esc(e.name)}</h4><p>${esc(e.description)}</p><div class="row">${seahorses(e.score)}${srcLinks(e.sources, 2)}</div></div></div>`;
   }
   const MO = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
@@ -217,16 +487,25 @@
     const i = (MO.indexOf(m[2].toLowerCase()) - new Date(CONFIG.today || Date.now()).getMonth() + 12) % 12;
     return i + ({ early: 0, mid: 0.3, late: 0.6 }[(m[1] || "").toLowerCase()] ?? 0.3);
   };
-  const tba = DATA.filter((e) => e.kind === "annual_event" && e.status === "active" && !upcoming(e)).sort((a, b) => moKey(a.when) - moKey(b.when) || b.score - a.score || a.name.localeCompare(b.name));
+  const tba = DATA.filter((e) => e.kind === "annual_event" && e.status === "active" && !upcoming(e) && !e.just_past).sort((a, b) => moKey(a.when_en || a.when) - moKey(b.when_en || b.when) || b.score - a.score || a.name.localeCompare(b.name));
   if (tba.length) {
     const gutter = (w) => { // a short label for the date column; the full note goes in the body
       const m = moMatch(w);
-      return m ? `${m[1] ? m[1] + " " : ""}${m[2]}` : "TBA";
+      if (m && ES) return `${m[1] ? { early: "inicios de", mid: "mediados de", late: "fines de" }[m[1].toLowerCase()] + " " : ""}${["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"][MO.indexOf(m[2].toLowerCase())]}`;
+      return m ? `${m[1] ? m[1] + " " : ""}${m[2]}` : t("TBA", "Por confirmar");
     };
-    cal += `<div class="cal-m">Every year, next date not posted yet</div>` + tba.map((e) => `<div class="cal-i"><div class="tba">${esc(gutter(e.when))}</div>
+    cal += `<div class="cal-m">${t("Every year, next date not posted yet", "Cada año, todavía sin fecha nueva")}</div>` + tba.map((e) => `<div class="cal-i"><div class="tba">${esc(gutter(e.when_en || e.when))}</div>
       <div><h4>${esc(e.name)}</h4>${e.when ? `<div class="wh">${esc(e.when)}</div>` : ""}<p>${esc(e.description)}</p><div class="row">${seahorses(e.score)}${srcLinks(e.sources, 2)}</div></div></div>`).join("");
   }
   $("#cal").innerHTML = cal;
+  const calHeads = () => { // a month heading shows only while one of its events does
+    let head = null, seen = false;
+    [...$("#cal").children].forEach((el) => {
+      if (el.classList.contains("cal-m")) { if (head) head.hidden = !seen; head = el; seen = false; } else if (!el.hidden) seen = true;
+    });
+    if (head) head.hidden = !seen;
+  };
+  fold($("#cal"), ".cal-i", 12, t("Show the whole season", "Ver toda la temporada"), calHeads);
 
   /* ---------- history + last call ---------- */
   const hist = DATA.filter((e) => e.kind === "history").sort((a, b) => (a.year || 9999) - (b.year || 9999));
@@ -234,18 +513,25 @@
     const y = e.year_label || e.when || "";
     return `<div class="hi"><div class="y${y.length > 6 ? " sm" : ""}">${esc(y)}</div><div><h4>${esc(e.name)}</h4><p>${esc(e.description)}</p>${srcLinks(e.sources, 2)}</div></div>`;
   }).join("");
-  const closed = DATA.filter((e) => (e.status === "closed" || e.status === "dormant") && e.kind !== "history")
-    .sort((a, b) => (a.status === "dormant") - (b.status === "dormant") || a.name.localeCompare(b.name));
   const closedYear = (e) => {
-    const t = e.description || "";
-    const m = t.match(/(?:clos\w*|ended|shut\w*|seized|until|to)\D{0,30}?((?:19|20)\d\d)(s?)/i) || t.match(/((?:19|20)\d\d)(s?)(?!.*(?:19|20)\d\d)/);
+    // a phone number is not a year ("(322) 224-1974"), and neither is the year a place opened ("opened in 2009")
+    const tx = String(e.description_en || e.description || "").replace(/\(?\d{3}\)?[\s.-]*\d{3}[\s.-]\d{4}/g, "")
+      .replace(/\b(?:open\w*|found\w*|start\w*|launch\w*|since|began)\b\D{0,20}?(?:19|20)\d\d/gi, "");
+    const m = tx.match(/(?:clos\w*|ended|shut\w*|seized|until|to)\D{0,30}?((?:19|20)\d\d)(s?)/i) || tx.match(/((?:19|20)\d\d)(s?)(?!.*(?:19|20)\d\d)/);
     return m ? m[1] + (m[2] || "") : "";
   };
+  const lastYear = (e) => (e.status === "dormant" ? String(e.last_heard || "").match(/(?:19|20)\d\d/) : closedYear(e).match(/(?:19|20)\d\d/)) || ["0"];
+  const closed = DATA.filter((e) => (e.status === "closed" || e.status === "dormant") && e.kind !== "history")
+    .sort((a, b) => +lastYear(b)[0] - +lastYear(a)[0] || a.name.localeCompare(b.name));
   $("#closed").innerHTML = closed.map((e) => e.status === "dormant"
-    ? `<div class="hi"><div class="y dim">${esc(e.last_heard)}</div>
-    <div><h4>${esc(e.name)}</h4><p class="lh">Last heard of in ${esc(e.last_heard)}; nothing newer turned up.</p><p>${esc(e.description)}</p>${srcLinks(e.sources, 2)}</div></div>`
-    : `<div class="hi"><div class="y${closedYear(e) ? "" : " dim"}">${esc(closedYear(e) || "Closed")}</div>
+    ? `<div class="hi"><div class="y dim">${esc(e.last_heard || t("Quiet", "Sin noticias"))}</div>
+    <div><h4>${esc(e.name)}</h4>${e.last_heard ? `<p class="lh">${t(`Last heard of in ${esc(e.last_heard)}; nothing newer turned up.`, `Lo último que se supo fue en ${esc(e.last_heard)}; no apareció nada más reciente.`)}</p>` : `<p class="lh">${t("Nothing recent turned up.", "No apareció nada reciente.")}</p>`}<p>${esc(e.description)}</p>${srcLinks(e.sources, 2)}</div></div>`
+    : `<div class="hi"><div class="y${closedYear(e) ? "" : " dim"}">${esc(closedYear(e) || t("Closed", "Cerró"))}</div>
     <div><h4>${esc(e.name)}</h4><p>${esc(e.description)}</p>${srcLinks(e.sources, 2)}</div></div>`).join("");
+
+  fold($("#hist"), ".hi", 8, t("Show the whole story", "Ver toda la historia"));
+  fold($("#closed"), ".hi", 8, t("Show every last call", "Ver todos los cierres"));
+  fold($("#deepgrid"), ".cut", 10, t("Show all the deep cuts", "Ver todas las joyas"));
 
   /* ---------- sources ---------- */
   $("#src-kicker").textContent = CONFIG.src_kicker;
@@ -256,6 +542,7 @@
     <a href="${esc((CONFIG.feed_urls || {})[h] || "https://" + h + "/")}" target="_blank" rel="noopener">${esc(nameFor(h))}<small>${esc(h)}</small></a><b>${n}</b></div>`).join("");
   $("#dirsrc").innerHTML = SOURCES.slice().sort((a, b) => a.name.localeCompare(b.name)).map((s) =>
     `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}<span>${esc(host(s.url))}</span></a>`).join("");
+  fold($("#dirsrc"), "a", 12, t("Show every source", "Ver todas las fuentes"));
 
   /* ---------- back to top, once the hero is out of view ---------- */
   const tt = $("#totop");

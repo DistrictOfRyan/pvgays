@@ -15,6 +15,7 @@ sys.path.insert(0, BASE)
 import week as WK  # noqa: E402
 import picks as PK  # noqa: E402
 import areas as AR  # noqa: E402
+import es as ES  # noqa: E402
 SECTIONS = ["Bars & clubs", "Shows, cabaret & live music", "Beaches & pool parties", "Stays & day passes", "On the water",
             "Outdoors & active", "Arts & culture", "Food & brunch", "Wellness", "Women, trans & nonbinary",
             "Community, health & groups", "Charity & fundraisers", "Pride, festivals & big weekends", "Shops & makers"]
@@ -26,6 +27,35 @@ def rd(*p):
 
 def js(obj):
     return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+
+
+def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92):
+    """Papel picado for the page: the same flag as the weekly cards (zigzag band, cut-out star, two dots,
+    toothed hem), strung in swags the way they hang over the Zona Romantica's streets. Each flag is
+    cut with a mask, so the sky shows through the holes."""
+    import math
+    FW, FH, T = 76, 78, 7
+    body = f"M0,0 L{FW},0 " + " ".join(f"L{FW * k / 10:.1f},{FH - (T if k % 2 else 0)}" for k in range(10, -1, -1)) + " Z"
+    zig = "".join(f'<path d="M{6 + k * 64 / 7:.2f},7 l{32 / 7:.2f},7 l{32 / 7:.2f},-7 Z"/>' for k in range(7))
+    cx, cy = FW / 2, 40
+    star = (f'<rect x="{cx - 11}" y="{cy - 11}" width="22" height="22"/>'
+            f'<rect x="{cx - 11}" y="{cy - 11}" width="22" height="22" transform="rotate(45 {cx} {cy})"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="5" fill="#fff"/><circle cx="{cx}" cy="{cy}" r="2"/>')
+    dots = f'<circle cx="{cx - 25}" cy="{cy}" r="2.6"/><circle cx="{cx + 25}" cy="{cy}" r="2.6"/>'
+    mask = (f'<mask id="{prefix}m" maskUnits="userSpaceOnUse" x="-2" y="-2" width="{FW + 4}" height="{FH + 4}">'
+            f'<rect x="-2" y="-2" width="{FW + 4}" height="{FH + 4}" fill="#fff"/><g fill="#000">{zig}{star}{dots}</g></mask>')
+    sag = lambda x: base + droop * math.sin(math.pi * ((x % period) / period))
+    string = "M" + " L".join(f"{x},{sag(x):.1f}" for x in range(0, W + 1, 8))
+    n = int(W // step)
+    off = (W - n * step) / 2
+    flags = []
+    for i in range(n):
+        xc = off + i * step + step / 2
+        col = "var(--pink)" if i % 2 == 0 else "var(--cream)"
+        flags.append(f'<g transform="translate({xc - FW / 2:.1f} {sag(xc) - 3:.1f})"><g class="flag" style="--i:{i}">'
+                     f'<use href="#{prefix}b" mask="url(#{prefix}m)" fill="{col}"/></g></g>')
+    return (f'<svg class="papel" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">'
+            f'<defs><path id="{prefix}b" d="{body}"/>{mask}</defs><path class="pp-string" d="{string}"/>{"".join(flags)}</svg>')
 
 
 def main():
@@ -43,6 +73,7 @@ def main():
     NOTE = re.compile(r"\s*\((?:older listing[^)]*|[A-Z][a-z]{2,8}\.? \d{4} run)\)")
     # Editor's working notes that read as a to-do list to a visitor, rewritten in the reader's voice.
     REWRITE = [
+        (r"\(symbol '\$' as published, currency not stated\)", "(currency not stated)"),
         (r";\s*check for December dates", "; December dates not posted yet"),
         (r";\s*no article confirms it is a rename", ""),
         (r";?\s*price conflicting in the source", "; prices vary by listing"),
@@ -61,7 +92,66 @@ def main():
         (r"Hours conflict across listings, so confirm\.", "Listings give different hours."),
         (r", so confirm the 2027 date and route\.", "; the 2027 date and route aren't posted yet."),
         (r" per one guide\.", ", according to one guide."),
+        (r"Address overlaps with an Out & About listing for ([^,.]+), so verify\.?", r"One listing gives it the same address as \1."),
+        (r",? so verify\.?$", "."),
+        (r"\bper posters seen in (\w+ \d{4})", r"on posters from \1"),
+        (r"\s+per (?:an? |the |one )?(?:(?:[A-Z][a-z]+\.? )?\d{4} )?(?:guide|article|listing|launch|site|posters?)\b", ""),
+        (r"\s+per (?:the )?(?:listing|site)\b", ""),
+        (r"\bZona Romantica\b", "Zona Romántica"),
+        (r"\bMXN\s?(\d[\d,]*)\b", r"$\1 MXN"),
+        (r";\s*Bearadise runs several editions", ""),
+        (r"\s*\(just ended\)", ""),
+        (r"\s*No 20\d\d program (?:was )?found\.?", ""),
+        (r"\b(\d{1,2})-(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (20\d\d)\b", r"\3 \1 to \2, \4"),
+        (r"\b(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (20\d\d)\b", r"\2 \1, \3"),
+        (r"\s*\(listed on GayGuide[^)]*\)", ""),
+        (r"\b(\d{1,2})-(\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December)\b(?!,? 20)", r"\3 \1 to \2"),
+        (r"\b(Early|Mid|Late) (January|February|March|April|May|June|July|August|September|October|November|December) (20\d\d) edition listed", r"\1 \2 \3"),
+        (r"In festival run as of [^;]*;\s*no release date", "Playing film festivals; no release date yet"),
+        (r"Banderas News calls (20\d\d) the second consecutive year", r"\1 was its second year running"),
+        (r",? per the city council vote,", " by city council vote"),
+        (r"\bAmpas\b", "Amapas"),
     ]
+    # Doubt and provenance belong in the research CSV, not on the page (third design review, 2026-12-11). A clause or
+    # sentence whose point is "we could not confirm this" is dropped; the fact a visitor needs stays.
+    DOUBT = re.compile(r"(?i)snippet|\bunconfirmed\b|\bnot (?:been )?confirmed\b|\bnot found\b|\bawaiting\b|\bconflicts?\b|"
+                       r"already ended|almost certainly stale|no source found|weak directory|evidence is from|\bnot given\b|"
+                       r"not captured|no search results|likely long defunct|only a 20\d\d source|\bstatus not\b|"
+                       r"listed the same way in|current activity\b|search summar|sources? differ|differ by source|"
+                       r"varies by source|conflicting|\bnot seen\b|\bwas found\b|\bwere found\b|status unknown|"
+                       r"possibly outdated|older (?:sources|listings?)|one listing says|another listing|other sources|"
+                       r"some sources|\bone source\b|treat as provisional|no evidence found|per banner|planned opening|"
+                       r"\bper (?:two|several|older|search)\b")
+    def scrub(v):
+        v = clean(v)
+        v = re.sub(r"\s*\([^()]*\)", lambda m: "" if DOUBT.search(m.group(0)) else m.group(0), v)
+        v = re.sub(r"\s*\bper (?:a|an|the|one|two|its|Out|search|older|listing|[A-Z][\w&/]*)\b[^.;,)]*", "", v)  # "per Atmosfy"
+        v = re.sub(r"\(\s*\)", "", v)
+        out = []
+        for sent in re.split(r"(?<=[.!?])\s+", v):
+            end = "." if re.search(r"[.!?]$", sent) else ""
+            parts = []
+            for part in re.split(r"\s*;\s*", sent.rstrip(".!? ") if end else sent):
+                cl = part.split(", ")
+                if DOUBT.search(cl[0]):
+                    continue
+                parts.append(", ".join([cl[0]] + [c for c in cl[1:] if not DOUBT.search(c)]))
+            t = "; ".join(x for x in parts if x.strip()).strip()
+            if t:
+                out.append(t[0].upper() + t[1:] + end)
+        return re.sub(r"\s{2,}", " ", " ".join(out)).strip()
+    # one spelling per place: Spanish accents and the venue aliases the review found split three ways
+    ACCENTS = [(r"\bMalecon\b", "Malecón"), (r"\bLazaro Cardenas\b", "Lázaro Cárdenas"), (r"\bPulpito\b", "Púlpito"),
+               (r"\bBucerias\b", "Bucerías"), (r"\bCupula\b", "Cúpula"), (r"\bCallejon\b", "Callejón"),
+               (r"\bAnonimo\b", "Anónimo"), (r"\bGomez\b", "Gómez"), (r"\bLas Mas\b", "Las Más"), (r"\bMunecas\b", "Muñecas"),
+               (r"\bSonador\b", "Soñador"), (r"\bBahia\b", "Bahía"), (r"\bGaleria\b", "Galería"), (r"\bHistorico\b", "Histórico"),
+               (r"\bRomantic Zone\b", "Zona Romántica"), (r"\bZona Romantica\b", "Zona Romántica"), (r"\bAna Lomeli\b", "Ana Lomelí"),
+               (r"\bVallarta Gay \+ ", "Vallarta Gay+ "), (r"\bDiablos and Daddies\b", "Diablos & Daddies"),
+               (r"\bStuds\b", "STUDS"), (r"\bEscenicos\b", "Escénicos"), (r"\bCardenas\b", "Cárdenas")]
+    def accent(v):
+        for a, b in ACCENTS:
+            v = re.sub(a, b, v)
+        return v
     def clean(v):
         for a, b in REWRITE:
             v = re.sub(a, b, v)
@@ -72,12 +162,20 @@ def main():
     sources = [{"name": s.get("name", ""), "url": s.get("url", "")} for s in sources]  # the page shows name + host only
     for e in data:  # nine real areas instead of 27 labels; research notes never reach the page
         e["name"] = NAME_FIX.get(e["id"], e["name"])
-        for f in ("description", "when", "price", "unv_reason"):
+        for f in ("description", "when", "price", "unv_reason", "score_reason", "queer_level_reason"):
             if isinstance(e.get(f), str):
-                e[f] = clean(e[f])
+                e[f] = clean(e[f]) if f == "unv_reason" else scrub(e[f])
+        for f in ("name", "address", "description", "when", "venue_label", "area", "day_pass", "unv_reason", "score_reason"):
+            if isinstance(e.get(f), str):
+                e[f] = accent(e[f])
         if isinstance(e.get("price"), str):
             e["price"] = _mw.price_fmt(e["price"])
-        e["neighborhood"] = _mw.hood(e.get("neighborhood") or "", e.get("address") or "")
+        e["neighborhood"] = e.get("area") or ""  # the directory filter's own vocabulary, so a card and the filter agree
+        for f in ("area", "address", "name", "day_pass"):  # one spelling of the neighborhood everywhere
+            if isinstance(e.get(f), str):
+                e[f] = re.sub(r"\bZona Romantica\b", "Zona Romántica", e[f])
+        if isinstance(e.get("day_pass"), str):  # never "Day pass: Day pass from ..." (2026-12-11 review)
+            e["day_pass"] = _mw.price_fmt(re.sub(r"(?i)^day pass:\s*(?=day pass\b)", "", e["day_pass"]))
         for f in ("address", "when", "description", "name", "price"):
             if isinstance(e.get(f), str):
                 e[f] = NOTE.sub("", e[f]).strip()
@@ -89,7 +187,103 @@ def main():
                 mo = MONTHS.index(m.group(1)[:3].lower()) + 1
                 e["date_start"] = f"{m.group(4)}-{mo:02d}-{int(m.group(2)):02d}"
                 e["date_end"] = f"{m.group(4)}-{mo:02d}-{int(m.group(3) or m.group(2)):02d}"
+    import datetime as _dt
+    WS = WK.window()[0]
+    MONS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+    FULLDATE = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (\d{1,2}),? (20\d\d)")
+    FIXED = re.compile(r"(?i)\b(?:(\d{1,2}) (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*|"
+                       r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* (\d{1,2}))\b,? (?:each year|every year|annually|yearly)")
+    INTO = re.compile(r"(?i)\b(?:into|through|until|to) (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* (\d{1,2})\b")
+    for e in data:
+        one_date = e.get("kind") == "recurring_event" and re.match(
+            r"(?i)^(mon|tues|wednes|thurs|fri|satur|sun)day,? (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* \d", e.get("when") or "")
+        if (e.get("kind") != "annual_event" and not one_date) or e.get("status") != "active":
+            continue
+        if e.get("date_start") and (e.get("date_end") or e["date_start"]) >= WS.isoformat():
+            continue
+        text = (e.get("when") or "") + " " + (e.get("description") or "")
+        fut = sorted(_dt.date(int(y), MONS.index(m[:3].lower()) + 1, int(d)).isoformat()
+                     for m, d, y in FULLDATE.findall(text) if int(d) <= 31)
+        fut = [x for x in fut if x >= WS.isoformat()]
+        if fut:
+            e["date_start"] = e["date_end"] = fut[0]
+            continue
+        m = FIXED.search(text)
+        if m:
+            mo = MONS.index((m.group(2) or m.group(3))[:3].lower()) + 1
+            dd = int(m.group(1) or m.group(4))
+            nxt = _dt.date(WS.year, mo, dd)
+            if nxt < WS:
+                nxt = _dt.date(WS.year + 1, mo, dd)
+            e["date_start"] = e["date_end"] = nxt.isoformat()
+            continue
+        m = INTO.search(e.get("when") or "")
+        if m:  # it ran up to a date that has just gone by: not "next date not posted", just over for this year
+            last = _dt.date(WS.year, MONS.index(m.group(1)[:3].lower()) + 1, int(m.group(2)))
+            if 0 <= (WS - last).days <= 60:
+                e["just_past"] = True
+    byid = {e["id"]: e for e in data}
+    # "New Year's Week at STUDS runs Saturday Dec 26 to Friday Jan 1 (2026-27)": the record still carried last year's dates
+    if "studs-new-year-s-week-festival" in byid:
+        byid["studs-new-year-s-week-festival"].update(date_start="2026-12-26", date_end="2027-01-01")
+    # Bearadise MX's own record: "Bearadise Beach: Thu Jan 28 2027, boat 3:00 pm"
+    if "bearadise-beach-at-las-caletitas" in byid:
+        byid["bearadise-beach-at-las-caletitas"].update(date_start="2027-01-28", date_end="2027-01-28", when="Thursday January 28, 2027, boat at 3pm")
+    # one Trans Day of Visibility entry: the walk record already names the march, the photo show and the crosswalk
+    tdv_m, tdv_w = byid.get("trans-day-of-visibility-march-and-presencias-exhibit"), byid.get("trans-day-of-visibility-walk-and-painted-crosswalk")
+    if tdv_m and tdv_w:
+        tdv_w["sources"] = list(dict.fromkeys((tdv_w.get("sources") or []) + (tdv_m.get("sources") or [])))
+        tdv_w["description"] = tdv_w["description"].replace("Colectivo Diverso and the PV Ballroom Community", "Colectivo Diverso, VGCC and the PV Ballroom Community")
+        tdv_m["status"] = "merged"
+    # one municipal Sexual Diversity Office: three records described the same city office (2026-12-11 review)
+    sdo, sdo_park, sdo_desk = (byid.get("sexual-diversity-office-municipal"), byid.get("municipal-office-of-sexual-diversity-oficina-de-diversidad-s"),
+                               byid.get("municipal-sexual-diversity-office-clinic-lazaro-cardenas-park"))
+    if sdo and sdo_park and sdo_desk:
+        sdo.update(
+            name="Municipal Office of Sexual Diversity (Oficina de Diversidad Sexual)", address=sdo_park["address"],
+            neighborhood=sdo_park["neighborhood"], area=sdo_park.get("area") or sdo.get("area"), when=sdo_park["when"], price="Free",
+            obscure=False,
+            description=("City office created by council reform on December 18, 2024, now in Lazaro Cardenas Park. It gives free legal "
+                         "advice, psychological support, tourist information and tips on LGBTQ+ friendly businesses, and runs a health "
+                         "desk with private consultation rooms, a small lab for basic tests and an on-site doctor. Headed by Carlos "
+                         "Plascencia, formerly secretary of the Diversity Council and public relations director of Vallarta Pride (earlier "
+                         "reports named Hector Ramirez Betancourt); coordinator Livier Rico."),
+            sources=list(dict.fromkeys((sdo.get("sources") or []) + (sdo_park.get("sources") or []) + (sdo_desk.get("sources") or []))))
+        sdo_park["status"] = sdo_desk["status"] = "merged"
+    # a "recurring" listing that names one date ("Saturday May 23") is a yearly event, so it goes to the calendar, not the directory
+    for e in data:
+        if e.get("kind") == "recurring_event" and re.match(r"(?i)^(mon|tues|wednes|thurs|fri|satur|sun)day,? (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* \d", e.get("when") or ""):
+            e["kind"] = "annual_event"
+    data = [e for e in data if e.get("status") != "merged"]  # a merged record lives on inside the one it was folded into
     week = json.loads(rd("data", "week_events.json"))
+    PLACE_KINDS = {"venue", "business", "organization", "org", "experience"}
+    DIRAREA = {}
+    for e in data:
+        if e.get("kind") in PLACE_KINDS and e.get("area") and e.get("status") not in ("closed", "merged"):
+            DIRAREA.setdefault(AR.fold(re.sub(r"\s*\(.*?\)", "", e["name"])), e["area"])
+    VENUE_CANON = {"pez luna": ("Pez Luna Restaurante", "La Vena")}  # the event of the week's venue, one name everywhere
+    def dir_area(venue):
+        k = AR.fold(venue)
+        if len(k) < 5:
+            return ""
+        if k in DIRAREA:
+            return DIRAREA[k]
+        hits = [a for n, a in DIRAREA.items() if n.startswith(k + " ") or k.startswith(n + " ")]
+        return hits[0] if len(set(hits)) == 1 else ""
+    for ev in week:
+        canon = VENUE_CANON.get(AR.fold(ev.get("venue") or ""))
+        if canon:
+            ev["venue"], ev["address"] = canon[0], ev.get("address") or canon[1]
+        ev["description"] = scrub(ev.get("description") or "")
+        for f in ("title", "venue", "address", "description", "price"):
+            if isinstance(ev.get(f), str):
+                ev[f] = accent(ev[f])
+        ev["neighborhood"] = accent(dir_area(ev.get("venue") or "") or AR.area_for("", ev.get("address") or "") or
+                                    AR.area_for(ev.get("neighborhood") or "") or AR.area_for(ev.get("venue") or "") or "")
+    for ev in week:  # one spelling of the neighborhood on the page
+        for f in ("description", "title", "venue", "address"):
+            if isinstance(ev.get(f), str):
+                ev[f] = re.sub(r"\bZona Romantica\b", "Zona Romántica", ev[f])
     wstats = json.loads(rd("data", "week_stats.json"))
     import merge_week
     whosts = sorted({re.sub(r"^www\.", "", u.split("/")[2]) for e in week for u in e["sources"]})
@@ -98,7 +292,8 @@ def main():
     wdrag = sum(1 for e in week if e["category"] == "drag")
     wcomm = sum(1 for e in week if e["category"] in ("community", "charity"))
 
-    live = [e for e in data if e["status"] not in ("closed", "dormant") and e["kind"] != "history"]
+    live = [e for e in data if e["status"] not in ("closed", "dormant") and e["kind"] != "history"
+            and e["kind"] not in ("annual_event", "dated_event", "event")]  # events live in the season calendar
     bars = sum(1 for e in live if e["section"] == "Bars & clubs")
 
     PF = PK.load()
@@ -119,6 +314,7 @@ def main():
                 "when": "%s, %s %d · %s" % (d_.strftime("%A"), WK.MONTHS[d_.month - 1], d_.day, ev["time_label"]),
                 "where": ev["venue"], "description": E.get("pitch") or ev["description"], "score": ev["score"],
                 "sources": ev["sources"], "why": E.get("why") or ""}
+    eotw["id"] = E["id"]  # so the agenda row shows the same name as the box
     TODAY = WK.today_pv()
     TODAY_TXT = "%s %d, %d" % (WK.MONTHS[TODAY.month - 1], TODAY.day, TODAY.year)
 
@@ -127,52 +323,80 @@ def main():
         "week_start": WK.week_start().isoformat(),
         "eotw": eotw,
         "sections": SECTIONS,
-        "areas": AR.AREAS,
+        "areas": [accent(a) for a in AR.AREAS],
         "deep_picks": picks["deep"],
         "new_picks": picks["new"],
         "week_categories": merge_week.CATS,
         "tiers": [
-            {"n": 5, "label": "Súper gay", "text": "A gay bar, a drag show, a Pride event, or a space built for the community."},
-            {"n": 4, "label": "Bien queer", "text": "Queer-owned, or a crowd that's mostly queer most nights."},
-            {"n": 3, "label": "Amigable", "text": "LGBTQ+ friendly with a real queer turnout."},
-            {"n": 2, "label": "Abierto", "text": "Welcoming and mixed. You'll be fine, and you might be the only one."},
-            {"n": 1, "label": "General", "text": "No queer angle at all. It's here because it's worth knowing."},
+            {"n": 5, "label": "Totally gay", "text": "A gay bar, a drag show, a Pride event, or a space built for the community."},
+            {"n": 4, "label": "Mostly queer", "text": "Queer-owned, or a crowd that's mostly queer most nights."},
+            {"n": 3, "label": "Queer-friendly", "text": "LGBTQ+ friendly, with a real queer turnout."},
+            {"n": 2, "label": "Mixed crowd", "text": "Welcoming and mixed. You'll be fine, and you might be the only one."},
+            {"n": 1, "label": "Not queer", "text": "No queer angle at all. It's here because it's worth knowing."},
         ],
         "dir_kicker": (f"{len(live)} places across {len({e['section'] for e in live})} sections and "
                        f"{len({e.get('area') for e in live if e.get('area')})} parts of the bay, from Sayulita to Yelapa: "
                        f"bars, resort day passes, beach clubs, support groups and sports leagues. Every card links the page it came from. Unconfirmed means "
-                       f"we couldn't find a 2025 or 2026 listing that proves it's still going; hover the tag for why."),
+                       f"we couldn't find a 2025 or 2026 listing that proves it's still going; tap the tag for the reason."),
         "src_kicker": (f"This week's {len(week)} events were read from {len(whosts)} event calendars. The number beside each "
                        f"is how many of the week's events it listed; {multi} events turned up on two or more, which is how "
                        f"duplicates get caught. The directory draws on {len(sources)} sources, from venue sites to the "
                        f"community center's own pages."),
         "today": TODAY.isoformat(),
+        "day_picks": {d: [{"id": p["id"], "title": p.get("title"), "pitch": p.get("pitch"), "top": bool(p.get("top"))} for p in rows]
+                      for d, rows in (PF.get("days") or {}).items()},
         "feed_names": {"gayguidevallarta.com": "GayGuide Vallarta", "gaypv.com": "GayPV", "showmepv.com": "ShowMe PV",
                        "eventbrite.com": "Eventbrite", "eventbrite.com.mx": "Eventbrite México",
                        "thepalmcabaret.com": "The Palm Cabaret", "coco-cabaret.com": "Coco Cabaret",
                        "bluechairs.com": "Blue Chairs Resort", "act2pv.com": "Act2PV", "cheekypv.com": "Cheeky Pool Club",
                        "allevents.in": "AllEvents", "outandaboutpv.com": "Out & About PV", "meetup.com": "Meetup",
                        "almarresort.com": "Almar Resort", "mantamarvallarta.com": "Mantamar Beach Club",
-                       "instagram.com": "Burly Bottom Designs (Instagram)"},
+                       "instagram.com": "Burly Bottom Designs (Instagram)", "eaglepuertovallarta.com": "Eagle PV",
+                       "blackmirrorpv.com": "Black Mirror", "fareharbor.com": "FareHarbor", "lunaloungebucerias.com": "Luna Lounge Bucerías",
+                       "sailorgay.com": "Sailor Gay", "studsbarpv.com.mx": "STUDS"},
         "feed_urls": {"instagram.com": "https://www.instagram.com/burly_bottom_designs/"},
     }
 
+    win = WK.window()
+    a_, b_ = win[0], win[-1]
+    short = (f"{WK.MONTHS[a_.month - 1][:3]} {a_.day} to " +
+             (f"{b_.day}" if a_.month == b_.month else f"{WK.MONTHS[b_.month - 1][:3]} {b_.day}"))
+    festive = any(d.month == 12 or (d.month == 1 and d.day <= 6) for d in win)
+    STAMP = __import__("datetime").datetime.now().strftime("%Y%m%d%H%M")
+    CARD_FILES = ["cover"] + [d.strftime("%A").lower() for d in win] + ["closing"]
+    CARD_LABELS = ["The cover"] + [d.strftime("%A") for d in win] + ["That's the week"]
+    gallery = "".join(
+        f'<a class="gcard" href="cards/pv-gays-{i + 1:02d}-{f}.png?v={STAMP}" target="_blank" rel="noopener">'
+        f'<img src="cards/pv-gays-{i + 1:02d}-{f}.webp?v={STAMP}" width="540" height="675" loading="lazy" decoding="async" '
+        f'alt="PV Gays card for {WK.label()}: {lab}"><span><b>{lab}</b>{"" if i in (0, 8) else " · " + WK.MONTHS[win[i - 1].month - 1][:3] + " " + str(win[i - 1].day)}</span></a>'
+        for i, (f, lab) in enumerate(zip(CARD_FILES, CARD_LABELS)))
+
     copy = {
+        "PAPEL": papel_svg("pp"),
+        "PAPEL_FOOT": papel_svg("pf", H=120, droop=16, base=8, step=96),
+        "TAGLINE": ("Every drag show, pool party and posada, every week." if festive
+                    else "Every drag show, pool party and bear night, every week."),
+        "DATES_SHORT": short,
+        "GALLERY": gallery,
+        "CARDS_KICKER": ("The cover, one card for each day with its three picks, and the wrap-up. Tap one to open it full size, "
+                         "then save it and send it to the group chat."),
         "SASS": "More than bars. Beaches, boats, the community center, the deep cuts, and yes, the bars.",
         "BUILD_DATE": TODAY_TXT,
         "DATES": WK.label(),
         "WEEK_COUNT": str(len(week)),
         "WEEK_SOURCES": str(len(whosts)),
-        "WEEK_KICKER": (f"Monday's edition: {len(week)} events at {wvenues} venues, {wdrag} of them drag and cabaret and "
-                        f"{wcomm} community, health and fundraising nights. Pick a day, a type, or search."),
-        "WEEK_NOTE": (f"Pulled {WK.MONTHS[TODAY.month - 1]} {TODAY.day} from {len(whosts)} sources: {', '.join(whosts)}. "
+        "WEEK_KICKER": (f"{wdrag} drag and cabaret nights, {wcomm} community, health and fundraising events, and everything "
+                        f"in between. Pick a day for our three and the full list by time of day, or search the whole week."),
+        "WEEK_NOTE": (f"Pulled {WK.MONTHS[TODAY.month - 1]} {TODAY.day} from the {len(whosts)} calendars listed above. "
                       f"{wstats['promo_or_not_queer']} listings were left out because they were hotel deals, sales, or tours "
                       f"and happy hours at places with no queer angle, and {wstats['merged_duplicates']} duplicates were merged. "
-                      f"Seahorses come from the venue's score in the directory; an event at a venue not scored yet gets two "
-                      f"when a gay guide lists it, and five when the event itself is queer by name."),
+                      f"Seahorses start from the venue's score in the directory. Five are kept for drag, parties, bear and women's nights and "
+                      f"events that are queer by name; a regular night at a gay bar gets four, and so does a service like testing or "
+                      f"counseling. An event at a venue not scored yet gets two "
+                      f"when a gay guide lists it."),
         "NEW_KICKER": "The newest names on the scene, each with the date it opened where anyone published one, and the page that announced it.",
         "SCORE_KICKER": ("Every listing gets one to five seahorses for how queer it is, not how good it is. The seahorse "
-                         "is El Caballito, Rafael Zamarripa's boy on a seahorse on the Malecón."),
+                         "is El Caballito, Rafael Zamarripa's boy on a seahorse on the Malecón. Tap any rating on the page to see why it got its number."),
         "SCORE_NOTE": "A low score isn't a knock. Plenty of twos and threes are worth a night out.",
         "DEEP_KICKER": ("What most guides skip: a first gay bar opened by a young lesbian in 1982, a trans flag crosswalk "
                         "the city refreshes every March 31, a pageant inside Independence Day. Each pick says why it's here."),
@@ -195,22 +419,61 @@ def main():
     fixtures = lane.get("nightly", []) if lane.get("week") == START_.isoformat() else []
     def tag_txt(t):
         return " ".join(w.capitalize() if re.fullmatch(r"[A-Z]{3,}", w) else w for w in re.split(r"(\s|-)", t))
-    def hh_row(r):
-        detail = re.sub(r"^happy hour(\s*\+\s*|[,.]\s*|$)", "", r["what"].strip(), flags=re.I).strip()
-        tags = "".join(f'<span class="tag">{_h.escape(tag_txt(t))}</span>' for t in r.get("tags", []))
-        return (f'<div class="hh"><span class="t">{_h.escape(r["time"].lower())}</span><div><b>'
-                f'{_h.escape(" · ".join(r["venues"]))}</b>{tags}'
+    def hh_row(r, tr=lambda x: x):
+        detail = tr(re.sub(r"^happy hour(\s*\+\s*|[,.]\s*|$)", "", r["what"].strip(), flags=re.I).strip())
+        tags = "".join(f'<span class="tag">{_h.escape(tr(tag_txt(t)))}</span>' for t in r.get("tags", []))
+        tm = tr(re.sub(r"(\d{1,2}):00\s*([ap])\.?m\.?", r"\1\2m", r["time"], flags=re.I).lower())
+        return (f'<div class="hh"><span class="t">{_h.escape(tm)}</span><div><b>'
+                f'{_h.escape(" · ".join(accent(v) for v in r["venues"]))}</b>{tags}'
                 + (f'<small>{_h.escape(detail)}</small>' if detail else "") + "</div></div>")
-    every_html, n_hh, n_shows = "", 0, 0
+    every_html, n_hh, n_shows, n_every, EVERY = "", 0, 0, 0, None
     if st:
         def still_on(r):
             m = re.match(r"DEC (\d+)-(\d+)$", r["time"].strip(), re.I)
             return not m or int(m.group(2)) >= START_.day or START_.month != 12
-        hh = sorted([r for r in st["rows"] if r["kind"] == "daily"], key=lambda r: BB.start_time(r["time"]) or "99")
-        shows = [r for r in st["rows"] if r["kind"] == "nightly"]
+        def ends(t):
+            m = re.search(r"-\s*(\d{1,2})(?::(\d\d))?\s*(am|pm)?", t or "", re.I)
+            return (int(m.group(1)) % 12 + (0 if (m.group(3) or "pm").lower() == "am" else 12)) * 60 + int(m.group(2) or 0) if m else 9999
+        def one_each(rows):
+            out = []
+            for r in rows:
+                segs = re.split(r"(?<=\.)\s+", r["what"])
+                for v in r["venues"]:
+                    keep = []
+                    for sg in segs:
+                        m = re.match(r"^([^:]{3,30}):\s*(.+)$", sg)
+                        if m and len(r["venues"]) > 1:
+                            lab = BB.norm(m.group(1))
+                            owner = next((x for x in r["venues"] if BB.norm(x).startswith(lab) or lab.startswith(BB.norm(x))), None)
+                            if owner is not None:
+                                if owner == v:
+                                    keep.append(m.group(2))
+                                continue
+                        keep.append(sg)
+                    out.append(dict(r, venues=[v], what=" ".join(keep)))
+            return out
+        DRINK = re.compile(r"2x1|3x2|\$\d|margarit|cosmo|beer|cerveza|drinks?\b|cocktail|shots?\b", re.I)
+        SHOWY = re.compile(r"show|drag|go-?go|karaoke|music|piano|\bdj\b|bingo|trivia|sports|\bnfl\b|games?\b|dark room|cruising", re.I)
+        nightly = [r for r in st["rows"] if r["kind"] == "nightly"]
+        deals = [r for r in nightly if DRINK.search(r["what"] + " " + " ".join(r.get("tags", []))) and not SHOWY.search(r["what"])]
+        shows = [r for r in nightly if r not in deals]
+        show_bars = {BB.norm(v) for r in shows for v in r["venues"]}
+        hh = []
+        for r in one_each([r for r in st["rows"] if r["kind"] == "daily"]) + deals:
+            if BB.norm(r["venues"][0]) in show_bars:  # its shows are listed once, under shows
+                r = dict(r, what=re.split(r"\s*\+\s*", r["what"])[0])
+            hh.append(r)
+        hh = sorted(hh, key=lambda r: (BB.start_time(r["time"]) or "99", ends(r["time"]), r["venues"][0]))
         shows += [{"time": "nightly" if f["time"].upper() in ("TONIGHT", "TODAY") else f["time"], "venues": f["venues"], "what": f["what"], "tags": []} for f in fixtures]
         know = [r for r in st["rows"] if r["kind"] == "standing" and "burly" not in BB.norm(" ".join(r["venues"])) and still_on(r)]
         n_hh, n_shows = len(hh), len(shows)
+        # "MON-SAT", "MON-FRI", "NOT TUE": not every day, so the kicker counts them apart (2026-12-11 review)
+        PART = re.compile(r"\b(MON|TUE|WED|THU|FRI|SAT|SUN)\s*-\s*(MON|TUE|WED|THU|FRI|SAT|SUN)\b|\bNOT\s+[A-Z]{3}", re.I)
+        n_every = sum(1 for r in hh if not any(PART.search(t) for t in r.get("tags", [])))
+        EVERY = {"hh": hh, "shows": shows, "know": know, "source": st["source"], "profile": BB.PROFILE, "row": hh_row,
+                 "detail": lambda r: re.sub(r"^happy hour(\s*\+\s*|[,.]\s*|$)", "", r["what"].strip(), flags=re.I).strip(),
+                 "tags": lambda r: [tag_txt(t) for t in r.get("tags", [])],
+                 "time": lambda r: re.sub(r"(\d{1,2}):00\s*([ap])\.?m\.?", r"\1\2m", r["time"], flags=re.I).lower()}
         a = __import__("datetime").date.fromisoformat(st["listed_week"])
         b = a + __import__("datetime").timedelta(days=6)
         span = f"{WK.MONTHS[a.month - 1]} {a.day} to " + (f"{b.day}" if b.month == a.month else f"{WK.MONTHS[b.month - 1]} {b.day}")
@@ -219,13 +482,14 @@ def main():
             '<div class="side"><h3 class="colh">Shows every night</h3>' + "".join(hh_row(r) for r in shows)
             + ('<h3 class="colh next">Good to know</h3>' + "".join(hh_row(r) for r in know) if know else "")
             + "</div></div>"
-            f'<p class="credit">From the weekly list <a href="{_h.escape(st["source"])}" target="_blank" rel="noopener">Burly Bottom Designs</a> '
-            f'posted for {span}. They\'re a gift shop at Aquiles Serdán 265-D in Zona Romántica, and every Sunday '
+            f'<p class="credit">From <a href="{_h.escape(st["source"])}" target="_blank" rel="noopener">Burly Bottom Designs</a>\' '
+            f'weekly list. They\'re a gift shop at Aquiles Serdán 265-D in Zona Romántica, and every Sunday '
             f'<a href="{BB.PROFILE}" target="_blank" rel="noopener">their Instagram</a> lists the week\'s happy hours and shows. '
             "Bars change their hours, so check with the bar before you go.</p>")
     copy["EVERYDAY"] = every_html or '<p class="note">This week\'s standing list hasn\'t been read yet.</p>'
-    copy["EVERY_KICKER"] = (f"{n_hh} happy hours and {n_shows} shows that run every day of the week, before you even "
-                            f"get to tonight's agenda." if every_html else "The bars' standing happy hours and nightly shows.")
+    copy["EVERY_KICKER"] = ((f"{n_hh} happy hours, " + (f"{n_every} of them every day, " if n_every < n_hh else "all of them every day, ")
+                             + f"and {n_shows} shows every night, before you even get to tonight's agenda.")
+                            if every_html else "The bars' standing happy hours and nightly shows.")
 
     SITE_CFG = json.loads(rd("site.json"))
     copy["SITE_URL"] = SITE_CFG["url"]
@@ -233,9 +497,13 @@ def main():
     PFd = PK.load() or {}
     top_ids = [p["id"] for rows in (PFd.get("days") or {}).values() for p in rows]
     wev_ = {e["id"]: e for e in week}
+    # the schema names an event the way the page does: the hand-written pick title wins over the scraped one
+    NAMED = {p["id"]: p["title"] for rows in (PF.get("days") or {}).values() for p in rows if p.get("title")}
+    NAMED[E["id"]] = eotw["name"]
+
     def ld_event(e):
         nd = lambda x: (x or "").replace("\u2014", ", ").replace("\u2013", "-")
-        o = {"@type": "Event", "name": nd(e["title"]), "url": e["sources"][0],
+        o = {"@type": "Event", "name": nd(NAMED.get(e["id"]) or e["title"]), "url": e["sources"][0],
              "startDate": e["date"] + ("T" + e["start_time"] + ":00-06:00" if e.get("start_time") else ""),
              "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
              "location": {"@type": "Place", "name": nd(e["venue"]) or "Puerto Vallarta",
@@ -253,21 +521,38 @@ def main():
     copy["JSONLD"] = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
     svg = rd("docs", "skyline.svg")
     svg = re.sub(r"^<\?xml[^>]*>\s*", "", svg)
-    html = rd("template.html")
-    for k, v in copy.items():
-        html = html.replace(f"%%{k}%%", v)
-    html = (html.replace("%%SKYLINE%%", svg)
-                .replace("%%DATA%%", js(data))
-                .replace("%%WEEK%%", js(week))
-                .replace("%%SOURCES%%", js(sources))
-                .replace("%%CONFIG%%", js(config))
-                .replace("%%APP_JS%%", rd("app.js")))
-    left = re.findall(r"%%[A-Z_]+%%", html)
-    if left:
-        raise SystemExit(f"unfilled placeholders: {left}")
-    if "—" in html.split("<script>")[0]:
-        raise SystemExit("em dash in page copy")
+    URL = SITE_CFG["url"]
+
+    def page(tpl, cp, data_, week_, config_):
+        html = tpl
+        for k, v in cp.items():
+            html = html.replace(f"%%{k}%%", v)
+        html = (html.replace("%%SKYLINE%%", svg)
+                    .replace("%%DATA%%", js(data_))
+                    .replace("%%WEEK%%", js(week_))
+                    .replace("%%SOURCES%%", js(sources))
+                    .replace("%%CONFIG%%", js(config_))
+                    .replace("%%APP_JS%%", rd("app.js")))
+        left = re.findall(r"%%[A-Z_]+%%", html)
+        if left:
+            raise SystemExit(f"unfilled placeholders: {left}")
+        if "\u2014" in html.split("<script>")[0]:
+            raise SystemExit("em dash in page copy")
+        return html
+
+    copy.update(SITE_ROOT=URL, LOCALE="en_US", ALT=ES.alternates(URL), LANGSW=ES.switch(False))
+    config["lang"] = "en"
+    html = page(rd("template.html"), copy, data, week, config)
     open(os.path.join(SITE, "index.html"), "w", encoding="utf-8").write(html)
+
+    # The Spanish edition: same data, same layout, at /es/
+    es_html, es_report = ES.build_page(dict(
+        tpl=rd("template.html"), page=page, data=data, week=week, sources=sources, config=config, copy=copy, URL=URL,
+        WK=WK, TODAY=TODAY, whosts=whosts, wdrag=wdrag, wcomm=wcomm, wstats=wstats, live=live, multi=multi,
+        n_hh=n_hh, n_shows=n_shows, n_every=n_every, EVERY=EVERY, festive=festive, STAMP=STAMP, CARD_FILES=CARD_FILES,
+        top_ids=top_ids, NAMED=NAMED, ld_event=ld_event))
+    os.makedirs(os.path.join(SITE, "es"), exist_ok=True)
+    open(os.path.join(SITE, "es", "index.html"), "w", encoding="utf-8").write(es_html)
 
     # The master list, readable outside the page
     cols = ["name", "section", "score", "status", "kind", "area", "neighborhood", "address", "when", "day_pass", "description", "obscure",
@@ -299,8 +584,8 @@ def main():
             out.append(f"  - Sources: {' '.join(e['sources'])}")
         out.append("")
     open(os.path.join(SITE, "PV_GAYS_MASTER_LIST.md"), "w", encoding="utf-8").write("\n".join(out))
-    print(f"index.html {len(html)//1024} KB; {len(data)} entries; {len(live)} live; bars {bars}; "
-          f"week {len(week)} events from {len(whosts)} hosts")
+    print(f"index.html {len(html)//1024} KB; es/index.html {len(es_html)//1024} KB ({es_report}); {len(data)} entries; "
+          f"{len(live)} live; bars {bars}; week {len(week)} events from {len(whosts)} hosts")
 
 
 if __name__ == "__main__":

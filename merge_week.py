@@ -42,7 +42,18 @@ PROMO = re.compile(r"\b(deals?|discounts?|promotions?|day pass(es)?|delivery|pic
                    r"christmas in bloom|flowers?|catering|private events?|private parties|for rent|rentals?|gift certificates?|"
                    r"birthday special|appreciation days?|try .{0,40}cocktail)\b", re.I)
 QUEER = re.compile(r"\b(drag|gay|gays|lgbt\w*|queer|lesbian\w*|sapphic|s[aá]fica|lenchas|bears?|leather|trans|"
-                   r"homo\w*|twinks?|daddies|daddy|pride|vgcc|vallarta gay|diversidad|muxe|cabaret|queens?|divas?)\b", re.I)
+                   r"homo\w*|twinks?|daddies|daddy|pride|vgcc|vallarta gay|diversidad|muxe)\b", re.I)
+# A drag show is five seahorses wherever it plays. The listings for PV's cabaret rooms often never say "drag" (Shangela's
+# says "a larger-than-life cabaret experience"), so the queens who headline them are named here. Add a name when a new
+# headliner's own listing or the venue's page calls them a drag queen; never add one on a guess.
+DRAG_TEXT = re.compile(r"\bdrag\b|drag race|rupaul|\bdrag queens?\b", re.I)
+DRAG_STARS = re.compile(r"\b(shangela|sutton lee seymour|miss conception|tynomi banks|coco montrese|tina burner|alexis mateo|"
+                        r"xunami muse|latina royale)\b", re.I)
+SERVICE = re.compile(r"\b(rapid tests?|pruebas?|testing|vih|hiv|consult(?:ing|as?)|asesor[ií]a|legal|psycholog\w*|psicol\w*|"
+                     r"nutri\w*|terap\w*|therap\w*|counsel\w*|clinic|cl[ií]nica|vacun\w*|vaccin\w*|support group|"
+                     r"grupo de apoyo|shoe drive|food drive|donation drive|colecta|acopio|check-?ups?)\b", re.I)
+NIGHT_OUT = re.compile(r"\b(bingo|party|show|fiesta|gala|brunch|dinner|cena|auction|subasta)\b", re.I)  # a fundraiser night is still a night out
+SIGNATURE = {"drag", "bear", "party", "pool", "women", "trans"}  # categories that keep a gay venue's five seahorses
 NOT_QUEER_EXCEPTION = re.compile(r"\btrans(port|fer|portation)\b", re.I)
 
 
@@ -76,17 +87,38 @@ def tokens(s):
     return {w for w in t.split() if len(w) > 2 and w not in STOP}
 
 
+def stem(ws):
+    """daddies -> daddy, nights -> night, paco's -> paco: enough to match one show listed two ways."""
+    out = set()
+    for w in ws:
+        w = re.sub(r"'s$|’s$", "", w)
+        w = re.sub(r"ies$", "y", w) if len(w) > 4 else w
+        w = re.sub(r"(?<!s)s$", "", w) if len(w) > 3 else w
+        out.add(w)
+    return out
+
+
 def price_fmt(p):
-    """One price style on the page: "$700 MXN", "$40 USD", thousands with commas. Real cents stay ("$111.75 USD");
-    only .00 is dropped, because rounding a published price changes it (2026-12-11)."""
+    """One price style on the page: "$700 MXN", "$40 USD", thousands with commas. USD keeps real cents ("$111.75 USD").
+    MXN rounds to the whole peso: Eventbrite's fee math leaves centavos ("$756.77 MXN") that read like a currency
+    converter, and no bar or box office in PV prices in centavos (2026-12-11 second design review)."""
     def money(n):
         v = float(n.replace(",", ""))
         return f"{v:,.2f}" if round(v, 2) != round(v) else f"{round(v):,}"
-    num = r"(\d[\d,]*(?:\.\d+)?)"  # must start with a digit: a bare "," once crashed the build
+    num = r"(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"  # starts with a digit and never swallows a trailing comma
+    p = re.sub(r"\$\s?" + num + r"\s?pesos\b", lambda m: f"${money(m.group(1))} MXN", p, flags=re.I)
     p = re.sub(r"MX\$\s?" + num, lambda m: f"${money(m.group(1))} MXN", p)
+    p = re.sub(r"\bMXN\s?" + num, lambda m: f"${money(m.group(1))} MXN", p)
     p = re.sub(r"US\$\s?" + num, lambda m: f"${money(m.group(1))} USD", p)
-    p = re.sub(r"(?<![\$\d.,])" + num + r" ?(MXN|USD|pesos)\b", lambda m: f"${money(m.group(1))} {'MXN' if m.group(2) == 'pesos' else m.group(2)}", p)
+    p = re.sub(r"(?<![\$\d.,:])" + num + r" ?(MXN|USD|pesos)\b", lambda m: f"${money(m.group(1))} {'MXN' if m.group(2) == 'pesos' else m.group(2)}", p)
     p = re.sub(r"\$(\d[\d,]*\.\d+) ?(MXN|USD)", lambda m: f"${money(m.group(1))} {m.group(2)}", p)
+    p = re.sub(r"^USD ?(\d[\d,.]*)", lambda m: f"${money(m.group(1))} USD", p)
+    if "MXN" in p and "USD" not in p:
+        p = re.sub(r"\$(\d[\d,]*\.\d+)", lambda m: f"${round(float(m.group(1).replace(',', ''))):,}", p)
+    # one word for free entry, however the listing spells it
+    if re.fullmatch(r"(?i)\s*(no cover( charge)?|no admission( fee)?|free( admission| entry| entrance| to play| to enter)?|gratis|"
+                    r"entrada (libre|gratuita)|sin cover)\.?\s*", p):
+        p = "Free"
     return p
 
 
@@ -94,6 +126,7 @@ def hood(raw, address=""):
     """Fold any neighborhood text into one of nine areas a visitor would recognize, or "" when it names none."""
     t = fold(raw + " " + address)
     for pat, name in [
+        (r"bucerias|la cruz de huanacaxtle|sayulita|san pancho|punta (de )?mita|nuevo vallarta", "Riviera Nayarit"),
         (r"romant|emiliano zapata|olas altas|los muertos|old town|basilio badillo", "Zona Romántica"),
         (r"\bcentro\b|downtown|malecon|5 de diciembre|cinco de diciembre", "Centro"),
         (r"amapas|conchas chinas", "Amapas & Conchas Chinas"),
@@ -107,6 +140,65 @@ def hood(raw, address=""):
         if re.search(pat, t):
             return name
     return ""
+
+
+_RANGE = re.compile(r"(?i)\b(\d{1,2})(?::(\d\d))?\s*(?:([ap])\.?\s*m\.?)?\s*(?:-|\u2013|\u2014|to|until|till)\s*"
+                    r"(\d{1,2})(?::(\d\d))?\s*([ap])\.?\s*m\b")
+_ONE = re.compile(r"(?i)\b(\d{1,2})(?::(\d\d))?\s*([ap])\.?\s*m\b")
+TITLE_TIME = re.compile(r"(?i)\s(\d{1,2})(?:(?::(\d\d))(?:\s*-\s*\d{1,2}(?::\d\d)?)?|\s*-\s*(\d{1,2})(?::\d\d)?)\s*(am|pm)?$")
+ONLINE = re.compile(r"(?i)\b(facebook live|online|virtual|via zoom|on zoom|en l[ií]nea)\b")
+
+
+def _h24(h, ap):
+    return h % 12 + (12 if ap == "p" else 0)
+
+
+def text_time(desc):
+    """The one start time a listing's own text gives: the start of its only from-to span, or its only clock time.
+    None when the text names no time or more than one (a happy hour and a show in one blurb)."""
+    d = desc or ""
+    # only a text that names exactly one time, and no happy hour (whose hours are not the event's): "midnight and 3 AM",
+    # "noon until 8 PM" and "starts after the 5 to 8pm happy hour" all stay with the listing's own time
+    n_times = (len(_RANGE.findall(d)) + len(_ONE.findall(_RANGE.sub(" ", d)))
+               + len(re.findall(r"(?i)\b(noon|midnight|mediod[ií]a|medianoche)\b", d)))
+    if n_times != 1 or re.search(r"(?i)happy.?hour|hora feliz", d):
+        return None
+    ranges = {(m.group(1), m.group(2), m.group(3), m.group(4), m.group(6)) for m in _RANGE.finditer(d)
+              if 1 <= int(m.group(1)) <= 12 and 1 <= int(m.group(4)) <= 12}
+    rest = _RANGE.sub(" ", d)
+    if len(ranges) == 1 and not _ONE.search(rest):  # a second, separate time ("happy hour 4-7pm, show at 9pm") = unclear
+        h, mi, ap, eh, eap = ranges.pop()
+        h, eh, eap = int(h), int(eh), eap.lower()
+        if ap:
+            ap = ap.lower()
+        elif h == 12:
+            ap = "p"
+        elif eap == "a" and h > eh:
+            ap = "p"  # 10-2am starts at night
+        elif eap == "p" and h > eh:
+            ap = "a"  # 11-4pm starts in the morning
+        else:
+            ap = eap
+        return f"{_h24(h, ap):02d}:{mi or '00'}"
+    if ranges:
+        return None
+    ones = {(int(m.group(1)), m.group(2) or "00", m.group(3).lower()) for m in _ONE.finditer(d) if 1 <= int(m.group(1)) <= 12}
+    if len(ones) == 1:
+        h, mi, ap = ones.pop()
+        return f"{_h24(h, ap):02d}:{mi}"
+    return None
+
+
+def MENU(p):
+    """A price field that is really a drinks or food menu: two or more amounts next to drink and food words."""
+    p = p or ""
+    return len(re.findall(r"\d", p)) and len(re.findall(r"(?:\$|MXN)\s?\d|\d\s?(?:MXN|pesos)\b", p)) >= 2 and \
+        bool(re.search(r"(?i)cocktail|margarita|beer|cerveza|wine|vino|shot|taco|burger|wings|martini|mezcal|tequila", p))
+
+
+def circ(a, b):
+    x = abs((int(a[:2]) * 60 + int(a[3:])) - (int(b[:2]) * 60 + int(b[3:])))
+    return min(x, 1440 - x)
 
 
 def label(t):
@@ -149,6 +241,9 @@ def short_desc(s, cap=260):
 PLACE_KINDS = {"venue", "business", "organization"}
 
 
+AREA = {}  # directory name -> area, filled by master_index()
+
+
 def master_index():
     """Places score a venue directly. A queer night held at a place ('Girls' Night at Whiskey Kitchen') only tells us
     the place hosts one, so it lends the venue a capped score of 3, never the night's own score."""
@@ -157,6 +252,7 @@ def master_index():
     for e in data:
         if e.get("kind") == "history" or e.get("status") == "closed":
             continue
+        AREA[e["name"]] = hood(e.get("neighborhood") or e.get("area") or "", e.get("address") or "")
         if e.get("kind") in PLACE_KINDS:
             for nm in {e["name"], e.get("venue_label") or "", e.get("short_name") or ""}:
                 k = vkey(re.sub(r"\(.*?\)", "", nm))
@@ -199,6 +295,19 @@ def event_match(title, eidx):
         if mk == k:
             return {"score": sc, "name": nm}
     return None
+
+
+_WHAT = None
+
+
+def venue_what(name):
+    """What the directory says a place is ("Gay bar", "LGBT+ owned venue open to everyone"), so a rating borrowed
+    from the venue explains itself. 2026-12-11: 238 of 467 events said only "Venue score from the directory: X"."""
+    global _WHAT
+    if _WHAT is None:
+        _WHAT = {e["name"]: (e.get("score_reason") or "").strip().rstrip(".")
+                 for e in json.load(open(os.path.join(BASE, "data", "pv_master.json"), encoding="utf-8"))}
+    return _WHAT.get(name, "")
 
 
 def venue_match(venue, idx):
@@ -262,11 +371,33 @@ def category(e, text):
     if re.search(r"\b(voice|singer|sings|band|blues|jazz|live music|concert|musical|motown|piano|guitar|acoustic|"
                  r"open mic|open stage|trio|mariachi|unplugged|reimagined)\b", t):
         return "music"
-    if re.search(r"brunch|dinner|lunch|breakfast", t):
+    if re.search(r"brunch|dinner|lunch|breakfast", title) or (re.search(r"brunch|dinner|lunch|breakfast", t)
+                                                                and not re.search(r"taking over|takeover|perform", t)):
         return "food"
     if re.search(r"hiv|testing|support group|\baa\b|recovery|meetup|mixer|game night|community", t):
         return "community"
-    return HINT.get(e.get("category_hint") or "", "other")
+    hinted = HINT.get(e.get("category_hint") or "")
+    if hinted == "holiday" and re.search(r"act ?2|act ii|palm|coco|cabaret|black mirror|theat", fold(e.get("venue", ""))):
+        return "drag"  # a holiday production in a cabaret room is a cabaret show
+    if hinted and hinted != "other":
+        return hinted
+    # what used to fall into "Other" (36 rows in the 2026-12-11 review): name it by what the night is
+    v = fold(e.get("venue", ""))
+    if re.search(r"\bwomen'?s\b", t):
+        return "women"
+    if re.search(r"gamer|board games?|dungeons|\bd ?& ?d\b|scrabble|anime|tabletop", t + " " + v):
+        return "games"
+    if "black mirror" in v:
+        return "drag"  # a cabaret room: its holiday and solo shows are cabaret
+    if re.search(r"social club|quartet|\bthen\b.+\bat\b", t + " " + v):
+        return "music"
+    if re.search(r"\bmovies?\b|cinema|\bfilm\b", t):
+        return "arts"
+    if re.search(r"line danc|80'?s night|dance night", t):
+        return "party"
+    if re.search(r"martini|wine|beer|sliders?|pizza|wings|2x1|3x2|bogo|dark room|industry|cocktail|drinks?|\bshots?\b", t):
+        return "bar"
+    return "other"
 
 
 GENERIC_NAMES = set("""join enjoy don't dont get the this that with your our you all every from at and for live music show night
@@ -278,8 +409,8 @@ cabaret theater theatre lounge club bar resort hotel""".split())
 
 # gaypv's standing pages ("Drag Shows at La Noche Puerto Vallarta") and GayGuide's named show ("Queens Of The Night")
 # are one show when they sit at the same venue and the same minute and the named one is the same kind of thing.
-GEN_KIND = re.compile(r"^(drag shows?|go-?go boys?|karaoke|live music) at ", re.I)
-KIND_WORDS = {"drag": r"drag|queen|diva|show", "go": r"go-?go|boys|dancer", "kar": r"karaoke", "liv": r"music|band|live|sing"}
+GEN_KIND = re.compile(r"^(?:nightly |daily |weekly )?(drag shows?|go-?go boys?|karaoke|live music) at ", re.I)
+KIND_WORDS = {"drag": r"drag|queen|diva|show|girls|cabaret", "go": r"go-?go|boys|dancer", "kar": r"karaoke", "liv": r"music|band|live|sing"}
 
 
 def kind_twin(q, r):
@@ -349,6 +480,17 @@ def main():
             if e.get("site_category") in GATED_SITE and vs < 3 and not qt:
                 drops[f"{lane}: {e['site_category']} at a non-queer venue"] += 1
                 continue
+            # A tour needs a queer angle of its own: a gay-owned operator (directory 4+), a researched queer
+            # experience, or a queer title. An operator's 3 for running one LGBT trip is not a pass for its
+            # dolphin swims and ATV rides (2026-12-11 review: 42 Vallarta Adventures rows got in that way).
+            if e.get("site_category") == "Tour" and not qt and (em["score"] if em else 0) < 3 and (m["score"] if m else 0) < 4:
+                drops[f"{lane}: non-queer tour (no queer non-venue-inherited basis)"] += 1
+                continue
+            if (re.search(r"\b(online|virtual|zoom|facebook live|en l[ií]nea)\b", e.get("title", ""), re.I)
+                    or re.search(r"comfort of your (own )?home|\bonline (workshop|class|course|format|session)\b|\bvia zoom\b",
+                                 e.get("description", ""), re.I)) and not qt:
+                drops[f"{lane}: online only, not in Puerto Vallarta (no queer basis)"] += 1
+                continue
             if lane != "ggv" and vs < 3 and not qt and "gay guide" not in (e.get("queer_basis") or "").lower() \
                     and not re.search(r"gaypv|gay guide|outandabout|out & about|out x out|outxout", (e.get("queer_basis") or "") + e.get("source", ""), re.I):
                 drops[f"{lane}: no queer basis"] += 1
@@ -378,20 +520,41 @@ def main():
             if mt:  # the source's own text gives a different time than its listing; trust the text
                 h = int(mt.group(1)) % 12 + (12 if mt.group(3).lower() == "p" else 0)
                 st = f"{h:02d}:{mt.group(2)}"
-            if queer_text(e.get("title", "")):
+            cat = category(e, text)
+            if cat == "drag" and (DRAG_TEXT.search(text) or DRAG_STARS.search(text)):
+                score, why = max(vs, 5), "A drag show. Drag gets five seahorses wherever it plays."
+            elif queer_text(e.get("title", "")):
                 score, why = max(vs, 5), "The event itself is queer by its own title."
             elif em and em["score"] >= (m["score"] if m else 0):
                 score, why = em["score"], f"Matches a researched event in the directory: {em['name']}."
             elif m and m["how"] == "place":
-                score, why = vs, f"Venue score from the directory: {m['name']}."
+                what = venue_what(m["name"])
+                score, why = vs, (f"Rated by where it happens: {m['name']} ({what[0].lower() + what[1:] if what[:2] not in ('LG', 'DJ') else what})."
+                                  if what else f"Rated by where it happens: {m['name']}, a {vs} in our directory.")
             elif m:
                 score, why = vs, f"The venue hosts a queer night in the directory: {m['name']}."
             elif e.get("source", "").endswith(("gayguidevallarta.com", "gaypv.com", "outandaboutpv.com")):
                 score, why = 2, "Listed on a gay guide's calendar; nothing in the listing itself is queer."
             else:
                 score, why = 2, "General listing with a queer angle in its text."
-            cat = category(e, text)
-            nb = hood(e.get("neighborhood", ""), e.get("address", "")) or (hood(m.get("neighborhood", "")) if m else "")
+            # Pink has to mean special (2026-12-11 design review: 276 of 550 events were Súper gay, clinic
+            # hours and snorkel tours included, because every event inherited its venue's five).
+            service = bool(SERVICE.search(e.get("title", ""))) and not NIGHT_OUT.search(e.get("title", ""))
+            if service and score > 4:
+                score, why = 4, "A service (testing, counseling, legal help, a donation drive) at a queer place, not a night out."
+            elif score == 5 and why.startswith(("Rated by where it happens", "The venue hosts")) and cat not in SIGNATURE:
+                score, why = 4, ("A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and "
+                                 "women's nights and events that are queer by name.")
+            if e.get("site_category") == "Tour" and not queer_text(e.get("title", "")) and score > 3 \
+                    and max(m["score"] if m else 0, em["score"] if em else 0) < 5:
+                score, why = 3, "A tour from a gay-owned or gay-listed operator; the trip itself isn't a queer event."
+            # La Catrina Cantina is a live music bar, Mexican cantina and cabaret, everyone welcome, and the site never
+            # labels it a gay bar (hard rule). Its nights stay at four, "Very queer", never the "Super gay" top tier.
+            if re.search(r"catrina", fold(e.get("venue", ""))) and score > 4:
+                score, why = 4, "La Catrina Cantina: a live music bar, Mexican cantina and cabaret, LGBT+ friendly and everyone welcome."
+            host = re.sub(r"^https?://(www\.)?", "", e.get("url") or "").split("/")[0]
+            nb = (hood(e.get("neighborhood", ""), (e.get("address") or "") + " " + host + " " + (e.get("venue") or ""))
+                  or (AREA.get(m["name"], "") if m else "") or (AREA.get(em["name"], "") if em else ""))
             desc = short_desc(e.get("description", ""))
             if re.search(r"catrina", fold(e.get("venue", "") + " " + e.get("title", ""))):
                 if re.search(r"gay bar", desc, re.I):
@@ -400,8 +563,10 @@ def main():
                 "title": tidy_title(seo_trim(e["title"].split(" | ")[0])), "date": e["date"], "start_time": st,
                 "time_label": label(st) if st else ("All day" if re.search(r"all day", e.get("time_label", ""), re.I) else ""),
                 "venue": tidy_title(e.get("venue", "")), "address": (e.get("address") or "").strip(), "neighborhood": nb,
-                "price": price_fmt(re.sub(r"\s*\((?:stated|per |listed)[^)]*\)", "", e.get("price") or "").strip()), "url": e["url"], "sources": [e["url"]], "lanes": [lane],
-                "description": desc, "category": cat, "score": score, "score_reason": why,
+                "price": "" if MENU(e.get("price")) else price_fmt(re.sub(r"\s*\((?:stated|per |listed)[^)]*\)", "", e.get("price") or "").strip()), "url": e["url"], "sources": [e["url"]], "lanes": [lane],
+                "description": desc if not MENU(e.get("price")) else (desc + " Prices: " + price_fmt(e.get("price")).rstrip(".") + ".").strip(),
+                "category": cat, "score": score, "score_reason": why, "service": service,
+                "_t0": st, "_title0": tidy_title(seo_trim(e["title"].split(" | ")[0])),
             })
     # cross-source dedupe
     rows.sort(key=lambda r: (r["date"], vkey(r["venue"]), r["start_time"] or "99"))
@@ -412,12 +577,14 @@ def main():
             if q["date"] != r["date"]:
                 continue
             same_v = vkey(q["venue"]) == vkey(r["venue"]) or (len(vkey(r["venue"])) >= 5 and (vkey(r["venue"]) in vkey(q["venue"]) or vkey(q["venue"]) in vkey(r["venue"])))
-            a, b = tokens(q["title"]), tokens(r["title"])
+            a, b = stem(tokens(q["title"])), stem(tokens(r["title"]))
             sim = len(a & b) / max(1, min(len(a), len(b))) if a and b else 0
+            near = q["start_time"] and r["start_time"] and abs(
+                (int(q["start_time"][:2]) * 60 + int(q["start_time"][3:])) - (int(r["start_time"][:2]) * 60 + int(r["start_time"][3:]))) <= 15
             close = not q["start_time"] or not r["start_time"] or abs(
                 (int(q["start_time"][:2]) * 60 + int(q["start_time"][3:])) - (int(r["start_time"][:2]) * 60 + int(r["start_time"][3:]))) <= 60
             exact = q["start_time"] and q["start_time"] == r["start_time"]
-            if same_v and (sim >= 0.6 and close or exact and names(q) & names(r) or exact and kind_twin(q, r)):
+            if same_v and (sim >= 0.6 and close or exact and names(q) & names(r) or near and kind_twin(q, r)):
                 hit = q
                 break
         if hit:
@@ -435,7 +602,11 @@ def main():
                 hit["title"] = r["title"]  # the show's own name beats "Drag Shows at <venue>"
             if len(r["description"]) > len(hit["description"]):
                 hit["description"] = r["description"]
-            hit["score"] = max(hit["score"], r["score"])
+            if r["score"] > hit["score"]:  # the higher score keeps its own reason, or the tooltip explains a number it didn't give
+                hit["score"], hit["score_reason"] = r["score"], r["score_reason"]
+            if hit.get("category") in ("arts", "other") and r.get("category") not in ("arts", "other", None):
+                hit["category"] = r["category"]  # the drag listing says what the named show is
+            hit["service"] = bool(hit.get("service") or r.get("service"))
             if "ggv" in r["lanes"] and "ggv" not in hit["lanes"][:1]:
                 pass
             # prefer the venue's own page over an aggregator as the headline link
@@ -480,6 +651,83 @@ def main():
                 r["start_time"] = t
                 r["time_label"] = f"{int(h)}{(':' + m) if m and m != '00' else ''}{ap.lower()}m"
                 drops["(kept) start time taken from the listing's own from-to text"] += 1
+    # A listing's own text beats its header time (2026-12-11 third design review: "Come Blow Your Horn" at 7 AM against
+    # "7:30 PM" in its text, STUDS nights at 8 PM against "9 PM to 3 AM", Free Wiener Fridays at 11 AM against "12-4pm").
+    for r in merged:
+        t = text_time(r["description"])
+        if t and t != r["start_time"] and (not r["start_time"] or circ(t, r["start_time"]) >= 30):
+            r["start_time"], r["time_label"] = t, label(t)
+            drops["(kept) start time taken from the listing's own text"] += 1
+    # a time left in the title ("Scrabble Club 12:30", "Industry Staff Night 3-11") is the start time, not the name
+    for r in merged:
+        m = TITLE_TIME.search(r["title"])
+        if m and not r["start_time"]:
+            h = int(m.group(1))
+            if 1 <= h <= 12:
+                ap = (m.group(4) or "").lower()
+                hh = h % 12 if ap == "am" else (h % 12 + 12 if ap == "pm" else (12 if h == 12 else h + 12))
+                r["start_time"] = f"{hh:02d}:{m.group(2) or '00'}"
+                r["time_label"] = label(r["start_time"])
+                r["title"] = r["title"][:m.start()].rstrip(" -,:")
+                drops["(kept) start time taken from the title"] += 1
+    # online-only listings are not Puerto Vallarta events, whichever lane they came through
+    before = len(merged)
+    merged = [r for r in merged if not (ONLINE.search(r["title"] + " " + r["venue"]) and not queer_text(r["title"]))]
+    drops["online only, not in Puerto Vallarta"] += before - len(merged)
+    # One show listed twice: same venue, same night, starting within 15 minutes, same kind of night ("The Girls From
+    # Paco's Ranch" at 12:00 and "Nightly Drag Shows at Paco's Ranch" at 12:05, scored 4 and 5, seven nights running;
+    # two Sunday T-dance rows at Casa Cupula at 3 PM). Keep one title, the higher score and every source.
+    merged.sort(key=lambda r: (r["date"], vkey(r["venue"]), r["start_time"] or "99"))
+    keep = []
+    for r in merged:
+        tw = None
+        if r["start_time"]:
+            for q in keep[-30:]:
+                vt = tokens(r["venue"]) | tokens(q["venue"])
+                a, b = tokens(q["title"]) - vt, tokens(r["title"]) - vt
+                sim = len(a & b) / max(1, min(len(a), len(b))) if a and b else 0
+                if (q["date"] == r["date"] and q["start_time"] and vkey(q["venue"]) == vkey(r["venue"])
+                        and circ(q["start_time"], r["start_time"]) <= 15
+                        and (sim >= 0.5 or GEN_KIND.match(q["title"]) or GEN_KIND.match(r["title"]))):
+                    tw = q
+                    break
+        if not tw:
+            keep.append(r)
+            continue
+        drops["merged duplicate: same venue and night within 15 minutes"] += 1
+        if GEN_KIND.match(tw["title"]) and not GEN_KIND.match(r["title"]):
+            tw["title"] = r["title"]
+        for u in r["sources"]:
+            if u not in tw["sources"]:
+                tw["sources"].append(u)
+        tw["lanes"] = sorted(set(tw["lanes"] + r["lanes"]))
+        if len(r["description"]) > len(tw["description"]):
+            tw["description"] = r["description"]
+        if r["score"] > tw["score"]:
+            tw["score"], tw["score_reason"] = r["score"], r["score_reason"]
+        for f in ("address", "neighborhood", "price"):
+            if not tw[f] and r[f]:
+                tw[f] = r[f]
+        tw["start_time"] = min(tw["start_time"], r["start_time"])
+        tw["time_label"] = label(tw["start_time"])
+    merged = keep
+    # A low-scored tour or class that runs every day ("Banderas Bay Wildlife & Birdwatching Tour" ALL DAY, "9 AM Private
+    # Spanish Class") is listed once, on its first day, instead of opening all seven days (2026-12-11 third review).
+    runs = collections.defaultdict(list)
+    for r in merged:
+        if r["score"] <= 3 and r["category"] in ("tour", "classes"):
+            runs[(vkey(r["venue"]), r["title"].lower())].append(r)
+    once = set()
+    for k, rs in runs.items():
+        if len({r["date"] for r in rs}) >= 5:
+            rs.sort(key=lambda r: r["date"])
+            first = rs[0]
+            if "every day" not in first["description"].lower() and "daily" not in first["description"].lower():
+                first["description"] = (first["description"] + " Runs every day this week.").strip()
+            once |= {id(r) for r in rs[1:]}
+    before = len(merged)
+    merged = [r for r in merged if id(r) not in once]
+    drops["daily low-scored tour or class listed once"] += before - len(merged)
     # one display name per venue: the most common spelling, and a long variant ("Blue Chairs Resort (Rooftop / Cotton
     # Candy terrace)") folds into the shorter name it starts with ("Blue Chairs Rooftop Bar")
     spell = collections.defaultdict(collections.Counter)
@@ -495,7 +743,8 @@ def main():
     # event of the week flag
     for r in merged:
         r["pick"] = False  # build_site.py marks the event of the week from data/picks/<monday>.json
-        r["id"] = re.sub(r"[^a-z0-9]+", "-", fold(f"{r['date']} {r['start_time'] or ''} {r['venue']} {r['title']}")).strip("-")[:90]
+        r["id"] = re.sub(r"[^a-z0-9]+", "-", fold(f"{r['date']} {r.pop('_t0', r['start_time']) or ''} {r['venue']} "
+                                                  f"{r.pop('_title0', r['title'])}")).strip("-")[:90]
     seen = collections.Counter(r["id"] for r in merged)
     for r in merged:
         if seen[r["id"]] > 1:
@@ -504,7 +753,7 @@ def main():
     json.dump(merged, open(os.path.join(BASE, "data", "week_events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     promo = sum(v for k, v in drops.items() if "promo" in k or "non-queer" in k or "no queer basis" in k)
     json.dump({"raw": sum(len(v) for v in lanes.values()), "kept": len(merged), "promo_or_not_queer": promo,
-               "merged_duplicates": drops["merged duplicate across sources"], "lanes": {k: len(v) for k, v in lanes.items()},
+               "merged_duplicates": sum(v for k, v in drops.items() if k.startswith("merged duplicate")),  # both kinds, so the card adds up "lanes": {k: len(v) for k, v in lanes.items()},
                "drops": dict(drops)}, open(os.path.join(BASE, "data", "week_stats.json"), "w", encoding="utf-8"), indent=1)
 
     print(f"raw {sum(len(v) for v in lanes.values())} from lanes {[(k, len(v)) for k, v in lanes.items()]}")

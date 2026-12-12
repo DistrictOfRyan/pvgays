@@ -4,7 +4,7 @@
 import json, os, pathlib, asyncio
 from playwright.async_api import async_playwright
 HERE = pathlib.Path(__file__).resolve().parent
-OUT = HERE / "cards"
+OUT = HERE / "cards" / "es" if os.environ.get("PV_LANG") == "es" else HERE / "cards"  # PV_LANG=es: the Spanish set
 NAMES = ["01-cover", "02-monday", "03-tuesday", "04-wednesday", "05-thursday", "06-friday", "07-saturday", "08-sunday", "09-closing"]
 MEASURE = r"""() => {
   const out = [];
@@ -43,8 +43,16 @@ MEASURE = r"""() => {
       if (!(tr.top < box.top + 2 && tr.bottom > box.top - 2)) probs.push('tag not on the border');
       if (tr.bottom > first.top - 4) probs.push('tag touches the title');
     }
+    // where a display heading sits under a small label: rendered ink is checked after the screenshot
+    const ink = [];
+    for (const h of c.querySelectorAll('.dow,.big')) {
+      const lab = h.parentElement.querySelector('.eyebrow');
+      if (!lab) continue;
+      const rel = r => ({x0: Math.round(r.left - cr.left), x1: Math.round(r.right - cr.left), y0: Math.round(r.top - cr.top), y1: Math.round(r.bottom - cr.top)});
+      ink.push({head: h.textContent.trim(), label: rel(lab.getBoundingClientRect()), box: rel(h.getBoundingClientRect())});
+    }
     const evs = [...c.querySelectorAll('.ev')].map(e => ({id: e.dataset.id, top: e.classList.contains('top'), y: Math.round(e.getBoundingClientRect().top - cr.top)}));
-    out.push({id: c.id, w: Math.round(cr.width), h: Math.round(cr.height), problems: probs, events: evs,
+    out.push({id: c.id, w: Math.round(cr.width), h: Math.round(cr.height), problems: probs, events: evs, ink,
               text: c.innerText});
   }
   return out;
@@ -62,6 +70,19 @@ async def main():
         for i, c in enumerate(await pg.query_selector_all(".card")):
             await c.screenshot(path=str(OUT / f"pv-gays-{NAMES[i]}.png"))
         await b.close()
+    # An accent on a capital (MIÉRCOLES, SÁBADO) draws above the heading's line box, so the browser's boxes can't see it
+    # collide with the label above (2026-12-11 review: the É covered "SE" in "LA SEMANA"). Look at the pixels instead:
+    # the heading is cream, the label is pink, so any cream ink inside the label's band is the heading running into it.
+    from PIL import Image
+    for i, c in enumerate(fit):
+        im = Image.open(OUT / f"pv-gays-{NAMES[i]}.png").convert("RGB")
+        for k in c.pop("ink", []):
+            lab, box = k["label"], k["box"]
+            hits = sum(1 for y in range(max(0, lab["y0"] - 3), min(im.height, lab["y1"] + 3))
+                       for x in range(max(0, box["x0"]), min(im.width, box["x1"]))
+                       if (lambda r, g, b: r > 200 and g > 190 and b > 170)(*im.getpixel((x, y))))
+            if hits > 12:
+                c["problems"].append(f'heading ink runs into the label above: "{k["head"][:20]}" ({hits} px)')
     json.dump({"fonts": sorted(set(fonts)), "cards": fit}, open(OUT / "fit.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for c in fit:
         print(c["id"], c["w"], c["h"], len(c["problems"]), c["problems"][:4])

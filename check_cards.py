@@ -9,7 +9,12 @@ import glob, json, os, re, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
 mode = sys.argv[1]
-M = json.load(open("cards/cards.json", encoding="utf-8"))
+ES = os.environ.get("PV_LANG") == "es"  # PV_LANG=es checks the Spanish set in cards/es/
+CD = "cards/es" if ES else "cards"
+sys.path.insert(0, HERE)
+import es as ESL  # noqa: E402
+tr = ESL.Translator().get if ES else (lambda s: s)
+M = json.load(open(CD + "/cards.json", encoding="utf-8"))
 W = {e["id"]: e for e in json.load(open("data/week_events.json", encoding="utf-8"))}
 DAYS = [c for c in M if c.get("date")]
 
@@ -20,15 +25,15 @@ def fold(s):
 
 if mode == "files":
     from PIL import Image
-    fs = sorted(glob.glob("cards/pv-gays-0*.png"))
+    fs = sorted(glob.glob(CD + "/pv-gays-0*.png"))
     sizes = {os.path.basename(f): Image.open(f).size for f in fs}
-    html_t = os.path.getmtime("cards/cards.html")
+    html_t = os.path.getmtime(CD + "/cards.html")
     stale = [f for f in fs if os.path.getmtime(f) < html_t]
     ok = len(fs) == 9 and all(s == (1080, 1350) for s in sizes.values()) and not stale
     print(f"cards {len(fs)} sizes {set(sizes.values())} stale {len(stale)}"); sys.exit(0 if ok else 1)
 
 if mode == "data":
-    fit = {c["id"]: c for c in json.load(open("cards/fit.json", encoding="utf-8"))["cards"]}
+    fit = {c["id"]: c for c in json.load(open(CD + "/fit.json", encoding="utf-8"))["cards"]}
     bad = []
     for i, c in enumerate(DAYS):
         evs = [W.get(x) for x in c["events"]]
@@ -44,25 +49,32 @@ if mode == "data":
         for e in evs:  # the time and price on the card are the record's own
             tm = re.match(r"(\d{1,2}(?::\d\d)?)\s*(am|pm)", e["time_label"].lower())
             if not tm or tm.group(1) not in txt: bad.append(f"{c['card']}: time of {e['id']} not shown")
-            if e["price"] and e["price"].upper() not in txt.upper(): bad.append(f"{c['card']}: price of {e['id']} not shown")
+            if e["price"] and tr(e["price"]).upper() not in txt.upper(): bad.append(f"{c['card']}: price of {e['id']} not shown")
         more = sum(1 for e in W.values() if e["date"] == c["date"]) - 3
         if f"+{more}" not in txt: bad.append(f"{c['card']}: 'more today' count")
     rows = [d["top"] for d in DAYS]
     print(f"day cards {len(DAYS)} problems {len(bad)} {bad[:6]}"); sys.exit(0 if len(DAYS) == 7 and not bad else 1)
 
 if mode == "fit":
-    F = json.load(open("cards/fit.json", encoding="utf-8"))
+    F = json.load(open(CD + "/fit.json", encoding="utf-8"))
     probs = [(c["id"], p) for c in F["cards"] for p in c["problems"]]
     fonts_ok = {"Anton", "Hanken Grotesk", "Cormorant Garamond"} <= set(F["fonts"])
     print(f"cards {len(F['cards'])} layout problems {len(probs)} {probs[:5]} fonts {F['fonts']}")
     sys.exit(0 if len(F["cards"]) == 9 and not probs and fonts_ok else 1)
 
 if mode == "copy":
-    F = json.load(open("cards/fit.json", encoding="utf-8"))
+    F = json.load(open(CD + "/fit.json", encoding="utf-8"))
     text = "\n".join(c["text"] for c in F["cards"])
-    rules = {"em dash": "—", "gay bar": r"(?i)gay bar", "editor note": r"(?i)\b(confirm|verify|tbd|todo|unconfirmed|per (the )?source|placeholder|lorem)\b",
-             "unowned domain or handle": r"(?i)pvgays\.|@pvgays|pv-gays\.", "unsourced franchise claim": r"(?i)drag race m[eé]xico"}
+    if os.path.exists(CD + "/caption.txt"):  # the post caption is held to the same rules
+        text += "\n" + open(CD + "/caption.txt", encoding="utf-8").read()
+    rules = {"em dash": "—", "gay bar": r"(?i)gay bar", "editor note": r"(?i)\b(confirm|verify|tbd|%sunconfirmed|per (the )?source|placeholder|lorem)\b" % ("" if ES else "todo|"),  # "todo" is Spanish for "all"
+             "unowned domain or handle": r"(?i)pvgays\.(?!com\b)|@pvgays|pv-gays\.",  # pvgays.com is ours (docs/CNAME); the handle isn't confirmed yet "unsourced franchise claim": r"(?i)drag race m[eé]xico",
+             "bar gay": r"(?i)\bbar gay\b", "nota de edición": r"(?i)\b(sin confirmar|por confirmar|verificar|pendiente)\b",
+             }
     hits = {k: re.findall(v, text) for k, v in rules.items()}
+    if ES:  # names stay as the venue wrote them, so only the pitches are held to Spanish
+        pitches = " ".join(x["pitch"] for c in M for x in c.get("copy", []))
+        hits["pitch left in English"] = re.findall(r"\b(?:the|and|with|tickets|free|night|you|your)\b", pitches)  # lowercase: names keep their capitals
     hits = {k: v for k, v in hits.items() if v}
     print(f"chars {len(text)} rule hits {hits}"); sys.exit(1 if hits or not text else 0)
 

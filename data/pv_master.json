@@ -4145,15 +4145,15 @@
   "area": "Zona Romantica"
  },
  {
-  "name": "NKD Friday pool at Casa Cupula (The Pool Club PV)",
+  "name": "NKD pool party at Casa Cupula (The Pool Club PV)",
   "category": "Beaches & pool parties",
   "subcategory": "Pool party",
   "kind": "recurring_event",
   "neighborhood": "Zona Romantica",
   "address": "",
-  "when": "Fridays 3-8pm, a men's clothing-optional pool afternoon (listed as the Temptation Pool Party).",
+  "when": "Saturdays 3-8pm, a men's clothing-optional pool afternoon (Eventbrite and GayPV's calendar, Dec 2026). GayPV's pool guide still lists it on Fridays; Friday's men's afternoon there is listed as the Temptation Pool Party.",
   "price": "",
-  "description": "Clothing-optional pool day opening the weekend.",
+  "description": "Clothing-optional pool afternoon for men at Casa Cupula's Pool Club.",
   "queer_level": 5,
   "queer_level_reason": "Men-focused clothing-optional pool",
   "obscure": false,
@@ -4164,7 +4164,9 @@
   "facebook": "",
   "sources": [
    "https://gayguidevallarta.com/info/N/listinfo_2385.html",
-   "https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/"
+   "https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/",
+   "https://www.eventbrite.com/e/n-k-d-pool-party-saturdays-3-8-pm-pool-club-pv-casa-cupula-tickets-1993471497913",
+   "https://gaypv.com/event-calendar/pool-party/nkd-saturday-pool-party-at-pool-club-pv/?gde=2026-12-19"
   ],
   "lane": "calendar",
   "lanes": [
@@ -4176,7 +4178,7 @@
   "score": 5,
   "score_reason": "Men-focused clothing-optional pool",
   "days": [
-   4
+   5
   ],
   "area": "Zona Romantica"
  },
@@ -8735,9 +8737,9 @@
   "kind": "organization",
   "neighborhood": "Villas del Real",
   "address": "Aldama 1013, Col. Villas del Real (next to the regional hospital)",
-  "when": "Monday to Friday 7am to 8:30pm per listing",
-  "price": "Free PrEP for anyone, nationals or residents per Out and About",
-  "description": "Joint federal, state and municipal HIV and STI clinic opened in 2006. Offers tests, prevention and free PrEP. Phone (322) 299-4715.",
+  "when": "Monday to Friday; call (322) 299-4715 for hours",
+  "price": "Free",
+  "description": "The state's public HIV and STI clinic, opened in 2006. It gives free HIV care and free PrEP: ask for PrEP at the desk. Phone (322) 299-4715.",
   "queer_level": 3,
   "queer_level_reason": "Public clinic widely used by LGBTQ+ community",
   "obscure": false,
@@ -8908,21 +8910,22 @@
   "kind": "organization",
   "neighborhood": "Centro",
   "address": "Libertad 105 (entrance at Insurgentes 105), in the International Friendship Center building",
-  "when": "Daily English-language meetings; list on alanoclubpv.org. No LGBT-specific meeting confirmed.",
+  "when": "Daily English-language meetings; LGBTQ 12-step meetings Fridays 8pm and Saturdays and Sundays 10:30am",
   "price": "",
-  "description": "English-language AA and 12-step hub. Phone 322-889-7271. Meeting list is on its site, I found no confirmed LGBT-only meeting there.",
-  "queer_level": 2,
-  "queer_level_reason": "General 12-step club, LGBT-friendly crowd in practice",
+  "description": "English-language AA and 12-step hub. Its own calendar lists LGBTQ 12-step meetings on Friday evenings and Saturday and Sunday mornings. Phone 322-889-7271.",
+  "queer_level": 4,
+  "queer_level_reason": "Hosts weekly LGBTQ 12-step meetings",
   "obscure": false,
   "status": "active",
-  "last_seen": "2025-01",
+  "last_seen": "2026-12",
   "website": "https://alanoclubpv.org",
   "instagram": "",
   "facebook": "",
   "sources": [
    "https://www.pvangels.com/charities/83/alano-club-of-puerto-vallarta",
    "https://www.gayguidevallarta.com//link2site/5399.html",
-   "https://outandaboutpv.com/fight-against-alcoholism-strengthened-with-aa-group-and-lgbtq-community"
+   "https://outandaboutpv.com/fight-against-alcoholism-strengthened-with-aa-group-and-lgbtq-community",
+   "https://alanoclubpv.org/our-partners/"
   ],
   "lane": "community",
   "lanes": [
@@ -8931,8 +8934,8 @@
   "id": "alano-club-of-puerto-vallarta-12-step-meetings",
   "orig_category": "Community & support",
   "section": "Community, health & groups",
-  "score": 2,
-  "score_reason": "General 12-step club, LGBT-friendly crowd in practice",
+  "score": 4,
+  "score_reason": "Bien queer: weekly LGBTQ 12-step meetings on its own calendar",
   "area": "Centro"
  },
  {
@@ -13550,7 +13553,7 @@
   "address": "San Salvador 117, 5 de Diciembre",
   "when": "",
   "price": "",
-  "day_pass": "Day pass: Day pass from MX$2,353; day pass plus 50-minute relaxation massage at Serena Spa from MX$7,118 per adult, includes towel service, water and teas, adults only (18+), book through ResortPass",
+  "day_pass": "Day pass from MX$2,353; day pass plus 50-minute relaxation massage at Serena Spa from MX$7,118 per adult, includes towel service, water and teas, adults only (18+), book through ResortPass",
   "description": "The spa at Villa Premiere, an adults-only boutique hotel in 5 de Diciembre. Non-guests can book a day pass with or without a massage.",
   "queer_level": 1,
   "queer_level_reason": "General adults-only hotel; no queer link found",
@@ -17336,23 +17339,25 @@
   "category": "Community, health & groups",
   "subcategory": "Affirming church",
   "kind": "organization",
-  "neighborhood": "Plaza Genovesa",
-  "address": "Plaza Genovesa (no street number published)",
-  "when": "Sundays and feast days 10am",
+  "neighborhood": "Hotel Zone",
+  "address": "Av. Francisco Medina Ascencio 2015, Plaza Genovesa (under the palapa behind Alberto's Tacos)",
+  "when": "Sundays 10 to 11am, coffee hour after; services also stream on Facebook",
   "price": "",
   "day_pass": "",
-  "description": "English-speaking Anglican parish with a Sunday communion service, listed as gay friendly by GayGuide Vallarta. Its stated welcome is to all of God's children.",
+  "description": "English-language Anglican congregation that meets under a palapa in Plaza Genovesa for a Sunday service, with coffee hour after. GayGuide Vallarta lists it as gay friendly, and the church says it wants everyone to feel at home under the palapa.",
   "queer_level": 3,
   "queer_level_reason": "Listed as gay friendly by gayguidevallarta.com",
   "obscure": false,
-  "status": "unverified",
-  "last_seen": "",
-  "website": "",
-  "instagram": "",
-  "facebook": "",
+  "status": "active",
+  "last_seen": "2026-12",
+  "website": "https://christchurchbythesea.org",
+  "instagram": "https://instagram.com/christ_church_by_the_sea",
+  "facebook": "https://facebook.com/christchurchbythesea",
   "sources": [
    "https://www.gayguidevallarta.com//info/Z/listinfo_2575.html",
-   "https://www.gayguidevallarta.com/services"
+   "https://www.gayguidevallarta.com/services",
+   "https://christchurchbythesea.org",
+   "https://christchurchbythesea.org/events/sunday-worship/2026-12-20"
   ],
   "lane": "community",
   "lanes": [
@@ -17363,7 +17368,7 @@
   "section": "Community, health & groups",
   "score": 3,
   "score_reason": "Listed as gay friendly by gayguidevallarta.com",
-  "area": "Zona Romantica",
+  "area": "Hotel Zone",
   "added": "2026-12-11"
  },
  {
@@ -32623,5 +32628,104 @@
   "score": 3,
   "score_reason": "Owned by a gay couple, profiled by Out & About PV",
   "added": "2026-12-11"
+ },
+ {
+  "name": "COMUSIDA Vallarta (city HIV and STI prevention council)",
+  "category": "Community, health & groups",
+  "subcategory": "HIV prevention",
+  "kind": "organization",
+  "neighborhood": "",
+  "address": "",
+  "when": "",
+  "price": "Free",
+  "description": "The city's council for HIV and STI prevention. It runs testing and condom campaigns and the yearly World AIDS Day program, which it puts on with the Vallarta Gay+ Community Center.",
+  "queer_level": 4,
+  "queer_level_reason": "Public HIV prevention body that works with the LGBTQ+ community center",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2025-10",
+  "website": "https://puertovallarta.gob.mx/gobierno/directorio/comusida",
+  "instagram": "",
+  "facebook": "",
+  "sources": [
+   "https://gaypv.com/blog/lifestyletrending/alfredo-soria-soto-is-new-head-of-puerto-vallarta-comusida/",
+   "https://outandaboutpv.com/comusida-presents-2025-world-aids-day-program-of-activities/"
+  ],
+  "lane": "coverage-2026-12-11",
+  "lanes": [
+   "coverage-2026-12-11"
+  ],
+  "id": "comusida-vallarta",
+  "orig_category": "Community, health & groups",
+  "section": "Community, health & groups",
+  "score": 4,
+  "score_reason": "Bien queer: HIV prevention run with the LGBTQ+ community center",
+  "area": ""
+ },
+ {
+  "name": "The Trevor Project México (LGBTQ+ youth crisis line)",
+  "category": "Community, health & groups",
+  "subcategory": "Crisis line",
+  "kind": "organization",
+  "neighborhood": "",
+  "address": "Nationwide, by chat or WhatsApp",
+  "when": "24 hours, every day of the year",
+  "price": "Free",
+  "description": "Free, confidential crisis support for LGBTQ+ young people anywhere in Mexico, in Spanish. Chat at chat.trvr.mx, or add 55-9225-3337 on WhatsApp and send the word Comenzar.",
+  "queer_level": 5,
+  "queer_level_reason": "Run for LGBTQ+ young people",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2026-12",
+  "website": "https://www.thetrevorproject.mx/ayuda",
+  "instagram": "",
+  "facebook": "",
+  "sources": [
+   "https://www.thetrevorproject.mx/ayuda",
+   "https://www.thetrevorproject.org/blog/the-trevor-project-launches-24-7-crisis-services-for-lgbtq-youth-in-mexico/"
+  ],
+  "lane": "coverage-2026-12-11",
+  "lanes": [
+   "coverage-2026-12-11"
+  ],
+  "id": "trevor-project-mexico-crisis-line",
+  "orig_category": "Community, health & groups",
+  "section": "Community, health & groups",
+  "score": 5,
+  "score_reason": "Súper gay: built for LGBTQ+ youth",
+  "area": ""
+ },
+ {
+  "name": "Línea de la Vida (national crisis line)",
+  "category": "Community, health & groups",
+  "subcategory": "Crisis line",
+  "kind": "organization",
+  "neighborhood": "",
+  "address": "Nationwide phone line",
+  "when": "24 hours",
+  "price": "Free",
+  "description": "Mexico's national mental health and crisis line, free and confidential: 800 911 2000. It is not LGBTQ-specific.",
+  "queer_level": 2,
+  "queer_level_reason": "General crisis line",
+  "obscure": false,
+  "status": "unverified",
+  "last_seen": "2026-12",
+  "website": "",
+  "instagram": "",
+  "facebook": "",
+  "sources": [
+   "https://findahelpline.com/countries/mx/topics/gender-sexual-identity"
+  ],
+  "lane": "coverage-2026-12-11",
+  "lanes": [
+   "coverage-2026-12-11"
+  ],
+  "id": "linea-de-la-vida",
+  "orig_category": "Community, health & groups",
+  "section": "Community, health & groups",
+  "score": 2,
+  "score_reason": "Gay-friendly: a general service, useful in a crisis",
+  "area": "",
+  "unv_reason": "Its government page now returns an error; the number comes from findahelpline.com's current listing."
  }
 ]

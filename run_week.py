@@ -84,6 +84,13 @@ def main():
     results["render"] = run("render", ["render_cards.py"], timeout=600)
     for mode in ("files", "data", "fit", "copy", "live"):
         results["check_" + mode] = run("check_" + mode, ["check_cards.py", mode], timeout=1200)
+    # the Spanish set: same picks, same checks (the live check reads the same listing pages, so it runs once)
+    os.environ["PV_LANG"] = "es"
+    results["cards_es"] = run("cards_es", ["build_cards.py"])
+    results["render_es"] = run("render_es", ["render_cards.py"], timeout=600)
+    for mode in ("files", "data", "fit", "copy"):
+        results["check_%s_es" % mode] = run("check_%s_es" % mode, ["check_cards.py", mode], timeout=600)
+    os.environ.pop("PV_LANG")
     results["check_site"] = run("check_site", ["check_v2.py", "week"])
     picks = json.load(open(os.path.join(HERE, "data", "picks", START + ".json"), encoding="utf-8"))
     if picks.get("status") == "draft":
@@ -113,8 +120,15 @@ def publish():
     for f in sorted(os.listdir(os.path.join(HERE, "cards"))):
         if f.startswith("pv-gays-0") and f.endswith(".png"):
             shutil.copy2(os.path.join(HERE, "cards", f), dst)
+    dst_es = os.path.join(HERE, "docs", "es", "cards")  # the Spanish set, shown on /es/
+    os.makedirs(dst_es, exist_ok=True)
+    for f in os.listdir(dst_es):
+        os.remove(os.path.join(dst_es, f))
+    for f in sorted(os.listdir(os.path.join(HERE, "cards", "es"))):
+        if f.startswith("pv-gays-0") and f.endswith(".png"):
+            shutil.copy2(os.path.join(HERE, "cards", "es", f), dst_es)
     subprocess.check_call([PY, "site_files.py"], cwd=HERE)
-    subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json"], cwd=HERE)
+    subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json", "data/i18n"], cwd=HERE)
     if subprocess.call(["git", "diff", "--cached", "--quiet"], cwd=HERE) == 0:
         print("nothing changed since the last publish")
         return 0

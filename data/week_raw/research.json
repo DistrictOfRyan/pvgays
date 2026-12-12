@@ -1,0 +1,70 @@
+{
+ "lane": "research",
+ "run_at": "2026-12-11",
+ "events": [
+  {
+   "title": "Sunday Worship",
+   "date": "2026-12-20",
+   "start_time": "10:00",
+   "end_time": "11:00",
+   "time_label": "10am",
+   "venue": "Christ Church by the Sea",
+   "address": "Av. Francisco Medina Ascencio 2015, Plaza Genovesa",
+   "neighborhood": "",
+   "price": "Free",
+   "url": "https://christchurchbythesea.org/events/sunday-worship/2026-12-20",
+   "source": "christchurchbythesea.org",
+   "description": "The weekly English-language Anglican service under the palapa, 10 to 11am, with coffee hour after. GayGuide Vallarta lists the church as gay friendly.",
+   "category_hint": "community-support",
+   "queer_basis": "Gay Guide Vallarta lists it as gay friendly"
+  },
+  {
+   "title": "LGBTQ 12-Step Meeting",
+   "date": "2026-12-18",
+   "start_time": "20:00",
+   "time_label": "8pm",
+   "venue": "Alano Club",
+   "address": "Libertad 105 (entrance at Insurgentes 105), Centro",
+   "neighborhood": "Centro",
+   "price": "Free",
+   "url": "https://alanoclubpv.org/our-partners/",
+   "source": "alanoclubpv.org",
+   "description": "An LGBTQ 12-step meeting on the Alano Club's own weekly calendar, which listed it on Friday Dec 11. Check the calendar before you go.",
+   "category_hint": "community-support",
+   "queer_basis": "LGBTQ meeting",
+   "recurring_from_schedule": true
+  },
+  {
+   "title": "LGBTQ 12-Step Meeting",
+   "date": "2026-12-19",
+   "start_time": "10:30",
+   "time_label": "10:30am",
+   "venue": "Alano Club",
+   "address": "Libertad 105 (entrance at Insurgentes 105), Centro",
+   "neighborhood": "Centro",
+   "price": "Free",
+   "url": "https://alanoclubpv.org/our-partners/",
+   "source": "alanoclubpv.org",
+   "description": "An LGBTQ 12-step meeting on the Alano Club's own weekly calendar, which listed it on Saturday Dec 12. Check the calendar before you go.",
+   "category_hint": "community-support",
+   "queer_basis": "LGBTQ meeting",
+   "recurring_from_schedule": true
+  },
+  {
+   "title": "LGBTQ 12-Step Meeting",
+   "date": "2026-12-20",
+   "start_time": "10:30",
+   "time_label": "10:30am",
+   "venue": "Alano Club",
+   "address": "Libertad 105 (entrance at Insurgentes 105), Centro",
+   "neighborhood": "Centro",
+   "price": "Free",
+   "url": "https://alanoclubpv.org/our-partners/",
+   "source": "alanoclubpv.org",
+   "description": "An LGBTQ 12-step meeting on the Alano Club's own weekly calendar, which listed it on Sunday Dec 13. Check the calendar before you go.",
+   "category_hint": "community-support",
+   "queer_basis": "LGBTQ meeting",
+   "recurring_from_schedule": true
+  }
+ ]
+}

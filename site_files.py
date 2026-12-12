@@ -21,6 +21,24 @@ def w(name, text):
     open(os.path.join(DOCS, name), "w", encoding="utf-8", newline="\n").write(text)
 
 
+def card_thumbs():
+    """Small WebP copies of this week's cards for the page's gallery (the PNGs stay for full size), and the
+    home-screen icon from the profile image."""
+    from PIL import Image
+    n = 0
+    for d, f in [(d, f) for d in (os.path.join(DOCS, "cards"), os.path.join(DOCS, "es", "cards"))  # English and Spanish sets
+                 for f in (sorted(os.listdir(d)) if os.path.isdir(d) else [])]:
+        if f.startswith("pv-gays-") and f.endswith(".png"):
+            im = Image.open(os.path.join(d, f)).convert("RGB")
+            im.thumbnail((540, 675), Image.LANCZOS)
+            im.save(os.path.join(d, f[:-4] + ".webp"), "WEBP", quality=84, method=6)
+            n += 1
+    src = os.path.join(HERE, "social", "pvgays-profile.png")
+    if os.path.exists(src):
+        Image.open(src).convert("RGB").resize((180, 180), Image.LANCZOS).save(os.path.join(DOCS, "apple-touch-icon.png"), optimize=True)
+    return n
+
+
 def main():
     week = [e for e in json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8"))
             if WK.window()[0].isoformat() <= e["date"] <= WK.window()[-1].isoformat()]
@@ -30,15 +48,18 @@ def main():
     w("robots.txt", "User-agent: *\nAllow: /\n\n"
       + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ("GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended", "OAI-SearchBot"))
       + f"Sitemap: {URL}sitemap.xml\n")
-    w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-      f"  <url><loc>{URL}</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>\n"
-      "</urlset>\n")
+    w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+      + "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>"
+                f'<xhtml:link rel="alternate" hreflang="en" href="{URL}"/><xhtml:link rel="alternate" hreflang="es" href="{URL}es/"/></url>\n'
+                for u in (URL, URL + "es/"))
+      + "</urlset>\n")
     w("llms.txt", f"# PV Gays\n\n> Puerto Vallarta's weekly queer guide. Every LGBTQ+ event in Puerto Vallarta, Jalisco, Mexico for "
       f"the week of {WK.label()} ({len(week)} events), plus a directory of gay bars, beach clubs, drag venues, community "
       f"groups, history and lesser-known spots. Rebuilt every Sunday.\n\n"
       f"- [This week's guide]({URL}): {len(week)} events read from {len(hosts)} calendars; every listing links to its source page.\n"
       f"- [Directory as a list]({URL}PV_GAYS_MASTER_LIST.md): every place in the directory with its seahorse score (1 to 5, how queer, not how good).\n"
-      f"- [Directory as CSV]({URL}pv_gays_master_list.csv)\n\n"
+      f"- [Directory as CSV]({URL}pv_gays_master_list.csv)\n"
+      f"- [La guía en español]({URL}es/): the same week and directory in Spanish.\n\n"
       "## Notes\n\n- Event times are Puerto Vallarta local time (UTC-6, no daylight saving).\n"
       "- Seahorses rate how queer a place or event is: 5 is a gay bar, drag show or community space; 1 has no queer angle.\n"
       "- Check the linked source before you go; venues change plans.\n")
@@ -49,6 +70,7 @@ def main():
     # favicon: the seahorse from the page, pink on night
     w("favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0b0a0f"/>'
       '<g transform="translate(4 0)"><path fill="#FF2D6F" fill-rule="evenodd" d="M9 3C11 1.2 14.2 1.4 15.4 3.6L20.6 4.6C21.4 4.8 21.4 5.9 20.6 6.1L15.6 7.2C15.4 8.6 14.6 9.8 13.6 10.6C16.4 12 17.6 14.8 17 17.8C16.4 20.6 14 22.6 11.4 23.4C10.2 23.8 9.6 24.8 10.2 25.8C10.8 26.8 12.4 26.8 13 25.8C13.4 25.2 14.4 25.4 14.4 26.2C14.4 28.4 12.2 29.8 10 29.4C7.4 29 6.2 26.4 7 24.2C7.6 22.6 8.8 21.6 9.8 20.6C11.2 19.2 11.4 17 10 15.6C8.6 14.2 7.4 12.4 7.6 10.4L6 9.2C5.4 8.8 5.8 7.8 6.6 8L7.8 8.2C7.6 6.2 7.8 4.2 9 3ZM12.2 4.2A1.1 1.1 0 1 0 12.21 4.2Z"/></g></svg>')
+    print("card thumbnails:", card_thumbs())
     asyncio.run(og_image(len(week), len(hosts)))
     print("site files ->", DOCS, "| url", URL)
 
