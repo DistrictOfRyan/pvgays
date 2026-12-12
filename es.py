@@ -285,6 +285,7 @@ TEMPLATE = [
     ('aria-label="PV Gays, back to the top"', 'aria-label="PV Gays, volver arriba"'),
     ('aria-label="Sections"', 'aria-label="Secciones"'),
     ('<a href="#week">This week</a>', '<a href="#week">Esta semana</a>'),
+    ('<a href="lesbian/">Lesbian PV</a>', '<a href="lesbianas/">PV lésbico</a>'),
     ('<a href="#everyday">Every day</a>', '<a href="#everyday">Todos los días</a>'),
     ('<a href="#new">New</a>', '<a href="#new">Lo nuevo</a>'),
     ('<a href="#directory">Directory</a>', '<a href="#directory">Directorio</a>'),

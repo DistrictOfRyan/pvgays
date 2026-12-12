@@ -1,0 +1,322 @@
+{
+ "checked": "2026-12-11",
+ "note": "Every entry re-opened on 2026-12-11 and its quote found on the page (scratchpad lz_verify.py). Left out because no 2026 source confirmed them: Her Thursday at Elixir, OCULTO, Whiskey Kitchen girls' night, ONO, Diana's Tours, Pink & Proud, Girls Just Wanna Have Fun 2026. Left off the men-only list because no page says so: Acqua Spa, Bearadise, Flamboyant Ventures, Vaqueros, Piñata PV. Apaches has been gay-owned since 2016 (Out x Out), so it is not called lesbian-owned.",
+ "spots": [
+  {
+   "name": "Noche de Lenchas",
+   "kind": "night",
+   "women_focus": "women_night",
+   "status": "active",
+   "when": "Last Friday of every month. In December it is the posada on Friday, Dec 18 at Pez Luna.",
+   "where": "La Terraza 122, Versalles",
+   "what": "Monthly lesbian party with local talent, DJs and drag. It welcomes lesbian women, trans men and nonbinary people and draws 40 to 50 a night.",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/photos-noche-de-lenchas-lesbian-fiesta-celebrates-pride-edition/",
+     "date": "2026-06-27",
+     "quote": "The gathering welcomes lesbian women, trans men and non-binary individuals the last Friday of each month and typically draws 40 to 50 people."
+    },
+    {
+     "url": "https://outandaboutpv.com/noche-de-lenchas-celebrates-its-first-anniversary-by-honoring-women-w",
+     "date": "2026-09-06",
+     "quote": "Its regular events take place on the last Friday of every month at La Terraza 122, in the Versalles neighborhood"
+    },
+    {
+     "url": "https://www.gayguidevallarta.com/calendar/event/10319",
+     "date": "2026-12",
+     "quote": "a special edition replacing the usual monthly gathering"
+    }
+   ]
+  },
+  {
+   "name": "Elixir Mixology Bar",
+   "kind": "venue",
+   "women_focus": "lesbian_owned",
+   "status": "active",
+   "aliases": [
+    "Elixir"
+   ],
+   "when": "",
+   "where": "Basilio Badillo 419, Zona Romántica",
+   "what": "Craft cocktail bar on Basilio Badillo, built for queer women and for everyone else.",
+   "sources": [
+    {
+     "url": "https://outxout.com/venue/elixirmixologybarpuertovallarta",
+     "date": "2026",
+     "quote": "Lesbian-owned craft cocktail bar on Basilio Badillo, built for queer women and everyone else."
+    }
+   ]
+  },
+  {
+   "name": "Women's Wednesday at Opal Bar PV",
+   "kind": "night",
+   "women_focus": "women_night",
+   "status": "active",
+   "when": "Wednesdays from 5pm, 2-for-1 until 9",
+   "where": "Opal Bar PV, Zona Romántica",
+   "what": "A weekly women's night with 2-for-1 drinks. In November, a women's weekend took over Opal for a Saturday it called a safe space for women of all identities.",
+   "sources": [
+    {
+     "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+     "date": "2026-12",
+     "quote": "Women's Wednesday BOGO until 9 & BurritoX Ladies Special (Burly Bottom Designs' weekly gay guide, weeks of Dec 2 and Dec 9)"
+    },
+    {
+     "url": "https://casaterzapv.com/en/soulyalma",
+     "date": "2026-11",
+     "quote": "A safe space for women of all identities."
+    }
+   ]
+  },
+  {
+   "name": "Casa Terza",
+   "kind": "stay",
+   "women_focus": "women_stay",
+   "status": "active",
+   "when": "Year-round",
+   "where": "Puerto Vallarta",
+   "what": "Boutique hotel that celebrates lesbian, queer and trans travelers and women, and runs women's events, including a weekend with a night at Opal Bar.",
+   "sources": [
+    {
+     "url": "https://casaterzapv.com/en",
+     "date": "2026",
+     "quote": "Celebrating Lesbian, Queer, and Trans Folks, Women, Black, Indigenous, and POC travelers"
+    }
+   ]
+  },
+  {
+   "name": "Casa Tranquila Bucerías",
+   "kind": "stay",
+   "women_focus": "lesbian_owned",
+   "status": "active",
+   "when": "Year-round",
+   "where": "Bucerías, Nayarit",
+   "what": "Lesbian-owned guesthouse with six self-catering studios and one-bedrooms, plus a used bookstore and a café. Your hosts are Joann and Patricia.",
+   "sources": [
+    {
+     "url": "https://www.gaymexicomap.com/en/bucerias/casa-tranquila-bucerias/",
+     "date": "2026-03",
+     "quote": "Lesbian owned guesthouse with 6 self catering studio and 1 bedroom units and a used bookstore and café onsite. Your hosts are Joann and Patricia."
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "PV Lesbian Social Club",
+   "kind": "group",
+   "women_focus": "women_group",
+   "status": "active",
+   "when": "Thursdays, 5:30 to 8pm",
+   "where": "Signature Lounge at Pinnacle",
+   "what": "A weekly happy hour for queer women, and the easiest first night out if you came to town alone.",
+   "sources": [
+    {
+     "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+     "date": "2026-12",
+     "quote": "Signature Lounge at Pinnacle, 5:30-8pm: PV Lesbian Social Club (Burly Bottom Designs' weekly gay guide, weeks of Dec 3 and Dec 10)"
+    }
+   ]
+  },
+  {
+   "name": "Sapphire Social P.V.",
+   "kind": "group",
+   "women_focus": "women_group",
+   "status": "active",
+   "when": "Pop-up socials, no fixed night",
+   "where": "Around town; the first was at Langostinos",
+   "what": "Social group for lesbians, trans and queer people and allies. It started this fall with a happy hour mixer on Sept 30.",
+   "sources": [
+    {
+     "url": "https://stayhappening.com/e/sapphire-social-pv-langostino%E2%80%99s-E2ISYV80F5I",
+     "date": "2026-09",
+     "quote": "Sapphire Social is a welcoming space for lesbians, trans, queer, and allies to come together, be themselves, and build new connections."
+    }
+   ]
+  }
+ ],
+ "season": [
+  {
+   "name": "Vallarta Lesbian Pride Weekend 2027",
+   "kind": "event",
+   "women_focus": "women_event",
+   "status": "active",
+   "date_start": "2027-05-22",
+   "when": "May 22 to 24, 2027",
+   "where": "Puerto Vallarta, during Pride",
+   "what": "Three days of parties, international DJs, sunsets and beach for LGBTQ+ women, by Ladies Touch Events & Travel.",
+   "sources": [
+    {
+     "url": "https://www.gayguidevallarta.com/calendar/event/11054/",
+     "date": "2026",
+     "quote": "Vallarta Lesbian Pride Weekend 2027 by Ladies Touch Events & Travel brings together LGBTQ+ women from around the world to celebrate with epic parties, international DJs, sunset vibes, music, the beach, and a vibrant community from May 22-24, 2027."
+    }
+   ]
+  },
+  {
+   "name": "Olivia at Hard Rock Hotel Vallarta",
+   "kind": "stay",
+   "women_focus": "women_stay",
+   "status": "active",
+   "date_start": "2027-10-24",
+   "when": "Oct 24 to 31, 2027",
+   "where": "Hard Rock Hotel Vallarta",
+   "what": "Olivia's resort week for LGBTQ+ women, oceanfront and all-inclusive, over Halloween.",
+   "sources": [
+    {
+     "url": "https://www.olivia.com/explore-trips/2027-hard-rock-hotel-vallarta",
+     "date": "2026",
+     "quote": "2027 Hard Rock Hotel Vallarta Oct 24, 2027 - Oct 31, 2027 OCEANFRONT ALL-INCLUSIVE REMODELED HALLOWEEN HIJINX!"
+    }
+   ]
+  }
+ ],
+ "welcoming": [
+  {
+   "name": "Apaches Martini Bar",
+   "kind": "venue",
+   "women_focus": "welcomes_women",
+   "status": "active",
+   "when": "Daily, sidewalk patio",
+   "where": "Olas Altas",
+   "what": "On Olas Altas since 1997. It started as a lesbian-owned martini bar and has been gay-owned since 2016.",
+   "sources": [
+    {
+     "url": "https://outxout.com/venue/apachesmartinibarpuertovallarta",
+     "date": "2026",
+     "quote": "It started as a lesbian-owned martini and cocktail bar under founder Mary Ann Rattray and has been gay-owned since 2016"
+    }
+   ]
+  },
+  {
+   "name": "Awaysis Bar & Restaurant",
+   "kind": "venue",
+   "women_focus": "welcomes_women",
+   "status": "active",
+   "when": "Live music and games",
+   "where": "Zona Romántica",
+   "what": "Calls itself the bar for everyone, with live music and games.",
+   "sources": [
+    {
+     "url": "https://awaysis.mx/",
+     "date": "2026-12",
+     "quote": "Live music, games and fun at #TheBarForEveryone"
+    }
+   ]
+  },
+  {
+   "name": "NKD Saturday at Casa Cupula",
+   "kind": "event",
+   "women_focus": "welcomes_women",
+   "status": "active",
+   "when": "Saturdays",
+   "where": "Casa Cupula",
+   "what": "A clothing-optional pool party, 18 and up, listed as open to everybody.",
+   "sources": [
+    {
+     "url": "https://gaypv.com/events/nkd-saturday-pool-party/",
+     "date": "2026-12",
+     "quote": "Open, clothing-optional pool party - everybody welcome"
+    }
+   ]
+  }
+ ],
+ "men_only": [
+  {
+   "name": "BOYS PV Cruising Bar",
+   "category": "bar",
+   "what": "Cruising bar. The front bar is open to everyone; the back section is men only.",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/boys-pv-cruising-bar-opens-mar-14-2026-in-zona-romantica/",
+     "date": "2026-03-10",
+     "quote": "Men-Only Area: A separate, private section of the venue reserved exclusively for men."
+    }
+   ]
+  },
+  {
+   "name": "STUDS Bear & Leather Bar",
+   "category": "bar",
+   "what": "Bear and leather bar. Everyone can come in during happy hour, 3 to 8pm, and on Mondays and Tuesdays until 10pm.",
+   "sources": [
+    {
+     "url": "https://gaypv.com/puerto-vallarta-gay-bars/",
+     "date": "2026-10",
+     "quote": "Men-only, except during happy hour (3-8 PM daily) and on Mondays and Tuesdays until 10 PM."
+    }
+   ]
+  },
+  {
+   "name": "Wet Dreams",
+   "category": "bar",
+   "what": "Strip and shower-show bar.",
+   "sources": [
+    {
+     "url": "https://outxout.com/venue/wetdreamspuertovallarta",
+     "date": "2026",
+     "quote": "Men-only strip and shower show bar, no cover, open nightly from 8 PM"
+    }
+   ]
+  },
+  {
+   "name": "B-Mine Bar",
+   "category": "bar",
+   "what": "Strip club.",
+   "sources": [
+    {
+     "url": "https://outxout.com/venue/bminebarpuertovallarta",
+     "date": "2026",
+     "quote": "A men-only strip club on Lázaro Cárdenas"
+    }
+   ]
+  },
+  {
+   "name": "Spartacus Sauna",
+   "category": "sauna",
+   "what": "Men's sauna and bathhouse with a rooftop bar.",
+   "sources": [
+    {
+     "url": "http://www.spaspartacus.com/",
+     "date": "2026-12",
+     "quote": "MEN ONLY • 18+ • ZONA ROMÁNTICA"
+    }
+   ]
+  },
+  {
+   "name": "Spartacus Boutique Hostel",
+   "category": "stay",
+   "what": "Hostel.",
+   "sources": [
+    {
+     "url": "https://www.pvgayhostel.com",
+     "date": "2026",
+     "quote": "This hostel is for gay and gay-friendly men only, with an age 18+"
+    }
+   ]
+  },
+  {
+   "name": "Jet's Naked Beach",
+   "category": "boat",
+   "what": "Nude boat-and-beach tour.",
+   "sources": [
+    {
+     "url": "https://jetsnakedbeach.com/",
+     "date": "2026",
+     "quote": "Puerto Vallarta's first and only men-only nude beach tour"
+    }
+   ]
+  },
+  {
+   "name": "Vallarta Adventures gay beach party cruise",
+   "category": "boat",
+   "what": "Booze cruise to a private beach, sold as men only.",
+   "sources": [
+    {
+     "url": "https://cdn.vallarta-adventures.com/en/beach-party-gay-exclusive",
+     "date": "2026",
+     "quote": "Ultimate Booze Cruise Fun for Men Only!"
+    }
+   ]
+  }
+ ]
+}

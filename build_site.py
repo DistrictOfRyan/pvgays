@@ -29,7 +29,7 @@ def js(obj):
     return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
 
 
-def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92):
+def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92, colors=("var(--pink)", "var(--cream)")):
     """Papel picado for the page: the same flag as the weekly cards (zigzag band, cut-out star, two dots,
     toothed hem), strung in swags the way they hang over the Zona Romantica's streets. Each flag is
     cut with a mask, so the sky shows through the holes."""
@@ -51,7 +51,7 @@ def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92):
     flags = []
     for i in range(n):
         xc = off + i * step + step / 2
-        col = "var(--pink)" if i % 2 == 0 else "var(--cream)"
+        col = colors[i % len(colors)]
         flags.append(f'<g transform="translate({xc - FW / 2:.1f} {sag(xc) - 3:.1f})"><g class="flag" style="--i:{i}">'
                      f'<use href="#{prefix}b" mask="url(#{prefix}m)" fill="{col}"/></g></g>')
     return (f'<svg class="papel" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">'
@@ -602,7 +602,9 @@ def main():
             out.append(f"  - Sources: {' '.join(e['sources'])}")
         out.append("")
     open(os.path.join(SITE, "PV_GAYS_MASTER_LIST.md"), "w", encoding="utf-8").write("\n".join(out))
-    print(f"index.html {len(html)//1024} KB; es/index.html {len(es_html)//1024} KB ({es_report}); {lines_report}; {len(data)} entries; "
+    import lesbian as LZ
+    lz_report = LZ.build(week, live, URL, papel_svg)
+    print(f"index.html {len(html)//1024} KB; es/index.html {len(es_html)//1024} KB ({es_report}); {lines_report}; {lz_report}; {len(data)} entries; "
           f"{len(live)} live; bars {bars}; week {len(week)} events from {len(whosts)} hosts")
 
 
