@@ -258,6 +258,8 @@ def main():
     week = json.loads(rd("data", "week_events.json"))
     import lines as LN  # one line per event, what it is and why you'd go (lines.py)
     lines_report = LN.attach(week, log=lambda m: print(m, file=sys.stderr))
+    import images as IM
+    lines_report += "; " + IM.attach(week, log=lambda m: print(m, file=sys.stderr))
     PLACE_KINDS = {"venue", "business", "organization", "org", "experience"}
     DIRAREA = {}
     for e in data:

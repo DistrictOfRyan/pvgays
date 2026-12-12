@@ -150,10 +150,12 @@ def event_row(e, L, tr):
     tm = e.get("time_label") or ""
     if L["lang"] == "es":
         tm = tr(tm)
-    return (f'<li class="ev"><div class="when"><b>{L["days"][d.weekday()]}</b><span>{d.day} {L["months"][d.month - 1]}</span>'
+    pic = (f'<a class="th" href="{esc(e.get("img_src"))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">'
+           f'<img src="/{esc(e["img"])}" alt="" loading="lazy" width="72" height="72"></a>') if e.get("img") else ""
+    return (f'<li class="ev{" has-th" if pic else ""}"><div class="when"><b>{L["days"][d.weekday()]}</b><span>{d.day} {L["months"][d.month - 1]}</span>'
             f'<span class="t">{esc(tm)}</span></div><div class="body"><h3><a href="{esc(url)}" target="_blank" rel="noopener">'
             f'{esc(tr(e["title"]))}</a></h3><p class="v">{esc(e.get("venue"))}</p>'
-            + (f'<p class="ln">{esc(line)}</p>' if line else "") + "</div></li>")
+            + (f'<p class="ln">{esc(line)}</p>' if line else "") + f"</div>{pic}</li>")
 
 
 def men_row(x, L, tr):
@@ -203,6 +205,7 @@ h2{font:400 clamp(36px,5vw,56px)/1 var(--display);color:var(--cream);text-transf
 .kick{font:italic 500 20px/1.4 var(--serif);color:var(--muted);margin-bottom:28px;max-width:60ch}
 .events{list-style:none;display:grid;gap:12px}
 .ev{display:grid;grid-template-columns:118px 1fr;gap:20px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--sun);border-radius:14px;padding:18px 20px}
+.ev.has-th{grid-template-columns:118px 1fr 72px}.ev .th img{width:72px;height:72px;border-radius:12px;object-fit:cover;border:1px solid var(--line-2);display:block}
 .ev .when b{display:block;font:400 26px/1 var(--display);color:var(--cream);text-transform:uppercase}
 .ev .when span{display:block;font:600 12.5px/1.5 var(--sans);color:var(--muted)}.ev .when .t{color:var(--sun)}
 .ev h3{font:700 19px/1.3 var(--sans);color:var(--cream)}.ev h3 a:hover{color:var(--sun)}
@@ -230,7 +233,7 @@ footer a{color:var(--cream);text-decoration:underline;text-underline-offset:3px}
 .back{display:inline-flex;gap:8px;align-items:center;margin-top:30px;font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cream);border:1px solid var(--line-2);border-radius:999px;padding:12px 16px}
 .back:hover{border-color:var(--sun)}
 @media (max-width:700px){:root{--gut:18px}.topnav{display:none}.stats{grid-template-columns:1fr}.stats a{display:flex;align-items:baseline;gap:14px}.stats b{font-size:44px}
-.ev{grid-template-columns:1fr;gap:8px}.ev .when{display:flex;gap:10px;align-items:baseline}.ev .when span{display:inline}.papel-top{height:84px}}
+.ev,.ev.has-th{grid-template-columns:1fr;gap:8px}.ev .th{order:-1}.ev .th img{width:100%;height:150px}.ev .when{display:flex;gap:10px;align-items:baseline}.ev .when span{display:inline}.papel-top{height:84px}}
 """
 
 

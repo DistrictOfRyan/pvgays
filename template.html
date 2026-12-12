@@ -165,6 +165,8 @@ h2 em{font:italic 600 1.1em/1 var(--serif);text-transform:none;color:var(--pink)
 .meter-pop .mlink{display:inline-block;margin-top:14px;font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--pink);text-decoration:none}
 @media (max-width:699px){.meter-pop{position:fixed;left:10px;right:10px;bottom:10px;top:auto;width:auto;padding-bottom:calc(18px + env(safe-area-inset-bottom))}}
 .chip.zero,.day-tab.zero{opacity:.4}
+.ev .th{display:block;line-height:0}.ev .th img{width:64px;height:64px;border-radius:10px;object-fit:cover;border:1px solid var(--line-2);background:var(--surface-2);transition:transform .2s,border-color .2s}
+.ev .th:hover img{transform:scale(1.04);border-color:var(--pink)}
 .ev .hhw{margin:2px 0 6px;font:500 13.5px/1.4 var(--sans);color:var(--ink)}.ev .hhw b{color:var(--cream);font-weight:700}
 /* the one line under each event: what it is and why you'd go (lines.py) */
 .ev .ln{margin:4px 0 5px;font:italic 400 16.5px/1.38 var(--serif);color:var(--ink);max-width:62ch;text-wrap:pretty}
@@ -258,10 +260,6 @@ h2 em{font:italic 600 1.1em/1 var(--serif);text-transform:none;color:var(--pink)
 .ev .rt{display:flex;flex-direction:column;align-items:flex-end;gap:7px;text-align:right;padding-top:4px}
 .ev .n-src{font:600 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);white-space:nowrap;cursor:help}
 .pick{display:inline-block;font:700 10px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--pink);border-radius:4px;padding:4px 6px;margin-right:var(--s2);vertical-align:3px}
-.blk-more{display:inline-flex;align-items:center;gap:8px;margin:6px 0 24px;font:700 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--cream);background:transparent;border:1px solid var(--line-2);border-radius:999px;padding:12px 18px;cursor:pointer;transition:border-color .2s,color .2s}
-.blk-more:hover{border-color:var(--pink);color:var(--pink)}
-.blk-more::after{content:"";width:7px;height:7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:translateY(-2px) rotate(45deg)}
-.blk-more[aria-expanded=true]::after{transform:translateY(2px) rotate(-135deg)}
 .empty{color:var(--muted);padding:var(--s6) 0;font:italic 500 24px var(--serif)}
 .note{font:400 14px/1.65 var(--sans);color:var(--faint);margin-top:var(--s4);max-width:84ch}
 .note a{color:var(--muted);border-bottom:1px solid var(--line-2)}.note a:hover{color:var(--pink);border-color:var(--pink)}
@@ -320,12 +318,7 @@ h2 em{font:italic 600 1.1em/1 var(--serif);text-transform:none;color:var(--pink)
 button.tag{font-family:inherit}
 .tag.unv[aria-expanded=true]{color:var(--cream);border-color:var(--muted)}
 .unv-why{font:400 13.5px/1.5 var(--sans);color:var(--muted);border-left:2px solid var(--line-2);padding-left:10px;margin-top:var(--s2)}
-.day-more{display:inline-flex;align-items:center;gap:8px;margin:var(--s4) 0 0;font:700 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--cream);background:transparent;border:1px solid var(--line-2);border-radius:999px;padding:12px 18px;cursor:pointer;transition:border-color .2s,color .2s}
-.day-more:hover{border-color:var(--pink);color:var(--pink-hi)}
-.day-more::after{content:"";width:7px;height:7px;border-right:1.6px solid currentColor;border-top:1.6px solid currentColor;transform:rotate(45deg)}
 .card .foot .srcs{margin-left:auto}
-.more{display:block;margin:var(--s6) auto 0;font:700 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--cream);background:transparent;border:1px solid var(--line-2);border-radius:999px;padding:16px 28px;cursor:pointer;transition:border-color .2s}
-.more:hover{border-color:var(--pink)}
 .toggle{display:inline-flex;align-items:center;gap:var(--s2);font:500 14px var(--sans);color:var(--ink);cursor:pointer;white-space:nowrap}
 .toggle input{-webkit-appearance:none;appearance:none;width:18px;height:18px;border:1.5px solid var(--line-2);border-radius:5px;background:var(--surface);display:grid;place-content:center;cursor:pointer;margin:0}
 .toggle input:checked{background:var(--pink);border-color:var(--pink)}
@@ -448,6 +441,11 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
   .blk{grid-template-columns:1fr;gap:0}.block-h{position:static;padding:var(--s5) 0 var(--s1)}
   .ev{grid-template-columns:56px 1fr;gap:var(--s3);padding:14px 0} .ev .n-src{display:none}
   .ev .rt{grid-column:2;align-items:flex-start;padding-top:0;margin-top:-2px}
+  /* a row with a picture puts it top right, beside the title, instead of on a line of its own */
+  .ev:has(.th){grid-template-columns:56px 1fr 54px}
+  .ev:has(.th) .rt{display:contents}
+  .ev:has(.th) .rt > :not(.th){grid-column:2;grid-row:2;justify-self:start;margin-top:-2px}
+  .ev .th{grid-column:3;grid-row:1}.ev .th img{width:54px;height:54px;border-radius:9px}
   .tm b{font-size:23px}
   .ev .title{display:inline;padding:7px 0}
   .agenda-day>h3{font-size:34px}.agenda-day>h3 small{font-size:23px}
@@ -545,7 +543,6 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
     </div>
     <div class="chips" id="chips"></div>
     <div class="grid" id="grid"></div>
-    <button class="more" id="more" hidden>Show more</button>
   </section>
 
   <section class="s" id="deep">

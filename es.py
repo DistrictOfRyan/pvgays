@@ -317,7 +317,6 @@ TEMPLATE = [
     ('aria-label="Area"', 'aria-label="Zona"'),
     ('<option value="">The whole bay</option>', '<option value="">Toda la bahía</option>'),
     ("> Deep cuts only</label>", "> Solo joyas escondidas</label>"),
-    (">Show more</button>", ">Ver más</button>"),
     ("<h2>The ones <em>nobody lists</em></h2>", "<h2>Lo que <em>nadie anuncia</em></h2>"),
     ("<h2>Mark <em>the calendar</em></h2>", "<h2>Aparta <em>la fecha</em></h2>"),
     ("<h2>Gone, <em>not forgotten</em></h2>", "<h2>Se fueron, <em>no se olvidan</em></h2>"),
