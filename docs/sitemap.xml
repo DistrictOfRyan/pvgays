@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pvgays.com/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://pvgays.com/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><xhtml:link rel="alternate" hreflang="en" href="https://pvgays.com/"/><xhtml:link rel="alternate" hreflang="es" href="https://pvgays.com/es/"/></url>
+  <url><loc>https://pvgays.com/es/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><xhtml:link rel="alternate" hreflang="en" href="https://pvgays.com/"/><xhtml:link rel="alternate" hreflang="es" href="https://pvgays.com/es/"/></url>
 </urlset>
