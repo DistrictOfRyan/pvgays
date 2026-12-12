@@ -449,6 +449,9 @@ def build_page(c):
             e["neighborhood"] = AREAS.get(e["neighborhood"], e["neighborhood"])
     week_es = _cp.deepcopy(week)
     for e in week_es:
+        e.pop("line", None)  # the Spanish row gets the line written in Spanish, never the English one
+        if e.get("line_es"):
+            e["line"] = e.pop("line_es")
         for f in WEEK_FIELDS:
             if isinstance(e.get(f), str):
                 e[f] = tr(e[f])

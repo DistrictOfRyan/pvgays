@@ -226,10 +226,10 @@
     const hosts = [...new Set(e.sources.map(host))];
     const title = e.url ? `<a class="title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(name)}</a>` : `<span class="title">${esc(name)}</span>`;
     return `<li class="ev" data-week-event data-d="${e.date}" data-c="${esc(e.category)}" data-s="${e.score}" data-r="${rank}" data-dr="${dayRank}"${e.pick ? " data-pick" : ""}
-      data-q="${esc([e.title, e.venue, e.neighborhood, e.description, CATS[e.category]].join(" ").toLowerCase())}">
+      data-q="${esc([e.title, e.venue, e.neighborhood, e.description, e.line, CATS[e.category]].join(" ").toLowerCase())}">
       ${timeBox(e.time_label)}
       <div title="${esc(CATS[e.category] || "")}">${e.pick ? `<span class="pick">${t("Event of the week", "Evento de la semana")}</span>` : ""}${title}
-        ${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
+        ${e.line ? `<p class="ln">${esc(e.line)}</p>` : ""}${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
       <div class="rt">${seahorses(e.score, e.score_reason)}${hosts.length > 1 ? `<span class="n-src" title="${t("Listed on", "Publicado en")} ${esc(hosts.join(", "))}">${t(`On ${hosts.length} calendars`, `En ${hosts.length} calendarios`)}</span>` : ""}</div></li>`;
   };
   let agendaHTML = "";
