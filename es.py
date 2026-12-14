@@ -702,7 +702,7 @@ def build_page(c):
                          "grande, guárdala y mándala al chat del grupo."),
         "WEEK_KICKER": (f"{c['wdrag']} shows de drag, {c['wcab']} noches de cabaret y tributos, {c['wcomm']} eventos de comunidad, salud y recaudación, y todo lo "
                         f"de en medio. Elige un día para ver nuestros tres favoritos y la lista completa por hora, o busca en toda la semana."),
-        "WEEK_NOTE": (f"Lo sacamos el {md(TODAY)} de los {len(c['whosts'])} calendarios de arriba. Dejamos fuera "
+        "WEEK_NOTE": (f"Lo sacamos el {md(c.get('PULLED') or TODAY)} de los {len(c['whosts'])} calendarios de arriba. Dejamos fuera "
                       f"{st['promo_or_not_queer']} anuncios porque eran promociones de hoteles, ventas, o tours y happy hours en lugares "
                       f"sin nada queer, y juntamos {st['merged_duplicates']} duplicados. Los caballitos parten del puntaje del lugar en "
                       f"el directorio. Los cinco son para drag, fiestas, noches de osos y de mujeres, y eventos que son queer desde el "
