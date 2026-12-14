@@ -1,4 +1,4 @@
-# PV Gays master list (929 entries, built 2026-12-13)
+# PV Gays master list (930 entries, built 2026-12-14)
 
 ## Bars & clubs (119)
 
@@ -2672,7 +2672,7 @@
   - Own pages: https://instagram.com/floriosvallarta
   - Sources: https://gaypv.com/places/meat-house/florios-versalles/ https://www.instagram.com/p/DgyXF5HQ4KJ/
 
-## Wellness (45)
+## Wellness (46)
 
 - **Pump Gym & Spa (Casa Cúpula)** (5/5, unverified) · Callejón de la Igualdad 129 · Amapas & Conchas Chinas
   - Gay gym inside Casa Cúpula open to the public, with cardio, machines and free weights.
@@ -2739,6 +2739,11 @@
   - An IV hydration and vitamin clinic staffed by anesthesiologists and nurses, with drips for jet lag, hangovers, immune support and fatigue. Its first location is in Las Vegas.
   - Own pages: https://thrivepv.com/
   - Sources: https://gaypv.com/places/iv-doctors-med-spas/thrive-medspa/ https://gayguidevallarta.com/gymspa https://gaypv.com/puerto-vallarta-lgbtq-health-wellness-medical-tourism-guide/ https://thrivepv.com/
+- **YOGA POP-UP, Puerto Vallarta** (3/5) · A different spot each class; the location goes up on its Instagram the day before · Puerto Vallarta
+  - When: Mondays, Wednesdays and Fridays at 9:30am (its Instagram bio); location and class time posted the day before each class
+  - Pop-up yoga around Puerto Vallarta led by teacher Jon, held somewhere new each time; the spots saved on its Instagram include the Mirador stairs and a gazebo. All five Facebook reviews recommend it, and one praises his high-energy music and uplifting vibe. Check the account the day before for where to go.
+  - Own pages: https://www.instagram.com/yoga_pop_up_puerto_vallarta/
+  - Sources: https://www.instagram.com/yoga_pop_up_puerto_vallarta/ https://www.facebook.com/yogapopuppuertovallarta/about
 - **Flying Heart Yoga** (1/5) · Basilio Badillo 325, Int. 3 · Zona Romántica
   - When: Classes six days a week; schedule on its booking page
   - A yoga studio with Vinyasa, Hatha, Katonah, Yin and beginner classes, plus workshops, immersions and teacher training. Its site lists events through 2027.
