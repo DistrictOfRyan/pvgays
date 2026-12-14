@@ -2078,7 +2078,7 @@
   "kind": "venue",
   "neighborhood": "Zona Romantica",
   "address": "Basilio Badillo 447 (corner of Jacarandas)",
-  "when": "Hours not published",
+  "when": "Closed Wednesday, December 16 for the bar's holiday posada (its own Instagram post, Dec 10).",
   "price": "",
   "description": "Sleek craft-cocktail bar described as a new bar in town. Out & About lists it at the same address as The Social Club, so verify.",
   "queer_level": 4,
@@ -4553,7 +4553,7 @@
   "status": "active",
   "last_seen": "2026-10-22",
   "website": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/almarresort/",
   "facebook": "",
   "sources": [
    "https://outxout.com/blog/gay-resorts-puerto-vallarta",
@@ -11818,7 +11818,7 @@
   "status": "active",
   "last_seen": "2026-12",
   "website": "https://las-carmelitas.vercel.app/es",
-  "instagram": "https://instagram.com/las_carmelitas_bypetro",
+  "instagram": "",
   "facebook": "https://facebook.com/share/19Ru7D88xd/",
   "sources": [
    "https://las-carmelitas.vercel.app/es",
@@ -12062,7 +12062,7 @@
   "status": "active",
   "last_seen": "2026-01",
   "website": "https://888connectionwellness.com/",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/888connectionwellness/",
   "facebook": "",
   "sources": [
    "https://888connectionwellness.com/",
@@ -12258,6 +12258,43 @@
   "score_reason": "Tagged gay owned on GayGuide Vallarta; also listed by GayPV",
   "area": "Zona Romantica",
   "added": "2026-12-11"
+ },
+ {
+  "name": "YOGA POP-UP, Puerto Vallarta",
+  "category": "Wellness",
+  "subcategory": "Pop-up yoga classes",
+  "kind": "recurring_event",
+  "neighborhood": "Changes each class",
+  "address": "A different spot each class; the location goes up on its Instagram the day before",
+  "when": "Mondays, Wednesdays and Fridays at 9:30am (its Instagram bio); location and class time posted the day before each class",
+  "price": "",
+  "day_pass": "",
+  "description": "Pop-up yoga around Puerto Vallarta led by teacher Jon, held somewhere new each time; the spots saved on its Instagram include the Mirador stairs and a gazebo. All five Facebook reviews recommend it, and one praises his high-energy music and uplifting vibe. Check the account the day before for where to go.",
+  "queer_level": 3,
+  "queer_level_reason": "Ran a Pride yoga class (its Instagram highlight shows rainbow flags and Love is love); classes are open to everyone",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2026-12",
+  "website": "",
+  "instagram": "https://www.instagram.com/yoga_pop_up_puerto_vallarta/",
+  "facebook": "https://www.facebook.com/yogapopuppuertovallarta",
+  "sources": [
+   "https://www.instagram.com/yoga_pop_up_puerto_vallarta/",
+   "https://www.facebook.com/yogapopuppuertovallarta/about"
+  ],
+  "lane": "daytime",
+  "lanes": [
+   "daytime"
+  ],
+  "id": "yoga-pop-up-puerto-vallarta",
+  "orig_category": "Wellness",
+  "section": "Wellness",
+  "score": 3,
+  "score_reason": "Ran a Pride yoga class (its Instagram highlight shows rainbow flags and Love is love); classes are open to everyone",
+  "area": "Puerto Vallarta",
+  "added": "2026-12-14",
+  "watch": true,
+  "watch_reason": "Owner asked 2026-12-14 to watch this account; class news is posted as images and Stories, so captions are often empty"
  },
  {
   "name": "Flying Heart Yoga",
@@ -21762,7 +21799,7 @@
   "status": "active",
   "last_seen": "",
   "website": "https://www.migeneralsteakhouse.com/",
-  "instagram": "https://www.instagram.com/migeneralsteakhouse",
+  "instagram": "",
   "facebook": "https://www.facebook.com/migeneralsteakhouse",
   "sources": [
    "https://gayguidevallarta.com/restaurants/",
@@ -31999,7 +32036,7 @@
   "status": "active",
   "last_seen": "2026-12",
   "website": "https://hotelcasanicole.com/",
-  "instagram": "https://instagram.com/casa_nicole_hotel_boutique",
+  "instagram": "",
   "facebook": "",
   "sources": [
    "https://gaypv.com/places/gay-friendly-hotels-and-resorts/casa-nicole-hotel-boutique/",

@@ -539,6 +539,23 @@ def main():
     _ev = next((x for x in week if x["id"] == E["id"]), {})
     eotw["women"] = bool(_ev.get("category") == "women" or _LZ.TITLE_RX.search(eotw.get("name") or "") or _LZ.TITLE_RX.search(_ev.get("title") or ""))
     TODAY = WK.today_pv()
+
+    def pulled_on():
+        # The date the calendars were last read, from the scraping lanes' own run_at stamps (Vallarta date), not the
+        # build date: a --no-scrape rebuild on 2026-12-14 said "Pulled December 14" over listings read on Dec 13.
+        # venue_sites is left out because it re-runs locally on every build.
+        got = []
+        for lane in ("aggregators", "ggv", "venues", "burly"):
+            try:
+                ra = json.loads(rd("data", "week_raw", lane + ".json")).get("run_at")
+                t = datetime.datetime.fromisoformat(ra)
+                if t.tzinfo:
+                    t = t.astimezone(datetime.timezone(datetime.timedelta(hours=-6)))
+                got.append(t.date())
+            except Exception:
+                pass
+        return max(got) if got else TODAY
+    PULLED = pulled_on()
     TODAY_TXT = "%s %d, %d" % (WK.MONTHS[TODAY.month - 1], TODAY.day, TODAY.year)
 
     # Months at a glance (ahead.py): only months after this week's, only if read in the last 8 days
@@ -628,7 +645,7 @@ def main():
         "WEEK_SOURCES": str(len(whosts)),
         "WEEK_KICKER": (f"{wdrag} drag shows, {wcab} cabaret and tribute nights, {wcomm} community, health and fundraising events, and everything "
                         f"in between. Pick a day for our three and the full list by time of day, or search the whole week."),
-        "WEEK_NOTE": (f"Pulled {WK.MONTHS[TODAY.month - 1]} {TODAY.day} from the {len(whosts)} calendars listed above. "
+        "WEEK_NOTE": (f"Pulled {WK.MONTHS[PULLED.month - 1]} {PULLED.day} from the {len(whosts)} calendars listed above. "
                       f"{wstats['promo_or_not_queer']} listings were left out because they were hotel deals, sales, or tours "
                       f"and happy hours at places with no queer angle, and {wstats['merged_duplicates']} duplicates were merged. "
                       f"Seahorses start from the venue's score in the directory. Five are kept for drag, parties, bear and women's nights and "
@@ -829,7 +846,7 @@ def main():
         tpl=rd("template.html"), page=page, data=data, week=week, sources=sources, config=config, copy=copy, URL=URL,
         WK=WK, TODAY=TODAY, whosts=whosts, wdrag=wdrag, wcab=wcab, wcomm=wcomm, wstats=wstats, live=live, multi=multi,
         n_hh=n_hh, n_shows=n_shows, n_every=n_every, EVERY=EVERY, festive=festive, STAMP=STAMP, CARD_FILES=CARD_FILES,
-        top_ids=top_ids, NAMED=NAMED, ld_event=ld_event, ahead_kicker=ahead_kicker))
+        top_ids=top_ids, NAMED=NAMED, ld_event=ld_event, ahead_kicker=ahead_kicker, PULLED=PULLED))
     os.makedirs(os.path.join(SITE, "es"), exist_ok=True)
     open(os.path.join(SITE, "es", "index.html"), "w", encoding="utf-8").write(es_html)
 

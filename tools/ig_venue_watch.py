@@ -50,7 +50,26 @@ def date_patterns(days):
     return re.compile("|".join(pats))
 
 
+def watch_list(only_flagged=False):
+    """handle -> venue name for every live directory entry with an Instagram handle that is queer level 3+, or that
+    carries "watch": true (an account the owner asked us to watch, added 2026-12-14 for YOGA POP-UP, Puerto Vallarta).
+    A watched account's newest posts are flagged even with an empty caption, because some post class news as images."""
+    master = json.load(open(os.path.join(ROOT, "data", "pv_master.json"), encoding="utf-8"))
+    todo = {}
+    for e in master:
+        h = handle_of(e.get("instagram"))
+        if not h or e.get("status") in ("closed", "dormant"):
+            continue
+        if e.get("watch") or (not only_flagged and int(e.get("queer_level") or 0) >= 3):
+            todo.setdefault(h, e["name"])
+    return todo
+
+
 def main():
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
     wk = sys.argv[sys.argv.index("--week") + 1] if "--week" in sys.argv else WEEK.window()[0].isoformat()
     start = dt.date.fromisoformat(wk)
     days = [start + dt.timedelta(days=i) for i in range(7)]
@@ -58,12 +77,8 @@ def main():
     every = re.compile(r"\b(every|each) (%s)s?\b|\btodos los (%s)\b|\bcada (%s)\b|\bnightly\b|\bevery night\b|\btodas las noches\b"
                        % ("|".join(EN_D), "|".join(ES_D), "|".join(ES_D)))
     closed = re.compile(r"\bclosed\b|\bcerrad[oa]s?\b|\bpermaneceremos cerrados\b")
-    master = json.load(open(os.path.join(ROOT, "data", "pv_master.json"), encoding="utf-8"))
-    todo = {}
-    for e in master:
-        h = handle_of(e.get("instagram"))
-        if h and e.get("status") not in ("closed", "dormant") and int(e.get("queer_level") or 0) >= 3:
-            todo.setdefault(h, e["name"])
+    todo = watch_list()
+    watched = watch_list(only_flagged=True)
 
     limited = []
 
@@ -92,6 +107,8 @@ def main():
                 continue
             c = fold(p.get("caption"))
             why = [k for k, rx in (("date in week", dates), ("standing weekly", every), ("closure", closed)) if rx.search(c)]
+            if not why and h in watched and p["timestamp"][:10] >= (start - dt.timedelta(days=7)).isoformat():
+                why = ["watched account: read the image or Story" if not c.strip() else "watched account"]
             if why:
                 flags.append({"venue": todo[h], "handle": h, "posted": p["timestamp"][:10], "url": p["permalink"], "why": why,
                               "caption": re.sub(r"\s+", " ", p.get("caption") or "")[:600]})
