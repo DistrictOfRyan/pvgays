@@ -1,4 +1,4 @@
-# PV Gays master list (929 entries, built 2026-12-12)
+# PV Gays master list (929 entries, built 2026-12-13)
 
 ## Bars & clubs (119)
 
@@ -261,7 +261,7 @@
   - Own pages: https://www.instagram.com/tommys_barpv/
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **Tunnel Bar PV** (4/5) · Basilio Badillo 447 (corner of Jacarandas) · Zona Romántica
-  - When: Hours not published
+  - When: Closed Wednesday, December 16 for the bar's holiday posada (its own Instagram post, Dec 10).
   - Sleek craft-cocktail bar described as a new bar in town. Out & About lists it at the same address as The Social Club.
   - Own pages: https://www.instagram.com/tunnelbarpv/
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
@@ -810,6 +810,7 @@
 - **Eden Pool & Lounge Garden (Almar Resort)** (4/5) · Almar Resort, Amapas 380 · Zona Romántica
   - When: Eden Pool & Lounge Garden is reserved for Almar Resort guests.
   - Pool and lounge garden inside the Almar Mantamar tower, reserved for hotel guests on most days.
+  - Own pages: https://www.instagram.com/almarresort/
   - Sources: https://outxout.com/blog/gay-resorts-puerto-vallarta https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/
 - **Eden Pool & Lounge day at Almar Resort** (4/5, unverified) · Zona Romántica
   - When: Tuesdays
@@ -1355,7 +1356,7 @@
   - Sources: https://bearsenlaplaya.com/ https://bearsenlaplaya.com/about/
 - **Hotel Casa Nicole and La Cocina de Nicole** (2/5) · Pino Suárez 203 (hotel) and 207 (kitchen), Zona Romántica · Zona Romántica
   - A boutique hotel in the Zona Romántica; its kitchen, La Cocina de Nicole, at Pino Suárez 207, serves breakfast.
-  - Own pages: https://hotelcasanicole.com/ https://instagram.com/casa_nicole_hotel_boutique
+  - Own pages: https://hotelcasanicole.com/
   - Sources: https://gaypv.com/places/gay-friendly-hotels-and-resorts/casa-nicole-hotel-boutique/ https://hotelcasanicole.com/
 - **Olas Altas Suites** (2/5) · Rodolfo Gómez 158, Zona Romántica · Zona Romántica
   - Suites in the Zona Romántica, one block from Los Muertos Beach.
@@ -2060,7 +2061,7 @@
   - Sources: https://lalecherestaurant.com https://www.zonaturistica.com/en/restaurants/jalisco/puerto-vallarta/la-leche https://www.instagram.com/reel/Dgvzw8RNjem/
 - **Las Carmelitas** (2/5) · Camino a La Aguacatera Km 1.2 · Centro
   - Hilltop restaurant and bar above town with views over Banderas Bay, known for its margaritas.
-  - Own pages: https://las-carmelitas.vercel.app/es https://instagram.com/las_carmelitas_bypetro
+  - Own pages: https://las-carmelitas.vercel.app/es
   - Sources: https://las-carmelitas.vercel.app/es https://wanderlog.com/place/details/2026973/las-carmelitas-restaurante-bar https://outandaboutpv.com/a-city-spanning-view-will-only-whet-your-appetite/ https://www.instagram.com/reel/Dgvzw8RNjem/
 - **Derby City Burgers** (4/5, unverified) · Zona Romántica
   - A gay-owned burger place on the main gay strip of the Zona Romántica, serving burgers, salads, sandwiches and milkshakes.
@@ -2150,7 +2151,7 @@
 - **Mi General Steak House** (2/5) · Matamoros 235, Col. Centro, 48300 Puerto Vallarta · Centro
   - When: Wednesday to Monday, 2 p.m. to 9 p.m.
   - Steaks and burgers.
-  - Own pages: https://www.migeneralsteakhouse.com/ https://www.instagram.com/migeneralsteakhouse
+  - Own pages: https://www.migeneralsteakhouse.com/
   - Sources: https://gayguidevallarta.com/restaurants/ https://www.migeneralsteakhouse.com/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_3504.html
 - **Nacho Daddy** (3/5) · Basilio Badillo (number not published) · Zona Romántica
   - Tex-Mex food, drinks and live shows on Basilio Badillo, a Tex-Mex sports bar with a boutique theater. Known as late-night comfort food a few blocks from the bars.
@@ -2714,7 +2715,7 @@
   - Sources: http://bigapplegym.com/
 - **888 Connection Wellness Spa** (3/5) · Malecón 390 · Zona Romántica
   - A private spa that describes itself as LGBTQ+-friendly, with massages, facials and a hydrotherapy circuit of sauna, steam, hammam and mineral pool. GayPV places it at the Almar Resort.
-  - Own pages: https://888connectionwellness.com/
+  - Own pages: https://888connectionwellness.com/ https://www.instagram.com/888connectionwellness/
   - Sources: https://888connectionwellness.com/ https://gaypv.com/puerto-vallarta-lgbtq-health-wellness-medical-tourism-guide/
 - **Relaxing Spa PV** (2/5) · Venustiano Carranza 235 · Zona Romántica
   - When: Daily 10am-9pm
