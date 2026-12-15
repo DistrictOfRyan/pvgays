@@ -577,32 +577,6 @@
   "id": "2026-12-14-17-00-la-chachalaca-bar-four-hours-of-happy-extended-happy-hour"
  },
  {
-  "title": "Rooftop Pickleball: First Serve",
-  "date": "2026-12-14",
-  "start_time": "17:00",
-  "time_label": "5pm",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Beginners welcome.",
-  "category": "fitness",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": false,
-  "pick": false,
-  "id": "2026-12-14-17-00-eagle-puerto-vallarta-rooftop-pickleball-first-serve"
- },
- {
   "title": "Trivia 322: La Hora Más Feliz",
   "date": "2026-12-14",
   "start_time": "17:00",
@@ -919,6 +893,32 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-14-19-00-coco-cabaret-the-vampire-steven-retchless"
+ },
+ {
+  "title": "Yoga with Steve",
+  "date": "2026-12-14",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Eagle Puerto Vallarta",
+  "address": "Camichín 221",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://eaglepuertovallarta.com/en/schedule",
+  "sources": [
+   "https://eaglepuertovallarta.com/en/schedule"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "300 MXN.",
+  "category": "fitness",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-14-19-00-eagle-puerto-vallarta-yoga-with-steve"
  },
  {
   "title": "A Country Christmas",
@@ -1343,32 +1343,6 @@
   "id": "2026-12-15-00-00-paco-s-ranch-the-girls-from-paco-s-ranch"
  },
  {
-  "title": "Rooftop Pickleball: Brunch",
-  "date": "2026-12-15",
-  "start_time": "09:00",
-  "time_label": "9am",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Pancakes and chill morning DJ sets. 300 MXN per session.",
-  "category": "food",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": false,
-  "pick": false,
-  "id": "2026-12-15-09-00-eagle-puerto-vallarta-rooftop-pickleball-brunch"
- },
- {
   "title": "Free Rapid Tests",
   "date": "2026-12-15",
   "start_time": "10:00",
@@ -1442,32 +1416,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-15-10-00-vallarta-gay-community-center-psychological-support"
- },
- {
-  "title": "Yoga: Men's Sexual Wellness",
-  "date": "2026-12-15",
-  "start_time": "10:00",
-  "time_label": "10am",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "200 MXN.",
-  "category": "fitness",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-15-10-00-eagle-puerto-vallarta-yoga-men-s-sexual-wellness"
  },
  {
   "title": "Naughty Press Party",
@@ -3770,32 +3718,6 @@
   "id": "2026-12-16-17-00-the-palm-cabaret-and-bar-rewind-monaco-gina-and-daniel"
  },
  {
-  "title": "Rooftop Pickleball: Love Game",
-  "date": "2026-12-16",
-  "start_time": "17:00",
-  "time_label": "5pm",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Singles night with rotating partners.",
-  "category": "fitness",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": false,
-  "pick": false,
-  "id": "2026-12-16-17-00-eagle-puerto-vallarta-rooftop-pickleball-love-game"
- },
- {
   "title": "Spanish & Connections",
   "date": "2026-12-16",
   "start_time": "17:00",
@@ -4078,32 +4000,6 @@
   "id": "2026-12-16-18-30-vallarta-gay-community-center-zumba-classes"
  },
  {
-  "title": "Drawing Class",
-  "date": "2026-12-16",
-  "start_time": "19:00",
-  "time_label": "7pm",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "All levels. Paper and pencils are provided. Nude models. With Hector Belloc. Drawing classes cost 300 MXN.",
-  "category": "classes",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-16-19-00-eagle-puerto-vallarta-drawing-class"
- },
- {
   "title": "Humans: Bodies Within",
   "date": "2026-12-16",
   "start_time": "19:00",
@@ -4187,6 +4083,32 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-16-19-00-cheeky-lounge-watch-party-wednesday-elf"
+ },
+ {
+  "title": "Yoga with Steve",
+  "date": "2026-12-16",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Eagle Puerto Vallarta",
+  "address": "Camichín 221",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://eaglepuertovallarta.com/en/schedule",
+  "sources": [
+   "https://eaglepuertovallarta.com/en/schedule"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "300 MXN.",
+  "category": "fitness",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-16-19-00-eagle-puerto-vallarta-yoga-with-steve"
  },
  {
   "title": "Bingo Bitch",
@@ -4421,6 +4343,32 @@
   "note": "2x1 Wings, 3x2 Beer 8-9",
   "pick": false,
   "id": "2026-12-16-20-00-santos-and-pecadores-back-in-time-2x1-wings-3x2-beer-8-9"
+ },
+ {
+  "title": "Drawing Class",
+  "date": "2026-12-16",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Eagle Puerto Vallarta",
+  "address": "Camichín 221",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://eaglepuertovallarta.com/en/schedule",
+  "sources": [
+   "https://eaglepuertovallarta.com/en/schedule"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "All levels. Paper and pencils are provided. Nude models. With Aldo. Drawing classes cost 300 MXN.",
+  "category": "classes",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-16-20-00-eagle-puerto-vallarta-drawing-class"
  },
  {
   "title": "Gaymer Nights",
@@ -4837,32 +4785,6 @@
   "id": "2026-12-17-00-00-paco-s-ranch-the-girls-from-paco-s-ranch"
  },
  {
-  "title": "Rooftop Pickleball: Brunch",
-  "date": "2026-12-17",
-  "start_time": "09:00",
-  "time_label": "9am",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Pancakes and chill morning DJ sets. 300 MXN per session.",
-  "category": "food",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": false,
-  "pick": false,
-  "id": "2026-12-17-09-00-eagle-puerto-vallarta-rooftop-pickleball-brunch"
- },
- {
   "title": "Free Rapid Tests",
   "date": "2026-12-17",
   "start_time": "10:00",
@@ -4936,32 +4858,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-17-10-00-vallarta-gay-community-center-psychological-support"
- },
- {
-  "title": "Yoga",
-  "date": "2026-12-17",
-  "start_time": "10:00",
-  "time_label": "10am",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Clothing optional. With Christopher. 200 MXN.",
-  "category": "fitness",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-17-10-00-eagle-puerto-vallarta-yoga"
  },
  {
   "title": "Beard Group",
@@ -6141,7 +6037,7 @@
   "id": "2026-12-17-20-00-the-top-sky-bar-pv-drag-shows-at-the-top-sky-bar"
  },
  {
-  "title": "Gay Lingo Spanish",
+  "title": "Flogging Demonstration with Leather Dave",
   "date": "2026-12-17",
   "start_time": "20:00",
   "time_label": "8pm",
@@ -6156,33 +6052,7 @@
   "lanes": [
    "venue_sites"
   ],
-  "description": "The basic gay lingo you need to get through PV.",
-  "category": "classes",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-17-20-00-eagle-puerto-vallarta-gay-lingo-spanish"
- },
- {
-  "title": "Leather and Flogging Night with Leather Dave",
-  "date": "2026-12-17",
-  "start_time": "20:00",
-  "time_label": "8pm",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Harness, boots and jockstrap. Wear leather or gear.",
+  "description": "",
   "category": "bear",
   "score": 5,
   "score_reason": "The event itself is queer by its own title.",
@@ -6190,7 +6060,7 @@
   "projected": false,
   "men_only": true,
   "pick": false,
-  "id": "2026-12-17-20-00-eagle-puerto-vallarta-leather-and-flogging-night-with-leather-dave"
+  "id": "2026-12-17-20-00-eagle-puerto-vallarta-flogging-demonstration-with-leather-dave"
  },
  {
   "title": "Thursday Fetish Night At Studs",
@@ -6428,6 +6298,32 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-17-21-00-the-palm-cabaret-and-bar-cecille-you-ask-she-delivers"
+ },
+ {
+  "title": "Leather Night",
+  "date": "2026-12-17",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "Eagle Puerto Vallarta",
+  "address": "Camichín 221",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://eaglepuertovallarta.com/en/schedule",
+  "sources": [
+   "https://eaglepuertovallarta.com/en/schedule"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Flogging by the leather daddy, with a weekly guest sub. Harness, boots and jockstrap. Wear leather or gear.",
+  "category": "bear",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-17-21-00-eagle-puerto-vallarta-leather-night"
  },
  {
   "title": "Queens Of The Night",
@@ -7787,6 +7683,32 @@
   "id": "2026-12-18-19-00-la-catrina-cantina-tonny-kenneth-reimagined"
  },
  {
+  "title": "Yoga with Steve",
+  "date": "2026-12-18",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Eagle Puerto Vallarta",
+  "address": "Camichín 221",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://eaglepuertovallarta.com/en/schedule",
+  "sources": [
+   "https://eaglepuertovallarta.com/en/schedule"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "300 MXN.",
+  "category": "fitness",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-18-19-00-eagle-puerto-vallarta-yoga-with-steve"
+ },
+ {
   "title": "Sylvie and The Zippers live",
   "date": "2026-12-18",
   "start_time": "19:00",
@@ -8510,32 +8432,6 @@
   "id": "2026-12-19-00-00-paco-s-ranch-the-girls-from-paco-s-ranch"
  },
  {
-  "title": "Rooftop Pickleball: Brunch",
-  "date": "2026-12-19",
-  "start_time": "09:00",
-  "time_label": "9am",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Pancakes and chill morning DJ sets. 300 MXN per session.",
-  "category": "food",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": false,
-  "pick": false,
-  "id": "2026-12-19-09-00-eagle-puerto-vallarta-rooftop-pickleball-brunch"
- },
- {
   "title": "Every Saturday",
   "date": "2026-12-19",
   "start_time": "09:00",
@@ -8634,32 +8530,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-19-10-00-vallarta-gay-community-center-psychological-support"
- },
- {
-  "title": "Yoga",
-  "date": "2026-12-19",
-  "start_time": "10:00",
-  "time_label": "10am",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Clothing optional. With Christopher. 200 MXN.",
-  "category": "fitness",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-19-10-00-eagle-puerto-vallarta-yoga"
  },
  {
   "title": "Yoga Class",
@@ -9474,6 +9344,32 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-19-18-00-blue-chairs-hot-gogos"
+ },
+ {
+  "title": "Restorative Yoga with Christopher",
+  "date": "2026-12-19",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Eagle Puerto Vallarta",
+  "address": "Camichín 221",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://eaglepuertovallarta.com/en/schedule",
+  "sources": [
+   "https://eaglepuertovallarta.com/en/schedule"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "On the rooftop. 300 MXN.",
+  "category": "fitness",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-19-18-00-eagle-puerto-vallarta-restorative-yoga-with-christopher"
  },
  {
   "title": "Angeloo Live",
@@ -11068,7 +10964,7 @@
   "id": "2026-12-20-15-00-the-banana-factory-showtune-sundays"
  },
  {
-  "title": "The Eagle Christmas Market",
+  "title": "Sunday Funday",
   "date": "2026-12-20",
   "start_time": "16:00",
   "time_label": "4pm",
@@ -11091,7 +10987,7 @@
   "projected": false,
   "men_only": true,
   "pick": false,
-  "id": "2026-12-20-16-00-eagle-puerto-vallarta-the-eagle-christmas-market"
+  "id": "2026-12-20-16-00-eagle-puerto-vallarta-sunday-funday"
  },
  {
   "title": "Rooftop Pickleball",
@@ -11118,6 +11014,32 @@
   "men_only": false,
   "pick": false,
   "id": "2026-12-20-16-00-eagle-puerto-vallarta-rooftop-pickleball"
+ },
+ {
+  "title": "The Eagle Christmas Market",
+  "date": "2026-12-20",
+  "start_time": "16:00",
+  "time_label": "4pm",
+  "venue": "Eagle Puerto Vallarta",
+  "address": "Camichín 221",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://eaglepuertovallarta.com/en/schedule",
+  "sources": [
+   "https://eaglepuertovallarta.com/en/schedule"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "On the rooftop, alongside Sunday Funday. Vendors are free and sign up by direct message on Instagram to @theeaglehaslandedpv.",
+  "category": "holiday",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-20-16-00-eagle-puerto-vallarta-the-eagle-christmas-market"
  },
  {
   "title": "Toy Drive",
@@ -11547,6 +11469,32 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-20-20-00-the-red-door-karaoke-sundays-with-fernandrag"
+ },
+ {
+  "title": "Movie Night on the Rooftop",
+  "date": "2026-12-20",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Eagle Puerto Vallarta",
+  "address": "Camichín 221",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://eaglepuertovallarta.com/en/schedule",
+  "sources": [
+   "https://eaglepuertovallarta.com/en/schedule"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "",
+  "category": "party",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Eagle Puerto Vallarta (leather bar).",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-20-20-00-eagle-puerto-vallarta-movie-night-on-the-rooftop"
  },
  {
   "title": "Sunday Daddies Night At Studs",
