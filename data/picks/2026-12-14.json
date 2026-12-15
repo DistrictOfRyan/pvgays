@@ -17,7 +17,14 @@
         "https://www.gayguidevallarta.com/calendar/event/10319",
         "https://outandaboutpv.com/noche-de-lenchas-celebrates-its-first-anniversary-by-honoring-women-who-strengthen-puerto-vallartas-diverse-community/"
       ]
-    }
+    },
+    "performer": [
+      "Ana Lomelí",
+      "Kim Archer",
+      "Big Molly & Tessa",
+      "La China del Oxxo",
+      "DJ Andy"
+    ]
   },
   "days": {
     "2026-12-14": [
@@ -33,14 +40,21 @@
         "title": "The Vampire: Steven Retchless",
         "venue": null,
         "pitch": "The latest production from Steven Retchless, an America's Got Talent finalist. Dark romance on a Monday, darling.",
-        "top": true
+        "top": true,
+        "performer": [
+          "Steven Retchless"
+        ]
       },
       {
         "id": "2026-12-14-21-00-act2pv-monday-musical-mashup-piano-bar-and-open-mic",
         "title": "Monday Musical Mash-Up: Piano Bar & Open Mic",
         "venue": "Maestro's Piano Bar at Act2PV",
         "pitch": "No cover. Sing along from your seat with David Maiocco and Cate Elizabeth, or take the open mic if the second drink insists.",
-        "top": false
+        "top": false,
+        "performer": [
+          "David Maiocco",
+          "Cate Elizabeth"
+        ]
       }
     ],
     "2026-12-15": [
@@ -63,7 +77,11 @@
         "title": "Latina Royale Xmas Xtravaganza with Alexis Mateo & Xunami Muse",
         "venue": null,
         "pitch": "Alexis Mateo and Xunami Muse bring their Christmas drag spectacular to Basilio Badillo.",
-        "top": true
+        "top": true,
+        "performer": [
+          "Alexis Mateo",
+          "Xunami Muse"
+        ]
       }
     ],
     "2026-12-16": [
@@ -86,7 +104,10 @@
         "title": "Shangela in Star Struck",
         "venue": null,
         "pitch": "Shangela in a larger-than-life cabaret show, live on Olas Altas. Halleloo.",
-        "top": true
+        "top": true,
+        "performer": [
+          "Shangela"
+        ]
       }
     ],
     "2026-12-17": [
@@ -102,7 +123,10 @@
         "title": "Hedda Lettuce in Hedda's Here!",
         "venue": null,
         "pitch": "Live vocals, biting wit and unfiltered stand-up. Hedda is back and nobody in the front row is safe.",
-        "top": true
+        "top": true,
+        "performer": [
+          "Hedda Lettuce"
+        ]
       },
       {
         "id": "2026-12-17-20-00-nacho-daddy-queens-of-the-blue-note",
@@ -141,14 +165,22 @@
         "title": "Meet & Greet: Coco Montrese",
         "venue": null,
         "pitch": "Drag Race and All Stars legend Coco Montrese, 11am to noon, every Saturday through January 30.",
-        "top": false
+        "top": false,
+        "performer": [
+          "Coco Montrese"
+        ]
       },
       {
         "id": "2026-12-19-19-00-the-palm-cabaret-and-bar-diva-3-times-a-broad",
         "title": "Diva! 3 Times a Broad!",
         "venue": null,
         "pitch": "Season four of the live-singing drag hit. Delta Miles, Qya Cristál and Roxy Pops, every note live.",
-        "top": true
+        "top": true,
+        "performer": [
+          "Delta Miles",
+          "Qya Cristál",
+          "Roxy Pops"
+        ]
       },
       {
         "id": "2026-12-19-15-00-casa-cupula-n-k-d-pool-party",
@@ -164,7 +196,11 @@
         "title": "Sunday Drag Brunch",
         "venue": "Blue Chairs rooftop",
         "pitch": "Buffet, unlimited mimosas and drag on the Cotton Candy Lounge rooftop. The bay view comes free.",
-        "top": false
+        "top": false,
+        "performer": [
+          "Angie Star",
+          "Diva Divine"
+        ]
       },
       {
         "id": "2026-12-20-16-00-apaches-toy-drive",
@@ -178,7 +214,10 @@
         "title": "Tina Burner – For The Gays: An Honorable Discharge",
         "venue": null,
         "pitch": "Live parodies, costume changes and pure camp. An honorable discharge, Tina Burner style.",
-        "top": false
+        "top": false,
+        "performer": [
+          "Tina Burner"
+        ]
       }
     ]
   }

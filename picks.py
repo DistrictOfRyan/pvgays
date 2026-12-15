@@ -11,6 +11,10 @@ The weekly run writes this file. `python picks.py --draft` ranks every day's eve
 with the strongest three per day and pitches cut from each listing's own description, so the cards can always be
 built. The weekly run then swaps picks and rewrites pitches by hand before anything is shown to anyone.
 
+Optional on any pick or on "eotw": "performer": ["Name", ...], the people the event's own listing names performing,
+spelled as the listing spells them. It goes only into the page's schema.org markup (event_ld.py), where it wins over
+the listing's own markup. Leave it out when the listing names nobody.
+
 Rules a picks file must meet (check_cards.py enforces them):
   * every id is a real event on that day; three distinct venues per day; exactly one top pick per day
   * pitches say only what the event's own listing says; no em dashes; La Catrina Cantina is never called a gay bar
