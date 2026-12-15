@@ -47,6 +47,8 @@ def label(t):
 
 def eagle_hint(title, desc):
     s = (title + " " + desc).lower()
+    if re.search(r"christmas|navidad|new year|posada|thanksgiving|halloween|easter", title.lower()):
+        return "holiday"
     if re.search(r"pickleball|yoga", s):
         return "sports-fitness"
     if re.search(r"drawing|lingo|spanish|class", s):
@@ -91,7 +93,67 @@ def eagle(year_hint, days=None):
                 raise ValueError("Eagle %s row title %r is a price or note line; the schedule layout changed" % (d, title))
             rows.append({"date": d, "start_time": t24(text(tm.group(1))), "title": title,
                          "desc": " ".join(t for i, (_, t) in enumerate(parts) if i != ti)})
+    rows += eagle_specials(page, year_hint, days, rows)
     return u, rows
+
+
+def first_time(s):
+    """The first clock time in a line: "Doors at 6 PM, dinner served at 7 PM" -> "18:00"."""
+    m = re.search(r"\d{1,2}(?::\d\d)?\s*[ap]\.?\s*m\b", s or "", re.I)
+    return t24(m.group(0)) if m else None
+
+
+def eagle_specials(page, year_hint, days, weekly):
+    """The schedule page's "Upcoming special events" cards: <li data-event-until="2026-12-24"> <a href="/en/events/slug">
+    <h3>title</h3> <p>Thursday, December 24</p> <p>time line</p> <p>price line</p> ...</a></li>.
+
+    Added 2026-12-15: the weekly sections only show the current week, so Christmas Eve, Christmas Day and New Year's
+    Eve never reached a build. A card with no date (data-event-until="") is a recurring class already in the weekly
+    sections and is skipped. A dated card comes back with exact=True: main() puts it on its own date only, never
+    projects it, and does not let it decide whether the weekly schedule covers the week. When the weekly sections
+    list the same title on the same date, that weekly row is marked one_off (so a projected week does not repeat it a
+    week later) and no second row is made. Title, date and time come from the card; the description comes from the
+    event page's own schema.org Event, whose startDate must agree with the card or the card is left out."""
+    sec = re.search(r'<section aria-labelledby="upcoming-events[^"]*".*?</section>', page, re.S)
+    out = []
+    for until, li in re.findall(r'<li data-event-until="([^"]*)"[^>]*>(.*?)</li>', sec.group(0) if sec else "", re.S):
+        h3, href = re.search(r"<h3[^>]*>(.*?)</h3>", li, re.S), re.search(r'href="(/[^"#]+)"', li)
+        if not until or not h3 or not href:
+            continue
+        title, ps = text(h3.group(1)), [text(x) for x in re.findall(r"<p[^>]*>(.*?)</p>", li, re.S)]
+        ps = [p for p in ps if p and not p.lower().startswith("see details")]
+        dm = next((m for m in (re.match(r"\w+day,\s+([A-Za-z]{3})\w*\s+(\d{1,2})$", p) for p in ps) if m), None)
+        if not dm:
+            continue
+        y = int(until[:4]) if re.match(r"\d{4}-", until) else year_hint
+        d = dt.date(y, MONTHS[dm.group(1).lower()], int(dm.group(2)))
+        same = [r for r in weekly if r["date"] == d and re.sub(r"\W", "", r["title"].lower()) == re.sub(r"\W", "", title.lower())]
+        for r in same:
+            r["one_off"] = True
+        if same or (days and d not in days):
+            continue
+        lines = [p for p in ps if p != dm.group(0)]
+        tline = next((p for p in lines if first_time(p)), "")
+        url = "https://eaglepuertovallarta.com" + href.group(1)
+        desc, price = "", ""
+        try:
+            ld = [json.loads(x) for x in re.findall(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", get(url), re.S)]
+            ev = next((x for x in ld if isinstance(x, dict) and x.get("@type") == "Event"), None)
+        except Exception:
+            ev = None
+        if ev and ev.get("startDate") and ev["startDate"][:10] != d.isoformat():
+            continue  # the card and the event page disagree on the date: leave it out rather than guess
+        if ev and ev.get("description"):
+            desc = re.sub(r"\s+", " ", ev["description"]).strip()
+        else:  # no event page to read: the card's own lines (a time line with more than a time, and the prices)
+            desc = " ".join(p.rstrip(".") + "." for p in lines if (p == tline and not re.fullmatch(r"[\d:]+\s*[AP]M", p, re.I))
+                            or re.search(r"\d\s*(?:MXN|USD)|free", p, re.I))
+        pl = next((p for p in lines if re.fullmatch(r"\d[\d,]*\s*MXN\.?", p)), None)  # one plain price, e.g. "300 MXN"
+        if pl:
+            price = pl.rstrip(".")
+        out.append({"date": d, "start_time": first_time(tline), "title": title, "desc": desc, "price": price, "url": url,
+                    "exact": True})
+    return out
 
 
 JETS_ITEMS = [  # FareHarbor items whose PUBLIC departures belong on the week (private charters never do)
@@ -192,28 +254,13 @@ def main():
         except Exception as ex:
             tried.append({"venue": v["venue"], "result": "failed: %s" % ex})
             continue
-        pub = sorted({r["date"] for r in rows})
-        if not pub:
-            tried.append({"venue": v["venue"], "result": "page parsed, no dated rows"})
-            continue
-        covers = set(days) & set(pub)
-        mode = "published" if covers else "projected"
-        if not covers and v.get("exact_only"):
-            tried.append({"venue": v["venue"], "result": "no public departures listed for this week"})
-            continue
-        if not covers and (start - pub[-1]).days > 14:
-            tried.append({"venue": v["venue"], "result": "published week %s..%s is too old to carry" % (pub[0], pub[-1])})
-            continue
-        for r in rows:
-            if mode == "published" and r["date"] not in covers:
-                continue
-            target = r["date"] if mode == "published" else next(d for d in days if d.weekday() == r["date"].weekday())
-            note = "" if mode == "published" else (" On %s's own weekly schedule for %s %d to %d; check their page for changes."
-                                                    % (v["short"], pub[0].strftime("%b"), pub[0].day, pub[-1].day) if pub[0].month == pub[-1].month else
-                                                    " On %s's own weekly schedule for %s %d to %s %d; check their page for changes."
-                                                    % (v["short"], pub[0].strftime("%b"), pub[0].day, pub[-1].strftime("%b"), pub[-1].day))
-            if r.get("sold_out"):
-                note += " Sold out on the booking calendar; ask about the waitlist."
+        # A dated one-off (exact=True: the Eagle's special events) goes on its own date only. It is never projected and
+        # never decides whether the weekly schedule covers this week, so next week's Christmas Eve card cannot switch
+        # the venue to "published" and drop the carried weekly lineup.
+        exact = [r for r in rows if r.get("exact") and r["date"] in days]
+        rows = [r for r in rows if not r.get("exact")]
+
+        def add(r, target, note, mode):
             url = r.get("url") or v["url"]
             events.append({
                 "title": r["title"], "date": target.isoformat(), "start_time": r["start_time"], "end_time": r.get("end_time"),
@@ -222,7 +269,37 @@ def main():
                 "url": url, "source": url.split("/")[2], "description": (r["desc"] + note).strip(),
                 "category_hint": r.get("hint") or v["hint"](r["title"], r["desc"]), "queer_basis": v["queer_basis"],
                 "recurring_from_schedule": mode == "projected", "site_schedule": True, "venue_site_mode": mode})
-        tried.append({"venue": v["venue"], "result": "%s: %d rows from %s (published %s..%s)" % (mode, len([e for e in events if e["venue"] == v["venue"]]), src, pub[0], pub[-1])})
+
+        n0 = len(events)
+        pub = sorted({r["date"] for r in rows})
+        covers = set(days) & set(pub)
+        mode = "published" if covers else "projected"
+        if not pub:
+            result = "page parsed, no dated rows"
+        elif not covers and v.get("exact_only"):
+            result = "no public departures listed for this week"
+        elif not covers and (start - pub[-1]).days > 14:
+            result = "published week %s..%s is too old to carry" % (pub[0], pub[-1])
+        else:
+            for r in rows:
+                if mode == "published" and r["date"] not in covers:
+                    continue
+                if mode == "projected" and r.get("one_off"):
+                    continue  # a one-night event that happened to be on the published week (the Dec 20 Christmas Market)
+                target = r["date"] if mode == "published" else next(d for d in days if d.weekday() == r["date"].weekday())
+                note = "" if mode == "published" else (" On %s's own weekly schedule for %s %d to %d; check their page for changes."
+                                                        % (v["short"], pub[0].strftime("%b"), pub[0].day, pub[-1].day) if pub[0].month == pub[-1].month else
+                                                        " On %s's own weekly schedule for %s %d to %s %d; check their page for changes."
+                                                        % (v["short"], pub[0].strftime("%b"), pub[0].day, pub[-1].strftime("%b"), pub[-1].day))
+                if r.get("sold_out"):
+                    note += " Sold out on the booking calendar; ask about the waitlist."
+                add(r, target, note, mode)
+            result = "%s: %d rows from %s (published %s..%s)" % (mode, len(events) - n0, src, pub[0], pub[-1])
+        for r in exact:
+            add(r, r["date"], "", "special event")
+        if exact:
+            result += "; %d dated special event%s" % (len(exact), "" if len(exact) == 1 else "s")
+        tried.append({"venue": v["venue"], "result": result})
     # Hand-checked posts from venues' own Instagram (data/venue_posts.json; candidates come from tools/ig_venue_watch.py).
     wd = {"mon": 0, "tue": 1, "wed": 2, "thu": 3, "fri": 4, "sat": 5, "sun": 6}
     pfile = os.path.join(ROOT, "data", "venue_posts.json")
