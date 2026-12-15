@@ -20,6 +20,7 @@ GDIR = os.path.join(HERE, "data", "guides")
 SITE = json.load(open(os.path.join(HERE, "site.json"), encoding="utf-8"))["url"]
 
 from lesbian import GA4  # noqa: E402  (one measurement ID for the whole site)
+import event_ld as EL  # noqa: E402
 
 L = {
     "en": dict(lang="en", locale="en_US", base="guides/", root_rel=2, home="", other_home="es/",
@@ -180,6 +181,35 @@ def footer(lang):
             f'<a href="{root}{L[lang]["base"]}">{L[lang]["all"]}</a></div></footer>')
 
 
+def event_desc(blocks, url):
+    """What the guide itself says about an event: the table cell, paragraph or list item that links to its listing.
+    Search Console flagged the guides' events for a missing description (2026-12-12); this is the page's own text."""
+    link = "(" + url + ")"
+    plain = lambda t: re.sub(r"\*\*|__", "", LINK.sub(r"\1", t)).strip()
+    cell = sentence = row = ""
+    for b in blocks:
+        if b["type"] == "table":
+            for r in b.get("rows", []):
+                hit = next((c for c in r if isinstance(c, str) and link in c), None)
+                if hit and not (cell or row):
+                    if len(plain(hit)) >= 40:  # "Rooftop party hosted by Countess Luann: DJ Mascfish and ..."
+                        cell = plain(hit)
+                    else:  # the cell is only the name: say what the rest of its row says
+                        row = plain(hit) + ". " + ". ".join(f"{h}: {plain(c)}" for h, c in zip(b.get("cols", [])[1:], r[1:]) if c)
+        elif b["type"] in ("p", "ul", "callout") and not sentence:
+            for t in {"p": [b.get("text", "")], "ul": b.get("items", []), "callout": b.get("paras", [])}[b["type"]]:
+                # one paragraph can name several events: take only the sentence that links to this one
+                s = next((s for s in re.split(r"(?<=[.!?])\s+(?=[\[A-Z¿¡])", t) if link in s), "")
+                if s:
+                    sentence = plain(s)
+                    break
+    t = cell or sentence or row
+    if len(t) > 300:
+        cut = t[:300].rsplit(". ", 1)[0]
+        t = cut + "." if len(cut) > 80 else t[:297].rsplit(" ", 1)[0] + "..."
+    return t
+
+
 def guide_page(g, lang):
     G = g[lang]
     url, alt_en, alt_es = url_of(g, lang), url_of(g, "en"), url_of(g, "es")
@@ -201,7 +231,9 @@ def guide_page(g, lang):
                    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
                    "location": {"@type": "Place", "name": ev.get("venue") or "Puerto Vallarta",
                                 "address": {"@type": "PostalAddress", "addressLocality": "Puerto Vallarta", "addressRegion": "Jalisco", "addressCountry": "MX"}},
-                   "url": ev["url"], "organizer": {"@type": "Organization", "name": ev.get("organizer") or ev["name"], "url": ev["url"]}})
+                   "url": ev["url"], "organizer": {"@type": "Organization", "name": ev.get("organizer") or ev["name"], "url": ev["url"]},
+                   **({"description": d} if (d := event_desc(G["blocks"], ev["url"])) else {}),
+                   **EL.extra_guide(ev)})  # offers, image, performer from the listing's own markup, when it has them
     meta = f'{L[lang]["published"]} {nice_date(g["published"], lang)}'
     if g["updated"] != g["published"]:
         meta += f' · {L[lang]["updated"]} {nice_date(g["updated"], lang)}'

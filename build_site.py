@@ -797,16 +797,30 @@ def main():
     NAMED = {p["id"]: p["title"] for rows in (PF.get("days") or {}).values() for p in rows if p.get("title")}
     NAMED[E["id"]] = eotw["name"]
 
+    # Search Console 12/12 flagged missing offers, image, performer, endDate and organizer: event_ld.py fills each one
+    # from this week's rows and the listing pages' own markup, and leaves it out when no source has it.
+    import event_ld as EL
+    import lesbian as _LZ2
+    PERF = {p["id"]: p["performer"] for rows in (PF.get("days") or {}).values() for p in rows if p.get("performer")}
+    if (PF.get("eotw") or {}).get("performer"):
+        PERF[E["id"]] = PF["eotw"]["performer"]
+    _ld_rows = [wev_[x] for x in top_ids if x in wev_] + _LZ2.week_rows(week, _LZ2.load() or {})
+    lines_report += "; " + EL.harvest([u for e in _ld_rows for u in e["sources"]] + EL.guide_urls())
+    _ld_cache = EL.load_cache()
+
     def ld_event(e):
         nd = lambda x: (x or "").replace("\u2014", ", ").replace("\u2013", "-")
+        addr = {"@type": "PostalAddress", "addressLocality": "Puerto Vallarta", "addressRegion": "Jalisco", "addressCountry": "MX"}
+        if e.get("address"):
+            addr = {"@type": "PostalAddress", "streetAddress": e["address"], **{k: v for k, v in addr.items() if k != "@type"}}
         o = {"@type": "Event", "name": nd(accent(NAMED.get(e["id"]) or e["title"])), "url": e["sources"][0],
              "startDate": e["date"] + ("T" + e["start_time"] + ":00-06:00" if e.get("start_time") else ""),
              "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-             "location": {"@type": "Place", "name": nd(e["venue"]) or "Puerto Vallarta",
-                          "address": {"@type": "PostalAddress", "streetAddress": e.get("address") or "",
-                                      "addressLocality": "Puerto Vallarta", "addressRegion": "Jalisco", "addressCountry": "MX"}}}
+             "location": {"@type": "Place", "name": nd(e["venue"]) or "Puerto Vallarta", "address": addr}}
         if e.get("description"):
             o["description"] = nd(e["description"])[:300]
+        # the Spanish page passes its translated row ("Gratis", "desde $700 MXN"): read the facts off the English one
+        o.update(EL.extra(wev_.get(e["id"], e), SITE_CFG["url"], _ld_cache, PERF.get(e["id"])))
         return o
     graph = [{"@type": "WebSite", "@id": SITE_CFG["url"] + "#site", "name": "PV Gays", "url": SITE_CFG["url"],
               "description": "Puerto Vallarta's weekly queer guide: every LGBTQ+ event this week plus a directory of bars, beaches and community groups.",

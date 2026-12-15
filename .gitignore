@@ -18,3 +18,5 @@ data/ig_watch/
 data/ig_handle_checks.json
 research/
 data/ahead_cache.json
+# the listing pages' own Event JSON-LD that event_ld.py reads for the schema (re-read every 7 days)
+data/source_ld.json

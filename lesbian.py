@@ -255,6 +255,23 @@ footer a{color:var(--cream);text-decoration:underline;text-underline-offset:3px}
 """
 
 
+def ld_event(e, url, site_url):
+    """One women's-night Event for the page's schema; event_ld.py adds what the listings' own markup or our rows carry."""
+    import event_ld as EL
+    addr = {"@type": "PostalAddress", "addressLocality": "Puerto Vallarta", "addressRegion": "Jalisco", "addressCountry": "MX"}
+    if e.get("address"):
+        addr["streetAddress"] = e["address"]
+    o = {"@type": "Event", "name": e["title"].replace("\u2014", ", ").replace("\u2013", "-"),
+         "startDate": e["date"] + (f'T{e["start_time"]}:00-06:00' if e.get("start_time") else ""),
+         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+         "location": {"@type": "Place", "name": e.get("venue") or "Puerto Vallarta", "address": addr},
+         "url": (e.get("sources") or [url])[0]}
+    if e.get("description"):
+        o["description"] = e["description"].replace("\u2014", ", ").replace("\u2013", "-")[:300]
+    o.update(EL.extra(e, site_url))
+    return o
+
+
 def page(lang, week, W, master, dates, tr, papel, site_url, checked):
     L = U[lang]
     c = counts(week, W, master)
@@ -270,11 +287,7 @@ def page(lang, week, W, master, dates, tr, papel, site_url, checked):
     jsonld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": L["title"], "url": url,
                          "inLanguage": lang, "isPartOf": {"@type": "WebSite", "name": "PV Gays", "url": site_url},
                          "about": {"@type": "Place", "name": "Puerto Vallarta, Jalisco, Mexico"},
-                         "hasPart": [{"@type": "Event", "name": e["title"], "startDate": e["date"] + (f'T{e["start_time"]}' if e.get("start_time") else ""),
-                                      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-                                      "location": {"@type": "Place", "name": e.get("venue") or "Puerto Vallarta",
-                                                   "address": "Puerto Vallarta, Jalisco, Mexico"},
-                                      "url": (e.get("sources") or [url])[0]} for e in rows]}, ensure_ascii=False)
+                         "hasPart": [ld_event(e, url, site_url) for e in rows]}, ensure_ascii=False)
     sec = lambda sid, h, k, body: (f'<section id="{sid}"><div class="wrap"><div class="sh"><h2>{h}</h2></div>'
                                    f'<p class="kick">{k}</p>{body}</div></section>') if body else ""
     nav = "".join(f'<a href="#{a}">{b}</a>' for a, b in L["nav"])
