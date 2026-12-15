@@ -1,6 +1,6 @@
 {
  "raw": 989,
- "kept": 448,
+ "kept": 445,
  "promo_or_not_queer": 323,
  "merged_duplicates": 150,
  "hh_incomplete": 37,
@@ -20,6 +20,7 @@
   "venues: booking page for a day pass, not an event": 3,
   "merged duplicate across sources": 149,
   "venue profile page on a night its real shows are listed": 14,
+  "listing on a night the venue's own calendar leaves that show out": 3,
   "(kept) start time taken from the listing's own from-to text": 1,
   "(kept) start time taken from the listing's own text": 10,
   "(kept) start time taken from the title": 2,
