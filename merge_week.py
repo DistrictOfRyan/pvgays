@@ -756,7 +756,12 @@ def main():
             close = not q["start_time"] or not r["start_time"] or abs(
                 (int(q["start_time"][:2]) * 60 + int(q["start_time"][3:])) - (int(r["start_time"][:2]) * 60 + int(r["start_time"][3:]))) <= 60
             exact = q["start_time"] and q["start_time"] == r["start_time"]
-            if same_v and same_kind(q, r) and (sim >= 0.6 and close or exact and names(q) & names(r) or near and kind_twin(q, r)):
+            # A shared name never folds two rows from the same listing page: that page lists them as two things.
+            # (2026-12-15: the Eagle's schedule has the Christmas Market "alongside Sunday Funday", both Sunday at 4pm,
+            # so Sunday Funday vanished and its cover, beer bust and tea dance were printed under the market's title.)
+            same_page = q["url"] == r["url"]
+            if same_v and same_kind(q, r) and (sim >= 0.6 and close or exact and names(q) & names(r) and not same_page
+                                               or near and kind_twin(q, r)):
                 hit = q
                 break
         if hit:
