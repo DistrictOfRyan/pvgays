@@ -814,6 +814,34 @@ def main():
                 continue
         keep.append(r)
     merged = keep
+    # A listing on a night the venue's own calendar leaves the show out, when that calendar was read for that night and
+    # dates the same show on other nights: an aggregator's "every Sunday" copied onto a week the run hasn't reached.
+    # 2026-12-15: GayGuide and showmepv put Tina Burner at Coco Cabaret on Sun Dec 20 at 7pm; Coco's own calendar has
+    # only Adele (5pm) and Madonna (9pm) that night and dates Tina from Jan 3. Own calendars are the venues lane and the
+    # Months-at-a-glance entries from the same sites (data/ahead.json).
+    own, own_hosts = collections.defaultdict(list), collections.defaultdict(set)
+    for e in lanes.get("venues", []):
+        own[vkey(e.get("venue") or "")].append((e["date"], tokens(e.get("title") or "")))
+        own_hosts[vkey(e.get("venue") or "")].add((e.get("url") or "").split("/")[2] if "//" in (e.get("url") or "") else "")
+    apath = os.path.join(BASE, "data", "ahead.json")
+    for month in (json.load(open(apath, encoding="utf-8")).get("months") or []) if os.path.exists(apath) else []:
+        for x in [x for grp in ("big", "weekly", "oneoff") for x in month.get(grp) or [] if isinstance(x, dict)]:
+            v = vkey(x.get("venue") or "")
+            if "//" in (x.get("url") or "") and x["url"].split("/")[2] in own_hosts[v]:
+                own[v] += [(d, tokens(x.get("title") or "")) for d in x.get("dates") or ([x["date"]] if x.get("date") else [])]
+
+    def same_show(a, b):
+        return bool(a and b) and len(a & b) / max(1, min(len(a), len(b))) >= 0.6
+
+    keep = []
+    for r in merged:
+        o, a = own.get(vkey(r["venue"])) or [], tokens(r["title"])
+        if ("venues" not in r["lanes"] and any(d == r["date"] for d, _ in o)
+                and not any(d == r["date"] and same_show(a, t) for d, t in o) and any(d != r["date"] and same_show(a, t) for d, t in o)):
+            drops["listing on a night the venue's own calendar leaves that show out"] += 1
+            continue
+        keep.append(r)
+    merged = keep
     # GayGuide's header time is the venue's generic slot ("2:00 pm every Friday") even when the listing's own text says
     # "from 3:00 p.m. to 8:00 p.m." (Temptation Pool Party, checked against Casa Cupula's Eventbrite and gaypv.com on
     # 2026-12-10). When the listing names exactly one "from X to Y" span, its start wins.
