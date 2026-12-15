@@ -56,8 +56,17 @@ def eagle_hint(title, desc):
     return "party-club"
 
 
+# A line ending in a price ("300 MXN.", "On the rooftop. 300 MXN.") or a button label is never an event title.
+EAGLE_NOT_TITLE = re.compile(r"\d[\d,.]*\s*(?:MXN|pesos|USD)\.?\s*$|^(?:register|book now|buy tickets)\b", re.I)
+
+
 def eagle(year_hint, days=None):
-    """eaglepuertovallarta.com/en/schedule: <section aria-labelledby=mon> <h2>Monday, Dec 7</h2> <li><time/>title desc</li>"""
+    """eaglepuertovallarta.com/en/schedule: <section aria-labelledby=mon> <h2>Monday, Dec 7</h2>
+    <li><time/> title (a <span>, or an <a> to the session's own event page) note <a data-register-button/></li>
+
+    Since the week of Dec 14 a session with its own event page puts its title in an <a class="text-lg"> and adds a
+    "Register and pay" button, so the first <span> is the price line. Reading spans[0] as the title published
+    "300 MXN." as four Eagle events; the title is now the text-lg element and every other line is the note."""
     u = "https://eaglepuertovallarta.com/en/schedule"
     page = get(u)
     rows = []
@@ -71,11 +80,17 @@ def eagle(year_hint, days=None):
         d = dt.date(year, mon, day)
         for li in re.findall(r"<li[^>]*>(.*?)</li>", sec, re.S):
             tm = re.search(r"<time[^>]*>(.*?)</time>", li, re.S)
-            spans = [text(x) for x in re.findall(r"<span[^>]*>(.*?)</span>", li, re.S)]
-            if not tm or not spans:
+            parts = [(attrs, text(inner)) for tag, attrs, inner in re.findall(r"<(a|span)\b([^>]*)>(.*?)</\1>", li, re.S)
+                     if not (tag == "a" and ("data-register-button" in attrs or "#register" in attrs))]
+            parts = [p for p in parts if p[1]]
+            if not tm or not parts:
                 continue
-            rows.append({"date": d, "start_time": t24(text(tm.group(1))), "title": spans[0],
-                         "desc": " ".join(spans[1:])})
+            ti = next((i for i, (attrs, _) in enumerate(parts) if re.search(r'class="[^"]*\btext-lg\b', attrs)), 0)
+            title = parts[ti][1]
+            if EAGLE_NOT_TITLE.search(title):  # fail the lane loudly rather than publish a price as an event
+                raise ValueError("Eagle %s row title %r is a price or note line; the schedule layout changed" % (d, title))
+            rows.append({"date": d, "start_time": t24(text(tm.group(1))), "title": title,
+                         "desc": " ".join(t for i, (_, t) in enumerate(parts) if i != ti)})
     return u, rows
 
 
