@@ -224,6 +224,108 @@ def luna(year_hint, days=None):
     return "https://lunaloungebucerias.com/", rows
 
 
+# Playroom's activities page (playroompv.com/actividades) embeds a public Google Calendar, and that calendar is the
+# lineup its daily Instagram Story shows (Gaymer Night, the LGBTQ+ TCG meetup, Spanish class, the 50+ cards meetup, the
+# Kink & Leather Social). Stories cannot be read through the Graph API, so the calendar's iCal feed is the source.
+# Added 2026-12-16 after the owner sent that day's "Hoy en Playroom" Story and asked why none of it was on the site.
+PLAYROOM_ICS = "https://calendar.google.com/calendar/ical/playroompvinfo%40gmail.com/public/basic.ics"
+MX = dt.timezone(dt.timedelta(hours=-6))  # America/Mexico_City: no DST since 2022, and the feed's VTIMEZONE is -0600 all year
+
+
+def _ics_text(v):
+    return re.sub(r"\s+", " ", v.replace("\\n", " ").replace("\\N", " ").replace("\\,", ",").replace("\\;", ";")
+                  .replace("\\\\", "\\")).strip()
+
+
+def _ics_when(prop):
+    """'DTSTART;TZID=America/Mexico_City:20261216T200000' / 'DTSTART:20261218T003000Z' / 'DTSTART;VALUE=DATE:20261222'
+    -> (naive local datetime, all_day)."""
+    v = prop.split(":", 1)[1].strip()
+    if "T" not in v:
+        return dt.datetime(int(v[:4]), int(v[4:6]), int(v[6:8])), True
+    t = dt.datetime.strptime(v[:15], "%Y%m%dT%H%M%S")
+    if v.endswith("Z"):
+        t = t.replace(tzinfo=dt.timezone.utc).astimezone(MX).replace(tzinfo=None)
+    return t, False
+
+
+def playroom_hint(title, desc):
+    s = (title + " " + desc).lower()
+    if re.search(r"posada|navide|navidad|noche vieja|noche buena|a\S*o nuevo|christmas|new year", s):
+        return "holiday"
+    if re.search(r"kink|leather|puppy", s):
+        return "bear-leather"
+    if re.search(r"\bclases?\b|\bclass(es)?\b|tejido|knit", s):
+        return "classes"
+    return "games"  # a gamer bar: TCG, Magic drafts, D&D, Catan, card and board game nights
+
+
+def playroom(year, days):
+    from dateutil.rrule import rrulestr
+    raw = get(PLAYROOM_ICS).replace("\r\n", "\n").replace("\n ", "").replace("\n\t", "")
+    blocks = [b.split("END:VEVENT")[0] for b in raw.split("BEGIN:VEVENT")[1:]]
+    lo, hi = dt.datetime.combine(days[0], dt.time()), dt.datetime.combine(days[-1], dt.time(23, 59))
+    evs, moved = [], set()
+    for b in blocks:
+        f = {}
+        for line in b.strip().split("\n"):
+            k = re.split(r"[;:]", line, maxsplit=1)[0]
+            f.setdefault(k, []).append(line)
+        if "DTSTART" not in f or "SUMMARY" not in f or "CANCELLED" in "".join(f.get("STATUS", [])):
+            continue
+        if "RECURRENCE-ID" in f:  # one changed night of a series (Dec 16: the weekly Gaymer Night became a Posada)
+            moved.add((f["UID"][0], _ics_when(f["RECURRENCE-ID"][0])[0]))
+        evs.append(f)
+    occ, closed = [], set()
+    for f in evs:
+        start, all_day = _ics_when(f["DTSTART"][0])
+        end = _ics_when(f["DTEND"][0])[0] if "DTEND" in f else None
+        dur = (end - start) if end else None
+        title = _ics_text(f["SUMMARY"][0].split(":", 1)[1])
+        desc = _ics_text(f["DESCRIPTION"][0].split(":", 1)[1]) if "DESCRIPTION" in f else ""
+        uid = f["UID"][0]
+        if "RRULE" in f:
+            rule = f["RRULE"][0].split(":", 1)[1]
+            m = re.search(r"UNTIL=(\d{8})(T\d{6}Z?)?", rule)
+            if m:  # dateutil wants UNTIL as naive as DTSTART; the feed writes it in UTC
+                u = _ics_when("X:" + m.group(1) + (m.group(2) or ("T235959" if not all_day else "")))[0]
+                rule = rule.replace(m.group(0), "UNTIL=" + u.strftime("%Y%m%dT%H%M%S"))
+            ex = {_ics_when("X:" + v)[0] for line in f.get("EXDATE", []) for v in line.split(":", 1)[1].split(",")}
+            starts = [s for s in rrulestr(rule, dtstart=start).between(lo - dt.timedelta(days=1), hi, inc=True)
+                      if s not in ex and (uid, s) not in moved]
+        else:
+            starts = [start]
+        for s in starts:
+            if all_day:
+                span = max(1, (dur.days if dur else 1))
+                if re.search(r"cerrad|closed", title, re.I):
+                    closed |= {(s + dt.timedelta(days=i)).date() for i in range(span)}
+                continue  # an all-day row is a closure or shop hours, not a night out
+            occ.append({"date": s.date(), "start": s, "end": (s + dur) if dur else None, "title": title, "desc": desc,
+                        "series": "RRULE" in f})
+    occ.sort(key=lambda o: (o["date"], o["start"]))
+    rows = []
+    for o in occ:
+        if not (days[0] <= o["date"] <= days[-1]):
+            continue
+        if o["series"] and o["date"] in closed:
+            continue  # a weekly night on a day the calendar marks the bar closed (Dec 24 and 25)
+        base = re.sub(r"\s*\(sesi\S*n \d+\)\s*$", "", o["title"], flags=re.I).strip()
+        prev = rows[-1] if rows else None
+        if prev and prev["_base"] == base and prev["date"] == o["date"] and prev["_end"] == o["start"]:
+            prev["end_time"], prev["_end"], prev["title"] = (o["end"].strftime("%H:%M") if o["end"] else None), o["end"], base
+            continue  # back-to-back sessions of one class read as one block, the way the Story lists it
+        note = "On Playroom's own events calendar (playroompv.com/actividades)."
+        rows.append({"date": o["date"], "start_time": o["start"].strftime("%H:%M"),
+                     "end_time": o["end"].strftime("%H:%M") if o["end"] else None, "title": base,
+                     "desc": ((o["desc"][:240].rsplit(" ", 1)[0] + "...") if len(o["desc"]) > 240 else o["desc"]) + (" " if o["desc"] else "") + note,
+                     "url": "https://www.playroompv.com/actividades", "price": "", "exact": False,
+                     "_base": base, "_end": o["end"]})
+    for r in rows:
+        r.pop("_base"), r.pop("_end")
+    return PLAYROOM_ICS, rows
+
+
 VENUES = [
     {"key": "eagle", "parse": eagle, "venue": "Eagle Puerto Vallarta", "short": "the Eagle", "address": "Camichín 221",
      "neighborhood": "Zona Romantica", "queer_basis": "Gay leather bar and men's social club; its own weekly schedule",
@@ -240,6 +342,11 @@ VENUES = [
      "address": "Av. México 27, Centro, Bucerías", "neighborhood": "Bucerías",
      "queer_basis": "Crazy Señoritas is a drag comedy show, Luna Lounge's longest-running production",
      "url": "https://lunaloungebucerias.com/shows/crazy-senoritas", "hint": lambda title, desc: "drag-cabaret", "exact_only": True},
+    # Playroom's own public calendar; every night is dated there, so never projected.
+    {"key": "playroom", "parse": playroom, "venue": "Playroom PV", "short": "Playroom",
+     "address": "Venustiano Carranza 370", "neighborhood": "Zona Romantica",
+     "queer_basis": "Listed by GayPV and Out & About PV among the Zona Romantica gay bars; nights from its own public calendar",
+     "url": "https://www.playroompv.com/actividades", "hint": playroom_hint, "exact_only": True},
 ]
 
 
