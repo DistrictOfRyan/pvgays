@@ -6,14 +6,15 @@ account (the Instagram rows in the week came second-hand through Burly Bottom De
 found The Red Door's Karaoke Sundays, Elixir's Dec 15 concert, Jardin's weekend talent brunches and Tunnel Bar's
 Dec 16 closure, none of which any guide carried.
 
-For every live directory venue with queer level 3+ and an Instagram handle, it asks Instagram's Graph API
+For every live directory venue with queer level 3+ and an Instagram handle (plus the local businesses and event groups
+that @outandaboutpv follows, data/ig_watch/follow_sources.json, added 2026-12-16), it asks Instagram's Graph API
 (business_discovery) for the latest 30 posts and flags captions that name a date in the target week, say
 "every <weekday>" / "todos los <dia>", or say closed / cerrado. Flagged posts are candidates: a person reads the
 post and adds a row to data/venue_posts.json with the post URL and the exact words.
 
     python tools/ig_venue_watch.py [--week YYYY-MM-DD]    writes data/ig_watch/<week>.json, prints the flags
 Needs TULSAGAYS_PAGE_ACCESS_TOKEN and IG_LOOKUP_ACCOUNT_ID in the environment. Personal accounts (code 110) are listed
-as unreadable; their posts need a browser. About 80 calls a run; Meta's hourly limit is shared with Tulsa Gays, so on
+as unreadable; their posts need a browser. Accounts are read 8 to a call (field aliases), so ~60 calls a run; Meta's hourly limit is shared with Tulsa Gays, so on
 hitting it the rest are skipped and the run exits 2 (rerun after the hour).
 """
 import datetime as dt, json, os, re, sys, unicodedata, concurrent.futures as cf
@@ -65,6 +66,34 @@ def watch_list(only_flagged=False):
     return todo
 
 
+FOLLOW_SOURCES = os.path.join(ROOT, "data", "ig_watch", "follow_sources.json")
+
+
+def follow_sources():
+    """handle -> name for the Puerto Vallarta businesses and event groups that Out & About PV (@outandaboutpv) follows.
+
+    Added 2026-12-16. William: "make sure that we are adding all those events from all those people that PV is following
+    on Instagram to our scrape". tools/ig_following.py reads the list, tools/ig_follow_sources.py keeps the business and
+    creator accounts that are in or around Vallarta and writes data/ig_watch/follow_sources.json (local, gitignored).
+    They are read at any queer level and flagged only when a caption names a date in the week, a standing weekly night or a
+    closure, so a restaurant's daily food photo is not a flag."""
+    try:
+        d = json.load(open(FOLLOW_SOURCES, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return {h: (v.get("name") or h) for h, v in d.get("watch", {}).items()}
+
+
+def alias(i):
+    """Graph field aliases must be letters only ("u0 is not a valid name")."""
+    s = ""
+    i += 1
+    while i:
+        i, r = divmod(i - 1, 26)
+        s = chr(97 + r) + s
+    return "acct" + s
+
+
 def main():
     try:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -79,8 +108,43 @@ def main():
     closed = re.compile(r"\bclosed\b|\bcerrad[oa]s?\b|\bpermaneceremos cerrados\b")
     todo = watch_list()
     watched = watch_list(only_flagged=True)
+    follows = 0
+    for h, name in follow_sources().items():
+        if h not in todo:
+            todo[h] = name
+            follows += 1
 
     limited = []
+    MEDIA = "{username,media.limit(30){caption,timestamp,permalink}}"
+
+    def look_many(hs):
+        """Up to 8 accounts in one Graph call, through field aliases, so ~400 accounts fit in Meta's hourly allowance.
+        One personal or missing account fails the whole call and Meta's error names it: drop that one, ask again."""
+        out, rest = {}, list(hs)
+        while rest:
+            if limited:
+                out.update({h: {"error": "skipped: Meta hourly limit"} for h in rest})
+                break
+            f = ",".join("business_discovery.username(%s).as(%s)%s" % (h, alias(i), MEDIA) for i, h in enumerate(rest))
+            try:
+                r = B.graph(f)
+                for i, h in enumerate(rest):
+                    out[h] = r.get(alias(i)) or {"error": "no data returned"}
+                break
+            except B.RateLimited as ex:
+                limited.append(str(ex))
+            except Exception as ex:
+                body = ex.read().decode("utf-8", "replace") if hasattr(ex, "read") else ""
+                m = re.search(r"username: ([A-Za-z0-9_.]+) cannot be found", body)
+                bad = m.group(1).lower() if m else ""
+                if bad in rest:
+                    out[bad] = {"error": "(#110) Invalid user id: personal account or not found"}
+                    rest.remove(bad)
+                    continue
+                for h in rest:  # some other error: ask one by one so a single bad account cannot hide the rest
+                    out[h] = look(h)[1]
+                break
+        return out
 
     def look(h):
         if limited:  # Meta's hourly limit (shared with Tulsa Gays) already hit: ask nothing more
@@ -94,8 +158,11 @@ def main():
             body = ex.read().decode("utf-8", "replace") if hasattr(ex, "read") else ""
             return h, {"error": (str(ex) + " " + body)[:200]}
 
+    names = sorted(todo)
+    res = {}
     with cf.ThreadPoolExecutor(3) as ex:
-        res = dict(ex.map(look, sorted(todo)))
+        for part in ex.map(look_many, [names[i:i + 8] for i in range(0, len(names), 8)]):
+            res.update(part)
     since = (start - dt.timedelta(days=14)).isoformat()
     flags, unreadable = [], []
     for h, v in sorted(res.items()):
@@ -114,12 +181,13 @@ def main():
                               "caption": re.sub(r"\s+", " ", p.get("caption") or "")[:600]})
     out = os.path.join(ROOT, "data", "ig_watch")
     os.makedirs(out, exist_ok=True)
-    json.dump({"week": wk, "run_at": dt.datetime.now().isoformat(timespec="seconds"), "handles": len(todo),
+    json.dump({"week": wk, "run_at": dt.datetime.now().isoformat(timespec="seconds"), "handles": len(todo), "follow_sources": follows,
                "readable": len(todo) - len(unreadable), "flags": flags, "unreadable": unreadable},
               open(os.path.join(out, wk + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for f in flags:
         print("%s  %-28s %-26s %s\n      %s" % (f["posted"], f["venue"][:28], ",".join(f["why"]), f["url"], f["caption"][:220]))
-    print("%d handles, %d readable, %d unreadable, %d flagged posts -> data/ig_watch/%s.json" % (len(todo), len(todo) - len(unreadable), len(unreadable), len(flags), wk))
+    print("%d handles (%d from @outandaboutpv's follows), %d readable, %d unreadable, %d flagged posts -> data/ig_watch/%s.json"
+          % (len(todo), follows, len(todo) - len(unreadable), len(unreadable), len(flags), wk))
     skipped = [u["handle"] for u in unreadable if u["why"].startswith("skipped")]
     if skipped:
         print("INCOMPLETE: %d handles skipped at Meta's hourly limit (%s); rerun after the hour" % (len(skipped), limited[0]))
