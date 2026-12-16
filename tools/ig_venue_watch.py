@@ -12,7 +12,8 @@ that @outandaboutpv follows, data/ig_watch/follow_sources.json, added 2026-12-16
 "every <weekday>" / "todos los <dia>", or say closed / cerrado. Flagged posts are candidates: a person reads the
 post and adds a row to data/venue_posts.json with the post URL and the exact words.
 
-    python tools/ig_venue_watch.py [--week YYYY-MM-DD]    writes data/ig_watch/<week>.json, prints the flags
+    python tools/ig_venue_watch.py [--week YYYY-MM-DD] [--fresh]    writes data/ig_watch/<week>.json, prints the flags
+    (a rerun within 6 hours resumes: it asks only for the accounts the hourly limit skipped; --fresh reads them all again)
 Needs TULSAGAYS_PAGE_ACCESS_TOKEN and IG_LOOKUP_ACCOUNT_ID in the environment. Personal accounts (code 110) are listed
 as unreadable; their posts need a browser. Accounts are read 8 to a call (field aliases), so ~60 calls a run; Meta's hourly limit is shared with Tulsa Gays, so on
 hitting it the rest are skipped and the run exits 2 (rerun after the hour).
@@ -116,8 +117,9 @@ def main():
 
     limited = []
     MEDIA = "{username,media.limit(30){caption,timestamp,permalink}}"
+    MEDIA_FOLLOW = "{username,media.limit(12){caption,timestamp,permalink}}"  # 12 posts cover two weeks for nearly all; less API time
 
-    def look_many(hs):
+    def look_many(hs, media=MEDIA):
         """Up to 8 accounts in one Graph call, through field aliases, so ~400 accounts fit in Meta's hourly allowance.
         One personal or missing account fails the whole call and Meta's error names it: drop that one, ask again."""
         out, rest = {}, list(hs)
@@ -125,7 +127,7 @@ def main():
             if limited:
                 out.update({h: {"error": "skipped: Meta hourly limit"} for h in rest})
                 break
-            f = ",".join("business_discovery.username(%s).as(%s)%s" % (h, alias(i), MEDIA) for i, h in enumerate(rest))
+            f = ",".join("business_discovery.username(%s).as(%s)%s" % (h, alias(i), media) for i, h in enumerate(rest))
             try:
                 r = B.graph(f)
                 for i, h in enumerate(rest):
@@ -158,11 +160,31 @@ def main():
             body = ex.read().decode("utf-8", "replace") if hasattr(ex, "read") else ""
             return h, {"error": (str(ex) + " " + body)[:200]}
 
-    names = sorted(todo)
+    # With Out & About PV's follows the list is ~680 accounts, more than one hour of Meta's allowance, so a rerun after the hour
+    # must finish the job rather than start over (12/16: the first run read 304 and stopped at 93%). A rerun of the same week
+    # within 6 hours keeps every account already read and asks only for the ones the limit skipped. --fresh reads them all.
+    raw_path = os.path.join(ROOT, "data", "ig_watch", wk + ".raw.json")
     res = {}
+    if "--fresh" not in sys.argv and os.path.exists(raw_path):
+        try:
+            prev = json.load(open(raw_path, encoding="utf-8"))
+            age = dt.datetime.now() - dt.datetime.fromisoformat(prev["run_at"])
+            if age < dt.timedelta(hours=6):
+                res = {h: v for h, v in prev["res"].items() if h in todo and not str(v.get("error", "")).startswith("skipped")}
+                print("resuming: %d accounts already read %d min ago, %d left to ask" % (len(res), age.seconds // 60, len(todo) - len(res)))
+        except (ValueError, KeyError, OSError):
+            res = {}
+    directory = set(watch_list())
+    left = [h for h in todo if h not in res]
+    own = sorted(h for h in left if h in directory)
+    extra = sorted(h for h in left if h not in directory)
+    jobs = [(own[i:i + 8], MEDIA) for i in range(0, len(own), 8)] + [(extra[i:i + 8], MEDIA_FOLLOW) for i in range(0, len(extra), 8)]
     with cf.ThreadPoolExecutor(3) as ex:
-        for part in ex.map(look_many, [names[i:i + 8] for i in range(0, len(names), 8)]):
+        for part in ex.map(lambda j: look_many(*j), jobs):
             res.update(part)
+    os.makedirs(os.path.dirname(raw_path), exist_ok=True)
+    json.dump({"week": wk, "run_at": dt.datetime.now().isoformat(timespec="seconds"), "res": res},
+              open(raw_path, "w", encoding="utf-8"), ensure_ascii=False)
     since = (start - dt.timedelta(days=14)).isoformat()
     flags, unreadable = [], []
     for h, v in sorted(res.items()):

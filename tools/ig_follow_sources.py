@@ -33,6 +33,13 @@ LOCAL = re.compile(r"vallarta|\bpv\b|pvr\b|puertovallarta|bucer[ií]as|sayulita|
                    r"la cruz de huanacaxtle|san pancho|lo de marcos|el tuito|boca de tomatl|quimixto|las [aá]nimas|"
                    r"nuevo vallarta|5 de diciembre|centro pv|malec[oó]n", re.I)
 KEEP_KINDS = {"business", "organization", "event", "performer"}
+# A handle like studsbarpv, sailors_pv or evelina.vallarta says where the account is, but \bpv\b cannot see a pv glued to a
+# letter or an underscore, so 38 Vallarta businesses (Studs Bar, La Catrina Cantina, Tropical Bar) were skipped on 12/16.
+HANDLE_LOCAL = re.compile(r"(?:^|[._])(?:pv|pvr|vallarta)(?:$|[._])|pvr?$", re.I)
+
+
+def is_local(h, *texts):
+    return bool(HANDLE_LOCAL.search(h) or LOCAL.search(" ".join([h] + [t or "" for t in texts])))
 
 
 def load(path, default):
@@ -150,6 +157,15 @@ def main():
         return 1
     prof = fol.get("profiles", {})
     res = load(OUT, {"account": acct, "watch": {}, "skip": {}})
+    # Decide again anything an older, narrower place test skipped: a "no place" skip the cached profile now passes, and a
+    # name-pass skip (a person or a media account) whose handle or name puts it in Vallarta. Local media post other hosts'
+    # events, and a person with a personal account fails the lookup on its own, so neither costs a wrong listing.
+    cache0 = load(CACHE, {})
+    for h, why in list(res["skip"].items()):
+        v = cache0.get(h) or {}
+        if (why.startswith("no place") and v and not v.get("error") and is_local(h, v.get("name"), v.get("bio"), v.get("website"))) \
+                or (why.startswith("the name reads as") and is_local(h, prof.get(h, {}).get("name", ""))):
+            del res["skip"][h]
     decided = set(res["watch"]) | set(res["skip"])
     directory = W.watch_list()
     today = dt.date.today()
@@ -181,7 +197,7 @@ def main():
     candidates = []
     for h in names_needed:
         k, why = kinds[h]
-        if k in KEEP_KINDS or k == "unlabeled":
+        if k in KEEP_KINDS or k == "unlabeled" or (k in ("media", "person") and is_local(h, prof.get(h, {}).get("name", ""))):
             candidates.append(h)
         else:
             res["skip"][h] = "the name reads as %s (%s): %s" % ("a private person" if k == "person" else "media, not a host" if k == "media" else k,
@@ -189,7 +205,7 @@ def main():
     # Most likely to run events in Vallarta first, so an hour's allowance buys the best accounts: a place word in the handle
     # or display name, then event brands and groups, then businesses, then performers.
     order = {"event": 0, "organization": 1, "business": 2, "performer": 3}
-    candidates.sort(key=lambda h: (not LOCAL.search(h + " " + prof.get(h, {}).get("name", "")), order.get(kinds[h][0], 4)))
+    candidates.sort(key=lambda h: (not is_local(h, prof.get(h, {}).get("name", "")), order.get(kinds[h][0], 4)))
     print("%d to look up after the name pass" % len(candidates))
     B.USAGE_CEILING = int(sys.argv[sys.argv.index("--ceiling") + 1]) if "--ceiling" in sys.argv else 60  # leave Tulsa Gays 40%
 
@@ -206,8 +222,7 @@ def main():
         if v.get("error"):
             res["skip"][h] = "lookup failed: " + v["error"][:120]
             continue
-        text = " ".join([h, v["name"], v["bio"], v["website"]])
-        local = bool(LOCAL.search(text))
+        local = is_local(h, v["name"], v["bio"], v["website"])
         if not local and kinds[h][0] != "event":  # an event brand Out & About follows may throw PV parties without naming
             res["skip"][h] = "no place in or near Vallarta in its name, bio or website"  # the town; its posts say where
             continue
