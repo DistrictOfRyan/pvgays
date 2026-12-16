@@ -242,8 +242,11 @@ def graph(fields, ident=None):
     ig = ident or os.environ.get("IG_LOOKUP_ACCOUNT_ID", "")
     if not tok or not ig:
         raise SystemExit("set TULSAGAYS_PAGE_ACCESS_TOKEN and IG_LOOKUP_ACCOUNT_ID")
-    if APP_USAGE.get("call_count", 0) >= USAGE_CEILING:
-        raise RateLimited("Meta app usage at %s%% of the hourly allowance; stopping before the limit" % APP_USAGE["call_count"])
+    # Meta throttles on whichever meter fills first. Calls that read several accounts at once (field aliases) fill
+    # total_time long before call_count: on 2026-12-16 a run stopped at call_count 33% with total_time at 100%.
+    used = max(int(APP_USAGE.get(k) or 0) for k in ("call_count", "total_time", "total_cputime"))
+    if used >= USAGE_CEILING:
+        raise RateLimited("Meta app usage at %s%% of the hourly allowance (%s); stopping before the limit" % (used, APP_USAGE))
     url = "https://graph.facebook.com/v21.0/%s?fields=%s&access_token=%s" % (
         ig, urllib.parse.quote(fields, safe="(){},."), tok)
     try:

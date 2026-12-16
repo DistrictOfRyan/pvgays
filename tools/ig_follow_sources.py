@@ -11,11 +11,12 @@ most of them people, so every account gets one of two outcomes, written to data/
            business elsewhere (a cheap model reads the handle and display name), a personal account Meta cannot read,
            no place in or near Vallarta in its name, bio or website, or no post in 180 days.
 
-    python tools/ig_follow_sources.py [--account outandaboutpv]
+    python tools/ig_follow_sources.py [--account outandaboutpv] [--names-only] [--ceiling 60]
 Needs data/ig_watch/following_<account>.json (tools/ig_following.py), TULSAGAYS_PAGE_ACCESS_TOKEN + IG_LOOKUP_ACCOUNT_ID
-(as ig_venue_watch.py) and WORKER_API_KEY / WORKER_BASE_URL / WORKER_MODEL for the name pass. Only accounts not decided
+(as ig_venue_watch.py) and the WORKER_* model settings (~/.credentials/api_keys.env, as ~/bin/llm-ask) for the name pass. Only accounts not decided
 before are looked at, so re-running after a fresh following read costs little. Exit 0 = every account decided,
-2 = stopped at Meta's hourly limit (progress saved; rerun after the hour).
+2 = stopped at 60% of Meta's hourly allowance (--ceiling; progress saved, rerun after the hour). Tulsa Gays
+shares the allowance, so the default leaves it 40%.
 """
 import datetime as dt, json, os, re, sys
 
@@ -26,6 +27,7 @@ import ig_venue_watch as W  # noqa: E402
 
 OUT = os.path.join(ROOT, "data", "ig_watch", "follow_sources.json")
 CACHE = os.path.join(ROOT, "data", "ig_watch", "follow_lookup_cache.json")
+NAMES = os.path.join(ROOT, "data", "ig_watch", "follow_names_cache.json")
 LOCAL = re.compile(r"vallarta|\bpv\b|pvr\b|puertovallarta|bucer[ií]as|sayulita|punta ?mita|mismaloya|yelapa|nayarit|jalisco|"
                    r"banderas|zona rom[aá]ntica|romantic zone|conchas chinas|amapas|versalles|pitillal|marina vallarta|"
                    r"la cruz de huanacaxtle|san pancho|lo de marcos|el tuito|boca de tomatl|quimixto|las [aá]nimas|"
@@ -40,11 +42,29 @@ def load(path, default):
         return default
 
 
+def worker(name, default=""):
+    """WORKER_* from ~/.credentials/api_keys.env first, as ~/bin/llm-ask does: an inherited shell env goes stale (on
+    2026-12-16 it held a revoked key and every call answered 401), the credentials file is the maintained copy."""
+    try:
+        for line in open(os.path.join(os.path.expanduser("~"), ".credentials", "api_keys.env"), encoding="utf-8", errors="ignore"):
+            line = line.strip()
+            if line.startswith(name + "=") and not line.startswith("#"):
+                return line.split("=", 1)[1].strip().strip('"').strip("'")
+    except OSError:
+        pass
+    return os.environ.get(name, default)
+
+
+class NamePassFailed(Exception):
+    pass
+
+
 def name_pass(rows):
-    """[(handle, display name)] -> {handle: (kind, reason)} from a cheap model, 120 at a time."""
+    """[(handle, display name)] -> {handle: (kind, reason)} from a cheap model, 120 at a time. Raises NamePassFailed when
+    a chunk gets no usable answer, so a broken model never sends thousands of accounts to Meta's API instead."""
     from openai import OpenAI
-    client = OpenAI(api_key=os.environ["WORKER_API_KEY"], base_url=os.environ.get("WORKER_BASE_URL") or "https://api.deepseek.com")
-    model = os.environ.get("WORKER_MODEL") or "deepseek-chat"
+    client = OpenAI(api_key=worker("WORKER_API_KEY"), base_url=worker("WORKER_BASE_URL", "https://api.deepseek.com"))
+    model = worker("WORKER_MODEL", "deepseek-chat")
     out = {}
     for i in range(0, len(rows), 120):
         chunk = rows[i:i + 120]
@@ -59,6 +79,7 @@ def name_pass(rows):
                   "media = a magazine, news site, blog, travel influencer or guide\n"
                   "When a name could be a business or a performer, choose that over person. Answer with JSON only: "
                   '{"handle": ["kind", "five-word reason"], ...} with every handle.\n\n' + listing)
+        got, err = {}, None
         for attempt in range(3):
             try:
                 r = client.chat.completions.create(model=model, messages=[{"role": "user", "content": prompt}],
@@ -66,8 +87,9 @@ def name_pass(rows):
                 got = json.loads(r.choices[0].message.content)
                 break
             except Exception as ex:  # noqa: BLE001
-                got = {}
                 err = ex
+        if sum(1 for h, n in chunk if got.get(h) or got.get("@" + h)) < len(chunk) * 0.8:
+            raise NamePassFailed("the name pass answered %d of %d handles (%s)" % (len(got), len(chunk), str(err)[:160] if err else "missing handles"))
         for h, n in chunk:
             v = got.get(h) or got.get("@" + h)
             if isinstance(v, list) and v:
@@ -111,8 +133,8 @@ def lookup(handles, cache, limited):
                 for h in rest:
                     cache[h] = {"error": body[:160]}
                 break
+        json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         if (i // 10) % 10 == 9:
-            json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
             print("  looked up %d/%d (Meta usage %s%%)" % (min(i + 10, len(todo)), len(todo), B.APP_USAGE.get("call_count", "?")), flush=True)
 
 
@@ -142,7 +164,20 @@ def main():
             res["skip"][h] = "private account: Instagram shows its posts only to followers"
         else:
             names_needed.append(h)
-    kinds = name_pass([(h, prof.get(h, {}).get("name", "")) for h in names_needed]) if names_needed else {}
+    kinds = {h: tuple(v) for h, v in load(NAMES, {}).items()}
+    ask = [h for h in names_needed if h not in kinds]
+    try:
+        if ask:
+            kinds.update(name_pass([(h, prof.get(h, {}).get("name", "")) for h in ask]))
+    except NamePassFailed as ex:
+        print("STOPPED before any Meta lookup: %s" % ex)
+        return 1
+    finally:
+        json.dump(kinds, open(NAMES, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    if "--names-only" in sys.argv:
+        from collections import Counter
+        print("name pass:", Counter(kinds[h][0] for h in names_needed).most_common())
+        return 0
     candidates = []
     for h in names_needed:
         k, why = kinds[h]
@@ -151,7 +186,12 @@ def main():
         else:
             res["skip"][h] = "the name reads as %s (%s): %s" % ("a private person" if k == "person" else "media, not a host" if k == "media" else k,
                                                                prof.get(h, {}).get("name") or h, why)
+    # Most likely to run events in Vallarta first, so an hour's allowance buys the best accounts: a place word in the handle
+    # or display name, then event brands and groups, then businesses, then performers.
+    order = {"event": 0, "organization": 1, "business": 2, "performer": 3}
+    candidates.sort(key=lambda h: (not LOCAL.search(h + " " + prof.get(h, {}).get("name", "")), order.get(kinds[h][0], 4)))
     print("%d to look up after the name pass" % len(candidates))
+    B.USAGE_CEILING = int(sys.argv[sys.argv.index("--ceiling") + 1]) if "--ceiling" in sys.argv else 60  # leave Tulsa Gays 40%
 
     cache, limited = load(CACHE, {}), []
     lookup(candidates, cache, limited)
@@ -167,15 +207,17 @@ def main():
             res["skip"][h] = "lookup failed: " + v["error"][:120]
             continue
         text = " ".join([h, v["name"], v["bio"], v["website"]])
-        if not LOCAL.search(text):
-            res["skip"][h] = "no place in or near Vallarta in its name, bio or website"
+        local = bool(LOCAL.search(text))
+        if not local and kinds[h][0] != "event":  # an event brand Out & About follows may throw PV parties without naming
+            res["skip"][h] = "no place in or near Vallarta in its name, bio or website"  # the town; its posts say where
             continue
         if not v["last_post"] or (today - dt.date.fromisoformat(v["last_post"])).days > 180:
             res["skip"][h] = "no post in 180 days (last: %s)" % (v["last_post"] or "none")
             continue
         res["watch"][h] = {"name": v["name"] or h, "kind": kinds[h][0], "bio": re.sub(r"\s+", " ", v["bio"])[:200],
                            "website": v["website"], "followers": v["followers"], "last_post": v["last_post"],
-                           "added": today.isoformat(), "why": "followed by @%s" % acct}
+                           "added": today.isoformat(), "why": "followed by @%s" % acct + ("" if local else
+                           "; an event brand whose bio names no place, so check each post says Vallarta")}
     res["built"] = dt.datetime.now().isoformat(timespec="seconds")
     res["followed"] = len(fol["handles"])
     json.dump(res, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
