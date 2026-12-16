@@ -8,8 +8,9 @@ profile, open its Following window and scroll it to the end. It only reads; it f
 
     python tools/ig_following.py [--account outandaboutpv]
 Writes data/ig_watch/following_<account>.json (gitignored) with the count Instagram shows and every handle read.
-Exit 0 = read everything Instagram listed, 1 = stopped short of the shown count, 3 = session ended (run
-social/ig_login.py), 4 = Instagram showed a limit or check page (stop; try again tomorrow).
+Exit 0 = read everything Instagram listed (or the list is under 28 days old), 1 = stopped short of the shown count,
+3 = session ended (run social/ig_login.py), 4 = Instagram showed a limit or check page, or social/ig_grow.py is cooling
+off (stop; the watch uses the list as last read). Runs at most once every 28 days unless --force.
 """
 import datetime as dt, json, os, random, re, sys
 
@@ -55,6 +56,24 @@ def main():
     except Exception:
         pass
     acct = sys.argv[sys.argv.index("--account") + 1].lstrip("@").lower() if "--account" in sys.argv else "outandaboutpv"
+    # 2026-12-16: this scroll of @outandaboutpv's 4,118 follows finished at 08:01, and at 08:33 Instagram hid @pvgayslife
+    # behind "Confirm you're human" (180 days to confirm). A two-day-old account scrolling thousands of rows reads as a bot.
+    # So: never while social/ig_grow.py is cooling off, and at most once every 28 days (the list barely moves week to
+    # week; ig_follow_sources.py works from the last list). --force overrides the 28 days, never the cool-off.
+    ledger_path = os.path.join(os.path.dirname(STATE), "ig_follows.json")
+    try:
+        until = json.load(open(ledger_path, encoding="utf-8")).get("cooldown_until")
+    except (OSError, ValueError):
+        until = None
+    if until and dt.datetime.now(dt.timezone.utc) < dt.datetime.fromisoformat(until):
+        print("COOLING OFF until %s (see %s); not reading. The watch uses the list as last read." % (until, ledger_path))
+        return 4
+    out = os.path.join(ROOT, "data", "ig_watch", "following_%s.json" % acct)
+    if os.path.exists(out) and "--force" not in sys.argv:
+        age = (dt.datetime.now() - dt.datetime.fromtimestamp(os.path.getmtime(out))).days
+        if age < 28:
+            print("RECENT: following_%s.json is %d days old (refresh every 28 days at most; --force to override)." % (acct, age))
+            return 0
     if not os.path.exists(STATE):
         print("SESSION ENDED: no saved @%s session. Run: python social/ig_login.py" % ME)
         return 3
