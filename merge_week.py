@@ -31,7 +31,7 @@ CATS = {
 HINT = {"drag-cabaret": "drag", "music": "music", "party-club": "party", "pool-beach": "pool", "boat": "tour",
         "community-support": "community", "sports-fitness": "fitness", "arts-film": "arts", "food-brunch": "food",
         "women-sapphic": "women", "trans": "trans", "bear-leather": "bear", "holiday": "holiday", "classes": "classes", "bar": "bar",
-        "other": "other"}
+        "games": "games", "other": "other"}
 SITE_CAT = {"Show": "drag", "Live Music": "music", "Party Event": "party", "Happy Hour": "bar", "Bar Special": "bar",
             "Tour": "tour", "Class": "classes", "Fundraising": "charity", "Film Screening": "arts", "Theater": "arts",
             "Art Gallery Showing": "arts", "12 Step Group": "community", "Contest": "party"}
