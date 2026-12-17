@@ -178,6 +178,367 @@
    "basis": "Gay bar; two of its own Instagram posts (Nov 19 and Nov 25, 2026) say the 2x1 happy hour runs every day, 2 to 9pm",
    "weekly": "mon,tue,wed,thu,fri,sat,sun",
    "until": "2027-01-31"
+  },
+  {
+   "title": "Gay+ Mixer: 888 Connection Wellness Spa edition",
+   "venue": "888 Connection Wellness Spa",
+   "address": "Almar Resort, directly across from Mantamar Beach Club",
+   "neighborhood": "Zona Romántica",
+   "dates": [
+    "2026-12-17"
+   ],
+   "start_time": "18:00",
+   "end_time": "20:00",
+   "category_hint": "community",
+   "description": "A special edition of the Gay+ Mixer, in collaboration with Out & About Puerto Vallarta, at the spa inside Almar Resort: complimentary appetizers, raffles and a drink menu from 80 pesos.",
+   "url": "https://www.instagram.com/p/Dg5p8w9JnjN/",
+   "posted": "2026-12-13",
+   "quote": "a special edition of the Gay+ Mixer, in collaboration with Out & About Puerto Vallarta ... Thursday, December 17 ... 6:00 PM - 8:00 PM ... 888 Connection Wellness Spa | Almar Resort, directly across from Mantamar Beach Club.",
+   "basis": "Out & About Puerto Vallarta's Gay+ Mixer, a gay social mixer; announced on the spa's own Instagram (Dec 13, 2026)"
+  },
+  {
+   "title": "Watch Party Wednesday: Elf",
+   "venue": "Cheeky Lounge",
+   "address": "Lazaro Cardenas 311C",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2026-12-16"
+   ],
+   "start_time": "19:00",
+   "category_hint": "community",
+   "description": "Cheeky Lounge's holiday-edition Watch Party Wednesdays screens Elf; the lounge brings the cocktails.",
+   "url": "https://www.instagram.com/p/Dg25w0DDI7F/",
+   "posted": "2026-12-12",
+   "quote": "01 · Wed Dec 16 — Elf."
+  },
+  {
+   "title": "Sylvie and The Zippers live",
+   "venue": "Awaysis Bar & Restaurant",
+   "address": "Aquiles Serdan 625",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "19:00",
+   "category_hint": "music",
+   "description": "Live music at Awaysis every Friday evening; the bar calls itself the bar for everyone.",
+   "url": "https://www.instagram.com/reel/Dg1NzqIqFvQ/",
+   "posted": "2026-12-12",
+   "quote": "Catch Zippers live at Awaysis every Friday at 7:00 PM.",
+   "weekly": "fri",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Las Mambas live",
+   "venue": "Awaysis Bar & Restaurant",
+   "address": "Aquiles Serdan 625",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "15:00",
+   "category_hint": "music",
+   "description": "Las Mambas play Awaysis every Saturday afternoon; the bar calls itself the bar for everyone.",
+   "url": "https://www.instagram.com/reel/Dg3coDwqIuT/",
+   "posted": "2026-12-12",
+   "quote": "Catch Las Mambas at Awaysis every Saturday at 3:00 PM.",
+   "weekly": "sat",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Monaco at Awaysis",
+   "venue": "Awaysis Bar & Restaurant",
+   "address": "Aquiles Serdan 625",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "15:00",
+   "category_hint": "music",
+   "description": "Friday afternoon party at Awaysis with Monaco; the bar calls itself the bar for everyone.",
+   "url": "https://www.instagram.com/reel/Dg0y-Y6K7et/",
+   "posted": "2026-12-11",
+   "quote": "The party every Friday at 3:00 is with Monaco at Awaysis!",
+   "weekly": "fri",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Dueling Pianos",
+   "venue": "Act2PV (Maestro's Piano Bar)",
+   "address": "Basilio Badillo / Insurgentes 339",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "21:15",
+   "category_hint": "music",
+   "description": "Dueling pianos show with David Maiocco and Alexis Macias at Maestro's Piano Bar inside the Act2PV theater, no cover, free reservations on the Act2PV website.",
+   "url": "https://www.instagram.com/p/Dg_aGYChpb2/",
+   "posted": "2026-12-16",
+   "quote": "DUELING PIANOS at Maestro's Piano Bar inside of ACT2PV Theater every Wednesday! ... SHOW STARTS 9:15PM",
+   "weekly": "wed",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Unlimited Tacos with live DJ",
+   "venue": "The Tryst Rooftop Bar",
+   "address": "Pulpito 138",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": null,
+   "category_hint": "food-brunch",
+   "description": "Unlimited tacos for 400 MXN in the Courtyard at The Tryst, with a live DJ. The post gives no start time.",
+   "url": "https://www.instagram.com/p/DgqtmKlA6QT/",
+   "posted": "2026-12-08",
+   "quote": "Unlimited tacos for just $400 MXN. ... Meet us at The Courtyard for an afternoon of endless tacos ... EVERY TUESDAY",
+   "basis": "Posted by Amaya Entertainment for an event at The Tryst, a gay-friendly rooftop hotel bar; announced on its own account (2026-12-08)",
+   "weekly": "tue",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Christmas Karaoke",
+   "venue": "Awaysis Bar & Restaurant",
+   "address": "Aquiles Serdan 625",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2026-12-22"
+   ],
+   "start_time": "19:00",
+   "category_hint": "music",
+   "description": "Christmas karaoke night at Awaysis with complimentary eggnog and candy canes, and a call for someone to lead the first verses of The Twelve Days of Christmas.",
+   "url": "https://www.instagram.com/p/DhA73vCql0i/",
+   "posted": "2026-12-16",
+   "quote": "Christmas Karaoke is December 22 at 7 PM."
+  },
+  {
+   "title": "Nightly local talent show",
+   "venue": "La Chachalaca Bar",
+   "address": "Francisca Rodriguez 136",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "21:00",
+   "category_hint": "drag-cabaret",
+   "description": "Chachalaca puts local artists on its stage every night at 9pm with no cover; this post features Chacha Queen Barbiana. Social hour runs 5 to 9pm.",
+   "url": "https://www.instagram.com/p/Dg5m7c4u87e/",
+   "posted": "2026-12-13",
+   "quote": "Social Hour: 5–9 PM ... Nightly entertainment: 9 PM ... No cover",
+   "weekly": "mon,tue,wed,thu,fri,sat,sun",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Watch Party Wednesday: Christmas Vacation",
+   "venue": "Cheeky Lounge",
+   "address": "Lazaro Cardenas 311C",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2026-12-23"
+   ],
+   "start_time": "19:00",
+   "category_hint": "community-support",
+   "description": "Cheeky Lounge's holiday Watch Party Wednesday screens Christmas Vacation, with free popcorn and cocktails.",
+   "url": "https://www.instagram.com/p/Dg25pLWjCWj/",
+   "posted": "2026-12-12",
+   "quote": "Wed Dec 23 — Christmas Vacation 7pm"
+  },
+  {
+   "title": "Musical Martes",
+   "venue": "Cheeky Lounge",
+   "address": "Lazaro Cardenas 311C",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "15:00",
+   "end_time": "19:00",
+   "category_hint": "music",
+   "description": "Show tunes, cocktails and a sing-along every Tuesday afternoon at Cheeky Lounge, now running 3 to 7pm.",
+   "url": "https://www.instagram.com/p/DgqX_03jbIQ/",
+   "posted": "2026-12-07",
+   "quote": "Musical Martes now runs every Tuesday, 3–7pm",
+   "weekly": "tue",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Meet & Click networking",
+   "venue": "El Sonador Bar",
+   "address": "Ignacio L. Vallarta 229",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2026-12-23"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "description": "Fourth edition of Meet & Click, an evening of networking and conversation at El Sonador.",
+   "url": "https://www.instagram.com/p/DgsmqlAn9Bn/",
+   "posted": "2026-12-08",
+   "quote": "Te esperamos este 23 de diciembre a las 6:00 p.m. en El Soñador",
+   "basis": "A Vallarta bar that Out & About PV follows on Instagram; announced on its own account (2026-12-08)"
+  },
+  {
+   "title": "Hedda's Here! with Hedda Lettuce",
+   "venue": "Coco Cabaret",
+   "address": "Francisco I. Madero 289",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "19:00",
+   "category_hint": "drag-cabaret",
+   "description": "Drag legend Hedda Lettuce performs a comedy and sing-along show at Coco Cabaret each Thursday; tickets at coco-cabaret.com.",
+   "url": "https://www.instagram.com/p/DhBM8qdR2g9/",
+   "posted": "2026-12-16",
+   "quote": "Every Thursday night, catch drag legend Hedda Lettuce in ‘Hedda’s Here!’—7 p.m. only at Coco Cabaret",
+   "basis": "Posted by performer Hedda Lettuce about her weekly show at Coco Cabaret, a gay cabaret; announced on her own account (2026-12-16)",
+   "weekly": "thu",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Christmas Brunch",
+   "venue": "Jardin Cafe Lounge",
+   "address": "Lazaro Cardenas 326",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2026-12-25"
+   ],
+   "start_time": "11:00",
+   "end_time": "14:00",
+   "category_hint": "food-brunch",
+   "description": "First Christmas Day brunch at Jardin: all-you-can-eat for 299 MXN, 2-for-1 mimosas, live music from 11:45 to 12:45.",
+   "url": "https://www.instagram.com/p/Dg77P_URlbe/",
+   "posted": "2026-12-14",
+   "quote": "CHRISTMAS DAY – DECEMBER 25 ... 2 for 1 mimosas 11AM to 2PM ... All-you-can-eat brunch ✨ 11 AM to 2 PM"
+  },
+  {
+   "title": "2x1 margaritas and martinis",
+   "venue": "Kevin's Hideaway",
+   "address": "Olas Altas 443-A",
+   "neighborhood": "Olas Altas",
+   "dates": [],
+   "start_time": "16:00",
+   "end_time": "19:00",
+   "category_hint": "bar",
+   "description": "Two-for-one margaritas and martinis every day on the Olas Altas balcony bar, 4 to 7pm.",
+   "url": "https://www.instagram.com/reel/Dg8go_3ywRd/",
+   "posted": "2026-12-14",
+   "quote": "Margaritas & martinis are 2×1 every single day, 4 to 7 PM.",
+   "weekly": "mon,tue,wed,thu,fri,sat,sun",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Michael Jackson Tribute",
+   "venue": "Coco Cabaret",
+   "address": "Francisco I. Madero 289",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "19:00",
+   "category_hint": "drag-cabaret",
+   "description": "Weekly Michael Jackson tribute show at Coco Cabaret, per the performing company's post.",
+   "url": "https://www.instagram.com/reel/Dg5u8FVipmu/",
+   "posted": "2026-12-13",
+   "quote": "Every Tuesday at 7pm cococabaretpv",
+   "basis": "Posted by Moondancer Productions, the performers, about their weekly show at Coco Cabaret, a gay cabaret; announced on its own account (2026-12-13)",
+   "weekly": "tue",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "P!NK Tribute with evajiba",
+   "venue": "Coco Cabaret",
+   "address": "Francisco I. Madero 289",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2026-12-24"
+   ],
+   "start_time": "21:00",
+   "category_hint": "music",
+   "description": "P!NK tribute concert starring evajiba at Coco Cabaret; the show runs every other Thursday and the next date is December 24.",
+   "url": "https://www.instagram.com/reel/Dgy61Y-gUIH/",
+   "posted": "2026-12-11",
+   "quote": "Catch this high-energy concert experience every other Thursday at 9 PM. ... Next performances: December 24, January 7, and January 21, 2027.",
+   "basis": "Announced by Out & About PV on its own Instagram (2026-12-11) for a show at Coco Cabaret, a gay cabaret"
+  },
+  {
+   "title": "Out & About PV Mixer at the Pool Club",
+   "venue": "The Pool Club at Casa Cupula",
+   "address": "Callejon de la Igualdad 129",
+   "neighborhood": "Amapas",
+   "dates": [
+    "2026-12-22"
+   ],
+   "start_time": null,
+   "category_hint": "community-support",
+   "description": "Out & About PV mixer at the Casa Cupula Pool Club with music and friends. The post gives no start time.",
+   "url": "https://www.instagram.com/reel/DhBEcI6h5Z0/",
+   "posted": "2026-12-16",
+   "quote": "Este martes 22 de diciembre nos vemos en el MIXER outandaboutpv en Pool Club, casa cupula"
+  },
+  {
+   "title": "Loteria and karaoke",
+   "venue": "Sanctuary PV",
+   "address": "Venustiano Carranza 239A",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "19:00",
+   "category_hint": "games",
+   "description": "Mexican bingo (Loteria) called by Gabby Colmenares at 7pm every Wednesday, followed by karaoke and music trivia.",
+   "url": "https://www.instagram.com/p/DgvOeSgoABT/",
+   "posted": "2026-12-09",
+   "quote": "Every Wednesday she leads Loteria ... Loteria featuring cantadora Gabby Colmenares at 7.",
+   "weekly": "wed",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Chili Dog Day",
+   "venue": "Tunnel Bar PV",
+   "address": "Basilio Badillo 447",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2026-12-21"
+   ],
+   "start_time": null,
+   "category_hint": "food-brunch",
+   "description": "Tunnel Bar serves Sugarbaker's award-winning chili on hot dogs on Monday, December 21. The post gives no time.",
+   "url": "https://www.instagram.com/p/DhBHJVdPil1/",
+   "posted": "2026-12-16",
+   "quote": "Join us Monday, December 21 for a heaping helping of Sugarbaker’s award-winning chili"
+  },
+  {
+   "title": "Free drawing class",
+   "venue": "Vallarta Gay+ Community Center",
+   "address": "Morelos 101",
+   "neighborhood": "Centro",
+   "dates": [],
+   "start_time": "18:30",
+   "category_hint": "classes",
+   "description": "Free drawing class at the community center, voluntary donation.",
+   "url": "https://www.instagram.com/p/Dg_esiwpUCq/",
+   "posted": "2026-12-16",
+   "quote": "📅 Todos los martes ⏰ 6:30 PM 📍 Vallarta Gay+ Community Center",
+   "weekly": "tue",
+   "until": "2027-01-31"
+  },
+  {
+   "title": "Drag Shows at The Top Sky Bar",
+   "venue": "The Top Sky Bar PV",
+   "address": "Almar Resort",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "weekly": "thu,fri,sat",
+   "except": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "until": "2027-01-31",
+   "start_time": "19:30",
+   "category_hint": "drag",
+   "description": "Drag shows with The Top's queens on the Almar Resort rooftop, Thursday to Saturday.",
+   "url": "https://www.instagram.com/p/DhBGHV8myOs/",
+   "posted": "2026-12-16",
+   "quote": "Join the queens every Thursday to Saturday at 7:30 PM"
+  },
+  {
+   "title": "Christmas Dinner and Drag at The Top",
+   "venue": "The Top Sky Bar PV",
+   "address": "Almar Resort",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "start_time": "19:30",
+   "category_hint": "drag",
+   "price": "$1,300 MXN per person",
+   "description": "Christmas dinner with drag performances by Cecille and The Top Queens, $1,300 MXN per person.",
+   "url": "https://www.instagram.com/p/Dg2_wmVIZVX/",
+   "posted": "2026-12-12",
+   "quote": "December 24 & 25 • Showtime: 7:30 PM • $1,300 MXN per person"
   }
  ]
 }

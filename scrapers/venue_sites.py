@@ -416,6 +416,7 @@ def main():
         if r.get("weekly"):
             until = dt.date.fromisoformat(r["until"]) if r.get("until") else days[-1]
             on |= {d for d in days if d.weekday() in {wd[x] for x in r["weekly"].split(",")} and d <= until}
+        on -= {dt.date.fromisoformat(x) for x in r.get("except", [])}  # nights a special replaces the weekly show (The Top, Dec 24-25)
         for d in sorted(on & set(days)):
             st, et = r.get("start_time"), r.get("end_time")
             events.append({
