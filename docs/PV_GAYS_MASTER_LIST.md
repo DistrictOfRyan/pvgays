@@ -1,4 +1,4 @@
-# PV Gays master list (930 entries, built 2026-12-15)
+# PV Gays master list (930 entries, built 2026-12-20)
 
 ## Bars & clubs (119)
 

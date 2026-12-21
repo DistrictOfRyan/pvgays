@@ -1,0 +1,212 @@
+{
+ "week_start": "2026-12-21",
+ "status": "final",
+ "eotw": {
+  "id": "2026-12-23-11-00-cheeky-pool-club-ho-ho-hoe-making-spirits-wet-festival",
+  "title": "Ho Ho Hoe!: Making Spirits Wet Festival",
+  "pitch": "Four days, six festive pool party experiences and two venues, December 23 to 26, from Cheeky Pool Club to the Casa Cupula Pool Club.",
+  "why": "It is the only multi-day festival in this week's listings: 4 days, 6 pool party experiences, 2 venues, per its Eventbrite page. Most of the week is repeat weekly nights."
+ },
+ "days": {
+  "2026-12-21": [
+   {
+    "id": "2026-12-21-18-00-the-red-door-bar-pv-the-red-bingo-with-wendy-warhol",
+    "title": "The Red Bingo with Wendy Warhol",
+    "venue": null,
+    "pitch": "Drag bingo hosted by Wendy Warhol, with prizes and happy-hour cocktails at The Red Door.",
+    "top": true,
+    "performer": [
+     "Wendy Warhol"
+    ]
+   },
+   {
+    "id": "2026-12-21-21-00-the-palm-cabaret-and-bar-miss-conception-scream-kweeen",
+    "title": "Miss Conception: Scream Kweeen",
+    "venue": null,
+    "pitch": "Miss Concepción turns horror cinema's iconic villains into comedy, music and glamour.",
+    "top": false,
+    "performer": [
+     "Miss Concepción"
+    ]
+   },
+   {
+    "id": "2026-12-21-17-00-coco-cabaret-musical-dreams-2-la-magia-de-disney-se-hace-realidad",
+    "title": "Musical Dreams 2: La Magia de Disney",
+    "venue": null,
+    "pitch": "Disney stories and songs from the young talent of Coco's musical theatre school. Family friendly.",
+    "top": false
+   }
+  ],
+  "2026-12-22": [
+   {
+    "id": "2026-12-22-18-00-casa-cupula-gay-mixer-pool-club-at-casa-cupula",
+    "title": "Gay+ Mixer at the Pool Club",
+    "venue": null,
+    "pitch": "A holiday evening of drinks, conversation and community by the pool, 6 to 8pm.",
+    "top": true
+   },
+   {
+    "id": "2026-12-22-19-00-the-palm-cabaret-and-bar-sutton-lee-seymour-sasshole",
+    "title": "Sutton Lee Seymour: Sasshole",
+    "venue": null,
+    "pitch": "Sutton Lee Seymour celebrates 12 years of conquering Vallarta with live vocals and attitude.",
+    "top": false,
+    "performer": [
+     "Sutton Lee Seymour"
+    ]
+   },
+   {
+    "id": "2026-12-22-20-30-studs-bear-and-leather-bar-tuesday-stripped-down-bingo-at-studs",
+    "title": "Stripped Down Bingo at Studs",
+    "venue": null,
+    "pitch": "Drag bingo at the bear bar, hosted by Tia Gloria, with prizes from local sponsors.",
+    "top": false,
+    "performer": [
+     "Tia Gloria"
+    ]
+   }
+  ],
+  "2026-12-23": [
+   {
+    "id": "2026-12-23-17-00-coco-cabaret-levi-kreis-home-for-the-holidays",
+    "title": "Levi Kreis: Home for the Holidays",
+    "venue": null,
+    "pitch": "Tony Award winner Levi Kreis sings an intimate holiday concert at Coco Cabaret.",
+    "top": true,
+    "performer": [
+     "Levi Kreis"
+    ]
+   },
+   {
+    "id": "2026-12-23-20-00-studs-bear-and-leather-bar-wednesday-underwear-night-at-studs",
+    "title": "Wednesday Underwear Night at Studs",
+    "venue": null,
+    "pitch": "Studs' weekly Wednesday Underwear Night: three floors of music, 9pm to 3am.",
+    "top": false
+   },
+   {
+    "id": "2026-12-23-19-30-act2pv-a-very-gaga-holiday",
+    "title": "A Very Gaga Holiday",
+    "venue": null,
+    "pitch": "Lady Gaga's biggest hits get festive holiday twists in a high-octane show at Act2.",
+    "top": false
+   }
+  ],
+  "2026-12-24": [
+   {
+    "id": "2026-12-24-19-00-coco-cabaret-hedda-lettuce-in-hedda-s-here",
+    "title": "Hedda Lettuce in Hedda's Here!",
+    "venue": null,
+    "pitch": "Hedda Lettuce's one-woman show mixes 100% live vocals, biting wit and unfiltered stand-up.",
+    "top": true,
+    "performer": [
+     "Hedda Lettuce"
+    ]
+   },
+   {
+    "id": "2026-12-24-20-00-blue-chairs-big-drag-show",
+    "title": "Big Drag Show at Blue Chairs",
+    "venue": null,
+    "pitch": "A free drag show on the 8th-floor rooftop bar at Blue Chairs Resort, Thursday through Monday at 8pm.",
+    "top": false
+   },
+   {
+    "id": "2026-12-24-17-00-vallarta-yacht-rentals-the-escandalo-lgbt-luxury-sunset-cruise",
+    "title": "LGBT+ Luxury Sunset Cruise",
+    "venue": null,
+    "pitch": "A three-hour gay sunset cruise on a 48-foot yacht, with open bar and appetizers.",
+    "top": false
+   }
+  ],
+  "2026-12-25": [
+   {
+    "id": "2026-12-25-21-00-coco-cabaret-coco-s-in-control-the-janet-jackson-experience",
+    "title": "Coco's in Control: The Janet Jackson Experience",
+    "venue": null,
+    "pitch": "Coco Montrese pays tribute to Janet Jackson with dance routines and reimagined choreography.",
+    "top": true,
+    "performer": [
+     "Coco Montrese"
+    ]
+   },
+   {
+    "id": "2026-12-25-14-00-casa-cupula-temptation-pool-party",
+    "title": "Temptation Pool Party",
+    "venue": null,
+    "pitch": "An afternoon for men at Casa Cupula Pool Club: resident DJs, hosted by Alan Cabrera, 3 to 8pm.",
+    "top": false,
+    "performer": [
+     "Alan Cabrera"
+    ]
+   },
+   {
+    "id": "2026-12-25-20-00-studs-bear-and-leather-bar-friday-jockstrap-night-at-studs",
+    "title": "Friday Jockstrap Night at Studs",
+    "venue": null,
+    "pitch": "Studs' weekly Friday Jockstrap Night: three floors of music, 9pm to 3am.",
+    "top": false
+   }
+  ],
+  "2026-12-26": [
+   {
+    "id": "2026-12-26-16-00-la-catrina-cantina-hedda-lettuces-world-famous-bingo",
+    "title": "Hedda Lettuce's World Famous Bingo",
+    "venue": null,
+    "pitch": "The drag bingo sensation returns to La Catrina Cantina for a fourth season, 4 to 6pm.",
+    "top": true,
+    "performer": [
+     "Hedda Lettuce"
+    ]
+   },
+   {
+    "id": "2026-12-26-21-00-coco-cabaret-mama-tits-and-the-underwires-sweet-release",
+    "title": "Mama Tits & The Underwires: Sweet Release",
+    "venue": null,
+    "pitch": "Mama Tits mixes jazz, blues and anthems with hilarious true stories, joined by The Underwires.",
+    "top": false,
+    "performer": [
+     "Mama Tits",
+     "Diego Guerrero"
+    ]
+   },
+   {
+    "id": "2026-12-26-19-00-the-palm-cabaret-and-bar-diva-3-times-a-broad",
+    "title": "Diva! 3 Times a Broad!",
+    "venue": null,
+    "pitch": "Delta Miles, Qya Cristál and Roxy Pops, all live vocals, on a globe-trotting drag adventure.",
+    "top": false,
+    "performer": [
+     "Delta Miles",
+     "Qya Cristál",
+     "Roxy Pops"
+    ]
+   }
+  ],
+  "2026-12-27": [
+   {
+    "id": "2026-12-27-11-00-casa-cupula-big-gay-drag-brunch-at-pool-club-pv",
+    "title": "Big Gay Drag Brunch at Pool Club PV",
+    "venue": null,
+    "pitch": "The Sunday drag brunch at Pool Club PV by Casa Cupula Gay+ Resort runs 11am to 2pm.",
+    "top": true
+   },
+   {
+    "id": "2026-12-27-21-00-the-palm-cabaret-and-bar-tynomi-banks-she-works-hard-for-the-money",
+    "title": "Tynomi Banks: She Works Hard for the Money",
+    "venue": null,
+    "pitch": "Drag Race queen Tynomi Banks brings her dancers, The Velvet Boys, and high fashion to the Palm.",
+    "top": false,
+    "performer": [
+     "Tynomi Banks"
+    ]
+   },
+   {
+    "id": "2026-12-27-20-00-studs-bear-and-leather-bar-sunday-daddies-night-at-studs",
+    "title": "Sunday Daddies Night at Studs",
+    "venue": null,
+    "pitch": "Studs' Sunday theme night for daddies and the men who like them, with happy hour 3 to 8pm before.",
+    "top": false
+   }
+  ]
+ }
+}
