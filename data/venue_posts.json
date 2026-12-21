@@ -220,11 +220,15 @@
    "start_time": "19:00",
    "category_hint": "music",
    "description": "Live music at Awaysis every Friday evening; the bar calls itself the bar for everyone.",
-   "url": "https://www.instagram.com/reel/Dg1NzqIqFvQ/",
-   "posted": "2026-12-12",
-   "quote": "Catch Zippers live at Awaysis every Friday at 7:00 PM.",
+   "url": "https://www.instagram.com/reel/DhHOOOdOlmQ/",
+   "posted": "2026-12-19",
+   "quote": "Sylvie & The Zippers are taking the next two Fridays off for the holidays ... Back at Awaysis every Friday at 7 PM starting January 8!",
    "weekly": "fri",
-   "until": "2027-01-31"
+   "until": "2027-01-31",
+   "except": [
+    "2026-12-25",
+    "2027-01-01"
+   ]
   },
   {
    "title": "Las Mambas live",

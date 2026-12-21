@@ -140,6 +140,9 @@ ALIASES = {
     "apaches": "los amigos de apaches",
     "olas altas / tile park farmers market": "olas altas farmers market",
     "olas altas": "olas altas farmers market",
+    "olas atlas / tile park farmers market": "olas altas farmers market",
+    "olas atlas": "olas altas farmers market",
+    "players bar and food": "players sports bar",
     "tile park farmers market": "olas altas farmers market",
     "papi pv": "papi pv afterhours nye weekend 2026",
     "signature lounge at pinnacle": "womens happy hour meetup at signature lounge",
@@ -414,6 +417,13 @@ def _sim(a, b):
     return len(ta & tb) / min(len(ta), len(tb)) if ta and tb else 0.0
 
 
+def _sim_both(a, b):
+    """Overlap against the LONGER text, so 'Tummy Tuesday (Happy Hour 4-7)' is not 'already' a plain 'Happy Hour'
+    (2026-12-20: _sim divides by the shorter text, which dropped every event that merely mentioned its happy hour)."""
+    ta, tb = _toks(a), _toks(b)
+    return len(ta & tb) / max(len(ta), len(tb)) if ta and tb else 0.0
+
+
 def _clauses(text):
     """'Happy Hour, Bingo Bitch 7. Dark Room open' -> [('Happy Hour', ', '), ('Bingo Bitch 7', '. '), ...]"""
     parts = re.split(r"(,\s+|\.\s+)", text.strip())
@@ -635,7 +645,7 @@ def lane(target_week, write=True):
                 if any(matches(v, ov) for ov in others[d]):
                     skipped["venue has its own calendar"] += 1
                     continue
-                if any(any(matches(v, ev) for ev in x["venues"]) and _sim(txt, x["what"]) >= 0.6 for x in every):
+                if any(any(matches(v, ev) for ev in x["venues"]) and _sim_both(txt, x["what"]) >= 0.6 for x in every):
                     skipped["already in his every-day list"] += 1
                     continue
                 if r.get("projected"):

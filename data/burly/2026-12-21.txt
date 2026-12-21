@@ -1,0 +1,295 @@
+# Burly Bottom Designs weekly guide, transcribed slide by slide from the Instagram Reel.
+# source: https://www.instagram.com/reel/DhKVxH1tt95/
+# posted: 2026-12-20
+# week: 2026-12-21
+#
+# Format: a [section] header, then rows of  TIME | VENUE / VENUE | WHAT
+#   [daily: title]     runs every day of the week (his "EVERY. SINGLE. DAY." cards)
+#   [nightly: title]   runs every night of the week
+#   [YYYY-MM-DD]       that date only
+#   [weekly: title]    rows start with a day name instead of a time (MON..SUN or SATURDAY)
+#   [standing: title]  standing hours and discounts; TIME holds the days they apply
+# Tags in the WHAT field: {2x1}, {MON-SAT}, {MON-FRI}, {NOT TUE}, {MON 2-7}, {2x1 at Trovasi}
+# CLOSED rows list venues closed that day.
+
+[daily: Happy hour, part 1: the early starters]
+12-7PM | Cheeky Lounge | Happy Hour
+12-7PM | Daiquiri Dick's | Happy Hour
+1-7PM | Apaches | Happy Hour
+2-9PM | Mr. Flamingo | Happy Hour {MON 2-7}
+3-5PM | Di Vino Dante | Happy Hour + brunch 10-2 with 2x1 Mimosas {MON-SAT}
+3-6PM | Blue Chairs Rooftop Bar | Happy Hour + Go-Go & Drag 3-11
+3-7PM | Bar Frida y Restaurante | Happy Hour {MON-THU}
+3-8PM | Jorge's Bar | Happy Hour
+3-8PM | Studs Bear & Leather Bar | Happy Hour
+3-9PM | Lalo's Bar | Happy Hour + Karaoke / Open Mic {2x1}
+
+[daily: Happy hour, part 2: 4PM to 7PM]
+4-7PM | Anonimo Video Bar | Happy Hour
+4-7PM | Blondies Loft and Slush Bar | Happy Hour
+4-7PM | Reinas | Happy Hour
+4-7PM | One Six One PV | Happy Hour
+4-7PM | Tryst Rooftop Bar | Happy Hour {MON-SAT}
+4-9PM | CC Slaughters | Happy Hour + Drag Show at 10
+4-6PM | ACT2 Theatre | Happy Hour
+4-6PM | Los Otros Blondies PV | Happy Hour
+4-6PM | Mas Blondies | Happy Hour
+4-6PM | Nacho Daddy | Happy Hour {MON-SAT}
+
+[daily: Happy hour, part 3: 5PM and later]
+5-7PM | Chachalaca Bar | Happy Hour {2x1}
+5:30-8PM | Wet Dreams | Happy Hour
+6-9PM | Onyx | Happy Hour {NOT TUE}
+6-8PM | The Red Door | Happy Hour
+6-8PM | Bolita Vaqueros Bar | Happy Hour. $60 Margaritas, House Vodka 2x1, $30 Beer
+7-11PM | Industry Night Club PV | Happy Hour
+10PM-12AM | Paco's Ranch | Happy Hour + Paco's Show 12 & 3
+
+[nightly: Shows, every single night: drag, go-go's, karaoke & Cosmos]
+3-11PM | Blue Chairs Rooftop Bar | Go-Go & Drag Shows
+9PM | La Noche | Drag 9 & 11:30, Go-Go's 10:30 & 1
+9PM | Divas Bar | Drag Show {MON-SAT}
+10PM | CC Slaughters | Drag Show 10, Go-Go's at 12
+12AM | Paco's Ranch | Go-Go's 11, Paco's Show 12 & 3
+NIGHTLY | Garbo Piano Bar | Cosmos {2x1}
+NIGHTLY | Kooky Karaoke & Drinks | Karaoke, every night
+NIGHTLY | Onyx | Karaoke, every night but Tuesday
+UNTIL 3AM | El Soñador | Sports on TV, drink specials, games (Mon & Wed)
+
+[2026-12-21]
+CLOSED | Awaysis / Black Mirror / Boys PV / Diablos & Daddies / Jardin Cafe Lounge / La Catrina Cantina / Playroom - Gamer Cafe & Bar / Sanctuary PV / Santos & Pecadores / Tommy's Bar & Lounge | Closed today
+1-10PM | Qulture | Half Price Wine
+2-9PM | The Banana Factory | Happy Hour, Money Ball Drag Karaoke at 9
+2-7PM | La Cantina Margarita | Happy Hour
+2-6PM | Diablitos Cantina | Bears, Jocks and COCKtails 2x1 Happy Hour. Dark Room always open
+2PM | Bar Frida y Restaurante | Bingo Bitch, Happy Hour 3-7
+3-5PM | Di Vino Dante | Happy Hour. Brunch 10-2 with 2x1 Mimosas
+3-6PM | Trovasi Cafe | Happy Hour {2x1}
+3-6PM | Tunnel Bar PV | Happy Hour
+TODAY | Tunnel Bar PV | Chili Dog Day!
+TODAY | Cheeky Pool Club | $60 Margaritas
+4-6PM | ACT2 Theatre | Happy Hour, Carlos Santana & The Gipsy Kings Tribute 5, The Best of Broadway 5:30, Monday Musical Mashup & Open Mic 7:30
+5-9PM | Opal Bar PV | Happy Hour {2x1}
+5PM | The Palm Cabaret | ABBA: Golden, Copacabana: A Night of Barry Manilow starring Nick Rogers 7, Miss Conception: Scream Kweeen 9
+5PM | Coco's Cabaret | Musical Dreams 2: La Magia de Disney, The Vampire: Steven Retchless 7
+6PM | Vallarta Gay Community Center | Line Dancing
+6PM | The Red Door | The Red Bingo at The Red Door, hosted by Wendy Warhol (Happy Hour 6-8)
+7:30PM | Nacho Daddy | Electric Light Orchestra with Paul Lions and 7-Piece Band (Happy Hour 4-6)
+9PM | The Banana Factory | Money Ball Drag Karaoke
+9PM | Studs Bear & Leather Bar | Disco Vinnie
+9PM | Divas Bar | Drag Show, $5 Wings
+TONIGHT | Onyx | Karaoke (Happy Hour 6-9)
+TONIGHT | Diablitos Cantina | Dark Room always open
+
+[2026-12-22]
+CLOSED | ACT2 Theatre / Onyx / The Swedes | Closed today
+ALL DAY | Jardin Cafe Lounge | Happy Hour, Industry Staff Night 3-11
+2-5PM | Awaysis | Happy Hour, Cribbage 12, Bingo Bitch 3, Christmas Karaoke 7
+2-9PM | The Banana Factory | Happy Hour, Big A$$ Drink Night at 9
+2-7PM | La Cantina Margarita | Happy Hour
+2-7PM | Sanctuary PV | Happy Hour
+3-6PM | Trovasi Cafe | Happy Hour {2x1}
+3-5PM | Di Vino Dante | Happy Hour. Brunch 10-2 with 2x1 Mimosas
+3-7PM | Cheeky Lounge | Musical Martes Showtunes (Happy Hour 12-7)
+3-6PM | Diablitos Cantina | Tuesday Sessions, 2x1 Signature Drinks. Dark Room always open
+TODAY | Cheeky Pool Club | $60 Martinis
+4-6PM | Reinas | Bearadise's Tummy Tuesday (Happy Hour 4-7)
+4PM | Vallarta Gay+ Center | Gay Men 50+ Group
+4PM | Club-Sauna Spartacus | Hot Mid Week
+5PM | The Palm Cabaret | Freddie: A Legendary Tribute starring Roy Cruz, Sutton Lee Seymour: Sasshole 7, A Very DIVA Christmas 2 9
+5PM | Coco's Cabaret | Ada Vox: Music Speaks, Michael Jackson Tribute 7, AirOtic Soirée 9
+6-8PM | Pool Club (Casa Cupula) | Out & About LGBTQ+ Mixer
+6:30PM | Black Mirror | Christmas in Mexico Dinner Show
+7:30PM | Nacho Daddy | Gouda Gabor's Come Blow Your Horn, Open Mic (Happy Hour 4-6)
+8PM | Santos & Pecadores | Ladies Night. 2x1 Wings, 3x2 Beer 8-9
+8:30PM | Studs Bear & Leather Bar | Strip Down Bingo
+9PM | Playroom - Gamer Cafe & Bar | Epic Tuesday
+9PM | Divas Bar | Drag Show
+9PM | Social Club PV | Bahia Jazz Trio
+10PM | Chachalaca Bar | Open Stage! Calling Local Talent (Happy Hour 5-7, 2x1)
+TONIGHT | Garbo Piano Bar | Stela Rosas. 2x1 Cosmos
+TONIGHT | Tunnel Bar PV | Industry Night
+TONIGHT | El Soñador | Industry Night
+TONIGHT | Boys PV | Dark Room / Cruising
+
+[2026-12-23]
+ALL DAY | Qulture | Happy Hour. Scrabble Club 12:30
+ALL DAY | Jardin Cafe Lounge | Happy Hour. Industry Staff Night 3-11, Karaoke 8
+11AM-6PM | Cheeky Pool Club | Naughty, Nice & Undecided! Christmas Stoplight Pool Party. Men only, clothing optional. $60 Pink Drinks
+2-5PM | Awaysis | Happy Hour, Rocking Party with Velvet Storm 3, Bingo Bitch 7
+2-9PM | The Banana Factory | Happy Hour, Comedy Drag Karaoke 9-11
+2-7PM | La Cantina Margarita | Happy Hour
+2-7PM | Sanctuary PV | Happy Hour
+3-6PM | Trovasi Cafe | Happy Hour {2x1}
+3-6PM | Tunnel Bar PV | Happy Hour
+3-5PM | Di Vino Dante | Happy Hour. Brunch 10-2 with 2x1 Mimosas
+3PM | Chachalaca Bar | Hoe, Hoe, Hoes (Happy Hour 5-7, 2x1)
+4PM | Club-Sauna Spartacus | Hot Mid Week
+4PM | Nacho Daddy | Purr Project Charity Bingo, Amy Armstrong: Legends of Rock 7:30 (Happy Hour 4-6)
+4-6PM | ACT2 Theatre | Happy Hour, A Very GAGA Holiday 7:30, Dueling Pianos! with David Maiocco and Alexis Macias 9
+5PM | Opal Bar PV | Women's Wednesday BOGO until 9 & BurritoX Ladies Special
+5-CLOSE | The Swedes | Pink Night, 2x1 Cosmos
+5-6PM | Social Club PV | Happy Hour
+5:30-7PM | One Six One PV | Free Slice of Pizza
+5PM | Coco's Cabaret | Levi Kreis: Home for the Holidays, Humans: Bodies Within 7, Boys on Fire: Villains 9
+5PM | The Palm Cabaret | Zoe Lewis: A Very Chilli Christmas!, Sargento: The Biggest Broadway Sing Along on Earth 7, Ariana Grande Tribute starring Patriz 9
+6PM | Black Mirror | Visions of Love
+6PM | Pool Club (Casa Cupula) | Sunset Social Mixers
+7PM | Anonimo Video Bar | Karaoke (Happy Hour 4-7)
+7PM | Cheeky Lounge | Watch Party: Christmas Vacation (Happy Hour 12-7)
+8PM | Studs Bear & Leather Bar | Underwear Nights, Dark Room
+8PM | Playroom - Gamer Cafe & Bar | Gaymer Nights
+8PM | Elixir Mixology Bar | Elixir Mixology Lab with Joi Carter
+8PM | Santos & Pecadores | Back in Time. 2x1 Wings, 3x2 Beer 8-9
+8PM | Sanctuary PV | Loteria Bingo, Sanctuary Sings Karaoke 9-12
+9PM | Divas Bar | Drag Show, $5 Wings
+TONIGHT | Boys PV | Dark Room / Cruising
+
+[2026-12-24]
+CLOSED | ACT2 Theatre / Elixir Mixology Bar | Merry Christmas! Back open soon
+ALL DAY | Jardin Cafe Lounge | Happy Hour, Christmas Eve Buffet with Live Music
+11AM-6PM | Cheeky Pool Club | I'm Dreaming of a Wet Christmas! White Pool Party. Free Tequila Shot (purchase req.)
+2-9PM | The Banana Factory | Happy Hour, Zona Dramatica Drag Show 9
+2-7PM | La Cantina Margarita | Happy Hour
+2-7PM | Sanctuary PV | Happy Hour
+2-5PM | Awaysis | Happy Hour
+3-6PM | Trovasi Cafe | Happy Hour. Closing at 6 {2x1}
+3-5PM | Di Vino Dante | Happy Hour. Brunch 10-2 with 2x1 Mimosas
+3-8PM | Pool Club (Casa Cupula) | Thrifty Thursday Pool Party
+4-7PM | Playroom - Gamer Cafe & Bar | Board Game Club
+5-9PM | Opal Bar PV | Happy Hour {2x1}
+5PM | The Swedes | Christmas Dinner (closed for lunch)
+5PM | The Palm Cabaret | The Rat Pack Show, Miss Conception: Naughty or Nice? 7
+5PM | Coco's Cabaret | ODA by Tromba Vetusta, Hedda Lettuce in Hedda's Here! 7
+5:30-8PM | Signature Lounge at Pinnacle | PV Lesbian Social Club
+5:30-7PM | One Six One PV | Free Slice of Pizza
+7PM | El Soñador | 8-Ball Pool Tournament (Happy Hour 6-9)
+7:30PM | Tunnel Bar PV | Movie Nights
+8PM | Santos & Pecadores | Comedy Queen. 2x1 Wings, 3x2 Beer 8-9
+8PM | Playroom - Gamer Cafe & Bar | New DND Campaign
+9PM | La Noche | XMAS Eve Party. Drag 9 & 11:30, Go-Go's 10:30 & 1
+9PM | Studs Bear & Leather Bar | Fetish Night, Dark Room. Live Shows 10:40 & 12
+9PM | Divas Bar | Drag Show
+9PM | Garbo Piano Bar | Opening at 9. 2x1 Cosmos
+10PM | Social Club PV | The Arbeda Quartet (Happy Hour 5-6)
+6PM-2AM | Diablitos Cantina | Dark Room always open
+TONIGHT | Boys PV | Dark Room / Cruising
+
+[2026-12-25]
+CLOSED | ACT2 Theatre / Elixir Mixology Bar / Trovasi Cafe | Merry Christmas! Back open soon
+7-7:45AM | Faith Frequency | with Valerie Branch (Facebook Live)
+11AM-9PM | The Banana Factory | Happy Hour
+11AM-6PM | Cheeky Pool Club | Santa's Red Hot Temptations! Red Pool Party. FREE Wiener Friday 12-4
+2-5PM | Awaysis | Happy Hour + Live Music
+2-7PM | La Cantina Margarita | Happy Hour
+2-7PM | Sanctuary PV | Happy Hour
+ALL DAY | Jardin Cafe Lounge | Happy Hour, Christmas Day Talent Brunch
+3-6PM | Tunnel Bar PV | Happy Hour
+3-5PM | Di Vino Dante | Happy Hour. Brunch 10-2 with 2x1 Mimosas
+3-8PM | Pool Club (Casa Cupula) | Santa's Red Hot Temptations Pool Party
+4-6PM | Nacho Daddy | Happy Hour
+5PM | The Swedes | Christmas Dinner (closed for lunch)
+5PM | Bar Frida y Restaurante | Christmas Dinner Buffet, SOLD OUT
+5PM | Coco's Cabaret | Forever in Blue Jeans: Neil Diamond Tribute, AirOtic Soirée 7, Coco's in Control: The Janet Jackson Experience 9
+5PM | The Palm Cabaret | Kim Kuzma: Best of Acústico, Freddie: A Legendary Tribute 7, Chris Lopez: Holiday Soul Night 9
+6-8PM | The Red Door | Happy Hour
+6PM-2AM | Diablitos Cantina | Cuero / Leather Night. Dark Room always open
+7PM | Players Bar and Food | Karaoke
+7PM | Playroom - Gamer Cafe & Bar | TCG: Magic the Gathering
+8PM | Club-Sauna Spartacus | Live DJ
+8PM | Santos & Pecadores | Noches de Banda. 2x1 Wings, 3x2 Beer 8-9
+9PM | Studs Bear & Leather Bar | Jockstrap Night (show a jock for a free drink), Dark Room
+9PM | Reinas | Christmas Treats with Angie Star (Happy Hour 4-7)
+9PM | Divas Bar | Drag Show
+10PM | Social Club PV | Live Burlesque with Joi Carter
+10PM | El Soñador | DJ Yaver Clash (Happy Hour 6-9)
+TONIGHT | Boys PV | Dark Room / Cruising
+
+[2026-12-26]
+9AM-2PM | Olas Altas / Tile Park Farmers Market | Every Saturday
+10AM-2PM | Vallarta Gay Center | Yoga Class 10, Spanish Conversation Class 12-2
+11AM-3PM | Daiquiri Dick's | Brunch on the Beach (Happy Hour 12-7)
+11AM-6PM | Cheeky Pool Club | Boxing Day, Minus the Boxers! Clothing optional finale
+11AM-9PM | The Banana Factory | Happy Hour, Bingo Bitch at 2, Karaoke at 9
+2-5PM | Awaysis | Happy Hour
+ALL DAY | Jardin Cafe Lounge | Happy Hour
+ALL DAY | Bar Frida y Restaurante | Happy Hour
+3-5PM | Di Vino Dante | Happy Hour. Brunch 10-2 with 2x1 Mimosas
+2-6PM | Diablitos Cantina | Puerco Fest
+2-7PM | Sanctuary PV | Happy Hour
+3-6PM | Trovasi Cafe | Happy Hour {2x1}
+3-6PM | Tunnel Bar PV | Happy Hour
+3-8PM | Pool Club (Casa Cupula) | NKD Pool Party
+4PM | La Catrina Cantina | Hedda Lettuce's World Famous Bingo!, Salsa Night: Trio De Tres 10
+4-10PM | Qulture | Happy Hour
+TODAY | Cheeky Pool Club | Clothing Optional
+4-6PM | ACT2 Theatre | Happy Hour, The Beatles: Now and Then 5, Gala de los Ballets Russes de Diaghilev 6, Nightcap Piano Bar with Mark Hartman 9
+5-7PM | La Cantina Margarita | Soul Line Dancing
+5PM | Coco's Cabaret | Starman: David Bowie Tribute starring Jordon Carnegie, Boys on Fire: Villains 7, Mama Tits: Sweet Release 9
+5PM | The Palm Cabaret | Circoncierto by Tromba Vetusta, Diva! 3 Times a Broad! 7, Gaga: A Confession starring Maru Prado 9-10
+6PM | Black Mirror | Kim Archer: Reignite Your Favorite Songs
+7PM | Sanctuary PV | Kinky Karaoke
+7:30PM | Nacho Daddy | Amy Armstrong: Legends of Rock (Happy Hour 4-6)
+7PM-2AM | Diablitos Cantina | Vaqueros Night. Dark Room always open
+8PM | Club-Sauna Spartacus | Live DJ
+8PM | Santos & Pecadores | Super Show. 2x1 Wings, 3x2 Beer 8-9
+9PM | Studs Bear & Leather Bar | Blackout Night, Dark Room
+9-11PM | Bar Frida y Restaurante | Drag Karaoke
+9PM | Divas Bar | Drag Show
+10PM | The Banana Factory | Cowboy Night at Banana Factory. Showtunes, Pop & Sing-a-long at Garbo
+10PM | Garbo Piano Bar | Cowboy Night at Banana Factory. Showtunes, Pop & Sing-a-long at Garbo
+10PM | Social Club PV | Losanna
+TONIGHT | Boys PV | Dark Room / Cruising
+
+[2026-12-27]
+CLOSED | Black Mirror / Trovasi Cafe / Di Vino Dante | Back open soon
+9AM | Blue Chairs Rooftop Bar | Drag Brunch
+9AM-2PM | The Top Sky Bar (Alamar) | Drag Brunch (Show 11:30), PV T-Dance 2-5
+11AM-2PM | Pool Club (Casa Cupula) | The Big Gay Drag Brunch
+11AM-7PM | Tryst Rooftop Bar | Drag Brunch 11-1, Pool Party 1-7
+11AM | El Soñador | NFL Sundays, Pizza & Burgers 12-8 (Happy Hour 6-9)
+11AM-9PM | The Banana Factory | Happy Hour, Showtune Sundays 3
+11AM-3PM | Daiquiri Dick's | Brunch on the Beach (Happy Hour 12-7)
+3-9PM | Papi Beach | Private beach tour, Sundays
+2-5PM | Awaysis | Happy Hour, Smart-Ass Trivia with AJ at 7
+2-5PM | Diablitos Cantina | Beer Bust. Dark Room always open
+2-7PM | Bar Frida y Restaurante | Happy Hour. Open again 10PM-1AM
+2-7PM | La Cantina Margarita | Happy Hour {BAR FRIDA AGAIN 10-1AM}
+2-7PM | Sanctuary PV | Happy Hour {BAR FRIDA AGAIN 10-1AM}
+ALL DAY | Jardin Cafe Lounge | Happy Hour, Bingo Domingo Drag Bingo 5
+3-6PM | Tunnel Bar PV | Happy Hour
+3-8PM | Pool Club (Casa Cupula) | TDance Pool Party
+TODAY | Cheeky Pool Club | Clothing Optional
+TODAY | Qulture | 45 Peso Sliders
+4PM | Nacho Daddy | Red Sky Ramblers
+4-6PM | ACT2 Theatre | Happy Hour, Joni, Leonard & Neil: Oh Canada! 5
+4:30PM | Playroom - Gamer Cafe & Bar | Dungeons & Dragons + Play a Game, Get a Drink
+5PM | The Palm Cabaret | James Taylor & Jim Croce: Storytellers, Tina: The Tribute starring Diana Villamonte 7, Tynomi Banks: She Works Hard for The Money 9
+5PM | Coco's Cabaret | Shine On: An Evening with Pink Floyd, AirOtic Soirée 7, Madonna Tribute starring Waleska 9
+5-6PM | Social Club PV | Happy Hour, Moonwalk 7, The Arbeda Quartet 10
+6PM | La Catrina Cantina | Diana Villamonte, Sundays Fundays After Party 7:30
+7PM | Onyx | Bingo Bitch, Karaoke + Retro DJ Night (Happy Hour 6-9)
+8PM | The Red Door | Karaoke (Happy Hour 6-8)
+8PM | Divas Bar | $5 Wings
+8PM | Santos & Pecadores | Karaoke Miga Jero. 2x1 Wings, 3x2 Beer 8-9
+9PM | Studs Bear & Leather Bar | Daddy's Night, Dark Room. Live Shows 10:40 & 12
+TONIGHT | Garbo Piano Bar | 2x1 Cosmos
+TONIGHT | The Corner Bar | 80's Night
+TONIGHT | Boys PV | Dark Room / Cruising
+
+[weekly: Also this week: community & recovery]
+MON | Alano Club | AA 9, 12 & 6:30, ACA 10:30, BB Workshop 1:15, Al-Anon 5
+TUE | Alano Club | AA 9, 12 & 6:30, OA 10:30, Recovery Yoga 5
+WED | Alano Club | AA 9, 12 & 6:30, ACA 10:30, BB Workshop 1:15, Al-Anon 5, LGBTQ+ Fellowship 8
+THU | Alano Club | AA 9, 12 & 6:30, Women's Meeting 10:30
+FRI | Alano Club | AA 9, 12 & 6:30, ACA 10:30, BB Workshop 1:15, Al-Anon 5, LGBTQ+ Fellowship 8
+SAT | Alano Club | AA 9, 12 & 6:30, LGBTQ+ Fellowship 10:30
+SUN | Alano Club | AA 9, 12 & 6:30, LGBTQ+ Fellowship 10:30, French AA 1:30, NA 5
+SAT | Sapphire Social | Yalapa Traditions with Val (Facebook Live)
+
+[standing: Good to know before you go]
+DEC 23-JAN 1 | Holiday Dinners & Parties | Find the complete schedule on Instagram @burly_bottom_designs
+TUE-SUN | Diablos & Daddies | $80 Bloody Maria
+WED-SUN | Club-Sauna Spartacus | Residents/Local Discount, cash only
+TUE | Club-Sauna Spartacus | Half Price Lockers, cash only
+MON-SUN | Diablitos Cantina | Dark Room always open
