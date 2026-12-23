@@ -20,6 +20,7 @@ import unicodedata
 BASE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import week as WK  # noqa: E402
+import blocklist as BL  # noqa: E402  data/blocklist.json (2026-12-23: Spartacus)
 WEEK = [d.isoformat() for d in WK.window()]
 
 CATS = {
@@ -1045,6 +1046,10 @@ def main():
         if seen[r["id"]] > 1:
             r["id"] += "-" + str(abs(hash(r["url"])) % 997)
     merged.sort(key=lambda r: (r["date"], r["start_time"] or "99", -r["score"], r["title"]))
+    n_before = len(merged)
+    merged = BL.keep(merged)                       # blocked venues never reach the week (data/blocklist.json)
+    if n_before != len(merged):
+        print("blocklist dropped", n_before - len(merged), "event(s)")
     json.dump(merged, open(os.path.join(BASE, "data", "week_events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     promo = sum(v for k, v in drops.items() if "promo" in k or "non-queer" in k or "no queer basis" in k)
     json.dump({"raw": sum(len(v) for v in lanes.values()), "kept": len(merged), "promo_or_not_queer": promo,

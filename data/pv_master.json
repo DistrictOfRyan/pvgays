@@ -77,7 +77,7 @@
   "subcategory": "Cruising bar",
   "kind": "venue",
   "neighborhood": "Zona Romantica",
-  "address": "Ignacio L. Vallarta 264 (below Spartacus Sauna)",
+  "address": "Ignacio L. Vallarta 264",
   "when": "Tue-Sun 8pm to 4am, closed Mondays",
   "price": "",
   "description": "Berlin-inspired cruising bar opened 14 Mar 2026 with a public bar and a men-only private section. Theme nights, go-go dancers and guest DJs.",
@@ -842,42 +842,6 @@
   "area": "Zona Romantica"
  },
  {
-  "name": "Live DJ at Spartacus Sauna for Men",
-  "category": "Bars & clubs",
-  "subcategory": "DJ",
-  "kind": "recurring_event",
-  "neighborhood": "Zona Romantica",
-  "address": "",
-  "when": "Saturdays (every weekend, time not listed)",
-  "price": "",
-  "description": "Weekend DJ at the men's sauna.",
-  "queer_level": 5,
-  "queer_level_reason": "Men's sauna",
-  "obscure": false,
-  "status": "active",
-  "last_seen": "2026-12",
-  "website": "",
-  "instagram": "",
-  "facebook": "",
-  "sources": [
-   "https://www.gayguidevallarta.com/"
-  ],
-  "lane": "calendar",
-  "lanes": [
-   "calendar"
-  ],
-  "id": "live-dj-at-spartacus-sauna-for-men",
-  "orig_category": "Weekly events",
-  "section": "Bars & clubs",
-  "score": 5,
-  "score_reason": "Men's sauna",
-  "days": [
-   5
-  ],
-  "area": "Zona Romantica",
-  "dir_hide": true
- },
- {
   "name": "Los Amigos",
   "category": "Bars & clubs",
   "subcategory": "Cantina",
@@ -1316,42 +1280,6 @@
   "score": 5,
   "score_reason": "Gay bar",
   "area": "Centro"
- },
- {
-  "name": "Spartacus Sauna for Men",
-  "category": "Bars & clubs",
-  "subcategory": "Sauna",
-  "kind": "venue",
-  "neighborhood": "Zona Romantica",
-  "address": "Lazaro Cardenas 240",
-  "when": "Daily, hours vary; paid day pass",
-  "price": "",
-  "description": "Men-only, clothing-optional sauna with a dark room, a rooftop pool and bar, and a paid day pass. Celebrated 10 years in late 2025.",
-  "queer_level": 5,
-  "queer_level_reason": "Gay sauna",
-  "obscure": false,
-  "status": "active",
-  "last_seen": "2026",
-  "website": "http://www.spaspartacus.com/",
-  "instagram": "",
-  "facebook": "https://www.facebook.com/SpartacusSaunaPV",
-  "sources": [
-   "https://gaypv.com/puerto-vallarta-gay-bars/",
-   "https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/",
-   "https://outandaboutpv.com/spartacus-celebrates-10-years-of-providing-fun-and-entertainment-with-dj-gogo-boys-and-100-peso-lockers/",
-   "https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/",
-   "https://outxout.com/venue/spartacussaunapuertovallarta"
-  ],
-  "lane": "nightlife",
-  "lanes": [
-   "nightlife"
-  ],
-  "id": "spartacus-sauna-for-men",
-  "orig_category": "Social clubs",
-  "section": "Bars & clubs",
-  "score": 5,
-  "score_reason": "Gay sauna",
-  "area": "Zona Romantica"
  },
  {
   "name": "The Banana Factory",
@@ -6638,41 +6566,6 @@
   "score_reason": "Tagged gay and gay owned",
   "unv_reason": "Directory and booking-site listings are undated, so current operation is unproven.",
   "area": "Zona Romantica"
- },
- {
-  "name": "Spartacus Spa (rooftop pool, men only)",
-  "category": "Wellness",
-  "subcategory": "Gay sauna",
-  "kind": "venue",
-  "neighborhood": "Zona Romantica",
-  "address": "",
-  "when": "Daily, hours vary; paid day pass",
-  "price": "Lockers promoted at 100 pesos in a Dec 2025 anniversary note",
-  "description": "Men-only, clothing-optional sauna with a rooftop pool, bar and sunbathing area. Celebrated 10 years in late 2025.",
-  "queer_level": 5,
-  "queer_level_reason": "Men-only gay sauna",
-  "obscure": false,
-  "status": "merged",
-  "last_seen": "2025-12",
-  "website": "",
-  "instagram": "",
-  "facebook": "",
-  "sources": [
-   "https://outandaboutpv.com/spartacus-celebrates-10-years-of-providing-fun-and-entertainment-with-dj-gogo-boys-and-100-peso-lockers/",
-   "https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/",
-   "https://outxout.com/venue/spartacussaunapuertovallarta"
-  ],
-  "lane": "daytime",
-  "lanes": [
-   "daytime"
-  ],
-  "id": "spartacus-spa-rooftop-pool-men-only",
-  "orig_category": "Wellness",
-  "section": "Wellness",
-  "score": 5,
-  "score_reason": "Men-only gay sauna",
-  "area": "Zona Romantica",
-  "merged_into": "spartacus-sauna-for-men"
  },
  {
   "name": "Collin Wynter yoga (including a men's nude yoga class)",
@@ -20247,44 +20140,6 @@
   "added": "2026-12-11"
  },
  {
-  "name": "Spartacus Boutique Hostel for Men",
-  "category": "Stays & day passes",
-  "subcategory": "Men-only hostel",
-  "kind": "business",
-  "neighborhood": "Amapas / Los Muertos",
-  "address": "Pilitas 156, Zona Romantica",
-  "when": "Check-in 3:00 pm, check-out 12:00 pm",
-  "price": "",
-  "day_pass": "",
-  "description": "Gay men-only (18+) clothing-optional hostel with 43 dorm beds, near the gay beach. Guests get a pass with discounts around town.",
-  "queer_level": 5,
-  "queer_level_reason": "Describes itself as an exclusive haven for gay men",
-  "obscure": false,
-  "status": "active",
-  "last_seen": "2026-12",
-  "website": "https://www.pvgayhostel.com",
-  "instagram": "",
-  "facebook": "https://facebook.com/profile.php?id=61566353440776",
-  "sources": [
-   "https://www.pvgayhostel.com",
-   "https://gaypv.com/puerto-vallarta-gay-hotels/",
-   "https://www.pvgayhostel.com/",
-   "https://outandaboutpv.com/directory-categories/gay-hotel/",
-   "https://www.gayguidevallarta.com/lodging/gay"
-  ],
-  "lane": "daytime",
-  "lanes": [
-   "daytime"
-  ],
-  "id": "spartacus-boutique-hostel-for-men",
-  "orig_category": "Stays & day passes",
-  "section": "Stays & day passes",
-  "score": 5,
-  "score_reason": "Describes itself as an exclusive haven for gay men",
-  "area": "Zona Romantica",
-  "added": "2026-12-11"
- },
- {
   "name": "Boana Torre Malibu",
   "category": "Stays & day passes",
   "subcategory": "Gay condo-rental building",
@@ -25467,76 +25322,6 @@
   "score": 4,
   "score_reason": "Listed as Gay Friendly and Gay Owned by gayguidevallarta.com",
   "area": "Bucerias",
-  "added": "2026-12-11"
- },
- {
-  "name": "Spartacus Sauna Nuevo Vallarta",
-  "category": "Bars & clubs",
-  "subcategory": "Men-only sauna",
-  "kind": "venue",
-  "neighborhood": "Valle Dorado",
-  "address": "Carretera Federal 200 No. 995 S, Valle Dorado, Nuevo Vallarta",
-  "when": "Tue-Sun 6 pm to 2 am (closed Mondays)",
-  "price": "",
-  "day_pass": "",
-  "description": "Men-only bathhouse with steam rooms, private areas and social spaces, the Nayarit-side sibling of the Puerto Vallarta sauna. Houses Picante Bar & Cabaret.",
-  "queer_level": 5,
-  "queer_level_reason": "Listed as Gay, Gay Owned, Men Only bath house by gayguidevallarta.com",
-  "obscure": false,
-  "status": "unverified",
-  "last_seen": "",
-  "website": "",
-  "instagram": "",
-  "facebook": "",
-  "sources": [
-   "https://www.gayguidevallarta.com//info/Regionals/listinfo_3644.html",
-   "https://www.gayguidevallarta.com/regionals"
-  ],
-  "lane": "nightlife",
-  "lanes": [
-   "nightlife"
-  ],
-  "id": "spartacus-sauna-nuevo-vallarta",
-  "orig_category": "Bars & clubs",
-  "section": "Bars & clubs",
-  "score": 5,
-  "score_reason": "Listed as Gay, Gay Owned, Men Only bath house by gayguidevallarta.com",
-  "area": "Nuevo Vallarta & Flamingos",
-  "added": "2026-12-11"
- },
- {
-  "name": "Picante Bar & Cabaret",
-  "category": "Shows, cabaret & live music",
-  "subcategory": "Drag cabaret",
-  "kind": "venue",
-  "neighborhood": "Valle Dorado (inside Spartacus Sauna Nuevo Vallarta)",
-  "address": "Carretera Federal 200 No. 995, Valle Dorado, Nayarit",
-  "when": "",
-  "price": "",
-  "day_pass": "",
-  "description": "Gay-owned drag cabaret and bar inside Spartacus Sauna Nuevo Vallarta, with live performances, music and cocktails.",
-  "queer_level": 5,
-  "queer_level_reason": "Listed as Gay, Gay Owned, mixed clientele by gayguidevallarta.com",
-  "obscure": false,
-  "status": "unverified",
-  "last_seen": "",
-  "website": "",
-  "instagram": "",
-  "facebook": "",
-  "sources": [
-   "https://www.gayguidevallarta.com//info/Regionals/listinfo_3692.html",
-   "https://www.gayguidevallarta.com/regionals"
-  ],
-  "lane": "nightlife",
-  "lanes": [
-   "nightlife"
-  ],
-  "id": "picante-bar-cabaret",
-  "orig_category": "Shows, cabaret & live music",
-  "section": "Shows, cabaret & live music",
-  "score": 5,
-  "score_reason": "Listed as Gay, Gay Owned, mixed clientele by gayguidevallarta.com",
-  "area": "Nuevo Vallarta & Flamingos",
   "added": "2026-12-11"
  },
  {
@@ -31432,40 +31217,6 @@
   "lane": "nightlife"
  },
  {
-  "id": "happy-bottom-power-top-yoga",
-  "name": "Happy Bottom, Power Top Yoga",
-  "category": "Wellness",
-  "subcategory": "Men's nude group yoga",
-  "neighborhood": "Zona Romantica",
-  "address": "Spartacus Boutique Hostel",
-  "when": "Mondays, Wednesdays and Fridays, 10 to 11:15am",
-  "description": "A body-positive nude yoga class for gay, bi and queer men, taught by tantric practitioner and yoga teacher Habibi (Tristan) at Spartacus Boutique Hostel. All bodies and levels; book a mat on the class page.",
-  "queer_level": 5,
-  "queer_level_reason": "Class for gay, bi and queer men",
-  "status": "unverified",
-  "unv_reason": "The class page lists the schedule but no season dates, and the teacher's Instagram has no post since Jan 30, 2026",
-  "last_seen": "2026-01-30",
-  "website": "https://liberatedpleasure.shop/",
-  "instagram": "https://www.instagram.com/hvbibi_flow/",
-  "sources": [
-   "https://liberatedpleasure.shop/"
-  ],
-  "lanes": [
-   "daytime"
-  ],
-  "area": "Zona Romantica",
-  "kind": "venue",
-  "obscure": false,
-  "facebook": "",
-  "price": "",
-  "section": "Wellness",
-  "orig_category": "Wellness",
-  "score": 5,
-  "score_reason": "Class for gay, bi and queer men",
-  "added": "2026-12-11",
-  "lane": "daytime"
- },
- {
   "id": "bears-en-la-playa",
   "name": "Bears en la Playa",
   "category": "Stays & day passes",
@@ -31505,9 +31256,9 @@
   "category": "Food & brunch",
   "subcategory": "Restaurant",
   "neighborhood": "Zona Romantica",
-  "description": "A restaurant from EuroSpa PV, the group behind Spartacus Sauna, Spartacus Boutique Hostel, Hamam Turkish Spa and the Boys PV cruising bar; Out & About PV counts it among their LGBTQ+ favorites.",
+  "description": "A restaurant from the EuroSpa PV group; Out & About PV counts it among their LGBTQ+ favorites.",
   "queer_level": 3,
-  "queer_level_reason": "Same owners as Spartacus; named an LGBTQ+ favorite by Out & About PV",
+  "queer_level_reason": "Named an LGBTQ+ favorite by Out & About PV",
   "status": "active",
   "last_seen": "2026-05-29",
   "sources": [
@@ -31528,7 +31279,7 @@
   "section": "Food & brunch",
   "orig_category": "Food & brunch",
   "score": 3,
-  "score_reason": "Same owners as Spartacus; named an LGBTQ+ favorite by Out & About PV",
+  "score_reason": "Named an LGBTQ+ favorite by Out & About PV",
   "added": "2026-12-11",
   "lane": "daytime"
  },

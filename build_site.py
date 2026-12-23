@@ -14,6 +14,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(BASE, "docs")
 sys.path.insert(0, BASE)
 import week as WK  # noqa: E402
+import blocklist as BL  # noqa: E402  data/blocklist.json, the last guard before any page
 import picks as PK  # noqa: E402
 import areas as AR  # noqa: E402
 import es as ES  # noqa: E402
@@ -99,7 +100,7 @@ def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92, col
 
 
 def main():
-    data = json.loads(rd("data", "pv_master.json"))
+    data = BL.keep(json.loads(rd("data", "pv_master.json")))
     sources = json.loads(rd("data", "pv_sources.json"))
     if isinstance(sources, dict):
         sources = sources.get("sources") or sources.get("sources_found") or []
@@ -319,7 +320,7 @@ def main():
         if e.get("kind") == "recurring_event" and re.match(r"(?i)^(mon|tues|wednes|thurs|fri|satur|sun)day,? (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* \d", e.get("when") or ""):
             e["kind"] = "annual_event"
     data = [e for e in data if e.get("status") != "merged"]  # a merged record lives on inside the one it was folded into
-    week = json.loads(rd("data", "week_events.json"))
+    week = BL.keep(json.loads(rd("data", "week_events.json")))
     import lines as LN  # one line per event, what it is and why you'd go (lines.py)
     lines_report = LN.attach(week, log=lambda m: print(m, file=sys.stderr))
     import images as IM
@@ -339,8 +340,7 @@ def main():
     VENUE_NAME = {"the palm cabaret and bar": "The Palm Cabaret & Bar", "anonimo": "Anónimo Video Bar",
                   # round 6: one bar, one sauna, one name in every section
                   "diablitos cantina": "Diablos & Daddies", "diablos and daddies": "Diablos & Daddies",
-                  "club-sauna spartacus": "Spartacus Sauna for Men", "club sauna spartacus": "Spartacus Sauna for Men",
-                  "spartacus sauna": "Spartacus Sauna for Men", "botanical gardens pv": "Vallarta Botanical Garden"}
+                  "botanical gardens pv": "Vallarta Botanical Garden"}  # Spartacus aliases removed 2026-12-23 (data/blocklist.json)
     # rows whose venue name is not a directory name, placed from the directory card they belong to (round 6: seven rows had no area)
     VENUE_AREA = {"signature lounge at pinnacle": "Amapas & Conchas Chinas",  # pinnacle-resorts-day-pass: Pulpito 180
                   "puerto vallarta walking adventures": "Zona Romantica", "la cantina margarita": "Zona Romantica"}     # its Gay Tacos tour card
@@ -674,7 +674,10 @@ def main():
     import burly as BB
     START_ = WK.window()[0]
     st = BB.standing(START_.isoformat())
-    if st:  # Burly's own spellings ("Club-Sauna Spartacus") map to the directory's names
+    if st:  # Burly's own spellings map to the directory's names; blocked venues (data/blocklist.json) leave the rows
+        for r_ in st["rows"]:
+            r_["venues"] = [v for v in r_["venues"] if not BL.blocked(v)]
+        st["rows"] = [r_ for r_ in st["rows"] if r_["venues"]]
         for r_ in st["rows"]:
             r_["venues"] = [VENUE_NAME.get(AR.fold(v), v) for v in r_["venues"]]
             r_["what"] = re.sub(r"(?<![A-Za-z$])\$(?=\d)", "MX$", r_["what"])  # Burly prices in pesos; the page writes MX$ (round 6)
@@ -684,7 +687,7 @@ def main():
                 r_["what"] = "Drag at 9pm, go-go sets at 9:45, 11 and 12:15"
     lane_p = os.path.join(BASE, "data", "week_raw", "burly.json")
     lane = json.load(open(lane_p, encoding="utf-8")) if os.path.exists(lane_p) else {}
-    fixtures = lane.get("nightly", []) if lane.get("week") == START_.isoformat() else []
+    fixtures = BL.keep(lane.get("nightly", [])) if lane.get("week") == START_.isoformat() else []
     def tag_txt(t):
         return "".join(w.capitalize() if re.fullmatch(r"[A-Z]{3,}", w) else w for w in re.split(r"(\s|-)", t))  # split keeps the separators
     def _same(x):

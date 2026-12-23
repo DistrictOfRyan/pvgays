@@ -82,7 +82,9 @@ def follow_sources():
         d = json.load(open(FOLLOW_SOURCES, encoding="utf-8"))
     except (OSError, ValueError):
         return {}
-    return {h: (v.get("name") or h) for h, v in d.get("watch", {}).items()}
+    import blocklist as BL  # 2026-12-23: a blocked venue's account is never scraped, even from an old file
+    return {h: (v.get("name") or h) for h, v in d.get("watch", {}).items()
+            if not BL.blocked({"user": h, "name": v.get("name"), "website": v.get("website")})}
 
 
 def alias(i):
