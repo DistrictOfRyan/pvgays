@@ -1,0 +1,16 @@
+{
+  "about": "Venues PV Gays never lists, features, recommends or reposts. Honored by merge_week.py (weekly events), research/build_data.py (directory), build_site.py (every page, last guard) and social/mention_stories.py (story reposts) through blocklist.py. A listing is dropped when its name, venue, address, links, id or handle point to the venue (or its id is in also_block_ids); other listings keep their place but lose any passing mention. Add to this file, never hand-delete rows: the scrapers bring them back.",
+  "venues": [
+    {
+      "name": "Spartacus (Spartacus Sauna for Men, Spartacus Spa, Spartacus Boutique Hostel, Spartacus Sauna Nuevo Vallarta)",
+      "match": ["spartacus", "spaspartacus"],
+      "also_block_ids": ["picante-bar-cabaret", "happy-bottom-power-top-yoga"],
+      "also_block_why": "Picante Bar & Cabaret operates inside Spartacus Sauna Nuevo Vallarta; the yoga class is held at Spartacus Boutique Hostel.",
+      "rewrite": {
+        "coco-loco-restaurant": {"description": "A restaurant from the EuroSpa PV group; Out & About PV counts it among their LGBTQ+ favorites."}
+      },
+      "since": "2026-12-23",
+      "why": "William 2026-12-23: 'make sure PV gays takes Spartacus out of everything.' Locker-theft dispute; PROFECO complaint filed 2026-12-23."
+    }
+  ]
+}

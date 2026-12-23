@@ -90,7 +90,9 @@ GA4 = ('<!-- Google Analytics 4: property "PV Gays" (569401670) in the William H
 
 
 def load():
-    return json.load(open(DATA, encoding="utf-8")) if os.path.exists(DATA) else {}
+    W = json.load(open(DATA, encoding="utf-8")) if os.path.exists(DATA) else {}
+    import blocklist as BL  # 2026-12-23: blocked venues (data/blocklist.json) leave every list on this page too
+    return {k: (BL.keep(v) if isinstance(v, list) else v) for k, v in W.items()}
 
 
 def esc(s):

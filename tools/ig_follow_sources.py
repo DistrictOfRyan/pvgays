@@ -233,6 +233,10 @@ def main():
                            "website": v["website"], "followers": v["followers"], "last_post": v["last_post"],
                            "added": today.isoformat(), "why": "followed by @%s" % acct + ("" if local else
                            "; an event brand whose bio names no place, so check each post says Vallarta")}
+    import blocklist as BL  # 2026-12-23: never watch a blocked venue's account (data/blocklist.json)
+    for h in [h for h, v in res["watch"].items() if BL.blocked({"user": h, "name": v.get("name"), "website": v.get("website")})]:
+        res["skip"][h] = "blocked venue (data/blocklist.json): %s" % BL.blocked({"user": h})
+        del res["watch"][h]
     res["built"] = dt.datetime.now().isoformat(timespec="seconds")
     res["followed"] = len(fol["handles"])
     json.dump(res, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

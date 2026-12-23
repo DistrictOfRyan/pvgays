@@ -1,6 +1,6 @@
-# PV Gays master list (930 entries, built 2026-12-20)
+# PV Gays master list (924 entries, built 2026-12-23)
 
-## Bars & clubs (119)
+## Bars & clubs (116)
 
 - **Anónimo Video Bar** (5/5, deep cut) · Rodolfo Gómez 157 · Zona Romántica
   - When: Hours last posted: 4pm-2am
@@ -10,7 +10,7 @@
   - When: Happy hour 1-7pm Nov-May, 4-7pm Jun-Oct
   - Gay-owned martini bar with sidewalk patio on Olas Altas since 1997.
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://www.outtraveler.com/exclusives/2008/07/31/exclusive-womens-travel-canadamexico-part-three https://en.wikipedia.com/wiki/LGBT_culture_in_Puerto_Vallarta
-- **BOYS PV Cruising Bar** (5/5) · Ignacio L. Vallarta 264 (below Spartacus Sauna) · Zona Romántica
+- **BOYS PV Cruising Bar** (5/5) · Ignacio L. Vallarta 264 · Zona Romántica
   - When: Tue-Sun 8pm to 4am, closed Mondays
   - Berlin-inspired cruising bar opened Mar 14, 2026 with a public bar and a men-only private section. Theme nights, go-go dancers and guest DJs.
   - Own pages: https://www.instagram.com/boyspvoficial/
@@ -101,10 +101,6 @@
   - Three-floor gay bar open since January 2003 with drag shows, go-go dancers, 25+ martinis and a rooftop garden.
   - Own pages: https://www.instagram.com/lanochebarpv/
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outxout.com/venues/puerto-vallarta-mx/drag
-- **Live DJ at Spartacus Sauna for Men** (5/5) · Zona Romántica
-  - When: Saturdays (every weekend, time not listed)
-  - Weekend DJ at the men's sauna.
-  - Sources: https://www.gayguidevallarta.com/
 - **Los Amigos** (5/5, closed) · Venustiano Carranza 239 · Zona Romántica
   - Long described as Puerto Vallarta's oldest gay bar. Closed in 2025; Sanctuary PV took over the space.
   - Sources: https://en.wikipedia.org/wiki/LGBT_culture_in_Puerto_Vallarta https://en.wikipedia.org/wiki/Los_Amigos_(Puerto_Vallarta)
@@ -161,11 +157,6 @@
   - Gay bar with open-door policy and creative mixology.
   - Own pages: https://www.instagram.com/santosypecadoresvallarta/
   - Sources: https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
-- **Spartacus Sauna for Men** (5/5) · Lázaro Cárdenas 240 · Zona Romántica
-  - When: Daily, hours vary; paid day pass
-  - Men-only, clothing-optional sauna with a dark room, a rooftop pool and bar, and a paid day pass. Celebrated 10 years in late 2025.
-  - Own pages: http://www.spaspartacus.com/
-  - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/spartacus-celebrates-10-years-of-providing-fun-and-entertainment-with-dj-gogo-boys-and-100-peso-lockers/ https://gaypv.com/explore-puerto-vallarta-gay-pool-parties/ https://outxout.com/venue/spartacussaunapuertovallarta
 - **The Banana Factory** (5/5) · Lázaro Cárdenas 341 · Zona Romántica
   - When: Daily 2-for-1 happy hour 11am-9pm; multiple events weekly
   - Karaoke, drag shows and go-go dancers. First anniversary celebrated May 2026.
@@ -400,10 +391,6 @@
 - **Tortugas Bar, Grill & Gallery** (4/5, unverified) · Ave. México 20, Bucerías, Nayarit · Bucerías
   - Restaurant, bar and art gallery in central Bucerías, listed by Gay Guide Vallarta as gay owned and gay friendly. Known as a social meeting spot for locals and visitors.
   - Sources: https://www.gayguidevallarta.com//info/Regionals/listinfo_3645.html https://www.gayguidevallarta.com/regionals
-- **Spartacus Sauna Nuevo Vallarta** (5/5, unverified) · Carretera Federal 200 No. 995 S, Valle Dorado, Nuevo Vallarta · Nuevo Vallarta & Flamingos
-  - When: Tue-Sun 6 pm to 2 am (closed Mondays)
-  - Men-only bathhouse with steam rooms, private areas and social spaces, the Nayarit-side sibling of the Puerto Vallarta sauna. Houses Picante Bar & Cabaret.
-  - Sources: https://www.gayguidevallarta.com//info/Regionals/listinfo_3644.html https://www.gayguidevallarta.com/regionals
 - **Bar Don Pato's** (3/5) · Sayulita
   - Sayulita bar billed as voted best in town, with live music and DJs. Host of the official party for Sayulita Pride 2025.
   - Sources: https://www.sayulitalife.com/bars_nightlife https://www.sayulitalife.com/sayulero/%F0%9F%8F%B3%EF%B8%8F%F0%9F%8C%88-sayulita-pride-2025-a-celebration-of-unity-and-love/ https://instinctmagazine.com/sayulita-san-pancho-beach-riviera-nayarit/
@@ -492,7 +479,7 @@
   - Puerto Vallarta's first gay strip club, in the same spot on Morelos for 25 years. Closed in March 2026. In July 2026 its next-door neighbor, the Vallarta Gay+ Community Center, leased the space, doubling the center from 2,000 to 4,000 square feet.
   - Sources: https://outandaboutpv.com/vallarta-gay-community-center-to-expand-into-former-antropology-nightclub-space/ https://gaypv.com/places/gay-strip-club/antropology/
 
-## Shows, cabaret & live music (53)
+## Shows, cabaret & live music (52)
 
 - **ABBA: Golden at The Palm Cabaret & Bar** (5/5) · Zona Romántica
   - When: Mondays 5pm
@@ -694,9 +681,6 @@
   - A sunset catamaran cruise, dinner and live show at a sea-access-only site between Yelapa and Quimixto. Listed on GayGuide and GAYPV calendars.
   - Own pages: https://www.vallarta-adventures.com/en/tour/rhythms-of-the-night-premier
   - Sources: https://www.vallarta-adventures.com/en/tour/rhythms-of-the-night-premier https://www.gayguidevallarta.com/calendar/event/11187
-- **Picante Bar & Cabaret** (5/5, unverified) · Carretera Federal 200 No. 995, Valle Dorado, Nayarit · Nuevo Vallarta & Flamingos
-  - Gay-owned drag cabaret and bar inside Spartacus Sauna Nuevo Vallarta, with live performances, music and cocktails.
-  - Sources: https://www.gayguidevallarta.com//info/Regionals/listinfo_3692.html https://www.gayguidevallarta.com/regionals
 - **Voodoo Monkey Tiki Bar & Grill** (1/5) · Av México 50, Local 4, Centro, Bucerías · Bucerías
   - Lively tiki bar with live rock and Spanish-language bands, a dance floor and tacos.
   - Sources: https://wanderlog.com/list/geoCategory/250959/bars
@@ -936,7 +920,7 @@
   - Beachfront club in Yelapa listed by the gay guide among its beach clubs.
   - Sources: https://www.gayguidevallarta.com/daylife
 
-## Stays & day passes (98)
+## Stays & day passes (97)
 
 - **Selva Romantica condos** (4/5, unverified) · Near Olas Altas and Playa Los Muertos · Zona Romántica
   - A condo complex two blocks from Los Muertos beach with several gay-owned units, such as Iguana 6 and 7, offered through Paradise Properties.
@@ -1143,11 +1127,6 @@
   - Nineteen-room riverside boutique hotel with a courtyard pool, on the Rio Cuale.
   - Own pages: https://www.garlandsdelrio.com https://instagram.com/garlandsdelrio
   - Sources: https://www.garlandsdelrio.com https://gaypv.com/puerto-vallarta-gay-hotels/ https://garlandsdelrio.com https://www.gayguidevallarta.com/lodging/hotels https://queerintheworld.com/gay-resorts-in-puerto-vallarta/
-- **Spartacus Boutique Hostel for Men** (5/5) · Pilitas 156, Zona Romántica · Zona Romántica
-  - When: Check-in 3:00 pm, check-out 12:00 pm
-  - Gay men-only (18+) clothing-optional hostel with 43 dorm beds, near the gay beach. Guests get a pass with discounts around town.
-  - Own pages: https://www.pvgayhostel.com
-  - Sources: https://www.pvgayhostel.com https://gaypv.com/puerto-vallarta-gay-hotels/ https://www.pvgayhostel.com/ https://outandaboutpv.com/directory-categories/gay-hotel/ https://www.gayguidevallarta.com/lodging/gay
 - **Boana Torre Malibu** (5/5) · Amapas 325, Emiliano Zapata, 48380 · Zona Romántica
   - When: Check-in 3:00 pm, check-out 11:00 am
   - Condo-rental building near Playa Los Muertos with a heated pool, marketed mainly to gay guests.
@@ -2605,7 +2584,7 @@
   - Own pages: http://www.cantopv.com https://www.instagram.com/cantopv/
   - Sources: https://outandaboutpv.com/photos-canto-restaurant-gay-mixer/ https://www.instagram.com/p/DgsYhTvgfpn/
 - **Coco Loco** (3/5) · Zona Romántica
-  - A restaurant from EuroSpa PV, the group behind Spartacus Sauna, Spartacus Boutique Hostel, Hamam Turkish Spa and the Boys PV cruising bar; Out & About PV counts it among their LGBTQ+ favorites.
+  - A restaurant from the EuroSpa PV group; Out & About PV counts it among their LGBTQ+ favorites.
   - Sources: https://outandaboutpv.com/new-businesses-in-zona-romantica-a-cruising-bar-a-cocktail-lounge-and-more/
 - **Frankie's Spaghetti House** (2/5) · Venustiano Carranza 276, Zona Romántica · Zona Romántica
   - A spaghetti house on Venustiano Carranza in the Zona Romántica, one of the specialty kitchens GAYPV lists for the neighborhood.
@@ -2672,7 +2651,7 @@
   - Own pages: https://instagram.com/floriosvallarta
   - Sources: https://gaypv.com/places/meat-house/florios-versalles/ https://www.instagram.com/p/DgyXF5HQ4KJ/
 
-## Wellness (46)
+## Wellness (45)
 
 - **Pump Gym & Spa (Casa Cúpula)** (5/5, unverified) · Callejón de la Igualdad 129 · Amapas & Conchas Chinas
   - Gay gym inside Casa Cúpula open to the public, with cardio, machines and free weights.
@@ -2864,11 +2843,6 @@
 - **Santuario Yelapa** (1/5, unverified) · Yelapa & boat-only beaches
   - A Yelapa retreat focused on yoga, meditation and holistic healing, with geometric pod rooms.
   - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/
-- **Happy Bottom, Power Top Yoga** (5/5, unverified) · Spartacus Boutique Hostel · Zona Romántica
-  - When: Mondays, Wednesdays and Fridays, 10 to 11:15am
-  - A body-positive nude yoga class for gay, bi and queer men, taught by tantric practitioner and yoga teacher Habibi (Tristan) at Spartacus Boutique Hostel. All bodies and levels; book a mat on the class page.
-  - Own pages: https://liberatedpleasure.shop/ https://www.instagram.com/hvbibi_flow/
-  - Sources: https://liberatedpleasure.shop/
 
 ## Women, trans & nonbinary (28)
 
