@@ -1,0 +1,19 @@
+[
+  {
+    "page": "beach",
+    "from": "2026-12-24",
+    "until": "2026-12-27",
+    "source": "Meridiano, December 24, 2026, from the Puerto Vallarta civil protection report",
+    "url": "https://vallarta.meridiano.mx/2026/12/24/refuerzan-vigilancia-por-fuerte-oleaje-en-playas-de-vallarta/",
+    "en": {
+      "h": "Rough sea this week",
+      "p": "As of December 24, Los Muertos has a yellow flag: go in with care and listen to the lifeguards. Conchas Chinas and Olas Altas, the beaches on either side, are on red, which means stay out of the water. Waves are running up to two meters with rip currents. The beaches are open. Flags can change during the day, so go by the one on the sand.",
+      "a": "Flag report, December 24 (in Spanish)"
+    },
+    "es": {
+      "h": "Mar picado esta semana",
+      "p": "Al 24 de diciembre, Los Muertos tiene bandera amarilla: entra con precaución y hazles caso a los guardavidas. Conchas Chinas y Olas Altas, las playas de los lados, tienen bandera roja: no se entra al mar. Hay olas de hasta dos metros y corrientes de retorno. Las playas siguen abiertas. Las banderas pueden cambiar durante el día, así que guíate por la que veas en la arena.",
+      "a": "Reporte de banderas, 24 de diciembre"
+    }
+  }
+]

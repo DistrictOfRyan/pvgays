@@ -337,7 +337,7 @@ class Page:
         pools = [r for r in rs if r not in strip and r not in clubs]
         wk = [e for e in self.rows if e["category"] == "pool"]
         ahead = sorted((r for r in self.data if r["section"] == "Beaches & pool parties" and r.get("date_start") and (r.get("date_end") or r["date_start"]) > self.end), key=lambda r: r["date_start"])
-        body = (f'<section><h2>{"Where it is" if en else "Dónde queda"}</h2>{self.places(strip, on=False)}</section>'
+        body = (notice("beach", self.lang) + f'<section><h2>{"Where it is" if en else "Dónde queda"}</h2>{self.places(strip, on=False)}</section>'
                 f'<section><h2>{"Beach clubs on or near it" if en else "Clubes de playa ahí o cerca"}</h2>{self.places(clubs)}</section>'
                 f'<section><h2>{"Gay pools" if en else "Albercas gay"}</h2>{self.places(pools)}</section>')
         if wk:
@@ -469,7 +469,19 @@ class Page:
                 f'<a href="/{T["es"]}" hreflang="es" lang="es"{cur if lang == "es" else ""}>ES</a></nav></div></header>'
                 f'<section class="hero"><div class="wrap"><p class="eyebrow">{esc(p["eyebrow"])}</p><h1>{esc(p["h1"])} <em>{esc(p["em"])}</em></h1><p class="lede">{esc(p["lede"])}</p>'
                 f'<nav class="doors" aria-label="{L["more"]}">{nav}<a href="{les}">{L["lesbian"]}</a></nav><p class="meta">{esc(L["built"].format(w=self.weekword, y=self.end[:4]))}</p></div></section>'
-                f'<main>{p["body"]}<section><h2>{L["faq"]}</h2><div class="faq">{faq}</div></section>{again}</main>{G.footer(lang).replace("../" * G.L[lang]["root_rel"], "/")}<script>{JS}</script></body></html>')
+                f'<main>{p["body"]}<section><h2>{L["faq"]}</h2><div class="faq">{faq}</div></section>{again}</main>{G.footer(lang).replace("../" * G.L[lang]["root_rel"], "/")}<script>{JS}{HIDE}</script></body></html>')
+
+
+HIDE = "document.querySelectorAll('[data-until]').forEach(function(e){if(new Date().toLocaleDateString('en-CA',{timeZone:'America/Mexico_City'})>e.dataset.until)e.remove()});"
+
+
+def notice(page, lang):
+    """A dated heads-up from data/notices.json (rough sea, a closure). It stops being built after its last day, and the page hides it that night."""
+    import datetime as dt
+    p = os.path.join(HERE, "data", "notices.json")
+    today = dt.date.today().isoformat()
+    ns = [n for n in (json.load(open(p, encoding="utf-8")) if os.path.exists(p) else []) if n["page"] == page and n["from"] <= today <= n["until"]]
+    return "".join(f'<div class="callout" role="note" data-until="{n["until"]}"><p><b>{esc(n[lang]["h"])}</b></p><p>{esc(n[lang]["p"])}</p><p><a href="{esc(n["url"])}" target="_blank" rel="noopener">{esc(n[lang]["a"])}</a></p></div>' for n in ns)
 
 
 def doors(lang):
