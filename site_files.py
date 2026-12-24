@@ -12,6 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import week as WK  # noqa: E402
 import guides as GD  # noqa: E402
+import topics as TP  # noqa: E402
 
 DOCS = os.path.join(HERE, "docs")
 CFG = json.load(open(os.path.join(HERE, "site.json"), encoding="utf-8"))
@@ -55,7 +56,7 @@ def main():
     w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
       + "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority>"
                 f'<xhtml:link rel="alternate" hreflang="en" href="{en}"/><xhtml:link rel="alternate" hreflang="es" href="{es}"/></url>\n'
-                for en, es, pr in ((URL, URL + "es/", "1.0"), (URL + "lesbian/", URL + "es/lesbianas/", "0.8"), *GD.pages()) for u in (en, es))
+                for en, es, pr in ((URL, URL + "es/", "1.0"), (URL + "lesbian/", URL + "es/lesbianas/", "0.8"), *TP.pages(), *GD.pages()) for u in (en, es))
       + "</urlset>\n")
     w("llms.txt", f"# PV Gays\n\n> Puerto Vallarta's weekly queer guide. Every LGBTQ+ event in Puerto Vallarta, Jalisco, Mexico for "
       f"the week of {WK.label()} ({len(week)} events), plus a directory of gay bars, beach clubs, drag venues, community "
@@ -66,6 +67,7 @@ def main():
       f"- [La guía en español]({URL}es/): the same week and directory in Spanish.\n"
       f"- [Lesbian Puerto Vallarta]({URL}lesbian/): where queer women go, this week's women's events, and the men-only places "
       f"to skip ([en español]({URL}es/lesbianas/)).\n"
+      + "".join(f"- [{t}]({e}): {d} ([en español]({s}))\n" for t, e, s, d in TP.summary())
       + "".join(f"- [Guide: {g['en']['title']}]({GD.url_of(g, 'en')}): {g['en']['desc']} ([en español]({GD.url_of(g, 'es')}))\n" for g in GD.load())
       + "\n"
       "## Notes\n\n- Event times are Puerto Vallarta local time (UTC-6, no daylight saving).\n"

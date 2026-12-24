@@ -660,6 +660,7 @@ def main():
                         "the Zapotec muxe tradition, a pageant inside the Independence Day fiestas. Each pick says why it's here."),
         "AHEAD_KICKER": (ahead_kicker(AHEAD) if AHEAD else ""),
         "GUIDES": __import__("guides").strip("en"),
+        "DOORS": __import__("topics").doors("en"),
         "CAL_KICKER": ("Big weekends and annual events with confirmed dates, in order. Anything without a posted date "
                        "waits at the bottom until it has one."),
         "HIST_KICKER": ("From Los Balcones in 1982 to the community center taking over a disco space that opened in "
@@ -904,6 +905,8 @@ def main():
     lz_report = LZ.build(week, live, URL, papel_svg)
     import guides as GD
     lz_report += "; " + GD.build()
+    import topics as TP  # tonight, gay bars, drag, beach, 2027, hotels: read back out of the two pages written above
+    lz_report += "; " + TP.build()
     print(f"index.html {len(html)//1024} KB; es/index.html {len(es_html)//1024} KB ({es_report}); {lines_report}; {lz_report}; {len(data)} entries; "
           f"{len(live)} live; bars {bars}; week {len(week)} events from {len(whosts)} hosts")
 
