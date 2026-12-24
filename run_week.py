@@ -94,6 +94,7 @@ def main():
         results["check_%s_es" % mode] = run("check_%s_es" % mode, ["check_cards.py", mode], timeout=600)
     os.environ.pop("PV_LANG")
     results["check_site"] = run("check_site", ["check_v2.py", "week"])
+    results["check_topics"] = run("check_topics", ["topics.py", "--check"], timeout=300)  # tonight, bars, drag, beach, 2027, hotels in both languages (2026-12-24)
     results["check_sticky"] = run("check_sticky", ["check_sticky.py"], timeout=600)  # tonight, saving, sharing, calendar feed (2026-12-23)
     picks = json.load(open(os.path.join(HERE, "data", "picks", START + ".json"), encoding="utf-8"))
     if picks.get("status") == "draft":

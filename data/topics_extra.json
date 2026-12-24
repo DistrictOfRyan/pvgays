@@ -1,0 +1,30 @@
+{
+  "about": "Gay hotels the directory only knows by their bar or beach club. Used by topics.py on the gay hotels page. Every fact is from the hotel's own site, read on the date shown.",
+  "stays": [
+    {
+      "id": "almar-resort-hotel",
+      "name": "Almar Resort",
+      "kind_en": "Adults-only LGBT beachfront resort",
+      "kind_es": "Resort LGBT frente al mar, solo adultos",
+      "address": "Amapas 380",
+      "website": "https://www.almarresort.com/",
+      "en": "Calls itself a luxury LGBT beachfront resort. The Top Sky Bar, Eden Pool and Mantamar Beach Club are all part of it.",
+      "es": "Se presenta como un resort LGBT de lujo frente al mar. The Top Sky Bar, Eden Pool y Mantamar Beach Club son parte del mismo resort.",
+      "read": "2026-12-24"
+    },
+    {
+      "id": "blue-chairs-resort-hotel",
+      "name": "Blue Chairs Resort",
+      "kind_en": "Adults-only LGBTQ+ friendly beach hotel",
+      "kind_es": "Hotel de playa LGBTQ+ friendly, solo adultos",
+      "address": "Malecón 4",
+      "website": "https://www.bluechairs.com/",
+      "en": "The hotel behind the blue chairs on Playa Los Muertos, with drag shows at its rooftop bar.",
+      "es": "El hotel de las famosas sillas azules de Playa Los Muertos, con shows drag en el bar de la azotea.",
+      "read": "2026-12-24"
+    }
+  ],
+  "rename": {
+    "the-tryst-rooftop-bar": {"name": "The Tryst", "kind_en": "Gay hotel with a rooftop bar and pool", "kind_es": "Hotel gay con bar y alberca en la azotea"}
+  }
+}

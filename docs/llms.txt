@@ -1,12 +1,18 @@
 # PV Gays
 
-> Puerto Vallarta's weekly queer guide. Every LGBTQ+ event in Puerto Vallarta, Jalisco, Mexico for the week of December 21 to 27, 2026 (430 events), plus a directory of gay bars, beach clubs, drag venues, community groups, history and lesser-known spots. Rebuilt every Sunday.
+> Puerto Vallarta's weekly queer guide. Every LGBTQ+ event in Puerto Vallarta, Jalisco, Mexico for the week of December 21 to 27, 2026 (426 events), plus a directory of gay bars, beach clubs, drag venues, community groups, history and lesser-known spots. Rebuilt every Sunday.
 
-- [This week's guide](https://pvgays.com/): 430 events read from 19 calendars; every listing links to its source page.
+- [This week's guide](https://pvgays.com/): 426 events read from 19 calendars; every listing links to its source page.
 - [Directory as a list](https://pvgays.com/PV_GAYS_MASTER_LIST.md): every place in the directory with its seahorse score (1 to 5, how queer, not how good).
 - [Directory as CSV](https://pvgays.com/pv_gays_master_list.csv)
 - [La guía en español](https://pvgays.com/es/): the same week and directory in Spanish.
 - [Lesbian Puerto Vallarta](https://pvgays.com/lesbian/): where queer women go, this week's women's events, and the men-only places to skip ([en español](https://pvgays.com/es/lesbianas/)).
+- [Gay Puerto Vallarta tonight and this weekend](https://pvgays.com/tonight/): What's on tonight and this weekend in gay Puerto Vallarta: drag, cabaret, parties and happy hours, December 21 to 27, with times and places. ([en español](https://pvgays.com/es/esta-noche/))
+- [Gay bars in Puerto Vallarta: all 53, street by street](https://pvgays.com/gay-bars/): 53 gay and mostly queer bars and clubs in Puerto Vallarta, grouped by street, with hours, maps and what's on at each one this week. ([en español](https://pvgays.com/es/bares-gay/))
+- [Drag shows in Puerto Vallarta this week](https://pvgays.com/drag-shows/): Every drag show in Puerto Vallarta, December 21 to 27: 45 drag shows and 38 cabaret nights, with times, venues and links. ([en español](https://pvgays.com/es/shows-drag/))
+- [The gay beach in Puerto Vallarta: where it is, and the clubs](https://pvgays.com/gay-beach/): Puerto Vallarta's gay beach is the south end of Playa Los Muertos, from Blue Chairs to Mantamar. Beach clubs, day passes and this week's pool parties. ([en español](https://pvgays.com/es/playa-gay/))
+- [Gay events in Puerto Vallarta 2027: Pride, Bear Week, dates](https://pvgays.com/gay-events-2027/): 33 gay events in Puerto Vallarta with 2027 dates: Vallarta Pride, Bear Week, New Year's, circuit weekends and cruises, month by month. ([en español](https://pvgays.com/es/eventos-gay-2027/))
+- [Gay hotels in Puerto Vallarta: 15 places to stay](https://pvgays.com/gay-hotels/): 15 gay-owned, gay-oriented and LGBTQ+ places to stay in Puerto Vallarta, including men-only and lesbian-owned, with addresses and links. ([en español](https://pvgays.com/es/hoteles-gay/))
 - [Guide: Bear Week 2027 in Puerto Vallarta: every festival, date and pass](https://pvgays.com/guides/bear-week-2027-puerto-vallarta/): Six bear programs share Puerto Vallarta from January 22 to 31, 2027. Dates, passes and the day-by-day overlap, checked against each organizer's own page. ([en español](https://pvgays.com/es/guias/semana-del-oso-2027-puerto-vallarta/))
 - [Guide: Gay New Year's Eve 2026 in Puerto Vallarta: parties, shows and festivals](https://pvgays.com/guides/gay-new-years-eve-puerto-vallarta-2026/): Where to spend a queer New Year's Eve in Puerto Vallarta: The Tryst with Countess Luann, Casa Cúpula's fireworks party, Coco Cabaret, and the Mantamar, Industry and STUDS festivals. ([en español](https://pvgays.com/es/guias/ano-nuevo-gay-puerto-vallarta-2026/))
 
