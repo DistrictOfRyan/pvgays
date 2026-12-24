@@ -541,6 +541,48 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
   footer .brand{font-size:44px}
 }
 @media (max-width:360px){.shead h2{font-size:clamp(34px,11vw,44px);overflow-wrap:break-word}.ev{grid-template-columns:46px minmax(0,1fr);gap:10px}.ev:has(.th){grid-template-columns:46px minmax(0,1fr) 44px}.ev .th img,.ev .th.th-ph{width:44px;height:44px}.tm b{font-size:20px}.agenda-day>h3{font-size:30px}}
+/* tonight, your week, a friend's link, the calendar feed (2026-12-23) */
+#tonight,#fromfriend{max-width:560px;margin:var(--s5) auto 0;text-align:left}
+.tn,.mw{background:rgba(21,19,27,.92);border:1px solid var(--line-2);border-radius:18px;padding:18px 20px 16px}
+.tn.ff{border:2px solid var(--pink)}
+.tn-h{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s3);margin-bottom:4px}
+.tn-h b{font:400 30px/1 var(--display);text-transform:uppercase;color:var(--pink);font-weight:400}
+.ff .tn-h b{font-size:24px}
+.tn-h span{font:italic 500 19px/1.1 var(--serif);color:var(--cream);font-variant-numeric:lining-nums}
+.tn-m{font:500 15px/1.45 var(--sans);color:var(--cream);text-align:center}
+.el{list-style:none;margin:0;padding:0}
+.el li{display:grid;grid-template-columns:50px 1fr 44px;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.el li:first-child,.el li.dh,.el li.dh+li{border-top:0}
+.el li.dh{display:block;font:700 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--pink);padding:16px 0 4px}
+.el .tm{display:flex;flex-direction:row;align-items:baseline;gap:3px;text-align:left;padding:0}
+.el .tm b{font-size:22px}.el .tm b.w{font-size:12px}.el .tm small{margin:0;letter-spacing:.06em}
+.el .tt{display:block;font:700 16px/1.25 var(--sans);color:var(--cream);overflow-wrap:anywhere}.el .tt:hover{color:var(--pink)}
+.el .tv{display:block;font:400 13.5px/1.35 var(--sans);color:var(--muted);margin-top:2px}.el .tv i{font-style:normal;color:var(--pink-hi);font-weight:600}
+.tn-a{display:block;text-align:center;font:700 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--pink);border-radius:999px;padding:15px;margin-top:10px}
+.tn-a:hover{background:var(--pink-hi)}
+.sv{width:44px;height:44px;display:inline-grid;place-items:center;background:none;border:0;border-radius:50%;cursor:pointer;padding:0;color:var(--muted);flex:none}
+.sv svg,.mypill svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.sv:hover{color:var(--pink)}.sv.on{color:var(--pink)}.sv.on svg{fill:currentColor}
+.ev .sv{width:64px;height:40px;margin:-4px 0 -6px}
+.axs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.dpick .axs{margin-top:2px;margin-left:-11px}
+.ax{font:600 13px/1 var(--sans);color:var(--cream);background:var(--surface-2);border:1px solid var(--line-2);border-radius:999px;padding:0 16px;min-height:44px;display:inline-flex;align-items:center;cursor:pointer}
+.ax:hover{border-color:var(--cream)}
+#myweek{scroll-margin-top:90px;margin:0 0 var(--s7)}.mw-h h3{font:400 30px/1 var(--display);text-transform:uppercase;color:var(--cream);font-weight:400}
+.mw-h small{display:block;font:400 13px/1.4 var(--sans);color:var(--muted);margin-top:6px}
+.fc{display:flex;align-items:center;justify-content:space-between;gap:var(--s5);flex-wrap:wrap;border:1px solid var(--line-2);border-radius:18px;padding:18px 22px;margin:0 0 var(--s7);background:var(--surface)}
+.fc p{font:400 15px/1.45 var(--sans);color:var(--ink);max-width:54ch}.fc p b{display:block;font:700 18px/1.3 var(--sans);color:var(--cream)}.fc .axs{margin-top:0}
+.mypill{position:fixed;left:14px;bottom:14px;z-index:61;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px 0 14px;border-radius:999px;background:var(--pink);color:#fff;font:700 13px/1 var(--sans);box-shadow:0 10px 26px -10px rgba(0,0,0,.9)}
+.mypill svg{fill:currentColor;width:18px;height:18px}.mypill[hidden]{display:none}
+.toast{position:fixed;left:50%;bottom:76px;z-index:90;transform:translate(-50%,20px);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;
+  width:max-content;max-width:calc(100vw - 28px);background:var(--cream);color:#15131b;border-radius:18px;padding:12px 16px;font:600 14px/1.35 var(--sans);box-shadow:0 16px 40px -12px rgba(0,0,0,.9)}
+.toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+@media (max-width:640px){
+  .hero-inner{padding-top:104px}.hero .eyebrow{font-size:11px;letter-spacing:.22em}.hero .wordmark{font-size:76px;margin:10px 0 8px}.hero .tagline{font-size:20px}
+  #tonight,#fromfriend{margin-top:14px}.tn{padding:14px 14px 12px 16px}.el li{grid-template-columns:48px 1fr 44px;gap:10px;padding:6px 0}
+  .ev:has(.th) .rt > .sv{grid-column:3;grid-row:2;justify-self:center;width:54px;height:44px;margin:-6px 0 -8px}
+  .fc{padding:16px 18px}.toast{gap:6px;padding:10px 12px}.toast:has(.ax)>span{flex:1 0 100%;text-align:center}.toast .ax{padding:0 14px}
+}
 </style>
 </head>
 <body>
@@ -566,6 +608,8 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
     <p class="eyebrow">Your queer week in Puerto Vallarta</p>
     <h1 class="wordmark"><span class="pv">PV</span> <span class="gays">GAYS</span></h1>
     <p class="tagline">%%TAGLINE%%</p>
+    <div id="fromfriend" hidden></div>
+    <div id="tonight"></div>
     <p class="dateline"><svg class="mark" viewBox="0 0 24 32" aria-hidden="true"><use href="#sh"/></svg>%%DATES%%</p>
     <p class="lede"><b data-week-count>%%WEEK_COUNT%%</b> events on Puerto Vallarta's queer calendar this week, read from %%WEEK_SOURCES%% event calendars.%%WEEK_PROJ%%</p>
     <div class="cta"><a class="pill solid" href="#week">See the week</a><a class="pill ghost" href="#directory">Browse the directory</a></div>
@@ -579,6 +623,7 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
   <div class="wrap">
   <section class="s" id="week">
     <div class="shead"><span class="snum">01 · La semana</span><h2>Every night, <em>all week</em></h2><p class="kicker">%%WEEK_KICKER%%</p></div>
+    <div id="myweek" hidden></div>
     <div id="eotw"></div>
     <div class="days" role="tablist" id="days" aria-label="Pick a day"></div>
     <div class="tools">
@@ -587,6 +632,7 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
     </div>
     <div class="chips" id="wchips"></div>
     <div class="dpicks" id="daypicks" hidden></div>
+    <div id="feedcta"></div>
     <p class="searching" id="wsearching" hidden></p>
     <div id="agenda"></div>
     <p class="note"><a href="#sources">Where these events come from, and what was left out</a></p>
@@ -672,6 +718,8 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
   </div>
 </footer>
 <a class="totop" id="totop" href="#top">Top ↑</a>
+<a class="mypill" id="mypill" href="#myweek" hidden></a>
+<div class="toast" id="toast" role="status"></div>
 
 <script>
 const DATA = %%DATA%%;

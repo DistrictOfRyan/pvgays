@@ -867,6 +867,9 @@ def main():
     os.makedirs(os.path.join(SITE, "es"), exist_ok=True)
     open(os.path.join(SITE, "es", "index.html"), "w", encoding="utf-8").write(es_html)
 
+    import calendar_feed as CF  # picks.ics: the calendar people subscribe to, made from the finished pages
+    lines_report += "; " + CF.build(html, es_html, SITE, URL)
+
     # The master list, readable outside the page
     cols = ["name", "section", "score", "status", "kind", "area", "neighborhood", "address", "when", "day_pass", "description", "obscure",
             "website", "instagram", "sources"]

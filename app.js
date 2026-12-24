@@ -5,6 +5,11 @@
   const ES = CONFIG.lang === "es"; // the Spanish page at /es/ runs this same file
   const t = (en, es) => (ES ? es : en);
   const L = (s) => (CONFIG.labels || {})[s] || s; // section and area names on the Spanish page
+  // "Today" is the visitor's night in Vallarta (UTC-6 all year; a night runs until 5am), never the day the page was built.
+  // Until 2026-12-23 the build date was baked in, so the page opened on Sunday or Tuesday's list for the rest of the week.
+  const PVT = () => new Date(Date.now() - 6 * 36e5); // read with getUTC*
+  const nightOf = () => new Date(PVT().getTime() - 5 * 36e5).toISOString().slice(0, 10);
+  CONFIG.today = nightOf();
   const EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   const DOW = ES ? ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
     : ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
@@ -141,6 +146,7 @@
   const catCount = {};
   WEEK.forEach((e) => (catCount[e.category] = (catCount[e.category] || 0) + 1));
   const today = days.find((x) => x.iso === CONFIG.today);
+  let heartsReady = false;
   let wDay = (today || days[0]).iso, wCat = "";
   $("#days").innerHTML = [`<button class="day-tab" role="tab" data-d="" aria-selected="false"><span class="dn">${t("All", "Toda")}</span><span class="dd">${t("Week", "la semana")}</span><span class="dct">${WEEK.length} ${t("events", "eventos")}</span></button>`]
     .concat(days.map(({ d, iso, i }) => `<button class="day-tab" role="tab" data-d="${iso}" aria-selected="${iso === wDay}">${today && today.iso === iso ? '<span class="hoy">Hoy</span>' : ""}<span class="dn">${DOW[i].slice(0, 3)}</span>
@@ -222,6 +228,8 @@
     const m = t.match(/^(.{6,}?[a-z)!])\.\s+(.{3,90})$/);
     return m ? [m[1], m[2].replace(/\.$/, "")] : [t, ""];
   };
+  // the heart: saves an event to "Your week" (kept on the phone, see the block after the filters)
+  const svBtn = (id, name) => `<button type="button" class="sv" data-sv="${esc(id)}" aria-pressed="false" aria-label="${esc(t("Save to your week: ", "Guardar en tu semana: ") + name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S3.5 15.4 3.5 9.2A4.7 4.7 0 0 1 12 6.4a4.7 4.7 0 0 1 8.5 2.8C20.5 15.4 12 20.5 12 20.5Z"/></svg></button>`;
   const evRow = (e, rank, dayRank) => {
     const [name, detail] = NAME[e.id] ? [smallWords(dropVenue(NAME[e.id], e.venue)), ""] : splitTitle(e.title, e.venue);
     let price = String(e.price || "");
@@ -241,7 +249,7 @@
         ${e.line ? `<p class="ln">${esc(e.line)}</p>` : ""}${e.hh ? `<div class="hhw"><b>${t("Happy hour", "Happy hour")} ${esc(e.hh.window)}</b>${e.hh.deal ? ` · ${esc(e.hh.deal)}` : ""}</div>` : ""}${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
       <div class="rt">${(() => { const im = e.img ? e : VIMG[fz(e.venue)]; // no flyer: the venue's own picture from another night this week, else its initial (round 7)
         return im ? `<a class="th" href="${esc(im.img_src)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/${esc(im.img)}" alt="" loading="lazy" decoding="async" width="64" height="64"></a>`
-          : `<span class="th th-ph" aria-hidden="true">${esc((String(e.venue || e.title).replace(/^(the|la|el|los|las)\s+/i, "").match(/[\p{L}\d]/u) || ["·"])[0].toUpperCase())}</span>`; })()}${seahorses(e.score, e.score_reason)}${hosts.length > 1 ? `<span class="n-src" title="${t("Listed on", "Publicado en")} ${esc(hosts.join(", "))}">${t(`On ${hosts.length} calendars`, `En ${hosts.length} calendarios`)}</span>` : ""}</div></li>`;
+          : `<span class="th th-ph" aria-hidden="true">${esc((String(e.venue || e.title).replace(/^(the|la|el|los|las)\s+/i, "").match(/[\p{L}\d]/u) || ["·"])[0].toUpperCase())}</span>`; })()}${svBtn(e.id, name)}${seahorses(e.score, e.score_reason)}${hosts.length > 1 ? `<span class="n-src" title="${t("Listed on", "Publicado en")} ${esc(hosts.join(", "))}">${t(`On ${hosts.length} calendars`, `En ${hosts.length} calendarios`)}</span>` : ""}</div></li>`;
   };
   let agendaHTML = "";
   for (const { d, iso, i } of days) {
@@ -281,7 +289,8 @@
           <div class="hd">${timeBox(e.time_label)}<span class="n">${String(k + 1).padStart(2, "0")}</span></div>
           <h4><a href="${esc(link)}" target="_blank" rel="noopener">${titled(p.title || splitTitle(e.title, e.venue)[0])}</a>${e.men_only ? ` <span class="mo">${t("Men only", "Solo hombres")}</span>` : ""}</h4>
           ${where ? `<div class="vn">${esc(where)}</div>` : ""}<p>${esc(p.pitch || brief(e.description, 200))}</p>
-          <div class="bot">${seahorses(e.score, e.score_reason)}${srcLinks([link], 1)}</div></article>`;
+          <div class="bot">${seahorses(e.score, e.score_reason)}${srcLinks([link], 1)}</div>
+          <div class="axs">${svBtn(e.id, p.title || e.title)}<button type="button" class="ax" data-cal="${esc(e.id)}">${t("Calendar", "Calendario")}</button><button type="button" class="ax" data-sh="${esc(e.id)}">${t("Send to a friend", "Mandar a alguien")}</button></div></article>`;
       }).join("");
   }
 
@@ -348,6 +357,7 @@
     if (q && s.dataset.msg !== msg) { s.innerHTML = msg; s.dataset.msg = msg; }
     if (!q) s.dataset.msg = "";
     renderPicks(!!day && !narrow);
+    if (typeof syncHearts === "function") syncHearts();
   }
   const setCat = (c) => { wCat = c; document.querySelectorAll("#wchips .chip").forEach((x) => x.setAttribute("aria-pressed", x.dataset.c === c ? "true" : "false")); };
   $("#wsearching").addEventListener("click", (ev) => {
@@ -368,6 +378,177 @@
   $("#wq").addEventListener("input", filterWeek);  // typing; "change" on blur only re-ran the same filter
   ["input", "change"].forEach((ev) => $("#wmin").addEventListener(ev, filterWeek));
   filterWeek();
+
+  /* ---------- reasons to come back: tonight, your week, a friend's link, your calendar (2026-12-23) ---------- */
+  // GA4 said 9 of 112 visitors ever came back, and the page itself kept showing the day it was built. Everything here
+  // reads the visitor's own clock (Vallarta time) and their own phone; nothing is sent to us but a count.
+  const track = (n, p) => { try { if (typeof gtag === "function") gtag("event", n, p || {}); } catch (e) { /* blocked */ } };
+  const nowMin = () => { const d = PVT(), m = d.getUTCHours() * 60 + d.getUTCMinutes(); return m < 300 ? m + 1440 : m; }; // minutes into tonight
+  const startMin = (e) => { const m = /^(\d\d):(\d\d)$/.exec(e.start_time || ""); return m ? +m[1] * 60 + +m[2] + (+m[1] < 6 ? 1440 : 0) : null; };
+  const nameOf = (e) => NAME[e.id] ? smallWords(dropVenue(NAME[e.id], e.venue)) : splitTitle(e.title, e.venue)[0];
+  const linkOf = (e) => e.url || e.sources[0];
+  const dayName = (iso) => { const d = parseISO(iso); return ES ? `${dowOf(d).toLowerCase()} ${d.getUTCDate()} de ${MONTHS[d.getUTCMonth()]}` : `${dowOf(d)}, ${fmtShort(d)}`; };
+  const code = (id) => { let h = 5381; for (let i = 0; i < id.length; i++) h = ((h * 33) ^ id.charCodeAt(i)) >>> 0; return h.toString(36); }; // calendar_feed.py makes the same one
+  const byCode = {}; WEEK.forEach((e) => { byCode[code(e.id)] = e; });
+  const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S3.5 15.4 3.5 9.2A4.7 4.7 0 0 1 12 6.4a4.7 4.7 0 0 1 8.5 2.8C20.5 15.4 12 20.5 12 20.5Z"/></svg>';
+  const T_NOW = CONFIG.today, W0 = days[0].iso, W6 = days[6].iso;
+
+  // what they saved lives on their phone only; nights that have passed drop off
+  const KEY = "pvg-saved";
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { saved = {}; }
+  Object.keys(saved).forEach((id) => { if (!saved[id] || !saved[id].date || saved[id].date < T_NOW) delete saved[id]; });
+  const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) { /* private window: lasts until it closes */ } };
+  const mine = () => Object.values(saved).sort((a, b) => a.date.localeCompare(b.date) || sortKey(a.start_time).localeCompare(sortKey(b.start_time)));
+  const pack = (e) => ({ id: e.id, date: e.date, start_time: e.start_time || "", time_label: e.time_label || "", name: nameOf(e), venue: e.venue || "", address: e.address || "", url: linkOf(e) });
+  const find = (id) => (wById[id] ? pack(wById[id]) : saved[id]);
+
+  const act = (kind, id, label, icon) => `<button type="button" class="ax" data-${kind}="${esc(id)}">${icon || ""}${label}</button>`;
+  const rowOf = (e, extra) => `<li>${timeBox(e.time_label)}<div><a class="tt" href="${esc(e.url || linkOf(e))}" target="_blank" rel="noopener">${esc(e.name || nameOf(e))}</a>
+    <span class="tv">${esc(e.venue)}${extra ? ` · <i>${extra}</i>` : ""}</span></div>${svBtn(e.id, e.name || nameOf(e))}</li>`;
+
+  /* tonight, first thing on the page: what you saved, then our picks, then the queerest things still to start */
+  function tonight() {
+    const box = $("#tonight"); if (!box) return;
+    if (T_NOW > W6) { box.innerHTML = `<div class="tn"><p class="tn-m">${t("The new week goes up Sunday evening.", "La nueva semana se publica el domingo por la noche.")}</p></div>`; return; }
+    const now = nowMin();
+    const pickList = (iso, from) => {
+      const pk = Object.fromEntries(((CONFIG.day_picks || {})[iso] || []).map((p) => [p.id, p.top ? 2 : 1]));
+      const all = WEEK.filter((e) => e.date === iso && !e.service && startMin(e) != null && startMin(e) >= from);
+      const w = (e) => (saved[e.id] ? 1000 : 0) + (pk[e.id] || 0) * 200 + e.score * 10 + ({ drag: 6, women: 6, party: 5, bear: 5, pool: 4, music: 3 }[e.category] || 0) - (e.projected ? 40 : 0) - (GENERIC.test(e.title) ? 30 : 0);
+      const seen = new Set(), out = [];
+      all.slice().sort((a, b) => w(b) - w(a) || startMin(a) - startMin(b)).forEach((e) => {
+        const v = e.venue.toLowerCase();
+        if (out.length < 3 && (saved[e.id] || !seen.has(v))) { seen.add(v); out.push(e); }
+      });
+      return { rows: out.sort((a, b) => startMin(a) - startMin(b) || a.id.localeCompare(b.id)), n: WEEK.filter((e) => e.date === iso).length }; // same count as the day tab it opens
+    };
+    let iso = T_NOW, got = T_NOW >= W0 ? pickList(T_NOW, now - 45) : { rows: [], n: 0 }, live = true; // a show that began 45 minutes ago is still worth walking to
+    if (!got.rows.length) { live = false; iso = T_NOW < W0 ? W0 : addDays(parseISO(T_NOW), 1).toISOString().slice(0, 10); got = pickList(iso, 0); }
+    if (!got.rows.length) { box.innerHTML = ""; return; }
+    const tomorrow = addDays(parseISO(T_NOW), 1).toISOString().slice(0, 10);
+    const head = live ? (now >= 960 ? t("Tonight", "Esta noche") : t("Today", "Hoy")) : iso === tomorrow ? t("Tomorrow", "Mañana") : t("First up", "Lo primero");
+    const when = (e) => {
+      const bits = saved[e.id] ? [t("saved", "guardado")] : [];
+      const m = live ? startMin(e) - now : 999;
+      if (m <= 0) bits.push(t("just started", "acaba de empezar")); else if (m <= 90) bits.push(t(`in ${m} min`, `en ${m} min`));
+      return bits.join(", ");
+    };
+    box.innerHTML = `<div class="tn" data-day="${iso}"><div class="tn-h"><b>${head}</b><span>${esc(dayName(iso))}</span></div>
+      <ul class="el">${got.rows.map((e) => rowOf(e, when(e))).join("")}</ul>
+      <a class="tn-a" href="#week" data-goday="${iso}">${t(`See all ${got.n} events`, `Ver los ${got.n} eventos`)}</a></div>`;
+  }
+
+  /* your week */
+  function myWeek() {
+    const box = $("#myweek"), rows = mine(), pill = $("#mypill");
+    box.hidden = !rows.length; pill.hidden = !rows.length;
+    pill.innerHTML = `${HEART}${t("Your week", "Tu semana")} <b>${rows.length}</b>`;
+    if (!rows.length) { box.innerHTML = ""; return; }
+    let last = "";
+    box.innerHTML = `<div class="mw"><div class="mw-h"><h3>${t("Your week", "Tu semana")}</h3><small>${t("Saved on this phone or computer. No account needed.", "Se guarda en este teléfono o computadora. Sin cuenta.")}</small></div>
+      <ul class="el">${rows.map((e) => { const h = e.date !== last ? `<li class="dh">${esc(cap(dayName(e.date)))}</li>` : ""; last = e.date; return h + rowOf(e); }).join("")}</ul>
+      <div class="axs">${INAPP ? "" : act("calall", "1", t("Add all to my calendar", "Agregar todo a mi calendario"))}${act("plan", "1", t("Send my week to a friend", "Mandar mi semana"))}</div></div>`;
+  }
+  function syncHearts() { if (!heartsReady) return; document.querySelectorAll("[data-sv]").forEach((b) => { const on = !!saved[b.dataset.sv]; b.setAttribute("aria-pressed", on); b.classList.toggle("on", on); }); }
+  const sync = syncHearts;
+  const redraw = () => { tonight(); myWeek(); sync(); };
+
+  /* the note after a tap: what happened, and the next useful thing */
+  let toastT = 0;
+  function toast(msg, buttons) {
+    const b = $("#toast"); b.innerHTML = `<span>${msg}</span>${buttons || ""}`; b.classList.add("on");
+    clearTimeout(toastT); toastT = setTimeout(() => b.classList.remove("on"), buttons ? 7000 : 2800);
+  }
+
+  /* calendar: the real start time and no made-up end time, because listings rarely give one */
+  const UA = navigator.userAgent || "", INAPP = /Instagram|FBAN|FBAV|FB_IAB/.test(UA), APPLE = /iPhone|iPad|Macintosh/.test(UA);
+  const stamp = (e) => { // Vallarta is UTC-6 all year; "12am Friday" on the list means the end of Friday night
+    if (!e.start_time) return null;
+    const d = parseISO(e.date); d.setUTCMinutes(startMin(e) + 360);
+    return d.toISOString().replace(/[-:]|\.\d+/g, "");
+  };
+  const icsEsc = (s) => String(s || "").replace(/([\\;,])/g, "\\$1").replace(/\n/g, "\\n");
+  const ics = (list) => ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//PV Gays//pvgays.com//EN", "CALSCALE:GREGORIAN"].concat(...list.map((e) => {
+    const s = stamp(e), day = e.date.replace(/-/g, "");
+    return ["BEGIN:VEVENT", `UID:${e.id}@pvgays.com`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, "")}`, s ? `DTSTART:${s}` : `DTSTART;VALUE=DATE:${day}`,
+      `SUMMARY:${icsEsc(e.name)}`, `LOCATION:${icsEsc([e.venue, e.address, "Puerto Vallarta"].filter(Boolean).join(", "))}`, `DESCRIPTION:${icsEsc(t("Check with the venue before you go: ", "Confirma con el lugar antes de ir: ") + e.url)}`, "END:VEVENT"];
+  }), "END:VCALENDAR").join("\r\n");
+  function toCalendar(list) {
+    track("add_calendar", { items: list.length });
+    if (list.length > 1 || (APPLE && !INAPP)) {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([ics(list)], { type: "text/calendar;charset=utf-8" })); a.download = "pv-gays.ics";
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+      return;
+    }
+    const e = list[0], s = stamp(e), day = e.date.replace(/-/g, ""), next = addDays(parseISO(e.date), 1).toISOString().slice(0, 10).replace(/-/g, "");
+    open("https://calendar.google.com/calendar/render?" + new URLSearchParams({ action: "TEMPLATE", text: e.name, dates: s ? `${s}/${s}` : `${day}/${next}`,
+      location: [e.venue, e.address, "Puerto Vallarta"].filter(Boolean).join(", "), details: t("Check with the venue before you go: ", "Confirma con el lugar antes de ir: ") + e.url }), "_blank", "noopener");
+  }
+
+  /* sharing: a link that opens this page on that event, so the friend lands on the guide too */
+  const shareUrl = (list) => `${location.origin}${location.pathname}?e=${list.map((e) => code(e.id)).join(".")}&utm_source=friend&utm_medium=share`;
+  async function share(list) {
+    const one = list.length === 1 ? list[0] : null, url = shareUrl(list);
+    const text = one ? `${one.name}, ${[dayName(one.date), one.time_label, one.venue].filter(Boolean).join(", ")}` : t("My week in Vallarta", "Mi semana en Vallarta");
+    track("share_event", { items: list.length });
+    if (navigator.share) { try { await navigator.share({ title: "PV Gays", text, url }); } catch (e) { /* they closed it */ } return; }
+    if (matchMedia("(pointer:coarse)").matches) { open("https://wa.me/?text=" + encodeURIComponent(`${text} ${url}`), "_blank", "noopener"); return; }
+    try { await navigator.clipboard.writeText(`${text} ${url}`); toast(t("Link copied. Paste it to a friend.", "Enlace copiado. Pégaselo a alguien.")); }
+    catch (e) { open("https://wa.me/?text=" + encodeURIComponent(`${text} ${url}`), "_blank", "noopener"); }
+  }
+
+  document.addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-sv],[data-cal],[data-sh],[data-calall],[data-plan],[data-saveall],[data-goday]"); if (!b) return;
+    const d = b.dataset;
+    if (d.goday) { wDay = d.goday; if ($("#wq").value) $("#wq").value = ""; filterWeek(); sync(); return; } // the link itself scrolls
+    ev.preventDefault();
+    if (d.sv) {
+      if (saved[d.sv]) { delete saved[d.sv]; toast(t("Taken off your week.", "Quitado de tu semana.")); }
+      else {
+        const e = find(d.sv); if (!e) return;
+        saved[d.sv] = e; track("save_event", { event_name_saved: e.name, venue: e.venue });
+        toast(t("Saved to your week.", "Guardado en tu semana."), act("cal", e.id, t("Add to calendar", "Al calendario")) + act("sh", e.id, t("Send to a friend", "Mandar a alguien")));
+      }
+      keep(); redraw();
+    } else if (d.cal) { const e = find(d.cal); if (e) toCalendar([e]); }
+    else if (d.sh) { const e = find(d.sh); if (e) share([e]); }
+    else if (d.calall) toCalendar(mine());
+    else if (d.plan) share(mine());
+    else if (d.saveall) { incoming.forEach((e) => { saved[e.id] = pack(e); }); keep(); redraw(); toast(t("Saved to your week.", "Guardado en tu semana.")); }
+  });
+
+  /* a friend's link: open on the event they sent; if the night has passed, say so and show tonight */
+  const sent = (new URLSearchParams(location.search).get("e") || "").split(".").filter(Boolean);
+  const incoming = sent.map((c) => byCode[c]).filter((e) => e && e.date >= T_NOW);
+  if (sent.length) {
+    const box = $("#fromfriend"); box.hidden = false;
+    track("open_shared", { items: incoming.length });
+    if (incoming.length) {
+      wDay = incoming[0].date; filterWeek();
+      let last = "";
+      box.innerHTML = `<div class="tn ff"><div class="tn-h"><b>${t("A friend sent you this", "Te mandaron este plan")}</b></div><ul class="el">${incoming.map((e) => {
+        const h = e.date !== last ? `<li class="dh">${esc(cap(dayName(e.date)))}</li>` : ""; last = e.date; return h + rowOf(pack(e)); }).join("")}</ul>
+        <div class="axs">${act("saveall", "1", incoming.length > 1 ? t("Save all to my week", "Guardar todo en mi semana") : t("Save to my week", "Guardar en mi semana"))}${incoming.length === 1 ? act("cal", incoming[0].id, t("Add to calendar", "Al calendario")) : ""}</div></div>`;
+    } else box.innerHTML = `<p class="tn-m">${t("The event your friend sent has passed. Here's what's on now.", "El evento que te mandaron ya pasó. Esto es lo que hay ahora.")}</p>`;
+  }
+
+  /* the picks in their own calendar app: subscribe once, a new week arrives every Sunday, no email and no account */
+  (() => {
+    const box = $("#feedcta"); if (!box) return;
+    const f = `${(CONFIG.site_host || "pvgays.com")}/${ES ? "es/" : ""}picks.ics`;
+    const ap = `<a class="ax" href="webcal://${f}" data-feed="apple">${t("iPhone or Mac calendar", "Calendario de iPhone o Mac")}</a>`;
+    const go = `<a class="ax" href="https://calendar.google.com/calendar/u/0/r?cid=${encodeURIComponent("webcal://" + f)}" target="_blank" rel="noopener" data-feed="google">Google Calendar</a>`;
+    box.innerHTML = `<div class="fc"><p><b>${t("Our three picks a day, in your calendar", "Nuestros tres de cada día, en tu calendario")}</b>${t("Subscribe once and a new week arrives every Sunday. No email, no account.", "Suscríbete una vez y cada domingo llega la semana nueva. Sin correo ni cuenta.")}</p><div class="axs">${APPLE ? ap + go : go + ap}</div></div>`;
+    box.addEventListener("click", (ev) => { const a = ev.target.closest("[data-feed]"); if (a) track("subscribe_calendar", { app: a.dataset.feed }); });
+  })();
+  heartsReady = true;
+  redraw();
+  setInterval(() => { tonight(); sync(); }, 60000);
+  // a phone keeps tabs open for days: when they come back on a new day, load the new day
+  const wake = () => { if (document.visibilityState === "visible" && nightOf() !== T_NOW) location.reload(); };
+  document.addEventListener("visibilitychange", wake); addEventListener("pageshow", (ev) => { if (ev.persisted) wake(); });
 
   /* ---------- new on the scene ---------- */
   const opened = (p) => { const m = String(p.label_en || p.label || "").match(/([A-Z][a-z]+) (\d{1,2}), (\d{4})/) || String(p.label_en || p.label || "").match(/([A-Z][a-z]+)() (\d{4})/);
