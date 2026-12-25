@@ -73,6 +73,8 @@ def main():
     # Months at a glance: what the venues' own calendars already have one to four months out (cached 3 days)
     results["ahead"] = run("ahead", ["ahead.py"])
     results["merge"] = run("merge", ["merge_week.py"])
+    # what is special and what runs every week: Act2PV's show list, then remember this week for the next one (2026-12-25)
+    results["special"] = run("special", ["special.py", "--refresh", "--save"])
     week = json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8"))
     inweek = [e for e in week if START <= e["date"] <= WK.window()[-1].isoformat()]
     print(f"     week has {len(inweek)} events in {START}..{WK.window()[-1]} (of {len(week)})")
@@ -81,6 +83,7 @@ def main():
         return 3
     if not os.path.exists(os.path.join(HERE, "data", "picks", START + ".json")):
         results["picks"] = run("picks", ["picks.py", "--draft"])
+    results["check_picks"] = run("check_picks", ["picks.py", "--check", "--start", START])  # no weekly show leads over a special
     results["site"] = run("site", ["build_site.py"])
     results["cards"] = run("cards", ["build_cards.py"])
     results["render"] = run("render", ["render_cards.py"], timeout=600)
@@ -135,7 +138,8 @@ def publish():
         if f.startswith("pv-gays-0") and f.endswith(".png"):
             shutil.copy2(os.path.join(HERE, "cards", "es", f), dst_es)
     subprocess.check_call([PY, "site_files.py"], cwd=HERE)
-    subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json", "data/i18n", "data/ahead.json"], cwd=HERE)
+    subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json", "data/i18n", "data/ahead.json",
+                           "data/seen", "data/act2_season.json", "data/special_checks.json"], cwd=HERE)
     if subprocess.call(["git", "diff", "--cached", "--quiet"], cwd=HERE) == 0:
         print("nothing changed since the last publish")
         return 0

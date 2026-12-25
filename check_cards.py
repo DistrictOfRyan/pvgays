@@ -136,6 +136,12 @@ if mode == "live":
                 if got: break
             if not got and ld_ok:
                 got = (ld_ok[0], "date (structured data)")
+            if not got and len(words) >= 2:  # a festival's agenda sits behind "Show all agenda": the page's own data names the day beside the title
+                for u in e["sources"]:
+                    t = fold(raw(u))
+                    near = [t[max(0, m.start() - 20):m.end() + 90] for p in date_pats for m in re.finditer(p, t)]
+                    if any(sum(w in x for w in words) >= 2 for x in near):
+                        got = (u, "date (the page's own agenda)"); break
             if conflict:  # hidden data disagrees; only the page's visible date AND time can overrule it
                 h12, mm = int(e["start_time"][:2]) % 12 or 12, e["start_time"][3:]
                 ap = "p ?m" if int(e["start_time"][:2]) >= 12 else "a ?m"

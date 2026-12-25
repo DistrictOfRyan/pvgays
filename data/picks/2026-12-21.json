@@ -120,11 +120,21 @@
   ],
   "2026-12-25": [
    {
+    "id": "2026-12-25-21-00-the-palm-cabaret-and-bar-chris-lopez-holiday-soul-night",
+    "title": "Chris Lopez: Holiday Soul Night",
+    "venue": null,
+    "pitch": "Live soul, R&B and blues with special guests, on Christmas night at the Palm.",
+    "top": true,
+    "performer": [
+     "Chris Lopez"
+    ]
+   },
+   {
     "id": "2026-12-25-21-00-coco-cabaret-coco-s-in-control-the-janet-jackson-experience",
     "title": "Coco's in Control: The Janet Jackson Experience",
     "venue": null,
     "pitch": "Coco Montrese pays tribute to Janet Jackson with dance routines and reimagined choreography.",
-    "top": true,
+    "top": false,
     "performer": [
      "Coco Montrese"
     ]
@@ -138,57 +148,47 @@
     "performer": [
      "Alan Cabrera"
     ]
-   },
-   {
-    "id": "2026-12-25-20-00-studs-bear-and-leather-bar-friday-jockstrap-night-at-studs",
-    "title": "Friday Jockstrap Night at Studs",
-    "venue": null,
-    "pitch": "Studs' weekly Friday Jockstrap Night: three floors of music, 9pm to 3am.",
-    "top": false
    }
   ],
   "2026-12-26": [
    {
-    "id": "2026-12-26-16-00-la-catrina-cantina-hedda-lettuces-world-famous-bingo",
-    "title": "Hedda Lettuce's World Famous Bingo",
+    "id": "2026-12-26-11-00-cheeky-pool-club-boxing-day-minus-the-boxers-festival-grand-finale",
+    "title": "Boxing Day, Minus the Boxers!",
     "venue": null,
-    "pitch": "The drag bingo sensation returns to La Catrina Cantina for a fourth season, 4 to 6pm.",
-    "top": true,
+    "pitch": "The clothing-optional pool party that closes the four-day Making Spirits Wet Festival.",
+    "top": true
+   },
+   {
+    "id": "2026-12-26-21-00-act2pv-nightcap-piano-bar-with-mark-hartman",
+    "title": "Nightcap with Mark Hartman",
+    "venue": null,
+    "pitch": "Opening night: he's fresh from New York and back at the keys, with surprise guests. No cover.",
+    "top": false,
     "performer": [
-     "Hedda Lettuce"
+     "Mark Hartman"
     ]
    },
    {
-    "id": "2026-12-26-21-00-coco-cabaret-mama-tits-and-the-underwires-sweet-release",
-    "title": "Mama Tits & The Underwires: Sweet Release",
+    "id": "2026-12-26-21-00-eagle-puerto-vallarta-red-room-disco-night",
+    "title": "Red Room Disco Night",
     "venue": null,
-    "pitch": "Mama Tits mixes jazz, blues and anthems with hilarious true stories, joined by The Underwires.",
+    "pitch": "A disco dance party in the Eagle's Red Rüm, with DJ Mati.",
     "top": false,
     "performer": [
-     "Mama Tits",
-     "Diego Guerrero"
-    ]
-   },
-   {
-    "id": "2026-12-26-19-00-the-palm-cabaret-and-bar-diva-3-times-a-broad",
-    "title": "Diva! 3 Times a Broad!",
-    "venue": null,
-    "pitch": "Delta Miles, Qya Cristál and Roxy Pops, all live vocals, on a globe-trotting drag adventure.",
-    "top": false,
-    "performer": [
-     "Delta Miles",
-     "Qya Cristál",
-     "Roxy Pops"
+     "DJ Mati"
     ]
    }
   ],
   "2026-12-27": [
    {
-    "id": "2026-12-27-11-00-casa-cupula-big-gay-drag-brunch-at-pool-club-pv",
-    "title": "Big Gay Drag Brunch at Pool Club PV",
+    "id": "2026-12-27-17-00-act2pv-joni-leonard-and-neil-oh-canada",
+    "title": "Joni, Leonard & Neil: Oh Canada!",
     "venue": null,
-    "pitch": "The Sunday drag brunch at Pool Club PV by Casa Cupula Gay+ Resort runs 11am to 2pm.",
-    "top": true
+    "pitch": "Opening night of three: Canadian duo FreePlay sings Joni Mitchell, Leonard Cohen and Neil Young.",
+    "top": true,
+    "performer": [
+     "FreePlay"
+    ]
    },
    {
     "id": "2026-12-27-21-00-the-palm-cabaret-and-bar-tynomi-banks-she-works-hard-for-the-money",
@@ -201,10 +201,10 @@
     ]
    },
    {
-    "id": "2026-12-27-20-00-studs-bear-and-leather-bar-sunday-daddies-night-at-studs",
-    "title": "Sunday Daddies Night at Studs",
+    "id": "2026-12-27-11-00-casa-cupula-big-gay-drag-brunch-at-pool-club-pv",
+    "title": "Big Gay Drag Brunch at Pool Club PV",
     "venue": null,
-    "pitch": "Studs' Sunday theme night for daddies and the men who like them, with happy hour 3 to 8pm before.",
+    "pitch": "The Sunday drag brunch at Pool Club PV by Casa Cupula Gay+ Resort runs 11am to 2pm.",
     "top": false
    }
   ]
