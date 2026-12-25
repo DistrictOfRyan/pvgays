@@ -3558,6 +3558,21 @@
      ]
     },
     {
+     "date": "2027-02-21",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "ELEVATED II: Music with Purpose, with Kevin-Anthony",
+     "venue": "Teatro Vallarta",
+     "url": "https://outandaboutpv.com/kevin-anthony-returns-to-teatro-vallarta-for-an-evening-of-symphonic-soul-live-music-and-giving-back/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-02-21"
+     ],
+     "times": [
+      "7pm"
+     ]
+    },
+    {
      "date": "2027-02-23",
      "time": "18:00",
      "time_label": "6pm",
@@ -3649,7 +3664,7 @@
      ]
     }
    ],
-   "n_rows": 260
+   "n_rows": 261
   },
   {
    "ym": "2027-03",
