@@ -3539,31 +3539,6 @@
   "id": "2026-12-23-17-00-the-palm-cabaret-and-bar-rewind-the-music-that-shaped-our-lives"
  },
  {
-  "title": "Rouge Cabaret",
-  "date": "2026-12-23",
-  "start_time": "17:00",
-  "time_label": "5pm",
-  "venue": "Coco Cabaret",
-  "address": "Francisco I. Madero 289",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11387",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11387"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Experience the passion, dance, and seduction of ROUGE—a production by FEBO Entertainment that brings the spirit of a Parisian cabaret to Puerto Vallarta!",
-  "category": "cabaret",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-23-17-00-coco-cabaret-rouge-cabaret"
- },
- {
   "title": "Walk Like a Man: A Tribute to Frankie Valli",
   "date": "2026-12-23",
   "start_time": "17:00",
@@ -5483,6 +5458,32 @@
   "id": "2026-12-24-18-00-blue-chairs-hot-gogos"
  },
  {
+  "title": "Leather & Lights: Christmas Dinner on the Rooftop",
+  "date": "2026-12-24",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Eagle Puerto Vallarta",
+  "address": "Camichín 221",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://eaglepuertovallarta.com/en/schedule",
+  "sources": [
+   "https://eaglepuertovallarta.com/en/schedule"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Doors at 6 PM. On the rooftop. Dinner 500 MXN. No wristband needed.",
+  "category": "bear",
+  "score": 5,
+  "score_reason": "The event itself is queer by its own title.",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-24-19-00-eagle-puerto-vallarta-leather-and-lights-christmas-dinner-on-the-rooftop"
+ },
+ {
   "title": "Ball Room Community Practices",
   "date": "2026-12-24",
   "start_time": "18:00",
@@ -5506,32 +5507,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-24-18-00-vallarta-gay-community-center-ball-room-community-practices"
- },
- {
-  "title": "Christmas Eve Dinner Under the Stars",
-  "date": "2026-12-24",
-  "start_time": "18:00",
-  "time_label": "6pm",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Doors at 6 PM. On the rooftop. Dinner 500 MXN. After-dinner entry 100 MXN. No wristband needed.",
-  "category": "food",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-24-19-00-eagle-puerto-vallarta-christmas-eve-dinner-under-the-stars"
  },
  {
   "title": "Dark Room always open",
@@ -6577,7 +6552,7 @@
   "id": "2026-12-25-11-00-nacho-daddy-sports-on-screen"
  },
  {
-  "title": "Free Wiener Fridays",
+  "title": "Santa's Red Hot Temptations: Making Spirits Wet Festival",
   "date": "2026-12-25",
   "start_time": "12:00",
   "time_label": "Noon",
@@ -6585,11 +6560,14 @@
   "address": "Venustiano Carranza 527",
   "neighborhood": "Zona Romántica",
   "price": "Free",
-  "url": "https://cheekypv.com/cheeky-events/free-wiener-fridays/",
+  "url": "https://www.eventbrite.com/e/ho-ho-hoe-making-spirits-wet-festival-christmas-pool-party-week-tickets-2007033824196",
   "sources": [
+   "https://www.eventbrite.com/e/ho-ho-hoe-making-spirits-wet-festival-christmas-pool-party-week-tickets-2007033824196",
    "https://cheekypv.com/cheeky-events/free-wiener-fridays/"
   ],
   "lanes": [
+   "aggregators",
+   "venue_sites",
    "venues"
   ],
   "description": "Free Wiener Fridays are here, guapo. Every Friday, 12–4pm — the wieners are on us. No cover · $300 pesos minimum spend ($400 pesos Friday–Sunday) · clothing optional, good vibes mandatory.",
@@ -6599,7 +6577,7 @@
   "service": false,
   "projected": false,
   "pick": false,
-  "id": "2026-12-25-11-00-cheeky-pool-club-free-wiener-fridays"
+  "id": "2026-12-25-11-00-cheeky-pool-club-santa-s-red-hot-temptations-making-spirits-wet-festival"
  },
  {
   "title": "Happy Hour",
@@ -6809,32 +6787,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-25-15-00-awaysis-bar-and-restaurant-monaco-at-awaysis"
- },
- {
-  "title": "Christmas Day Rooftop Party",
-  "date": "2026-12-25",
-  "start_time": "16:00",
-  "time_label": "4pm",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Includes the Christmas Day jockstrap lunch, followed by Jockstrap Pickleball. 200 MXN. Free for members. No wristband needed.",
-  "category": "food",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-25-16-00-eagle-puerto-vallarta-christmas-day-rooftop-party"
  },
  {
   "title": "Spanish for Beginners",
@@ -7395,6 +7347,32 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-25-19-00-coco-cabaret-airotic-soiree"
+ },
+ {
+  "title": "Christmas Day Beer Bust",
+  "date": "2026-12-25",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Eagle Puerto Vallarta",
+  "address": "Camichín 221",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://eaglepuertovallarta.com/en/schedule",
+  "sources": [
+   "https://eaglepuertovallarta.com/en/schedule"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Christmas Day Beer Bust, from 7 PM on. 2-for-1 beers and free turkey sliders while supplies last. $100 MXN at the door. Free for members. No wristband needed.",
+  "category": "holiday",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-25-19-00-eagle-puerto-vallarta-christmas-day-beer-bust"
  },
  {
   "title": "Freddie Mercury: A Legendary Tribute Starring Roy Cruz",
@@ -8229,6 +8207,31 @@
   "id": "2026-12-26-11-00-jet-s-naked-beach-tour-jet-s-public-naked-beach-tour-men-only"
  },
  {
+  "title": "Boxing Day, Minus the Boxers! Festival Grand Finale",
+  "date": "2026-12-26",
+  "start_time": "11:00",
+  "time_label": "11am",
+  "venue": "Cheeky Pool Club",
+  "address": "Venustiano Carranza 527",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.eventbrite.com/e/ho-ho-hoe-making-spirits-wet-festival-christmas-pool-party-week-tickets-2007033824196",
+  "sources": [
+   "https://www.eventbrite.com/e/ho-ho-hoe-making-spirits-wet-festival-christmas-pool-party-week-tickets-2007033824196"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "The clothing-optional pool party that closes the four-day Making Spirits Wet Festival, 11am to 6pm. A VIP ticket adds the NKD Pool Party at Pool Club PV, 3 to 8pm.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Cheeky Pool Club (clothing-optional gay pool club).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-26-11-00-cheeky-pool-club-boxing-day-minus-the-boxers-festival-grand-finale"
+ },
+ {
   "title": "DJ Pool Parties",
   "date": "2026-12-26",
   "start_time": "11:00",
@@ -8439,32 +8442,6 @@
   "id": "2026-12-26-12-00-the-swedes-bar-and-bistro-happy-hour"
  },
  {
-  "title": "Restorative Yoga with Christopher",
-  "date": "2026-12-26",
-  "start_time": "12:00",
-  "time_label": "Noon",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Indoors. 300 MXN.",
-  "category": "fitness",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-26-12-00-eagle-puerto-vallarta-restorative-yoga-with-christopher"
- },
- {
   "title": "Spanish Conversation Class",
   "date": "2026-12-26",
   "start_time": "12:00",
@@ -8490,6 +8467,32 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-26-12-00-vallarta-gay-community-center-spanish-conversation-class"
+ },
+ {
+  "title": "Yoga for Beginners with Christopher",
+  "date": "2026-12-26",
+  "start_time": "12:00",
+  "time_label": "Noon",
+  "venue": "Eagle Puerto Vallarta",
+  "address": "Camichín 221",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://eaglepuertovallarta.com/en/schedule",
+  "sources": [
+   "https://eaglepuertovallarta.com/en/schedule"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Indoors. 300 MXN.",
+  "category": "fitness",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-26-12-00-eagle-puerto-vallarta-yoga-for-beginners-with-christopher"
  },
  {
   "title": "Beach Party & Live DJ at Sí Señor Beach",

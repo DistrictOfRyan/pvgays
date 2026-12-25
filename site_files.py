@@ -32,6 +32,9 @@ def card_thumbs():
                  for f in (sorted(os.listdir(d)) if os.path.isdir(d) else [])]:
         if f.startswith("pv-gays-") and f.endswith(".png"):
             im = Image.open(os.path.join(d, f)).convert("RGB")
+            # Full-size JPEG for Instagram's API, which takes JPEG only;
+            # Facebook posts the PNG. social/post_week.py reads these from the live site.
+            im.save(os.path.join(d, f[:-4] + ".jpg"), "JPEG", quality=92, optimize=True, progressive=False)
             im.thumbnail((540, 675), Image.LANCZOS)
             im.save(os.path.join(d, f[:-4] + ".webp"), "WEBP", quality=84, method=6)
             n += 1

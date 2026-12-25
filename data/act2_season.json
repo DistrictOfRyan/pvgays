@@ -1,0 +1,201 @@
+{
+ "t": 1798216866.556074,
+ "url": "https://act2pv.com/shows/",
+ "shows": [
+  {
+   "title": "A VERY GAGA HOLIDAY",
+   "weekdays": [
+    2
+   ],
+   "opens": null,
+   "dates": [],
+   "says": "ONLY 2 SHOWS REMAINING! WEDNESDAYS 7:30PM"
+  },
+  {
+   "title": "DUELING PIANOS",
+   "weekdays": [
+    2
+   ],
+   "opens": null,
+   "dates": [],
+   "says": "DUELING PIANOS WEDNESDAYS 9:15PM"
+  },
+  {
+   "title": "THE BEATLES: NOW AND THEN",
+   "weekdays": [
+    5
+   ],
+   "opens": null,
+   "dates": [],
+   "says": "SATURDAYS 5:00PM"
+  },
+  {
+   "title": "GALA DE LOS BALLETS RUSOS DE DIAGHILEV",
+   "weekdays": [
+    5
+   ],
+   "opens": null,
+   "dates": [],
+   "says": "SATURDAYS 6:00PM"
+  },
+  {
+   "title": "NIGHTCAP WITH MARK HARTMAN",
+   "weekdays": [
+    5
+   ],
+   "opens": null,
+   "dates": [],
+   "says": "SATURDAYS 9:00PM"
+  },
+  {
+   "title": "JONI, LEONARDO, & NEIL: Oh Canada!",
+   "weekdays": [
+    6
+   ],
+   "opens": null,
+   "dates": [
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-10"
+   ],
+   "says": "FEATURING FREEPLAY SUNDAYS DEC 27, JAN 3, JAN 10 5:00PM"
+  },
+  {
+   "title": "CARLOS SANTANA & GIPSY KINGS: A TRIBUTE",
+   "weekdays": [
+    0
+   ],
+   "opens": "2026-11-09",
+   "dates": [],
+   "says": "Featuring Giorgio Rafael Morales OPENING NIGHT NOVEMBER 9 MONDAYS 5:00PM"
+  },
+  {
+   "title": "THE BEST OF BROADWAY",
+   "weekdays": [
+    0
+   ],
+   "opens": null,
+   "dates": [],
+   "says": "MONDAYS 5:30PM"
+  },
+  {
+   "title": "MONDAY MUSICAL MASH-UP PIANO BAR & OPEN MIC",
+   "weekdays": [
+    0
+   ],
+   "opens": null,
+   "dates": [],
+   "says": "PIANO BAR & OPEN MIC MONDAYS 7:30 PM NO COVER!"
+  },
+  {
+   "title": "MOTOWN & BEYOND: FEATURING GABRIELA HEART",
+   "weekdays": [
+    1
+   ],
+   "opens": null,
+   "dates": [],
+   "says": "TUESDAYS 5:00PM"
+  },
+  {
+   "title": "TOTALLY 80’S",
+   "weekdays": [
+    0
+   ],
+   "opens": null,
+   "dates": [
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "says": "STARRING VANCIE VEGA MONDAYS JAN 11 & 18 7:30PM"
+  },
+  {
+   "title": "A DOLLY PARTON TRIBUTE",
+   "weekdays": [
+    3
+   ],
+   "opens": null,
+   "dates": [],
+   "says": "STARRING VANCIE VEGA THURSDAYS 5:00PM"
+  },
+  {
+   "title": "DIVINE! THE LEGENDARY LIVE ERA OF BETTE MIDLER",
+   "weekdays": [
+    3
+   ],
+   "opens": "2027-01-14",
+   "dates": [],
+   "says": "OPENING NIGHT JANUARY 14 THURSDAYS 8:00PM"
+  },
+  {
+   "title": "LATE NIGHT PV STARRING BOBBI GODDARD",
+   "weekdays": [
+    4
+   ],
+   "opens": null,
+   "dates": [
+    "2026-12-04",
+    "2027-01-08",
+    "2027-02-05",
+    "2027-03-05",
+    "2027-04-02"
+   ],
+   "says": "FRIDAYS DEC 4, JAN 8, FEB 5, MAR 5, APR 2 9:00PM"
+  },
+  {
+   "title": "STAYIN ALIVE: BEE GEES TRIBUTE",
+   "weekdays": [
+    6
+   ],
+   "opens": "2027-01-10",
+   "dates": [],
+   "says": "STARRING PAUL FRACASSI OPENING JANUARY 10 SUNDAYS 7:30PM"
+  },
+  {
+   "title": "WALK LIKE A MAN: A TRIBUTE TO FRANKIE VALLI",
+   "weekdays": [
+    2
+   ],
+   "opens": "2027-01-06",
+   "dates": [],
+   "says": "STARRING PAUL FRACASSI OPENING JANUARY 6 WEDNESDAYS 5:00PM"
+  },
+  {
+   "title": "PRETTY WOMAN: A ROY ORBISON TRIBUTE",
+   "weekdays": [
+    4
+   ],
+   "opens": "2027-01-15",
+   "dates": [],
+   "says": "STARRING PAUL FRACASSI OPENING JANUARY 15 FRIDAYS 5:00PM"
+  },
+  {
+   "title": "BEYOND THE SEA AND BEYOND",
+   "weekdays": [],
+   "opens": null,
+   "dates": [
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23"
+   ],
+   "says": "BOBBY DARIN TRIBUTE BY SOL ROSE JANUARY 9, 16, 23 7:30PM"
+  },
+  {
+   "title": "DAN FERRETTI: WHERE’VE YOU BEEN?",
+   "weekdays": [],
+   "opens": null,
+   "dates": [
+    "2027-01-21"
+   ],
+   "says": "JANUARY 21 7:30PM"
+  },
+  {
+   "title": "THE MAGIC AND MUSIC OF TONY BENNETT",
+   "weekdays": [],
+   "opens": null,
+   "dates": [
+    "2027-01-29"
+   ],
+   "says": "JANUARY 29 7:30PM"
+  }
+ ]
+}

@@ -18,6 +18,8 @@ the listing's own markup. Leave it out when the listing names nobody.
 Rules a picks file must meet (check_cards.py enforces them):
   * every id is a real event on that day; three distinct venues per day; exactly one top pick per day
   * pitches say only what the event's own listing says; no em dashes; La Catrina Cantina is never called a gay bar
+  * a weekly show or bar night never leads a day, or the week, while something special is on (special.py decides which is
+    which; 2026-12-25). `python picks.py --check` enforces it. A person can overrule it with "weekly_ok": "<reason>" on the pick.
 """
 import json
 import os
@@ -26,6 +28,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import special as SP  # noqa: E402
 import week as WEEK  # noqa: E402
 
 DIR = os.path.join(HERE, "data", "picks")
@@ -84,21 +87,59 @@ def rank(e, nights=None):
     return r
 
 
+def past_tops(start):
+    """Titles that led a day or a week in the last four picks files: those have had their turn."""
+    out = set()
+    for f in sorted(x for x in os.listdir(DIR) if x.endswith(".json") and x[:-5] < start)[-4:]:
+        p = json.load(open(os.path.join(DIR, f), encoding="utf-8"))
+        out |= {norm_title(x["title"]) for rows in p["days"].values() for x in rows if x.get("top")}
+        out |= {norm_title((p.get("eotw") or {}).get("title"))}
+    return out
+
+
+def check(start=None, today=None):
+    """Problems with this week's leads, from today on: weekly while something special was available."""
+    start = start or WEEK.week_start().isoformat()
+    p, today = load(start), today or WEEK.today_pv().isoformat()
+    if not p:
+        return ["no picks file for %s" % start]
+    events = {e["id"]: e for e in SP.events_now()}
+    J, bad = SP.Judge(list(events.values())), []
+    good = SP.ORDER["limited"]
+    for d, rows in p["days"].items():
+        top = next((x for x in rows if x.get("top")), None)
+        e = events.get(top["id"]) if top else None
+        if d < today or not e or top.get("weekly_ok") or J.order(e) >= good:
+            continue
+        better = [x for x in events.values() if x["date"] == d and J.order(x) >= good and not NEVER.search(x["title"])]
+        if better:
+            bad.append("%s leads with %r (%s) while %s" % (d, top["title"], J.judge(e)[1],
+                       "; ".join("%s at %s is %s" % (x["title"], x["venue"], J.judge(x)[0]) for x in better[:3])))
+    w = p.get("eotw") or {}
+    e = events.get(w.get("id"))
+    if e and not w.get("weekly_ok") and J.order(e) < good and any(J.order(x) >= good for x in events.values()):
+        bad.append("event of the week %r is %s" % (w["title"], J.judge(e)[1]))
+    return bad
+
+
 def draft(start=None):
     start = start or WEEK.week_start().isoformat()
     events = json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8"))
+    J, had = SP.Judge(events), past_tops(start)
     events = [e for e in events if start <= e["date"] <= WEEK.window(start)[-1].isoformat()]
     nights = {}
     for t in {(norm_title(e["title"]), e["date"]) for e in events}:
         nights[t[0]] = nights.get(t[0], 0) + 1
-    R = lambda e: rank(e, nights)
+    # Special first (a festival, an opening night, a one-night show), then a short run, and only then the weekly
+    # shows and bar nights; within a kind, the old queer-first ranking decides. A repeat lead goes to the back.
+    R = lambda e: rank(e, nights) + 100 * J.order(e) - (50 if norm_title(e["title"]) in had else 0)
     days, used = {}, set()
     for d in WEEK.window(start):
         day = sorted([e for e in events if e["date"] == d.isoformat()], key=R, reverse=True)
         chosen, venues = [], set()
         for e in day:
             v = e["venue"].lower()
-            if v in venues or R(e) < 0 or norm_title(e["title"]) in used:
+            if v in venues or rank(e, nights) < 0 or norm_title(e["title"]) in used:
                 continue
             chosen.append(e)
             venues.add(v)
@@ -107,16 +148,24 @@ def draft(start=None):
                 break
         days[d.isoformat()] = [{"id": e["id"], "title": e["title"], "venue": None,
                                 "pitch": first_sentence(e.get("description")) or e["title"] + ".",
-                                "top": i == 0} for i, e in enumerate(chosen)]
+                                "top": i == 0, "rarity": ": ".join(J.judge(e))} for i, e in enumerate(chosen)]
     best = max((e for e in events if not NEVER.search(e["title"])), key=lambda e: (R(e), e["date"] >= start), default=None)
     out = {"week_start": start, "status": "draft",
            "eotw": {"id": best["id"], "title": best["title"], "pitch": first_sentence(best.get("description"), 200),
-                    "why": ""} if best else None,
+                    "why": "", "rarity": ": ".join(J.judge(best))} if best else None,
            "days": days}
     return out
 
 
 if __name__ == "__main__":
+    if "--check" in sys.argv:
+        if not os.environ.get("PV_WEEK_START") and "--start" not in sys.argv:  # by default, the week we are in
+            os.environ["PV_WEEK_START"] = SP.monday(WEEK.today_pv().isoformat())
+        problems = check()
+        for x in problems:
+            print("WEEKLY LEAD", x)
+        print("picks check %s: %d problems" % (WEEK.week_start(), len(problems)))
+        sys.exit(1 if problems else 0)
     if "--draft" in sys.argv:
         os.makedirs(DIR, exist_ok=True)
         p = path()
