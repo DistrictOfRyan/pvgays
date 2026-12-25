@@ -96,6 +96,7 @@ def main():
     results["check_site"] = run("check_site", ["check_v2.py", "week"])
     results["check_topics"] = run("check_topics", ["topics.py", "--check"], timeout=300)  # tonight, bars, drag, beach, 2027, hotels in both languages (2026-12-24)
     results["check_sticky"] = run("check_sticky", ["check_sticky.py"], timeout=600)  # tonight, saving, sharing, calendar feed (2026-12-23)
+    results["check_anonymous"] = run("check_anonymous", [os.path.join("tools", "check_anonymous.py")])  # no public file names the owner (2026-12-24)
     picks = json.load(open(os.path.join(HERE, "data", "picks", START + ".json"), encoding="utf-8"))
     if picks.get("status") == "draft":
         print("NOTE picks are still the automatic draft: rewrite the pitches and set status to final before publishing")
@@ -103,6 +104,8 @@ def main():
     json.dump({"week_start": START, "results": results, "failed": failed, "picks_status": picks.get("status"),
                "events": len(inweek), "at": time.strftime("%Y-%m-%d %H:%M")},
               open(os.path.join(LOG, "summary.json"), "w"), indent=1)
+    for line in subprocess.run([PY, os.path.join("tools", "magazine_watch.py")], cwd=HERE, capture_output=True, text=True, timeout=90).stdout.splitlines():
+        print("MAGAZINES", line)  # NEW ISSUE = read it and compare every bar and event with the directory (2026-12-24)
     if failed:
         print("FAILED:", ", ".join(failed), "| logs:", LOG)
         return 1

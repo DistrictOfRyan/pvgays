@@ -1,10 +1,11 @@
 {
- "built": "2026-12-20",
+ "built": "2026-12-24",
  "sources": [
   "thepalmcabaret.com",
   "coco-cabaret.com",
   "gayguidevallarta.com",
-  "pv_master season calendar"
+  "pv_master season calendar",
+  "venue_posts official programs"
  ],
  "months": [
   {
@@ -55,9 +56,9 @@
     {
      "id": "beefdip-bear-week-2027",
      "name": "BeefDip Bear Week 2027",
-     "date_start": "2027-01-24",
+     "date_start": "2027-01-23",
      "date_end": "2027-01-31",
-     "url": "https://outxout.com/blog/beefdip-bear-week-2027"
+     "url": "https://beefdip.com/planned-events/"
     },
     {
      "id": "mantamar-bear-week-2027",
@@ -85,7 +86,7 @@
      "name": "BeefDip Tidal Wave Fundraiser Pool Party",
      "date_start": "2027-01-28",
      "date_end": "2027-01-28",
-     "url": "https://outxout.com/event/beefdip-tidal-wave-fundraiser-pool-party-2027"
+     "url": "https://beefdip.com/planned-events/"
     },
     {
      "id": "beefdip-atv-adventure-by-wild-treks",
@@ -96,10 +97,10 @@
     },
     {
      "id": "beefdip-foam-pool-party-by-mad-bear",
-     "name": "BeefDip FOAM Pool Party by Mad Bear",
+     "name": "Bearland Foam Pool Party (BeefDip)",
      "date_start": "2027-01-29",
      "date_end": "2027-01-29",
-     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+     "url": "https://beefdip.com/planned-events/"
     }
    ],
    "weekly": [
@@ -124,9 +125,26 @@
      "wd": 0,
      "time": "17:00",
      "time_label": "5pm",
+     "title": "Abba: Golden",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/abba-golden-10/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-04",
+      "2027-01-11",
+      "2027-01-18",
+      "2027-01-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "17:00",
+     "time_label": "5pm",
      "title": "Gipsy Tramps and Thieves",
      "venue": "Coco Cabaret",
-     "url": "https://coco-cabaret.com/event/gipsy-tramps-and-thieves-15/",
+     "url": "https://coco-cabaret.com/event/gipsy-tramps-and-thieves-27/",
      "source": "coco-cabaret.com",
      "dates": [
       "2027-01-04",
@@ -260,6 +278,22 @@
      "wd": 1,
      "time": "19:00",
      "time_label": "7pm",
+     "title": "Michael Jackson Tribute",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/michael-jackson-tribute-5/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "19:00",
+     "time_label": "7pm",
      "title": "Sutton Lee Seymour: Sasshole",
      "venue": "The Palm Cabaret & Bar",
      "url": "https://thepalmcabaret.com/event/sutton-lee-seymour-sasshole-13/",
@@ -332,6 +366,23 @@
      "venue": "The Palm Cabaret & Bar",
      "url": "https://thepalmcabaret.com/event/fleetwood-mac-the-eagles-tribute-show-7/",
      "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Rouge Cabaret",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/rouge-cabaret-8/",
+     "source": "coco-cabaret.com",
      "dates": [
       "2027-01-06",
       "2027-01-13",
@@ -428,6 +479,23 @@
     },
     {
      "wd": 3,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "ODA by Tromba Vetusta",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/oda-by-tromba-vetusta-6/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
      "time": "19:00",
      "time_label": "7pm",
      "title": "Hedda Lettuce in Hedda’s Here!",
@@ -512,6 +580,23 @@
      "also": []
     },
     {
+     "wd": 3,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Cecille: You Ask, She Delivers",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/cecille-you-ask-she-delivers-8/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
      "wd": 4,
      "time": "16:00",
      "time_label": "4pm",
@@ -559,8 +644,7 @@
       "2027-01-01",
       "2027-01-08",
       "2027-01-15",
-      "2027-01-22",
-      "2027-01-29"
+      "2027-01-22"
      ],
      "of": 5,
      "also": []
@@ -711,6 +795,24 @@
     },
     {
      "wd": 5,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Diva! – 3 Times a Broad!",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/diva-3-times-a-broad/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
      "time": "19:30",
      "time_label": "7:30pm",
      "title": "Amy Armstrong - Heaven, Hell & Back Again",
@@ -779,7 +881,9 @@
       "2027-01-30"
      ],
      "of": 5,
-     "also": []
+     "also": [
+      "2027-01-04"
+     ]
     },
     {
      "wd": 6,
@@ -892,6 +996,21 @@
    "oneoff": [
     {
      "date": "2027-01-01",
+     "time": "10:00",
+     "time_label": "10am",
+     "title": "A Home for the Holidays — Holiday Hours",
+     "venue": "Flowers To Go",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11568",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-01"
+     ],
+     "times": [
+      "10am"
+     ]
+    },
+    {
+     "date": "2027-01-01",
      "time": "17:00",
      "time_label": "5pm",
      "title": "Garth: The Ultimate Concert Experience",
@@ -922,6 +1041,22 @@
      ]
     },
     {
+     "date": "2027-01-01",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Ariana Grande – Tribute Starring Patriz",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/ariana-grande-tribute-starring-patriz-8/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-01",
+      "2027-01-12"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
      "date": "2027-01-02",
      "time": "17:00",
      "time_label": "5pm",
@@ -932,6 +1067,23 @@
      "dates": [
       "2027-01-02",
       "2027-01-16"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Circoncierto by Tromba Vetusta",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/circoncierto-by-tromba-vetusta-8/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-02",
+      "2027-01-16",
+      "2027-01-23"
      ],
      "times": [
       "5pm"
@@ -985,6 +1137,41 @@
      ]
     },
     {
+     "date": "2027-01-03",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "The Rat Pack Show",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/the-rat-pack-show-25/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-03",
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "times": [
+      "5pm",
+      "7pm"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Madonna – Tribute Starring Waleska",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/madonna-tribute-starring-waleska-9/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-03",
+      "2027-01-17",
+      "2027-01-31"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
      "date": "2027-01-04",
      "time": "19:00",
      "time_label": "7pm",
@@ -1005,6 +1192,22 @@
      ]
     },
     {
+     "date": "2027-01-04",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "The Vampire – Steven Retchless",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/the-vampire-steven-retchless-9/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-04",
+      "2027-01-11"
+     ],
+     "times": [
+      "7pm"
+     ]
+    },
+    {
      "date": "2027-01-05",
      "time": "17:00",
      "time_label": "5pm",
@@ -1019,6 +1222,37 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Lalo's Bar",
+     "venue": "Lalo's Bar",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-01-05"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Tina: The Tribute Starring Diana Villamonte",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/tina-the-tribute-starring-diana-villamonte-6/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-05",
+      "2027-01-19"
+     ],
+     "times": [
+      "9pm"
      ]
     },
     {
@@ -1116,6 +1350,22 @@
     },
     {
      "date": "2027-01-08",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Meet the Artist Night at Galleria Dante",
+     "venue": "Galleria Dante",
+     "url": "https://gaypv.com/event-calendar/arts-culture/meet-the-artist-night-at-galleria-dante/",
+     "source": "gaypv.com",
+     "dates": [
+      "2027-01-08",
+      "2027-01-22"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-01-08",
      "time": "19:30",
      "time_label": "7:30pm",
      "title": "Madera Strings - An Infiltered Musical Journey",
@@ -1192,18 +1442,48 @@
      ]
     },
     {
-     "date": "2027-01-12",
+     "date": "2027-01-11",
      "time": "21:00",
      "time_label": "9pm",
-     "title": "Ariana Grande – Tribute Starring Patriz",
-     "venue": "The Palm Cabaret & Bar",
-     "url": "https://thepalmcabaret.com/event/ariana-grande-tribute-starring-patriz-3/",
-     "source": "thepalmcabaret.com",
+     "title": "Purple: The Music of Prince Starring Joi Carter",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/purple-the-music-of-prince-starring-joi-carter/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-11"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Villa Seville",
+     "venue": "Villa Seville",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
      "dates": [
       "2027-01-12"
      ],
      "times": [
-      "9pm"
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Villa Linda",
+     "venue": "Villa Linda",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-01-14"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -1219,6 +1499,21 @@
      ],
      "times": [
       "8pm"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Fuego – All Men Revue",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/fuego-all-men-revue/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-14"
+     ],
+     "times": [
+      "9pm"
      ]
     },
     {
@@ -1269,6 +1564,21 @@
      ]
     },
     {
+     "date": "2027-01-19",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Bruma Cafe & Cocktails",
+     "venue": "Bruma Cafe & Cocktails",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-01-19"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
      "date": "2027-01-21",
      "time": "17:00",
      "time_label": "5pm",
@@ -1314,6 +1624,36 @@
      ]
     },
     {
+     "date": "2027-01-23",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "BeefDip Pre-Welcome Party",
+     "venue": "The Tryst Rooftop Bar",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-23"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "time": "15:00",
+     "time_label": "3pm",
+     "title": "BeefDip Welcome T-Dance",
+     "venue": "Blue Chairs",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-24"
+     ],
+     "times": [
+      "3pm"
+     ]
+    },
+    {
      "date": "2027-01-24",
      "time": "17:00",
      "time_label": "5pm",
@@ -1350,6 +1690,102 @@
      ]
     },
     {
+     "date": "2027-01-25",
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "BeefDip Foam Pool Party",
+     "venue": "Blue Chairs",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-25"
+     ],
+     "times": [
+      "12pm"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "BeefDip Dinner Show at The Tryst",
+     "venue": "The Tryst",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-25"
+     ],
+     "times": [
+      "7pm"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "BeefDip Flower Power Disco",
+     "venue": "CC Slaughters",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-25"
+     ],
+     "times": [
+      "10pm"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "BeefDip Takeover at the Eagle",
+     "venue": "Eagle Puerto Vallarta",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-01-31"
+     ],
+     "times": [
+      "10pm"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "BeefDip Splash! Classic Anthems Pool Party",
+     "venue": "Hotel Delfin",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-26"
+     ],
+     "times": [
+      "12pm"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Cheeky Pool Club",
+     "venue": "Cheeky Pool Club",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-01-26"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
      "date": "2027-01-26",
      "time": "21:00",
      "time_label": "9pm",
@@ -1364,6 +1800,130 @@
      "times": [
       "7pm",
       "9pm"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "time": "21:30",
+     "time_label": "9:30pm",
+     "title": "Bearaoke",
+     "venue": "Blue Chairs",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-26"
+     ],
+     "times": [
+      "9:30pm"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "BeefDip Red Ball",
+     "venue": "CC Slaughters",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-26"
+     ],
+     "times": [
+      "10pm"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "BeefDip Furball Pool Party",
+     "venue": "Hotel Delfin",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-27"
+     ],
+     "times": [
+      "12pm"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "time": "15:00",
+     "time_label": "3pm",
+     "title": "Bear Week PV City 2027",
+     "venue": "Pool Club @ Casa Cupula",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11547",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-01-31"
+     ],
+     "times": [
+      "3pm"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "BeefDip White Party",
+     "venue": "CC Slaughters",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-27"
+     ],
+     "times": [
+      "10pm"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "BeefDip Tidal Wave Fundraiser Pool Party",
+     "venue": "Hotel Delfin",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-28"
+     ],
+     "times": [
+      "12pm"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Puro Peru",
+     "venue": "Puro Peru",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-01-28"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Papa Dirk's Cigar Social",
+     "venue": "Blue Chairs",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-28"
+     ],
+     "times": [
+      "7pm"
      ]
     },
     {
@@ -1382,6 +1942,96 @@
      ]
     },
     {
+     "date": "2027-01-28",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "BeefDip Jungle Lust Neon Beach Party",
+     "venue": "Blue Chairs",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-28"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "BeefDip Mardi Gras Night",
+     "venue": "CC Slaughters",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-28"
+     ],
+     "times": [
+      "10pm"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "time": "09:00",
+     "time_label": "9am",
+     "title": "BeefDip Booze Cruise",
+     "venue": "Los Muertos Pier",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-29"
+     ],
+     "times": [
+      "9am"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Bearland Foam Pool Party",
+     "venue": "Blue Chairs",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-29"
+     ],
+     "times": [
+      "12pm"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "BeefDip Furball Gear Night",
+     "venue": "CC Slaughters",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-29"
+     ],
+     "times": [
+      "10pm"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "BeefDip Wet & Wild Pool Party",
+     "venue": "Hotel Delfin",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-30"
+     ],
+     "times": [
+      "12pm"
+     ]
+    },
+    {
      "date": "2027-01-30",
      "time": "17:00",
      "time_label": "5pm",
@@ -1394,6 +2044,36 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "BeefDip Black Ball",
+     "venue": "CC Slaughters",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-30"
+     ],
+     "times": [
+      "10pm"
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "BeefDip Hydrate Pool Party",
+     "venue": "Hotel Delfin",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-31"
+     ],
+     "times": [
+      "12pm"
      ]
     },
     {
@@ -1410,9 +2090,24 @@
      "times": [
       "5pm"
      ]
+    },
+    {
+     "date": "2027-01-31",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "BeefDip Sweat: The Locker Room",
+     "venue": "CC Slaughters",
+     "url": "https://beefdip.com/planned-events/",
+     "source": "beefdip.com",
+     "dates": [
+      "2027-01-31"
+     ],
+     "times": [
+      "10pm"
+     ]
     }
    ],
-   "n_rows": 255
+   "n_rows": 337
   },
   {
    "ym": "2027-02",
@@ -1423,6 +2118,13 @@
      "date_start": "2027-02-07",
      "date_end": "2027-02-14",
      "url": "https://happygaytravel.com/cruises/Gay_Cruises/Mexican_Riviera_Gay_Cruise_2027.html"
+    },
+    {
+     "id": "puppy-love-valentine-pet-parade-2027",
+     "name": "Puppy Love Valentine Pet Parade",
+     "date_start": "2027-02-11",
+     "date_end": "2027-02-11",
+     "url": "https://pvpetparade.com/"
     },
     {
      "id": "presidents-day-weekend-puerto-vallarta-2027",
@@ -1454,9 +2156,26 @@
      "wd": 0,
      "time": "17:00",
      "time_label": "5pm",
+     "title": "Abba: Golden",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/abba-golden-14/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-01",
+      "2027-02-08",
+      "2027-02-15",
+      "2027-02-22"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "17:00",
+     "time_label": "5pm",
      "title": "Gipsy Tramps and Thieves",
      "venue": "Coco Cabaret",
-     "url": "https://coco-cabaret.com/event/gipsy-tramps-and-thieves-18/",
+     "url": "https://coco-cabaret.com/event/gipsy-tramps-and-thieves-30/",
      "source": "coco-cabaret.com",
      "dates": [
       "2027-02-01",
@@ -1560,6 +2279,23 @@
      "venue": "Coco Cabaret",
      "url": "https://coco-cabaret.com/event/ada-vox-music-speaks-7/",
      "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-02",
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-23"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Freddie: A Legendary Tribute Starring Roy Cruz",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/freddie-a-legendary-tribute-starring-roy-cruz-25/",
+     "source": "thepalmcabaret.com",
      "dates": [
       "2027-02-02",
       "2027-02-09",
@@ -1678,6 +2414,23 @@
      "venue": "The Palm Cabaret & Bar",
      "url": "https://thepalmcabaret.com/event/fleetwood-mac-the-eagles-tribute-show-11/",
      "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Rouge Cabaret",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/rouge-cabaret-12/",
+     "source": "coco-cabaret.com",
      "dates": [
       "2027-02-03",
       "2027-02-10",
@@ -1873,6 +2626,23 @@
      "also": []
     },
     {
+     "wd": 3,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Cecille: You Ask, She Delivers",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/cecille-you-ask-she-delivers-12/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
      "wd": 4,
      "time": "16:00",
      "time_label": "4pm",
@@ -1897,6 +2667,23 @@
      "venue": "Coco Cabaret",
      "url": "https://coco-cabaret.com/event/airotic-soiree-27/",
      "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-05",
+      "2027-02-12",
+      "2027-02-19",
+      "2027-02-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 4,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Freddie: A Legendary Tribute Starring Roy Cruz",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/freddie-a-legendary-tribute-starring-roy-cruz-26/",
+     "source": "thepalmcabaret.com",
      "dates": [
       "2027-02-05",
       "2027-02-12",
@@ -2003,6 +2790,22 @@
       "2027-02-06",
       "2027-02-13",
       "2027-02-20",
+      "2027-02-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Circoncierto by Tromba Vetusta",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/circoncierto-by-tromba-vetusta-12/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-06",
+      "2027-02-13",
       "2027-02-27"
      ],
      "of": 4,
@@ -2177,9 +2980,87 @@
      ],
      "of": 4,
      "also": []
+    },
+    {
+     "wd": 6,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Tynomi Banks: She Works Hard for The Money",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/tynomi-banks-she-works-hard-for-the-money-13/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-07",
+      "2027-02-14",
+      "2027-02-21",
+      "2027-02-28"
+     ],
+     "of": 4,
+     "also": []
     }
    ],
    "oneoff": [
+    {
+     "date": "2027-02-01",
+     "time": "15:00",
+     "time_label": "3pm",
+     "title": "Bear Week PV City 2027",
+     "venue": "Pool Club @ Casa Cupula",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11547",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-01"
+     ],
+     "times": [
+      "3pm"
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at El Soñador",
+     "venue": "El Soñador",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-02-02"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Michael Jackson Tribute",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/michael-jackson-tribute-8/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-02"
+     ],
+     "times": [
+      "7pm"
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Tina: The Tribute Starring Diana Villamonte",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/tina-the-tribute-starring-diana-villamonte-8/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-02",
+      "2027-02-16"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
     {
      "date": "2027-02-03",
      "time": "16:00",
@@ -2194,6 +3075,21 @@
      ],
      "times": [
       "4pm"
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "ODA by Tromba Vetusta",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/oda-by-tromba-vetusta-10/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-04"
+     ],
+     "times": [
+      "5pm"
      ]
     },
     {
@@ -2260,6 +3156,22 @@
     },
     {
      "date": "2027-02-05",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Meet the Artist Night at Galleria Dante",
+     "venue": "Galleria Dante",
+     "url": "https://gaypv.com/event-calendar/arts-culture/meet-the-artist-night-at-galleria-dante/",
+     "source": "gaypv.com",
+     "dates": [
+      "2027-02-05",
+      "2027-02-19"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-02-05",
      "time": "19:30",
      "time_label": "7:30pm",
      "title": "Madera Strings - An Infiltered Musical Journey",
@@ -2288,6 +3200,22 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Diva! – 3 Times a Broad!",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/diva-3-times-a-broad-6/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-06",
+      "2027-02-27"
+     ],
+     "times": [
+      "7pm"
      ]
     },
     {
@@ -2352,6 +3280,37 @@
      ]
     },
     {
+     "date": "2027-02-08",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Purple: The Music of Prince Starring Joi Carter",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/purple-the-music-of-prince-starring-joi-carter-2/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-08",
+      "2027-02-22"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at BOYS PV Cruising Bar",
+     "venue": "BOYS PV Cruising Bar",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-02-09"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
      "date": "2027-02-09",
      "time": "21:00",
      "time_label": "9pm",
@@ -2369,6 +3328,21 @@
     },
     {
      "date": "2027-02-11",
+     "time": "17:30",
+     "time_label": "5:30pm",
+     "title": "Puppy Love Valentine Pet Parade",
+     "venue": "Parque Lazaro Cardenas",
+     "url": "https://pvpetparade.com/",
+     "source": "pvpetparade.com",
+     "dates": [
+      "2027-02-11"
+     ],
+     "times": [
+      "5:30pm"
+     ]
+    },
+    {
+     "date": "2027-02-11",
      "time": "20:00",
      "time_label": "8pm",
      "title": "Steven Retchless",
@@ -2380,6 +3354,22 @@
      ],
      "times": [
       "8pm"
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Fuego – All Men Revue",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/fuego-all-men-revue-2/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-11",
+      "2027-02-25"
+     ],
+     "times": [
+      "9pm"
      ]
     },
     {
@@ -2459,6 +3449,22 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Madonna – Tribute Starring Waleska",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/madonna-tribute-starring-waleska-12/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-14",
+      "2027-02-28"
+     ],
+     "times": [
+      "9pm"
      ]
     },
     {
@@ -2552,6 +3558,36 @@
      ]
     },
     {
+     "date": "2027-02-23",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Kathleen Carrillo Galleries",
+     "venue": "Kathleen Carrillo Galleries",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-02-23"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "I Will Always Loye You: A Tribute to Whitney Houston",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/i-will-always-loye-you-a-tribute-to-whitney-houston-2/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-24"
+     ],
+     "times": [
+      "7pm"
+     ]
+    },
+    {
      "date": "2027-02-25",
      "time": "19:30",
      "time_label": "7:30pm",
@@ -2613,7 +3649,7 @@
      ]
     }
    ],
-   "n_rows": 213
+   "n_rows": 260
   },
   {
    "ym": "2027-03",
@@ -2665,7 +3701,7 @@
      "time_label": "5pm",
      "title": "Gipsy Tramps and Thieves",
      "venue": "Coco Cabaret",
-     "url": "https://coco-cabaret.com/event/gipsy-tramps-and-thieves-22/",
+     "url": "https://coco-cabaret.com/event/gipsy-tramps-and-thieves-34/",
      "source": "coco-cabaret.com",
      "dates": [
       "2027-03-01",
@@ -3273,6 +4309,21 @@
    ],
    "oneoff": [
     {
+     "date": "2027-03-02",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at STUDS Bear & Leather Bar",
+     "venue": "STUDS Bear & Leather Bar",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-03-02"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
      "date": "2027-03-03",
      "time": "16:00",
      "time_label": "4pm",
@@ -3304,6 +4355,21 @@
      ],
      "times": [
       "7:30pm"
+     ]
+    },
+    {
+     "date": "2027-03-04",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Sanctuary PV",
+     "venue": "Sanctuary PV",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-03-04"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -3351,6 +4417,22 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-03-05",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Meet the Artist Night at Galleria Dante",
+     "venue": "Galleria Dante",
+     "url": "https://gaypv.com/event-calendar/arts-culture/meet-the-artist-night-at-galleria-dante/",
+     "source": "gaypv.com",
+     "dates": [
+      "2027-03-05",
+      "2027-03-19"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -3432,6 +4514,21 @@
     },
     {
      "date": "2027-03-09",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Bar Frida",
+     "venue": "Bar Frida",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-03-09"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-03-09",
      "time": "21:00",
      "time_label": "9pm",
      "title": "Ariana Grande – Tribute Starring Patriz",
@@ -3444,6 +4541,21 @@
      ],
      "times": [
       "9pm"
+     ]
+    },
+    {
+     "date": "2027-03-11",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at The Top Sky Bar PV",
+     "venue": "The Top Sky Bar PV",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-03-11"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -3571,6 +4683,21 @@
      ]
     },
     {
+     "date": "2027-03-16",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at One Six One PV",
+     "venue": "One Six One PV",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-03-16"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
      "date": "2027-03-18",
      "time": "17:00",
      "time_label": "5pm",
@@ -3661,6 +4788,21 @@
      ]
     },
     {
+     "date": "2027-03-23",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Swell Beach Bar",
+     "venue": "Swell Beach Bar",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-03-23"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
      "date": "2027-03-25",
      "time": "19:30",
      "time_label": "7:30pm",
@@ -3689,9 +4831,24 @@
      "times": [
       "5pm"
      ]
+    },
+    {
+     "date": "2027-03-30",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Awaysis Bar & Restaurant",
+     "venue": "Awaysis Bar & Restaurant",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-03-30"
+     ],
+     "times": [
+      "6pm"
+     ]
     }
    ],
-   "n_rows": 197
+   "n_rows": 206
   },
   {
    "ym": "2027-04",
@@ -3905,6 +5062,22 @@
      ]
     },
     {
+     "date": "2027-04-02",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Meet the Artist Night at Galleria Dante",
+     "venue": "Galleria Dante",
+     "url": "https://gaypv.com/event-calendar/arts-culture/meet-the-artist-night-at-galleria-dante/",
+     "source": "gaypv.com",
+     "dates": [
+      "2027-04-02",
+      "2027-04-16"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
      "date": "2027-04-04",
      "time": "17:00",
      "time_label": "5pm",
@@ -3920,6 +5093,21 @@
      ]
     },
     {
+     "date": "2027-04-06",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at The Brick Oven",
+     "venue": "The Brick Oven",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-04-06"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
      "date": "2027-04-08",
      "time": "20:00",
      "time_label": "8pm",
@@ -3932,6 +5120,21 @@
      ],
      "times": [
       "8pm"
+     ]
+    },
+    {
+     "date": "2027-04-13",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Let's Pho",
+     "venue": "Let's Pho",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-04-13"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -3979,9 +5182,39 @@
      "times": [
       "7pm"
      ]
+    },
+    {
+     "date": "2027-04-27",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Vallarta Gay+ Community Center",
+     "venue": "Vallarta Gay+ Community Center",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-04-27"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-04-29",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Players Sports Bar",
+     "venue": "Players Sports Bar",
+     "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+     "source": "outandaboutpv.com",
+     "dates": [
+      "2027-04-29"
+     ],
+     "times": [
+      "6pm"
+     ]
     }
    ],
-   "n_rows": 51
+   "n_rows": 57
   }
  ]
 }

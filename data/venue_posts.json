@@ -543,6 +543,931 @@
    "url": "https://www.instagram.com/p/Dg2_wmVIZVX/",
    "posted": "2026-12-12",
    "quote": "December 24 & 25 • Showtime: 7:30 PM • $1,300 MXN per person"
+  },
+  {
+   "title": "BeefDip Pre-Welcome Party",
+   "venue": "The Tryst Rooftop Bar",
+   "address": "Pulpito 138",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-23"
+   ],
+   "start_time": "21:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "A first drink with the bears on The Tryst's rooftop the night before Bear Week starts.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Saturday, January 23, 9 PM to Midnight",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "00:00"
+  },
+  {
+   "title": "BeefDip Welcome T-Dance",
+   "venue": "Blue Chairs",
+   "address": "Malecon and Almendro",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-24"
+   ],
+   "start_time": "15:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Bear Week opens on the Blue Chairs rooftop with DJ Jose Spinnin Cortes, a sunset drag show and dancing until midnight.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Sunday, January 24, 2027, 3 PM to Midnight",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "00:00"
+  },
+  {
+   "title": "BeefDip Foam Pool Party",
+   "venue": "Blue Chairs",
+   "address": "Malecon and Almendro",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-25"
+   ],
+   "start_time": "12:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Six hours of foam at the Blue Chairs pool with DJ Mad Adam.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Monday, January 25, 2027, Noon to 6 PM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "18:00"
+  },
+  {
+   "title": "BeefDip Dinner Show at The Tryst",
+   "venue": "The Tryst",
+   "address": "Pulpito 138",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-25"
+   ],
+   "start_time": "19:00",
+   "category_hint": "bear-leather",
+   "price": "Paid separately, not part of the Dog Tag",
+   "description": "Dinner with a live show at The Tryst's restaurant, a sit-down break in Bear Week.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Monday, January 25, 7 PM to 9 PM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "21:00"
+  },
+  {
+   "title": "BeefDip Flower Power Disco",
+   "venue": "CC Slaughters",
+   "address": "Lazaro Cardenas 254",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-25"
+   ],
+   "start_time": "22:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Disco, eighties and nineties dance music from DJ Benjamin Koll, with a drag opening at 11pm. Dress for flower power.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Monday, January 25, 10 PM to 4 AM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "04:00"
+  },
+  {
+   "title": "BeefDip Takeover at the Eagle",
+   "venue": "Eagle Puerto Vallarta",
+   "address": "Camichín 221",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "start_time": "22:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Bear Week's darker, leather-leaning room: the Eagle belongs to BeefDip for seven nights.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "seven nights from Monday January 25, 10PM, Eagle PV",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026"
+  },
+  {
+   "title": "BeefDip Splash! Classic Anthems Pool Party",
+   "venue": "Hotel Delfin",
+   "address": "Francisco I. Madero 84",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-26"
+   ],
+   "start_time": "12:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Club classics by the pool at Hotel Delfin, right on the beach.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Tuesday, January 26, Noon to 7 PM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "19:00"
+  },
+  {
+   "title": "Bearaoke",
+   "venue": "Blue Chairs",
+   "address": "Malecon and Almendro",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-26"
+   ],
+   "start_time": "21:30",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Karaoke for bears on the Blue Chairs rooftop; anyone who sings gets a tequila shot.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Tuesday, January 26, 9:30 PM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026"
+  },
+  {
+   "title": "BeefDip Red Ball",
+   "venue": "CC Slaughters",
+   "address": "Lazaro Cardenas 254",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-26"
+   ],
+   "start_time": "22:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Red and orange dress code, with DJ Boli in from Greece.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Tuesday, January 26, 10 PM to 4 AM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "04:00"
+  },
+  {
+   "title": "BeefDip Furball Pool Party",
+   "venue": "Hotel Delfin",
+   "address": "Francisco I. Madero 84",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-27"
+   ],
+   "start_time": "12:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "The midweek bear pool party at Hotel Delfin.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Wednesday, January 27, Noon to 7 PM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "19:00"
+  },
+  {
+   "title": "BeefDip White Party",
+   "venue": "CC Slaughters",
+   "address": "Lazaro Cardenas 254",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-27"
+   ],
+   "start_time": "22:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Grammy-winning DJ Tracy Young plays the white-and-silver night.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Wednesday, January 27, 10 PM to Late",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026"
+  },
+  {
+   "title": "BeefDip Tidal Wave Fundraiser Pool Party",
+   "venue": "Hotel Delfin",
+   "address": "Francisco I. Madero 84",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-28"
+   ],
+   "start_time": "12:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Bear Week's charity pool party, raising money for groups in Puerto Vallarta.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Thursday, January 28, Noon to 7 PM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "19:00"
+  },
+  {
+   "title": "Papa Dirk's Cigar Social",
+   "venue": "Blue Chairs",
+   "address": "Malecon and Almendro",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-28"
+   ],
+   "start_time": "19:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Cigars and conversation on the beach at Blue Chairs, before the neon party starts.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Thursday, January 28, 7 PM to 9 PM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "21:00"
+  },
+  {
+   "title": "BeefDip Jungle Lust Neon Beach Party",
+   "venue": "Blue Chairs",
+   "address": "Malecon and Almendro",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-28"
+   ],
+   "start_time": "21:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "A neon dance party on the sand in front of Blue Chairs.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Thursday, January 28, 9 PM to 1 AM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "01:00"
+  },
+  {
+   "title": "BeefDip Mardi Gras Night",
+   "venue": "CC Slaughters",
+   "address": "Lazaro Cardenas 254",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-28"
+   ],
+   "start_time": "22:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Purple, green and gold: beads, masks and glitter on the CC Slaughters dance floor.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Thu Jan 28, 10PM to 5AM, Mardi Gras Glam",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "05:00"
+  },
+  {
+   "title": "BeefDip Booze Cruise",
+   "venue": "Los Muertos Pier",
+   "address": "By Hotel Delfin",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-29"
+   ],
+   "start_time": "09:00",
+   "category_hint": "bear-leather",
+   "price": "Comes with the Gold package only",
+   "description": "A day on the bay with snorkeling, whale watching and lunch on the beach. Check in at 9am; the boat leaves at 9:45 sharp.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Fri Jan 29, 9:00AM Check-In, The Pier by Hotel Delfin",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026"
+  },
+  {
+   "title": "Bearland Foam Pool Party",
+   "venue": "Blue Chairs",
+   "address": "Malecon and Almendro",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-29"
+   ],
+   "start_time": "12:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Guadalajara's Bearland festival brings its DJs to the Blue Chairs pool for an afternoon of foam.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Friday, January 29, Noon to 6 PM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "18:00"
+  },
+  {
+   "title": "BeefDip Furball Gear Night",
+   "venue": "CC Slaughters",
+   "address": "Lazaro Cardenas 254",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-29"
+   ],
+   "start_time": "22:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Leather, rubber and harnesses on the dance floor.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Friday, January 29, 10 PM to 4 AM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "04:00"
+  },
+  {
+   "title": "BeefDip Wet & Wild Pool Party",
+   "venue": "Hotel Delfin",
+   "address": "Francisco I. Madero 84",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-30"
+   ],
+   "start_time": "12:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "Bear Week's Saturday pool party, with DJs from Greece and Brazil.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Saturday, January 30, Noon to 7 PM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "19:00"
+  },
+  {
+   "title": "BeefDip Black Ball",
+   "venue": "CC Slaughters",
+   "address": "Lazaro Cardenas 254",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-30"
+   ],
+   "start_time": "22:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "The leather and fetish ball, the biggest night of Bear Week.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Saturday, January 30, 10 PM to Late",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026"
+  },
+  {
+   "title": "BeefDip Hydrate Pool Party",
+   "venue": "Hotel Delfin",
+   "address": "Francisco I. Madero 84",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-31"
+   ],
+   "start_time": "12:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "The last pool afternoon of Bear Week, with DJ Nalgaroth.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Sunday, January 31, Noon to 7 PM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "19:00"
+  },
+  {
+   "title": "BeefDip Sweat: The Locker Room",
+   "venue": "CC Slaughters",
+   "address": "Lazaro Cardenas 254",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-31"
+   ],
+   "start_time": "22:00",
+   "category_hint": "bear-leather",
+   "price": "Included with a BeefDip Dog Tag",
+   "description": "The closing party of Bear Week, in gym gear, with Toronto's DJ TK.",
+   "url": "https://beefdip.com/planned-events/",
+   "posted": "2026-12-24",
+   "quote": "Sunday, January 31, 10 PM to 4 AM",
+   "basis": "BeefDip's official 2027 program, read December 24, 2026",
+   "end_time": "04:00"
+  },
+  {
+   "title": "Gay+ Mixer at Cheeky Lounge",
+   "venue": "Cheeky Lounge",
+   "address": "Lazaro Cardenas 311C",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2026-12-29"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "2026-12-29, Cheeky Lounge",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Lalo's Bar",
+   "venue": "Lalo's Bar",
+   "address": "Lazaro Cardenas 279-D",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-05"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "01-05, Lalo's Bar",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Villa Seville",
+   "venue": "Villa Seville",
+   "address": "",
+   "neighborhood": "",
+   "dates": [
+    "2027-01-12"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "01-12, Villa Seville",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Villa Linda",
+   "venue": "Villa Linda",
+   "address": "",
+   "neighborhood": "",
+   "dates": [
+    "2027-01-14"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "01-14, Villa Linda",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Bruma Cafe & Cocktails",
+   "venue": "Bruma Cafe & Cocktails",
+   "address": "Calle Mástil 11, Marina Vallarta, Puerto Vallarta",
+   "neighborhood": "Marina Vallarta",
+   "dates": [
+    "2027-01-19"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "01-19, Bruma Cafe & Cocktails",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Cheeky Pool Club",
+   "venue": "Cheeky Pool Club",
+   "address": "Venustiano Carranza 527",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-26"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "01-26, Cheeky Pool Club",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Puro Peru",
+   "venue": "Puro Peru",
+   "address": "Guadalupe Sánchez 612 (corner Aldama), Centro, Puerto Vallarta",
+   "neighborhood": "Centro",
+   "dates": [
+    "2027-01-28"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "01-28, Puro Peru",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at El Soñador",
+   "venue": "El Soñador",
+   "address": "",
+   "neighborhood": "",
+   "dates": [
+    "2027-02-02"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "02-02, El Soñador",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at BOYS PV Cruising Bar",
+   "venue": "BOYS PV Cruising Bar",
+   "address": "Ignacio L. Vallarta 264",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-02-09"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "02-09, BOYS PV Cruising Bar",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Kathleen Carrillo Galleries",
+   "venue": "Kathleen Carrillo Galleries",
+   "address": "Constitucion 325 / Olas Altas 509",
+   "neighborhood": "Olas Altas",
+   "dates": [
+    "2027-02-23"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "02-23, Kathleen Carrillo Galleries",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at STUDS Bear & Leather Bar",
+   "venue": "STUDS Bear & Leather Bar",
+   "address": "Basilio Badillo 283",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-03-02"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "03-02, STUDS Bear & Leather Bar",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Sanctuary PV",
+   "venue": "Sanctuary PV",
+   "address": "Venustiano Carranza 239A (above Monzon Brewing Co.)",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-03-04"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "03-04, Sanctuary PV",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Bar Frida",
+   "venue": "Bar Frida",
+   "address": "Francisco I. Madero 418 (moved Aug 2025)",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-03-09"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "03-09, Bar Frida",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at The Top Sky Bar PV",
+   "venue": "The Top Sky Bar PV",
+   "address": "Amapas 380 (Almar Resort)",
+   "neighborhood": "Amapas",
+   "dates": [
+    "2027-03-11"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "03-11, The Top Sky Bar PV",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at One Six One PV",
+   "venue": "One Six One PV",
+   "address": "Rodolfo Gomez 161",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-03-16"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "03-16, One Six One PV",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Swell Beach Bar",
+   "venue": "Swell Beach Bar",
+   "address": "Amapas 182",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-03-23"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "03-23, Swell Beach Bar",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Awaysis Bar & Restaurant",
+   "venue": "Awaysis Bar & Restaurant",
+   "address": "Aquiles Serdan 625",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-03-30"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "03-30, Awaysis Bar & Restaurant",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at The Brick Oven",
+   "venue": "The Brick Oven",
+   "address": "Basilio Badillo 447, Zona Romántica, Puerto Vallarta",
+   "neighborhood": "Col. Emiliano Zapata",
+   "dates": [
+    "2027-04-06"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "04-06, The Brick Oven",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Let's Pho",
+   "venue": "Let's Pho",
+   "address": "",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-04-13"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "04-13, Let's Pho",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Vallarta Gay+ Community Center",
+   "venue": "Vallarta Gay+ Community Center",
+   "address": "",
+   "neighborhood": "",
+   "dates": [
+    "2027-04-27"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "04-27, Vallarta Gay+ Community Center",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Players Sports Bar",
+   "venue": "Players Sports Bar",
+   "address": "Calle Rodolfo Gomez 138, Col. Emiliano Zapata",
+   "neighborhood": "Emiliano Zapata",
+   "dates": [
+    "2027-04-29"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "04-29, Players Sports Bar",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Flavors of Swell",
+   "venue": "Flavors of Swell",
+   "address": "Pulpito 142-A",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-05-04"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "05-04, Flavors of Swell",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Los Otros Blondies",
+   "venue": "Los Otros Blondies",
+   "address": "Basilio Badillo 258",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-05-11"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "05-11, Los Otros Blondies",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at El Tasting Room",
+   "venue": "El Tasting Room",
+   "address": "5 de Diciembre",
+   "neighborhood": "5 de Diciembre",
+   "dates": [
+    "2027-05-18"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "05-18, El Tasting Room",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at Purpose Indian Kitchen & Catering",
+   "venue": "Purpose Indian Kitchen & Catering",
+   "address": "Roma 193, Versalles",
+   "neighborhood": "Versalles",
+   "dates": [
+    "2027-05-20"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "05-20, Purpose Indian Kitchen & Catering",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at The Tryst",
+   "venue": "The Tryst",
+   "address": "",
+   "neighborhood": "",
+   "dates": [
+    "2027-05-25"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "05-25, The Tryst",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Gay+ Mixer at La Ola at Quinta María Cortez",
+   "venue": "La Ola at Quinta María Cortez",
+   "address": "",
+   "neighborhood": "",
+   "dates": [
+    "2027-06-01"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's free mixer, an easy room to walk into alone and leave knowing people.",
+   "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+   "posted": "2026-12-24",
+   "quote": "June 1, La Ola at Quinta María Cortez",
+   "basis": "Out & About PV's published mixer schedule, updated December 19, 2026",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Puppy Love Valentine Pet Parade",
+   "venue": "Parque Lazaro Cardenas",
+   "address": "Parque Lazaro Cardenas",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-02-11"
+   ],
+   "start_time": "17:30",
+   "category_hint": "community-support",
+   "price": "Free, donations welcome",
+   "description": "Costumed dogs circle the park for Valentine's, from the people behind the Pride Pet Parade. Donations go to local animal groups.",
+   "url": "https://pvpetparade.com/",
+   "posted": "2026-12-24",
+   "quote": "FEBRUARY 11, 2027 5:30 pm, Parque Lazaro Cardenas",
+   "basis": "The organizer's own site"
+  },
+  {
+   "title": "Meet the Artist Night at Galleria Dante",
+   "venue": "Galleria Dante",
+   "address": "Basilio Badillo 269",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-08",
+    "2027-01-22",
+    "2027-02-05",
+    "2027-02-19",
+    "2027-03-05",
+    "2027-03-19",
+    "2027-04-02",
+    "2027-04-16"
+   ],
+   "start_time": "18:00",
+   "category_hint": "arts-film",
+   "price": "Free",
+   "description": "Meet the painters and sculptors at the gay-owned gallery on Basilio Badillo, with wine from Di Vino Dante next door.",
+   "url": "https://gaypv.com/event-calendar/arts-culture/meet-the-artist-night-at-galleria-dante/",
+   "posted": "2026-12-24",
+   "quote": "MEET THE ARTIST NIGHTS 2026-2027, 6-9PM",
+   "basis": "The gallery's own season schedule, printed in Out & About PV's Fall 2026 issue",
+   "end_time": "21:00"
   }
  ]
 }

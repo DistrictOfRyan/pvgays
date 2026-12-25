@@ -180,16 +180,16 @@
   "notes": "Mixer venue/time changes weekly, so pair with Out & About posts."
  },
  {
-  "name": "Out & About PV - Issuu magazine",
-  "url": "https://issuu.com/outandaboutpv/stacks",
+  "name": "Out & About PV - print magazine (Yumpu)",
+  "url": "https://www.yumpu.com/user/outandaboutpv",
   "type": "newsletter",
   "method": "manual",
-  "probe_result": "2026-12-10: HTTP 200 (140KB). Seasonal digital magazine editions (Winter/Spring 2025 seen in search).",
+  "probe_result": "2026-12-24: moved from Issuu, whose newest issue there is Winter 2025. Fall 2026 issue, 94 pages, read in a browser (Yumpu refuses scripts): https://www.yumpu.com/en/document/view/71301796/fall-2026-issue-of-out-about-pv-magazine",
   "coverage": "queer-heavy",
   "language": "en",
   "cadence": "seasonal",
-  "priority": 3,
-  "notes": ""
+  "priority": 2,
+  "notes": "Every bar and event in the Fall 2026 issue was compared with the directory on 2026-12-24. tools/magazine_watch.py says when a new issue is out."
  },
  {
   "name": "Visit Puerto Vallarta - Events",
@@ -742,5 +742,41 @@
   "priority": 1,
   "probe_result": "2026-12-11: Meta business_discovery returns the account; the Sunday Reels for Nov 30-Dec 6 (https://www.instagram.com/reel/DgVViy2N-oH/, posted 2026-11-29) and Dec 7-13 (https://www.instagram.com/reel/DgnqqsANDbm/, posted 2026-12-06) and the holiday list (https://www.instagram.com/reel/Dgvzw8RNjem/, posted 2026-12-09) were read slide by slide into data/burly/.",
   "notes": "A gift shop at Aquiles Serdán 265-D that lists the bars' own posts each week. scrapers/burly.py fetches the Reel and cuts it into slides; a weekly night is projected onto a coming week only when his last two lists both show it on the same weekday, venue and time."
+ },
+ {
+  "name": "GAYPV - print magazine",
+  "url": "https://gaypv.com/blog/gaypv-magazine-45th-edition-winter-2026-2027/",
+  "type": "newsletter",
+  "method": "manual",
+  "probe_result": "2026-12-24: 45th edition (Winter 2026-2027), 158 pages, read page by page: https://gaypv.com/blog/gaypv-magazine-45th-edition-winter-2026-2027/",
+  "coverage": "queer-heavy",
+  "language": "en",
+  "cadence": "seasonal",
+  "priority": 2,
+  "notes": "Bar guide, restaurant guide, season cabaret pages and dated ads. tools/magazine_watch.py says when a new edition is out. Its pictures are never used."
+ },
+ {
+  "name": "Out & About PV - gay bars list",
+  "url": "https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/",
+  "type": "gay-guide",
+  "method": "html",
+  "probe_result": "2026-12-24: 71 bars with address, website, Facebook and Instagram, read through /wp-json/wp/v2/pages. All of them are in the directory except the blocked ones.",
+  "coverage": "queer-specific",
+  "language": "en",
+  "cadence": "updated when bars open or close",
+  "priority": 1,
+  "notes": ""
+ },
+ {
+  "name": "BeefDip - official program",
+  "url": "https://beefdip.com/planned-events/",
+  "type": "pride-org",
+  "method": "html",
+  "probe_result": "2026-12-24: HTTP 200, full day-by-day program for January 23 to 31, 2027.",
+  "coverage": "queer-specific",
+  "language": "en",
+  "cadence": "annual, January",
+  "priority": 1,
+  "notes": "Its own page beats every guide on dates and times."
  }
 ]
