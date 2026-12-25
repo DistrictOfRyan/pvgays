@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Turn the list of accounts @outandaboutpv follows into the weekly Instagram watch list.
 
-Built 2026-12-16. William: "Look at who out and about PV is following on their Instagram account ... all those accounts
+Built 2026-12-16. The owner: "Look at who out and about PV is following on their Instagram account ... all those accounts
 are businesses and local things that have events. We need to make sure that we are adding all those events from all
 those people that PV is following on Instagram to our scrape for PVgays." Out & About PV follows about 4,100 accounts,
 most of them people, so every account gets one of two outcomes, written to data/ig_watch/follow_sources.json:

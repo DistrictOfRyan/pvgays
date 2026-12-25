@@ -1,4 +1,4 @@
-"""Lesbian PV: where queer women go in Puerto Vallarta (William, 2026-12-11).
+"""Lesbian PV: where queer women go in Puerto Vallarta (The owner, 2026-12-11).
 
 "We should do a page on lesbian PV since there's a lot of men. Men's-only places, and it's hard for them to figure out
 where to go." Most of the town's gay scene is built for men and some of it is men-only, so this page answers three
@@ -86,7 +86,7 @@ U = {
 }
 
 
-GA4 = ('<!-- Google Analytics 4: property "PV Gays" (569401670) in the William Hunt Personal account. A measurement ID is public by design. --><script async src="https://www.googletagmanager.com/gtag/js?id=G-31TKKTYS37"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-31TKKTYS37");</script>')
+GA4 = ('<script async src="https://www.googletagmanager.com/gtag/js?id=G-31TKKTYS37"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-31TKKTYS37");</script>')
 
 
 def load():

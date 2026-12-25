@@ -960,7 +960,7 @@ def main():
     for r in merged:
         r["venue"] = canon.get(vkey(r["venue"]), r["venue"])
     # Happy hours say when they start, when they end and what the specials are, or they don't run as happy hours
-    # (William, 2026-12-11). happy.py reads both from the listing first, then data/happy_hours.json.
+    # (The owner, 2026-12-11). happy.py reads both from the listing first, then data/happy_hours.json.
     import happy as HH
     hh_table = HH.load()
     before = len(merged)
@@ -1046,6 +1046,12 @@ def main():
         if seen[r["id"]] > 1:
             r["id"] += "-" + str(abs(hash(r["url"])) % 997)
     merged.sort(key=lambda r: (r["date"], r["start_time"] or "99", -r["score"], r["title"]))
+    # What we learned after the listing was written (sold out, moved, cancelled), so a rebuild cannot undo it (2026-12-24).
+    npath = os.path.join(BASE, "data", "event_notes.json")
+    for n in (json.load(open(npath, encoding="utf-8")) if os.path.exists(npath) else []):
+        for r in merged:
+            if r["url"] == n["url"] and r["date"] == n["date"]:
+                r.update(n["set"])
     n_before = len(merged)
     merged = BL.keep(merged)                       # blocked venues never reach the week (data/blocklist.json)
     if n_before != len(merged):

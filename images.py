@@ -1,6 +1,6 @@
 """Pictures for the week: a small thumbnail of each event's own flyer (2026-12-11).
 
-William: "gaypv.com is another site ... lets also make sure our site is better than theirs. it has pictures and such."
+The owner: "gaypv.com is another site ... lets also make sure our site is better than theirs. it has pictures and such."
 Each event's first source page usually names a share image (og:image): the flyer the venue or organizer posted. We read
 it, cut a 240px square thumbnail into docs/thumbs/, and the row links the picture back to that source page.
 

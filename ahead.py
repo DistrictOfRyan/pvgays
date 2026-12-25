@@ -1,6 +1,6 @@
 """Months at a glance: what is already on the calendar one to four months out (2026-12-11).
 
-William, for a friend arriving in mid-January: "are there things that are CONSISTENT unchanging on the calendar? That
+The owner, for a friend arriving in mid-January: "are there things that are CONSISTENT unchanging on the calendar? That
 maybe could be put into like FUTURE MONTHS AT A GLANCE ... for long range planning ... something he can peek at that's
 gonna be reliably there a month or so out."
 
@@ -10,6 +10,8 @@ Nothing here is a guess. Every row is a date a source has already published for 
   * GayGuide Vallarta: its day-by-day calendar (/calendar/day?eventDayDate=), which carries the long-run shows, markets
     and nights its venues have entered for future dates.
   * The season calendar in data/pv_master.json (BeefDip, Bearadise and the other dated events).
+  * Dated rows in data/venue_posts.json: official programs and schedules read by hand (BeefDip's day by day, the Gay+
+    Mixers, Galleria Dante's artist nights), added 2026-12-24.
 
 "Every week" means a source lists the same show at the same venue and time on at least 3 of that month's same
 weekdays (and on all but at most one of them). Everything else is a dated one-off. Happy hours, hotel deals, gift
@@ -42,7 +44,7 @@ TRIBE = [("thepalmcabaret.com", "The Palm Cabaret & Bar"), ("coco-cabaret.com", 
 GGV_KEEP = {"show", "live music", "party", "special event", "film screening", "sale!"}
 GGV_DROP = re.compile(r"gift certificate|high season hours|deals?\b|rapid test|appreciation day|happy hour|"
                       r"psycholog|nutrition|consult|support group|clinic|massage|\bspa\b|menu|brunch special|"
-                      r"new season|sea turtle|whale watch", re.I)
+                      r"new season|sea turtle|whale watch|gift card|t-?shirts?\b|^new event$|late kitchen", re.I)  # last four: ads, 2026-12-24
 MONTHS = 4
 
 
@@ -143,6 +145,18 @@ def ggv_days(days, cache):
     return rows
 
 
+def posted(start, end):
+    """The dated rows of data/venue_posts.json, each read from the organizer's own page or post."""
+    p = os.path.join(HERE, "data", "venue_posts.json")
+    out = []
+    for r in (json.load(open(p, encoding="utf-8"))["rows"] if os.path.exists(p) else []):
+        for d in r.get("dates", []):
+            if start.isoformat() <= d <= end.isoformat():
+                out.append({"date": d, "time": r.get("start_time") or "", "title": r["title"], "venue": r["venue"], "url": r["url"],
+                            "source": r["url"].split("/")[2].replace("www.", "")})
+    return out
+
+
 CITY = {"", "puerto vallarta", "pv", "vallarta", "puerto vallarta jalisco", "puerto vallarta mexico"}
 CANON = [(r"\bAmy Amstrong\b", "Amy Armstrong"), (r"\bLatin Rythms\b", "Latin Rhythms"), (r"\bScream Kween\b", "Scream Kweeen"),
          (r"\bArneda Quartet\b", "Arbeda Quartet")]
@@ -162,6 +176,9 @@ def main():
         got = tribe(host, venue, start, end, cache)
         print(host, len(got), file=sys.stderr)
         rows += got
+    got = posted(start, end)
+    print("venue_posts.json", len(got), file=sys.stderr)
+    rows += got
     g = ggv_days(days, cache)
     print("gayguidevallarta.com", len(g), file=sys.stderr)
     # the venue's own calendar wins over the guide's copy of the same show
@@ -193,7 +210,7 @@ def main():
     big = [r for r in master if r.get("kind") in ("annual_event", "dated_event") and r.get("status") == "active"
            and r.get("date_start") and r["date_start"] <= end.isoformat() and (r.get("date_end") or r["date_start"]) >= start.isoformat()]
 
-    out = {"built": date.today().isoformat(), "sources": ["thepalmcabaret.com", "coco-cabaret.com", "gayguidevallarta.com", "pv_master season calendar"],
+    out = {"built": date.today().isoformat(), "sources": ["thepalmcabaret.com", "coco-cabaret.com", "gayguidevallarta.com", "pv_master season calendar", "venue_posts official programs"],
            "months": []}
     for (y, m) in months:
         first, last = date(y, m, 1), date(y, m, calendar.monthrange(y, m)[1])

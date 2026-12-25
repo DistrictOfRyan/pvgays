@@ -12,8 +12,9 @@ that @outandaboutpv follows, data/ig_watch/follow_sources.json, added 2026-12-16
 "every <weekday>" / "todos los <dia>", or say closed / cerrado. Flagged posts are candidates: a person reads the
 post and adds a row to data/venue_posts.json with the post URL and the exact words.
 
-    python tools/ig_venue_watch.py [--week YYYY-MM-DD] [--fresh]    writes data/ig_watch/<week>.json, prints the flags
-    (a rerun within 6 hours resumes: it asks only for the accounts the hourly limit skipped; --fresh reads them all again)
+    python tools/ig_venue_watch.py [--week YYYY-MM-DD] [--fresh | --skipped]    writes data/ig_watch/<week>.json, prints the flags
+    (a rerun within 6 hours resumes: it asks only for the accounts the hourly limit skipped; --fresh reads them all again;
+    --skipped resumes at any age, for a week whose second run never happened)
 Needs TULSAGAYS_PAGE_ACCESS_TOKEN and IG_LOOKUP_ACCOUNT_ID in the environment. Personal accounts (code 110) are listed
 as unreadable; their posts need a browser. Accounts are read 8 to a call (field aliases), so ~60 calls a run; Meta's hourly limit is shared with Tulsa Gays, so on
 hitting it the rest are skipped and the run exits 2 (rerun after the hour).
@@ -73,7 +74,7 @@ FOLLOW_SOURCES = os.path.join(ROOT, "data", "ig_watch", "follow_sources.json")
 def follow_sources():
     """handle -> name for the Puerto Vallarta businesses and event groups that Out & About PV (@outandaboutpv) follows.
 
-    Added 2026-12-16. William: "make sure that we are adding all those events from all those people that PV is following
+    Added 2026-12-16. The owner: "make sure that we are adding all those events from all those people that PV is following
     on Instagram to our scrape". tools/ig_following.py reads the list, tools/ig_follow_sources.py keeps the business and
     creator accounts that are in or around Vallarta and writes data/ig_watch/follow_sources.json (local, gitignored).
     They are read at any queer level and flagged only when a caption names a date in the week, a standing weekly night or a
@@ -85,6 +86,21 @@ def follow_sources():
     import blocklist as BL  # 2026-12-23: a blocked venue's account is never scraped, even from an old file
     return {h: (v.get("name") or h) for h, v in d.get("watch", {}).items()
             if not BL.blocked({"user": h, "name": v.get("name"), "website": v.get("website")})}
+
+
+def last_skipped(wk):
+    """Handles the newest earlier run could not reach because of Meta's hourly limit."""
+    d = os.path.join(ROOT, "data", "ig_watch")
+    runs = sorted(f for f in (os.listdir(d) if os.path.isdir(d) else []) if re.fullmatch(r"\d{4}-\d\d-\d\d\.json", f) and f[:10] < wk)
+    if not runs:
+        return set()
+    if runs[-1] not in _LAST:
+        _LAST[runs[-1]] = {u["handle"] for u in json.load(open(os.path.join(d, runs[-1]), encoding="utf-8")).get("unreadable", [])
+                           if str(u.get("why", "")).startswith("skipped")}
+    return _LAST[runs[-1]]
+
+
+_LAST = {}
 
 
 def alias(i):
@@ -171,7 +187,7 @@ def main():
         try:
             prev = json.load(open(raw_path, encoding="utf-8"))
             age = dt.datetime.now() - dt.datetime.fromisoformat(prev["run_at"])
-            if age < dt.timedelta(hours=6):
+            if age < dt.timedelta(hours=6) or "--skipped" in sys.argv:
                 res = {h: v for h, v in prev["res"].items() if h in todo and not str(v.get("error", "")).startswith("skipped")}
                 print("resuming: %d accounts already read %d min ago, %d left to ask" % (len(res), age.seconds // 60, len(todo) - len(res)))
         except (ValueError, KeyError, OSError):
@@ -179,7 +195,9 @@ def main():
     directory = set(watch_list())
     left = [h for h in todo if h not in res]
     own = sorted(h for h in left if h in directory)
-    extra = sorted(h for h in left if h not in directory)
+    # Accounts the limit skipped in the last run go first. In plain alphabetical order the same tail (s to z: The Top, Villa
+    # Tita, Twisted Palms) was the part skipped every time the second run did not happen (2026-12-24).
+    extra = sorted((h for h in left if h not in directory), key=lambda h: (h not in last_skipped(wk), h))
     jobs = [(own[i:i + 8], MEDIA) for i in range(0, len(own), 8)] + [(extra[i:i + 8], MEDIA_FOLLOW) for i in range(0, len(extra), 8)]
     with cf.ThreadPoolExecutor(3) as ex:
         for part in ex.map(lambda j: look_many(*j), jobs):

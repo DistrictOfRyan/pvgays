@@ -3,7 +3,7 @@ look highly professional and very PV, use the images you made yesterday"). Exit 
 
   features  rendered page: papel picado across the hero, the seahorse mark in the top bar, the day's three picks,
             all nine of this week's cards in the gallery (each image file on disk), an apple-touch-icon
-  agenda    every scraped event is in the agenda; nothing is folded (William 2026-12-11: "I don't think we should have
+  agenda    every scraped event is in the agenda; nothing is folded (The owner 2026-12-11: "I don't think we should have
             the Show more and Show fewer on the site... it hides some events"), so the opening day shows every one of
             its events, All week shows the whole week, there is no fold button; search reaches across the whole week
   errors    no page errors or console errors at desktop (1440) or phone (390) width
@@ -89,8 +89,13 @@ def mode_agenda():
         await pg.click('.day-tab[data-d=""]')
         await pg.wait_for_timeout(300)
         out["all_week"] = await pg.evaluate(vis)
+        # A pick of this week from another day than the one the page opens on. It was the word "lenchas", a pick of the week
+        # of December 14, so this check could not pass in any later week (2026-12-24).
         await pg.click('.day-tab[data-d]:not([data-d=""])')
-        await pg.fill("#wq", "lenchas")
+        out["pick"] = await pg.evaluate("""() => { const d = document.querySelector('.day-tab[aria-selected=true]').dataset.d;
+            const li = [...document.querySelectorAll('[data-week-event][data-pick]')].find(x => x.dataset.d !== d);
+            const t = li && (li.querySelector('.title') || li); return t ? t.textContent.trim().split(/\\s+/).slice(0, 3).join(' ') : ''; }""")
+        await pg.fill("#wq", out["pick"] or "no pick on another day")
         await pg.wait_for_timeout(300)
         out["pick_found"] = await pg.evaluate("() => [...document.querySelectorAll('[data-week-event][data-pick]')].filter(li => li.offsetParent !== null).length")
         return out

@@ -1,6 +1,6 @@
 """Happy hours: when they start, when they end, and what the specials are (2026-12-11).
 
-William: "If you're going to have happy hours on the list, then you should say when they start, when they end, and what
+The owner: "If you're going to have happy hours on the list, then you should say when they start, when they end, and what
 the specials are." Before this, 17 of the 20 every-day happy hours said only "Happy Hour" and the week list showed a start
 time and nothing else.
 

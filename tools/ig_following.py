@@ -2,7 +2,7 @@
 """Read the full list of accounts one Instagram account follows, using the saved @pvgayslife session.
 
 Built 2026-12-16. Out & About PV (@outandaboutpv) follows the businesses and community groups that run events in
-Puerto Vallarta, and William asked for every one of them to be in the scrape. Instagram's JSON "friendships"
+Puerto Vallarta, and the owner asked for every one of them to be in the scrape. Instagram's JSON "friendships"
 endpoints answer 404 to a web session now (see social/ig_grow.py), so this does what a person does: open the
 profile, open its Following window and scroll it to the end. It only reads; it follows nobody.
 

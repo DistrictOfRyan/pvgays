@@ -118,7 +118,7 @@
   const wById = Object.fromEntries(WEEK.map((e) => [e.id, e]));
 
 
-  /* every list shows in full: no Show more / Show fewer (William, 2026-12-11: "it hides some events") */
+  /* every list shows in full: no Show more / Show fewer (The owner, 2026-12-11: "it hides some events") */
 
   /* ---------- stats: computed from the data, never typed in ---------- */
   const stat = (n, l) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`;
@@ -243,7 +243,7 @@
     const hosts = [...new Set(e.sources.map(host))];
     const title = e.url ? `<a class="title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(name)}</a>` : `<span class="title">${esc(name)}</span>`;
     return `<li class="ev" data-week-event data-d="${e.date}" data-c="${esc(e.category)}" data-s="${e.score}" data-r="${rank}" data-dr="${dayRank}"${e.pick ? " data-pick" : ""}
-      data-q="${esc([e.title, e.venue, e.neighborhood, e.description, e.line, CATS[e.category]].join(" ").toLowerCase())}">
+      data-q="${esc([e.title, name, e.venue, e.neighborhood, e.description, e.line, CATS[e.category]].join(" ").toLowerCase())}">
       ${timeBox(e.time_label)}
       <div title="${esc(CATS[e.category] || "")}">${e.pick ? `<span class="pick">${t("Event of the week", "Evento de la semana")}</span>` : ""}${title}${e.men_only ? ` <span class="mo">${t("Men only", "Solo hombres")}</span>` : ""}${e.projected ? ` <span class="mo proj" title="${t("Copied from an earlier week's listing; this week's is not out yet. Confirm with the venue", "Copiado de una semana anterior; la de esta semana aún no sale. Confírmalo con el lugar")}">${t("Past weeks' schedule, confirm", "Programa de semanas pasadas, confirma")}</span>` : ""}
         ${e.line ? `<p class="ln">${esc(e.line)}</p>` : ""}${e.hh ? `<div class="hhw"><b>${t("Happy hour", "Happy hour")} ${esc(e.hh.window)}</b>${e.hh.deal ? ` · ${esc(e.hh.deal)}` : ""}</div>` : ""}${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>

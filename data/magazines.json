@@ -1,0 +1,12 @@
+{
+ "gaypv": {
+  "read": 45,
+  "where": "https://gaypv.com/ (the edition's own post links the page reader)",
+  "read_on": "2026-12-24"
+ },
+ "outandabout": {
+  "read": 20263,
+  "where": "https://www.yumpu.com/user/outandaboutpv (open it in a browser; it refuses scripts)",
+  "read_on": "2026-12-24"
+ }
+}

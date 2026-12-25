@@ -1,6 +1,6 @@
 """One line per event: what it is and why you'd go, in English and Spanish (2026-12-11).
 
-William, looking at the week list: "You don't think we should have one-liners or a couple sentences about each event that
+The owner, looking at the week list: "You don't think we should have one-liners or a couple sentences about each event that
 explain what it is, are super sassy, and explain why you should go to it?" A row used to carry only a title and a venue,
 and a title like "Sundays Fundays" tells a newcomer nothing.
 
@@ -145,6 +145,20 @@ def key(e):
     return f"{t}|{re.sub(r'[^a-z0-9]+', ' ', _fold(e.get('venue'))).strip()}|{e.get('start_time') or ''}"
 
 
+def keys(e):
+    """Where this event's line may be saved, most specific first. A happy hour that ends at 7pm on Mondays and 9pm on other
+    days needs two lines; under one key each build wrote one over the other and six rows lost theirs (2026-12-24)."""
+    return ([key(e) + "|" + e["hh"]["window"]] if e.get("hh") else []) + [key(e)]
+
+
+def saved(e, cache, about):
+    """The first saved line for this event that still passes every rule."""
+    for k in keys(e):
+        c = cache.get(k)
+        if c and not problems(e, c.get("en"), c.get("es"), source_text(e, about)):
+            return c
+
+
 def source_text(e, about):
     return " ".join(str(x) for x in (e["title"], e.get("venue"), e.get("time_label"), e.get("price"), e.get("description"),
                                     about.get(e.get("venue", ""), ""), e.get("date", "")[8:10]) if x)
@@ -222,17 +236,16 @@ def attach(week, force=False, workers=8, batch=16, log=print):
     about = _about()
     todo, kept = [], 0
     for e in week:
-        k, src = key(e), source_text(e, about)
-        c = cache.get(k)
-        if c and not force and not problems(e, c.get("en"), c.get("es"), src):
+        c = None if force else saved(e, cache, about)
+        if c:
             e["line"], e["line_es"] = (price_norm(c[k], True, "US" if "USD" in str(e.get("price") or "") else "MX") for k in ("en", "es"))
             kept += 1
         else:
             todo.append(e)
     seen, uniq = set(), []
     for e in todo:  # the same weekly night on seven dates is written once
-        if key(e) not in seen:
-            seen.add(key(e))
+        if keys(e)[0] not in seen:
+            seen.add(keys(e)[0])
             uniq.append(e)
     wrote = dropped = 0
     reasons = {}
@@ -275,7 +288,7 @@ def attach(week, force=False, workers=8, batch=16, log=print):
                 if p:
                     retry.append((i, e, p))
                 else:
-                    cache[key(e)] = {"en": x["en"].strip(), "es": x["es"].strip(), "src": hashlib.md5(src.encode()).hexdigest()[:10]}
+                    cache[keys(e)[0]] = {"en": x["en"].strip(), "es": x["es"].strip(), "src": hashlib.md5(src.encode()).hexdigest()[:10]}
                     wrote += 1
             if retry:
                 note = ("\n\nSome of your last lines broke a rule (a number not in the listing, the wrong length, a banned "
@@ -296,13 +309,13 @@ def attach(week, force=False, workers=8, batch=16, log=print):
                         for r_ in p:
                             reasons[r_.split(":")[0]] = reasons.get(r_.split(":")[0], 0) + 1
                     else:
-                        cache[key(e)] = {"en": x["en"].strip(), "es": x["es"].strip(), "src": hashlib.md5(src.encode()).hexdigest()[:10]}
+                        cache[keys(e)[0]] = {"en": x["en"].strip(), "es": x["es"].strip(), "src": hashlib.md5(src.encode()).hexdigest()[:10]}
                         wrote += 1
             json.dump(dict(sorted(cache.items())), open(CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     for e in week:
-        if "line" not in e and key(e) in cache:
-            c = cache[key(e)]
-            if not problems(e, c.get("en"), c.get("es"), source_text(e, about)):
+        if "line" not in e:
+            c = saved(e, cache, about)
+            if c:
                 e["line"], e["line_es"] = (price_norm(c[k], True, "US" if "USD" in str(e.get("price") or "") else "MX") for k in ("en", "es"))
     have = sum(1 for e in week if e.get("line"))
     return f"lines {have}/{len(week)} (cached {kept}, new {wrote}, dropped {dropped}{' ' + json.dumps(reasons) if reasons else ''})"

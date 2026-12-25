@@ -740,7 +740,7 @@ def main():
                 r = dict(r, what=re.split(r"\s*\+\s*", r["what"])[0])
             hh.append(r)
         # The happy hours themselves come from data/happy_hours.json: a bar is listed only with a start, an end and a
-        # special a source names (William, 2026-12-11). The weekly list above still supplies the shows.
+        # special a source names (The owner, 2026-12-11). The weekly list above still supplies the shows.
         import happy as HHM
         hh = []
         for t in sorted(HHM.load(), key=lambda t: (t["start"], HHM.hm(t["end"]) or 1440, t["venue"])):

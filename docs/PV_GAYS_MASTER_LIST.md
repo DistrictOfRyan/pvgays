@@ -1,6 +1,6 @@
-# PV Gays master list (924 entries, built 2026-12-24)
+# PV Gays master list (934 entries, built 2026-12-24)
 
-## Bars & clubs (116)
+## Bars & clubs (119)
 
 - **Anónimo Video Bar** (5/5, deep cut) · Rodolfo Gómez 157 · Zona Romántica
   - When: Hours last posted: 4pm-2am
@@ -37,10 +37,11 @@
 - **Club 69** (5/5) · Lázaro Cárdenas 316 · Zona Romántica
   - Two-level strip club. GayPV calls it men-only, with some exceptions.
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
-- **Club Jets** (5/5, deep cut) · Basilio Badillo 330-B · Zona Romántica
+- **Club Jets** (5/5, deep cut) · Insurgentes 330, Act II plaza · Zona Romántica
   - When: Closed Tuesdays
-  - Sex-positive queer dance club from Jet De La Isla and ballroom figure Chaka Paradise, in the former Beefcakes space at Act II plaza. Its website domain has lapsed and its old Instagram handle is gone, so check it is open before you go. GayPV's bar guide (read 2026-12-12) calls it a men-only cruise club with themed nights, so the two sources disagree on who it is for.
-  - Sources: https://outandaboutpv.com/directory/club-jets/ https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/jet-de-la-isla-chaka-paradise-unleash-puerto-vallartas-most-daring-new-queer-nightlife-concept/
+  - Sex-positive queer dance club from Jet De La Isla in the former Beefcakes space. In September 2026 the owner was looking for a partner to run its nights. Both gay magazines still list it, so check it is open before you go.
+  - Own pages: https://www.clubjetsmx.com/
+  - Sources: https://outandaboutpv.com/club-jets-seeks-operating-investment-partner-for-upcoming-season/ https://outandaboutpv.com/directory/club-jets/ https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/jet-de-la-isla-chaka-paradise-unleash-puerto-vallartas-most-daring-new-queer-nightlife-concept/
 - **Daddies night at STUDS** (5/5) · Basilio Badillo 283 · Zona Romántica
   - When: Sundays at STUDS Bear Bar.
   - Sunday Daddies night at STUDS Bear & Leather Bar.
@@ -79,7 +80,7 @@
   - Own pages: https://industryclubpv.com https://www.instagram.com/industrynightclubpv/
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://gaypv.com/puerto-vallarta-gay-clubs/ https://www.gayguidevallarta.com/nightlife
 - **Industry Pop Room** (5/5) · Lázaro Cárdenas 258 · Zona Romántica
-  - When: Late night
+  - When: Monday to Wednesday 7pm to 3am, Thursday to Sunday 7pm to 4am; happy hour 7 to 11pm except special events
   - Separate pop-focused dance bar inside the Industry building.
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/
 - **Industry circuit nights at Industry Night Club** (5/5, unverified) · Lázaro Cárdenas 258 · Zona Romántica
@@ -152,6 +153,7 @@
 - **Sanctuary PV** (5/5) · Venustiano Carranza 239A (above Monzon Brewing Co.) · Zona Romántica
   - When: Regular entertainment on its outdoor terrace stage
   - New LGBTQ+ bar and club in the former Los Amigos space, grand opening Nov 14, 2025 with drag, a ball house and a live band. Owned by Tammy and Brad McCray of Portland.
+  - Own pages: https://www.instagram.com/sanctuarypv2/
   - Sources: https://outandaboutpv.com/sanctuary-pv-holds-grand-opening-a-bold-new-lgbtq-nightlife-destination/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **Santos & Pecadores Vallarta** (5/5) · 5 de Febrero 340 · Centro
   - Gay bar with open-door policy and creative mixology.
@@ -218,11 +220,11 @@
   - Trivia during happy hour.
   - Own pages: https://www.instagram.com/nachodaddypv/
   - Sources: https://www.gayguidevallarta.com/
-- **La Margarita** (4/5) · Lázaro Cárdenas 315 · Zona Romántica
-  - When: Happy hour 2-7pm
+- **La Margarita** (4/5) · Lázaro Cárdenas 257 · Zona Romántica
+  - When: 2pm to 3am; happy hour 2 to 7pm
   - Loud, classic cantina-style bar playing top 40 on the main strip.
   - Own pages: https://www.instagram.com/lacantinamargaritapv/
-  - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife
+  - Sources: https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife
 - **Malas Decisiones** (4/5) · Ignacio L. Vallarta 228, Local 9 (Plaza Romy) · Zona Romántica
   - When: Opened Mar 19, 2026; hours not published
   - Rebrand of Aloha Bar in Plaza Romy by Carlos Plascencia, with liter cocktails, raspados and tacos, plus monthly community workshops.
@@ -251,11 +253,11 @@
   - Small, friendly neighborhood bar.
   - Own pages: https://www.instagram.com/tommys_barpv/
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
-- **Tunnel Bar PV** (4/5) · Basilio Badillo 447 (corner of Jacarandas) · Zona Romántica
-  - When: Closed Wednesday, December 16 for the bar's holiday posada (its own Instagram post, Dec 10).
-  - Sleek craft-cocktail bar described as a new bar in town. Out & About lists it at the same address as The Social Club.
+- **Tunnel Bar PV** (4/5) · Basilio Badillo 447-A · Zona Romántica
+  - When: Evenings; check its Instagram for hours
+  - Sleek craft-cocktail bar at the east end of Basilio Badillo, and a stop on the East Emiliano bar crawl.
   - Own pages: https://www.instagram.com/tunnelbarpv/
-  - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
+  - Sources: https://outandaboutpv.com/east-emiliano-bar-crawl-returns-nov-19-with-six-stops/ https://gaypv.com/puerto-vallarta-gay-bars/ https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **Kooky Karaoke & Drinks** (3/5) · Lázaro Cárdenas 315-A · Zona Romántica
   - Karaoke bar below La Catrina Cantina, gay-friendly.
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
@@ -300,7 +302,8 @@
   - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3670.html https://www.gayguidevallarta.com/nightlife
 - **Shupi Shots** (3/5) · Lázaro Cárdenas 260, inside Plaza Romy · Zona Romántica
   - A small shot bar inside Plaza Romy on the main bar street, known for novelty shots and a social crowd.
-  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3652.html https://www.gayguidevallarta.com/nightlife
+  - Own pages: https://www.instagram.com/shupi.shots/
+  - Sources: https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://www.gayguidevallarta.com/info/N/listinfo_3652.html https://www.gayguidevallarta.com/nightlife
 - **LookOut Bar** (5/5, unverified) · Callejón de la Igualdad 214, Amapas · Amapas & Conchas Chinas
   - A gay rooftop bar on a hillside villa in Amapas with a small pool and views over Banderas Bay. Run by Gay Villas Puerto Vallarta; hosts drag and live music on some evenings.
   - Own pages: https://lookoutbar.com/
@@ -478,6 +481,21 @@
 - **Antropology** (5/5, closed) · Morelos 101 · Centro
   - Puerto Vallarta's first gay strip club, in the same spot on Morelos for 25 years. Closed in March 2026. In July 2026 its next-door neighbor, the Vallarta Gay+ Community Center, leased the space, doubling the center from 2,000 to 4,000 square feet.
   - Sources: https://outandaboutpv.com/vallarta-gay-community-center-to-expand-into-former-antropology-nightclub-space/ https://gaypv.com/places/gay-strip-club/antropology/
+- **Maestro's Piano Bar at Act2PV** (4/5) · Inside Act2PV, Basilio Badillo at Insurgentes 339 · Zona Romántica
+  - When: Show days 4 to 10pm. Monday open mic 7:30pm, Wednesday dueling pianos 9:15pm, Saturday Nightcap 9pm
+  - The piano bar inside the Act2PV theater, with no cover on its regular nights. Both local gay magazines still print its old name, Ovations.
+  - Own pages: https://act2pv.com/ https://www.instagram.com/act2pv/
+  - Sources: https://act2pv.com/ovations/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://gaypv.com/puerto-vallarta-gay-bars/
+- **Twisted Palms Rooftop Lounge** (3/5) · Ignacio L. Vallarta 228-18 · Zona Romántica
+  - When: Hours change with the season; check its Instagram
+  - Small rooftop lounge above Ignacio L. Vallarta, a relaxed spot for a drink up above the bar street.
+  - Own pages: https://www.instagram.com/twistedpalmspv/
+  - Sources: https://gaypv.com/places/gay-friendly-bars/twisted-palms-rooftop-lounge/
+- **El Tasting Room** (3/5) · 5 de Diciembre · Versalles & 5 de Diciembre
+  - When: Wednesday to Sunday 5pm to 1am
+  - Cocktail bar with more than 200 bottles of Mexican spirits and guided tequila, mezcal and raicilla tastings by booking. It hosts a Gay+ Mixer on May 18, 2027.
+  - Own pages: https://www.instagram.com/eltastingroom.mx/
+  - Sources: https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/ https://www.yumpu.com/en/document/view/71301796/fall-2026-issue-of-out-about-pv-magazine
 
 ## Shows, cabaret & live music (52)
 
@@ -627,10 +645,10 @@
   - Cabaret.
   - Sources: https://www.gayguidevallarta.com/calendar/shows
 - **Act2PV** (4/5) · Basilio Badillo / Insurgentes 339 · Zona Romántica
-  - When: Piano bar Saturday NIGHTCAP and Sunday open mic (late 2025 listing)
-  - Three-space theater complex with Broadway-style shows, a Red Room cabaret and a piano bar. One guide calls it less active recently.
-  - Own pages: https://act2pv.com
-  - Sources: https://www.tickettailor.com/events/act2pvtheatercabaret https://gaypv.com/puerto-vallarta-cabaret-and-theatre/
+  - When: Open on show days 4 to 10pm; shows most evenings, listed on its own calendar
+  - Three-space theater complex with Broadway-style shows, tributes, a small cabaret room and Maestro's Piano Bar.
+  - Own pages: https://act2pv.com/ https://www.instagram.com/act2pv/
+  - Sources: https://act2pv.com/ https://www.tickettailor.com/events/act2pvtheatercabaret https://gaypv.com/puerto-vallarta-cabaret-and-theatre/
 - **La Catrina Cantina** (4/5) · Lázaro Cárdenas 315B, 2nd floor · Zona Romántica
   - When: Nightly shows in season; check venue for schedule
   - Live music bar, Mexican cantina and cabaret, LGBT+ owned, everyone welcome. Singers, dancers and drag in mariachi, ranchera, cumbia and salsa shows; opened May 2020 by Juan Alvarado.
@@ -697,21 +715,21 @@
   - Own pages: https://www.teatrovallarta.com/musica/music-of-the-night
   - Sources: https://outandaboutpv.com/cellovocis-music-of-the-night-returns-to-teatro-vallarta/
 
-## Beaches & pool parties (57)
+## Beaches & pool parties (58)
 
 - **Bearadise Beach at Majahuitas** (5/5) · Majahuitas Beach Club, a private cove reached by boat (meet at La Chachalaca Bar, board at the Los Muertos pier) · Yelapa & boat-only beaches
   - When: Thursday January 28, 2027, boat at 3pm
   - All-inclusive, men-only, clothing-optional party at Majahuitas Beach Club, a private cove you can only reach by boat, with an open bar, food and DJs.
   - Own pages: https://bearadise.pages.dev/en/bearadise-beach
   - Sources: https://outandaboutpv.com/bearadise-beach-offers-new-all-inclusive-year-round-beach-retreat-for-bears/ https://bearadisemx.com/en/bearadise-beach https://bearadisemx.com/en/love-boat https://bearadisemx.com
-- **BeefDip FOAM Pool Party by Mad Bear** (5/5) · Zona Romántica
-  - When: Friday January 29, 2027
-  - Foam pool party during Bear Week.
-  - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
+- **Bearland Foam Pool Party (BeefDip)** (5/5) · Blue Chairs · Zona Romántica
+  - When: Friday, January 29, 2027, noon to 6pm
+  - Guadalajara's bear festival takes over the Blue Chairs pool for an afternoon of foam. BeefDip has another foam party there on Monday, January 25.
+  - Sources: https://beefdip.com/planned-events/ https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
 - **BeefDip Tidal Wave Fundraiser Pool Party** (5/5) · Francisco I. Madero 84 · Zona Romántica
-  - When: Thursday January 28, 2027, 12-6pm
-  - Bear Week fundraiser pool party at Hotel Delfin, Francisco I. Madero 84. Raises money for local charities; BeefDip says the party has raised over CA$145,000. Free for Dog Tag holders.
-  - Sources: https://outxout.com/event/beefdip-tidal-wave-fundraiser-pool-party-2027
+  - When: Thursday, January 28, 2027, noon to 7pm
+  - Bear Week's charity pool party at Hotel Delfin. BeefDip says its community has raised CA$160,000 for charity since 2000. Free with a Dog Tag.
+  - Sources: https://beefdip.com/planned-events/ https://outxout.com/event/beefdip-tidal-wave-fundraiser-pool-party-2027
 - **Blue Chairs Beach Club** (5/5) · Malecón y Almendro 4 (Blue Chairs Resort) · Zona Romántica
   - When: Daily 8am to 7pm
   - The original gay beach club on Los Muertos, started by the Blue Chairs hotel in the 1980s. Open to visitors, with a rooftop bar and pools at the resort.
@@ -803,7 +821,8 @@
 - **Ritmos Beach Cafe (Green Chairs)** (4/5) · Malecón 177 · Zona Romántica
   - When: Daily; hosts 'Rhythms on the Beach' during Bear Week
   - Beach cafe between Blue Chairs and Mantamar, a more laid-back option on the gay stretch of the sand.
-  - Sources: https://gaypv.com/blog/lgbt-travel/gay-beach-club-puerto-vallarta/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
+  - Own pages: https://ritmoscafe.com https://www.instagram.com/ritmosbeachcafe/
+  - Sources: https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://gaypv.com/blog/lgbt-travel/gay-beach-club-puerto-vallarta/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
 - **Sapphire Ocean Club** (3/5) · Malecón 1 · Zona Romántica
   - When: Day passes sold online
   - $400 MXN: pool, beach towel, showers, wifi, umbrella and a lounger or beach chair.
@@ -919,6 +938,11 @@
 - **Del Mar Yelapa** (4/5) · Yelapa & boat-only beaches
   - Beachfront club in Yelapa listed by the gay guide among its beach clubs.
   - Sources: https://www.gayguidevallarta.com/daylife
+- **Swell Beach Bar** (3/5) · Amapas 182 · Zona Romántica
+  - When: Daily 10am to 6pm
+  - Casual beach restaurant and bar by Los Muertos beach for breakfast, lunch and an afternoon drink. It hosts a Gay+ Mixer on March 23, 2027.
+  - Own pages: https://www.instagram.com/swell_beachbar/
+  - Sources: https://gaypv.com/places/beach-clubs/swell-beach-bar/ https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/ https://www.yumpu.com/en/document/view/71301796/fall-2026-issue-of-out-about-pv-magazine
 
 ## Stays & day passes (97)
 
@@ -1780,10 +1804,11 @@
   - When: Part of the Wednesday ArtWalk
   - Gallery opened in 2018 by David Brown and Santiago Redmond, a gay couple from Chicago known as the Art Boys. On the 2025 to 26 ArtWalk route.
   - Sources: https://outxout.com/venue/galeriabrownepuertovallarta https://outandaboutpv.com/photos-vallarta-artwalk-kicks-off-2025-2026-season/
-- **Galleria Dante** (4/5) · Basilio Badillo, restored colonial hacienda · Zona Romántica
-  - When: Meet the Artist Nights every other Friday, 6 to 9pm, from Oct 30, 2026 to Apr 16, 2027, free, no reservation (GayPV); GayPV says to confirm each date on the gallery's own calendar.
+- **Galleria Dante** (4/5) · Basilio Badillo 269 · Zona Romántica
+  - When: Monday to Friday 10am to 5pm, Saturday 10am to 2pm. Free Meet the Artist Nights 6 to 9pm on January 8 and 22, February 5 and 19, March 5 and 19, April 2 and 16, 2027
   - Long-running gallery on Basilio Badillo, described as gay-owned, with Di Vino Dante's wine and tapas in the same building.
-  - Sources: https://gaypv.com/event-calendar/arts-culture/meet-the-artist-night-at-galleria-dante/ https://outandaboutpv.com/antonio-barcena-headlines-meet-the-artists-at-galleria-dante/ https://outxout.com/venue/galleriadantepuertovallarta
+  - Own pages: https://www.galleriadante.com/
+  - Sources: https://www.yumpu.com/en/document/view/71301796/fall-2026-issue-of-out-about-pv-magazine https://gaypv.com/event-calendar/arts-culture/meet-the-artist-night-at-galleria-dante/ https://outandaboutpv.com/antonio-barcena-headlines-meet-the-artists-at-galleria-dante/ https://outxout.com/venue/galleriadantepuertovallarta
 - **La Gata Foro Bar** (4/5, deep cut) · Matamoros 869-A, near Allende · Centro
   - When: Event nights; check venue
   - Downtown cabaret and theater founded in 2015 by Coral Arroyo, with Spanish-language plays, stand-up, poetry and film, programmed mainly for Mexicans, tourists welcome. Hosted Conversatrans and the Noche de Lenchas anniversary.
@@ -1823,9 +1848,11 @@
 - **Kathleen Carrillo Galleries** (3/5) · Constitucion 325 / Olas Altas 509 · Zona Romántica
   - A fine art studio offering original paintings, giclee prints and painting workshops.
   - Sources: https://www.gayguidevallarta.com/info/N/listinfo_3033.html https://www.gayguidevallarta.com/art
-- **Galería Corsica** (2/5, unverified) · Guadalupe Sanchez 735 and Leona Vicario 230 · Centro
+- **Galería Corsica** (2/5) · Guadalupe Sanchez 756, and Emotions by Corsica at Leona Vicario 226 · Centro
+  - When: Monday to Saturday 10am to 8pm; open late on Wednesday ArtWalk nights
   - A gallery of Mexican contemporary art ranging from sensual to irreverent, with two locations in Centro.
-  - Sources: https://www.gayguidevallarta.com/info/N/listinfo_201.html https://www.gayguidevallarta.com/art
+  - Own pages: https://galeriacorsica.mx/ https://www.instagram.com/galeriacorsica/
+  - Sources: https://gaypv.com/places/arts-and-culture-2/emotions-by-corsica/ https://galeriacorsica.mx/ https://www.gayguidevallarta.com/info/N/listinfo_201.html https://www.gayguidevallarta.com/art
 - **Red Gate Gallery** (2/5, unverified) · Lázaro Cárdenas 288 · Zona Romántica
   - A gallery of handmade pottery, wall art and jewelry.
   - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2711.html https://www.gayguidevallarta.com/art
@@ -1925,7 +1952,7 @@
   - Twenty-three portraits by local artist Danyol León of the performers and personalities of Puerto Vallarta's LGBTQ+ scene, among them Ada Vox, Coco Montrese, Hedda Lettuce, Raja, Sherry Vine, Tina Burner and Varla Jean Merman. It is the first phase of a larger series.
   - Sources: https://outandaboutpv.com/danyol-leons-cabaret-vallarta-opens-at-coco-cabaret-lounge/
 
-## Food & brunch (186)
+## Food & brunch (191)
 
 - **Bistro Gallery at Casa Cúpula** (4/5, unverified) · Callejón de la Igualdad 129 · Amapas & Conchas Chinas
   - When: Breakfast, lunch, dinner
@@ -1952,11 +1979,12 @@
   - When: Breakfast and brunch
   - Gay-owned breakfast and brunch spot with outside seating and mixed clientele.
   - Sources: https://outandaboutpv.com/the-porch-serves-breakfast-with-a-side-of-puerto-vallarta-charm/ https://www.gayguidevallarta.com/info/Restaurants/listinfo_3248.html
-- **The Swedes Bar & Bistro** (4/5) · Zona Romántica
-  - Gay-owned international and Swedish bistro.
+- **The Swedes Bar & Bistro** (4/5) · Púlpito 154, at Olas Altas · Zona Romántica
+  - When: Happy hour noon to 5pm daily; lunch noon to 5pm Wednesday to Monday; dinner from 5pm
+  - Gay-owned international and Scandinavian bistro, open for 17 years on the corner of Olas Altas.
   - Own pages: http://www.theswedespv.com/ https://www.instagram.com/swedespv/
-  - Sources: https://gayguidevallarta.com/restaurants
-- **Trovasi Cafe** (4/5) · Zona Romántica
+  - Sources: https://theswedespv.com/ https://gayguidevallarta.com/restaurants
+- **Trovasi Cafe** (4/5) · Aquiles Serdan 265 · Zona Romántica
   - When: Breakfast and brunch
   - Gay-owned European-leaning cafe with a patio, serving breakfast, brunch and lunch.
   - Own pages: https://trovasipv.com https://www.instagram.com/trovasicafe/
@@ -2614,10 +2642,10 @@
   - Craft brewery and pub in the Zona Romántica.
   - Own pages: https://losmuertosbrewing.com https://instagram.com/losmuertosbrewing
   - Sources: https://gaypv.com/places/specialty-cuisine/los-muertos-brewing-company/ https://www.instagram.com/p/Dgp_TOyPd-q/
-- **Serrano's Meat House** (2/5, unverified) · Lázaro Cárdenas 155, Zona Romántica · Zona Romántica
+- **Serrano's Meat House** (2/5) · Lázaro Cárdenas 155, Zona Romántica · Zona Romántica
   - Steakhouse on Lázaro Cárdenas in the Zona Romántica. Not the same place as Serrano's Grill in Altavista.
   - Own pages: http://serranosmeathouse.restaurantwebexperts.com/
-  - Sources: https://gaypv.com/places/restaurant/serranos-meat-house-2/
+  - Sources: https://gaypv.com/blog/gaypv-magazine-45th-edition-winter-2026-2027/ https://gaypv.com/places/restaurant/serranos-meat-house-2/
 - **Barra Light Vallarta** (2/5, unverified) · Rodolfo Gómez 134, Zona Romántica · Zona Romántica
   - Restaurant and bar on Rodolfo Gómez in the Zona Romántica.
   - Own pages: http://barralight.restaurantwebexperts.com/
@@ -2650,6 +2678,30 @@
   - Grill restaurant on Hamburgo in Versalles.
   - Own pages: https://instagram.com/floriosvallarta
   - Sources: https://gaypv.com/places/meat-house/florios-versalles/ https://www.instagram.com/p/DgyXF5HQ4KJ/
+- **The Courtyard at The Tryst** (5/5) · Púlpito 138 · Zona Romántica
+  - When: Dinner, plus Sunday drag brunch at 11am and 1pm
+  - The open-air restaurant at the gay hotel The Tryst, and the room for its drag brunch, burlesque dinners and holiday menus.
+  - Own pages: https://trysthotels.com/ https://www.instagram.com/trysthotels/
+  - Sources: https://outandaboutpv.com/tryst-puerto-vallarta-plans-thanksgiving-christmas-and-new-years-eve-events/ https://outandaboutpv.com/2026-guide-to-holiday-dining-in-puerto-vallarta/
+- **Flavors of Swell** (3/5) · Púlpito 142-A · Zona Romántica
+  - When: Wednesday to Monday from 3pm, closed Tuesdays
+  - The dinner restaurant from the Swell Beach Bar team, with international cooking in the Zona Romántica. It hosts a Gay+ Mixer on May 4, 2027.
+  - Own pages: https://www.instagram.com/swell_beachbar/
+  - Sources: https://outandaboutpv.com/2026-guide-to-holiday-dining-in-puerto-vallarta/ https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/ https://www.yumpu.com/en/document/view/71301796/fall-2026-issue-of-out-about-pv-magazine
+- **Avida Market** (2/5) · Insurgentes 193, at Madero · Zona Romántica
+  - When: Each stall keeps its own hours
+  - Open-air food hall with about twenty stalls, from oysters to ramen to crepes, plus a full bar and a small stage for live music. It opened in July 2026.
+  - Sources: https://outandaboutpv.com/avida-market-offers-a-growing-mix-of-food-options-under-one-roof-in-zona-romantica/ https://outandaboutpv.com/evelina-makes-a-strong-first-impression-at-avida-market/
+- **ITA by La Tienda Grande** (4/5) · Viena 159, Versalles · Versalles & 5 de Diciembre
+  - When: Dinner daily 5 to 11pm; breakfast Saturday and Sunday 9am to 3pm
+  - Gay-owned restaurant in Versalles where chef Salvador Carrillo cooks his own modern Mexican menu, named for his grandmother.
+  - Own pages: https://www.instagram.com/ita_restaurant/
+  - Sources: https://outandaboutpv.com/ita-a-taste-of-chef-salvador-carrillo/ https://outandaboutpv.com/2026-guide-to-holiday-dining-in-puerto-vallarta/
+- **Purpose Indian Kitchen & Catering** (3/5) · Roma 193, Versalles · Versalles & 5 de Diciembre
+  - When: Tuesday to Sunday 5 to 10pm, closed Mondays
+  - North Indian cooking from New Delhi chef Mohnish Malhotra, who ran Rico Indian before this. Open since October 2026; it hosts a Gay+ Mixer on May 20, 2027.
+  - Own pages: https://purposepv.com https://www.instagram.com/purpose.pv/
+  - Sources: https://outandaboutpv.com/purpose-brings-the-flavors-and-traditions-of-northern-india-to-puerto-vallarta/ https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/
 
 ## Wellness (45)
 
@@ -2671,10 +2723,11 @@
   - Full-body waxing and grooming plus manicures and pedicures.
   - Own pages: https://waxpv.com
   - Sources: https://www.fresha.com/a/waxing4men-puerto-vallarta-francisca-rodriguez-336-a-dfwn1vtl https://gayguidevallarta.com/gymspa https://www.travelgay.com/puerto-vallarta-gay-massage-spas-wellness
-- **Hamam Turkish Boutique Spa** (3/5, unverified) · Lázaro Cárdenas 240 · Zona Romántica
+- **Hamam Turkish Boutique Spa** (3/5) · Lázaro Cárdenas 240 · Zona Romántica
   - When: By appointment; men-only, women-only or mixed sessions
   - Turkish bath spa with hamam rituals and massages. Gay friendly, with men-only sessions.
-  - Sources: https://gayguidevallarta.com/gymspa https://outxout.com/venue/hamamturkishboutiquespapuertovallarta
+  - Own pages: https://www.hamampv.com/
+  - Sources: https://www.hamampv.com/ https://gayguidevallarta.com/gymspa https://outxout.com/venue/hamamturkishboutiquespapuertovallarta
 - **The Fit Club** (3/5) · Ignacio L. Vallarta 130, Zona Romántica · Zona Romántica
   - A gym in the Zona Romántica with classes and short-term passes. Out x Out lists it as gay-friendly, and Mexico News Daily names it among the neighborhood's gyms.
   - Own pages: https://instagram.com/thefitclub.pv
@@ -3000,10 +3053,10 @@
   - Weekly peer support group for gay men aged 50 and over, with social time and discussion about aging as a gay man in Mexico, aimed partly at expats and immigrants. Organizer Al Jones, allisongjones@gmail.com, (323) 823-1948.
   - Sources: https://outandaboutpv.com/vallarta-gay-community-center-introduces-peer-support-group-for-older-gay-men/
 - **Gay+ Mixers (Out & About PV)** (5/5) · Rotating bars, hotels and galleries in Zona Romántica, Centro and Versalles · Versalles & 5 de Diciembre
-  - When: Tuesdays 6-8pm, Sept 29, 2026 to May 25, 2027; Dec 22 at Pool Club at Casa Cúpula, Dec 29 at Cheeky Lounge
-  - Free weekly social mixer rotating through bars and restaurants. Dec 8 The Red Door, Dec 15 a first look at The Connie (hosted by realtor Poncho Davalos), Jan 5 Lalo Karaoke Bar, Jan 12 Villa Seville, Jan 19 Bruma. Full venue list on the Out & About PV article.
+  - When: Most Tuesdays 6 to 8pm through June 1, 2027, with a few Thursdays added. Next: December 29 at Cheeky Lounge, January 5 at Lalo's, January 12 at Villa Seville, January 14 at Villa Linda
+  - Free weekly social mixer that moves around the city's bars, restaurants and galleries, a good first night if you came alone. Out & About PV publishes the full list of hosts through June 2027.
   - Own pages: https://www.instagram.com/outandaboutpv
-  - Sources: https://outandaboutpv.com/gay-mixers-mark-five-years-with-biggest-lineup-yet-36-mixers-15-new-venues/ https://visitpuertovallarta.com/events/puerto-vallarta-gay-mixers-2026
+  - Sources: https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/ https://outandaboutpv.com/gay-mixers-mark-five-years-with-biggest-lineup-yet-36-mixers-15-new-venues/ https://visitpuertovallarta.com/events/puerto-vallarta-gay-mixers-2026
 - **LGBTQ+ Game Night Group (Meetup)** (5/5) · Venue varies: La Catrina Cantina (Lázaro Cárdenas 315B) or the organizer's home in Cinco de Diciembre · Versalles & 5 de Diciembre
   - When: Friday evenings about every two weeks at La Catrina Cantina; registration 4:30pm, games start 5:15pm.
   - Board and party game social group on Meetup, open to LGBTQ+ people and allies.
@@ -3135,7 +3188,7 @@
   - Own pages: https://bearadisemx.com/en/tummy-tuesday https://www.instagram.com/bearadisemx/
   - Sources: https://bearadisemx.com/en/ https://www.gaytravel4u.com/event/bearadise-puerto-vallarta-bear-weekend/ https://bearadisemx.com/en/tummy-tuesday
 - **BeefDip Events (BeefDip Bear Week organizer)** (5/5) · Zona Romántica
-  - Organizer of BeefDip Bear Week, which calls itself the original bear week in Puerto Vallarta, founded 2002. The 2027 edition runs Jan 24 to 31 with Eagle PV as the newest official venue partner.
+  - Organizer of BeefDip Bear Week, which calls itself the original bear week in Puerto Vallarta, founded 2002. The 2027 edition runs Jan 23 to 31 with Eagle PV as the newest official venue partner.
   - Own pages: https://beefdip.com
   - Sources: https://beefdip.com https://www.gaytravel4u.com/event/beef-dip-puerto-vallarta/
 - **The Gay Passport (PV weekly events listings)** (3/5) · Zona Romántica
@@ -3281,7 +3334,7 @@
   - Mexico's national mental health and crisis line, free and confidential: 800 911 2000. It is not LGBTQ-specific.
   - Sources: https://findahelpline.com/countries/mx/topics/gender-sexual-identity
 
-## Charity & fundraisers (10)
+## Charity & fundraisers (11)
 
 - **Pride Pet Parade** (5/5) · Zona Romántica
   - When: Monday May 24, 2027, 6pm
@@ -3325,6 +3378,11 @@
   - When: Sold at the community center's office, where sales were set to start Nov 18, 2026
   - Fifteen Puerto Vallarta men, including top Mr. Vallarta contestants, in a 2027 calendar from Eventure Productions. Villa Tita paid for the production, so every peso goes to the Vallarta Gay+ Community Center.
   - Sources: https://outandaboutpv.com/men-of-tita-calendar-to-raise-money-for-vallarta-gay-community-center/
+- **Puppy Love Valentine Pet Parade** (4/5) · Parque Lázaro Cárdenas · Zona Romántica
+  - When: Thursday, February 11, 2027, 5:30pm
+  - Dress up the dog for a Valentine parade through Lázaro Cárdenas park. It is the second year, from the people behind the Pride Pet Parade, and donations go to local animal groups.
+  - Own pages: https://pvpetparade.com/
+  - Sources: https://pvpetparade.com/
 
 ## Pride, festivals & big weekends (40)
 
@@ -3348,11 +3406,11 @@
   - When: Jan 22 to 31, 2027.
   - Bear and fetish pool parties, playroom events, clothing-optional daytime parties at Cheeky Pool Club and a beach party at La Chachalaca. Buy tickets early.
   - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
-- **BeefDip Bear Week 2027** (5/5) · Venues include Blue Chairs, Mantamar, Casa Cúpula Pool Club, Cheeky · Zona Romántica
-  - When: Jan 23/24-31, 2027 (welcome party Sat Jan 23)
-  - The anchor bear week: socials at The Tryst rooftop and Blue Chairs, theme nights at CC Slaughters, and a Bear Street Block Party on Lázaro Cárdenas. Organized by Steve Buczek. Each organizer sells its own tickets.
-  - Own pages: https://outxout.com/event/beefdip-bear-week
-  - Sources: https://outxout.com/blog/beefdip-bear-week-2027 https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/ https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gayguidevallarta.com/calendar https://outxout.com/blog/gay-resorts-puerto-vallarta
+- **BeefDip Bear Week 2027** (5/5) · The Tryst, Blue Chairs, Hotel Delfin, CC Slaughters and Eagle PV · Zona Romántica
+  - When: Saturday, January 23 to Sunday, January 31, 2027
+  - The anchor bear week: pool parties at Blue Chairs and Hotel Delfin by day, theme nights at CC Slaughters, and a nightly takeover of the Eagle. A Dog Tag covers most of it; the boat day, the Tryst dinner and the drag brunch are extra. Organized by Steve Buczek.
+  - Own pages: https://beefdip.com/
+  - Sources: https://beefdip.com/planned-events/ https://outxout.com/blog/beefdip-bear-week-2027 https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/ https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gayguidevallarta.com/calendar https://outxout.com/blog/gay-resorts-puerto-vallarta
 - **Brawny Bear Weekend and Bearsgiving** (5/5) · Zona Romántica
   - When: Held Thanksgiving weekend each November; 2027 dates not yet announced.
   - Bear-focused Thanksgiving pool parties and nightlife.

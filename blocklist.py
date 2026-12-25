@@ -1,6 +1,6 @@
 """PV Gays venue blocklist (data/blocklist.json): venues the site and social accounts never list or repost.
 
-William, 2026-12-23: "make sure PV gays takes Spartacus out of everything." The scrapers re-pull every venue each
+The owner, 2026-12-23: "make sure PV gays takes Spartacus out of everything." The scrapers re-pull every venue each
 week, so removing rows by hand does not hold; every builder filters through keep() instead.
 
 A listing is DROPPED when an identity field (name, venue, address, links, id, handle, caption) names a blocked venue,
