@@ -11,3 +11,5 @@ The site is `docs/index.html`, rebuilt every Sunday by `run_week.py`:
 4. `build_site.py` and `build_cards.py` build the page and the nine social cards; `check_cards.py` re-reads every pick's own listing page before anything is published.
 
 `python run_week.py` builds and checks without publishing. `python run_week.py --publish` pushes `docs/` only when every check passes and the picks are final.
+
+Each new week is built on Sunday, waits on the branch `next-week`, and goes up at 11:10pm Puerto Vallarta time (.github/workflows/new-week.yml).
