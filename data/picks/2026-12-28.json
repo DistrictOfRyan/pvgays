@@ -1,0 +1,194 @@
+{
+ "week_start": "2026-12-28",
+ "status": "final",
+ "eotw": {
+  "id": "2026-12-30-21-00-the-palm-cabaret-and-bar-shangela-in-star-struck",
+  "title": "Shangela: Star Struck",
+  "pitch": "Shangela delivers a dazzling, larger-than-life cabaret at The Palm Cabaret & Bar, 9pm on December 30.",
+  "why": "The calendars we read list Star Struck on only two dates, December 16 and December 30, so this is the last chance of the run to see Shangela at The Palm."
+ },
+ "days": {
+  "2026-12-28": [
+   {
+    "id": "2026-12-28-17-00-the-palm-cabaret-and-bar-sol-rose-in-beyond-the-sea-and-beyond",
+    "title": "Sol Rose in Beyond the Sea... and Beyond!",
+    "venue": null,
+    "pitch": "Swing, jazz and Bobby Darin classics with a live band and dancers, so bring your dancing shoes.",
+    "top": true,
+    "rarity": "special: in no other week on the venue calendars we read, 1 night"
+   },
+   {
+    "id": "2026-12-28-19-00-la-catrina-cantina-lettuce-rejoice",
+    "venue": null,
+    "rarity": "",
+    "title": "Lettuce Rejoice!",
+    "pitch": "Hedda Lettuce brings bawdy Christmas songs, fresh comedy and live singing to La Catrina.",
+    "top": false
+   },
+   {
+    "id": "2026-12-28-17-00-coco-cabaret-levi-kreis-home-for-the-holidays",
+    "title": "Levi Kreis: Home for the Holidays",
+    "venue": null,
+    "pitch": "An intimate holiday concert from Tony Award winner Levi Kreis, one last night of it.",
+    "top": false,
+    "rarity": "limited: 2 dates: 2026-12-23, 2026-12-28"
+   }
+  ],
+  "2026-12-29": [
+   {
+    "id": "2026-12-29-21-00-the-palm-cabaret-and-bar-sherry-vine-dirty-blonde",
+    "title": "Sherry Vine: Dirty Blonde",
+    "venue": null,
+    "pitch": "Drag legend Sherry Vine, R-rated and strictly for adults, with musical parodies and sharp wit.",
+    "top": true,
+    "rarity": "special: in no other week on the venue calendars we read, 2 nights"
+   },
+   {
+    "id": "2026-12-29-17-00-coco-cabaret-ada-vox-music-speaks",
+    "title": "Ada Vox: Music Speaks",
+    "venue": null,
+    "pitch": "Intense ballads and pop hits from a voice the listing calls unparalleled in power.",
+    "top": false,
+    "rarity": "weekly show: in 15 weeks of the calendars we read"
+   },
+   {
+    "id": "2026-12-29-18-30-luna-lounge-crazy-senoritas-surviving-2026",
+    "venue": null,
+    "rarity": "",
+    "title": "Crazy Senoritas: Surviving 2026",
+    "pitch": "Luna Lounge's longest-running production returns with new costumes, comedy and audience interaction.",
+    "top": false
+   }
+  ],
+  "2026-12-30": [
+   {
+    "id": "2026-12-30-21-00-the-palm-cabaret-and-bar-shangela-in-star-struck",
+    "title": "Shangela in Star Struck",
+    "venue": null,
+    "pitch": "Shangela delivers a larger-than-life cabaret at The Palm, and she is only here two nights.",
+    "top": true,
+    "rarity": "limited: 2 dates: 2026-12-16, 2026-12-30"
+   },
+   {
+    "id": "2026-12-30-19-00-coco-cabaret-humans-bodies-within",
+    "title": "Humans: Bodies Within",
+    "venue": null,
+    "pitch": "High-precision dance, futuristic lighting and immersive soundscapes at Coco Cabaret.",
+    "top": false,
+    "rarity": "limited: 3 dates: 2026-12-16, 2026-12-23, 2026-12-30"
+   },
+   {
+    "id": "2026-12-30-19-30-act2pv-a-very-gaga-holiday",
+    "title": "A Very Gaga Holiday",
+    "venue": null,
+    "pitch": "Lady Gaga's biggest hits get festive holiday twists in a high-octane tribute at Act2PV.",
+    "top": false,
+    "rarity": "weekly show: Act2PV: ONLY 2 SHOWS REMAINING! WEDNESDAYS 7:30PM"
+   }
+  ],
+  "2026-12-31": [
+   {
+    "id": "2026-12-31-21-00-coco-cabaret-new-years-eve-with-levi-kreis",
+    "title": "New Year's Eve with Levi Kreis",
+    "venue": null,
+    "pitch": "A Tony winner at the piano: blues, soul, Broadway hits, all in one intimate New Year's Eve.",
+    "top": true,
+    "rarity": "special: in no other week on the venue calendars we read, 1 night"
+   },
+   {
+    "id": "2026-12-31-18-30-pool-club-pv-new-years-eve-2027-banquet-at-casa-cupula-nye-dinner-pv",
+    "title": "NYE Banquet at Casa Cupula",
+    "venue": null,
+    "pitch": "All-you-can-eat buffet of traditional dishes plus live entertainment at Pool Club PV.",
+    "top": false,
+    "rarity": "special: in no other week on the venue calendars we read, 1 night"
+   },
+   {
+    "id": "2026-12-31-17-00-vallarta-yacht-rentals-the-escandalo-lgbt-luxury-sunset-cruise",
+    "venue": null,
+    "rarity": "",
+    "title": "LGBT+ Luxury Sunset Cruise",
+    "pitch": "Three hours on the 48-foot yacht Escandalo out of Marina Vallarta, open bar and appetizers.",
+    "top": false
+   }
+  ],
+  "2027-01-01": [
+   {
+    "id": "2027-01-01-21-00-the-palm-cabaret-and-bar-sutton-lee-seymour-sasshole",
+    "title": "Sutton Lee Seymour: Sasshole",
+    "venue": null,
+    "pitch": "The queen of musical comedy returns to The Palm with an all-new, side-splitting show.",
+    "top": true,
+    "rarity": "weekly show: in 16 weeks of the calendars we read"
+   },
+   {
+    "id": "2027-01-01-23-00-la-catrina-cantina-diselo-a-la-drag",
+    "title": "Diselo a la Drag",
+    "venue": null,
+    "pitch": "Air the dirty laundry with drag, tequila and the greatest hits of Juan Gabriel.",
+    "top": false,
+    "rarity": "unproven: not on our list in any other week, and no season calendar covers it"
+   },
+   {
+    "id": "2027-01-01-20-00-blue-chairs-big-drag-show",
+    "venue": null,
+    "rarity": "",
+    "title": "Big Drag Show at Blue Chairs",
+    "pitch": "Free drag on the 8th-floor rooftop bar at Blue Chairs, glamour by the sea at 8pm.",
+    "top": false
+   }
+  ],
+  "2027-01-02": [
+   {
+    "id": "2027-01-02-11-00-burly-bottom-designs-meet-and-greet-coco-montrese",
+    "venue": null,
+    "rarity": "",
+    "title": "Meet and Greet: Coco Montrese",
+    "pitch": "Meet Drag Race star Coco Montrese at Burly Bottom Designs, 11am to noon, every Saturday.",
+    "top": true
+   },
+   {
+    "id": "2027-01-02-13-00-cheeky-pool-club-bearadise-monthly-pool-party",
+    "title": "Bearadise Monthly Pool Party",
+    "venue": null,
+    "pitch": "Men only and clothing optional at Cheeky Pool Club with a DJ and go-go bears.",
+    "top": false,
+    "rarity": "unproven: not on our list in any other week, and no season calendar covers it"
+   },
+   {
+    "id": "2027-01-02-21-00-coco-cabaret-mama-tits-and-the-underwires-sweet-release",
+    "title": "Mama Tits and The Underwires",
+    "venue": null,
+    "pitch": "Jazz, blues and anthems woven with hilarious true stories at Coco Cabaret.",
+    "top": false,
+    "rarity": "weekly show: in 19 weeks of the calendars we read"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "id": "2027-01-03-17-00-act2pv-joni-leonard-and-neil-oh-canada",
+    "title": "Joni, Leonard and Neil: Oh Canada!",
+    "venue": null,
+    "pitch": "Canadian duo FreePlay turn Joni, Leonard and Neil into a cappella with live-looped harmonies.",
+    "top": true,
+    "rarity": "limited: Act2PV: FEATURING FREEPLAY SUNDAYS DEC 27, JAN 3, JAN 10 5:00PM"
+   },
+   {
+    "id": "2027-01-03-21-00-the-palm-cabaret-and-bar-tynomi-banks-she-works-hard-for-the-money",
+    "title": "Tynomi Banks at The Palm",
+    "venue": null,
+    "pitch": "Tynomi Banks makes a triumphant return to The Palm with She Works Hard for The Money.",
+    "top": false,
+    "rarity": "weekly show: in 11 weeks of the calendars we read"
+   },
+   {
+    "id": "2027-01-03-17-00-coco-cabaret-don-t-cry-for-me-argentina",
+    "title": "Don't Cry for Me Argentina",
+    "venue": null,
+    "pitch": "Powerful live vocals and dramatic choreography to an iconic theatrical score at Coco Cabaret.",
+    "top": false,
+    "rarity": "limited: 3 dates: 2027-01-03, 2027-02-07, 2027-03-07"
+   }
+  ]
+ }
+}

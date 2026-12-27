@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25",
+ "built": "2026-12-27",
  "sources": [
   "thepalmcabaret.com",
   "coco-cabaret.com",
@@ -1090,6 +1090,19 @@
      ]
     },
     {
+     "date": "2027-01-02",
+     "time": "",
+     "time_label": "",
+     "title": "First Saturday of 2027 drag show with Mia Starr",
+     "venue": "CC Slaughter's",
+     "url": "https://www.instagram.com/p/DhROQsnEddX/",
+     "source": "instagram.com",
+     "dates": [
+      "2027-01-02"
+     ],
+     "times": []
+    },
+    {
      "date": "2027-01-03",
      "time": "17:00",
      "time_label": "5pm",
@@ -2107,7 +2120,7 @@
      ]
     }
    ],
-   "n_rows": 337
+   "n_rows": 338
   },
   {
    "ym": "2027-02",

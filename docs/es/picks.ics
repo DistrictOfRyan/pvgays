@@ -8,273 +8,276 @@ NAME:PV Gays: tres planes al día
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-12-21-18-00-the-red-door-bar-pv-the-red-bingo-with-wendy-warhol@pv
- gays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261222T000000Z
-SUMMARY:El bingo rojo con Wendy Warhol
-LOCATION:The Red Door Bar PV\, Hamburgo 156-C\, Puerto Vallarta
-DESCRIPTION:Nuestro favorito del día. Bingo drag conducido por Wendy Warho
- l\, con premios y cócteles de happy hour en The Red Door.\nhttps://pvgays
- .com/es/?e=1ndm413&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=1ndm413&utm_source=calendar&utm_medium=feed
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-21-21-00-the-palm-cabaret-and-bar-miss-conception-scream-kweeen
- @pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261222T030000Z
-SUMMARY:Miss Conception: Scream Kweeen
+UID:2026-12-28-17-00-the-palm-cabaret-and-bar-sol-rose-in-beyond-the-sea-an
+ d-beyond@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20261228T230000Z
+SUMMARY:Sol Rose en Beyond the Sea... and Beyond!
 LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
-DESCRIPTION:Miss Concepción convierte a los villanos icónicos del cine de
-  terror en comedia\, música y glamour.\nhttps://pvgays.com/es/?e=kw5fsc&u
- tm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=kw5fsc&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Nuestro favorito del día. Swing\, jazz y clásicos de Bobby Da
+ rin con banda en vivo y bailarines\, así que trae tus zapatos de baile.\n
+ https://pvgays.com/es/?e=5bas95&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=5bas95&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-21-17-00-coco-cabaret-musical-dreams-2-la-magia-de-disney-se-ha
- ce-realidad@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261221T230000Z
-SUMMARY:Musical Dreams 2: La Magia de Disney
-LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
- rto Vallarta
-DESCRIPTION:Cuentos y canciones de Disney por el joven talento de la escuel
- a de teatro musical de Coco. Para toda la familia.\nhttps://pvgays.com/es/
- ?e=lfpwf1&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=lfpwf1&utm_source=calendar&utm_medium=feed
+UID:2026-12-28-19-00-la-catrina-cantina-lettuce-rejoice@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20261229T010000Z
+SUMMARY:Lettuce Rejoice!
+LOCATION:La Catrina Cantina\, Lázaro Cárdenas 315B\, Puerto Vallarta
+DESCRIPTION:Hedda Lettuce trae canciones navideñas subidas de tono\, comed
+ ia fresca y canto en vivo a La Catrina.\nhttps://pvgays.com/es/?e=197g3qx&
+ utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=197g3qx&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-22-18-00-casa-cupula-gay-mixer-pool-club-at-casa-cupula@pvgays.
- com
-DTSTAMP:20261225T165901Z
-DTSTART:20261223T000000Z
-SUMMARY:Mixer Gay+ en el Pool Club
-LOCATION:Casa Cúpula\, Callejón de la Igualdad 129\, Puerto Vallarta
-DESCRIPTION:Nuestro favorito del día. Una noche festiva de bebidas\, conve
- rsación y comunidad junto a la alberca\, de 6 a 8pm.\nhttps://pvgays.com/
- es/?e=94p6wx&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=94p6wx&utm_source=calendar&utm_medium=feed
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-22-19-00-the-palm-cabaret-and-bar-sutton-lee-seymour-sasshole@p
- vgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261223T010000Z
-SUMMARY:Sutton Lee Seymour: Sasshole
-LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
-DESCRIPTION:Sutton Lee Seymour celebra 12 años conquistando Vallarta con v
- oz en vivo y actitud.\nhttps://pvgays.com/es/?e=i5cyix&utm_source=calendar
- &utm_medium=feed
-URL:https://pvgays.com/es/?e=i5cyix&utm_source=calendar&utm_medium=feed
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-22-20-30-studs-bear-and-leather-bar-tuesday-stripped-down-bingo
- -at-studs@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261223T023000Z
-SUMMARY:Bingo Stripped Down en STUDS
-LOCATION:STUDS Bear & Leather Bar\, Basilio Badillo 283\, Puerto Vallarta
-DESCRIPTION:Bingo drag en el bar de osos\, conducido por Tia Gloria\, con p
- remios de patrocinadores locales.\nhttps://pvgays.com/es/?e=11pkcxp&utm_so
- urce=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=11pkcxp&utm_source=calendar&utm_medium=feed
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-17-00-coco-cabaret-levi-kreis-home-for-the-holidays@pvgays.c
+UID:2026-12-28-17-00-coco-cabaret-levi-kreis-home-for-the-holidays@pvgays.c
  om
-DTSTAMP:20261225T165901Z
-DTSTART:20261223T230000Z
+DTSTAMP:20261227T184745Z
+DTSTART:20261228T230000Z
 SUMMARY:Levi Kreis: Home for the Holidays
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
  rto Vallarta
-DESCRIPTION:Nuestro favorito del día. Levi Kreis\, ganador del Tony\, cant
- a un concierto navideño íntimo en Coco Cabaret.\nhttps://pvgays.com/es/?
- e=1x1vimt&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=1x1vimt&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Un concierto navideño íntimo del ganador del Tony Levi Kreis\
+ , una última noche.\nhttps://pvgays.com/es/?e=eiqcf2&utm_source=calendar&
+ utm_medium=feed
+URL:https://pvgays.com/es/?e=eiqcf2&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-23-20-00-studs-bear-and-leather-bar-wednesday-underwear-night-a
- t-studs@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261224T030000Z
-SUMMARY:Miércoles de ropa interior en STUDS
-LOCATION:STUDS Bear & Leather Bar\, Basilio Badillo 283\, Puerto Vallarta
-DESCRIPTION:La Noche de Ropa Interior de los miércoles en Studs: tres piso
- s de música\, de 9pm a 3am.\nhttps://pvgays.com/es/?e=1hdduv0&utm_source=
- calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=1hdduv0&utm_source=calendar&utm_medium=feed
+UID:2026-12-29-21-00-the-palm-cabaret-and-bar-sherry-vine-dirty-blonde@pvga
+ ys.com
+DTSTAMP:20261227T184745Z
+DTSTART:20261230T030000Z
+SUMMARY:Sherry Vine: Dirty Blonde
+LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
+DESCRIPTION:Nuestro favorito del día. La leyenda drag Sherry Vine\, clasif
+ icación R y estrictamente para adultos\, con parodias musicales y humor m
+ ordaz.\nhttps://pvgays.com/es/?e=1svzgm3&utm_source=calendar&utm_medium=fe
+ ed
+URL:https://pvgays.com/es/?e=1svzgm3&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-23-19-30-act2pv-a-very-gaga-holiday@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261224T013000Z
-SUMMARY:A Very Gaga Holiday
-LOCATION:Act2PV\, Basilio Badillo\, Puerto Vallarta
-DESCRIPTION:Los mayores éxitos de Lady Gaga con giros festivos navideños 
- en un show de alto voltaje en Act2.\nhttps://pvgays.com/es/?e=1ipl3ya&utm_
- source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=1ipl3ya&utm_source=calendar&utm_medium=feed
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-24-19-00-coco-cabaret-hedda-lettuce-in-hedda-s-here@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261225T010000Z
-SUMMARY:Hedda Lettuce in Hedda's Here!
+UID:2026-12-29-17-00-coco-cabaret-ada-vox-music-speaks@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20261229T230000Z
+SUMMARY:Ada Vox: Music Speaks
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
  rto Vallarta
-DESCRIPTION:Nuestro favorito del día. El show unipersonal de Hedda Lettuce
-  mezcla 100% vocales en vivo\, ingenio mordaz y stand-up sin filtro.\nhttp
- s://pvgays.com/es/?e=1n4f13s&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=1n4f13s&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Baladas intensas y éxitos pop de una voz que el anuncio llama 
+ inigualable en potencia.\nhttps://pvgays.com/es/?e=lug41g&utm_source=calen
+ dar&utm_medium=feed
+URL:https://pvgays.com/es/?e=lug41g&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-24-20-00-blue-chairs-big-drag-show@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261225T020000Z
-SUMMARY:Gran show drag en Blue Chairs
-LOCATION:Blue Chairs\, Calle Malecón # 4\, Puerto Vallarta
-DESCRIPTION:Un show de drag gratis en el bar de la azotea del 8vo piso en B
- lue Chairs Resort\, de jueves a lunes a las 8pm.\nhttps://pvgays.com/es/?e
- =we8bey&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=we8bey&utm_source=calendar&utm_medium=feed
+UID:2026-12-29-18-30-luna-lounge-crazy-senoritas-surviving-2026@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20261230T003000Z
+SUMMARY:Crazy Senoritas: Surviving 2026
+LOCATION:Luna Lounge\, Av. México 27\, Centro\, Bucerías\, Puerto Vallart
+ a
+DESCRIPTION:La producción más longeva de Luna Lounge regresa con nuevos v
+ estuarios\, comedia e interacción con el público.\nhttps://pvgays.com/es
+ /?e=6cbi9b&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=6cbi9b&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-24-17-00-vallarta-yacht-rentals-the-escandalo-lgbt-luxury-sunse
+UID:2026-12-30-21-00-the-palm-cabaret-and-bar-shangela-in-star-struck@pvgay
+ s.com
+DTSTAMP:20261227T184745Z
+DTSTART:20261231T030000Z
+SUMMARY:Shangela in Star Struck
+LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
+DESCRIPTION:Nuestro favorito del día. Shangela entrega un cabaret fuera de
+  serie en The Palm\, y solo está aquí dos noches.\nhttps://pvgays.com/es
+ /?e=1k4jzto&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=1k4jzto&utm_source=calendar&utm_medium=feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-19-00-coco-cabaret-humans-bodies-within@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20261231T010000Z
+SUMMARY:Humans: Bodies Within
+LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
+ rto Vallarta
+DESCRIPTION:Danza de alta precisión\, iluminación futurista y paisajes so
+ noros inmersivos en Coco Cabaret.\nhttps://pvgays.com/es/?e=141vxiz&utm_so
+ urce=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=141vxiz&utm_source=calendar&utm_medium=feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-19-30-act2pv-a-very-gaga-holiday@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20261231T013000Z
+SUMMARY:A Very Gaga Holiday
+LOCATION:Act2PV\, Basilio Badillo\, Puerto Vallarta
+DESCRIPTION:Los mayores éxitos de Lady Gaga con toques navideños festivos
+  en un tributo de alto voltaje en Act2PV.\nhttps://pvgays.com/es/?e=1hfh15
+ s&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=1hfh15s&utm_source=calendar&utm_medium=feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-21-00-coco-cabaret-new-years-eve-with-levi-kreis@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20270101T030000Z
+SUMMARY:Nochevieja con Levi Kreis
+LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
+ rto Vallarta
+DESCRIPTION:Nuestro favorito del día. Un ganador del Tony al piano: blues\
+ , soul y éxitos de Broadway\, todo en una íntima Nochevieja.\nhttps://pv
+ gays.com/es/?e=9h8r8n&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=9h8r8n&utm_source=calendar&utm_medium=feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-18-30-pool-club-pv-new-years-eve-2027-banquet-at-casa-cupula
+ -nye-dinner-pv@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20270101T003000Z
+SUMMARY:Banquete de Año Nuevo en Casa Cúpula
+LOCATION:Pool Club PV\, Amapas\, Puerto Vallarta
+DESCRIPTION:Buffet todo lo que puedas comer de platillos tradicionales más
+  entretenimiento en vivo en Pool Club PV.\nhttps://pvgays.com/es/?e=g3om1i
+ &utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=g3om1i&utm_source=calendar&utm_medium=feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-17-00-vallarta-yacht-rentals-the-escandalo-lgbt-luxury-sunse
  t-cruise@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261224T230000Z
+DTSTAMP:20261227T184745Z
+DTSTART:20261231T230000Z
 SUMMARY:Crucero de lujo al atardecer LGBT+
 LOCATION:Vallarta Yacht Rentals\, the Escándalo\, Mástil 12\, Puerto Vall
  arta
-DESCRIPTION:Un crucero gay al atardecer de tres horas en un yate de 48 pies
- \, con barra libre y botanas.\nhttps://pvgays.com/es/?e=cpsr5q&utm_source=
- calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=cpsr5q&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Tres horas en el yate Escandalo de 48 pies saliendo de Marina V
+ allarta\, barra libre y botanas.\nhttps://pvgays.com/es/?e=1keovfe&utm_sou
+ rce=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=1keovfe&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-21-00-the-palm-cabaret-and-bar-chris-lopez-holiday-soul-nigh
- t@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261226T030000Z
-SUMMARY:Chris Lopez: Noche de soul navideña
-LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
-DESCRIPTION:Nuestro favorito del día. Soul\, R&B y blues en vivo con invit
- ados especiales\, en la noche de Navidad en el Palm.\nhttps://pvgays.com/e
- s/?e=vplmsd&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=vplmsd&utm_source=calendar&utm_medium=feed
+UID:2027-01-01-21-00-the-palm-cabaret-and-bar-sutton-lee-seymour-sasshole@p
+ vgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20270102T030000Z
+SUMMARY:Sutton Lee Seymour: Sasshole
+LOCATION:The Palm Cabaret & Bar\, Olas Altas 508\, Puerto Vallarta
+DESCRIPTION:Nuestro favorito del día. La reina de la comedia musical regre
+ sa a The Palm con un show totalmente nuevo y para morirse de risa.\nhttps:
+ //pvgays.com/es/?e=1fb0olc&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=1fb0olc&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-21-00-coco-cabaret-coco-s-in-control-the-janet-jackson-exper
- ience@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261226T030000Z
-SUMMARY:Coco's in Control: The Janet Jackson Experience
+UID:2027-01-01-23-00-la-catrina-cantina-diselo-a-la-drag@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20270102T050000Z
+SUMMARY:Diselo a la Drag
+LOCATION:La Catrina Cantina\, Lázaro Cárdenas 315B\, Puerto Vallarta
+DESCRIPTION:Saca los trapitos al sol con drag\, tequila y los grandes éxit
+ os de Juan Gabriel.\nhttps://pvgays.com/es/?e=ti5n0b&utm_source=calendar&u
+ tm_medium=feed
+URL:https://pvgays.com/es/?e=ti5n0b&utm_source=calendar&utm_medium=feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-20-00-blue-chairs-big-drag-show@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20270102T020000Z
+SUMMARY:Gran show drag en Blue Chairs
+LOCATION:Blue Chairs\, Calle Malecón # 4\, Puerto Vallarta
+DESCRIPTION:Show de drag gratis en el rooftop del 8vo piso de Blue Chairs\,
+  glamour frente al mar a las 8pm.\nhttps://pvgays.com/es/?e=xiyxpq&utm_sou
+ rce=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=xiyxpq&utm_source=calendar&utm_medium=feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-11-00-burly-bottom-designs-meet-and-greet-coco-montrese@pvga
+ ys.com
+DTSTAMP:20261227T184745Z
+DTSTART:20270102T170000Z
+SUMMARY:Meet and Greet: Coco Montrese
+LOCATION:Burly Bottom Designs\, Aquiles Serdán 265 D\, Puerto Vallarta
+DESCRIPTION:Nuestro favorito del día. Conoce a la estrella de Drag Race Co
+ co Montrese en Burly Bottom Designs\, de 11am a mediodía\, todos los sáb
+ ados.\nhttps://pvgays.com/es/?e=14krqdx&utm_source=calendar&utm_medium=fee
+ d
+URL:https://pvgays.com/es/?e=14krqdx&utm_source=calendar&utm_medium=feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-13-00-cheeky-pool-club-bearadise-monthly-pool-party@pvgays.c
+ om
+DTSTAMP:20261227T184745Z
+DTSTART:20270102T190000Z
+SUMMARY:Fiesta mensual en la alberca Bearadise
+LOCATION:Cheeky Pool Club\, Venustiano Carranza 527\, Puerto Vallarta
+DESCRIPTION:Solo hombres y ropa opcional en Cheeky Pool Club con DJ y osos 
+ go-go.\nhttps://pvgays.com/es/?e=1dc3m8a&utm_source=calendar&utm_medium=fe
+ ed
+URL:https://pvgays.com/es/?e=1dc3m8a&utm_source=calendar&utm_medium=feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-21-00-coco-cabaret-mama-tits-and-the-underwires-sweet-releas
+ e@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20270103T030000Z
+SUMMARY:Mama Tits and The Underwires
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
  rto Vallarta
-DESCRIPTION:Coco Montrese rinde tributo a Janet Jackson con rutinas de bail
- e y coreografía reinventada.\nhttps://pvgays.com/es/?e=c13g9j&utm_source=
- calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=c13g9j&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Jazz\, blues e himnos entretejidos con historias reales diverti
+ dísimas en Coco Cabaret.\nhttps://pvgays.com/es/?e=1nu5kry&utm_source=cal
+ endar&utm_medium=feed
+URL:https://pvgays.com/es/?e=1nu5kry&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-14-00-casa-cupula-temptation-pool-party@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261225T210000Z
-SUMMARY:Fiesta en la alberca Tentación
-LOCATION:Casa Cúpula\, Callejón de la Igualdad 133\, Puerto Vallarta
-DESCRIPTION:Una tarde para hombres en Casa Cupula Pool Club: DJs residentes
- \, con Alan Cabrera como anfitrión\, de 3 a 8pm.\nhttps://pvgays.com/es/?
- e=hvuq46&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=hvuq46&utm_source=calendar&utm_medium=feed
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-11-00-cheeky-pool-club-boxing-day-minus-the-boxers-festival-
- grand-finale@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261226T170000Z
-SUMMARY:Día de San Esteban\, sin los boxeadores
-LOCATION:Cheeky Pool Club\, Venustiano Carranza 527\, Puerto Vallarta
-DESCRIPTION:Nuestro favorito del día. La fiesta en la alberca clothing-opt
- ional que cierra el Making Spirits Wet Festival de cuatro días.\nhttps://
- pvgays.com/es/?e=1epeto8&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=1epeto8&utm_source=calendar&utm_medium=feed
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-21-00-act2pv-nightcap-piano-bar-with-mark-hartman@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261227T030000Z
-SUMMARY:Última copa con Mark Hartman
+UID:2027-01-03-17-00-act2pv-joni-leonard-and-neil-oh-canada@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20270103T230000Z
+SUMMARY:Joni\, Leonard and Neil: Oh Canada!
 LOCATION:Act2PV\, Basilio Badillo\, Puerto Vallarta
-DESCRIPTION:Noche de apertura: recién llegado de Nueva York y de vuelta en
-  las teclas\, con invitados sorpresa. Sin cover.\nhttps://pvgays.com/es/?e
- =252qyc&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=252qyc&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Nuestro favorito del día. El dúo canadiense FreePlay conviert
+ e a Joni\, Leonard y Neil en a cappella con armonías en vivo con loop.\nh
+ ttps://pvgays.com/es/?e=11dw0xq&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=11dw0xq&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-21-00-eagle-puerto-vallarta-red-room-disco-night@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261227T030000Z
-SUMMARY:Noche de disco en Red Room
-LOCATION:Eagle Puerto Vallarta\, Camichín 221\, Puerto Vallarta
-DESCRIPTION:Una fiesta de baile disco en el Red Rüm del Eagle\, con DJ Mat
- i.\nhttps://pvgays.com/es/?e=dwi7bu&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=dwi7bu&utm_source=calendar&utm_medium=feed
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-17-00-act2pv-joni-leonard-and-neil-oh-canada@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261227T230000Z
-SUMMARY:Joni\, Leonard & Neil: Oh Canada!
-LOCATION:Act2PV\, Basilio Badillo\, Puerto Vallarta
-DESCRIPTION:Nuestro favorito del día. Noche de apertura de tres: el dúo c
- anadiense FreePlay canta a Joni Mitchell\, Leonard Cohen y Neil Young.\nht
- tps://pvgays.com/es/?e=106qbcr&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=106qbcr&utm_source=calendar&utm_medium=feed
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-21-00-the-palm-cabaret-and-bar-tynomi-banks-she-works-hard-f
+UID:2027-01-03-21-00-the-palm-cabaret-and-bar-tynomi-banks-she-works-hard-f
  or-the-money@pvgays.com
-DTSTAMP:20261225T165901Z
-DTSTART:20261228T030000Z
-SUMMARY:Tynomi Banks: She Works Hard for the Money
+DTSTAMP:20261227T184745Z
+DTSTART:20270104T030000Z
+SUMMARY:Tynomi Banks en The Palm
 LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
-DESCRIPTION:La drag queen de Drag Race Tynomi Banks trae a sus bailarines\,
-  The Velvet Boys\, y alta moda a Palm.\nhttps://pvgays.com/es/?e=34qs86&ut
- m_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=34qs86&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Tynomi Banks hace un regreso triunfal a The Palm con She Works 
+ Hard for The Money.\nhttps://pvgays.com/es/?e=1f724v7&utm_source=calendar&
+ utm_medium=feed
+URL:https://pvgays.com/es/?e=1f724v7&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-27-11-00-casa-cupula-big-gay-drag-brunch-at-pool-club-pv@pvgays
- .com
-DTSTAMP:20261225T165901Z
-DTSTART:20261227T170000Z
-SUMMARY:Brunch drag Big Gay en Pool Club PV
-LOCATION:Casa Cúpula\, #129 Callejón de la Igualdad\, Puerto Vallarta
-DESCRIPTION:El brunch de drag de los domingos en Pool Club PV by Casa Cupul
- a Gay+ Resort es de 11am a 2pm.\nhttps://pvgays.com/es/?e=12yznz3&utm_sour
+UID:2027-01-03-17-00-coco-cabaret-don-t-cry-for-me-argentina@pvgays.com
+DTSTAMP:20261227T184745Z
+DTSTART:20270103T230000Z
+SUMMARY:Don't Cry for Me Argentina
+LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
+ rto Vallarta
+DESCRIPTION:Voces en vivo potentes y coreografía dramática con un score t
+ eatral icónico en Coco Cabaret.\nhttps://pvgays.com/es/?e=lyucir&utm_sour
  ce=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=12yznz3&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=lyucir&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
