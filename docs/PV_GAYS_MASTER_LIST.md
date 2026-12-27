@@ -1,4 +1,4 @@
-# PV Gays master list (934 entries, built 2026-12-27)
+# PV Gays master list (934 entries, built 2026-12-25)
 
 ## Bars & clubs (119)
 
@@ -1972,7 +1972,7 @@
   - When: Breakfast to lunch
   - Healthy bowls, sandwiches and comfort food from a gay- and lesbian-owned cafe.
   - Sources: https://gayguidevallarta.com/restaurants
-- **The Grill by Banana Factory** (4/5) · Zona Romántica
+- **The Grill by Banana Factory** (4/5, unverified) · Zona Romántica
   - Gay-owned casual grill serving burgers, sandwiches, nachos and wings.
   - Sources: https://gayguidevallarta.com/restaurants
 - **The Porch Cafe** (4/5) · Zona Romántica
@@ -3259,7 +3259,7 @@
 - **Centro Cultural Vallartense** (3/5, unverified) · Aquiles Serdan 437 (Isla Rio Cuale #33) · Zona Romántica
   - Local cultural forum on the Rio Cuale island, more than three decades old, now being restored by volunteer artists. Gay friendly.
   - Sources: https://www.gayguidevallarta.com//info/Z/listinfo_3007.html
-- **Los Mangos Library Cultural Center** (3/5) · Av. Francisco Villa 1001 · Pitillal & east
+- **Los Mangos Library Cultural Center** (3/5, unverified) · Av. Francisco Villa 1001 · Pitillal & east
   - When: Friday art and craft market
   - Library opened in 1996 that runs classes and a Friday art and craft market. Gay friendly.
   - Own pages: http://www.bibliotecalosmangos.com/
