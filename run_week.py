@@ -2,7 +2,8 @@
 
   python run_week.py              scrape all three lanes, merge, draft picks if none exist, build site + cards, run checks
   python run_week.py --no-scrape  rebuild from the data already on disk (after editing data/picks/<monday>.json)
-  python run_week.py --publish    also commit docs/ and push it to GitHub Pages, only if every check passed
+  python run_week.py --publish    also commit docs/ and push it, only if every check passed. A week that has not started goes
+                                  to the branch next-week, and .github/workflows/new-week.yml puts it up at 11:10pm on Sunday
 
 Week: the Monday after today in Puerto Vallarta, or PV_WEEK_START=YYYY-MM-DD / --start YYYY-MM-DD.
 Logs go to logs/<monday>/. Exit code 0 only when every check passed.
@@ -121,6 +122,11 @@ def main():
     return 0
 
 
+def where(today=None):
+    """main once the week has started, next-week before that: on 2026-12-27 a noon build took Sunday night off the site."""
+    return "main" if START <= (today or WK.today_pv()).isoformat() else "next-week"
+
+
 def publish():
     # the cards live in docs/cards/ so the site can show this week's deck; PNGs only, the HTML stays local
     dst = os.path.join(HERE, "docs", "cards")
@@ -141,11 +147,13 @@ def publish():
     subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json", "data/i18n", "data/ahead.json",
                            "data/seen", "data/act2_season.json", "data/special_checks.json"], cwd=HERE)
     if subprocess.call(["git", "diff", "--cached", "--quiet"], cwd=HERE) == 0:
-        print("nothing changed since the last publish")
-        return 0
-    subprocess.check_call(["git", "commit", "-q", "-m", "Week of %s\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" % WK.label()], cwd=HERE)
-    subprocess.check_call(["git", "push", "-q", "origin", "HEAD:main"], cwd=HERE)
-    print("published:", subprocess.check_output(["git", "rev-parse", "--short", "HEAD"], cwd=HERE).decode().strip())
+        print("nothing changed since the last build")
+    else:
+        subprocess.check_call(["git", "commit", "-q", "-m", "Week of %s\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" % WK.label()], cwd=HERE)
+    branch = where()
+    subprocess.check_call(["git", "push", "-q", "origin", "HEAD:refs/heads/" + branch], cwd=HERE)
+    print("published:" if branch == "main" else "waiting on next-week, goes up Sunday 11:10pm:",
+          subprocess.check_output(["git", "rev-parse", "--short", "HEAD"], cwd=HERE).decode().strip())
     return 0
 
 
