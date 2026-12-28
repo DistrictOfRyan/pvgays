@@ -8,6 +8,7 @@
 Week: the Monday after today in Puerto Vallarta, or PV_WEEK_START=YYYY-MM-DD / --start YYYY-MM-DD.
 Logs go to logs/<monday>/. Exit code 0 only when every check passed.
 """
+import datetime as dt
 import json
 import os
 import shutil
@@ -127,6 +128,13 @@ def where(today=None):
     return "main" if START <= (today or WK.today_pv()).isoformat() else "next-week"
 
 
+def wait_minutes(now=None):
+    """How long GitHub should hold the waiting week: until 3 minutes before 11:10pm on the Sunday before it. new-week.yml
+    waits out the rest to the second. GitHub allows 0 to 43,200 minutes."""
+    up = dt.datetime.combine(dt.date.fromisoformat(START), dt.time(23, 10), WK.PV_TZ) - dt.timedelta(days=1)
+    return min(43200, max(0, int((up - (now or dt.datetime.now(WK.PV_TZ))).total_seconds() // 60) - 3))
+
+
 def publish():
     # the cards live in docs/cards/ so the site can show this week's deck; PNGs only, the HTML stays local
     dst = os.path.join(HERE, "docs", "cards")
@@ -151,6 +159,10 @@ def publish():
     else:
         subprocess.check_call(["git", "commit", "-q", "-m", "Week of %s\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" % WK.label()], cwd=HERE)
     branch = where()
+    if branch == "next-week":  # the push below starts the run that puts it up, so the timer is set first
+        subprocess.check_call(["gh", "api", "-X", "PUT", "repos/{owner}/{repo}/environments/new-week", "-F",
+                               "wait_timer=%d" % wait_minutes(), "--silent"], cwd=HERE)
+        print("GitHub holds it for", wait_minutes(), "minutes")
     subprocess.check_call(["git", "push", "-q", "origin", "HEAD:refs/heads/" + branch], cwd=HERE)
     print("published:" if branch == "main" else "waiting on next-week, goes up Sunday 11:10pm:",
           subprocess.check_output(["git", "rev-parse", "--short", "HEAD"], cwd=HERE).decode().strip())
