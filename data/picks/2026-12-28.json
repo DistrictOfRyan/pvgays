@@ -36,19 +36,11 @@
   ],
   "2026-12-29": [
    {
-    "id": "2026-12-29-21-00-the-palm-cabaret-and-bar-sherry-vine-dirty-blonde",
-    "title": "Sherry Vine: Dirty Blonde",
-    "venue": null,
-    "pitch": "Drag legend Sherry Vine, R-rated and strictly for adults, with musical parodies and sharp wit.",
-    "top": true,
-    "rarity": "special: in no other week on the venue calendars we read, 2 nights"
-   },
-   {
     "id": "2026-12-29-17-00-coco-cabaret-ada-vox-music-speaks",
     "title": "Ada Vox: Music Speaks",
     "venue": null,
     "pitch": "Intense ballads and pop hits from a voice the listing calls unparalleled in power.",
-    "top": false,
+    "top": true,
     "rarity": "weekly show: in 15 weeks of the calendars we read"
    },
    {
@@ -58,6 +50,14 @@
     "title": "Crazy Senoritas: Surviving 2026",
     "pitch": "Luna Lounge's longest-running production returns with new costumes, comedy and audience interaction.",
     "top": false
+   },
+   {
+    "id": "2026-12-29-21-00-the-palm-cabaret-and-bar-ariana-grande-tribute-starring-patriz",
+    "title": "Ariana Grande: Tribute Starring Patriz",
+    "venue": null,
+    "pitch": "Patriz brings Ariana Grande's powerful voice to the cabaret stage.",
+    "top": false,
+    "rarity": "weekly show: in 7 weeks of the calendars we read"
    }
   ],
   "2026-12-30": [

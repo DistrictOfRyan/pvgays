@@ -1,4 +1,4 @@
-# PV Gays master list (934 entries, built 2026-12-27)
+# PV Gays master list (933 entries, built 2026-12-28)
 
 ## Bars & clubs (119)
 
@@ -497,7 +497,7 @@
   - Own pages: https://www.instagram.com/eltastingroom.mx/
   - Sources: https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/ https://www.yumpu.com/en/document/view/71301796/fall-2026-issue-of-out-about-pv-magazine
 
-## Shows, cabaret & live music (52)
+## Shows, cabaret & live music (51)
 
 - **ABBA: Golden at The Palm Cabaret & Bar** (5/5) · Zona Romántica
   - When: Mondays 5pm
@@ -602,10 +602,6 @@
 - **Sargento: Biggest Broadway Sing Along at The Palm Cabaret & Bar** (5/5) · Zona Romántica
   - When: Wednesdays 7pm
   - Broadway singalong.
-  - Sources: https://www.gayguidevallarta.com/calendar/shows
-- **Sherry Vine: Dirty Blonde at The Palm Cabaret & Bar** (5/5) · Zona Romántica
-  - When: Tuesdays 9pm (Dec 1, 8, 29)
-  - Drag comedy cabaret.
   - Sources: https://www.gayguidevallarta.com/calendar/shows
 - **Sunday Drag Brunch at STUDS Bear & Leather Bar** (5/5, unverified) · Basilio Badillo · Zona Romántica
   - When: Sundays 10:30am-2:30pm
