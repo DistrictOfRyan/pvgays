@@ -1,18 +1,32 @@
-# Puts the new week on pvgays.com late Sunday night. The week is built and checked on Sunday and waits on the branch
-# "next-week", so this week's listings stay up through Sunday. Runs here, so it does not depend on anyone's computer.
+# Puts the new week on pvgays.com at 11:10pm Sunday, Puerto Vallarta time. The week is built and checked on Sunday and
+# waits on the branch "next-week", so this week's listings stay up through Sunday. Runs here, so it needs nobody's computer.
+#
+# Pushing next-week starts this run. run_week.py first sets the wait timer on the environment "new-week", so the run holds
+# until just before 11:10pm. The schedule is only a late backup: it can start hours late, and GitHub ran none of its three
+# tries on the night of 2026-12-27.
 name: Put the new week up
 on:
-  schedule: # 11:10pm Sunday in Puerto Vallarta, then two later tries in case one is dropped
-    - cron: "10 5 * * 1"
-    - cron: "10 7 * * 1"
+  push:
+    branches: [next-week]
+  schedule:
     - cron: "10 9 * * 1"
   workflow_dispatch:
 permissions:
   contents: write
   pages: write
-concurrency: new-week
+concurrency:
+  group: new-week
+  cancel-in-progress: true # a second build on Sunday replaces the first one's wait
 jobs:
+  wait:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    environment: new-week
+    steps:
+      - run: date -u
   switch:
+    needs: wait
+    if: ${{ !cancelled() && needs.wait.result != 'failure' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -26,5 +40,10 @@ jobs:
           if ! git rev-parse -q --verify origin/next-week; then echo "no week is waiting"; exit 0; fi
           if git merge-base --is-ancestor origin/next-week HEAD; then echo "already up"; exit 0; fi
           if ! git merge-base --is-ancestor HEAD origin/next-week; then echo "main has changes the new week does not have"; exit 1; fi
+          monday=$(git show origin/next-week:data/week_events.json | jq -r '[.[].date] | min')
+          left=$(( $(date -u -d "$monday 05:10" +%s) - $(date +%s) )) # 05:10 UTC is 11:10pm the night before
+          if [ "$left" -gt 18000 ]; then echo "too early: the week of $monday goes up in $((left / 60)) minutes"; exit 1; fi
+          if [ "$left" -gt 0 ]; then echo "waiting $left seconds"; sleep "$left"; fi
           git push origin origin/next-week:refs/heads/main
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          echo "the week of $monday is up"
