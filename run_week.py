@@ -159,6 +159,10 @@ def publish():
     else:
         subprocess.check_call(["git", "commit", "-q", "-m", "Week of %s\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" % WK.label()], cwd=HERE)
     branch = where()
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=HERE, text=True).strip()
+    if subprocess.check_output(["git", "ls-remote", "origin", "refs/heads/" + branch], cwd=HERE, text=True).startswith(head):
+        print("already on", branch)  # GitHub is holding this same build: a new timer could end that wait early
+        return 0
     if branch == "next-week":  # the push below starts the run that puts it up, so the timer is set first
         subprocess.check_call(["gh", "api", "-X", "PUT", "repos/{owner}/{repo}/environments/new-week", "-F",
                                "wait_timer=%d" % wait_minutes(), "--silent"], cwd=HERE)
