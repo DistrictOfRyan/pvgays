@@ -1,9 +1,9 @@
 {
- "raw": 901,
- "kept": 438,
+ "raw": 909,
+ "kept": 440,
  "promo_or_not_queer": 253,
- "merged_duplicates": 145,
- "hh_incomplete": 26,
+ "merged_duplicates": 151,
+ "hh_incomplete": 25,
  "drops": {
   "aggregators: moved to the weekday its own title names (kept)": 1,
   "aggregators: no queer basis": 3,
@@ -20,19 +20,19 @@
   "ggv: promo category Restaurant Special": 6,
   "research: outside week": 4,
   "venues: booking page for a day pass, not an event": 6,
-  "merged duplicate across sources": 144,
+  "merged duplicate across sources": 150,
   "venue profile page on a night its real shows are listed": 14,
-  "untimed listing of a show the venue dates on another night": 2,
+  "untimed listing of a show the venue dates on another night": 3,
   "listing on a night the venue's own calendar leaves that show out": 5,
   "(kept) start time taken from the listing's own from-to text": 1,
   "(kept) start time taken from the listing's own text": 17,
-  "(kept) start time taken from the title": 2,
+  "(kept) start time taken from the title": 1,
   "online only, not in Puerto Vallarta": 1,
   "merged duplicate: same venue and night within 15 minutes": 1,
   "(kept) start time taken from the venue's own page": 1,
   "daily low-scored tour or class listed once": 0,
   "happy hour: happy hour with no special named": 8,
-  "happy hour: happy hour with no end time": 14,
+  "happy hour: happy hour with no end time": 13,
   "happy hour: off for the bar's special event that night": 4
  }
 }
