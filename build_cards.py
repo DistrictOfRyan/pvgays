@@ -30,7 +30,6 @@ if not PFILE:
 # (id, display title or None, venue line or None, pitch, top pick)
 PICKS = {d: [(p["id"], p.get("title"), p.get("venue"), p["pitch"], bool(p.get("top"))) for p in rows]
          for d, rows in PFILE["days"].items()}
-FESTIVE = any(d.month == 12 or (d.month == 1 and d.day <= 6) for d in WK.window())  # papel picado season
 
 # plain words that read as a ladder without a key, the same as the site (2026-12-11: "Bien queer" and "Abierto" needed one)
 TIERS = ([(5, "Totalmente gay"), (4, "Mayoría queer"), (3, "Amigable LGBT+"), (2, "Público mixto"), (1, "No es queer")]
@@ -86,10 +85,13 @@ def best_source(e):  # the venue's own page when there is one, else the first li
     return (own or e["sources"])[0]
 
 
-def papel(seed):
-    """A string of papel picado across the top: pink and cream flags with cut-out stars and a zigzag band. Holiday season only."""
-    if not FESTIVE:
-        return '<svg class="papel" viewBox="0 0 1080 130" aria-hidden="true"></svg>'
+def papel(seed, day=None):
+    """A string of papel picado across the top: pink and cream flags with cut-out stars and a zigzag band. December only;
+    from December 26 to January 3 the flags spell the new year between firework bursts. A day's card goes by its own date."""
+    season = WK.season(day) if day else WK.week_season()
+    if not season:
+        return '<svg class="papel" viewBox="0 0 1080 130" aria-hidden="true" data-season=""></svg>'
+    yr = str(WK.new_year(day or WK.window()[3]))
     n, W = 12, 1080
     sag = lambda x: 16 + 22 * (1 - ((x / W) * 2 - 1) ** 2)  # the string droops in the middle
     flags = []
@@ -103,11 +105,17 @@ def papel(seed):
         star = (f'<rect x="{cx - 10:.1f}" y="{cy - 10:.1f}" width="20" height="20"/>'
                 f'<rect x="{cx - 10:.1f}" y="{cy - 10:.1f}" width="20" height="20" transform="rotate(45 {cx:.1f} {cy:.1f})"/>')
         dots = "".join(f'<circle cx="{cx + dx:.1f}" cy="{cy:.1f}" r="2.6"/>' for dx in (-fw * .38, fw * .38))
+        burst = season == "new-year" and i % 6 in (0, 5)
+        if burst:
+            star, dots = WK.burst(cx, cy + 2, 20, "#0b0a0f"), ""
+        elif season == "new-year":
+            star, dots = (f'<text x="{cx:.1f}" y="{cy + 21:.1f}" text-anchor="middle" font-family="Anton,Impact,sans-serif" '
+                          f'font-size="42">{yr[i % 6 - 1]}</text>'), ""
         edge = " ".join(f"L{x0 + fw * k / 8:.1f},{y0 + fh - (6 if k % 2 else 0):.1f}" for k in range(8, -1, -1))
         flags.append(f'<g><path d="M{x0:.1f},{y0:.1f} L{x0 + fw:.1f},{y0:.1f} {edge} Z" fill="{col}" fill-opacity=".92"/>'
-                     f'<g fill="#0b0a0f">{zig}{star}{dots}</g><circle cx="{cx:.1f}" cy="{cy:.1f}" r="4.5" fill="{col}"/></g>')
+                     f'<g fill="#0b0a0f">{zig}{star}{dots}</g>' + ("" if season == "new-year" else f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="4.5" fill="{col}"/>') + '</g>')
     string = " ".join(f"L{k * W / 48:.1f},{sag(k * W / 48):.1f}" for k in range(49))
-    return (f'<svg class="papel" viewBox="0 0 1080 130" aria-hidden="true"><path d="M{string[1:]}" fill="none" '
+    return (f'<svg class="papel" viewBox="0 0 1080 130" aria-hidden="true" data-season="{season}"><path d="M{string[1:]}" fill="none" '
             f'stroke="var(--cream)" stroke-opacity=".45" stroke-width="1.6"/>{"".join(flags)}</svg>')
 
 
@@ -170,7 +178,7 @@ def build():
         rows = [(BY_ID[pid], t or BY_ID[pid]["title"], v, tr(p), top) for pid, t, v, p, top in PICKS[d]]
         rows.sort(key=lambda r: r[0]["start_time"] or "99")  # time order; the box goes wherever the pick falls
         more = sum(1 for e in WEEK if e["date"] == d) - len(rows)
-        cards.append(f'''<section class="card day" id="c{i + 1}">{papel(i + 1)}
+        cards.append(f'''<section class="card day" id="c{i + 1}">{papel(i + 1, date.fromisoformat(d))}
   <header><div class="eyebrow">{L("day_eyebrow")}</div><h2 class="dow{' acc' if ES and ESL.DOW[dt.weekday()][:2] in ('mi', 'sá') else ''}">{ESL.DOW[dt.weekday()].capitalize() if ES else DOW[dt.weekday()]}</h2>
   <div class="dd">{ESL.md(dt) if ES else "%s %d" % (WK.MONTHS[dt.month - 1], dt.day)}</div></header>
   <div class="evs">{"".join(ev_block(*r) for r in rows)}</div>

@@ -694,7 +694,8 @@ def build_page(c):
     n = len(week)
     cp = dict(c["copy"])
     cp.update({
-        "TAGLINE": ("Cada show de drag, pool party y posada, cada semana." if c["festive"]
+        "TAGLINE": ("Cada show de drag, pool party y posada, cada semana." if c["posada"]
+                    else "Cada show de drag, pool party y cuenta regresiva, toda la semana." if c["season"] == "new-year"
                     else "Cada show de drag, pool party y noche de osos, cada semana."),
         "DATES": dates, "DATES_SHORT": "%d al %d %s" % (a.day, b.day, MON3[b.month - 1]),
         "BUILD_DATE": md(TODAY) + " de %d" % TODAY.year, "GALLERY": gallery, "EVERYDAY": every,

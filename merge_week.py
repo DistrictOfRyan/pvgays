@@ -1049,6 +1049,9 @@ def main():
     # What we learned after the listing was written (sold out, moved, cancelled), so a rebuild cannot undo it (2026-12-24).
     npath = os.path.join(BASE, "data", "event_notes.json")
     for n in (json.load(open(npath, encoding="utf-8")) if os.path.exists(npath) else []):
+        if n.get("drop"):  # canceled: the listing sites can keep showing it for weeks (2026-12-28, Sherry Vine)
+            merged = [r for r in merged if not (r["date"] == n["date"] and n["url"] in [r["url"], *r["sources"]])]
+            continue
         for r in merged:
             if r["url"] == n["url"] and r["date"] == n["date"]:
                 r.update(n["set"])

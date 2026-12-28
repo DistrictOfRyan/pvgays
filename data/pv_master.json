@@ -3120,48 +3120,6 @@
   "area": "Zona Romantica"
  },
  {
-  "name": "Sherry Vine: Dirty Blonde at The Palm Cabaret & Bar",
-  "category": "Shows, cabaret & live music",
-  "subcategory": "Drag",
-  "kind": "recurring_event",
-  "neighborhood": "Zona Romantica",
-  "address": "",
-  "when": "Tuesdays 9pm (Dec 1, 8, 29)",
-  "price": "",
-  "description": "Drag comedy cabaret.",
-  "queer_level": 5,
-  "queer_level_reason": "Gay cabaret",
-  "obscure": false,
-  "status": "active",
-  "last_seen": "2026-12",
-  "website": "",
-  "instagram": "",
-  "facebook": "",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/shows"
-  ],
-  "lane": "calendar",
-  "lanes": [
-   "calendar"
-  ],
-  "id": "sherry-vine-dirty-blonde-at-the-palm-cabaret-bar",
-  "orig_category": "Weekly events",
-  "section": "Shows, cabaret & live music",
-  "score": 5,
-  "score_reason": "Gay cabaret",
-  "days": [
-   1
-  ],
-  "time_sort": 1260,
-  "time_label": "9pm",
-  "only_dates": [
-   "2026-12-01",
-   "2026-12-08",
-   "2026-12-29"
-  ],
-  "area": "Zona Romantica"
- },
- {
   "name": "Sunday Drag Brunch at STUDS Bear & Leather Bar",
   "category": "Shows, cabaret & live music",
   "subcategory": "Drag brunch",

@@ -70,11 +70,13 @@ def ahead_kicker(A, es=False):
             + ". Pick a month.")
 
 
-def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92, colors=("var(--pink)", "var(--cream)")):
+def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92, colors=("var(--pink)", "var(--cream)"), year=""):
     """Papel picado for the page: the same flag as the weekly cards (zigzag band, cut-out star, two dots,
     toothed hem), strung in swags the way they hang over the Zona Romantica's streets. Each flag is
-    cut with a mask, so the sky shows through the holes."""
+    cut with a mask, so the sky shows through the holes. With year="2027" the flags spell the new year between firework
+    bursts, one full year always in the middle, where a phone shows it."""
     import math
+    step = 96 if year else step
     FW, FH, T = 76, 78, 7
     body = f"M0,0 L{FW},0 " + " ".join(f"L{FW * k / 10:.1f},{FH - (T if k % 2 else 0)}" for k in range(10, -1, -1)) + " Z"
     zig = "".join(f'<path d="M{6 + k * 64 / 7:.2f},7 l{32 / 7:.2f},7 l{32 / 7:.2f},-7 Z"/>' for k in range(7))
@@ -85,6 +87,13 @@ def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92, col
     dots = f'<circle cx="{cx - 25}" cy="{cy}" r="2.6"/><circle cx="{cx + 25}" cy="{cy}" r="2.6"/>'
     mask = (f'<mask id="{prefix}m" maskUnits="userSpaceOnUse" x="-2" y="-2" width="{FW + 4}" height="{FH + 4}">'
             f'<rect x="-2" y="-2" width="{FW + 4}" height="{FH + 4}" fill="#fff"/><g fill="#000">{zig}{star}{dots}</g></mask>')
+    if year:
+        cuts = {"b": WK.burst(cx, cy + 3, 21, "#000")}
+        cuts.update({g: f'<text x="{cx}" y="{cy + 23}" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="45">{g}</text>'
+                     for g in sorted(set(year))})
+        mask = "".join(f'<mask id="{prefix}m{k}" maskUnits="userSpaceOnUse" x="-2" y="-2" width="{FW + 4}" height="{FH + 4}">'
+                       f'<rect x="-2" y="-2" width="{FW + 4}" height="{FH + 4}" fill="#fff"/><g fill="#000">{zig}{g}</g></mask>'
+                       for k, g in cuts.items())
     sag = lambda x: base + droop * math.sin(math.pi * ((x % period) / period))
     string = "M" + " L".join(f"{x},{sag(x):.1f}" for x in range(0, W + 1, 8))
     n = int(W // step)
@@ -93,8 +102,9 @@ def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92, col
     for i in range(n):
         xc = off + i * step + step / 2
         col = colors[i % len(colors)]
+        which = "" if not year else year[(i - n // 2 + 2) % 6] if (i - n // 2 + 2) % 6 < 4 else "b"
         flags.append(f'<g transform="translate({xc - FW / 2:.1f} {sag(xc) - 3:.1f})"><g class="flag" style="--i:{i}">'
-                     f'<use href="#{prefix}b" mask="url(#{prefix}m)" fill="{col}"/></g></g>')
+                     f'<use href="#{prefix}b" mask="url(#{prefix}m{which})" fill="{col}"/></g></g>')
     return (f'<svg class="papel" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">'
             f'<defs><path id="{prefix}b" d="{body}"/>{mask}</defs><path class="pp-string" d="{string}"/>{"".join(flags)}</svg>')
 
@@ -617,7 +627,8 @@ def main():
     a_, b_ = win[0], win[-1]
     short = (f"{WK.MONTHS[a_.month - 1][:3]} {a_.day} to " +
              (f"{b_.day}" if a_.month == b_.month else f"{WK.MONTHS[b_.month - 1][:3]} {b_.day}"))
-    festive = any(d.month == 12 or (d.month == 1 and d.day <= 6) for d in win)
+    season, posada = WK.week_season(win), WK.posada_week(win)
+    ny = str(WK.new_year(win[3])) if season == "new-year" else ""
     STAMP = __import__("datetime").datetime.now().strftime("%Y%m%d%H%M")
     CARD_FILES = ["cover"] + [d.strftime("%A").lower() for d in win] + ["closing"]
     CARD_LABELS = ["The cover"] + [d.strftime("%A") for d in win] + ["That's the week"]
@@ -628,9 +639,11 @@ def main():
         for i, (f, lab) in enumerate(zip(CARD_FILES, CARD_LABELS)))
 
     copy = {
-        "PAPEL": papel_svg("pp"),
-        "PAPEL_FOOT": papel_svg("pf", H=120, droop=16, base=8, step=96),
-        "TAGLINE": ("Every drag show, pool party and posada, every week." if festive
+        "SEASON": season,
+        "PAPEL": papel_svg("pp", year=ny),
+        "PAPEL_FOOT": papel_svg("pf", H=120, droop=16, base=8, step=96, year=ny),
+        "TAGLINE": ("Every drag show, pool party and posada, every week." if posada
+                    else "Every drag show, pool party and countdown, all week." if ny
                     else "Every drag show, pool party and bear night, every week."),
         "DATES_SHORT": short,
         "GALLERY": gallery,
@@ -863,7 +876,7 @@ def main():
     es_html, es_report = ES.build_page(dict(
         tpl=rd("template.html"), page=page, data=data, week=week, sources=sources, config=config, copy=copy, URL=URL,
         WK=WK, TODAY=TODAY, whosts=whosts, wdrag=wdrag, wcab=wcab, wcomm=wcomm, wstats=wstats, live=live, multi=multi,
-        n_hh=n_hh, n_shows=n_shows, n_every=n_every, EVERY=EVERY, festive=festive, STAMP=STAMP, CARD_FILES=CARD_FILES,
+        n_hh=n_hh, n_shows=n_shows, n_every=n_every, EVERY=EVERY, season=season, posada=posada, STAMP=STAMP, CARD_FILES=CARD_FILES,
         top_ids=top_ids, NAMED=NAMED, ld_event=ld_event, ahead_kicker=ahead_kicker, PULLED=PULLED))
     os.makedirs(os.path.join(SITE, "es"), exist_ok=True)
     open(os.path.join(SITE, "es", "index.html"), "w", encoding="utf-8").write(es_html)

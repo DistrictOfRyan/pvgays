@@ -43,6 +43,42 @@ def window(arg=None):
     return [s + dt.timedelta(days=i) for i in range(7)]
 
 
+# Seasons (2026-12-28: "posada" was still on the home page after Christmas, because one switch ran from December 1 to January 6).
+# A single day's card uses that day's season; anything that speaks for the whole week uses the season of its Thursday.
+SEASONS = (("holidays", (12, 1), (12, 25)), ("new-year", (12, 26), (12, 31)), ("new-year", (1, 1), (1, 3)))
+
+
+def season(day):
+    """'holidays', 'new-year' or '' for one date."""
+    return next((k for k, a, b in SEASONS if a <= (day.month, day.day) <= b), "")
+
+
+def week_season(win=None):
+    return season((win or window())[3])
+
+
+def posada_week(win=None):
+    """Posadas run to Christmas Eve, so the word is only used in a week that is over by Christmas Day."""
+    return all(season(d) == "holidays" for d in (win or window()))
+
+
+def new_year(day):
+    """The year being rung in: 2027 for December 28, 2026 and for January 2, 2027."""
+    return day.year + (1 if day.month == 12 else 0)
+
+
+def burst(cx, cy, r, color):
+    """A firework for a cut-paper flag: eight spokes from a hollow middle, a dot past every other tip."""
+    import math
+    out = []
+    for k in range(8):
+        c, s, reach = math.cos(math.pi * k / 4), math.sin(math.pi * k / 4), r * (1 if k % 2 == 0 else .8)
+        out.append(f'<path d="M{cx + r * .28 * c:.1f},{cy + r * .28 * s:.1f} L{cx + reach * .72 * c:.1f},{cy + reach * .72 * s:.1f}" '
+                   f'stroke="{color}" stroke-width="{r * .15:.1f}" stroke-linecap="round"/>'
+                   f'<circle cx="{cx + reach * c:.1f}" cy="{cy + reach * s:.1f}" r="{r * .11:.1f}"/>')
+    return "".join(out)
+
+
 def label(arg=None):
     """'December 14 to 20, 2026' or 'December 28, 2026 to January 3, 2027'."""
     a, b = window(arg)[0], window(arg)[-1]

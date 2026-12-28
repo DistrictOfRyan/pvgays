@@ -63,11 +63,7 @@
   "grid": false
  },
  "sherry-vine-dirty-blonde-at-the-palm-cabaret-bar": {
-  "only_dates": [
-   "2026-12-01",
-   "2026-12-08",
-   "2026-12-29"
-  ]
+  "_drop": true
  },
  "zotano-por-que-no-why-not-1990s-disco": {
   "description": "Opened in February 1995 with a basement disco and a lounge, and renamed Por Qué No? / Why Not? in June 1997. The same Morelos 101 space later became Antropology, PV's oldest gay male strip club, which closed in March 2026. In July 2026 the Vallarta Gay+ Community Center next door signed a lease to take it over.",
@@ -107,5 +103,11 @@
   "venue_by_date": {
    "2026-12-15": "The Connie"
   }
+ },
+ "888-connection-wellness-spa": {
+  "instagram": "https://www.instagram.com/888connectionwellness/"
+ },
+ "eden-pool-lounge-garden-almar-resort": {
+  "instagram": "https://www.instagram.com/almarresort/"
  }
 }
