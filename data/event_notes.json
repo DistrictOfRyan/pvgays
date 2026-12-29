@@ -19,5 +19,21 @@
   "date": "2026-12-31",
   "why": "Canceled: The Palm's box office emailed ticket holders on December 6 that the December 29 show is off and December 8 was her last, and refunded the tickets on December 14. GayGuide Vallarta and Eventbrite still list it.",
   "drop": true
+ },
+ {
+  "url": "https://www.eventbrite.com/e/new-years-eve-2027-banquet-at-casa-cupula-nye-dinner-pv-tickets-1996319152324",
+  "date": "2026-12-31",
+  "set": {
+   "price": "Sold out"
+  },
+  "why": "Eventbrite shows it sold out, read 2026-12-29"
+ },
+ {
+  "url": "https://coco-cabaret.com/event/hedda-lettuce-in-heddas-here-9/",
+  "date": "2026-12-31",
+  "set": {
+   "price": "Sold out"
+  },
+  "why": "Eventbrite shows it sold out, read 2026-12-29"
  }
 ]
