@@ -468,7 +468,7 @@
     };
     let iso = T_NOW, got = T_NOW >= W0 ? pickList(T_NOW, now - 45) : { rows: [], n: 0 }, live = true; // a show that began 45 minutes ago is still worth walking to
     if (!got.rows.length) { live = false; iso = T_NOW < W0 ? W0 : addDays(parseISO(T_NOW), 1).toISOString().slice(0, 10); got = pickList(iso, 0); }
-    if (!got.rows.length) { box.innerHTML = ""; return; }
+    if (!got.rows.length) { box.innerHTML = ""; box.style.minHeight = 0; return; }
     const tomorrow = addDays(parseISO(T_NOW), 1).toISOString().slice(0, 10);
     const head = live ? (now >= 960 ? t("Tonight", "Esta noche") : t("Today", "Hoy")) : iso === tomorrow ? t("Tomorrow", "Mañana") : t("First up", "Lo primero");
     const when = (e) => {
