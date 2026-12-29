@@ -519,6 +519,32 @@
     else if (d.saveall) { incoming.forEach((e) => { saved[e.id] = pack(e); }); keep(); redraw(); toast(t("Saved to your week.", "Guardado en tu semana.")); }
   });
 
+  /* keep it on the phone: asked once, on a second day, never inside Instagram or Facebook and never if already there */
+  let installEvt = null;
+  addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvt = e; });
+  (() => {
+    const K = "pvg-home"; let h;
+    try { h = JSON.parse(localStorage.getItem(K) || "{}") || {}; } catch (e) { return; }
+    if (h.done || INAPP || navigator.standalone || matchMedia("(display-mode: standalone)").matches) return;
+    const today = new Date().toDateString(), returning = !!h.first && h.first !== today;
+    if (!h.first) h.first = today;
+    try { localStorage.setItem(K, JSON.stringify(h)); } catch (e) { return; }
+    if (!returning || !matchMedia("(pointer:coarse)").matches) return;
+    setTimeout(() => {
+      const iOS = /iPhone|iPad/.test(UA);
+      if (!iOS && !installEvt) return;
+      h.done = 1; try { localStorage.setItem(K, JSON.stringify(h)); } catch (e) { /* private mode */ }
+      track("home_screen_offer", { platform: iOS ? "ios" : "android" });
+      if (iOS) { toast(t("Back again? Tap Share, then Add to Home Screen, and tonight is one tap away.", "¿De regreso? Toca Compartir y luego Agregar a inicio, y esta noche queda a un toque."), act("homeok", "1", t("Got it", "Entendido"))); clearTimeout(toastT); }
+      else { toast(t("Back again? Keep tonight's picks on your home screen.", "¿De regreso? Deja los picks de esta noche en tu pantalla de inicio."), act("home", "1", t("Add it", "Agregar")) + act("homeok", "1", t("No thanks", "No, gracias"))); clearTimeout(toastT); }
+    }, 4000);
+  })();
+  document.addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-home],[data-homeok]"); if (!b) return;
+    ev.preventDefault(); $("#toast").classList.remove("on");
+    if (b.dataset.home && installEvt) { installEvt.prompt(); track("home_screen_add", {}); installEvt = null; }
+  });
+
   /* a friend's link: open on the event they sent; if the night has passed, say so and show tonight */
   const sent = (new URLSearchParams(location.search).get("e") || "").split(".").filter(Boolean);
   const incoming = sent.map((c) => byCode[c]).filter((e) => e && e.date >= T_NOW);
