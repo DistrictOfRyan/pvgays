@@ -271,6 +271,9 @@ h2 em{font:italic 600 1.1em/1 var(--serif);text-transform:none;color:var(--pink)
 .ev .title{font:700 17px/1.3 var(--sans);color:var(--cream)}
 .ev a.title:hover{color:var(--pink)}
 .vn{font:700 11px/1.45 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--pink);margin-top:5px}
+.vnb{font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left;color:inherit;background:none;border:0;padding:7px 0;margin:-7px 0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--line-2);text-underline-offset:4px}
+.vnb:hover{color:var(--pink-hi);text-decoration-color:currentColor}
+#wtools{scroll-margin-top:84px}
 .ev .meta{font:400 13.5px/1.45 var(--sans);color:var(--muted);margin-top:3px}
 .ev .rt{display:flex;flex-direction:column;align-items:flex-end;gap:7px;text-align:right;padding-top:4px}
 .ev .n-src{font:600 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);white-space:nowrap;cursor:help}
@@ -515,7 +518,7 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
   .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:calc(-1 * var(--gut));padding-right:var(--gut)}
   .chips::-webkit-scrollbar{display:none}
   .chip{flex:none}
-  .tools{display:grid;grid-template-columns:1fr 1fr}.tools .search{grid-column:1/-1}.tools .select{max-width:none;width:100%}
+  .tools{display:grid;grid-template-columns:1fr 1fr}.tools .search,.tools #wven{grid-column:1/-1}.shead h2 em{white-space:normal}.tools .select{max-width:none;width:100%}
   .tools .toggle{grid-column:1/-1;padding:6px 0}
   .srcs a{display:inline-flex;align-items:center;min-height:36px;padding:0}
   .eotw .l,.eotw .r{padding:40px 22px 28px}.eotw .r{padding-top:28px}
@@ -616,7 +619,7 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
     %%DOORS%%
     <p class="dateline"><svg class="mark" viewBox="0 0 24 32" aria-hidden="true"><use href="#sh"/></svg>%%DATES%%</p>
     <p class="lede"><b data-week-count>%%WEEK_COUNT%%</b> events on Puerto Vallarta's queer calendar this week, read from %%WEEK_SOURCES%% event calendars.%%WEEK_PROJ%%</p>
-    <div class="cta"><a class="pill solid" href="#week">See the week</a><a class="pill ghost" href="#directory">Browse the directory</a></div>
+    <div class="cta"><a class="pill solid" href="#week">See the week</a><a class="pill ghost" href="#wtools">Find a venue</a><a class="pill ghost" href="#directory">Browse the directory</a></div>
   </div>
   <div class="skyline" aria-hidden="true">%%SKYLINE%%</div>
 </section>
@@ -630,7 +633,8 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
     <div id="myweek" hidden></div>
     <div id="eotw"></div>
     <div class="days" role="tablist" id="days" aria-label="Pick a day"></div>
-    <div class="tools">
+    <div class="tools" id="wtools">
+      <select class="select" id="wven" aria-label="Pick a venue"><option value="">Every venue</option></select>
       <input class="search" id="wq" type="search" placeholder="Search the whole week: shows, venues, parties..." aria-label="Search this week's events">
       <select class="select" id="wmin" aria-label="Minimum seahorse score"><option value="0">Any score</option><option value="5">5 only</option><option value="4">4 and up</option><option value="3">3 and up</option></select>
     </div>

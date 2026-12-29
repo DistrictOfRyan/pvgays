@@ -147,7 +147,7 @@
   WEEK.forEach((e) => (catCount[e.category] = (catCount[e.category] || 0) + 1));
   const today = days.find((x) => x.iso === CONFIG.today);
   let heartsReady = false;
-  let wDay = (today || days[0]).iso, wCat = "";
+  let wDay = (today || days[0]).iso, wCat = "", wVen = "";
   $("#days").innerHTML = [`<button class="day-tab" role="tab" data-d="" aria-selected="false"><span class="dn">${t("All", "Toda")}</span><span class="dd">${t("Week", "la semana")}</span><span class="dct">${WEEK.length} ${t("events", "eventos")}</span></button>`]
     .concat(days.map(({ d, iso, i }) => `<button class="day-tab" role="tab" data-d="${iso}" aria-selected="${iso === wDay}">${today && today.iso === iso ? '<span class="hoy">Hoy</span>' : ""}<span class="dn">${DOW[i].slice(0, 3)}</span>
       <span class="dd">${d.getUTCDate()}</span><span class="dct">${WEEK.filter((e) => e.date === iso).length} ${t("events", "eventos")}</span></button>`)).join("");
@@ -238,15 +238,16 @@
     price = price.replace(/\$([\d,]+(?:\.\d\d)?)(?:-\$([\d,]+(?:\.\d\d)?))? (MXN|USD)\b/g, (m, a, b, c) => { const k = c === "MXN" ? "MX$" : "US$"; return k + a + (b ? "-" + k + b : ""); })
       .replace(/(^|[^A-Za-z$])\$(?=\d)/g, "$1MX$"); // one price format site-wide: "MX$757", "US$159" (round-6 review)
     const shortPrice = price && price.length <= 26 ? price : "";
-    const caps = [e.venue, (e.neighborhood || "").replace(/ /g, "\u00a0"), shortPrice].filter(Boolean).join(" · ");
+    const capRest = [(e.neighborhood || "").replace(/ /g, "\u00a0"), shortPrice].filter(Boolean).map(esc).join(" · ");
+    const caps = [e.venue ? `<button type="button" class="vnb" data-ven="${esc(fz(e.venue))}" title="${t("Everything here this week", "Todo lo de aquí esta semana")}">${esc(e.venue)}</button>` : "", capRest].filter(Boolean).join(" · ");
     const meta = [e.hh && e.hh.deal ? "" : (detail || e.note), price && !shortPrice ? price : ""].filter(Boolean).join(" · ");
     const hosts = [...new Set(e.sources.map(host))];
     const title = e.url ? `<a class="title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(name)}</a>` : `<span class="title">${esc(name)}</span>`;
-    return `<li class="ev" data-week-event data-d="${e.date}" data-c="${esc(e.category)}" data-s="${e.score}" data-r="${rank}" data-dr="${dayRank}"${e.pick ? " data-pick" : ""}
-      data-q="${esc([e.title, name, e.venue, e.neighborhood, e.description, e.line, CATS[e.category]].join(" ").toLowerCase())}">
+    return `<li class="ev" data-week-event data-v="${esc(fz(e.venue))}" data-d="${e.date}" data-c="${esc(e.category)}" data-s="${e.score}" data-r="${rank}" data-dr="${dayRank}"${e.pick ? " data-pick" : ""}
+      data-q="${esc(fz([e.title, name, e.venue, e.neighborhood, e.description, e.line, CATS[e.category]].join(" ")))}">
       ${timeBox(e.time_label)}
       <div title="${esc(CATS[e.category] || "")}">${e.pick ? `<span class="pick">${t("Event of the week", "Evento de la semana")}</span>` : ""}${title}${e.men_only ? ` <span class="mo">${t("Men only", "Solo hombres")}</span>` : ""}${e.projected ? ` <span class="mo proj" title="${t("Copied from an earlier week's listing; this week's is not out yet. Confirm with the venue", "Copiado de una semana anterior; la de esta semana aún no sale. Confírmalo con el lugar")}">${t("Past weeks' schedule, confirm", "Programa de semanas pasadas, confirma")}</span>` : ""}
-        ${e.line ? `<p class="ln">${esc(e.line)}</p>` : ""}${e.hh ? `<div class="hhw"><b>${t("Happy hour", "Happy hour")} ${esc(e.hh.window)}</b>${e.hh.deal ? ` · ${esc(e.hh.deal)}` : ""}</div>` : ""}${caps ? `<div class="vn">${esc(caps)}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
+        ${e.line ? `<p class="ln">${esc(e.line)}</p>` : ""}${e.hh ? `<div class="hhw"><b>${t("Happy hour", "Happy hour")} ${esc(e.hh.window)}</b>${e.hh.deal ? ` · ${esc(e.hh.deal)}` : ""}</div>` : ""}${caps ? `<div class="vn">${caps}</div>` : ""}${meta ? `<div class="meta">${esc(meta)}</div>` : ""}</div>
       <div class="rt">${(() => { const im = e.img ? e : VIMG[fz(e.venue)]; // no flyer: the venue's own picture from another night this week, else its initial (round 7)
         return im ? `<a class="th" href="${esc(im.img_src)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/${esc(im.img)}" alt="" loading="lazy" decoding="async" width="64" height="64"></a>`
           : `<span class="th th-ph" aria-hidden="true">${esc((String(e.venue || e.title).replace(/^(the|la|el|los|las)\s+/i, "").match(/[\p{L}\d]/u) || ["·"])[0].toUpperCase())}</span>`; })()}${svBtn(e.id, name)}${seahorses(e.score, e.score_reason)}${hosts.length > 1 ? `<span class="n-src" title="${t("Listed on", "Publicado en")} ${esc(hosts.join(", "))}">${t(`On ${hosts.length} calendars`, `En ${hosts.length} calendarios`)}</span>` : ""}</div></li>`;
@@ -295,16 +296,42 @@
   }
 
   /* ---------- filters: a day, a type, a score and a search narrow the list; nothing is folded away ---------- */
+  // The venue list (2026-12-29: "if I want to look up just Palm Cabaret, I can't do that"). The search box found it, but only
+  // more than three phone screens down, with nothing saying which venues there are.
+  const VEN = {};
+  WEEK.forEach((e) => { const k = fz(e.venue); if (k) (VEN[k] = VEN[k] || { name: e.venue, n: 0 }).n++; });
+  const venSort = (k) => k.replace(/^(the|la|el|los|las) /, "");
+  const venOrder = Object.keys(VEN).sort((a, b) => venSort(a).localeCompare(venSort(b)));
+  $("#wven").innerHTML = `<option value="">${t("Every venue", "Todos los lugares")}</option>` +
+    venOrder.map((k) => `<option value="${esc(k)}">${esc(VEN[k].name)} (${VEN[k].n})</option>`).join("");
+  // every word typed has to be there, in any order; "the" and "bar" alone never decide, and "Act II" is Act2PV
+  const words = (x) => fz(x).replace(/\bact (ii|2)\b/g, "act2").split(/\s+/).filter((w) => w && !/^(the|and|y|at|en)$/.test(w));
+  const near = (a, b) => { // one or two slips of the thumb
+    const lim = a.length > 5 ? 2 : a.length > 3 ? 1 : 0;
+    if (Math.abs(a.length - b.length) > lim) return false;
+    let p = [...Array(b.length + 1).keys()];
+    for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = c; }
+    return p[b.length] <= lim;
+  };
+  const guess = (ws) => ws.length ? venOrder.find((k) => ws.every((w) => k.split(" ").some((v) => near(w, v)))) : "";
+  function setVenue(k, quiet) {
+    wVen = VEN[k] ? k : ""; $("#wven").value = wVen;
+    if (wVen) { $("#wq").value = ""; $("#wmin").value = "0"; setCat(""); wDay = ""; if (!quiet) track("pick_venue", { venue: VEN[k].name }); }
+    else wDay = (today || days[0]).iso;
+    try { const u = new URL(location.href); wVen ? u.searchParams.set("venue", wVen.replace(/ +/g, "-")) : u.searchParams.delete("venue"); history.replaceState(null, "", u); } catch (_) { /* the link is a nicety */ }
+    filterWeek();
+  }
   function filterWeek() {
-    const q = $("#wq").value.trim().toLowerCase(), min = +$("#wmin").value;
+    const typed = $("#wq").value.trim(), qw = words(typed), q = typed && (qw.length ? typed : ""), min = +$("#wmin").value;
+    const hitQ = (li) => !q || qw.every((w) => li.dataset.q.includes(w)), hitV = (li) => !wVen || li.dataset.v === wVen;
     // filters stack: a day, then a type, then a score (2026-12-11: picking "Live music" used to drop the day you'd picked).
     // Only a search reaches across the whole week.
     const day = q ? "" : wDay;
-    const narrow = !!(q || wCat || min);
+    const narrow = !!(q || wCat || min || wVen);
     // one state at a time: while searching, no day tile is selected
     document.querySelectorAll(".day-tab").forEach((t) => t.setAttribute("aria-selected", !q && t.dataset.d === wDay ? "true" : "false"));
     // each type chip counts what it would show for the day and score already picked
-    const pool = [...document.querySelectorAll("[data-week-event]")].filter((li) => (!day || li.dataset.d === day) && +li.dataset.s >= min && (!q || li.dataset.q.includes(q)));
+    const pool = [...document.querySelectorAll("[data-week-event]")].filter((li) => (!day || li.dataset.d === day) && +li.dataset.s >= min && hitV(li) && hitQ(li));
     const per = {};
     pool.forEach((li) => { const c = catOf(li.dataset.c); per[c] = (per[c] || 0) + 1; });
     document.querySelectorAll("#wchips .chip").forEach((c) => {
@@ -315,7 +342,7 @@
     // and each day tile counts that day's events of the type and score picked ("4 live music" on a quiet Monday)
     const perDay = {}; let all = 0;
     document.querySelectorAll("[data-week-event]").forEach((li) => {
-      if ((wCat && catOf(li.dataset.c) !== wCat) || +li.dataset.s < min) return;
+      if ((wCat && catOf(li.dataset.c) !== wCat) || +li.dataset.s < min || !hitV(li)) return;
       perDay[li.dataset.d] = (perDay[li.dataset.d] || 0) + 1; all++;
     });
     document.querySelectorAll(".day-tab").forEach((tab) => {  // the type names run long ("Bar nights & happy hours"), so the tile keeps "events"
@@ -328,7 +355,7 @@
       let n = 0, total = 0;
       dayEl.querySelectorAll(".blk").forEach((blk) => {
         const lis = [...blk.querySelectorAll("[data-week-event]")];
-        const hits = lis.filter((li) => (!day || li.dataset.d === day) && (!wCat || catOf(li.dataset.c) === wCat) && +li.dataset.s >= min && (!q || li.dataset.q.includes(q)));
+        const hits = lis.filter((li) => (!day || li.dataset.d === day) && (!wCat || catOf(li.dataset.c) === wCat) && +li.dataset.s >= min && hitV(li) && hitQ(li));
         total += hits.length;
         const keep = new Set(hits);
         lis.forEach((li) => { li.hidden = !keep.has(li); });
@@ -343,19 +370,23 @@
     });
     $("#wnone").hidden = any > 0;
     const s = $("#wsearching");
-    s.hidden = !q;
+    s.hidden = !q && !wVen;
     // a type chip still narrows a search, so the message names it and offers the way out (round-8 review: "0 matches across
     // the whole week" while Live music was on and 48 drag rows existed)
     const catName = wCat ? (wCat === "other" ? t("Other", "Otros") : CATS[wCat] || wCat) : "";
     // the message is rebuilt only when it changes: a blur re-runs this, and replacing the buttons between mousedown and
     // click swallowed the first tap on "Search every type" and "Clear search" (round-10 review)
-    const msg = !q ? "" : (wCat
+    const maybe = q && !any ? guess(qw) : "";
+    const msg = !q ? (!wVen ? "" : t(`${any} ${any === 1 ? "event" : "events"} at ${esc(VEN[wVen].name)} ${wDay ? "that day" : "this week"}`, `${any} ${any === 1 ? "evento" : "eventos"} en ${esc(VEN[wVen].name)} ${wDay ? "ese día" : "esta semana"}`) +
+      ` <button type="button" class="clear" id="wvenclear">${t("Every venue", "Todos los lugares")}</button>`) : (wCat
       ? t(`${any} ${any === 1 ? "match" : "matches"} for “${esc(q)}” in ${esc(catName)} this week`, `${any} ${any === 1 ? "resultado" : "resultados"} para “${esc(q)}” en ${esc(catName)} esta semana`) +
         ` <button type="button" class="clear" id="wallcats">${t("Search every type", "Buscar en todos los tipos")}</button>`
       : t(`${any} ${any === 1 ? "match" : "matches"} for “${esc(q)}” across the whole week`, `${any} ${any === 1 ? "resultado" : "resultados"} para “${esc(q)}” en toda la semana`)) +
+      (maybe ? ` <button type="button" class="clear" data-ven="${esc(maybe)}">${t("Did you mean", "¿Quisiste decir")} ${esc(VEN[maybe].name)}?</button>` : "") +
       ` <button type="button" class="clear" id="wclear">${t("Clear search", "Borrar búsqueda")}</button>`;
-    if (q && s.dataset.msg !== msg) { s.innerHTML = msg; s.dataset.msg = msg; }
-    if (!q) s.dataset.msg = "";
+    if (msg && s.dataset.msg !== msg) { s.innerHTML = msg; s.dataset.msg = msg; }
+    if (!msg) s.dataset.msg = "";
+    $("#feedcta").hidden = !!(q || wVen);  // someone looking for one place gets the answer first
     renderPicks(!!day && !narrow);
     if (typeof syncHearts === "function") syncHearts();
   }
@@ -375,9 +406,21 @@
     setCat(b.dataset.c && b.dataset.c === wCat ? "" : b.dataset.c);  // a second click on an active type turns it off
     filterWeek();
   });
+  $("#wven").addEventListener("change", (ev) => setVenue(ev.target.value));
+  $("#week").addEventListener("click", (ev) => { // a venue's name on any event opens everything there this week
+    const b = ev.target.closest("[data-ven]");
+    if (b) { setVenue(b.dataset.ven); $("#wtools").scrollIntoView({ block: "start" }); $("#wven").focus({ preventScroll: true }); }
+    if (ev.target.closest("#wvenclear")) { setVenue(""); $("#wven").focus({ preventScroll: true }); }
+  });
+  $("#wq").addEventListener("input", () => { if (wVen && $("#wq").value) { setVenue(""); } });  // a search covers every venue
   $("#wq").addEventListener("input", filterWeek);  // typing; "change" on blur only re-ran the same filter
   ["input", "change"].forEach((ev) => $("#wmin").addEventListener(ev, filterWeek));
   filterWeek();
+  { // a venue's own link: pvgays.com/?venue=the-palm-cabaret-and-bar (a shortened name works too: ?venue=palm)
+    const want = words((new URLSearchParams(location.search).get("venue") || "").replace(/-/g, " "));
+    const k = want.length ? venOrder.find((x) => want.every((w) => x.split(" ").includes(w))) || guess(want) : "";
+    if (k) { setVenue(k, true); addEventListener("load", () => $("#wtools").scrollIntoView({ block: "start" }), { once: true }); }
+  }
 
   /* ---------- reasons to come back: tonight, your week, a friend's link, your calendar (2026-12-23) ---------- */
   // GA4 said 9 of 112 visitors ever came back, and the page itself kept showing the day it was built. Everything here
@@ -502,7 +545,7 @@
   document.addEventListener("click", (ev) => {
     const b = ev.target.closest("[data-sv],[data-cal],[data-sh],[data-calall],[data-plan],[data-saveall],[data-goday]"); if (!b) return;
     const d = b.dataset;
-    if (d.goday) { wDay = d.goday; if ($("#wq").value) $("#wq").value = ""; filterWeek(); sync(); return; } // the link itself scrolls
+    if (d.goday) { if (wVen) setVenue(""); wDay = d.goday; if ($("#wq").value) $("#wq").value = ""; filterWeek(); sync(); return; } // the link itself scrolls
     ev.preventDefault();
     if (d.sv) {
       if (saved[d.sv]) { delete saved[d.sv]; toast(t("Taken off your week.", "Quitado de tu semana.")); }

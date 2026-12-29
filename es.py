@@ -324,6 +324,8 @@ TEMPLATE = [
     ('aria-label="Pick a day"', 'aria-label="Elige un día"'),
     ('placeholder="Search the whole week: shows, venues, parties..."', 'placeholder="Busca en toda la semana: shows, lugares, fiestas..."'),
     ("aria-label=\"Search this week's events\"", 'aria-label="Buscar en los eventos de la semana"'),
+    ('aria-label="Pick a venue"><option value="">Every venue</option>', 'aria-label="Elige un lugar"><option value="">Todos los lugares</option>'),
+    ('href="#wtools">Find a venue</a>', 'href="#wtools">Busca un lugar</a>'),
     ('aria-label="Minimum seahorse score"', 'aria-label="Mínimo de caballitos"'),
     ('<option value="0">Any score</option><option value="5">5 only</option><option value="4">4 and up</option><option value="3">3 and up</option>',
      '<option value="0">Cualquier puntaje</option><option value="5">Solo 5</option><option value="4">4 o más</option><option value="3">3 o más</option>'),

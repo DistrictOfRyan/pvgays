@@ -101,6 +101,7 @@ def main():
     results["check_site"] = run("check_site", ["check_v2.py", "week"])
     results["check_topics"] = run("check_topics", ["topics.py", "--check"], timeout=300)  # tonight, bars, drag, beach, 2027, hotels in both languages (2026-12-24)
     results["check_sticky"] = run("check_sticky", ["check_sticky.py"], timeout=600)  # tonight, saving, sharing, calendar feed (2026-12-23)
+    results["check_venue"] = run("check_venue", ["check_venue.py"], timeout=300)  # everything at one venue, by picker, name, search and link (2026-12-29)
     results["check_season"] = run("check_season", [os.path.join("tools", "check_season.py")])  # no holiday look or word outlives its holiday (2026-12-28)
     results["check_anonymous"] = run("check_anonymous", [os.path.join("tools", "check_anonymous.py")])  # no public file names the owner (2026-12-24)
     picks = json.load(open(os.path.join(HERE, "data", "picks", START + ".json"), encoding="utf-8"))
