@@ -1607,31 +1607,6 @@
   "id": "2026-12-29-10-00-vallarta-gay-community-center-psychological-support"
  },
  {
-  "title": "Mantamar New Years 2027 Festival",
-  "date": "2026-12-29",
-  "start_time": "11:00",
-  "time_label": "11am",
-  "venue": "Mantamar Beach Club",
-  "address": "169 Malecón",
-  "neighborhood": "Zona Romántica",
-  "price": "about $126-$2,594 USD with fees",
-  "url": "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723",
-  "sources": [
-   "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "Get ready to start the 2027 at Mantamar Beach Club",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-29-11-00-mantamar-beach-club-mantamar-new-years-2027-festival"
- },
- {
   "title": "Naughty Press Party",
   "date": "2026-12-29",
   "start_time": "11:00",
@@ -1705,6 +1680,31 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-29-11-00-nacho-daddy-sports-on-screen"
+ },
+ {
+  "title": "Surf House at Mantamar",
+  "date": "2026-12-29",
+  "start_time": "12:00",
+  "time_label": "12pm",
+  "venue": "Mantamar Beach Club",
+  "address": "169 Malecón",
+  "neighborhood": "Zona Romántica",
+  "price": "from about $126 USD with fees",
+  "url": "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723",
+  "sources": [
+   "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "Noon to 8pm by the pool. The first party of the beach club's New Year's festival.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-29-11-00-mantamar-beach-club-mantamar-new-years-2027-festival"
  },
  {
   "title": "Happy Hour",
@@ -3180,31 +3180,6 @@
   "id": "2026-12-29-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val"
  },
  {
-  "title": "Mantamar New Year’s Festival Puerto Vallarta",
-  "date": "2026-12-29",
-  "start_time": "23:00",
-  "time_label": "11pm",
-  "venue": "Mantamar Beach Club",
-  "address": "Malecón 169",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
-  "sources": [
-   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "International 6 day New Year's Circuit Pool Party",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-29-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
- },
- {
   "title": "Industry Night",
   "date": "2026-12-29",
   "start_time": null,
@@ -3488,31 +3463,6 @@
   "id": "2026-12-30-11-00-cheeky-pool-club-golden-year-rendezvous-traffic-light-pool-party-flamboya"
  },
  {
-  "title": "Mantamar New Year's Festival",
-  "date": "2026-12-30",
-  "start_time": "11:00",
-  "time_label": "11am",
-  "venue": "Mantamar Beach Club",
-  "address": "Malecón 169",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
-  "sources": [
-   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "The beach club's six-day circuit pool party, 11am to 8pm, December 29 to January 3.",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-30-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
- },
- {
   "title": "Naughty Press Party",
   "date": "2026-12-30",
   "start_time": "11:00",
@@ -3586,6 +3536,33 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-30-11-00-nacho-daddy-sports-on-screen"
+ },
+ {
+  "title": "Men Overboard pool party at Mantamar",
+  "date": "2026-12-30",
+  "start_time": "12:00",
+  "time_label": "12pm",
+  "venue": "Mantamar Beach Club",
+  "address": "Malecón 169",
+  "neighborhood": "Zona Romántica",
+  "price": "from about $126 USD with fees",
+  "url": "https://www.instagram.com/p/DhlDNPXDvUu/",
+  "sources": [
+   "https://www.instagram.com/p/DhlDNPXDvUu/",
+   "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723",
+   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "Noon to 8pm by the pool with DJs Ponny D Seas, Ivan Guzman and Cindel. The second party of the beach club's New Year's festival.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
  },
  {
   "title": "Happy Hour",
@@ -7030,6 +7007,33 @@
   "id": "2026-12-31-20-00-xalli-club-new-year-s-eve-4-courses-dj-fireworks-south-hotel-zone-322-303"
  },
  {
+  "title": "Mantamar's New Year's Eve: Go All In",
+  "date": "2026-12-31",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Mantamar Beach Club",
+  "address": "Malecón 169",
+  "neighborhood": "Zona Romántica",
+  "price": "from about $126 USD with fees",
+  "url": "https://www.instagram.com/reel/DhYb6M-TC-J/",
+  "sources": [
+   "https://www.instagram.com/reel/DhYb6M-TC-J/",
+   "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723",
+   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "The main event of the beach club's New Year's festival, 8pm to 3am, with DJs Hoolio Kmacho, Luis Vazquez, Diego Alvarez, Manuel Coby and Jetfire.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
+ },
+ {
   "title": "New Year's Eve countdown with Tia Gloria",
   "date": "2026-12-31",
   "start_time": "21:00",
@@ -7064,7 +7068,7 @@
   "venue": "The Top Sky Bar PV",
   "address": "380 Amapas",
   "neighborhood": "Amapas & Conchas Chinas",
-  "price": "about $204-$354 USD with fees",
+  "price": "Sold out",
   "url": "https://www.eventbrite.com/e/new-years-eve-2027-dinner-at-the-top-tickets-2006628060546",
   "sources": [
    "https://www.eventbrite.com/e/new-years-eve-2027-dinner-at-the-top-tickets-2006628060546"
@@ -7316,37 +7320,6 @@
   "id": "2026-12-31-22-00-cc-slaughter-s-new-year-s-eve-at-cc-slaughter-s"
  },
  {
-  "title": "New Year's fireworks party at Casa Cupula",
-  "date": "2026-12-31",
-  "start_time": "22:00",
-  "time_label": "10pm",
-  "venue": "Casa Cupula",
-  "address": "Callejón de la Igualdad 133",
-  "neighborhood": "Amapas & Conchas Chinas",
-  "price": "about $39 USD with fees",
-  "url": "https://www.eventbrite.com/e/new-years-fireworks-party-2027-casa-cupula-pool-club-fiesta-ano-nuevo-tickets-1996319146306",
-  "sources": [
-   "https://www.eventbrite.com/e/new-years-fireworks-party-2027-casa-cupula-pool-club-fiesta-ano-nuevo-tickets-1996319146306",
-   "https://www.gayguidevallarta.com/calendar/event/11233",
-   "https://poolclubpv.com/events/welcome-2027/",
-   "https://www.instagram.com/reel/Dhdncz5tCM8/"
-  ],
-  "lanes": [
-   "aggregators",
-   "burly",
-   "ggv",
-   "venues"
-  ],
-  "description": "Welcome 2027 in style amidst the best atmosphere in Puerto Vallarta! Casa Cupula and Pool Club present the \"Welcome 2027\" Fireworks Party this Thursday, December 31, 2026, from 10:00 PM to 1:00 AM.",
-  "category": "drag",
-  "score": 5,
-  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-22-30-pool-club-pv-new-years-fireworks-party-2027-casa-cupula-and-pool-club-fie"
- },
- {
   "title": "The Arbeda Quartet",
   "date": "2026-12-31",
   "start_time": "22:00",
@@ -7371,6 +7344,37 @@
   "note": "Burly's list spells the band both Arneda and Arbeda",
   "pick": false,
   "id": "2026-12-31-22-00-social-club-pv-the-arbeda-quartet"
+ },
+ {
+  "title": "New Year's fireworks party at Casa Cupula",
+  "date": "2026-12-31",
+  "start_time": "22:30",
+  "time_label": "10:30pm",
+  "venue": "Casa Cupula",
+  "address": "Callejón de la Igualdad 133",
+  "neighborhood": "Amapas & Conchas Chinas",
+  "price": "about $39 USD with fees",
+  "url": "https://www.eventbrite.com/e/new-years-fireworks-party-2027-casa-cupula-pool-club-fiesta-ano-nuevo-tickets-1996319146306",
+  "sources": [
+   "https://www.eventbrite.com/e/new-years-fireworks-party-2027-casa-cupula-pool-club-fiesta-ano-nuevo-tickets-1996319146306",
+   "https://www.gayguidevallarta.com/calendar/event/11233",
+   "https://poolclubpv.com/events/welcome-2027/",
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "aggregators",
+   "burly",
+   "ggv",
+   "venues"
+  ],
+  "description": "Welcome 2027 under the fireworks at Pool Club PV, 10:30pm to 1:30am, with fire dancers, drag queens and a DJ. A champagne toast is included.",
+  "category": "drag",
+  "score": 5,
+  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-22-30-pool-club-pv-new-years-fireworks-party-2027-casa-cupula-and-pool-club-fie"
  },
  {
   "title": "La Muxe Drag Show (Happy Hour 6-8)",
@@ -7479,32 +7483,6 @@
   "pick": false,
   "time_note": "All evening, until 2 AM",
   "id": "2026-12-31-cheeky-lounge-kiss-2026-goodbye"
- },
- {
-  "title": "Mantamar New Year's Festival: main event",
-  "date": "2026-12-31",
-  "start_time": null,
-  "time_label": "",
-  "venue": "Mantamar Beach Club",
-  "address": "Malecón 169",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
-  "sources": [
-   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "The main event of the beach club's six-day New Year's festival. The organizer has not posted its hours, so check before you go.",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta",
-  "time_note": "Main event night; hours not posted"
  },
  {
   "title": "New Year's Eve at Apaches",
@@ -7849,31 +7827,6 @@
   "men_only": true
  },
  {
-  "title": "Mantamar New Year's Festival",
-  "date": "2027-01-01",
-  "start_time": "11:00",
-  "time_label": "11am",
-  "venue": "Mantamar Beach Club",
-  "address": "Malecón 169",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
-  "sources": [
-   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "The beach club's six-day circuit pool party, 11am to 8pm, December 29 to January 3.",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-01-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
- },
- {
   "title": "Happy Hour",
   "date": "2027-01-01",
   "start_time": "11:00",
@@ -7902,6 +7855,33 @@
   },
   "pick": false,
   "id": "2027-01-01-11-00-the-banana-factory-happy-hour"
+ },
+ {
+  "title": "Pink the Party at Mantamar",
+  "date": "2027-01-01",
+  "start_time": "12:00",
+  "time_label": "12pm",
+  "venue": "Mantamar Beach Club",
+  "address": "Malecón 169",
+  "neighborhood": "Zona Romántica",
+  "price": "from about $126 USD with fees",
+  "url": "https://www.instagram.com/reel/DhZl3T1NMkR/",
+  "sources": [
+   "https://www.instagram.com/reel/DhZl3T1NMkR/",
+   "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723",
+   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "Noon to 8pm by the pool with DJs Hoolio Kmacho, Joe Pacheco, Rashad Miraz and Leyva. New Year's Day at the beach club's festival.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-01-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
  },
  {
   "title": "Free Wiener Fridays",
@@ -9124,31 +9104,6 @@
   "id": "2027-01-02-11-00-jet-s-naked-beach-tour-jet-s-public-naked-beach-tour-men-only"
  },
  {
-  "title": "Mantamar New Year's Festival",
-  "date": "2027-01-02",
-  "start_time": "11:00",
-  "time_label": "11am",
-  "venue": "Mantamar Beach Club",
-  "address": "Malecón 169",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
-  "sources": [
-   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "The beach club's six-day circuit pool party, 11am to 8pm, December 29 to January 3.",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-02-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
- },
- {
   "title": "Meet & Greet: Coco Montrese",
   "date": "2027-01-02",
   "start_time": "11:00",
@@ -9202,6 +9157,33 @@
   },
   "pick": false,
   "id": "2027-01-02-11-00-the-banana-factory-happy-hour"
+ },
+ {
+  "title": "Peep Show at Mantamar",
+  "date": "2027-01-02",
+  "start_time": "12:00",
+  "time_label": "12pm",
+  "venue": "Mantamar Beach Club",
+  "address": "Malecón 169",
+  "neighborhood": "Zona Romántica",
+  "price": "from about $126 USD with fees",
+  "url": "https://www.instagram.com/reel/DhbP_E9SDLz/",
+  "sources": [
+   "https://www.instagram.com/reel/DhbP_E9SDLz/",
+   "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723",
+   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "Noon to midnight at the beach club with DJs Hoolio Kmacho, Deanne, Matt Suave and Karsten Sollors. The festival's longest day party.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-02-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
  },
  {
   "title": "Happy Hour",
@@ -10686,31 +10668,6 @@
   "id": "2027-01-03-11-00-casa-cupula-big-gay-drag-brunch-at-pool-club-pv"
  },
  {
-  "title": "Mantamar New Year's Festival",
-  "date": "2027-01-03",
-  "start_time": "11:00",
-  "time_label": "11am",
-  "venue": "Mantamar Beach Club",
-  "address": "Malecón 169",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
-  "sources": [
-   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "The beach club's six-day circuit pool party, 11am to 8pm, December 29 to January 3.",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-03-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
- },
- {
   "title": "Happy Hour",
   "date": "2027-01-03",
   "start_time": "11:00",
@@ -10739,6 +10696,33 @@
   },
   "pick": false,
   "id": "2027-01-03-11-00-the-banana-factory-happy-hour"
+ },
+ {
+  "title": "Chile pool party at Mantamar",
+  "date": "2027-01-03",
+  "start_time": "12:00",
+  "time_label": "12pm",
+  "venue": "Mantamar Beach Club",
+  "address": "Malecón 169",
+  "neighborhood": "Zona Romántica",
+  "price": "from about $126 USD with fees",
+  "url": "https://www.instagram.com/reel/DhdfCznShsR/",
+  "sources": [
+   "https://www.instagram.com/reel/DhdfCznShsR/",
+   "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723",
+   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "Noon to 8pm by the pool with DJs Jair Sandoval, Jose Ruiz and Alex Ramos. The last party of the beach club's New Year's festival.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-03-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
  },
  {
   "title": "The Tryst Drag Brunch",
@@ -11207,7 +11191,7 @@
   "venue": "Coco Cabaret",
   "address": "Francisco I. Madero #289 Col. Emiliano Zapata",
   "neighborhood": "Zona Romántica",
-  "price": "$757 MXN",
+  "price": "Sold out",
   "url": "https://coco-cabaret.com/event/dont-cry-for-me-argentina-3/",
   "sources": [
    "https://www.eventbrite.com.mx/e/dont-cry-for-me-argentina-tickets-2005217149473",

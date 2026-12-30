@@ -1,7 +1,7 @@
 {
  "id": "new-years-eve-2026",
  "published": "2026-12-11",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "sources": [
   {
    "label": "Out & About PV: The Tryst's Thanksgiving, Christmas and New Year's Eve events (Nov 18, 2026)",
@@ -112,6 +112,11 @@
    "label": "Burly Bottom Designs' holiday list (Dec 9, 2026)",
    "url": "https://www.instagram.com/reel/Dgvzw8RNjem/",
    "read": "2026-12-29"
+  },
+  {
+   "label": "Mantamar on Instagram: New Year's Eve, 8pm to 3am (December 25, 2026)",
+   "url": "https://www.instagram.com/reel/DhYb6M-TC-J/",
+   "read": "2026-12-30"
   }
  ],
  "events": [
@@ -177,16 +182,24 @@
    "url": "https://www.eventbrite.com/e/new-years-eve-2027-dinner-at-the-top-tickets-2006628060546",
    "organizer": "Almar Group",
    "venue": "The Top Sky Bar PV"
+  },
+  {
+   "name": "Mantamar New Year's Eve: Go All In",
+   "start": "2026-12-31T20:00:00-06:00",
+   "end": "2027-01-01T03:00:00-06:00",
+   "url": "https://www.instagram.com/reel/DhYb6M-TC-J/",
+   "organizer": "Mantamar Beach Club",
+   "venue": "Mantamar Beach Club"
   }
  ],
  "en": {
   "slug": "gay-new-years-eve-puerto-vallarta-2026",
   "title": "Gay New Year's Eve 2026 in Puerto Vallarta: parties, drag shows and no-cover bars",
-  "desc": "Every queer New Year's Eve party we could confirm in Puerto Vallarta, by the clock: La Noche, Blue Chairs, The Palm, Eagle, The Tryst, Mantamar, and where there's no cover. Rechecked December 29.",
+  "desc": "Every queer New Year's Eve party we could confirm in Puerto Vallarta, by the clock: La Noche, Blue Chairs, The Palm, Eagle, The Tryst, Mantamar, and where there's no cover. Rechecked December 30.",
   "eyebrow": "Guide · December 26, 2026 to January 3, 2027",
   "h1": "New Year's Eve",
   "h1em": "2026",
-  "lede": "Seventeen things to do on Thursday, December 31, in time order, from a pool party at 11am to a dance floor that closes at 4am. We rechecked them on December 29, two days out; only the Countess Cabaret dinner still rests on its November announcement.",
+  "lede": "Seventeen things to do on Thursday, December 31, in time order, from a free pool party at 3pm to a dance floor that closes at 4am. We rechecked them on December 29, and on December 30 moved Mantamar's party to its real hours, 8pm to 3am; only the Countess Cabaret dinner still rests on its November announcement.",
   "blocks": [
    {
     "type": "h2",
@@ -202,12 +215,6 @@
      "Price"
     ],
     "rows": [
-     [
-      "11am to 8pm",
-      "[Hello NYE pool party](https://mantamarvallarta.com/es/eventos-gay-puerto-vallarta), the main event of [Mantamar's festival](https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723)",
-      "Mantamar, Malecón 169",
-      "Eventbrite tickets from about US$126"
-     ],
      [
       "3 to 8pm",
       "[Thrifty Thursday pool party](https://gaypv.com/event-calendar/pool-party/thrifty-thursday-at-pool-club-pv-at-casa-cupula/?gde=2026-12-31), clothing optional",
@@ -263,6 +270,12 @@
       "MX$3,300 per person"
      ],
      [
+      "8pm to 3am",
+      "[Mantamar's New Year's Eve party](https://www.instagram.com/reel/DhYb6M-TC-J/), the main event of [its festival](https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723): Hoolio Kmacho, Luis Vazquez, Diego Alvarez, Manuel Coby and Jetfire",
+      "Mantamar, Malecón 169",
+      "Eventbrite tickets from about US$126"
+     ],
+     [
       "9pm",
       "[Happy New Year with Angie Star](https://www.gayguidevallarta.com/calendar/event/11545), champagne toast at midnight included",
       "The Banana Factory, Lázaro Cárdenas 341",
@@ -290,7 +303,7 @@
       "9pm to 1am",
       "[Dinner at The Top](https://www.eventbrite.com/e/new-years-eve-2027-dinner-at-the-top-tickets-2006628060546): four courses, a drag show with Ariel Ariel, and the 12 grapes",
       "The Top Sky Bar, Amapas 380",
-      "US$195, drinks extra"
+      "Sold out on Eventbrite"
      ],
      [
       "10:30pm to 1:30am",
@@ -328,7 +341,7 @@
    },
    {
     "type": "p",
-    "text": "[Mantamar's New Year's festival](https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723) runs at its beach club on the Malecón through Sunday, January 3, 11am to 8pm: Men Overboard on Wednesday, Hello NYE on Thursday, Pink The Party on Friday, Peep Show on Saturday and Chile on Sunday. Industry is open every night through January 3, 11pm to 4am. [STUDS](https://studsbarpv.com.mx/new-years), the bear and leather bar on Basilio Badillo, gives its New Year's Week as December 26 to January 1 on its own site, while [GAYPV](https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28) lists December 28 to January 3; both include a countdown on the 31st. Its week-long VIP pass is MX$2,400 on the STUDS site."
+    "text": "[Mantamar's New Year's festival](https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723) runs at its beach club on the Malecón through Sunday, January 3. The pool parties go noon to 8pm: Men Overboard on Wednesday, Pink The Party on Friday and Chile on Sunday. Thursday's main event is 8pm to 3am, and Saturday's Peep Show runs noon to midnight. Industry is open every night through January 3, 11pm to 4am. [STUDS](https://studsbarpv.com.mx/new-years), the bear and leather bar on Basilio Badillo, gives its New Year's Week as December 26 to January 1 on its own site, while [GAYPV](https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28) lists December 28 to January 3; both include a countdown on the 31st. Its week-long VIP pass is MX$2,400 on the STUDS site."
    },
    {
     "type": "h2",
@@ -348,8 +361,8 @@
     "type": "ul",
     "items": [
      "The Tryst sells its dinner show and its rooftop party separately: dinner through OpenTable, the rooftop on Eventbrite.",
-     "Casa Cúpula's New Year's banquet and Hedda Lettuce's 7pm show are sold out. Casa Cúpula's fireworks party and The Tryst's rooftop both show few tickets left on Eventbrite.",
-     "Prices mix currencies. MX$ is pesos; The Top, Casa Cúpula, Mantamar and The Tryst's rooftop charge in US dollars. Eventbrite adds fees at checkout.",
+     "Casa Cúpula's New Year's banquet, the dinner at The Top and Hedda Lettuce's 7pm show are sold out. Casa Cúpula's fireworks party and The Tryst's rooftop both show few tickets left on Eventbrite.",
+     "Prices mix currencies. MX$ is pesos; Casa Cúpula, Mantamar and The Tryst's rooftop charge in US dollars. Eventbrite adds fees at checkout.",
      "For the nights between Christmas and January 3, [this site's weekly agenda](https://pvgays.com/) updates every week with each listing's source."
     ]
    },
@@ -358,7 +371,7 @@
     "items": [
      {
       "q": "Where do gay men go for New Year's Eve in Puerto Vallarta?",
-      "a": "La Noche and Blue Chairs start at 8pm, Eagle's rooftop countdown and The Banana Factory at 9pm, Casa Cúpula's fireworks party at 10:30pm, and Industry runs 11pm to 4am. Mantamar's pool party is during the day, 11am to 8pm."
+      "a": "La Noche, Blue Chairs and Mantamar start at 8pm, Eagle's rooftop countdown and The Banana Factory at 9pm, Casa Cúpula's fireworks party at 10:30pm, and Industry runs 11pm to 4am. Mantamar's main event is 8pm to 3am."
      },
      {
       "q": "Which gay bars have no cover on New Year's Eve?",
@@ -366,7 +379,7 @@
      },
      {
       "q": "Is there a New Year's Eve party at Mantamar?",
-      "a": "Yes, by day. Mantamar's own page lists Hello NYE 2027, a pool party, on December 31 at 11am, and its Eventbrite page gives 11am to 8pm for each day of the festival."
+      "a": "Yes, at night. Mantamar's Instagram post of December 25 gives Thursday, December 31, 8pm to 3am, with Hoolio Kmacho, Luis Vazquez, Diego Alvarez, Manuel Coby and Jetfire. Its website still shows an older 11am time."
      },
      {
       "q": "When are the fireworks?",
@@ -383,11 +396,11 @@
  "es": {
   "slug": "ano-nuevo-gay-puerto-vallarta-2026",
   "title": "Año Nuevo gay 2026 en Puerto Vallarta: fiestas, shows drag y bares sin cover",
-  "desc": "Las fiestas queer de Año Nuevo que pudimos confirmar en Puerto Vallarta, hora por hora: La Noche, Blue Chairs, The Palm, Eagle, The Tryst, Mantamar y dónde no hay cover. Revisado el 29 de diciembre.",
+  "desc": "Las fiestas queer de Año Nuevo que pudimos confirmar en Puerto Vallarta, hora por hora: La Noche, Blue Chairs, The Palm, Eagle, The Tryst, Mantamar y dónde no hay cover. Revisado el 30 de diciembre.",
   "eyebrow": "Guía · 26 de diciembre de 2026 al 3 de enero de 2027",
   "h1": "Año Nuevo",
   "h1em": "2026",
-  "lede": "Diecisiete planes para el jueves 31 de diciembre, en orden de hora, desde una pool party a las 11am hasta una pista que cierra a las 4am. Los revisamos de nuevo el 29 de diciembre, a dos días de la fiesta; solo la cena de Countess Cabaret sigue con los datos de su anuncio de noviembre.",
+  "lede": "Diecisiete planes para el jueves 31 de diciembre, en orden de hora, desde una pool party gratis a las 3pm hasta una pista que cierra a las 4am. Los revisamos de nuevo el 29 de diciembre, y el 30 corregimos el horario de Mantamar, de 8pm a 3am; solo la cena de Countess Cabaret sigue con los datos de su anuncio de noviembre.",
   "blocks": [
    {
     "type": "h2",
@@ -403,12 +416,6 @@
      "Precio"
     ],
     "rows": [
-     [
-      "11am a 8pm",
-      "[Hello NYE, pool party](https://mantamarvallarta.com/es/eventos-gay-puerto-vallarta), el evento principal del [festival de Mantamar](https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723)",
-      "Mantamar, Malecón 169",
-      "En Eventbrite, desde unos US$126"
-     ],
      [
       "3 a 8pm",
       "[Pool party Thrifty Thursday](https://gaypv.com/event-calendar/pool-party/thrifty-thursday-at-pool-club-pv-at-casa-cupula/?gde=2026-12-31), ropa opcional",
@@ -464,6 +471,12 @@
       "MX$3,300 por persona"
      ],
      [
+      "8pm a 3am",
+      "[La fiesta de Año Nuevo de Mantamar](https://www.instagram.com/reel/DhYb6M-TC-J/), el evento principal de [su festival](https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723): Hoolio Kmacho, Luis Vazquez, Diego Alvarez, Manuel Coby y Jetfire",
+      "Mantamar, Malecón 169",
+      "En Eventbrite, desde unos US$126"
+     ],
+     [
       "9pm",
       "[Feliz Año Nuevo con Angie Star](https://www.gayguidevallarta.com/calendar/event/11545), con brindis a medianoche incluido",
       "The Banana Factory, Lázaro Cárdenas 341",
@@ -491,7 +504,7 @@
       "9pm a 1am",
       "[Cena en The Top](https://www.eventbrite.com/e/new-years-eve-2027-dinner-at-the-top-tickets-2006628060546): cuatro tiempos, show drag con Ariel Ariel y las 12 uvas",
       "The Top Sky Bar, Amapas 380",
-      "US$195, bebidas aparte"
+      "Agotado en Eventbrite"
      ],
      [
       "10:30pm a 1:30am",
@@ -529,7 +542,7 @@
    },
    {
     "type": "p",
-    "text": "[El festival de Año Nuevo de Mantamar](https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723) sigue en su club de playa del Malecón hasta el domingo 3 de enero, de 11am a 8pm: Men Overboard el miércoles, Hello NYE el jueves, Pink The Party el viernes, Peep Show el sábado y Chile el domingo. Industry abre cada noche hasta el 3 de enero, de 11pm a 4am. [STUDS](https://studsbarpv.com.mx/new-years), el bar de osos y cuero en Basilio Badillo, anuncia su semana del 26 de diciembre al 1 de enero en su propio sitio, mientras [GAYPV](https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28) la lista del 28 de diciembre al 3 de enero; las dos incluyen cuenta regresiva el 31. Su pase VIP de la semana cuesta MX$2,400 en el sitio de STUDS."
+    "text": "[El festival de Año Nuevo de Mantamar](https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723) sigue en su club de playa del Malecón hasta el domingo 3 de enero. Las pool parties van de 12pm a 8pm: Men Overboard el miércoles, Pink The Party el viernes y Chile el domingo. El evento principal del jueves es de 8pm a 3am, y Peep Show, el sábado, va de 12pm a medianoche. Industry abre cada noche hasta el 3 de enero, de 11pm a 4am. [STUDS](https://studsbarpv.com.mx/new-years), el bar de osos y cuero en Basilio Badillo, anuncia su semana del 26 de diciembre al 1 de enero en su propio sitio, mientras [GAYPV](https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28) la lista del 28 de diciembre al 3 de enero; las dos incluyen cuenta regresiva el 31. Su pase VIP de la semana cuesta MX$2,400 en el sitio de STUDS."
    },
    {
     "type": "h2",
@@ -549,8 +562,8 @@
     "type": "ul",
     "items": [
      "The Tryst vende la cena con show y la fiesta en la azotea por separado: la cena por OpenTable y la azotea en Eventbrite.",
-     "El banquete de Año Nuevo de Casa Cúpula y el show de Hedda Lettuce a las 7pm están agotados. Eventbrite marca pocos boletos para la fiesta de fuegos artificiales de Casa Cúpula y para la azotea de The Tryst.",
-     "Los precios mezclan monedas. MX$ son pesos; The Top, Casa Cúpula, Mantamar y la azotea de The Tryst cobran en dólares estadounidenses. Eventbrite suma cargos al pagar.",
+     "El banquete de Año Nuevo de Casa Cúpula, la cena en The Top y el show de Hedda Lettuce a las 7pm están agotados. Eventbrite marca pocos boletos para la fiesta de fuegos artificiales de Casa Cúpula y para la azotea de The Tryst.",
+     "Los precios mezclan monedas. MX$ son pesos; Casa Cúpula, Mantamar y la azotea de The Tryst cobran en dólares estadounidenses. Eventbrite suma cargos al pagar.",
      "Para las noches entre Navidad y el 3 de enero, [la agenda semanal de este sitio](https://pvgays.com/es/) se actualiza cada semana con la fuente de cada evento."
     ]
    },
@@ -559,7 +572,7 @@
     "items": [
      {
       "q": "¿A dónde van los hombres gay en Año Nuevo en Puerto Vallarta?",
-      "a": "La Noche y Blue Chairs empiezan a las 8pm, la cuenta regresiva de Eagle y The Banana Factory a las 9pm, la fiesta de fuegos artificiales de Casa Cúpula a las 10:30pm, e Industry va de 11pm a 4am. La pool party de Mantamar es de día, de 11am a 8pm."
+      "a": "La Noche, Blue Chairs y Mantamar empiezan a las 8pm, la cuenta regresiva de Eagle y The Banana Factory a las 9pm, la fiesta de fuegos artificiales de Casa Cúpula a las 10:30pm, e Industry va de 11pm a 4am. El evento principal de Mantamar es de 8pm a 3am."
      },
      {
       "q": "¿Qué bares gay no cobran cover en Año Nuevo?",
@@ -567,7 +580,7 @@
      },
      {
       "q": "¿Hay fiesta de Año Nuevo en Mantamar?",
-      "a": "Sí, de día. La página de Mantamar anuncia Hello NYE 2027, una pool party, el 31 de diciembre a las 11am, y su página de Eventbrite da el horario de 11am a 8pm para cada día del festival."
+      "a": "Sí, de noche. La publicación de Mantamar del 25 de diciembre en Instagram da el jueves 31 de diciembre, de 8pm a 3am, con Hoolio Kmacho, Luis Vazquez, Diego Alvarez, Manuel Coby y Jetfire. Su sitio web todavía muestra un horario anterior, 11am."
      },
      {
       "q": "¿A qué hora son los fuegos artificiales?",
