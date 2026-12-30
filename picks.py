@@ -442,9 +442,13 @@ if __name__ == "__main__":
     if "--draft" in sys.argv:
         os.makedirs(DIR, exist_ok=True)
         p = path()
-        if os.path.exists(p) and "--force" not in sys.argv:
+        had = load()
+        if had and "--force" not in sys.argv and (had.get("eotw") or had.get("status") != "draft"):
             raise SystemExit("%s already exists; pass --force to overwrite it" % p)
-        json.dump(draft(), open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        out = draft()
+        if had and "--force" not in sys.argv and had.get("specials"):
+            out["specials"] = had["specials"]  # a week's five written ahead of the build: kept, the rest is drafted around them
+        json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print("draft picks ->", p)
     else:
         print(json.dumps(load(), ensure_ascii=False, indent=1) if load() else "no picks file for %s" % WEEK.week_start())
