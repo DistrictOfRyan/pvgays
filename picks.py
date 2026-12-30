@@ -118,6 +118,56 @@ DAY_EN = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
 DAY_ES = "lunes martes mi\u00e9rcoles jueves viernes s\u00e1bado domingo".split()
 
 
+GENERIC = re.compile(r"(?i)^(happy hour|rooftop happy hour|live music|live dj|karaoke( night)?|game nights?|yoga class|zumba classes)$")
+
+
+def between(e, J):
+    """In the middle of a long run: not its opening week, not its last, not a monthly date. It stays in the full list and off the
+    short ones (2026-12-30: Coco's Bodies led lists every Wednesday for seven weeks)."""
+    m = J.runs.moment(e["title"], e["venue"], e["date"])
+    return bool(m and m["n"] > 3 and m["kind"] in ("running", "closing soon"))
+
+
+def grade(e, J):
+    """What goes first on a short list: 2 a special, 1 a one-off we can't name, 0 a regular night, -1 never a headline."""
+    t = J.tier(e)
+    return t if t == 2 or J.order(e) >= 0 else -1
+
+
+def weight(e, J, pick=0):
+    """The home page's order, worked out here so the page and the replay can't disagree. `pick` is 2 for a day's top pick."""
+    return (grade(e, J) * 10000 + pick * 200 + e["score"] * 10 + {"drag": 6, "women": 6, "party": 5, "bear": 5, "pool": 4, "music": 3}.get(e["category"], 0)
+            - (40 if e.get("projected") else 0) - (30 if GENERIC.match(e["title"]) else 0))
+
+
+def show_ids(events):
+    """{event id: a number shared by every listing of one show at one venue}, so no short list carries a show twice."""
+    seen, out = [], {}
+    for e in events:
+        k = SP.key(e["title"], e["venue"])
+        n = next((i for i, h in enumerate(seen) if h == k or SP.same(k, h)), None)
+        if n is None:
+            seen.append(k)
+            n = len(seen) - 1
+        out[e["id"]] = n
+    return out
+
+
+def tonight(day, J, picks=None, from_min=0, n=3):
+    """What the home page's Tonight box shows for one day's events (app.js does the same from the numbers build_site writes)."""
+    pk = {x["id"]: 2 if x.get("top") else 1 for x in picks or []}
+    ids = show_ids(day)
+    minute = lambda e: int(e["start_time"][:2]) * 60 + int(e["start_time"][3:5]) + (1440 if e["start_time"][:2] < "05" else 0)
+    pool = [e for e in day if not e.get("service") and e.get("start_time") and minute(e) >= from_min and not between(e, J)]
+    out, venues, shows = [], set(), set()
+    for e in sorted(pool, key=lambda e: (-weight(e, J, pk.get(e["id"], 0)), minute(e), e["id"])):
+        if len(out) < n and e["venue"].lower() not in venues and ids[e["id"]] not in shows:
+            venues.add(e["venue"].lower())
+            shows.add(ids[e["id"]])
+            out.append(e)
+    return sorted(out, key=lambda e: (-J.tier(e), minute(e), e["id"]))
+
+
 def venue_of(e):
     return SP.key("", e["venue"])[1]
 
@@ -272,10 +322,17 @@ def check(start=None, today=None):
         special = [x for x in events.values() if x["date"] == d and J.order(x) >= once and not NEVER.search(x["title"]) and not blocked(x)
                    and not any(dd != d and SP.same(k, SP.key(x["title"], x["venue"])) for dd, k in turn)]
         for x, e in mine:
-            if x.get("weekly_ok") or J.order(e) >= (good if x.get("top") else once):
+            if x.get("weekly_ok"):
+                continue
+            if between(e, J):
+                bad.append("%s picks %r in the middle of its run: a long run shows in its first and last week only" % (d, x["title"]))
+                continue
+            regular = J.tier(e) == 0
+            if not regular and J.order(e) >= (good if x.get("top") else once):
                 continue
             theirs = {SP.key("", o["venue"])[1] for _, o in mine if o is not e}
-            better = [o for o in special if J.order(o) > J.order(e) and SP.key("", o["venue"])[1] not in theirs and o["id"] not in {q["id"] for q, _ in mine}]
+            above = lambda o: J.order(o) > J.order(e) or (regular and J.tier(o) == 2)
+            better = [o for o in special if above(o) and SP.key("", o["venue"])[1] not in theirs and o["id"] not in {q["id"] for q, _ in mine}]
             if x.get("top"):  # the lead has to be the day's best, so a special in second place counts too
                 better += [o for _, o in mine if o is not e and J.order(o) > J.order(e) and J.order(o) >= good]
             if better:
@@ -289,9 +346,9 @@ def check(start=None, today=None):
     return bad
 
 
-def draft(start=None):
+def draft(start=None, events=None):
     start = start or WEEK.week_start().isoformat()
-    events = json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8"))
+    events = SP.events_now() if events is None else events
     J, had = SP.Judge(events), past_tops(start)
     events = [e for e in events if start <= e["date"] <= WEEK.window(start)[-1].isoformat()]
     nights = {}
@@ -299,14 +356,14 @@ def draft(start=None):
         nights[t[0]] = nights.get(t[0], 0) + 1
     # Special first (a festival, an opening night, a one-night show), then a short run, and only then the weekly
     # shows and bar nights; within a kind, the old queer-first ranking decides. A repeat lead goes to the back.
-    R = lambda e: rank(e, nights) + 100 * J.order(e) - (50 if norm_title(e["title"]) in had else 0)
+    R = lambda e: 10000 * grade(e, J) + 100 * J.order(e) + rank(e, nights) - (50 if norm_title(e["title"]) in had else 0)
     days, used = {}, set()
     for d in WEEK.window(start):
         day = sorted([e for e in events if e["date"] == d.isoformat()], key=R, reverse=True)
         chosen, venues = [], set()
         for e in day:
             v = e["venue"].lower()
-            if v in venues or rank(e, nights) < 0 or norm_title(e["title"]) in used or blocked(e):
+            if v in venues or rank(e, nights) < 0 or norm_title(e["title"]) in used or blocked(e) or between(e, J):
                 continue
             chosen.append(e)
             venues.add(v)
