@@ -315,7 +315,8 @@ class Page:
             venues[v[0]] += 1
         label = {self.norm(e["venue"]): e["venue"] for e in dr}
         every = sorted(label[v] for v, n in venues.items() if n == 7)
-        many = [f"{label[v]} ({n})" for v, n in venues.most_common(5)]
+        many = [f"{label[v]} ({n})" for v, n in sorted(venues.items(), key=lambda x: (-x[1], label[x[0]]))[:5]]  # ties by name, so two builds agree
+        listed = lambda names, word: names[0] if len(names) == 1 else f"{', '.join(names[:-1])} {word} {names[-1]}"
         keys = set(venues) | {self.norm(e["venue"]) for e in cab}
         stages = [r for r in self.data if r["status"] == "active" and r["kind"] == "venue" and r["score"] >= 4 and self.norm(r["name"]) in keys and self.norm(r["name"])]
         stages.sort(key=lambda r: -venues.get(self.norm(r["name"]), 0))
@@ -328,13 +329,13 @@ class Page:
                         desc=f"Every drag show in Puerto Vallarta, {self.weekword}: {len(dr)} drag shows and {len(cab)} cabaret nights, with times, venues and links.",
                         h1="Drag shows", em="in Puerto Vallarta", eyebrow="This week, night by night",
                         lede=f"{len(dr)} drag shows and {len(cab)} cabaret and tribute nights, {self.weekword}. {day_label(bd, 'en')} has the most drag, with {bn}.", body=body,
-                        faq=[("Where is there drag every night?", (f"This week, {' and '.join(every)} {'has' if len(every) == 1 else 'have'} drag all seven nights." if every else "No single venue has drag all seven nights this week.") + f" Nights with drag this week: {', '.join(many)}."),
+                        faq=[("Where is there drag every night?", (f"This week, {listed(every, 'and')} {'has' if len(every) == 1 else 'have'} drag all seven nights." if every else "No single venue has drag all seven nights this week.") + f" Nights with drag this week: {', '.join(many)}."),
                              ("Do I need a ticket?", "For the theaters, usually yes, and each show links to its own page. Bar shows mostly run on drinks. Bring small bills for tips either way.")], ld=self.ld_events(dr, url))
         return dict(title="Shows drag en Puerto Vallarta esta semana",
                     desc=f"Todos los shows drag en Puerto Vallarta {self.weekword}: {len(dr)} shows drag y {len(cab)} noches de cabaret, con hora, lugar y enlace.",
                     h1="Shows drag", em="en Puerto Vallarta", eyebrow="Esta semana, noche por noche",
                     lede=f"{len(dr)} shows drag y {len(cab)} noches de cabaret y tributos {self.weekword}. El día con más drag es el {day_label(bd, 'es').lower()}, con {bn}.", body=body,
-                    faq=[("¿Dónde hay drag todas las noches?", (f"Esta semana, {' y '.join(every)} {'tiene' if len(every) == 1 else 'tienen'} drag las siete noches." if every else "Ningún lugar tiene drag las siete noches esta semana.") + f" Noches con drag esta semana: {', '.join(many)}."),
+                    faq=[("¿Dónde hay drag todas las noches?", (f"Esta semana, {listed(every, 'y')} {'tiene' if len(every) == 1 else 'tienen'} drag las siete noches." if every else "Ningún lugar tiene drag las siete noches esta semana.") + f" Noches con drag esta semana: {', '.join(many)}."),
                          ("¿Hay que comprar boleto?", "En los teatros casi siempre, y cada show enlaza a su propia página. En los bares normalmente basta con consumir. En los dos casos, lleva billetes chicos para la propina.")], ld=self.ld_events(dr, url))
 
     def beach(self):

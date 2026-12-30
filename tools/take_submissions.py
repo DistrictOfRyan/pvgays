@@ -67,6 +67,10 @@ def fresh_copy():
         if os.path.exists(a) and (not os.path.exists(b) or os.path.getmtime(a) > os.path.getmtime(b)):
             os.makedirs(os.path.dirname(b), exist_ok=True)
             shutil.copy2(a, b)
+    # The raw listings on GitHub are from an older week. The page's "Pulled <date>", its nightly shows and its end times come from
+    # them, so a build here uses the ones on this computer (2026-12-30: a rebuild would have said "Pulled December 11").
+    for a in glob.glob(os.path.join(HERE, "data", "week_raw", "*.json")):
+        shutil.copy2(a, os.path.join(LATE, "data", "week_raw"))
 
 
 def step(args, week, tips, timeout=600):

@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-28-17-00-the-palm-cabaret-and-bar-sol-rose-in-beyond-the-sea-an
  d-beyond@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20261228T230000Z
 SUMMARY:Sol Rose en Beyond the Sea... and Beyond!
 LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
@@ -22,7 +22,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-19-00-la-catrina-cantina-lettuce-rejoice@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20261229T010000Z
 SUMMARY:Lettuce Rejoice!
 LOCATION:La Catrina Cantina\, Lázaro Cárdenas 315B\, Puerto Vallarta
@@ -35,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-17-00-coco-cabaret-levi-kreis-home-for-the-holidays@pvgays.c
  om
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20261228T230000Z
 SUMMARY:Levi Kreis: Home for the Holidays
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -48,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-17-00-coco-cabaret-ada-vox-music-speaks@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20261229T230000Z
 SUMMARY:Ada Vox: Music Speaks
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -61,7 +61,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-18-30-luna-lounge-crazy-senoritas-surviving-2026@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20261230T003000Z
 SUMMARY:Crazy Senoritas: Surviving 2026
 LOCATION:Luna Lounge\, Av. México 27\, Centro\, Bucerías\, Puerto Vallart
@@ -75,7 +75,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-21-00-the-palm-cabaret-and-bar-ariana-grande-tribute-starrin
  g-patriz@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20261230T030000Z
 SUMMARY:Ariana Grande: tributo protagonizado por Patriz
 LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
@@ -88,7 +88,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-20-00-teatro-vallarta-cellovoci-music-of-the-night@pvgays.co
  m
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20261231T020000Z
 SUMMARY:Music of the Night
 LOCATION:Teatro Vallarta\, Uruguay 184\, Puerto Vallarta
@@ -102,7 +102,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-21-00-the-palm-cabaret-and-bar-shangela-in-star-struck@pvgay
  s.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20261231T030000Z
 SUMMARY:Shangela in Star Struck
 LOCATION:The Palm Cabaret & Bar\, Olas Altas 508\, Puerto Vallarta
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-19-00-coco-cabaret-humans-bodies-within@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20261231T010000Z
 SUMMARY:Humans: Bodies Within
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -127,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-21-00-coco-cabaret-new-years-eve-with-levi-kreis@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270101T030000Z
 SUMMARY:Nochevieja con Levi Kreis
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -141,7 +141,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-21-00-the-tryst-puerto-vallarta-new-years-eve-at-the-tryst-p
  uerto-vallarta-with@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270101T030000Z
 SUMMARY:Nochevieja con Countess Luann
 LOCATION:The Tryst Puerto Vallarta\, 138 Púlpito\, Puerto Vallarta
@@ -153,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-20-00-la-noche-2027-new-year-s-eve@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270101T020000Z
 SUMMARY:Nochevieja en La Noche
 LOCATION:La Noche\, Lázaro Cárdenas 263\, Puerto Vallarta
@@ -166,7 +166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-00-00-cc-slaughter-s-cattriona-winner-of-la-mas-draga@pvgays
  .com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270102T060000Z
 SUMMARY:Cattriona en CC Slaughter's
 LOCATION:CC Slaughter's\, Lázaro Cárdenas 254\, Puerto Vallarta
@@ -179,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto
  -vallarta@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270101T180000Z
 SUMMARY:Pink the Party en Mantamar
 LOCATION:Mantamar Beach Club\, Malecón 169\, Puerto Vallarta
@@ -192,7 +192,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-23-00-industry-night-club-pv-industry-new-years-celebration-
  festival-puerto-val@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270102T050000Z
 SUMMARY:Fiesta Black en Industry
 LOCATION:Industry Night Club PV\, Lázaro Cárdenas 258\, Puerto Vallarta
@@ -205,7 +205,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-cc-slaughter-s-first-saturday-of-2027-drag-show-with-mia-sta
  rr@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270103T060000Z
 SUMMARY:Mia Starr en CC Slaughter's
 LOCATION:CC Slaughter's\, Lázaro Cárdenas 254\, Puerto Vallarta
@@ -218,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-13-00-cheeky-pool-club-bearadise-monthly-pool-party@pvgays.c
  om
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270102T190000Z
 SUMMARY:Fiesta mensual en la alberca Bearadise
 LOCATION:Cheeky Pool Club\, Venustiano Carranza 527\, Puerto Vallarta
@@ -231,7 +231,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-23-00-industry-night-club-pv-industry-new-years-celebration-
  festival-puerto-val@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270103T050000Z
 SUMMARY:Red Room en Industry
 LOCATION:Industry Night Club PV\, Lázaro Cárdenas 258\, Puerto Vallarta
@@ -244,7 +244,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-19-00-coco-cabaret-tina-burner-for-the-gays-an-honorable-dis
  charge@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270104T010000Z
 SUMMARY:Tina Burner\, For The Gays: An Honorable Discharge
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -257,7 +257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-17-00-act2pv-joni-leonard-and-neil-oh-canada@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270103T230000Z
 SUMMARY:Joni\, Leonard and Neil: Oh Canada!
 LOCATION:Act2PV\, Basilio Badillo\, Puerto Vallarta
@@ -270,7 +270,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-23-00-industry-night-club-pv-industry-new-years-celebration-
  festival-puerto-val@pvgays.com
-DTSTAMP:20261230T215011Z
+DTSTAMP:20261230T230326Z
 DTSTART:20270104T050000Z
 SUMMARY:Fiesta de cierre de Año Nuevo en Industry
 LOCATION:Industry Night Club PV\, Lázaro Cárdenas 258\, Puerto Vallarta
