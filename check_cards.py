@@ -72,7 +72,8 @@ if mode == "copy":
     F = json.load(open(CD + "/fit.json", encoding="utf-8"))
     text = "\n".join(c["text"] for c in F["cards"])
     if os.path.exists(CD + "/caption.txt"):  # the post caption is held to the same rules
-        text += "\n" + open(CD + "/caption.txt", encoding="utf-8").read()
+        cap = open(CD + "/caption.txt", encoding="utf-8").read().strip()
+        text += "\n" + cap
     rules = {"em dash": "—", "gay bar": r"(?i)gay bar", "editor note": r"(?i)\b(confirm|verify|tbd|%sunconfirmed|per (the )?source|placeholder|lorem)\b" % ("" if ES else "todo|"),  # "todo" is Spanish for "all"
              "unowned domain or handle": r"(?i)pvgays\.(?!com\b)|@pvgays|pv-gays\.",  # pvgays.com is ours (docs/CNAME); the handle isn't confirmed yet "unsourced franchise claim": r"(?i)drag race m[eé]xico",
              "bar gay": r"(?i)\bbar gay\b", "nota de edición": r"(?i)\b(sin confirmar|por confirmar|verificar|pendiente)\b",
@@ -81,6 +82,13 @@ if mode == "copy":
     if ES:  # names stay as the venue wrote them, so only the pitches are held to Spanish
         pitches = " ".join(x["pitch"] for c in M for x in c.get("copy", []))
         hits["pitch left in English"] = re.findall(r"\b(?:the|and|with|tickets|free|night|you|your)\b", pitches)  # lowercase: names keep their capitals
+    # from the week of January 4, 2027 a caption opens with one event and one question, never a list (the owner's yes, 2026-12-30)
+    import datetime as _dt
+    import build_cards as _B
+    import week as _WK
+    top = cap.split("\n")[0] if os.path.exists(CD + "/caption.txt") else ""
+    if _WK.window()[0] >= _dt.date(2027, 1, 4) and top.count("?") != 1 and not _B.SOLEMN.search(top):
+        hits["opening without its one question"] = [top[:80] or "no caption"]
     hits = {k: v for k, v in hits.items() if v}
     print(f"chars {len(text)} rule hits {hits}"); sys.exit(1 if hits or not text else 0)
 

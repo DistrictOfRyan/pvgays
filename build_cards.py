@@ -149,6 +149,29 @@ def five():
     return out
 
 
+# The caption opens with one event and one question a reader can answer, never a list (2026-12-30: Meta's own advice for the
+# page, and the owner said yes). Nine questions, turned over by the week, so one takes nine weeks to come back.
+ASK = [("Who are you taking?", "¿Con quién vas?"), ("Front row or back by the bar?", "¿Primera fila o cerca de la barra?"),
+       ("Who's your plus-one?", "¿A quién te llevas?"), ("What are you wearing?", "¿Qué te vas a poner?"),
+       ("Dinner before or drinks after?", "¿Cena antes o tragos después?"), ("Who are you saving a seat for?", "¿A quién le apartas lugar?"),
+       ("Who needs to be talked into it?", "¿A quién hay que convencer?"), ("Which friend always says maybe?", "¿Qué amigo siempre dice \u201ca ver\u201d?"),
+       ("Early, or fashionably late?", "¿Llegas temprano o a la hora vallartense?")]
+SOLEMN = re.compile(r"vigil|memorial|remembrance|in memory|velada|homenaje p[oó]stumo|d[ií]a de la memoria", re.I)
+
+
+def opener(title, venue, why, day, monday, es=ES):
+    """One sentence about the week's best event and one question. A memorial gets the sentence and no question."""
+    d = day.weekday()
+    w, dow = (why or "").lower(), ESL.DOW[d] if es else DOW[d]
+    if es:
+        line = ("%s se estrena el %s en %s." if "noche de estreno" in w else "%s está en su semana de estreno: el %s en %s." if "semana de estreno" in w else "%s es solo una noche: el %s en %s." if "solo una noche" in w
+                else "Última fecha a la venta de %s, el %s en %s." if "ltima fecha" in w else "%s es el %s en %s.") % (title, dow, venue)
+    else:
+        line = ("%s opens %s at %s." if "opening night" in w else "%s is in its opening week, %s at %s." if "opening week" in w else "%s is one night only, %s at %s." if "one night only" in w
+                else "Last date on sale for %s, %s at %s." if "last date" in w else "%s is %s at %s.") % (title, dow, venue)
+    return line if SOLEMN.search(title) else line + " " + ASK[(monday.toordinal() // 7) % len(ASK)][1 if es else 0]
+
+
 def day_of(e):
     d = date.fromisoformat(e["date"])
     return "%s %d" % (ESL.DOW[d.weekday()].capitalize(), d.day) if ES else "%s %d" % (DOW[d.weekday()], d.day)
@@ -254,14 +277,16 @@ def build():
     if best:
         lead = "%s: %s." % (L("not_weekly"), "; ".join("%s (%s, %s), %s" % (title, why.lower(), day_of(e).lower() if ES else day_of(e), venue)
                                                     for e, title, venue, why, _ in best))
+    top = (best[0][1], best[0][2], best[0][3], best[0][0]["date"]) if best else (et, where, "", eotw["date"])
+    first = opener(*top[:3], date.fromisoformat(top[3]), WK.window()[0])
     if ES:
-        cap = (f"Tu semana queer en Puerto Vallarta, {ESL.week_label(WK.window()).lower()}. 🌴\n\n"
+        cap = (f"{first}\n\nTu semana queer en Puerto Vallarta, {ESL.week_label(WK.window()).lower()}. 🌴\n\n"
                f"{total} eventos de {hosts} calendarios, y estos son los tres que elegiríamos cada día. "
                f"{lead}\n\n"
                f"Desliza para ver toda la semana y encuentra los {total} en pvgays.com/es (link en la bio).\n\n"
                "#PuertoVallarta #VallartaGay #GayPV #ZonaRomantica #LGBTQ #OrgulloLGBT")
     else:
-        cap = (f"Your queer week in Puerto Vallarta, {WK.label()}. 🌴\n\n"
+        cap = (f"{first}\n\nYour queer week in Puerto Vallarta, {WK.label()}. 🌴\n\n"
                f"{total} events from {hosts} calendars, and these are the three we'd pick each day. "
                f"{lead}\n\n"
                f"Swipe through the week, then find all {total} at pvgays.com (link in bio).\n\n"
