@@ -68,7 +68,7 @@ def build(lang, out):
             return ""
         when = ", ".join(h[:-2] for h in main) + "pm"
         return (f'<li><i style="font-size:36px">{esc(when)}</i><div><h3>{L("Cabaret and tribute shows", "Cabaret y tributos")}</h3>'
-                f'<div class="where">The Palm · Coco Cabaret · Act2PV · {L("most are", "la mayoría cuesta")} {esc(price)}</div></div></li>')
+                f'<div class="where">The Palm · Coco Cabaret · Act2PV · {L("most are", "casi todos")} {esc(price)}</div></div></li>')
 
     def card(i, eyebrow, name, rows, days=False):
         best, venues = [], set()

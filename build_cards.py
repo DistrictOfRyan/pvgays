@@ -48,7 +48,7 @@ S = {  # the card chrome, by hand in both languages
              "<b>{total}</b> eventos esta semana, de {hosts} calendarios. Aquí van los tres que elegiríamos cada día."),
     "eotw": ("Event of the week", "Evento de la semana"),
     "top": ("Top pick", "El favorito"),
-    "not_weekly": ("Not every week", "No pasa cada semana"),
+    "not_weekly": ("Special this week", "Lo especial de la semana"),
     "cover_more": ("<b>{total}</b> events this week. Swipe for every day.", "<b>{total}</b> eventos esta semana. Desliza para ver cada día."),
     "day_eyebrow": ("PV Gays · the week", "PV Gays · la semana"),
     "legend": ("How queer it is, not how good it is", "Qué tan queer es, no qué tan bueno es"),
