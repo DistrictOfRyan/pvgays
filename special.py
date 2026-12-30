@@ -58,7 +58,7 @@ MONTHLY = re.compile(r"(?i)\b(?:monthly|once a month|mensual|(?:first|second|thi
 # A price or a plate is not a night out, whatever category a listing files it under ("$5 Wings", "Free Tequila Shot").
 DEAL = re.compile(r"(?i)^\W*(?:\$\d|free\b(?!.*\b(?:show|concert|party)\b)|\d ?x ?\d|\d-for-\d|happy hour)|\b(?:wings|tequila shots?|drink specials?|special treats|open bar)\s*$|^(?!.*\bdrag\b).*\b(?:brunch|dinner|banquet|lunch|breakfast)\b")
 RUN = {"one night": "special", "opening night": "special", "last night": "special", "opening week": "limited", "last week": "limited",
-       "short run": "limited", "once a month": "limited", "closing soon": "closing", "running": "weekly show"}
+       "short run": "limited", "once a month": "limited", "closing soon": "weekly show", "running": "weekly show"}  # a long run is news in its first and last week, not in between
 # The same night under two names on two calendars.
 ALIAS = [(re.compile(r"\bgo ?gos?\b"), "gogo"), (re.compile(r"\bd[i\u00ed]selo a la drag\b"), "tell it to the drag")]
 STOP = set("the a an at in of and with by to for on night nights show shows live de del la el los las y pv puerto vallarta gay "
@@ -267,9 +267,29 @@ class Judge:
         once = (c and c["why"].startswith("one night")) or re.search(r"(?i)\bone night only\b|\bsolo una noche\b", "%s. %s" % (e["title"], e.get("description") or ""))
         return ("One night only" if lang == "en" else "Solo una noche") if once else ""
 
+    def moves(self, e):
+        """On every week but somewhere new each time (a checked row with no venue): where it is is news, never one of the five."""
+        c = self.checked(e)
+        return bool(c and not c.get("venue"))
+
+    def tier(self, e):
+        """2 a special we can name, 0 a night that repeats, 1 neither is proven. Every list on the site and the cards goes by it."""
+        if self.moves(e) or self.judge(e)[0].startswith("weekly"):
+            return 0
+        return 2 if self.order(e) >= ORDER["special bar night"] and self.tag(e) else 1
+
+    def label(self, e, lang="en"):
+        """The words printed with an event: why a special is worth this week, or that a regular night is on every week."""
+        t = self.tier(e)
+        if t == 2 or self.moves(e):
+            return self.tag(e, lang)
+        if t == 1:
+            return ""
+        return self.usual(e, lang) or ("Regular night" if lang == "en" else "Noche fija")
+
     def usual(self, e, lang="en"):
         """For a night that repeats: "Every Friday" or "Every night", from the dates we have seen, or ""."""
-        wd = [dt.date.fromisoformat(d).weekday() for d in self.dates(e)]
+        wd = [dt.date.fromisoformat(d).weekday() for d in sorted(set(self.dates(e)) | set(self.runs.dates(e["title"], e["venue"], e["date"])))]
         if len(set(wd)) >= 5:
             return "Every night" if lang == "en" else "Todas las noches"
         n = dt.date.fromisoformat(e["date"]).weekday()

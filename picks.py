@@ -14,7 +14,8 @@ built. The weekly run then swaps picks and rewrites pitches by hand before anyth
 "specials" is the week's five, best first: what is new, one night only or about to end, and nothing that is on every week
 (2026-12-30, "Five specials, best first"). The Reel and the cover are made from it:
   "specials": {"hook": ["Raja", "opens", "Wednesday"], "hook_es": "...", "items": [{"id": "...", "title": "...", "short": "Winner of Drag Race season 3", "short_es": "..."}]}
-"short" is one checkable fact, 62 characters at most. Without this block the rules below choose, and the lines come from the listings.
+"short" is one checkable fact, 62 characters at most. `--draft` writes the block by rule; a person checks each line at its
+source, and `--check` refuses a final file whose block is incomplete (3 to 5 items, a proven label each, two a venue at most).
 
 Optional on any pick or on "eotw": "performer": ["Name", ...], the people the event's own listing names performing,
 spelled as the listing spells them. It goes only into the page's schema.org markup (event_ld.py), where it wins over
@@ -109,28 +110,139 @@ def past_tops(start):
     return out
 
 
-MOST_SPECIALS, SHORT = 5, 62
+MOST_SPECIALS, FEWEST, SHORT, PER_VENUE = 5, 3, 62, 2
+# Names short enough for a slide or a video.
+VENUES = {"The Palm Cabaret and Bar": "The Palm Cabaret", "STUDS Bear & Leather Bar": "Studs", "Eagle Puerto Vallarta": "The Eagle",
+          "The Red Door Bar PV": "Red Door", "Vallarta Yacht Rentals, the Esplanade": "Vallarta Yacht Rentals"}
+DAY_EN = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
+DAY_ES = "lunes martes mi\u00e9rcoles jueves viernes s\u00e1bado domingo".split()
+
+
+def venue_of(e):
+    return SP.key("", e["venue"])[1]
+
+
+def candidates(events, J, start, first=None):
+    """Everything that could be one of the week's five, best first: a special we can name, with a start time, never a night
+    that is on every week (not even one that moves)."""
+    win = {d.isoformat() for d in WEEK.window(start)}
+    return sorted((e for e in events if e["date"] in win and (not first or e["date"] >= first) and e.get("start_time") and J.tier(e) == 2
+                   and not NEVER.search(e["title"]) and not blocked(e)), key=lambda e: (-J.order(e), -rank(e), e["date"], e["start_time"]))
+
+
+def last_date(e, J):
+    m = J.runs.moment(e["title"], e["venue"], e["date"])
+    return bool(m and m["kind"] == "last night")
+
+
+def choose(pool, J, had=()):
+    """Five from the candidates. Between two equally rare ones, a venue and a day not used yet; two from one venue at most
+    unless nothing else is left; a last date is always in when there is one."""
+    out = []
+    at = lambda e: sum(venue_of(o) == venue_of(e) for o in out)
+    fresh = lambda e: not any(SP.same(SP.key(e["title"], e["venue"]), SP.key(o["title"], o["venue"])) for o in out)
+    back = lambda e: J.judge(e)[0] == "special" or not any(SP.same(SP.key(e["title"], e["venue"]), h) for h in had)  # last week's five come back only for an opening or a last date
+    while len(out) < MOST_SPECIALS:
+        left = [e for e in pool if fresh(e) and back(e)]
+        left = [e for e in left if at(e) < PER_VENUE] or left
+        if not left:
+            break
+        out.append(min(left, key=lambda e: (-J.order(e), at(e) + any(o["date"] == e["date"] for o in out), pool.index(e))))
+    ends = [e for e in pool if last_date(e, J) and fresh(e)]
+    if ends and len(out) == MOST_SPECIALS and not any(last_date(o, J) for o in out):
+        e = ends[0]
+        same = [o for o in out if venue_of(o) == venue_of(e)]
+        out.remove(same[-1] if len(same) >= PER_VENUE else max(out, key=pool.index))
+        out.append(e)
+    return sorted(out, key=pool.index)
 
 
 def specials(p, events, J, first=None):
-    """The week's five as [(event, item)], best first. A special has a label we can prove (opening night, last date on sale, one night
-    only, once a month); without one it waits for a person to check it. One a day while there are enough days to go round."""
+    """The week's five as [(event, item)], best first: the picks file's block, else the rule. A special has a label we can
+    prove (opening night, last date on sale, one night only, once a month); without one it waits for a person to check it."""
     by, block = {e["id"]: e for e in events}, (p or {}).get("specials") or {}
     if block.get("items"):
         return [(by[x["id"]], x) for x in block["items"] if x["id"] in by and (not first or by[x["id"]]["date"] >= first)][:MOST_SPECIALS]
     start = (p or {}).get("week_start") or WEEK.week_start().isoformat()
-    had, win = past_specials(start), {d.isoformat() for d in WEEK.window(start)}
-    pool = sorted((e for e in events if e["date"] in win and (not first or e["date"] >= first) and e.get("start_time") and J.order(e) >= SP.ORDER["special bar night"]
-                   and J.tag(e) and not NEVER.search(e["title"]) and not blocked(e)), key=lambda e: (-J.order(e), -rank(e), e["date"], e["start_time"]))
-    out = []
-    for per_day in (1, 2, 7):
-        for e in pool:
-            k = SP.key(e["title"], e["venue"])
-            if (len(out) < MOST_SPECIALS and sum(o["date"] == e["date"] for o in out) < per_day and not any(SP.same(k, SP.key(o["title"], o["venue"])) for o in out)
-                    and (J.judge(e)[0] == "special" or not any(SP.same(k, h) for h in had))):  # last week's five come back only for an opening or a last date
-                out.append(e)
-    out.sort(key=pool.index)
-    return [(e, {"id": e["id"]}) for e in out]
+    return [(e, {"id": e["id"]}) for e in choose(candidates(events, J, start, first), J, past_specials(start))]
+
+
+def short_name(title):
+    return re.split(r"\s*(?::|\||\u2013|-|,| starring | with )\s*", title)[0].strip()
+
+
+def hook(e, J, title=None):
+    """The first frame and the cover: the best one by name, what is happening to it, and the day."""
+    title, tag, d = title or e["title"], J.tag(e), WEEK.dt.date.fromisoformat(e["date"]).weekday()
+    verb = {"Opening night": "opens", "Last date on sale": "last date"}.get(tag, "only")
+    return {"hook": [short_name(title), verb, DAY_EN[d]], "hook_es": "%s: %s, %s" % (J.tag(e, "es"), title, DAY_ES[d])}
+
+
+def block_for(events, J, start):
+    """The specials block as the draft writes it. "short" stays empty unless the listing's first sentence fits whole: a
+    person writes it from the event's own page before the picks are final."""
+    items = []
+    for e, _ in specials({"week_start": start}, events, J):
+        line = first_sentence(e.get("description"), 10 ** 6)
+        items.append({"id": e["id"], "title": e["title"].strip(" .:-"), "venue": VENUES.get(e["venue"], e["venue"]),
+                      "short": line if 20 <= len(line) <= SHORT else "", "short_es": ""})
+    top = next((e for e in events if items and e["id"] == items[0]["id"]), None)
+    return dict(hook(top, J, items[0]["title"]) if top else {"hook": [], "hook_es": ""}, items=items)
+
+
+# What a hook may say about an item besides its own name: only what its label and its day already say.
+HOOK_WORDS = {"Opening night": "opens opening night", "Opening week": "opens opening week", "Last date on sale": "last date",
+              "One night only": "one night only", "Once a month": "once a month only"}
+HOOK_SMALL = set("the a an at in is on of and with s only".split())
+
+
+def hook_problems(lines, x, e, J):
+    d = WEEK.dt.date.fromisoformat(e["date"])
+    tag = J.tag(e)
+    ok = set(SP.fold("%s %s %s %s %s %s %s %d" % (x.get("title") or "", e["title"], x.get("venue") or e["venue"], x.get("short") or "",
+                                                  HOOK_WORDS.get(tag, tag), DAY_EN[d.weekday()], WEEK.MONTHS[d.month - 1], d.day)).split()) | HOOK_SMALL
+    odd = [w for w in SP.fold(" ".join(lines)).split() if w not in ok]
+    return ["the hook says %r, which the first special (%s, %s) does not" % (" ".join(odd), x.get("title") or e["title"], tag)] if odd else []
+
+
+def block_problems(p, events, J, today=None):
+    """Problems with the specials block. `events` is {id: event}. A final picks file must carry a complete one."""
+    block, bad = p.get("specials") or {}, []
+    items = block.get("items") or []
+    final = p.get("status") == "final"
+    found = []
+    for x in items:
+        e, name = events.get(x["id"]), x.get("title") or x["id"]
+        if len(x.get("short") or "") > SHORT:
+            bad.append("special %r: the line is %d characters, %d at most" % (name, len(x["short"]), SHORT))
+        if final and not (x.get("short") and x.get("short_es")):
+            bad.append("special %r needs a \"short\" and a \"short_es\", one checkable fact from its own page" % name)
+        if not e:
+            bad.append("special %r is not on the calendar" % name)
+            continue
+        found.append((x, e))
+        if not J.tag(e):
+            bad.append("special %r has no label we can prove" % name)
+        elif J.tier(e) != 2 and not x.get("weekly_ok"):
+            bad.append("special %r is %s" % (name, J.judge(e)[1] if not J.moves(e) else "on every week, somewhere new: it goes in the town post"))
+    if len(items) > MOST_SPECIALS:
+        bad.append("%d specials, %d at most" % (len(items), MOST_SPECIALS))
+    if not final:
+        return bad
+    pool = candidates(list(events.values()), J, p["week_start"])
+    if len(items) < FEWEST:
+        more = [e["title"] for e in pool if e["id"] not in {x["id"] for x in items}][:5]
+        bad.append("%d specials, %d at least. %s" % (len(items), FEWEST,
+                   "Add from: %s" % "; ".join(more) if more else
+                   "The calendar proves no more: check a listing at its organizer's page and add a row to data/special_checks.json, "
+                   "or post town news instead of the Reel. Never fill up with regular nights."))
+    venues = [venue_of(e) for _, e in found]
+    crowded = {v for v in venues if venues.count(v) > PER_VENUE}
+    if crowded and any(venue_of(e) not in venues and not any(SP.same(SP.key(e["title"], e["venue"]), SP.key(o["title"], o["venue"])) for _, o in found) for e in pool):
+        bad.append("more than %d specials from one venue while another venue has one" % PER_VENUE)
+    if found and block.get("hook"):
+        bad += hook_problems(block["hook"], found[0][0], found[0][1], J)
+    return bad
 
 
 def past_specials(start):
@@ -152,8 +264,8 @@ def check(start=None, today=None):
     J, bad = SP.Judge(list(events.values())), []
     good, once = SP.ORDER["limited"], SP.ORDER["special bar night"]
     # A festival picked on one day has had its turn: nothing repeats inside a week.
-    turn = [(d, SP.key(events[x["id"]]["title"], events[x["id"]]["venue"])) for d, rows in p["days"].items() for x in rows if x["id"] in events]
-    for d, rows in p["days"].items():
+    turn = [(d, SP.key(events[x["id"]]["title"], events[x["id"]]["venue"])) for d, rows in p.get("days", {}).items() for x in rows if x["id"] in events]
+    for d, rows in p.get("days", {}).items():
         if d < today:
             continue
         mine = [(x, events[x["id"]]) for x in rows if x["id"] in events]
@@ -169,19 +281,7 @@ def check(start=None, today=None):
             if better:
                 bad.append("%s %s %r (%s) while %s" % (d, "leads with" if x.get("top") else "picks", x["title"], J.judge(e)[1],
                            "; ".join("%s at %s is %s" % (o["title"], o["venue"], J.judge(o)[0]) for o in better[:3])))
-    block = p.get("specials") or {}
-    for x in block.get("items") or []:
-        e = events.get(x["id"])
-        if not e:
-            bad.append("special %r is not on the calendar" % (x.get("title") or x["id"]))
-        elif J.order(e) < once and not x.get("weekly_ok"):
-            bad.append("special %r is %s" % (x.get("title") or e["title"], J.judge(e)[1]))
-        elif not J.tag(e):
-            bad.append("special %r has no label we can prove" % (x.get("title") or e["title"]))
-        if len(x.get("short") or "") > SHORT:
-            bad.append("special %r: the line is %d characters, %d at most" % (x.get("title") or x["id"], len(x["short"]), SHORT))
-    if len(block.get("items") or []) > MOST_SPECIALS:
-        bad.append("%d specials, %d at most" % (len(block["items"]), MOST_SPECIALS))
+    bad += block_problems(p, events, J)
     w = p.get("eotw") or {}
     e = events.get(w.get("id"))
     if e and not w.get("weekly_ok") and J.order(e) < good and any(J.order(x) >= good for x in events.values()):
@@ -220,11 +320,60 @@ def draft(start=None):
     out = {"week_start": start, "status": "draft",
            "eotw": {"id": best["id"], "title": best["title"], "pitch": first_sentence(best.get("description"), 200),
                     "why": "", "rarity": ": ".join(J.judge(best))} if best else None,
+           "specials": block_for(events, J, start),
            "days": days}
+    if len(out["specials"]["items"]) < FEWEST:
+        print("picks: only %d specials this week, %d at least for a Reel. Check listings at their source, or post town news; "
+              "never fill up with regular nights." % (len(out["specials"]["items"]), FEWEST))
     return out
 
 
+def selftest():
+    import runs as RUNS
+    ev = lambda i, t, v, d, c="cabaret", s=5: {"id": i, "title": t, "venue": v, "date": d, "category": c, "score": s, "sources": [],
+                                              "description": "", "start_time": "19:00"}
+    weekly = lambda a, n: [(WEEK.dt.date.fromisoformat(a) + WEEK.dt.timedelta(7 * k)).isoformat() for k in range(n)]
+    show = lambda v, t, ds: {"venue": v, "title": t, "dates": ds}
+    R = RUNS.Runs({"shows": [show("Act2PV", "Alpha", weekly("2027-01-06", 8)), show("Act2PV", "Bravo", weekly("2027-01-06", 8)),
+                             show("Act2PV", "Charlie", weekly("2027-01-07", 8)), show("Coco Cabaret", "Delta", weekly("2027-01-06", 8)),
+                             show("The Palm Cabaret and Bar", "Echo", weekly("2027-01-07", 8)), show("La Catrina Cantina", "Golf", weekly("2027-01-09", 8)),
+                             show("Act2PV", "Foxtrot", weekly("2026-11-29", 7)), show("Act2PV", "Later", ["2027-03-01"]),
+                             show("Coco Cabaret", "Hotel", weekly("2026-11-13", 11)), show("Coco Cabaret", "Later", ["2027-03-01"])]})
+    E = [ev("a", "Alpha", "Act2PV", "2027-01-06"), ev("b", "Bravo", "Act2PV", "2027-01-06"), ev("c", "Charlie", "Act2PV", "2027-01-07"),
+         ev("d", "Delta", "Coco Cabaret", "2027-01-06"), ev("e", "Echo", "The Palm Cabaret and Bar", "2027-01-07"),
+         ev("g", "Golf", "La Catrina Cantina", "2027-01-09"), ev("f", "Foxtrot", "Act2PV", "2027-01-10", "music", 4),
+         ev("h", "Hotel", "Coco Cabaret", "2027-01-08"), ev("m", "Gay+ Mixer", "Lalo's Bar", "2027-01-05", "community"),
+         ev("w", "Weekly Bingo", "La Noche", "2027-01-08", "drag")]
+    J = SP.Judge(E, runs=R, season=[], bars=set(), seen=[["Weekly Bingo", "La Noche", "2027-01-01"]], ahead=[],
+                 checks=[{"title": "gay mixer", "venue": None, "kind": "limited", "why": "moves", "tag": ["New place this week", "x"]}])
+    by = {e["id"]: e for e in E}
+    five = [e["id"] for e, _ in specials({"week_start": "2027-01-04"}, E, J)]
+    at = [venue_of(by[i]) for i in five]
+    item = lambda i, **k: dict({"id": i, "title": by[i]["title"], "short": "A fact.", "short_es": "Un dato."}, **k)
+    said = lambda items, **k: block_problems({"week_start": "2027-01-04", "status": "final", "specials": dict({"items": items}, **k)}, by, J)
+    tests = [("five", len(five) == 5, five), ("last date in", "f" in five, five), ("no weekly, no mover, no long run in between", not {"m", "w", "h"} & set(five), five),
+             ("two a venue at most", max(at.count(v) for v in at) <= 2, at), ("venues spread", len(set(at)) >= 4, at),
+             ("labels", [J.label(by[i]) for i in ("a", "f", "w", "h", "m")] == ["Opening night", "Last date on sale", "Every Friday", "Every Friday", "New place this week"],
+              [J.label(by[i]) for i in ("a", "f", "w", "h", "m")]),
+             ("a full block passes", not said([item(i) for i in five], hook=[by[five[0]]["title"], "opens", DAY_EN[WEEK.dt.date.fromisoformat(by[five[0]]["date"]).weekday()]]),
+              said([item(i) for i in five])),
+             ("two items fail and say what to do", any("at least. Add from" in x for x in said([item("a"), item("d")])), said([item("a"), item("d")])),
+             ("no short fails", any("short_es" in x for x in said([item("a"), item("d"), item("e", short_es="")])), ""),
+             ("63 characters fail", any("63 characters" in x for x in said([item("a"), item("d"), item("e", short="x" * 63)])), ""),
+             ("a weekly night fails", any("'Weekly Bingo'" in x for x in said([item("a"), item("d"), item("w")])), said([item("a"), item("d"), item("w")])),
+             ("three from one venue fail", any("one venue" in x for x in said([item("a"), item("b"), item("c"), item("d")])), ""),
+             ("a made-up hook fails", any("the hook says" in x for x in said([item("a"), item("d"), item("e")], hook=["Legend", "returns", "Friday"])), ""),
+             ("a draft is not held to it", not block_problems({"week_start": "2027-01-04", "status": "draft", "specials": {"items": [item("a", short="")]}}, by, J), "")]
+    for name, ok, got in tests:
+        if not ok:
+            print("WRONG", name, got)
+    print("picks selftest: %d of %d right" % (sum(ok for _, ok, _ in tests), len(tests)))
+    return 0 if all(ok for _, ok, _ in tests) else 1
+
+
 if __name__ == "__main__":
+    if "--selftest" in sys.argv:
+        sys.exit(selftest())
     if "--check" in sys.argv:
         if not os.environ.get("PV_WEEK_START") and "--start" not in sys.argv:  # by default, the week we are in
             os.environ["PV_WEEK_START"] = SP.monday(WEEK.today_pv().isoformat())

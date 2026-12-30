@@ -156,12 +156,12 @@
     "rarity": "limited: once a month"
    },
    {
-    "id": "2027-01-02-18-00-act2pv-gala-de-los-ballets-rusos-de-diaghilev",
-    "title": "Gala de los Ballets Rusos",
+    "id": "2027-01-02-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val",
+    "title": "Red Room at Industry",
     "venue": null,
-    "pitch": "Classical ballet, bold and grand, on the Act2PV stage. The last date on sale is January 16.",
+    "pitch": "Saturday of Industry's New Year's festival, with DJs Alex Acosta and Diego Alvarez.",
     "top": false,
-    "rarity": "closing: 8th of 10 dates, last on January 16"
+    "rarity": "special bar night: one night, January 2"
    }
   ],
   "2027-01-03": [
@@ -188,6 +188,51 @@
     "pitch": "The seventh and last night of the club's New Year's festival, with DJ Jose Rendon.",
     "top": false,
     "rarity": "special bar night: one night, January 3"
+   }
+  ]
+ },
+ "specials": {
+  "hook": [
+   "Shangela",
+   "last date",
+   "Wednesday"
+  ],
+  "hook_es": "Shangela, última fecha a la venta el miércoles",
+  "items": [
+   {
+    "id": "2026-12-30-21-00-the-palm-cabaret-and-bar-shangela-in-star-struck",
+    "title": "Shangela: Star Struck",
+    "venue": "The Palm Cabaret",
+    "short": "Two shows on December 30, at 9pm and 10:30pm",
+    "short_es": "Dos funciones el 30 de diciembre, 9pm y 10:30pm"
+   },
+   {
+    "id": "2027-01-01-00-00-cc-slaughter-s-cattriona-winner-of-la-mas-draga",
+    "title": "Cattriona",
+    "venue": "CC Slaughter's",
+    "short": "Winner of La Más Draga season 6, live at midnight",
+    "short_es": "Ganadora de la temporada 6 de La Más Draga, a medianoche"
+   },
+   {
+    "id": "2026-12-31-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val",
+    "title": "Metamorphosis",
+    "venue": "Industry Night Club PV",
+    "short": "New Year's Eve with DJs Ivan Guzman and Luis Vazquez",
+    "short_es": "Año Nuevo con los DJs Ivan Guzman y Luis Vazquez"
+   },
+   {
+    "id": "2027-01-03-19-00-coco-cabaret-tina-burner-for-the-gays-an-honorable-discharge",
+    "title": "Tina Burner: For the Gays",
+    "venue": "Coco Cabaret",
+    "short": "Live parodies, costume changes and camp comedy",
+    "short_es": "Parodias en vivo, cambios de vestuario y comedia"
+   },
+   {
+    "id": "2026-12-31-21-00-coco-cabaret-new-years-eve-with-levi-kreis",
+    "title": "New Year's Eve with Levi Kreis",
+    "venue": "Coco Cabaret",
+    "short": "Tony winner Levi Kreis sings and plays piano",
+    "short_es": "Levi Kreis, ganador del Tony, canta y toca el piano"
    }
   ]
  }
