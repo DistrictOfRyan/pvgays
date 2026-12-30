@@ -12,7 +12,8 @@ Every date here is the venue's own, and public:
 "Last" means the last date the venue has on sale. A run can be extended, so the copy says "last date on the calendar",
 never "closed for good". The final two weeks of a calendar are never called last: the next month may not be posted yet.
 
-  python runs.py --refresh      read them again (kept 20 hours; one request at a time per site)
+  python runs.py --refresh      read them again (kept 20 hours; one request at a time per site, sites side by side)
+  daily()                       the stories' re-read: at most once a day, and it never raises
   python runs.py [2027-01-04]   that week's openings, last dates and short runs
   python runs.py --selftest     no network
 """
@@ -23,6 +24,7 @@ import html
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.request
@@ -87,11 +89,18 @@ def act2(old: dict) -> list:
     page = get("https://act2pv.com/shows/")
     said = {SP.fold(s["title"]): s for s in SP.parse_act2(page, dt.date.today())}
     links, out = re.findall(r'<a[^>]+href="(https://act2pv\.com/shows/[^"/]+/)"[^>]*>(?:\s|<[^>]+>)*get tickets', page, re.I), []
-    for u in dict.fromkeys(links):
-        show = get(u)
+    # Two sites, one request at a time on each, side by side: the show pages here, the ticket pages on the other thread.
+    pages, tickets = [], {}
+    with ThreadPoolExecutor(1) as box:
+        for u in dict.fromkeys(links):
+            show = get(u)
+            m = re.search(r"eventId['\"]?\s*:\s*['\"]?(\d{9,})", show)
+            if m:
+                tickets[u] = box.submit(lambda i=m.group(1): ticket_run(get(f"https://www.eventbrite.com/e/{i}")))
+            pages.append((u, show, m))
+    for u, show, m in pages:
         t = re.sub(r"\s+", " ", html.unescape((re.findall(r"<title>(.*?)</title>", show, re.S) or [""])[0])).split("|")[0].strip()
-        m = re.search(r"eventId['\"]?\s*:\s*['\"]?(\d{9,})", show)
-        first, last = ticket_run(get(f"https://www.eventbrite.com/e/{m.group(1)}")) if m else (None, None)
+        first, last = tickets[u].result() if u in tickets else (None, None)
         s = said.get(SP.fold(t)) or next((v for k, v in said.items() if SP.same((frozenset(k.split()), "x"), (frozenset(SP.fold(t).split()), "x"))), {})
         if s.get("dates"):
             dates = s["dates"]
@@ -105,9 +114,22 @@ def act2(old: dict) -> list:
     return out
 
 
+def read_file() -> dict:
+    return json.load(open(FILE, encoding="utf-8")) if os.path.exists(FILE) else {"read": {}, "shows": []}
+
+
+def write_file(data: dict) -> None:
+    """Whole or not at all: the stories read this file while the build writes it."""
+    tmp = f"{FILE}.{os.getpid()}.tmp"
+    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(data, f, ensure_ascii=False, indent=0)
+    os.replace(tmp, FILE)
+
+
 def refresh(force=False) -> dict:
-    """Read the three theatres again. A theatre that can't be read, or comes back half empty, keeps its last good list."""
-    old = json.load(open(FILE, encoding="utf-8")) if os.path.exists(FILE) else {"read": {}, "shows": []}
+    """Read the three theatres again. A theatre that can't be read, or comes back half empty, keeps its last good list.
+    "trouble" in the answer (never in the file) names the theatres that failed this time."""
+    old = read_file()
     now, today = time.time(), dt.date.today()
     jobs = {h: (lambda h=h: stage(h, today)) for h in STAGES}
     jobs["act2pv.com"] = lambda: act2(old)
@@ -122,17 +144,36 @@ def refresh(force=False) -> dict:
         if len(got) < max(5, len(had) // 2):
             return h, had, f"only {len(got)} shows, which looks wrong; keeping {len(had)}"
         return h, got, ""
+    failed = []
     with ThreadPoolExecutor(3) as ex:
         for h, shows, trouble in ex.map(one, due):
             old["shows"] = [s for s in old["shows"] if s.get("host") != h] + shows
             if trouble:
+                failed.append(f"{h} {trouble}")
                 print("runs:", h, trouble, file=sys.stderr)
             else:
                 old["read"][h] = now
     if due:
         old["shows"].sort(key=lambda s: (s["venue"], s["title"]))
-        json.dump(old, open(FILE, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=0)
-    return old
+        write_file(old)
+    return dict(old, trouble=failed)
+
+
+def daily(timeout=150) -> str:
+    """Before a story is drawn: labels go stale (a "last date" can get more dates). Asks the theatres at most once a day,
+    in a process of its own with a deadline, and never raises. Returns "" or what went wrong."""
+    stamp = FILE + ".tried"
+    try:
+        if os.environ.get("PV_NO_REFRESH") or (os.path.exists(stamp) and time.time() - os.path.getmtime(stamp) < FRESH_HOURS * 3600):
+            return ""
+        open(stamp, "w").close()
+        p = subprocess.run([sys.executable, os.path.abspath(__file__), "--refresh"], capture_output=True, text=True, errors="replace", timeout=timeout)
+        said = "" if p.returncode == 0 else (p.stderr.strip().splitlines() or ["exit %d" % p.returncode])[-1]
+    except Exception as ex:
+        said = f"{type(ex).__name__}"
+    if said:
+        print("!!! SHOW CALENDARS NOT RE-READ (%s): labels come from the last good read" % said, file=sys.stderr)
+    return said
 
 
 # ---------------------------------------------------------------- what one night is in its run
@@ -277,7 +318,7 @@ def main() -> int:
         d = refresh(force="--force" in sys.argv)
         print("runs:", len(d["shows"]), "shows,", sum(len(s["dates"]) for s in d["shows"]), "dates,",
               ", ".join(f"{h} read {dt.datetime.fromtimestamp(t):%b %d %H:%M}" for h, t in sorted(d["read"].items())))
-        return 0 if len(d["read"]) == 3 else 1
+        return 1 if d["trouble"] or len(d["read"]) < 3 else 0
     day = next((D(a) for a in sys.argv[1:] if re.fullmatch(r"\d{4}-\d\d-\d\d", a)), dt.date.today())
     a = monday(day)
     data = json.load(open(FILE, encoding="utf-8"))

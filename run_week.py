@@ -58,6 +58,17 @@ def scrape():
     return bad
 
 
+def refresh_runs():
+    """A theatre that can't be read keeps its last good list and the build goes on, but says so out loud."""
+    try:
+        ok = run("runs", ["runs.py", "--refresh"], timeout=600) == 0
+    except subprocess.TimeoutExpired:
+        ok = False
+    if not ok:
+        print("!!! SHOW CALENDARS NOT RE-READ: opening and last-date labels come from the last good data/runs.json. See",
+              os.path.join(LOG, "runs.log"))
+
+
 def main():
     print(f"PV Gays week {START} ({WK.label()})")
     results = {}
@@ -74,6 +85,7 @@ def main():
     results["venue_sites"] = run("venue_sites", [os.path.join("scrapers", "venue_sites.py"), "--week", START])
     # Months at a glance: what the venues' own calendars already have one to four months out (cached 3 days)
     results["ahead"] = run("ahead", ["ahead.py"])
+    refresh_runs()  # the theatres' own run dates, before the merge drops wrong-night rows and the labels are written (2026-12-30)
     results["merge"] = run("merge", ["merge_week.py"])
     # what is special and what runs every week: Act2PV's show list, then remember this week for the next one (2026-12-25)
     results["special"] = run("special", ["special.py", "--refresh", "--save"])
@@ -155,7 +167,8 @@ def publish():
             shutil.copy2(os.path.join(HERE, "cards", "es", f), dst_es)
     subprocess.check_call([PY, "site_files.py"], cwd=HERE)
     subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json", "data/i18n", "data/ahead.json",
-                           "data/seen", "data/act2_season.json", "data/special_checks.json"], cwd=HERE)
+                           "data/seen", "data/act2_season.json", "data/special_checks.json",
+                           "data/runs.json", "data/event_notes.json"], cwd=HERE)
     if subprocess.call(["git", "diff", "--cached", "--quiet"], cwd=HERE) == 0:
         print("nothing changed since the last build")
     else:
