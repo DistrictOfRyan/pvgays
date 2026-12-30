@@ -276,6 +276,27 @@ def strip(lang):
             f'<a class="all" href="{base}">{L[lang]["all"]} \u2192</a></div>')
 
 
+def span(g):
+    """(first day, last day) of the week a guide is about."""
+    d = g.get("dates") or {}
+    return (d.get("start") or min(e["start"] for e in g["events"])[:10], d.get("end") or max(e.get("end") or e["start"] for e in g["events"])[:10])
+
+
+def big_weeks(lang, start):
+    """The home page card under Today: every big week that has a guide, soonest first. The page drops one once it is over (app.js)."""
+    li = ""
+    for g in sorted(load(), key=span):
+        a, z = span(g)
+        if z < start:
+            continue
+        d, t = a.split("-"), g[lang]
+        mon = L[lang]["months"][int(d[1]) - 1]
+        li += (f'<li data-until="{z}"><span class="tm"><b>{int(d[2])}</b><small>{mon}</small></span><div><a class="tt" href="{L[lang]["base"][len(L[lang]["home"]):]}{t["slug"]}/">'
+               f'{esc(t["h1"])} {esc(t["h1em"])}</a><span class="tv">{esc(t["teaser"])}</span></div><span class="go" aria-hidden="true">\u2192</span></li>')
+    head = "Big weeks ahead" if lang == "en" else "Semanas grandes"
+    return f'<div id="bigweeks"><div class="tn"><div class="tn-h"><b>{head}</b></div><ul class="el">{li}</ul></div></div>' if li else ""
+
+
 def pages():
     """(en_url, es_url, priority) for the sitemap."""
     gs = load()
@@ -303,6 +324,12 @@ def build(log=print):
 
 def check():
     problems = []
+    for lang in ("en", "es"):  # the home page is where people arrive, so a coming week with a guide is linked from it
+        home = open(os.path.join(DOCS, *(["es"] if lang == "es" else []), "index.html"), encoding="utf-8").read()
+        card = (re.findall(r'<div id="bigweeks">.*?</ul>', home, re.S) or [""])[0]
+        for g in load():
+            if span(g)[0] > __import__("datetime").date.today().isoformat() and f'{g[lang]["slug"]}/"' not in card:
+                problems.append(f"{g['id']} {lang}: not on the home page's Big weeks card")
     for g in load():
         if not g.get("sources"):
             problems.append(f"{g['id']}: no sources")

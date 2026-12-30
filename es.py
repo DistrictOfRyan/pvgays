@@ -723,6 +723,7 @@ def build_page(c):
                         "fiestas patrias. Cada uno dice por qué está aquí."),
         "AHEAD_KICKER": (c["ahead_kicker"](c["config"]["ahead"], es=True) if c["config"].get("ahead") else ""),
         "GUIDES": __import__("guides").strip("es"),
+        "BIGWEEKS": __import__("guides").big_weeks("es", __import__("week").week_start().isoformat()),
         "DOORS": __import__("topics").doors("es"),
         "CAL_KICKER": ("Los fines de semana grandes y los eventos anuales con fecha confirmada, en orden. Lo que todavía no tiene "
                        "fecha publicada espera al final hasta que la tenga."),

@@ -391,7 +391,8 @@
      }
     ]
    }
-  ]
+  ],
+  "teaser": "Every party, with times and prices"
  },
  "es": {
   "slug": "ano-nuevo-gay-puerto-vallarta-2026",
@@ -592,6 +593,11 @@
      }
     ]
    }
-  ]
+  ],
+  "teaser": "Cada fiesta, con horarios y precios"
+ },
+ "dates": {
+  "start": "2026-12-31",
+  "end": "2027-01-01"
  }
 }

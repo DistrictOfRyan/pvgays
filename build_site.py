@@ -298,12 +298,12 @@ def main():
     # GayGuide event 11054 (re-read 2026-12-11): "Vallarta Lesbian Pride Weekend 2027", May 22 to 24, Ladies Touch
     if "vallarta-lesbian-pride-weekend-2027-ladies-touch" in byid:
         byid["vallarta-lesbian-pride-weekend-2027-ladies-touch"].update(date_start="2027-05-22", date_end="2027-05-24",
-                                                                         when="May 22 to 24, 2027, alongside Vallarta Pride")
+                                                                         when="Listed for May 22 to 24, 2027, just before Vallarta Pride. The organizer's own site still shows 2026.")
     if "olivia-travel-hard-rock-hotel-vallarta-2027" in byid:
         byid["olivia-travel-hard-rock-hotel-vallarta-2027"].update(date_start="2027-10-24", date_end="2027-10-31", season=True)
     # Bearadise MX's own record: "Bearadise Beach: Thu Jan 28 2027, boat 3:00 pm"
     if "bearadise-beach-at-las-caletitas" in byid:
-        byid["bearadise-beach-at-las-caletitas"].update(date_start="2027-01-28", date_end="2027-01-28", when="Thursday January 28, 2027, boat at 3pm")
+        byid["bearadise-beach-at-las-caletitas"].update(date_start="2027-01-28", date_end="2027-01-28")
     # one Trans Day of Visibility entry: the walk record already names the march, the photo show and the crosswalk
     tdv_m, tdv_w = byid.get("trans-day-of-visibility-march-and-presencias-exhibit"), byid.get("trans-day-of-visibility-walk-and-painted-crosswalk")
     if tdv_m and tdv_w:
@@ -686,6 +686,7 @@ def main():
                         "the Zapotec muxe tradition, a pageant inside the Independence Day fiestas. Each pick says why it's here."),
         "AHEAD_KICKER": (ahead_kicker(AHEAD) if AHEAD else ""),
         "GUIDES": __import__("guides").strip("en"),
+        "BIGWEEKS": __import__("guides").big_weeks("en", WK.week_start().isoformat()),
         "DOORS": __import__("topics").doors("en"),
         "CAL_KICKER": ("Big weekends and annual events with confirmed dates, in order. Anything without a posted date "
                        "waits at the bottom until it has one."),

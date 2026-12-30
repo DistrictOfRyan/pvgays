@@ -375,8 +375,25 @@ class Page:
     def dated(self, r):
         url = r.get("website") or (r.get("sources") or [""])[0]
         w = clean(r.get("when"))
+        if r.get("price") and len(r["price"]) <= 60 and re.search(r"\d|^free$|^gratis$", r["price"], re.I):
+            w = f'{w.rstrip(".")} \u00b7 {clean(r["price"])}' if w else clean(r["price"])
         return (f'<li class="ev" id="{esc(r["id"])}"><span class="t">{esc(span_label(r["date_start"], r.get("date_end"), self.lang))}</span><div><b><a href="{esc(url)}" target="_blank" rel="noopener">{esc(clean(r["name"]))}</a></b>'
                 + (f'<span class="v">{esc(w)}</span>' if w else "") + f'<p>{esc(clean(r["description"]))}</p></div></li>')
+
+    def city_dates(self):
+        """The city's biggest dates of the year (data/city_dates_2027.json): not LGBTQ+ events, but the days that fill the town."""
+        en, li = self.lang == "en", ""
+        for r in json.load(open(os.path.join(HERE, "data", "city_dates_2027.json"), encoding="utf-8")):
+            if r["end"] < self.start:
+                continue
+            t = r[self.lang]
+            li += (f'<li class="ev"><span class="t">{esc(t.get("label") or span_label(r["start"], r["end"], self.lang))}</span><div><b><a href="{esc(r["source"])}" target="_blank" '
+                   f'rel="noopener">{esc(t["name"])}</a></b><p>{esc(t["text"])}</p></div></li>')
+        if not li:
+            return ""
+        head, lede = (("The city's biggest dates", "These aren't LGBTQ+ events. They're the days the whole town is out, so they change how busy, loud or closed off your trip will be.") if en else
+                      ("Las fechas más grandes de la ciudad", "No son eventos LGBTQ+. Son los días en que sale toda la ciudad, y cambian qué tan llena, ruidosa o cerrada la vas a encontrar."))
+        return f'<section id="city"><h2>{head}</h2><p class="k">{lede}</p><ul class="rows">{li}</ul></section>'
 
     def dates(self):
         en = self.lang == "en"
@@ -384,33 +401,36 @@ class Page:
                      and r["status"] == "active" and r["score"] >= 4), key=lambda r: (r["date_start"], r.get("date_end") or ""))
         pride = self.byid.get("vallarta-pride-2027") or next(r for r in rs if self.en[r["id"]]["name"] == "Vallarta Pride 2027")
         bear = next(r for r in rs if self.en[r["id"]]["name"].startswith("BeefDip Bear Week"))
-        firm = lambda r: not re.search(r"provisional|not confirmed|has not|unconfirmed|typically", (self.en[r["id"]].get("when") or "") + self.en[r["id"]]["description"], re.I)
-        body = (f'<section><h2>{"Pride 2027" if en else "Pride 2027"}</h2><div class="callout"><p>{esc(clean(pride["when"]))}</p><p>{esc(clean(pride["description"]))}</p></div></section>')
+        firm = lambda r: not re.search(r"provisional|not confirmed|has not|unconfirmed|typically|tentative|^listed for", (self.en[r["id"]].get("when") or "") + self.en[r["id"]]["description"], re.I)
+        guide = {g["en"]["slug"]: g for g in G.load()}
+        bg, pg = (next((G.url_of(g, self.lang) for s, g in guide.items() if k in s), "") for k in ("bear", "pride"))
+        more = (("The [Vallarta Pride 2027 guide]({0}) has what's confirmed so far and how last year's week went." if en else "La [guía de Vallarta Pride 2027]({0}) dice qué está confirmado y cómo fue la semana del año pasado.").format(pg) if pg else "")
+        body = (f'<section><h2>Pride 2027</h2><div class="callout"><p>{esc(clean(pride["when"]))}</p><p>{esc(clean(pride["description"]))}</p>'
+                + (f"<p>{G.inline(more)}</p>" if more else "") + "</div></section>")
         months = OrderedDict()
         for r in rs:
             months.setdefault(max(r["date_start"], self.start)[:7], []).append(r)
         for ym, g in months.items():
             y, m = ym.split("-")
             body += f'<section><h2>{MONTHS[self.lang][int(m) - 1]} {y}</h2>{self.ul([self.dated(r) for r in g])}</section>'
+        body += self.city_dates()
         n27 = sum(1 for r in rs if (r.get("date_end") or r["date_start"]) >= "2027-01-01")
         ld = [{"@type": "Event", "name": clean(self.en[r["id"]]["name"] if en else r["name"]), "startDate": r["date_start"], "endDate": r.get("date_end") or r["date_start"],
                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "description": clean(r["description"])[:300],
                "location": {"@type": "Place", "name": "Puerto Vallarta", "address": {"@type": "PostalAddress", "addressLocality": "Puerto Vallarta", "addressRegion": "Jalisco", "addressCountry": "MX"}},
                "url": r.get("website") or (r.get("sources") or [SITE])[0]} for r in rs if firm(r)]
         bw = span_label(bear["date_start"], bear["date_end"], self.lang)
-        guide = {g["en"]["slug"]: g for g in G.load()}
-        bg = next((G.url_of(g, self.lang) for s, g in guide.items() if "bear" in s), "")
         if en:
             return dict(title="Gay events in Puerto Vallarta 2027: Pride, Bear Week, dates",
                         desc=f"{n27} gay events in Puerto Vallarta with 2027 dates: Vallarta Pride, Bear Week, New Year's, circuit weekends and cruises, month by month.",
                         h1="Gay events", em="2027", eyebrow="The year ahead",
                         lede=f"{n27} events with 2027 dates, month by month. When two sources disagree on a date, we say so.", body=body,
-                        faq=[("When is Vallarta Pride 2027?", clean(pride["when"])), ("When is Bear Week 2027?", f"{bw}, 2027, for BeefDip, the main event." + (f" The [Bear Week guide]({bg}) has the parties and passes." if bg else ""))], ld=ld)
+                        faq=[("When is Vallarta Pride 2027?", clean(pride["when"]) + (f" The [Pride guide]({pg}) has the plan so far." if pg else "")), ("When is Bear Week 2027?", f"{bw}, 2027, for BeefDip, the main event." + (f" The [Bear Week guide]({bg}) has the parties and passes." if bg else ""))], ld=ld)
         return dict(title="Eventos gay en Puerto Vallarta 2027: Pride, osos y fechas",
                     desc=f"{n27} eventos gay en Puerto Vallarta con fecha en 2027: Vallarta Pride, semana de osos, Año Nuevo, circuit y cruceros, mes por mes.",
                     h1="Eventos gay", em="2027", eyebrow="El año que viene",
                     lede=f"{n27} eventos con fecha en 2027, mes por mes. Cuando dos fuentes no coinciden en la fecha, lo decimos.", body=body,
-                    faq=[("¿Cuándo es Vallarta Pride 2027?", clean(pride["when"])), ("¿Cuándo es la semana de osos 2027?", f"Del {bw} de 2027 es BeefDip, el evento principal." + (f" La [guía de la semana de osos]({bg}) trae las fiestas y los pases." if bg else ""))], ld=ld)
+                    faq=[("¿Cuándo es Vallarta Pride 2027?", clean(pride["when"]) + (f" La [guía de Pride]({pg}) trae el plan hasta ahora." if pg else "")), ("¿Cuándo es la semana de osos 2027?", f"Del {bw} de 2027 es BeefDip, el evento principal." + (f" La [guía de la semana de osos]({bg}) trae las fiestas y los pases." if bg else ""))], ld=ld)
 
     def hotels(self):
         en = self.lang == "en"
@@ -650,11 +670,11 @@ def check():
             rows = h.count('class="ev') + h.count('class="place"')
             if rows < 8:
                 say(f"only {rows} rows")
-            for ch, nm in (("\u2014", "em dash"), ("\u2013", "en dash"), ("None", "None"), ("nan ", "nan")):
+            for ch, nm in (("\u2014", "em dash"), ("\u2013", "en dash"), ("None", "None"), ("nan", "nan")):
                 body = re.sub(r"<(script|style).*?</\1>", " ", h, flags=re.S) if nm in ("None", "nan") else h
-                if ch in body:
-                    i = body.index(ch)
-                    say(f"{nm}: ...{body[max(0, i - 60):i + 40]!r}")
+                m = re.search(rf"\b{ch}\b" if nm in ("None", "nan") else ch, body)  # whole words: "cocinan" is Spanish, not a missing value
+                if m:
+                    say(f"{nm}: ...{body[max(0, m.start() - 60):m.start() + 40]!r}")
             if f'<link rel="canonical" href="{SITE}{t[lang]}">' not in h:
                 say("canonical")
             title, desc = re.search(r"<title>(.*?) · PV Gays</title>", h).group(1), re.search(r'name="description" content="([^"]*)"', h).group(1)

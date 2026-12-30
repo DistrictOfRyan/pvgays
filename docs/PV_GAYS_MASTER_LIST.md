@@ -1,4 +1,4 @@
-# PV Gays master list (934 entries, built 2026-12-30)
+# PV Gays master list (942 entries, built 2026-12-30)
 
 ## Bars & clubs (120)
 
@@ -719,9 +719,9 @@
 ## Beaches & pool parties (58)
 
 - **Bearadise Beach at Majahuitas** (5/5) · Majahuitas Beach Club, a private cove reached by boat (meet at La Chachalaca Bar, board at the Los Muertos pier) · Yelapa & boat-only beaches
-  - When: Thursday January 28, 2027, boat at 3pm
+  - When: Thursday, January 28, 2027: board at 3:00 pm, party 5 to 10pm at Majahuitas, boat back to Marina Vallarta
   - All-inclusive, men-only, clothing-optional party at Majahuitas Beach Club, a private cove you can only reach by boat, with an open bar, food and DJs.
-  - Own pages: https://bearadise.pages.dev/en/bearadise-beach
+  - Own pages: https://bearadisemx.com/en/bearadise-beach
   - Sources: https://outandaboutpv.com/bearadise-beach-offers-new-all-inclusive-year-round-beach-retreat-for-bears/ https://bearadisemx.com/en/bearadise-beach https://bearadisemx.com/en/love-boat https://bearadisemx.com
 - **Bearland Foam Pool Party (BeefDip)** (5/5) · Blue Chairs · Zona Romántica
   - When: Friday, January 29, 2027, noon to 6pm
@@ -1381,10 +1381,11 @@
   - When: Cruise Oct 9-16, 2027, ship in Puerto Vallarta Wednesday Oct 13, 2027, 8am-5pm
   - Bear group cruise on Virgin Voyages Brilliant Lady from Los Angeles via Cabo San Lucas. Sold through Happy Gay Travel.
   - Sources: https://happygaytravel.com/cruises/BearCruise/Mexican_Riviera_Gay_Bears_Cruise.html https://happygaytravel.com/North_America_Gay_Tours_Cruises.html
-- **Bearadise Love Boat at Majahuitas** (5/5) · Majahuitas Beach Club · Yelapa & boat-only beaches
-  - When: One sailing; the next is Mon Jan 25, 2027, 2:30 to 7:30pm, during Bear Week. Forty spots, men only.
-  - Boat ride to Majahuitas Beach Club, clothing optional on board and at the pool party, clothing required once on land at Majahuitas.
-  - Sources: https://gaypv.com/?p=75375 https://www.tickettailor.com/events/paradisr/1478392 https://outandaboutpv.com/bite-my-turkey-discover-bearadise/
+- **Bearadise Love Boat** (5/5) · Los Muertos Pier · Yelapa & boat-only beaches
+  - When: One sailing. The next is Mon Jan 25, 2027, 2:30 to 7:30pm, during Bear Week.
+  - A five-hour catamaran party for 40 men that stops at the cove of Las Caletitas, with open bar and lunch on board. Clothing optional.
+  - Own pages: https://bearadisemx.com/en/love-boat
+  - Sources: https://bearadisemx.com/en/love-boat https://gaypv.com/?p=75375 https://www.tickettailor.com/events/paradisr/1478392 https://outandaboutpv.com/bite-my-turkey-discover-bearadise/
 - **Delice PV Party Cruise** (5/5, unverified) · Francisca Rodriguez 121; departs Los Muertos Pier · Zona Romántica
   - When: 11am to 5pm, six hours; days not listed
   - Clothing-optional party cruise with open bar and meal, snorkeling at Los Arcos and a secluded beach stop.
@@ -1396,7 +1397,7 @@
   - Own pages: https://www.dianastours.com/ https://instagram.com/dianatours
   - Sources: https://gaypv.com/places/gay-boat-cruises/dianas-tours/ https://fodors.fodors.com/world/mexico-and-central-america/mexico/puerto-vallarta/things-to-do/sports-activities/cruises-2793535
 - **Gay Vacation Travel New Year Mexican Riviera cruise (Puerto Vallarta call)** (5/5) · Centro
-  - When: Cruise Dec 29, 2027 - Jan 8, 2028 on Discovery Princess; PV call Jan 4, 2028, 8am-5pm (outside the 12-month window)
+  - When: Cruise Dec 29, 2027 to Jan 8, 2028 on Discovery Princess, ship in Puerto Vallarta Tuesday Jan 4, 2028, 8am to 5pm
   - Gay group cruise from Los Angeles with Puerto Vallarta and Mazatlan calls.
   - Sources: https://www.eventbrite.com/e/gay-new-year-mexican-riviera-cruise-2027-tickets-1980632091904
 - **Geronimo Gay Cruise (catamaran to Marietas Islands)** (5/5, closed) · Pickup at Los Muertos Beach · Zona Romántica
@@ -2978,7 +2979,7 @@
   - Trans group led by Sebastian Leon, who is also MOVii's trans coordinator. Member of the Vallarta Diversity Network.
   - Sources: https://outandaboutpv.com/binder-project-for-transmasculine-begins-in-vallarta/ https://gaypv.com/?p=71884 https://outandaboutpv.com/?p=132255
 - **Vallarta Lesbian Pride Weekend 2027 (Ladies Touch)** (5/5) · 2025 host hotel: Hilton Vallarta Riviera; 2023 reception: Hilton Riviera · Zona Romántica
-  - When: May 22 to 24, 2027, alongside Vallarta Pride
+  - When: Listed for May 22 to 24, 2027, just before Vallarta Pride. The organizer's own site still shows 2026.
   - Multi-day women's pride program with sunset mixers, beach and pool parties, boat cruise, excursions and drag, run by Ladies Touch Events and Travel and Madison the Promoter since 2022.
   - Own pages: https://www.pvlesbianpride.com https://www.instagram.com/pvlesbianpride/
   - Sources: https://outandaboutpv.com/?p=119961 https://visitpuertovallarta.com/events/puerto-vallarta-lesbian-pride-2025 https://www.gayguidevallarta.com/info/Daylife/listinfo_3471.html https://www.gayguidevallarta.com/info/D/listinfo_3471.html https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/ https://www.gayguidevallarta.com/calendar/event/11054/ https://www.gayguidevallarta.com/calendar https://www.almarresort.com/blog/puerto-vallarta-lgbtq-events-the-complete-annual-guide-to-the-best-festivals-weekends
@@ -3338,9 +3339,10 @@
 ## Charity & fundraisers (11)
 
 - **Pride Pet Parade** (5/5) · Zona Romántica
-  - When: Monday May 24, 2027, 6pm
-  - Pet parade at Plaza Lázaro Cárdenas during Pride week, benefiting the Puppy Paradise dog shelter.
-  - Sources: https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride
+  - When: Monday, May 24, 2027, 6pm at Parque Lázaro Cárdenas
+  - The fifth year. Come with your dog in costume or Pride colors for the Top Dog contest, walk at 7pm, then back to the park for music and a raffle. In 2026 the money went to local animal groups.
+  - Own pages: https://pvpetparade.com/
+  - Sources: https://pvpetparade.com/ https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride
 - **Strip Down Bingo at STUDS** (5/5) · Basilio Badillo 283, STUDS Bear Bar · Zona Romántica
   - When: Every Tuesday, first game at 8:30pm
   - Weekly drag bingo hosted by Tia Gloria and Wendy Warhol, with proceeds often going to charities such as Vallarta Cares and the Gay+ Community Center.
@@ -3385,30 +3387,33 @@
   - Own pages: https://pvpetparade.com/
   - Sources: https://pvpetparade.com/
 
-## Pride, festivals & big weekends (40)
+## Pride, festivals & big weekends (48)
 
 - **Bahía de Banderas Pride (San Vicente, Nayarit)** (5/5, deep cut) · Parade starts at the entrance of San Vicente · Nuevo Vallarta & Flamingos
   - When: Saturday Jun 6, 2026 (fifth edition), parade 4pm
   - A Nayarit-side Pride by the Colectivo Bahía Pride (president Roberto Mendoza), with a parade along the avenue linking Mezcales, San Vicente and El Porvenir. 2026 guest was La Mas Draga season 7 winner Nayla Downs.
   - Sources: https://outandaboutpv.com/bahia-de-banderas-set-to-celebrate-5th-annual-pride-festival/ https://outandaboutpv.com/nayla-downs-to-headline-bahia-pride-parade-saturday-june-6/ https://outandaboutpv.com/photos-bahia-de-banderas-pride-2026-parade/
 - **Bear Pride Puerto Vallarta** (5/5) · Zona Romántica
-  - When: May 25-29, 2027
-  - Pride-week bear program of pool parties, beach excursions and nightlife, with a Bear Bus during the parade. Organized by Bearadise.
-  - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride
+  - When: May 25 to 29, 2027. Bearadise calls the dates tentative until Vallarta Pride publishes its program.
+  - Bearadise's men-only Pride week: Tummy Tuesday, a welcome party on Wednesday, the Pride Parade Bus on Thursday, Bearadise Beach at Majahuitas on Friday and a pool party on Saturday.
+  - Own pages: https://bearadisemx.com/en/festivals/bear-pride
+  - Sources: https://bearadisemx.com/en/festivals/bear-pride https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride
 - **BearFest by Industry** (5/5) · Zona Romántica
-  - When: Jan 26-31, 2027
+  - When: January 26 to 31, 2027, 11pm to 4am
   - Nightly themed club events with headline DJs at Industry Night Club during Bear Week.
-  - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
+  - Own pages: https://www.eventbrite.com.mx/e/industry-bearfest-2027-tickets-1992104245424
+  - Sources: https://www.eventbrite.com.mx/e/industry-bearfest-2027-tickets-1992104245424 https://www.instagram.com/reel/DgwJdRzgk7_/ https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
 - **BearMex Bear Week 2027** (5/5, unverified) · Zona Romántica
   - When: Usually within the late-January bear window
   - BearMex events include the NKD Pool Party at Pool Club PV (Casa Cúpula), Rhythms on the Beach at Ritmos, and a social at Villa Tita.
   - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
 - **Bearadise / International Bear Fetish Festival 2027** (5/5) · Zona Romántica
-  - When: Jan 22 to 31, 2027.
-  - Bear and fetish pool parties, playroom events, clothing-optional daytime parties at Cheeky Pool Club and a beach party at La Chachalaca. Buy tickets early.
-  - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
+  - When: January 22 to 31, 2027
+  - Ten days of men-only, clothing-optional parties: pool parties at Cheeky Pool Club, a catamaran day on Monday the 25th and a beach day at Majahuitas on Thursday the 28th.
+  - Own pages: https://bearadisemx.com/en/festivals/ibff
+  - Sources: https://bearadisemx.com/en/festivals/ibff https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
 - **BeefDip Bear Week 2027** (5/5) · The Tryst, Blue Chairs, Hotel Delfin, CC Slaughters and Eagle PV · Zona Romántica
-  - When: Saturday, January 23 to Sunday, January 31, 2027
+  - When: Sunday, January 24 to Sunday, January 31, 2027, with a pre-welcome party on Saturday the 23rd
   - The anchor bear week: pool parties at Blue Chairs and Hotel Delfin by day, theme nights at CC Slaughters, and a nightly takeover of the Eagle. A Dog Tag covers most of it; the boat day, the Tryst dinner and the drag brunch are extra. Organized by Steve Buczek.
   - Own pages: https://beefdip.com/
   - Sources: https://beefdip.com/planned-events/ https://outxout.com/blog/beefdip-bear-week-2027 https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/ https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gayguidevallarta.com/calendar https://outxout.com/blog/gay-resorts-puerto-vallarta
@@ -3425,10 +3430,11 @@
   - Queer house music festival at Mantamar Beach Club (Almar host hotel). Day parties noon to 10pm, official after-parties at One Six One. Lineup includes Aluna, Barbara Tucker, Joi Cardwell and Ralphi Rosario. Four-day pass US$205 plus fee through Dec 31, 2026.
   - Own pages: https://fairylandfestival.com
   - Sources: https://outandaboutpv.com/fairylands-2027-lineup-brings-a-grammy-nominated-pop-star-house-music-royalty-and-a-circuit-party-icon-to-puerto-vallarta/ https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.almarresort.com/events/fairyland https://outandaboutpv.com/puerto-vallarta-to-throb-with-the-beat-of-fairyland-a-new-queer-house-music-festival/ https://ra.co/events/2290974
-- **Halloween and Dia de Muertos Puerto Vallarta 2027** (5/5) · Zona Romántica
-  - When: Expected Oct 24 to Nov 2, 2027; Festival de las Almas runs Oct 31 to Nov 2, with a CC Slaughters costume contest on Oct 31.
-  - Costume contests, Industry and Mantamar circuit weekends, CC Slaughters costume contest Oct 31, Around the Block contest at four bars with $10,000 MXN prizes.
-  - Sources: https://www.gaytravel4u.com/event/halloween-puerto-vallarta https://www.gaytravel4u.com/gay-puerto-vallarta-events/
+- **Halloween and Día de Muertos 2027** (5/5) · Zona Romántica
+  - When: Halloween is Sunday, October 31, and Day of the Dead is November 1 and 2. The 2027 programs aren't out yet.
+  - Costume contests at the bars, then the city's free Day of the Dead festival. Its parade on November 2 fills downtown and the Malecón; organizers counted more than 35,000 people in 2025.
+  - Own pages: https://visitpuertovallarta.com/lp/dia-de-muertos
+  - Sources: https://visitpuertovallarta.com/lp/dia-de-muertos https://www.gaytravel4u.com/event/halloween-puerto-vallarta https://www.gaytravel4u.com/gay-puerto-vallarta-events/
 - **Independence Weekend at Industry** (5/5, unverified) · Zona Romántica
   - When: Mid-September (El Grito Sep 15, Independence Day parade Sep 16, 2027)
   - Mexican Independence weekend party at Industry. Guides note groups from other Mexican cities visit for gay beach weekends.
@@ -3441,13 +3447,54 @@
   - When: Dec 28, 2026 - Jan 3, 2027
   - Week of circuit nights at Industry Night Club leading into New Year's Eve.
   - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/event/new-years-eve-puerto-vallarta/
-- **Mantamar Bear Week 2027** (5/5) · Zona Romántica
-  - When: Jan 25-31, 2027
-  - Daytime pool parties and early-evening social-to-party events at Mantamar Beach Club.
-  - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
+- **Mantamar Bear Festival 2027** (5/5) · Zona Romántica
+  - When: January 25 to 31, 2027
+  - Seven pool parties at Mantamar Beach Club on one pass, with 16 DJs, Brian Kent, Abel, Alex Acosta and Black Flamingo among them. No refunds.
+  - Own pages: https://www.eventbrite.com/e/mantamar-bear-week-2027-tickets-1982184034807
+  - Sources: https://www.eventbrite.com/e/mantamar-bear-week-2027-tickets-1982184034807 https://www.instagram.com/p/DhBPGD4zZCj/ https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/bear-week-puerto-vallarta-guide/
+- **STUDS Bear Bash '27** (5/5) · Basilio Badillo 283 · Zona Romántica
+  - When: January 24 to 31, 2027
+  - Bear Week at the bear and leather bar on Basilio Badillo: a different theme each night, with DJs, contests and games. The schedule isn't out yet.
+  - Own pages: https://studsbarpv.com.mx/bear-week-bear-bash
+  - Sources: https://studsbarpv.com.mx/bear-week-bear-bash
+- **Bear Week PV City at Casa Cúpula 2027** (5/5) · Callejón de la Igualdad 129 · Amapas & Conchas Chinas
+  - When: January 27 to 31, 2027
+  - Pool parties from 2 to 8pm Wednesday to Saturday, then a bear drag brunch and a T-dance on Sunday, at the Pool Club at Casa Cúpula. Clothing optional, sold party by party.
+  - Own pages: https://www.eventbrite.com/cc/bear-week-pv-city-2027-pool-club-casa-cupula-4891609
+  - Sources: https://www.eventbrite.com/cc/bear-week-pv-city-2027-pool-club-casa-cupula-4891609
+- **Cubs Make Waves Festival 2027** (5/5) · Zona Romántica
+  - When: January 27 to 30, 2027
+  - Flamboyant Ventures' pool party festival during Bear Week. Venues and tickets are still to come.
+  - Own pages: https://flamboyantventures.com/cubs-make-waves-festival/
+  - Sources: https://flamboyantventures.com/cubs-make-waves-festival/
+- **Winter Soakaway Festival 2027** (5/5) · Zona Romántica
+  - When: February 10 to 13, 2027
+  - Four days of pool parties from Flamboyant Ventures, going into the US Presidents Day weekend. Venues and tickets are still to come.
+  - Own pages: https://flamboyantventures.com/winter-soakaway-festival/
+  - Sources: https://flamboyantventures.com/winter-soakaway-festival/
+- **Semana Santa Splash Festival 2027** (5/5) · Zona Romántica
+  - When: March 24 to 27, 2027
+  - Flamboyant Ventures' pool parties for Holy Week, the busiest beach week of the year in Mexico. Venues and tickets are still to come.
+  - Own pages: https://flamboyantventures.com/semana-santa-splash-festival/
+  - Sources: https://flamboyantventures.com/semana-santa-splash-festival/
+- **Flamboyant Ventures Pride pool parties 2027** (5/5) · Zona Romántica
+  - When: May 19 to 22 and May 26 to 29, 2027
+  - Two four-day runs of pool parties, one the week before Vallarta Pride and one during it. Flamboyant Ventures promises details in January.
+  - Own pages: https://flamboyantventures.com/pv-pride-2027/
+  - Sources: https://flamboyantventures.com/pv-pride-2027/
+- **Flamboyant Ventures Halloween and Día de Muertos 2027** (5/5) · Zona Romántica
+  - When: October 27 to 31, 2027
+  - Five days of Halloween pool parties. The 2026 edition used four pools, with a masquerade theme each day. Details come in late spring.
+  - Own pages: https://flamboyantventures.com/halloween-dia-de-muertos-2027/
+  - Sources: https://flamboyantventures.com/halloween-dia-de-muertos-2027/
+- **Atlantis Halloween cruise (Puerto Vallarta call)** (5/5) · Zona Romántica
+  - When: Cruise Oct 30 to Nov 6, 2027, ship in Puerto Vallarta Tuesday Nov 2, 2027, 1pm to 1am
+  - Atlantis's gay cruise on Virgin Voyages' Brilliant Lady, from Los Angeles via Cabo San Lucas and Mazatlán. It is in port on the Day of the Dead until 1am, so expect full bars that night.
+  - Own pages: https://atlantisevents.com/vacation/2027-halloween-cruise
+  - Sources: https://atlantisevents.com/vacation/2027-halloween-cruise
 - **Mantamar New Year's Eve Circuit Event 2026** (5/5) · Zona Romántica
-  - When: Dec 29, 2026 to Jan 3, 2027, 11am to 8pm daily; main event Dec 31
-  - Week-long pool and beach festival at Mantamar Beach Club, with Almar as host hotel. Tickets on Eventbrite.
+  - When: December 29, 2026 to January 3, 2027. The New Year's Eve party is 8pm to 3am.
+  - Pool parties at Mantamar Beach Club, noon to 8pm most days, with the main party on New Year's Eve. Almar Resort is the host hotel.
   - Sources: https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723 https://www.gaytravel4u.com/event/mantamars-gay-new-years-eve-circuit-event/ https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://outandaboutpv.com/new-years-eve-2026-in-puerto-vallarta-complete-guide/
 - **New Year's Eve at Zona Romántica gay venues** (5/5) · Zona Romántica
   - When: Thursday, December 31, 2026. Confirmed so far: The Tryst's Countess Cabaret dinner-show with Luann de Lesseps (8pm) and her rooftop party (9pm).
@@ -3478,14 +3525,15 @@
   - When: Weekend before Thanksgiving; 2026 edition Nov 19-22
   - Leather contest weekend presented by STUDS Bear & Leather Bar, with events at STUDS, Casa Cúpula, Coco Cabaret and Amaria Villas.
   - Sources: https://www.gaytravel4u.com/event/puerto-vallarta-leather-weekend/
-- **Puerto Vallarta Pride Weekend at Mantamar** (5/5) · Zona Romántica
-  - When: Thursday May 27 to Monday May 31, 2027, at Mantamar Beach Club, Eden Pool & Lounge and The Top Gay Sky Bar.
-  - Pride weekend pool and beach parties at Mantamar Beach Club.
-  - Sources: https://www.gaytravel4u.com/event/puerto-vallarta-pride-weekend-at-the-mantamar https://www.gaytravel4u.com/gay-puerto-vallarta-events/
+- **Mantamar Vallarta Pride 2027** (5/5) · Zona Romántica
+  - When: Thursday, May 27 to Monday, May 31, 2027
+  - Five days at Mantamar Beach Club: pool parties on Thursday, Friday and Monday, the main party on Saturday and a tea dance on Sunday. DJs to be announced, no refunds.
+  - Own pages: https://www.eventbrite.com/e/mantamar-vallarta-pride-2027-tickets-1990278646007
+  - Sources: https://www.eventbrite.com/e/mantamar-vallarta-pride-2027-tickets-1990278646007 https://www.gaytravel4u.com/event/puerto-vallarta-pride-weekend-at-the-mantamar https://www.gaytravel4u.com/gay-puerto-vallarta-events/
 - **STUDS New Year's Week festival** (5/5) · Zona Romántica
   - When: Saturday Dec 26 to Friday Jan 1, with bear and leather themed nights
   - House and techno DJ festival at STUDS Bear & Leather Bar over New Year's week.
-  - Sources: https://www.gaytravel4u.com/event/puerto-vallarta-new-years-eve-parties-fireworks/ https://outandaboutpv.com/new-years-eve-2026-in-puerto-vallarta-complete-guide/ https://gaypv.com/?p=17284
+  - Sources: https://studsbarpv.com.mx/new-years https://www.gaytravel4u.com/event/puerto-vallarta-new-years-eve-parties-fireworks/ https://outandaboutpv.com/new-years-eve-2026-in-puerto-vallarta-complete-guide/ https://gaypv.com/?p=17284
 - **Sayulita Pride** (5/5, deep cut) · Plaza Principal; parade from Avenida Revolucion · Sayulita
   - When: Late spring each year; the third edition ran May 29 to 31, 2026
   - Weekend festival by Sayulita Comunidad Diversa with a Friday 6pm parade to the Plaza Principal, rapid STI testing, drag, an after-party at Goat Beach Club, a Saturday pool party at Rooftop Viajero Hostels and a Sunday party at Casa Publica. Sayulita Pride's own Facebook and Instagram carry updates.
@@ -3495,25 +3543,26 @@
   - Easter week circuit events including Industry's Easter Circuit Festival and a Semana Santa Easter Festival.
   - Sources: https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.gaytravel4u.com/event/industry-puerto-vallarta-easter-circuit-festival
 - **Thanksgiving circuit weekend 2027 (Industry and Mantamar)** (5/5) · Zona Romántica
-  - When: Nov 25-28, 2027
-  - Thanksgiving circuit parties at Industry Night Club and Mantamar Beach Club.
+  - When: November 25 to 28, 2027
+  - Circuit parties at Industry and Mantamar over the US holiday weekend. Bearadise holds its Bearsgiving festival the same week.
   - Sources: https://www.gaytravel4u.com/event/thanksgiving-puerto-vallarta https://www.gaytravel4u.com/gay-puerto-vallarta-events/
 - **Trans Day of Visibility walk and painted crosswalk** (5/5, deep cut) · Los Arcos, near Plaza de Armas · Centro
   - When: 31 March each year; crosswalk repainted annually
   - On Mar 31, 2026 about 100 people walked from Hotel Rosita to the Malecón arches. A new pedestrian crossing at Los Arcos was painted in trans flag colors and by city council vote must be refreshed each 31 March. A photo exhibition called Presencias showed local trans residents. Groups included Red Diversidad Vallarta, Vallarta Queer, MOVii, Colectivo Diverso, VGCC and the PV Ballroom Community.
   - Sources: https://outandaboutpv.com/puerto-vallarta-marks-trans-day-with-walk-flag-painted-crossing/ https://outandaboutpv.com/presencias-photo-exhibit-celebrates-trans-visibility-at-the-vgcc/
 - **Vallarta Pride 2027** (5/5) · Zona Romántica and Playa Los Muertos · Zona Romántica
-  - When: Dates are provisional: listings say May 23-31, 2027 (GayTravel4u) and May 24-30, 2027 (Gay Guide Vallarta). The main parade is typically on the Thursday.
-  - Citywide Pride week with parade, block party, pool parties and circuit events. The 2026 edition ran May 17-24, with the parade on Thursday May 21.
-  - Own pages: https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride
-  - Sources: https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride https://www.gayguidevallarta.com/calendar https://www.misterbandb.com/pt/gay-events/mexico/puerto-vallarta/gay-pride https://gaypv.com/puerto-vallarta-gay-pride/ https://outandaboutpv.com/vallarta-pride-2026-draws-over-40000-visitors/ https://outxout.com/blog/vallarta-pride-2026 https://outxout.com/blog/gay-resorts-puerto-vallarta
+  - When: May 24 to 30, 2027. These dates are official; the program isn't out yet.
+  - The city's Pride week: the parade down the Malecón, the block party, pool parties and club nights. Vallarta Pride announced the dates on December 10, 2026. In 2026 the parade was on the Thursday, and organizers counted more than 40,000 visitors.
+  - Own pages: https://www.instagram.com/p/DgwFPXqI13b/ https://www.instagram.com/vallartaprideofficial/
+  - Sources: https://www.instagram.com/p/DgwFPXqI13b/ https://vallartapride.org/ https://outandaboutpv.com/vallarta-pride-2026-draws-over-40000-visitors/ https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride https://www.gayguidevallarta.com/calendar https://www.misterbandb.com/pt/gay-events/mexico/puerto-vallarta/gay-pride https://gaypv.com/puerto-vallarta-gay-pride/ https://outxout.com/blog/vallarta-pride-2026 https://outxout.com/blog/gay-resorts-puerto-vallarta
 - **Vallarta Pride Parade and Block Party** (5/5) · Zona Romántica
-  - When: Parade Thursday at 4pm from the Sheraton Buganvilias to the Zona Romántica, then the block party on Lázaro Cárdenas. 2026 was Thu May 21; Pride week 2027 is listed May 23 to 31 with parade day not yet announced.
-  - Main Pride parade and street block party with an outdoor stage. Gaytravel4u notes the previous edition moved the parade to a different day; the 2027 date and route aren't posted yet.
-  - Sources: https://gaypv.com/puerto-vallarta-gay-pride/ https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride
+  - When: The 2027 parade day isn't announced. The 2026 parade was the Thursday of Pride week at 4pm, from the Sheraton Buganvilias along the Malecón to the Zona Romántica, then the block party on Lázaro Cárdenas from 6pm.
+  - The main Pride parade, then a street party with an outdoor stage. Fey and Jhonny Caz of Grupo Firme headlined in 2026, and people gave voluntary donations to local charities.
+  - Own pages: https://vallartapride.org/
+  - Sources: https://vallartapride.org/ https://outandaboutpv.com/vallarta-pride-2026-draws-over-40000-visitors/ https://gaypv.com/puerto-vallarta-gay-pride/ https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride
 - **Vallarta Pride Pink Dinner and After Party** (5/5) · Zona Romántica
-  - When: Wednesday May 26, 2027, 7:30pm dinner
-  - Gourmet opening dinner at Eden Rooftop followed by an after party at One Six One.
+  - When: Listed for Wednesday, May 26, 2027, 7:30pm
+  - Pride's gala dinner, with an after party at One Six One. Listings give different rooms for 2027; in 2026 it was The Top Sky Bar at Almar Resort.
   - Sources: https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride https://www.gaytravel4u.com/gay-puerto-vallarta-events/
 - **Vallarta Pride organizing committee** (5/5) · Bay-wide & online
   - When: Annual festival, 13th edition held May 17-24, 2026

@@ -10,6 +10,8 @@
   const PVT = () => new Date(Date.now() - 6 * 36e5); // read with getUTC*
   const nightOf = () => new Date(PVT().getTime() - 5 * 36e5).toISOString().slice(0, 10);
   CONFIG.today = nightOf();
+  document.querySelectorAll("[data-until]").forEach((e) => { if (e.dataset.until < CONFIG.today) e.remove(); }); // a big week that is over
+  if ($("#bigweeks") && !$("#bigweeks li")) $("#bigweeks").remove();
   const EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   const DOW = ES ? ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
     : ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
