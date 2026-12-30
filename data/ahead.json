@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27",
+ "built": "2026-12-30",
  "sources": [
   "thepalmcabaret.com",
   "coco-cabaret.com",
@@ -16,7 +16,7 @@
      "name": "STUDS New Year's Week festival",
      "date_start": "2026-12-26",
      "date_end": "2027-01-01",
-     "url": "https://www.gaytravel4u.com/event/puerto-vallarta-new-years-eve-parties-fireworks/"
+     "url": "https://studsbarpv.com.mx/new-years"
     },
     {
      "id": "industry-new-year-s-edition-2026",
@@ -51,28 +51,56 @@
      "name": "Bearadise / International Bear Fetish Festival 2027",
      "date_start": "2027-01-22",
      "date_end": "2027-01-31",
-     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+     "url": "https://bearadisemx.com/en/festivals/ibff"
     },
     {
      "id": "beefdip-bear-week-2027",
      "name": "BeefDip Bear Week 2027",
-     "date_start": "2027-01-23",
+     "date_start": "2027-01-24",
      "date_end": "2027-01-31",
      "url": "https://beefdip.com/planned-events/"
     },
     {
+     "id": "studs-bear-bash-2027",
+     "name": "STUDS Bear Bash '27",
+     "date_start": "2027-01-24",
+     "date_end": "2027-01-31",
+     "url": "https://studsbarpv.com.mx/bear-week-bear-bash"
+    },
+    {
+     "id": "keiino-live-at-coco-cabaret-2027",
+     "name": "KEiiNO – Live in Puerto Vallarta",
+     "date_start": "2027-01-24",
+     "date_end": "2027-01-29",
+     "url": "https://coco-cabaret.com/keiino/"
+    },
+    {
      "id": "mantamar-bear-week-2027",
-     "name": "Mantamar Bear Week 2027",
+     "name": "Mantamar Bear Festival 2027",
      "date_start": "2027-01-25",
      "date_end": "2027-01-31",
-     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+     "url": "https://www.eventbrite.com/e/mantamar-bear-week-2027-tickets-1982184034807"
     },
     {
      "id": "bearfest-by-industry",
      "name": "BearFest by Industry",
      "date_start": "2027-01-26",
      "date_end": "2027-01-31",
-     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
+     "url": "https://www.eventbrite.com.mx/e/industry-bearfest-2027-tickets-1992104245424"
+    },
+    {
+     "id": "casa-cupula-bear-week-pv-city-2027",
+     "name": "Bear Week PV City at Casa Cúpula 2027",
+     "date_start": "2027-01-27",
+     "date_end": "2027-01-31",
+     "url": "https://www.eventbrite.com/cc/bear-week-pv-city-2027-pool-club-casa-cupula-4891609"
+    },
+    {
+     "id": "flamboyant-cubs-make-waves-2027",
+     "name": "Cubs Make Waves Festival 2027",
+     "date_start": "2027-01-27",
+     "date_end": "2027-01-30",
+     "url": "https://flamboyantventures.com/cubs-make-waves-festival/"
     },
     {
      "id": "bearadise-beach-at-las-caletitas",
@@ -519,23 +547,6 @@
      "venue": "The Palm Cabaret & Bar",
      "url": "https://thepalmcabaret.com/event/miss-conception-scream-kween-13/",
      "source": "thepalmcabaret.com",
-     "dates": [
-      "2027-01-07",
-      "2027-01-14",
-      "2027-01-21",
-      "2027-01-28"
-     ],
-     "of": 4,
-     "also": []
-    },
-    {
-     "wd": 3,
-     "time": "19:30",
-     "time_label": "7:30pm",
-     "title": "Movie Picnic",
-     "venue": "Jardín Hotel Puerto de Luna",
-     "url": "https://www.gayguidevallarta.com/calendar/event/9888",
-     "source": "gayguidevallarta.com",
      "dates": [
       "2027-01-07",
       "2027-01-14",
@@ -996,6 +1007,21 @@
    "oneoff": [
     {
      "date": "2027-01-01",
+     "time": "00:00",
+     "time_label": "12am",
+     "title": "Cattriona, winner of La Más Draga",
+     "venue": "CC Slaughter's",
+     "url": "https://www.instagram.com/p/DhRJcrJESHl/",
+     "source": "instagram.com",
+     "dates": [
+      "2027-01-01"
+     ],
+     "times": [
+      "12am"
+     ]
+    },
+    {
+     "date": "2027-01-01",
      "time": "10:00",
      "time_label": "10am",
      "title": "A Home for the Holidays — Holiday Hours",
@@ -1042,18 +1068,32 @@
     },
     {
      "date": "2027-01-01",
-     "time": "21:00",
-     "time_label": "9pm",
-     "title": "Ariana Grande – Tribute Starring Patriz",
-     "venue": "The Palm Cabaret & Bar",
-     "url": "https://thepalmcabaret.com/event/ariana-grande-tribute-starring-patriz-8/",
-     "source": "thepalmcabaret.com",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "New Year’s Day Dinner Buffet at Frida",
+     "venue": "Bar Frida & Restaurante",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11576",
+     "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-01",
-      "2027-01-12"
+      "2027-01-01"
      ],
      "times": [
-      "9pm"
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "time": "00:00",
+     "time_label": "12am",
+     "title": "First Saturday of 2027 drag show with Mia Starr",
+     "venue": "CC Slaughter's",
+     "url": "https://www.instagram.com/p/DhROQsnEddX/",
+     "source": "instagram.com",
+     "dates": [
+      "2027-01-02"
+     ],
+     "times": [
+      "12am"
      ]
     },
     {
@@ -1088,19 +1128,6 @@
      "times": [
       "5pm"
      ]
-    },
-    {
-     "date": "2027-01-02",
-     "time": "",
-     "time_label": "",
-     "title": "First Saturday of 2027 drag show with Mia Starr",
-     "venue": "CC Slaughter's",
-     "url": "https://www.instagram.com/p/DhROQsnEddX/",
-     "source": "instagram.com",
-     "dates": [
-      "2027-01-02"
-     ],
-     "times": []
     },
     {
      "date": "2027-01-03",
@@ -1169,6 +1196,21 @@
     },
     {
      "date": "2027-01-03",
+     "time": "19:30",
+     "time_label": "7:30pm",
+     "title": "Amy Armstrong & Fernando Gonzalez",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11578",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-01-03"
+     ],
+     "times": [
+      "7:30pm"
+     ]
+    },
+    {
+     "date": "2027-01-03",
      "time": "21:00",
      "time_label": "9pm",
      "title": "Madonna – Tribute Starring Waleska",
@@ -1221,23 +1263,6 @@
     },
     {
      "date": "2027-01-05",
-     "time": "17:00",
-     "time_label": "5pm",
-     "title": "Céline Dion Tribute Starring Mariana Vigueras",
-     "venue": "The Palm Cabaret & Bar",
-     "url": "https://thepalmcabaret.com/event/celine-dion-tribute-starring-mariana-vigueras-10/",
-     "source": "thepalmcabaret.com",
-     "dates": [
-      "2027-01-05",
-      "2027-01-15",
-      "2027-01-29"
-     ],
-     "times": [
-      "5pm"
-     ]
-    },
-    {
-     "date": "2027-01-05",
      "time": "18:00",
      "time_label": "6pm",
      "title": "Gay+ Mixer at Lalo's Bar",
@@ -1281,6 +1306,22 @@
      ],
      "times": [
       "4pm"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gabriela Heart - Mystic Women",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1654639017741605/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-21"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -1392,6 +1433,20 @@
      ]
     },
     {
+     "date": "2027-01-08",
+     "time": "",
+     "time_label": "",
+     "title": "Evenings with Bea Arthur",
+     "venue": "La Catrina Cantina",
+     "url": "https://www.facebook.com/events/3881149308691209/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-08",
+      "2027-01-22"
+     ],
+     "times": []
+    },
+    {
      "date": "2027-01-09",
      "time": "17:00",
      "time_label": "5pm",
@@ -1405,6 +1460,38 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Romance - David Garcia Live!",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1828526068181180/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-09"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Amy Armstrong and Fernando Gonzalez: Back Together Again!",
+     "venue": "Nacho Daddy",
+     "url": "https://www.facebook.com/events/2907055703009949/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-10",
+      "2027-01-17"
+     ],
+     "times": [
+      "5pm",
+      "7:30pm"
      ]
     },
     {
@@ -1427,6 +1514,22 @@
      "date": "2027-01-10",
      "time": "17:00",
      "time_label": "5pm",
+     "title": "Neat Sundays with Kim Archer",
+     "venue": "Whiskey Kitchen",
+     "url": "https://www.facebook.com/events/1708671687578818/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-10",
+      "2027-01-17"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "time": "17:00",
+     "time_label": "5pm",
      "title": "Rock at The Opera Starring Tonny Kenneth",
      "venue": "Coco Cabaret",
      "url": "https://coco-cabaret.com/event/rock-at-the-opera-starring-tonny-kenneth-3/",
@@ -1436,6 +1539,21 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Her Night Out",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1136024262621522/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-10"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -1478,6 +1596,66 @@
      "source": "outandaboutpv.com",
      "dates": [
       "2027-01-12"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "time": "18:30",
+     "time_label": "6:30pm",
+     "title": "Evening of Stars",
+     "venue": "Casa Karma",
+     "url": "https://www.facebook.com/events/1573267547892824/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-12"
+     ],
+     "times": [
+      "6:30pm"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Ariana Grande – Tribute Starring Patriz",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/ariana-grande-tribute-starring-patriz-3/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-12"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "time": "17:30",
+     "time_label": "5:30pm",
+     "title": "Wine & Cheese Wednesday with Kim Archer",
+     "venue": "Jardin Cafe Lounge",
+     "url": "https://www.facebook.com/events/1762987838108038/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-13"
+     ],
+     "times": [
+      "5:30pm"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Con Alma y Pasion - Alej Alejandro",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1170459369287856/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-14"
      ],
      "times": [
       "6pm"
@@ -1532,6 +1710,22 @@
      "date": "2027-01-15",
      "time": "17:00",
      "time_label": "5pm",
+     "title": "Céline Dion Tribute Starring Mariana Vigueras",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/celine-dion-tribute-starring-mariana-vigueras-3/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-15",
+      "2027-01-29"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "time": "17:00",
+     "time_label": "5pm",
      "title": "Empress & The Crown Jewels",
      "venue": "Nacho Daddy's Stage",
      "url": "https://www.gayguidevallarta.com/calendar/event/11393",
@@ -1542,6 +1736,37 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Brenda Gavino - A Voice & Piano Spell",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/2407137600022365/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-15",
+      "2027-01-29"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Angeloo Live at Black Mirror",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1696368145529567/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-16"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -1560,22 +1785,6 @@
      ]
     },
     {
-     "date": "2027-01-18",
-     "time": "19:00",
-     "time_label": "7pm",
-     "title": "Brian Justin Crum – The Beautiful Damned",
-     "venue": "Coco Cabaret",
-     "url": "https://coco-cabaret.com/event/brian-justin-crum-the-beautiful-damned-4/",
-     "source": "coco-cabaret.com",
-     "dates": [
-      "2027-01-18",
-      "2027-01-25"
-     ],
-     "times": [
-      "7pm"
-     ]
-    },
-    {
      "date": "2027-01-19",
      "time": "18:00",
      "time_label": "6pm",
@@ -1585,6 +1794,36 @@
      "source": "outandaboutpv.com",
      "dates": [
       "2027-01-19"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "time": "13:00",
+     "time_label": "1pm",
+     "title": "Vallarta Mac & Cheese Cook Off for Casa Esperanza",
+     "venue": "Joint Boutique Hotel",
+     "url": "https://www.facebook.com/events/2022982135735603/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-20"
+     ],
+     "times": [
+      "1pm"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Visions of Love",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1660194735648525/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-20"
      ],
      "times": [
       "6pm"
@@ -1603,6 +1842,21 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "American Songbirds",
+     "venue": "Nacho Daddy",
+     "url": "https://www.facebook.com/events/1469101118184335/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-21"
+     ],
+     "times": [
+      "8pm"
      ]
     },
     {
@@ -1637,6 +1891,21 @@
     },
     {
      "date": "2027-01-23",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Kim Archer - Reignite Your Favorite Songs",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1057014640682688/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-23"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-01-23",
      "time": "21:00",
      "time_label": "9pm",
      "title": "BeefDip Pre-Welcome Party",
@@ -1652,6 +1921,21 @@
     },
     {
      "date": "2027-01-24",
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Golden Girls Drag Brunch",
+     "venue": "Playroom PV",
+     "url": "https://www.facebook.com/events/2594458291035277/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-24"
+     ],
+     "times": [
+      "12pm"
+     ]
+    },
+    {
+     "date": "2027-01-24",
      "time": "15:00",
      "time_label": "3pm",
      "title": "BeefDip Welcome T-Dance",
@@ -1663,6 +1947,21 @@
      ],
      "times": [
       "3pm"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "The Red Sky Ramblers",
+     "venue": "Nacho Daddy",
+     "url": "https://www.facebook.com/events/4040888526053059/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-24"
+     ],
+     "times": [
+      "4pm"
      ]
     },
     {
@@ -1699,6 +1998,21 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gloria Fiona Live at Black Mirror",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1048338167698129/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-24"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -1837,6 +2151,21 @@
      "venue": "CC Slaughters",
      "url": "https://beefdip.com/planned-events/",
      "source": "beefdip.com",
+     "dates": [
+      "2027-01-26"
+     ],
+     "times": [
+      "10pm"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "Open Stage! Calling Local Talent",
+     "venue": "La Chachalaca Bar",
+     "url": "https://www.facebook.com/lachachalacabar",
+     "source": "facebook.com",
      "dates": [
       "2027-01-26"
      ],
@@ -2060,12 +2389,42 @@
     },
     {
      "date": "2027-01-30",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "They're Either Too Old or Too Young - Robert Ryan",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/2295831664448113/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-30"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-01-30",
      "time": "22:00",
      "time_label": "10pm",
      "title": "BeefDip Black Ball",
      "venue": "CC Slaughters",
      "url": "https://beefdip.com/planned-events/",
      "source": "beefdip.com",
+     "dates": [
+      "2027-01-30"
+     ],
+     "times": [
+      "10pm"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "Monthly Cowboy Night",
+     "venue": "The Banana Factory",
+     "url": "https://www.facebook.com/BananaFactoryPV",
+     "source": "facebook.com",
      "dates": [
       "2027-01-30"
      ],
@@ -2086,6 +2445,21 @@
      ],
      "times": [
       "12pm"
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "Music in the Park with Kim Archer",
+     "venue": "Isla Cuale",
+     "url": "https://www.facebook.com/events/943406072041275/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-31"
+     ],
+     "times": [
+      "4pm"
      ]
     },
     {
@@ -2119,7 +2493,7 @@
      ]
     }
    ],
-   "n_rows": 337
+   "n_rows": 359
   },
   {
    "ym": "2027-02",
@@ -2130,6 +2504,13 @@
      "date_start": "2027-02-07",
      "date_end": "2027-02-14",
      "url": "https://happygaytravel.com/cruises/Gay_Cruises/Mexican_Riviera_Gay_Cruise_2027.html"
+    },
+    {
+     "id": "flamboyant-winter-soakaway-2027",
+     "name": "Winter Soakaway Festival 2027",
+     "date_start": "2027-02-10",
+     "date_end": "2027-02-13",
+     "url": "https://flamboyantventures.com/winter-soakaway-festival/"
     },
     {
      "id": "puppy-love-valentine-pet-parade-2027",
@@ -2188,23 +2569,6 @@
      "title": "Gipsy Tramps and Thieves",
      "venue": "Coco Cabaret",
      "url": "https://coco-cabaret.com/event/gipsy-tramps-and-thieves-30/",
-     "source": "coco-cabaret.com",
-     "dates": [
-      "2027-02-01",
-      "2027-02-08",
-      "2027-02-15",
-      "2027-02-22"
-     ],
-     "of": 4,
-     "also": []
-    },
-    {
-     "wd": 0,
-     "time": "19:00",
-     "time_label": "7pm",
-     "title": "Brian Justin Crum – The Beautiful Damned",
-     "venue": "Coco Cabaret",
-     "url": "https://coco-cabaret.com/event/brian-justin-crum-the-beautiful-damned-6/",
      "source": "coco-cabaret.com",
      "dates": [
       "2027-02-01",
@@ -2577,23 +2941,6 @@
      "venue": "The Palm Cabaret & Bar",
      "url": "https://thepalmcabaret.com/event/miss-conception-scream-kween-24/",
      "source": "thepalmcabaret.com",
-     "dates": [
-      "2027-02-04",
-      "2027-02-11",
-      "2027-02-18",
-      "2027-02-25"
-     ],
-     "of": 4,
-     "also": []
-    },
-    {
-     "wd": 3,
-     "time": "19:30",
-     "time_label": "7:30pm",
-     "title": "Movie Picnic",
-     "venue": "Jardín Hotel Puerto de Luna",
-     "url": "https://www.gayguidevallarta.com/calendar/event/9888",
-     "source": "gayguidevallarta.com",
      "dates": [
       "2027-02-04",
       "2027-02-11",
@@ -3075,6 +3422,21 @@
     },
     {
      "date": "2027-02-03",
+     "time": "11:00",
+     "time_label": "11am",
+     "title": "Puerto Vallarta Chili Cook-Off",
+     "venue": "La Arenita Salón de Eventos",
+     "url": "https://www.facebook.com/events/1375851264590494/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-03"
+     ],
+     "times": [
+      "11am"
+     ]
+    },
+    {
+     "date": "2027-02-03",
      "time": "16:00",
      "time_label": "4pm",
      "title": "Purr Project - Charity Bingo",
@@ -3090,6 +3452,21 @@
      ]
     },
     {
+     "date": "2027-02-03",
+     "time": "17:30",
+     "time_label": "5:30pm",
+     "title": "Wine & Cheese Wednesday with Kim Archer",
+     "venue": "Jardin Cafe Lounge",
+     "url": "https://www.facebook.com/events/1762987838108038/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-03"
+     ],
+     "times": [
+      "5:30pm"
+     ]
+    },
+    {
      "date": "2027-02-04",
      "time": "17:00",
      "time_label": "5pm",
@@ -3102,6 +3479,21 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gabriela Heart - Mystic Women",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1654639017741605/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-04"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -3199,6 +3591,20 @@
      ]
     },
     {
+     "date": "2027-02-05",
+     "time": "",
+     "time_label": "",
+     "title": "Evenings with Bea Arthur",
+     "venue": "La Catrina Cantina",
+     "url": "https://www.facebook.com/events/3881149308691209/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-05",
+      "2027-02-19"
+     ],
+     "times": []
+    },
+    {
      "date": "2027-02-06",
      "time": "17:00",
      "time_label": "5pm",
@@ -3212,6 +3618,21 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Once Upon a Speakeasy",
+     "venue": "La BiB",
+     "url": "https://www.facebook.com/events/1562842972272135/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-06"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -3355,6 +3776,21 @@
     },
     {
      "date": "2027-02-11",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Con Alma y Pasion - Alej Alejandro",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1170459369287856/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-11"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-02-11",
      "time": "20:00",
      "time_label": "8pm",
      "title": "Steven Retchless",
@@ -3417,6 +3853,21 @@
      ]
     },
     {
+     "date": "2027-02-12",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Brenda Gavino - A Voice & Piano Spell",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/2407137600022365/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-12"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
      "date": "2027-02-13",
      "time": "17:00",
      "time_label": "5pm",
@@ -3430,6 +3881,36 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Romance - David Garcia Live!",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1828526068181180/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-13"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "time": "04:00",
+     "time_label": "4am",
+     "title": "UNCUT XL: Presidents' Day Edition with Matt Suave",
+     "venue": "Amaria The Experience",
+     "url": "https://www.facebook.com/events/4835395180082316/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-14"
+     ],
+     "times": [
+      "4am"
      ]
     },
     {
@@ -3477,6 +3958,49 @@
      ],
      "times": [
       "9pm"
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "time": "",
+     "time_label": "",
+     "title": "Candlelight: Valentine's Special",
+     "venue": "Teatro Vallarta",
+     "url": "https://www.facebook.com/events/1245871117764156/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-14"
+     ],
+     "times": []
+    },
+    {
+     "date": "2027-02-16",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Gay+ Mixer at Artwalk Studio Gallery",
+     "venue": "Artwalk Studio Gallery",
+     "url": "https://www.facebook.com/events/1510748044432780/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-16"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Visions of Love",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1660194735648525/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-17"
+     ],
+     "times": [
+      "6pm"
      ]
     },
     {
@@ -3555,6 +4079,36 @@
      ]
     },
     {
+     "date": "2027-02-20",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Angeloo Live at Black Mirror",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1696368145529567/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-20"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "time": "12:00",
+     "time_label": "12pm",
+     "title": "Golden Girls Drag Brunch",
+     "venue": "Playroom PV",
+     "url": "https://www.facebook.com/events/2594458291035277/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-21"
+     ],
+     "times": [
+      "12pm"
+     ]
+    },
+    {
      "date": "2027-02-21",
      "time": "17:00",
      "time_label": "5pm",
@@ -3562,6 +4116,21 @@
      "venue": "Coco Cabaret",
      "url": "https://coco-cabaret.com/event/adele-tribute-starring-gloria-fiona-3/",
      "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-21"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Puppy Love Boat Cruise",
+     "venue": "Puerto Mágico",
+     "url": "https://www.facebook.com/events/1982588646458634/",
+     "source": "facebook.com",
      "dates": [
       "2027-02-21"
      ],
@@ -3597,6 +4166,21 @@
      ],
      "times": [
       "6pm"
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "Open Stage! Calling Local Talent",
+     "venue": "La Chachalaca Bar",
+     "url": "https://www.facebook.com/lachachalacabar",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-23"
+     ],
+     "times": [
+      "10pm"
      ]
     },
     {
@@ -3661,6 +4245,51 @@
      ]
     },
     {
+     "date": "2027-02-27",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Kim Archer - Reignite Your Favorite Songs",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1057014640682688/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-27"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "Monthly Cowboy Night",
+     "venue": "The Banana Factory",
+     "url": "https://www.facebook.com/BananaFactoryPV",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-27"
+     ],
+     "times": [
+      "10pm"
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "The Red Sky Ramblers",
+     "venue": "Nacho Daddy",
+     "url": "https://www.facebook.com/events/4040888526053059/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-02-28"
+     ],
+     "times": [
+      "4pm"
+     ]
+    },
+    {
      "date": "2027-02-28",
      "time": "17:00",
      "time_label": "5pm",
@@ -3676,7 +4305,7 @@
      ]
     }
    ],
-   "n_rows": 261
+   "n_rows": 273
   },
   {
    "ym": "2027-03",
@@ -3687,6 +4316,13 @@
      "date_start": "2027-03-11",
      "date_end": "2027-03-14",
      "url": "https://outandaboutpv.com/fairylands-2027-lineup-brings-a-grammy-nominated-pop-star-house-music-royalty-and-a-circuit-party-icon-to-puerto-vallarta/"
+    },
+    {
+     "id": "flamboyant-semana-santa-splash-2027",
+     "name": "Semana Santa Splash Festival 2027",
+     "date_start": "2027-03-24",
+     "date_end": "2027-03-27",
+     "url": "https://flamboyantventures.com/semana-santa-splash-festival/"
     },
     {
      "id": "semana-santa-easter-circuit-festivals-2027",
@@ -3994,23 +4630,6 @@
       "2027-03-01",
       "2027-03-08"
      ]
-    },
-    {
-     "wd": 3,
-     "time": "19:30",
-     "time_label": "7:30pm",
-     "title": "Movie Picnic",
-     "venue": "Jardín Hotel Puerto de Luna",
-     "url": "https://www.gayguidevallarta.com/calendar/event/9888",
-     "source": "gayguidevallarta.com",
-     "dates": [
-      "2027-03-04",
-      "2027-03-11",
-      "2027-03-18",
-      "2027-03-25"
-     ],
-     "of": 4,
-     "also": []
     },
     {
      "wd": 3,
@@ -4478,6 +5097,20 @@
      ]
     },
     {
+     "date": "2027-03-05",
+     "time": "",
+     "time_label": "",
+     "title": "Evenings with Bea Arthur",
+     "venue": "La Catrina Cantina",
+     "url": "https://www.facebook.com/events/3881149308691209/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-03-05",
+      "2027-03-19"
+     ],
+     "times": []
+    },
+    {
      "date": "2027-03-06",
      "time": "17:00",
      "time_label": "5pm",
@@ -4665,6 +5298,21 @@
     },
     {
      "date": "2027-03-14",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Her Night Out",
+     "venue": "Black Mirror",
+     "url": "https://www.facebook.com/events/1136024262621522/",
+     "source": "facebook.com",
+     "dates": [
+      "2027-03-14"
+     ],
+     "times": [
+      "6pm"
+     ]
+    },
+    {
+     "date": "2027-03-14",
      "time": "19:00",
      "time_label": "7pm",
      "title": "Drama Queen",
@@ -4830,6 +5478,21 @@
      ]
     },
     {
+     "date": "2027-03-23",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Open Stage! Calling Local Talent",
+     "venue": "La Chachalaca Bar",
+     "url": "https://www.facebook.com/lachachalacabar",
+     "source": "facebook.com",
+     "dates": [
+      "2027-03-23"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
      "date": "2027-03-25",
      "time": "19:30",
      "time_label": "7:30pm",
@@ -4842,6 +5505,21 @@
      ],
      "times": [
       "7:30pm"
+     ]
+    },
+    {
+     "date": "2027-03-27",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "Monthly Cowboy Night",
+     "venue": "The Banana Factory",
+     "url": "https://www.facebook.com/BananaFactoryPV",
+     "source": "facebook.com",
+     "dates": [
+      "2027-03-27"
+     ],
+     "times": [
+      "10pm"
      ]
     },
     {
@@ -4875,7 +5553,7 @@
      ]
     }
    ],
-   "n_rows": 206
+   "n_rows": 207
   },
   {
    "ym": "2027-04",
@@ -4896,24 +5574,6 @@
       "2027-04-26"
      ],
      "of": 4,
-     "also": []
-    },
-    {
-     "wd": 3,
-     "time": "19:30",
-     "time_label": "7:30pm",
-     "title": "Movie Picnic",
-     "venue": "Jardín Hotel Puerto de Luna",
-     "url": "https://www.gayguidevallarta.com/calendar/event/9888",
-     "source": "gayguidevallarta.com",
-     "dates": [
-      "2027-04-01",
-      "2027-04-08",
-      "2027-04-15",
-      "2027-04-22",
-      "2027-04-29"
-     ],
-     "of": 5,
      "also": []
     },
     {
@@ -5196,6 +5856,21 @@
     },
     {
      "date": "2027-04-25",
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "The Red Sky Ramblers",
+     "venue": "Nacho Daddy's Stage",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11430",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-04-25"
+     ],
+     "times": [
+      "4pm"
+     ]
+    },
+    {
+     "date": "2027-04-25",
      "time": "19:00",
      "time_label": "7pm",
      "title": "Kevin Anthony & amp; the Roxand Band",
@@ -5226,6 +5901,21 @@
      ]
     },
     {
+     "date": "2027-04-27",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Open Stage! Calling Local Talent",
+     "venue": "La Chachalaca Bar",
+     "url": "https://www.facebook.com/lachachalacabar",
+     "source": "facebook.com",
+     "dates": [
+      "2027-04-27"
+     ],
+     "times": [
+      "9pm"
+     ]
+    },
+    {
      "date": "2027-04-29",
      "time": "18:00",
      "time_label": "6pm",
@@ -5241,7 +5931,7 @@
      ]
     }
    ],
-   "n_rows": 57
+   "n_rows": 54
   }
  ]
 }

@@ -33283,5 +33283,40 @@
   "score": 4,
   "score_reason": "Run by the Pride Pet Parade organizers",
   "added": "2026-12-24"
+ },
+ {
+  "id": "keiino-live-at-coco-cabaret-2027",
+  "name": "KEiiNO – Live in Puerto Vallarta",
+  "category": "Shows, cabaret & live music",
+  "subcategory": "Concert",
+  "kind": "dated_event",
+  "neighborhood": "Zona Romantica",
+  "address": "Francisco I. Madero 289",
+  "area": "Zona Romantica",
+  "when": "January 2027 at Coco Cabaret: Sun 24 at 5pm, Mon 25 at 9pm, Tue 26 at 7pm, Thu 28 at 9pm, Fri 29 at 5pm",
+  "price": "MXN 1,000 general, MXN 1,200 preferred",
+  "description": "The Norwegian trio KEiiNO (Fred Buljo, Alexandra Rotan and Tom Hugo), who won the Eurovision 2019 televote with Spirit in the Sky, play five shows in Coco Cabaret's small room.",
+  "queer_level": 4,
+  "queer_level_reason": "Eurovision act playing five nights at a Zona Romantica cabaret during Bear Week",
+  "obscure": false,
+  "status": "active",
+  "last_seen": "2026-12",
+  "website": "https://coco-cabaret.com/keiino/",
+  "instagram": "",
+  "facebook": "",
+  "sources": [
+   "https://coco-cabaret.com/keiino/"
+  ],
+  "lane": "calendar",
+  "lanes": [
+   "calendar"
+  ],
+  "orig_category": "Shows, cabaret & live music",
+  "section": "Shows, cabaret & live music",
+  "score": 4,
+  "score_reason": "Eurovision act playing five nights during Bear Week",
+  "added": "2026-12-30",
+  "date_start": "2027-01-24",
+  "date_end": "2027-01-29"
  }
 ]

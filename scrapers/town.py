@@ -15,6 +15,10 @@ about it). What is left out is kept under "dropped" for a person to read.
   python scrapers/town.py --selftest             no network
 
 Read only, no login, one page a second. If Facebook starts refusing, it stops asking and says so.
+
+Some pages give a signed-out reader nothing at all, with HTTP 200 (2026-12-30: 26 of 65). That is "hidden from us", not
+"no events": those pages don't count as answered, don't fail the step, and are written to data/fb_hidden.json with the day,
+so a person signed in can open just those each week. A row of fb_pages.json with "skip" is not asked, and the run says why.
 """
 import datetime as dt
 import html
@@ -22,6 +26,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -37,6 +42,8 @@ import week as WK  # noqa: E402
 OUT = os.path.join(ROOT, "data", "week_raw", "town.json")
 AHEAD = os.path.join(ROOT, "data", "town_ahead.json")
 PAGES = os.path.join(ROOT, "data", "fb_pages.json")
+HIDDEN = os.path.join(ROOT, "data", "fb_hidden.json")
+FB_HOW = "public Facebook events page, no login"
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9",
            "Sec-Fetch-Mode": "navigate", "Sec-Fetch-Dest": "document", "Sec-Fetch-Site": "none"}
@@ -133,23 +140,66 @@ def fold(s):
     return acts.fold(s)
 
 
+def hidden(text):
+    """True when Facebook answered but shows a signed-out reader nothing. A real page is titled with its own name; a hidden
+    one is titled just "Facebook" (or has no title), or is a login wall. The error screen's words are not the test: some
+    hidden pages come without them, and every real page carries the error screen's component too."""
+    t = re.search(r"<title[^>]*>([^<]*)</title>", text)
+    if not t or t.group(1).strip() in ("", "Facebook"):
+        return True
+    return bool(re.search(r'<meta property="og:title" content="Log in or sign up to view"', text))
+
+
 def read_facebook(today, pages=None, pause=1.0):
     rows, bad = [], 0
     for p in pages or json.load(open(PAGES, encoding="utf-8"))["pages"]:
+        if p.get("skip"):
+            continue
         u = "https://www.facebook.com/%s/events" % p["page"].strip("/")
         if p["page"].isdigit():
             u = "https://www.facebook.com/profile.php?id=%s&sk=events" % p["page"]
         st, t = get(u)
         ev = fb_events(t, today) if st == 200 else []
-        TRIED.append({"url": u, "method": "public Facebook events page, no login", "result": "HTTP %s, %d coming" % (st, len(ev))})
+        shut = st == 200 and not ev and hidden(t)
+        TRIED.append({"url": u, "method": FB_HOW, "page": p["page"], "venue": p["venue"], "hidden": shut,
+                      "result": "HTTP %s, %s" % (st, "hidden from a signed-out reader" if shut else "%d coming" % len(ev))})
         bad = 0 if st == 200 else bad + 1
         if bad >= 3:
-            TRIED.append({"url": u, "method": "public Facebook events page, no login", "result": "Facebook refused three pages in a row: stopped asking"})
+            TRIED.append({"url": u, "method": FB_HOW, "result": "Facebook refused three pages in a row: stopped asking"})
             break
         for e in ev:
             rows.append(dict(e, page=p))
         time.sleep(pause)
     return rows
+
+
+def tally(tried):
+    """(sources that answered, sources that could have, hidden pages, did the step work). A hidden page is neither an answer
+    nor a failure; a run in which no Facebook page at all answered still fails."""
+    shut = [t for t in tried if t.get("hidden")]
+    ok = [t for t in tried if "HTTP 200" in t["result"] and not t.get("hidden")]
+    asked = len(tried) - len(shut)
+    fb = any(t.get("method") == FB_HOW for t in ok)
+    return len(ok), asked, shut, fb and len(ok) >= asked * 0.6
+
+
+def write_hidden(today, tried, path=None):
+    json.dump({"read": today.isoformat(),
+               "about": "Facebook pages that show a signed-out reader nothing. Open these signed in, once a week.",
+               "pages": [{"page": t["page"], "venue": t["venue"], "url": t["url"]} for t in tried if t.get("hidden")]},
+              open(path or HIDDEN, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def report(tried, pages):
+    fb = [t for t in tried if "page" in t]
+    shut = [t for t in fb if t["hidden"]]
+    got = [t for t in fb if "HTTP 200" in t["result"] and not t["hidden"]]
+    print("facebook: %d of %d pages answered, %d hidden from a signed-out reader" % (len(got), len(fb), len(shut)))
+    for t in shut:
+        print("  hidden:", t["venue"], t["url"])
+    for p in pages:
+        if p.get("skip"):
+            print("  skipped:", p["venue"], "(%s): %s" % (p["page"], p["skip"]))
 
 
 # ------------------------------------------------------------------------------------------------ Teatro Vallarta
@@ -262,6 +312,7 @@ def saved(today):
             TRIED.extend(d["tried"])
             return [dict(e, first=dt.date.fromisoformat(e["first"]), last=dt.date.fromisoformat(e["last"]), page=pages[e["page"]]) for e in d["facebook"]], d["teatro"]
     fb, tv = read_facebook(today), read_teatro()
+    write_hidden(today, TRIED)
     json.dump({"read": today.isoformat(), "pages": sorted(pages), "tried": TRIED, "teatro": tv,
                "facebook": [dict(e, first=e["first"].isoformat(), last=e["last"].isoformat(), page=e["page"]["page"], venue=e["page"]["venue"]) for e in fb]},
               open(AHEAD, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -273,6 +324,7 @@ def main():
     A = acts.Acts()
     fb, tv = saved(today)   # one read serves every week built in the next six hours, so Facebook is asked once
     M = magazine(WK.window()[0])
+    report(TRIED, json.load(open(PAGES, encoding="utf-8"))["pages"])
     if "--ahead" in sys.argv:
         for e in sorted(fb, key=lambda e: e["first"]):
             print(e["first"], e["start"] or "     ", e["title"][:64], "|", e["page"]["venue"][:26], "| +%d" % e["more"] if e["more"] else "")
@@ -286,9 +338,9 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump({"lane": "town", "run_at": dt.datetime.now(dt.timezone(dt.timedelta(hours=-6))).isoformat(timespec="seconds"),
                "events": rows, "dropped": dropped, "sources_tried": TRIED}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    ok = sum(1 for t in TRIED if "HTTP 200" in t["result"])
-    print("town: %d rows for %s..%s, %d set aside, %d of %d pages answered" % (len(rows), WK.window()[0], WK.window()[-1], len(dropped), ok, len(TRIED)))
-    return 0 if ok >= len(TRIED) * 0.6 else 1
+    ok, asked, shut, worked = tally(TRIED)
+    print("town: %d rows for %s..%s, %d set aside, %d of %d sources answered, %d hidden" % (len(rows), WK.window()[0], WK.window()[-1], len(dropped), ok, asked, len(shut)))
+    return 0 if worked else 1
 
 
 def selftest():
@@ -305,7 +357,34 @@ def selftest():
     show = {"title": "Music of the Night", "date": "2026-12-30", "start": "20:00", "url": "u", "about": "with guest host Sutton Lee Seymour", "nights": 1}
     other = dict(show, title="Mayahuel", about="a folk ballet")
     rows, drop = build([dict(e, page=page) for e in got], [show, other], w, A, acts.Magazine())
+    # small saved examples of what Facebook sends a signed-out reader (2026-12-30)
+    shut = ('<title>Facebook</title>{"allResources":[{"__dr":"CometErrorRoot.react"}],"props":{"title":"This content isn\'t '
+            'available right now","body":"When this happens, it\'s usually because the owner only shared it"}}')
+    quiet = '<title>Industry Night Club PV</title>{"__typename":"Page","name":"Industry Night Club PV"}'
+    words = '<title>A Bar</title>{"__typename":"Page","text":"This content isn\'t available anywhere else"}'
+    bare = '<title>Facebook</title>{"allResources":[{"__dr":"CometErrorRoot.react"}]}'
+    wall = '<title>Black Mirror</title><meta property="og:title" content="Log in or sign up to view" />'
+    served = {"shut": shut, "quiet": quiet, "busy": ev}
+    real, TRIED[:] = list(TRIED), []
+    real_get = globals()["get"]
+    globals()["get"] = lambda u, timeout=30: (200, served[u.split("/")[-2]])
+    try:
+        read_facebook(T, [{"page": k, "venue": k} for k in served] + [{"page": "gone", "venue": "Gone", "skip": "no page"}], pause=0)
+        seen, TRIED[:] = list(TRIED), real
+    finally:
+        globals()["get"] = real_get
+    path = os.path.join(tempfile.mkdtemp(), "fb_hidden.json")
+    write_hidden(T, seen, path)
+    listed = json.load(open(path, encoding="utf-8"))
+    n_ok, n_asked, n_shut, worked = tally(seen)
     ok = [
+        ("Facebook's error screen is hidden, not empty", hidden(shut) and hidden(wall)),
+        ("a page titled only 'Facebook' is hidden even without the error words", hidden(bare)),
+        ("a page with nothing coming is not hidden", not hidden(quiet) and not hidden(words)),
+        ("a hidden page is not counted as answered, and the step still works", (n_ok, n_asked, len(n_shut), worked) == (2, 2, 1, True)),
+        ("hidden pages are listed with the day", listed["read"] == "2026-12-30" and [p["page"] for p in listed["pages"]] == ["shut"]),
+        ("a skipped page is not asked", [t["page"] for t in seen] == ["shut", "quiet", "busy"]),
+        ("every page hidden fails the step", not tally(seen[:1])[3]),
         ("a day with its year", fb_when("Sat, Jan 2, 2027 at 4:00 AM CST", T) == (dt.date(2027, 1, 2), dt.date(2027, 1, 2), "04:00", 0)),
         ("a day without its year", fb_when("Wed,\xa0Dec 30 at 7:00\u202fPM CST", T)[0] == T),
         ("January without a year is next year", fb_when("Fri, Jan 8 at 4:00 PM CST", T)[0] == dt.date(2027, 1, 8)),
