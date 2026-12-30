@@ -260,6 +260,9 @@ class Judge:
             return c["tag"][0 if lang == "en" else 1]
         if "once a month" in why:
             return "Once a month" if lang == "en" else "Una vez al mes"
+        if why.startswith("a festival, "):
+            n = re.search(r"\d+", why).group(0)
+            return "%s days only" % n if lang == "en" else "Solo %s d\u00edas" % n
         # "In no other week" is what our lists show, never proof: Casa Cupula's Friday pool party looked like a one-off that way.
         once = (c and c["why"].startswith("one night")) or re.search(r"(?i)\bone night only\b|\bsolo una noche\b", "%s. %s" % (e["title"], e.get("description") or ""))
         return ("One night only" if lang == "en" else "Solo una noche") if once else ""
@@ -341,7 +344,7 @@ def selftest():
     if [j.tag(E[11]), j.tag(E[11], "es"), j.tag(E[10]), j.tag(E[16])] != ["Last date on sale", "\u00daltima fecha a la venta", "", "Once a month"]:
         bad.append(("tags", [j.tag(E[11]), j.tag(E[10]), j.tag(E[16])], "Last date on sale, nothing, Once a month"))
     got2 = [(j.judge(e)[0], j.headline(e), j.tag(e)) for e in fest[6:]]
-    want2 = [("limited", True, ""), ("weekly", True, ""), ("unproven", False, ""), ("limited", True, "New place this week"), ("unproven", False, ""), ("special", True, "One night only")]
+    want2 = [("limited", True, "7 days only"), ("weekly", True, ""), ("unproven", False, ""), ("limited", True, "New place this week"), ("unproven", False, ""), ("special", True, "One night only")]
     bad += [(e["title"], g, w) for e, g, w in zip(fest[6:], got2, want2) if g != w]
     for b in bad:
         print("WRONG", b)

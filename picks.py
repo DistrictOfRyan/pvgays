@@ -11,6 +11,11 @@ The weekly run writes this file. `python picks.py --draft` ranks every day's eve
 with the strongest three per day and pitches cut from each listing's own description, so the cards can always be
 built. The weekly run then swaps picks and rewrites pitches by hand before anything is shown to anyone.
 
+"specials" is the week's five, best first: what is new, one night only or about to end, and nothing that is on every week
+(2026-12-30, "Five specials, best first"). The Reel and the cover are made from it:
+  "specials": {"hook": ["Raja", "opens", "Wednesday"], "hook_es": "...", "items": [{"id": "...", "title": "...", "short": "Winner of Drag Race season 3", "short_es": "..."}]}
+"short" is one checkable fact, 62 characters at most. Without this block the rules below choose, and the lines come from the listings.
+
 Optional on any pick or on "eotw": "performer": ["Name", ...], the people the event's own listing names performing,
 spelled as the listing spells them. It goes only into the page's schema.org markup (event_ld.py), where it wins over
 the listing's own markup. Leave it out when the listing names nobody.
@@ -104,6 +109,39 @@ def past_tops(start):
     return out
 
 
+MOST_SPECIALS, SHORT = 5, 62
+
+
+def specials(p, events, J, first=None):
+    """The week's five as [(event, item)], best first. A special has a label we can prove (opening night, last date on sale, one night
+    only, once a month); without one it waits for a person to check it. One a day while there are enough days to go round."""
+    by, block = {e["id"]: e for e in events}, (p or {}).get("specials") or {}
+    if block.get("items"):
+        return [(by[x["id"]], x) for x in block["items"] if x["id"] in by and (not first or by[x["id"]]["date"] >= first)][:MOST_SPECIALS]
+    start = (p or {}).get("week_start") or WEEK.week_start().isoformat()
+    had, win = past_specials(start), {d.isoformat() for d in WEEK.window(start)}
+    pool = sorted((e for e in events if e["date"] in win and (not first or e["date"] >= first) and e.get("start_time") and J.order(e) >= SP.ORDER["special bar night"]
+                   and J.tag(e) and not NEVER.search(e["title"]) and not blocked(e)), key=lambda e: (-J.order(e), -rank(e), e["date"], e["start_time"]))
+    out = []
+    for per_day in (1, 2, 7):
+        for e in pool:
+            k = SP.key(e["title"], e["venue"])
+            if (len(out) < MOST_SPECIALS and sum(o["date"] == e["date"] for o in out) < per_day and not any(SP.same(k, SP.key(o["title"], o["venue"])) for o in out)
+                    and (J.judge(e)[0] == "special" or not any(SP.same(k, h) for h in had))):  # last week's five come back only for an opening or a last date
+                out.append(e)
+    out.sort(key=pool.index)
+    return [(e, {"id": e["id"]}) for e in out]
+
+
+def past_specials(start):
+    """The shows in the last two weeks' fives."""
+    out = []
+    for f in sorted(x for x in os.listdir(DIR) if x.endswith(".json") and x[:-5] < start)[-2:]:
+        for x in (json.load(open(os.path.join(DIR, f), encoding="utf-8")).get("specials") or {}).get("items") or []:
+            out.append(SP.key(x.get("title") or "", x.get("venue") or ""))
+    return out
+
+
 def check(start=None, today=None):
     """Problems with this week's picks, from today on: something that repeats while something special was available."""
     start = start or WEEK.week_start().isoformat()
@@ -131,6 +169,19 @@ def check(start=None, today=None):
             if better:
                 bad.append("%s %s %r (%s) while %s" % (d, "leads with" if x.get("top") else "picks", x["title"], J.judge(e)[1],
                            "; ".join("%s at %s is %s" % (o["title"], o["venue"], J.judge(o)[0]) for o in better[:3])))
+    block = p.get("specials") or {}
+    for x in block.get("items") or []:
+        e = events.get(x["id"])
+        if not e:
+            bad.append("special %r is not on the calendar" % (x.get("title") or x["id"]))
+        elif J.order(e) < once and not x.get("weekly_ok"):
+            bad.append("special %r is %s" % (x.get("title") or e["title"], J.judge(e)[1]))
+        elif not J.tag(e):
+            bad.append("special %r has no label we can prove" % (x.get("title") or e["title"]))
+        if len(x.get("short") or "") > SHORT:
+            bad.append("special %r: the line is %d characters, %d at most" % (x.get("title") or x["id"], len(x["short"]), SHORT))
+    if len(block.get("items") or []) > MOST_SPECIALS:
+        bad.append("%d specials, %d at most" % (len(block["items"]), MOST_SPECIALS))
     w = p.get("eotw") or {}
     e = events.get(w.get("id"))
     if e and not w.get("weekly_ok") and J.order(e) < good and any(J.order(x) >= good for x in events.values()):
