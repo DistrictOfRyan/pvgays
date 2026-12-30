@@ -4,7 +4,7 @@
  "updated": "2026-12-30",
  "sources": [
   {
-   "label": "Vallarta Pride's date announcement, December 10, 2026 (Instagram)",
+   "label": "Vallarta Pride's date announcement, December 9, 2026 (Instagram)",
    "url": "https://www.instagram.com/p/DgwFPXqI13b/",
    "read": "2026-12-30"
   },
@@ -74,13 +74,33 @@
    "end": "2027-05-31",
    "url": "https://www.eventbrite.com/e/mantamar-vallarta-pride-2027-tickets-1990278646007",
    "organizer": "Mantamar Beach Club",
-   "venue": "Mantamar Beach Club"
+   "venue": "Mantamar Beach Club",
+   "price": "157.34"
   }
  ],
  "dates": {
   "start": "2027-05-24",
   "end": "2027-05-30"
  },
+ "changes": [
+  {
+   "after": "2027-01-31",
+   "what": "Flamboyant Ventures promised its Pride details in January 2027. Read its page before the February 3 post.",
+   "url": "https://flamboyantventures.com/pv-pride-2027/",
+   "en": [
+    [
+     "Dates set, details promised for January",
+     "Dates set"
+    ]
+   ],
+   "es": [
+    [
+     "Con fecha, detalles prometidos para enero",
+     "Fechas confirmadas"
+    ]
+   ]
+  }
+ ],
  "en": {
   "slug": "vallarta-pride-2027",
   "title": "Vallarta Pride 2027: official dates, parade and parties",
@@ -92,7 +112,7 @@
   "blocks": [
    {
     "type": "p",
-    "text": "Vallarta Pride [set the week on December 10, 2026](https://www.instagram.com/p/DgwFPXqI13b/): May 24 to 30, 2027. Some listings still say May 23 to 31, so check anything you book against these dates. The week usually sits right before US Memorial Day, which in 2027 is Monday, May 31. For anyone coming from the United States, that means a long weekend with one day less off work."
+    "text": "Vallarta Pride [set the week on December 9, 2026](https://www.instagram.com/p/DgwFPXqI13b/): May 24 to 30, 2027. Some listings still say May 23 to 31, so check anything you book against these dates. The week usually sits right before US Memorial Day, which in 2027 is Monday, May 31. For anyone coming from the United States, that means a long weekend with one day less off work."
    },
    {
     "type": "p",
@@ -150,7 +170,7 @@
      [
       "[Mantamar Vallarta Pride](https://www.eventbrite.com/e/mantamar-vallarta-pride-2027-tickets-1990278646007)",
       "Thu May 27 to Mon May 31",
-      "On sale: about US$137 to US$240 with fees, no refunds"
+      "On sale: about US$157 to US$240 with fees, no refunds"
      ]
     ]
    },
@@ -174,7 +194,7 @@
      "**Monday:** the Pet Parade at 6pm from Plaza Lázaro Cárdenas, dogs in costume and a Top Dog contest.",
      "**Tuesday:** the free Gay+ Mixer, 6 to 8pm at The Tryst. It's a gentle first night if you came alone.",
      "**Wednesday:** the Pink Dinner at 7pm at The Top Sky Bar, with a ticket.",
-     "**Thursday:** the parade at 4pm and the block party from 6pm. Free HIV and STI tests and vaccines at Lázaro Cárdenas 240, 10am to 2pm and 4 to 8pm.",
+     "**Thursday:** the parade at 4pm and the block party from 6pm. Free HIV and STI tests and vaccines in the Zona Romántica, 10am to 2pm and 4 to 8pm.",
      "**Friday:** the Drag Derby at 4pm on Púlpito street, then the Diversity Gala at 6pm.",
      "**Saturday:** the Pride Games at 8am by Daiquiri Dick's, and a street fair at 6pm in Plaza Lázaro Cárdenas.",
      "**Sunday:** the Rainbow Race at 8am on the Malecón, 350 pesos, and a drag brunch at 11am at The Tryst."
@@ -209,7 +229,7 @@
     "items": [
      {
       "q": "When is Vallarta Pride 2027?",
-      "a": "Monday, May 24 to Sunday, May 30, 2027. Vallarta Pride announced the dates on December 10, 2026."
+      "a": "Monday, May 24 to Sunday, May 30, 2027. Vallarta Pride announced the dates on December 9, 2026."
      },
      {
       "q": "What day is the Vallarta Pride parade in 2027?",
@@ -247,7 +267,7 @@
   "blocks": [
    {
     "type": "p",
-    "text": "Vallarta Pride [fijó la semana el 10 de diciembre de 2026](https://www.instagram.com/p/DgwFPXqI13b/): del 24 al 30 de mayo de 2027. Algunos calendarios todavía dicen del 23 al 31, así que compara lo que reserves con estas fechas. La semana suele caer justo antes del Memorial Day de Estados Unidos, que en 2027 es el lunes 31 de mayo, y por eso llega mucha gente de allá en puente."
+    "text": "Vallarta Pride [fijó la semana el 9 de diciembre de 2026](https://www.instagram.com/p/DgwFPXqI13b/): del 24 al 30 de mayo de 2027. Algunos calendarios todavía dicen del 23 al 31, así que compara lo que reserves con estas fechas. La semana suele caer justo antes del Memorial Day de Estados Unidos, que en 2027 es el lunes 31 de mayo, y por eso llega mucha gente de allá en puente."
    },
    {
     "type": "p",
@@ -300,12 +320,12 @@
      [
       "[Pink Dinner](https://www.gaytravel4u.com/event/puerto-vallarta-gay-pride/)",
       "Mié 26 de mayo, 7:30pm",
-      "En calendario, salón sin confirmar"
+      "En el calendario, salón por confirmar"
      ],
      [
       "[Mantamar Vallarta Pride](https://www.eventbrite.com/e/mantamar-vallarta-pride-2027-tickets-1990278646007)",
       "Jue 27 al lun 31 de mayo",
-      "A la venta: de unos US$137 a US$240 con cargos, sin reembolso"
+      "A la venta: de unos US$157 a US$240 con cargos, sin reembolso"
      ]
     ]
    },
@@ -329,7 +349,7 @@
      "**Lunes:** el desfile de mascotas a las 6pm desde la Plaza Lázaro Cárdenas, con perros disfrazados y un concurso Top Dog.",
      "**Martes:** el Gay+ Mixer, gratis, de 6 a 8pm en The Tryst. Es una primera noche tranquila si vienes por tu cuenta.",
      "**Miércoles:** la Pink Dinner a las 7pm en The Top Sky Bar, con entrada.",
-     "**Jueves:** el desfile a las 4pm y la block party desde las 6pm. Pruebas gratis de VIH e ITS y vacunas en Lázaro Cárdenas 240, de 10am a 2pm y de 4 a 8pm.",
+     "**Jueves:** el desfile a las 4pm y la block party desde las 6pm. Pruebas gratis de VIH e ITS y vacunas en la Zona Romántica, de 10am a 2pm y de 4 a 8pm.",
      "**Viernes:** el Drag Derby a las 4pm en la calle Púlpito y luego la Gala de la Diversidad a las 6pm.",
      "**Sábado:** los Pride Games a las 8am junto a Daiquiri Dick's y una kermés a las 6pm en la Plaza Lázaro Cárdenas.",
      "**Domingo:** la Rainbow Race a las 8am en el Malecón, 350 pesos, y un drag brunch a las 11am en The Tryst."
@@ -364,7 +384,7 @@
     "items": [
      {
       "q": "¿Cuándo es Vallarta Pride 2027?",
-      "a": "Del lunes 24 al domingo 30 de mayo de 2027. Vallarta Pride anunció las fechas el 10 de diciembre de 2026."
+      "a": "Del lunes 24 al domingo 30 de mayo de 2027. Vallarta Pride anunció las fechas el 9 de diciembre de 2026."
      },
      {
       "q": "¿Qué día es el desfile de Vallarta Pride 2027?",

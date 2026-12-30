@@ -1,0 +1,581 @@
+{
+ "about": "Posts about the big weeks of the year. They take the Wednesday town-news slot, and run daily only while a festival is on. A row posts only when its status is ready, 'approved' holds the owner's yes, and 'checked' is recent enough: it is the day the guide's sources were last read again for that row (within 7 days of the post, 3 for a festival day's, and after any date in the guide's 'changes' that has passed by then). After a new check, draw the post again. 'sub' is the line under the cover's title and 'caption' is written by hand; a festival day's caption writes itself. tools/big_events.py --check reads this file.",
+ "posts": [
+  {
+   "id": "2027-01-06-bear-which",
+   "date": "2027-01-06",
+   "time": "09:00",
+   "event": "bear-week-2027",
+   "kind": "choose",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Which Bear Week is yours?",
+    "es": "¿Cuál Semana del Oso es la tuya?"
+   },
+   "sub": {
+    "en": "Seven organizers, ten days, and no pass that covers them all. Pick yours before you pay.",
+    "es": "Siete organizadores, diez días y ningún pase que sirva para todo. Elige el tuyo antes de pagar."
+   },
+   "caption": {
+    "en": "Tummy Tuesday is January 26, 4 to 6pm at Diablos & Daddies, and you don't need a ticket.\nAre you coming for one party or all ten days?\n\nBear Week in Puerto Vallarta runs January 22 to 31 with seven organizers, and each one sells its own tickets. The slides sort them by how you'd pay, for the whole week or party by party, with the dates, the places and the prices we could confirm.\n\nThe whole week, day by day: pvgays.com/guides/bear-week-2027-puerto-vallarta",
+    "es": "Tummy Tuesday es el martes 26 de enero, de 4 a 6pm en Diablos & Daddies, y no necesitas boleto.\n¿Vienes a una sola fiesta o a los diez días?\n\nLa Semana del Oso en Puerto Vallarta va del 22 al 31 de enero, con siete organizadores, y cada uno vende sus propios boletos. En las láminas están ordenados por cómo se paga, por toda la semana o fiesta por fiesta, con las fechas, los lugares y los precios que pudimos confirmar.\n\nToda la semana, día por día: pvgays.com/es/guias/semana-del-oso-2027-puerto-vallarta"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Seven organizers and no shared pass. Bearadise prices go up after January 10."
+  },
+  {
+   "id": "2027-01-13-bear-djs",
+   "date": "2027-01-13",
+   "time": "09:00",
+   "event": "bear-week-2027",
+   "kind": "who",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Who's playing Bear Week",
+    "es": "Quién toca en la Semana del Oso"
+   },
+   "sub": {
+    "en": "Mantamar's 16 DJs, who's at the Eagle each night, and the names at BeefDip's parties.",
+    "es": "Los 16 DJs de Mantamar, quién toca cada noche en el Eagle y los nombres de las fiestas de BeefDip."
+   },
+   "caption": {
+    "en": "Grammy winner Tracy Young plays the White Party at CC Slaughters on Wednesday, January 27, from 10pm.\nWhich DJ are you going for?\n\nThe slides have Mantamar's 16 DJs, who's at the Eagle each night, and the names at BeefDip's parties. Mantamar hasn't said who plays which day, so wait for that before you plan a trip around one name.\n\nThe whole week, day by day: pvgays.com/guides/bear-week-2027-puerto-vallarta",
+    "es": "Tracy Young, ganadora del Grammy, toca en la White Party de CC Slaughters el miércoles 27 de enero, desde las 10pm.\n¿A qué DJ no te quieres perder?\n\nEn las láminas están los 16 DJs de Mantamar, quién toca cada noche en el Eagle y los nombres de las fiestas de BeefDip. Mantamar todavía no dice quién toca qué día, así que espera ese dato antes de armar el viaje por un solo nombre.\n\nToda la semana, día por día: pvgays.com/es/guias/semana-del-oso-2027-puerto-vallarta"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Sixteen DJs at Mantamar and a different one each night at BeefDip."
+  },
+  {
+   "id": "2027-01-20-bear-days",
+   "date": "2027-01-20",
+   "time": "09:00",
+   "event": "bear-week-2027",
+   "kind": "days",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Bear Week, day by day",
+    "es": "La Semana del Oso, día por día"
+   },
+   "sub": {
+    "en": "What's on each day, when and where, from the first pool party to the closing night.",
+    "es": "Qué hay cada día, a qué hora y dónde, desde la primera pool party hasta la fiesta de cierre."
+   },
+   "caption": {
+    "en": "Bear Week opens Friday, January 22 at 1pm with Bearadise's welcome pool party at Cheeky.\nWhat day do you land?\n\nThe slides go day by day through Sunday the 31st, with the hours and places the organizers have confirmed. Thursday the 28th is the fullest, so if you can only be here one day, look at that slide first.\n\nThe whole week, with prices: pvgays.com/guides/bear-week-2027-puerto-vallarta",
+    "es": "La Semana del Oso abre el viernes 22 de enero a la 1pm con la pool party de bienvenida de Bearadise en Cheeky.\n¿Qué día llegas?\n\nLas láminas van día por día hasta el domingo 31, con los horarios y lugares que ya confirmaron los organizadores. El jueves 28 es el día más lleno, así que si solo puedes venir una vez, empieza por esa lámina.\n\nToda la semana, con precios: pvgays.com/es/guias/semana-del-oso-2027-puerto-vallarta"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Two days before the first party, the one to save."
+  },
+  {
+   "id": "2027-01-22-bear-today",
+   "date": "2027-01-22",
+   "time": "08:30",
+   "event": "bear-week-2027",
+   "kind": "today",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Today at Bear Week",
+    "es": "Hoy en la Semana del Oso"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Every party that day, with hour, place and price."
+  },
+  {
+   "id": "2027-01-23-bear-today",
+   "date": "2027-01-23",
+   "time": "08:30",
+   "event": "bear-week-2027",
+   "kind": "today",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Today at Bear Week",
+    "es": "Hoy en la Semana del Oso"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Every party that day, with hour, place and price."
+  },
+  {
+   "id": "2027-01-24-bear-today",
+   "date": "2027-01-24",
+   "time": "08:30",
+   "event": "bear-week-2027",
+   "kind": "today",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Today at Bear Week",
+    "es": "Hoy en la Semana del Oso"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Every party that day, with hour, place and price."
+  },
+  {
+   "id": "2027-01-25-bear-today",
+   "date": "2027-01-25",
+   "time": "08:30",
+   "event": "bear-week-2027",
+   "kind": "today",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Today at Bear Week",
+    "es": "Hoy en la Semana del Oso"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Every party that day, with hour, place and price."
+  },
+  {
+   "id": "2027-01-26-bear-today",
+   "date": "2027-01-26",
+   "time": "08:30",
+   "event": "bear-week-2027",
+   "kind": "today",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Today at Bear Week",
+    "es": "Hoy en la Semana del Oso"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Every party that day, with hour, place and price."
+  },
+  {
+   "id": "2027-01-27-bear-today",
+   "date": "2027-01-27",
+   "time": "08:30",
+   "event": "bear-week-2027",
+   "kind": "today",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Today at Bear Week",
+    "es": "Hoy en la Semana del Oso"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Every party that day, with hour, place and price."
+  },
+  {
+   "id": "2027-01-28-bear-today",
+   "date": "2027-01-28",
+   "time": "08:30",
+   "event": "bear-week-2027",
+   "kind": "today",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Today at Bear Week",
+    "es": "Hoy en la Semana del Oso"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Every party that day, with hour, place and price."
+  },
+  {
+   "id": "2027-01-29-bear-today",
+   "date": "2027-01-29",
+   "time": "08:30",
+   "event": "bear-week-2027",
+   "kind": "today",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Today at Bear Week",
+    "es": "Hoy en la Semana del Oso"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Every party that day, with hour, place and price."
+  },
+  {
+   "id": "2027-01-30-bear-today",
+   "date": "2027-01-30",
+   "time": "08:30",
+   "event": "bear-week-2027",
+   "kind": "today",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Today at Bear Week",
+    "es": "Hoy en la Semana del Oso"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Every party that day, with hour, place and price."
+  },
+  {
+   "id": "2027-01-31-bear-today",
+   "date": "2027-01-31",
+   "time": "08:30",
+   "event": "bear-week-2027",
+   "kind": "today",
+   "guide": "bear-week-2027",
+   "title": {
+    "en": "Today at Bear Week",
+    "es": "Hoy en la Semana del Oso"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Every party that day, with hour, place and price."
+  },
+  {
+   "id": "2027-02-03-pride-dates",
+   "date": "2027-02-03",
+   "time": "09:00",
+   "event": "vallarta-pride-2027",
+   "kind": "news",
+   "guide": "pride-2027",
+   "title": {
+    "en": "Pride is May 24 to 30",
+    "es": "Pride es del 24 al 30 de mayo"
+   },
+   "sub": {
+    "en": "The dates are official and the program isn't out yet. Here's what's already set, and which nights to book.",
+    "es": "Las fechas ya son oficiales, pero el programa todavía no sale. Aquí va lo que ya tiene día y qué noches conviene apartar."
+   },
+   "caption": {
+    "en": "The PV Pride Pet Parade already has its date: Monday, May 24 at 6pm.\nWhat would your dog wear?\n\nVallarta Pride is May 24 to 30 this year, and those dates are official. The program isn't out yet, so the slides have what's already set, how last year's week went day by day, and which nights to book.\n\nDates, parade and parties: pvgays.com/guides/vallarta-pride-2027",
+    "es": "El PV Pride Pet Parade, el desfile de mascotas, ya tiene fecha: lunes 24 de mayo a las 6pm.\n¿De qué iría disfrazado tu perro?\n\nVallarta Pride es del 24 al 30 de mayo de este año y las fechas ya son oficiales. El programa todavía no sale, así que en las láminas está lo que ya tiene día, cómo fue la semana del año pasado y qué noches conviene apartar.\n\nFechas, desfile y fiestas: pvgays.com/es/guias/vallarta-pride-2027"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Official dates, and what is already on sale."
+  },
+  {
+   "id": "2027-02-17-carnaval",
+   "date": "2027-02-17",
+   "time": "09:00",
+   "event": "carnaval",
+   "kind": "town",
+   "guide": null,
+   "title": {
+    "en": "Carnaval in Vallarta",
+    "es": "Carnaval en Vallarta"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-02-10",
+   "needs": "the city's 2027 dates; if they aren't out by February 10, this one is dropped"
+  },
+  {
+   "id": "2027-02-24-fairyland",
+   "date": "2027-02-24",
+   "time": "09:00",
+   "event": "fairyland-music-festival-2027",
+   "kind": "one",
+   "guide": null,
+   "title": {
+    "en": "Fairyland is two weeks away",
+    "es": "Fairyland es en dos semanas"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-02-17",
+   "needs": "the lineup by day and the current price"
+  },
+  {
+   "id": "2027-03-10-holy-week",
+   "date": "2027-03-10",
+   "time": "09:00",
+   "event": "holy-week-2027",
+   "kind": "town",
+   "guide": null,
+   "title": {
+    "en": "Holy Week: what fills up, and when",
+    "es": "Semana Santa: qué se llena y cuándo"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-03-03",
+   "needs": "this year's street closures and the gay parties for March 24 to 28"
+  },
+  {
+   "id": "2027-04-21-pride-month",
+   "date": "2027-04-21",
+   "time": "09:00",
+   "event": "vallarta-pride-2027",
+   "kind": "news",
+   "guide": "pride-2027",
+   "title": {
+    "en": "Pride is a month away",
+    "es": "Falta un mes para Pride"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-04-14",
+   "needs": "which parties have gone on sale, and whether the parade day is out"
+  },
+  {
+   "id": "2027-05-12-pride-djs",
+   "date": "2027-05-12",
+   "time": "09:00",
+   "event": "vallarta-pride-2027",
+   "kind": "who",
+   "guide": "pride-2027",
+   "title": {
+    "en": "Who's playing Pride",
+    "es": "Quién toca en Pride"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-05-05",
+   "needs": "lineups from Mantamar, Industry and the block party"
+  },
+  {
+   "id": "2027-05-19-pride-days",
+   "date": "2027-05-19",
+   "time": "09:00",
+   "event": "vallarta-pride-2027",
+   "kind": "days",
+   "guide": "pride-2027",
+   "title": {
+    "en": "Pride, day by day",
+    "es": "Pride, día por día"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-05-16",
+   "needs": "the official program, usually out in the last ten days"
+  },
+  {
+   "id": "2027-05-24-pride-today",
+   "date": "2027-05-24",
+   "time": "08:30",
+   "event": "vallarta-pride-2027",
+   "kind": "today",
+   "guide": "pride-2027",
+   "title": {
+    "en": "Today at Pride",
+    "es": "Hoy en Pride"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-05-20",
+   "needs": "the official program"
+  },
+  {
+   "id": "2027-05-25-pride-today",
+   "date": "2027-05-25",
+   "time": "08:30",
+   "event": "vallarta-pride-2027",
+   "kind": "today",
+   "guide": "pride-2027",
+   "title": {
+    "en": "Today at Pride",
+    "es": "Hoy en Pride"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-05-20",
+   "needs": "the official program"
+  },
+  {
+   "id": "2027-05-26-pride-today",
+   "date": "2027-05-26",
+   "time": "08:30",
+   "event": "vallarta-pride-2027",
+   "kind": "today",
+   "guide": "pride-2027",
+   "title": {
+    "en": "Today at Pride",
+    "es": "Hoy en Pride"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-05-20",
+   "needs": "the official program"
+  },
+  {
+   "id": "2027-05-27-pride-today",
+   "date": "2027-05-27",
+   "time": "08:30",
+   "event": "vallarta-pride-2027",
+   "kind": "today",
+   "guide": "pride-2027",
+   "title": {
+    "en": "Today at Pride",
+    "es": "Hoy en Pride"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-05-20",
+   "needs": "the official program"
+  },
+  {
+   "id": "2027-05-28-pride-today",
+   "date": "2027-05-28",
+   "time": "08:30",
+   "event": "vallarta-pride-2027",
+   "kind": "today",
+   "guide": "pride-2027",
+   "title": {
+    "en": "Today at Pride",
+    "es": "Hoy en Pride"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-05-20",
+   "needs": "the official program"
+  },
+  {
+   "id": "2027-05-29-pride-today",
+   "date": "2027-05-29",
+   "time": "08:30",
+   "event": "vallarta-pride-2027",
+   "kind": "today",
+   "guide": "pride-2027",
+   "title": {
+    "en": "Today at Pride",
+    "es": "Hoy en Pride"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-05-20",
+   "needs": "the official program"
+  },
+  {
+   "id": "2027-05-30-pride-today",
+   "date": "2027-05-30",
+   "time": "08:30",
+   "event": "vallarta-pride-2027",
+   "kind": "today",
+   "guide": "pride-2027",
+   "title": {
+    "en": "Today at Pride",
+    "es": "Hoy en Pride"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-05-20",
+   "needs": "the official program"
+  },
+  {
+   "id": "2027-09-08-grito",
+   "date": "2027-09-08",
+   "time": "09:00",
+   "event": "independence-day-2027",
+   "kind": "town",
+   "guide": null,
+   "title": {
+    "en": "The Grito, and where to stand",
+    "es": "El Grito y dónde pararse"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-09-01",
+   "needs": "the city's program for September 15"
+  },
+  {
+   "id": "2027-10-13-halloween",
+   "date": "2027-10-13",
+   "time": "09:00",
+   "event": "halloween-and-dia-de-muertos-puerto-vallarta-2027",
+   "kind": "choose",
+   "guide": null,
+   "title": {
+    "en": "Halloween and Day of the Dead, in order",
+    "es": "Halloween y Día de Muertos, en orden"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-10-06",
+   "needs": "a guide page, the city's Day of the Dead program, and the bars' contests"
+  },
+  {
+   "id": "2027-10-27-halloween-days",
+   "date": "2027-10-27",
+   "time": "09:00",
+   "event": "halloween-and-dia-de-muertos-puerto-vallarta-2027",
+   "kind": "days",
+   "guide": null,
+   "title": {
+    "en": "Halloween week, day by day",
+    "es": "La semana de Halloween, día por día"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-10-24",
+   "needs": "the same, checked again; the Atlantis ship is in port November 2 until 1am"
+  },
+  {
+   "id": "2027-11-17-thanksgiving",
+   "date": "2027-11-17",
+   "time": "09:00",
+   "event": "thanksgiving-circuit-weekend-2027-industry-and-mantamar",
+   "kind": "news",
+   "guide": null,
+   "title": {
+    "en": "Thanksgiving weekend is the 25th",
+    "es": "Thanksgiving es el 25"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-11-10",
+   "needs": "passes and DJs from Industry, Mantamar and Bearadise"
+  },
+  {
+   "id": "2027-12-01-new-year-which",
+   "date": "2027-12-01",
+   "time": "09:00",
+   "event": "new-years-2028",
+   "kind": "choose",
+   "guide": null,
+   "title": {
+    "en": "Which New Year's Eve is yours?",
+    "es": "¿Cuál Año Nuevo es el tuyo?"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-11-24",
+   "needs": "a 2027 guide page with every party and price"
+  },
+  {
+   "id": "2027-12-08-guadalupe",
+   "date": "2027-12-08",
+   "time": "09:00",
+   "event": "guadalupe-2027",
+   "kind": "town",
+   "guide": null,
+   "title": {
+    "en": "The Guadalupe processions, night by night",
+    "es": "Las peregrinaciones, noche por noche"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-12-01",
+   "needs": "this year's procession calendar and street closures"
+  },
+  {
+   "id": "2027-12-29-new-year-days",
+   "date": "2027-12-29",
+   "time": "09:00",
+   "event": "new-years-2028",
+   "kind": "days",
+   "guide": null,
+   "title": {
+    "en": "New Year's, day by day",
+    "es": "Año Nuevo, día por día"
+   },
+   "status": "planned",
+   "approved": "",
+   "write_by": "2027-12-26",
+   "needs": "what has sold out"
+  }
+ ]
+}
