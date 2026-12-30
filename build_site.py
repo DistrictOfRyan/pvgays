@@ -621,7 +621,7 @@ def main():
                        f"duplicates get caught. The directory draws on {len(sources)} sources, from venue sites to the "
                        f"community center's own pages."),
         "today": TODAY.isoformat(),
-        "specials": [e["id"] for e, _ in PK.specials(PF, raw, judge) if e["id"] in wev],
+        "specials": [{"id": e["id"], "t": x.get("title") or "", "v": x.get("venue") or ""} for e, x in PK.specials(PF, raw, judge) if e["id"] in wev],
         "day_picks": {d: [{"id": p["id"], "title": accent(p.get("title") or ""), "pitch": p.get("pitch"), "top": bool(p.get("top"))} for p in rows]
                       for d, rows in (PF.get("days") or {}).items()},
         "feed_names": {"gayguidevallarta.com": "GayGuide Vallarta", "gaypv.com": "GayPV", "showmepv.com": "ShowMe PV",

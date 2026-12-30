@@ -459,15 +459,18 @@
   const rowOf = (e, extra) => `<li>${timeBox(e.time_label)}<div><a class="tt" href="${esc(e.url || linkOf(e))}" target="_blank" rel="noopener">${esc(e.name || nameOf(e))}</a>
     <span class="tv">${esc(e.venue)}${extra ? ` · <i>${extra}</i>` : ""}</span></div>${svBtn(e.id, e.name || nameOf(e))}</li>`;
 
-  /* first thing on the page: what is on this week that isn't on every week, best first, each with why */
+  /* first thing on the page: what is on this week that isn't on every week, by day, each with why. The weekday leads each
+     row, and a midnight show says so in words: "12:00 AM, Friday 1" reads as Thursday night (2026-12-30) */
+  const clock = (label) => ({ midnight: t("midnight", "12 noche"), noon: t("noon", "mediodía") })[String(label || "").toLowerCase()] || label || "";
   function specials() {
     const box = $("#specials"); if (!box) return;
-    const rows = (CONFIG.specials || []).map((id) => wById[id]).filter((e) => e && e.date >= T_NOW);
+    const rows = (CONFIG.specials || []).map((x) => ({ x, e: wById[x.id] })).filter((r) => r.e && r.e.date >= T_NOW)
+      .sort((a, b) => a.e.date.localeCompare(b.e.date) || sortKey(a.e.start_time).localeCompare(sortKey(b.e.start_time)));
     if (!rows.length) { box.innerHTML = ""; box.style.minHeight = 0; return; }
-    box.innerHTML = `<div class="tn ff"><div class="tn-h"><b>${t("Not every week", "No pasa cada semana")}</b></div><ul class="el">${rows.map((e) => {
-      const d = parseISO(e.date);
-      return `<li>${timeBox(e.time_label)}<div><span class="tv"><i>${esc([e.why, `${ES ? dowOf(d).toLowerCase() : dowOf(d)} ${d.getUTCDate()}`].filter(Boolean).join(" · "))}</i></span><a class="tt" href="${esc(linkOf(e))}" target="_blank" rel="noopener">${esc(nameOf(e))}</a>
-        <span class="tv">${esc(e.venue)}</span></div>${svBtn(e.id, nameOf(e))}</li>`; }).join("")}</ul></div>`;
+    box.innerHTML = `<div class="tn ff"><div class="tn-h"><b>${t("Special this week", "Lo especial de la semana")}</b></div><ul class="el sp">${rows.map(({ x, e }) => {
+      const d = parseISO(e.date), name = ES ? nameOf(e) : x.t || nameOf(e);
+      return `<li><div class="tm"><b>${esc(dowOf(d).slice(0, 3))}</b><small>${esc(clock(e.time_label))}</small></div><div><a class="tt" href="${esc(linkOf(e))}" target="_blank" rel="noopener">${esc(name)}</a>
+        <span class="tv">${[e.why ? `<i>${esc(e.why)}</i>` : "", esc(x.v || e.venue)].filter(Boolean).join(" · ")}</span></div>${svBtn(e.id, name)}</li>`; }).join("")}</ul></div>`;
   }
 
   /* then tonight: what you saved, then tonight's specials and our picks, then the queerest things still to start */

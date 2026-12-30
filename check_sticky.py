@@ -103,8 +103,9 @@ def t_tonight(b, base):
                 late = [x for x in ids if by[x]["date"] == d and int(by[x]["start_time"][:2]) >= 6 and int(by[x]["start_time"][:2]) * 60 + int(by[x]["start_time"][3:]) < now - 45]
                 ok(len(ids) >= 1 and not late and all(by[x]["date"] >= d for x in ids), "%s %s %s: %d things still to come, none already over" % (lang, d, hh, len(ids)))
                 if hh == "11:00":
-                    box = p.evaluate("() => { const r = document.querySelectorAll('#tonight .el li')[0].getBoundingClientRect(); return r.bottom }")
-                    ok(box <= 844, "%s %s first event sits on the first phone screen (ends at %d of 844px)" % (lang, d, box))
+                    # the week's specials come first since 2026-12-30, so the first screen must show one of them AND where tonight starts
+                    first, head = p.evaluate("() => ['#specials .el li,#tonight .el li', '#tonight .tn-h'].map(s => document.querySelector(s).getBoundingClientRect().bottom)")
+                    ok(first <= 844 and head <= 844, "%s %s an event and the Tonight heading are on the first phone screen (they end at %d and %d of 844px)" % (lang, d, first, head))
                 p.close()
         v.ctx.close()
 

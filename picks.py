@@ -112,7 +112,7 @@ def past_tops(start):
 
 MOST_SPECIALS, FEWEST, SHORT, PER_VENUE = 5, 3, 62, 2
 # Names short enough for a slide or a video.
-VENUES = {"The Palm Cabaret and Bar": "The Palm Cabaret", "STUDS Bear & Leather Bar": "Studs", "Eagle Puerto Vallarta": "The Eagle",
+VENUES = {"The Palm Cabaret and Bar": "The Palm Cabaret", "The Tryst Puerto Vallarta": "The Tryst", "STUDS Bear & Leather Bar": "Studs", "Eagle Puerto Vallarta": "The Eagle",
           "The Red Door Bar PV": "Red Door", "Vallarta Yacht Rentals, the Esplanade": "Vallarta Yacht Rentals"}
 DAY_EN = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
 DAY_ES = "lunes martes mi\u00e9rcoles jueves viernes s\u00e1bado domingo".split()

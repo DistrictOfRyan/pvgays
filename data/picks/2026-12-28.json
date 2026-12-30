@@ -193,18 +193,32 @@
  },
  "specials": {
   "hook": [
-   "Shangela",
-   "last date",
+   "Music of the Night",
+   "only",
    "Wednesday"
   ],
-  "hook_es": "Shangela, última fecha a la venta el miércoles",
+  "hook_es": "Solo una noche: Music of the Night, miércoles",
   "items": [
+   {
+    "id": "2026-12-30-20-00-teatro-vallarta-cellovoci-music-of-the-night",
+    "title": "Music of the Night",
+    "venue": "Teatro Vallarta",
+    "short": "A live orchestra, hosted by drag star Sutton Lee Seymour",
+    "short_es": "Orquesta en vivo, con la drag Sutton Lee Seymour"
+   },
    {
     "id": "2026-12-30-21-00-the-palm-cabaret-and-bar-shangela-in-star-struck",
     "title": "Shangela: Star Struck",
     "venue": "The Palm Cabaret",
     "short": "Two shows on December 30, at 9pm and 10:30pm",
     "short_es": "Dos funciones el 30 de diciembre, 9pm y 10:30pm"
+   },
+   {
+    "id": "2026-12-31-21-00-the-tryst-puerto-vallarta-new-years-eve-at-the-tryst-puerto-vallarta-with",
+    "title": "NYE with Countess Luann",
+    "venue": "The Tryst",
+    "short": "DJ Mascfish and fireworks, nine floors up. $100 USD",
+    "short_es": "DJ Mascfish y fuegos artificiales en la azotea. $100 USD"
    },
    {
     "id": "2027-01-01-00-00-cc-slaughter-s-cattriona-winner-of-la-mas-draga",
@@ -214,25 +228,11 @@
     "short_es": "Ganadora de la temporada 6 de La Más Draga, a medianoche"
    },
    {
-    "id": "2026-12-31-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val",
-    "title": "Metamorphosis",
-    "venue": "Industry Night Club PV",
-    "short": "New Year's Eve with DJs Ivan Guzman and Luis Vazquez",
-    "short_es": "Año Nuevo con los DJs Ivan Guzman y Luis Vazquez"
-   },
-   {
     "id": "2027-01-03-19-00-coco-cabaret-tina-burner-for-the-gays-an-honorable-discharge",
     "title": "Tina Burner: For the Gays",
     "venue": "Coco Cabaret",
     "short": "Live parodies, costume changes and camp comedy",
     "short_es": "Parodias en vivo, cambios de vestuario y comedia"
-   },
-   {
-    "id": "2026-12-31-21-00-coco-cabaret-new-years-eve-with-levi-kreis",
-    "title": "New Year's Eve with Levi Kreis",
-    "venue": "Coco Cabaret",
-    "short": "Tony winner Levi Kreis sings and plays piano",
-    "short_es": "Levi Kreis, ganador del Tony, canta y toca el piano"
    }
   ]
  }
