@@ -155,19 +155,25 @@ def wait_minutes(now=None):
     return min(43200, max(0, int((up - (now or dt.datetime.now(WK.PV_TZ))).total_seconds() // 60) - 3))
 
 
+def clear_files(folder):
+    """Last week's slides go, folders stay: cards/events/ holds the big events' own slideshows, and removing a folder as if it were a
+    file would have stopped the publish of January 10, 2027 halfway (found in a rehearsal on 2026-12-30)."""
+    for f in os.listdir(folder):
+        if os.path.isfile(os.path.join(folder, f)):
+            os.remove(os.path.join(folder, f))
+
+
 def publish():
     # the cards live in docs/cards/ so the site can show this week's deck; PNGs only, the HTML stays local
     dst = os.path.join(HERE, "docs", "cards")
     os.makedirs(dst, exist_ok=True)
-    for f in os.listdir(dst):
-        os.remove(os.path.join(dst, f))
+    clear_files(dst)
     for f in sorted(os.listdir(os.path.join(HERE, "cards"))):
         if f.startswith("pv-gays-0") and f.endswith(".png"):
             shutil.copy2(os.path.join(HERE, "cards", f), dst)
     dst_es = os.path.join(HERE, "docs", "es", "cards")  # the Spanish set, shown on /es/
     os.makedirs(dst_es, exist_ok=True)
-    for f in os.listdir(dst_es):
-        os.remove(os.path.join(dst_es, f))
+    clear_files(dst_es)
     for f in sorted(os.listdir(os.path.join(HERE, "cards", "es"))):
         if f.startswith("pv-gays-0") and f.endswith(".png"):
             shutil.copy2(os.path.join(HERE, "cards", "es", f), dst_es)
