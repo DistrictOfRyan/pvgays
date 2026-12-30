@@ -316,7 +316,7 @@
   const guess = (ws) => ws.length ? venOrder.find((k) => ws.every((w) => k.split(" ").some((v) => near(w, v)))) : "";
   function setVenue(k, quiet) {
     wVen = VEN[k] ? k : ""; $("#wven").value = wVen;
-    if (wVen) { $("#wq").value = ""; $("#wmin").value = "0"; setCat(""); wDay = ""; if (!quiet) track("pick_venue", { venue: VEN[k].name }); }
+    if (wVen) { $("#wq").value = ""; $("#wmin").value = "0"; setCat(""); wDay = ""; if (!quiet) track("pick_venue", { venue: VEN[k].name, search_term: VEN[k].name }); }
     else wDay = (today || days[0]).iso;
     try { const u = new URL(location.href); wVen ? u.searchParams.set("venue", wVen.replace(/ +/g, "-")) : u.searchParams.delete("venue"); history.replaceState(null, "", u); } catch (_) { /* the link is a nicety */ }
     filterWeek();
@@ -413,6 +413,15 @@
     if (ev.target.closest("#wvenclear")) { setVenue(""); $("#wven").focus({ preventScroll: true }); }
   });
   $("#wq").addEventListener("input", () => { if (wVen && $("#wq").value) { setVenue(""); } });  // a search covers every venue
+  // What people look for, and what we don't have. Only the words, two seconds after they stop typing,
+  // and nothing that looks like an email or a phone number.
+  const noteSearch = (box, found) => { let wait, last = ""; $(box).addEventListener("input", () => { clearTimeout(wait); wait = setTimeout(() => {
+    const s = $(box).value.trim().toLowerCase().slice(0, 40);
+    if (s.length < 3 || s === last || /@|\d{4}/.test(s)) return;
+    last = s; track(found() ? "site_search" : "search_none", { search_term: s });
+  }, 2000); }); };
+  noteSearch("#wq", () => $("#wnone").hidden);
+  noteSearch("#q", () => !$("#grid .empty"));
   $("#wq").addEventListener("input", filterWeek);  // typing; "change" on blur only re-ran the same filter
   ["input", "change"].forEach((ev) => $("#wmin").addEventListener(ev, filterWeek));
   filterWeek();
