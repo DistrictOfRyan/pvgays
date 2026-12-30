@@ -614,6 +614,8 @@ def build_page(c):
             e["hh"] = {"window": e["hh"].get("window_es") or e["hh"]["window"], "deal": tr(e["hh"].get("deal", ""))}
         if e.get("note"):
             e["note"] = fix_es(title_es(e["note"], TT))
+        if e.get("why_es"):
+            e["why"] = e.pop("why_es")
         e.pop("line", None)  # the Spanish row gets the line written in Spanish, never the English one
         if e.get("line_es"):
             e["line"] = fix_es(gloss_es(e.pop("line_es"), mid=True))

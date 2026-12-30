@@ -258,7 +258,7 @@
     agendaHTML += `<div class="agenda-day" data-day="${iso}" data-dow="${DOW[i]}"><h3><span class="hd">${DOW[i]} <small>${dayMonth(d)}</small></span><span class="n" data-total="${rows.length}">${rows.length} ${t("events", "eventos")}</span></h3>`;
     // strongest first: the day's hand picks, then nights out before services, then seahorses, then time
     const pickIds = new Set(((CONFIG.day_picks || {})[iso] || []).map((p) => p.id));
-    const strength = (x, y) => (!!y.pick - !!x.pick) || (pickIds.has(y.id) - pickIds.has(x.id)) || (!!x.service - !!y.service) ||
+    const strength = (x, y) => (!!y.pick - !!x.pick) || ((y.tier === 2) - (x.tier === 2)) || (pickIds.has(y.id) - pickIds.has(x.id)) || (!!x.service - !!y.service) ||
       y.score - x.score || sortKey(x.start_time).localeCompare(sortKey(y.start_time));
     const dayRank = new Map(rows.slice().sort(strength).map((e, k) => [e.id, k]));
     const groups = new Map();
@@ -278,7 +278,7 @@
   function renderPicks(show) {
     const box = $("#daypicks");
     const rows = show ? ((CONFIG.day_picks || {})[wDay] || []).map((p) => ({ p, e: wById[p.id] })).filter((x) => x.e)
-      .sort((a, b) => sortKey(a.e.start_time).localeCompare(sortKey(b.e.start_time))) : [];  // same clock as the list below
+      .sort((a, b) => b.e.tier - a.e.tier || sortKey(a.e.start_time).localeCompare(sortKey(b.e.start_time))) : [];  // specials first, then the clock
     if (!rows.length) { box.hidden = true; box.innerHTML = ""; return; }
     const d = parseISO(wDay), n = WEEK.filter((e) => e.date === wDay).length;
     box.hidden = false;
@@ -288,7 +288,7 @@
         const link = e.url || e.sources[0];
         return `<article class="dpick${p.top ? " top" : ""}">${p.top ? `<span class="tag">${t("Top pick", "El favorito")}</span>` : ""}
           <div class="hd">${timeBox(e.time_label)}<span class="n">${String(k + 1).padStart(2, "0")}</span></div>
-          <h4><a href="${esc(link)}" target="_blank" rel="noopener">${titled(p.title || splitTitle(e.title, e.venue)[0])}</a>${e.men_only ? ` <span class="mo">${t("Men only", "Solo hombres")}</span>` : ""}</h4>
+          ${e.why ? `<div class="why w${e.tier}">${esc(e.why)}</div>` : ""}<h4><a href="${esc(link)}" target="_blank" rel="noopener">${titled(p.title || splitTitle(e.title, e.venue)[0])}</a>${e.men_only ? ` <span class="mo">${t("Men only", "Solo hombres")}</span>` : ""}</h4>
           ${where ? `<div class="vn">${esc(where)}</div>` : ""}<p>${esc(p.pitch || brief(e.description, 200))}</p>
           <div class="bot">${seahorses(e.score, e.score_reason)}${srcLinks([link], 1)}</div>
           <div class="axs">${svBtn(e.id, p.title || e.title)}<button type="button" class="ax" data-cal="${esc(e.id)}">${t("Calendar", "Calendario")}</button><button type="button" class="ax" data-sh="${esc(e.id)}">${t("Send to a friend", "Mandar a alguien")}</button></div></article>`;
@@ -459,21 +459,32 @@
   const rowOf = (e, extra) => `<li>${timeBox(e.time_label)}<div><a class="tt" href="${esc(e.url || linkOf(e))}" target="_blank" rel="noopener">${esc(e.name || nameOf(e))}</a>
     <span class="tv">${esc(e.venue)}${extra ? ` · <i>${extra}</i>` : ""}</span></div>${svBtn(e.id, e.name || nameOf(e))}</li>`;
 
-  /* tonight, first thing on the page: what you saved, then our picks, then the queerest things still to start */
+  /* first thing on the page: what is on this week that isn't on every week, best first, each with why */
+  function specials() {
+    const box = $("#specials"); if (!box) return;
+    const rows = (CONFIG.specials || []).map((id) => wById[id]).filter((e) => e && e.date >= T_NOW);
+    if (!rows.length) { box.innerHTML = ""; box.style.minHeight = 0; return; }
+    box.innerHTML = `<div class="tn ff"><div class="tn-h"><b>${t("Not every week", "No pasa cada semana")}</b></div><ul class="el">${rows.map((e) => {
+      const d = parseISO(e.date);
+      return `<li>${timeBox(e.time_label)}<div><span class="tv"><i>${esc([e.why, `${ES ? dowOf(d).toLowerCase() : dowOf(d)} ${d.getUTCDate()}`].filter(Boolean).join(" · "))}</i></span><a class="tt" href="${esc(linkOf(e))}" target="_blank" rel="noopener">${esc(nameOf(e))}</a>
+        <span class="tv">${esc(e.venue)}</span></div>${svBtn(e.id, nameOf(e))}</li>`; }).join("")}</ul></div>`;
+  }
+
+  /* then tonight: what you saved, then tonight's specials and our picks, then the queerest things still to start */
   function tonight() {
     const box = $("#tonight"); if (!box) return;
     if (T_NOW > W6) { box.innerHTML = `<div class="tn"><p class="tn-m">${t("The new week goes up Sunday evening.", "La nueva semana se publica el domingo por la noche.")}</p></div>`; return; }
     const now = nowMin();
     const pickList = (iso, from) => {
       const pk = Object.fromEntries(((CONFIG.day_picks || {})[iso] || []).map((p) => [p.id, p.top ? 2 : 1]));
-      const all = WEEK.filter((e) => e.date === iso && !e.service && startMin(e) != null && startMin(e) >= from);
-      const w = (e) => (saved[e.id] ? 1000 : 0) + (pk[e.id] || 0) * 200 + e.score * 10 + ({ drag: 6, women: 6, party: 5, bear: 5, pool: 4, music: 3 }[e.category] || 0) - (e.projected ? 40 : 0) - (GENERIC.test(e.title) ? 30 : 0);
-      const seen = new Set(), out = [];
+      const all = WEEK.filter((e) => e.date === iso && !e.service && startMin(e) != null && startMin(e) >= from && (!e.mid || saved[e.id]));
+      const w = (e) => (saved[e.id] ? 1000000 : 0) + e.w + (pk[e.id] || 0) * 200;  // e.w is picks.weight(): special, then one-off, then regular
+      const seen = new Set(), shows = new Set(), out = [];
       all.slice().sort((a, b) => w(b) - w(a) || startMin(a) - startMin(b)).forEach((e) => {
         const v = e.venue.toLowerCase();
-        if (out.length < 3 && (saved[e.id] || !seen.has(v))) { seen.add(v); out.push(e); }
+        if (out.length < 3 && (saved[e.id] || (!seen.has(v) && !shows.has(e.show)))) { seen.add(v); shows.add(e.show); out.push(e); }
       });
-      return { rows: out.sort((a, b) => startMin(a) - startMin(b) || a.id.localeCompare(b.id)), n: WEEK.filter((e) => e.date === iso).length }; // same count as the day tab it opens
+      return { rows: out.sort((a, b) => b.tier - a.tier || startMin(a) - startMin(b) || a.id.localeCompare(b.id)), n: WEEK.filter((e) => e.date === iso).length }; // same count as the day tab it opens
     };
     let iso = T_NOW, got = T_NOW >= W0 ? pickList(T_NOW, now - 45) : { rows: [], n: 0 }, live = true; // a show that began 45 minutes ago is still worth walking to
     if (!got.rows.length) { live = false; iso = T_NOW < W0 ? W0 : addDays(parseISO(T_NOW), 1).toISOString().slice(0, 10); got = pickList(iso, 0); }
@@ -484,7 +495,7 @@
       const bits = saved[e.id] ? [t("saved", "guardado")] : [];
       const m = live ? startMin(e) - now : 999;
       if (m <= 0) bits.push(t("just started", "acaba de empezar")); else if (m <= 90) bits.push(t(`in ${m} min`, `en ${m} min`));
-      return bits.join(", ");
+      return [esc(e.why || ""), bits.join(", ")].filter(Boolean).join(" · ");
     };
     box.innerHTML = `<div class="tn" data-day="${iso}"><div class="tn-h"><b>${head}</b><span>${esc(dayName(iso))}</span></div>
       <ul class="el">${got.rows.map((e) => rowOf(e, when(e))).join("")}</ul>
@@ -504,7 +515,7 @@
   }
   function syncHearts() { if (!heartsReady) return; document.querySelectorAll("[data-sv]").forEach((b) => { const on = !!saved[b.dataset.sv]; b.setAttribute("aria-pressed", on); b.classList.toggle("on", on); }); }
   const sync = syncHearts;
-  const redraw = () => { tonight(); myWeek(); sync(); };
+  const redraw = () => { specials(); tonight(); myWeek(); sync(); };
 
   /* the note after a tap: what happened, and the next useful thing */
   let toastT = 0;

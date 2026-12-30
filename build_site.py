@@ -389,6 +389,18 @@ def main():
         for f in ("description", "title", "venue", "address"):
             if isinstance(ev.get(f), str):
                 ev[f] = re.sub(r"\bZona Romantica\b", "Zona Romántica", ev[f])
+    # why each event is worth this week, and its place on a short list (special.py, picks.py). Worked out from the listings as
+    # read, before a pick renames a row, so the page, the cards and the replay give the same answer (2026-12-30).
+    import special as SP
+    raw = json.loads(rd("data", "week_events.json"))
+    judge, shows, asread = SP.Judge(raw), PK.show_ids(raw), {e["id"]: e for e in raw}
+    for ev in week:
+        r = asread[ev["id"]]
+        ev.update(w=PK.weight(r, judge), tier=judge.tier(r), show=shows[r["id"]])
+        if PK.between(r, judge):
+            ev["mid"] = 1  # the middle of a long run stays in the full list, off the short ones
+        if judge.label(r):
+            ev.update(why=judge.label(r), why_es=judge.label(r, "es"))
     wstats = json.loads(rd("data", "week_stats.json"))
     import merge_week
     whosts = sorted({re.sub(r"^www\.", "", u.split("/")[2]) for e in week for u in e["sources"]})
@@ -609,6 +621,7 @@ def main():
                        f"duplicates get caught. The directory draws on {len(sources)} sources, from venue sites to the "
                        f"community center's own pages."),
         "today": TODAY.isoformat(),
+        "specials": [e["id"] for e, _ in PK.specials(PF, raw, judge) if e["id"] in wev],
         "day_picks": {d: [{"id": p["id"], "title": accent(p.get("title") or ""), "pitch": p.get("pitch"), "top": bool(p.get("top"))} for p in rows]
                       for d, rows in (PF.get("days") or {}).items()},
         "feed_names": {"gayguidevallarta.com": "GayGuide Vallarta", "gaypv.com": "GayPV", "showmepv.com": "ShowMe PV",
@@ -869,7 +882,7 @@ def main():
 
     copy.update(SITE_ROOT=URL, LOCALE="en_US", ALT=ES.alternates(URL), LANGSW=ES.switch(False))
     config["lang"] = "en"
-    html = page(rd("template.html"), copy, data, [{k: v for k, v in e.items() if k != "line_es"} for e in week], config)
+    html = page(rd("template.html"), copy, data, [{k: v for k, v in e.items() if k not in ("line_es", "why_es")} for e in week], config)
     open(os.path.join(SITE, "index.html"), "w", encoding="utf-8").write(html)
 
     # The Spanish edition: same data, same layout, at /es/

@@ -67,6 +67,7 @@ main p.k{max-width:62ch;margin:0 0 14px}main p.k a{color:var(--cream);text-decor
 .ev.pick{background:var(--surface);border:1px solid var(--line-2);border-radius:14px;padding:16px 18px;margin:10px 0}
 .tag{display:inline-block;font:600 12px/1 var(--sans);color:var(--cream);background:var(--line-2);border-radius:999px;padding:6px 10px;margin:0 6px 6px 0}
 .pick .tag{background:var(--pink);color:#fff}
+.why{display:block;font:700 11px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#ffc36b;margin-bottom:4px}
 details.hh{margin:14px 0 0;border:1px solid var(--line);border-radius:14px;padding:4px 18px}details.hh summary{cursor:pointer;color:var(--cream);font-weight:600;padding:12px 0}
 .places{display:grid;gap:0}.place{padding:18px 0;border-bottom:1px solid var(--line)}
 .place h3{font:600 19px/1.3 var(--sans);color:var(--cream);margin:0 0 2px}.place .kd{font-size:14.5px;color:var(--muted)}
@@ -154,6 +155,7 @@ class Page:
         price = f' · {esc(clean(e["price"]))}' if e.get("price") and len(e["price"]) < 40 else ""
         return (f'<li class="ev{" pick" if pick else ""}"><span class="t">{esc(self.tr(e.get("time_label")))}</span><div>'
                 + (f'<span class="tag">{self.L["pick"]}</span>' if pick else "")
+                + (f'<span class="why">{esc(e["why"])}</span>' if e.get("why") else "")
                 + f'<b><a href="{esc(url)}" target="_blank" rel="noopener">{esc(title)}</a>'
                 + (f' <span class="tag" title="{esc(pr["proj_t"])}">{esc(pr["proj"])}</span>' if e.get("projected") else "")
                 + f'</b><span class="v">{venue}{price}</span>' + (f"<p>{esc(line)}</p>" if line else "") + "</div></li>")
@@ -221,7 +223,8 @@ class Page:
             shows = [e for e in rest if e["category"] in ("drag", "cabaret", "music", "arts")]
             hh = [e for e in rest if e["category"] == "bar"]
             out = [e for e in rest if e not in shows and e not in hh]
-            top.sort(key=lambda e: late(e.get("start_time")))
+            top.sort(key=lambda e: (-e.get("tier", 1), late(e.get("start_time"))))  # a special before a regular night
+            shows.sort(key=lambda e: -e.get("tier", 1))
             inner = (self.ul([self.row(e, picks[e["id"]]) for e in top])
                      + (f'<h3 class="g">{self.L["shows"]}</h3>' + self.ul([self.row(e) for e in shows]) if shows else "")
                      + (f'<h3 class="g">{self.L["out"]}</h3>' + self.ul([self.row(e) for e in out]) if out else "")
