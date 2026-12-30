@@ -168,7 +168,7 @@ def publish():
     subprocess.check_call([PY, "site_files.py"], cwd=HERE)
     subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json", "data/i18n", "data/ahead.json",
                            "data/seen", "data/act2_season.json", "data/special_checks.json",
-                           "data/runs.json", "data/event_notes.json"], cwd=HERE)
+                           "data/runs.json", "data/event_notes.json", "data/week_history.json", "data/getting_there.json"], cwd=HERE)
     if subprocess.call(["git", "diff", "--cached", "--quiet"], cwd=HERE) == 0:
         print("nothing changed since the last build")
     else:

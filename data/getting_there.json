@@ -1,0 +1,89 @@
+{
+ "checked": "2026-12-30",
+ "facts": [
+  {
+   "en": {
+    "h": "Airport",
+    "p": "Three transport companies, Aeromovil, TPV and TRIP, are listed inside the terminal building in the arrivals area, 8am to 10pm."
+   },
+   "es": {
+    "h": "Aeropuerto",
+    "p": "Tres empresas de transporte, Aeromovil, TPV y TRIP, aparecen dentro de la terminal, en el área de llegadas, de 8 de la mañana a 10 de la noche."
+   },
+   "sources": [
+    [
+     "aeropuertosgap.com.mx",
+     "https://www.aeropuertosgap.com.mx/en/puerto-vallarta-3/servicios/transportacion-terrestre.html"
+    ]
+   ]
+  },
+  {
+   "en": {
+    "h": "Zone fares",
+    "p": "Airport taxi fares are fixed by zone. The Zona Romántica is in the Downtown and Romantic Zone, so give that name and agree the price before you ride."
+   },
+   "es": {
+    "h": "Tarifa por zona",
+    "p": "Las tarifas de taxi del aeropuerto son fijas por zona. La Zona Romántica está en la zona Centro y Romántica: di ese nombre y confirma el precio antes de subirte."
+   },
+   "sources": [
+    [
+     "puertovallarta.net",
+     "https://www.puertovallarta.net/fast-facts/airport-taxi-rates/"
+    ]
+   ]
+  },
+  {
+   "en": {
+    "h": "Uber, DiDi, inDrive",
+    "p": "They may not pick up inside the airport terminal. For Uber or DiDi, walk to the end of the terminal, turn left and cross the pedestrian bridge over Highway 200."
+   },
+   "es": {
+    "h": "Uber, DiDi, inDrive",
+    "p": "No pueden recoger pasajeros dentro de la terminal. Para Uber o DiDi, camina hasta el final del edificio, da vuelta a la izquierda y cruza el puente peatonal sobre la carretera 200."
+   },
+   "sources": [
+    [
+     "vallarta.meridiano.mx",
+     "https://vallarta.meridiano.mx/2026/04/21/siguen-choferes-de-plataformas-sin-acceso-al-aeropuerto-de-vallarta/"
+    ],
+    [
+     "flypvrairport.com",
+     "https://flypvrairport.com/uber-at-puerto-vallarta-airport-where-to-get-picked-up/"
+    ]
+   ]
+  },
+  {
+   "en": {
+    "h": "In town",
+    "p": "inDrive was authorized to operate in Puerto Vallarta in April 2026."
+   },
+   "es": {
+    "h": "En la ciudad",
+    "p": "inDrive recibió autorización para operar en Puerto Vallarta en abril de 2026."
+   },
+   "sources": [
+    [
+     "banderasnews.com",
+     "https://banderasnews.com/?p=42497"
+    ]
+   ]
+  },
+  {
+   "en": {
+    "h": "On foot",
+    "p": "From Los Muertos pier: about 6 minutes to Blue Chairs, 7 to CC Slaughter's and 8 to La Noche."
+   },
+   "es": {
+    "h": "A pie",
+    "p": "Desde el muelle de Los Muertos: unos 6 minutos a Blue Chairs, 7 a CC Slaughter's y 8 a La Noche."
+   },
+   "sources": [
+    [
+     "OpenStreetMap",
+     "https://www.openstreetmap.org/#map=17/20.6015/-105.2370"
+    ]
+   ]
+  }
+ ]
+}

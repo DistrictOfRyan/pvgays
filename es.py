@@ -313,6 +313,7 @@ TEMPLATE = [
     ('<a href="#ahead">Plan ahead</a>', '<a href="#ahead">Planea</a>'),
     ('<a href="#history">History</a>', '<a href="#history">Historia</a>'),
     ('<a href="#sources">Sources</a>', '<a href="#sources">Fuentes</a>'),
+    ('<a href="every-week/">Every week</a>', '<a href="cada-semana/">Cada semana</a>'),
     ('<a href="guides/">Guides</a>', '<a href="guias/">Guías</a>'),
     ('<a class="flag-pill" href="#week">This week</a>', '<a class="flag-pill" href="#week">Esta semana</a>'),
     ('<p class="eyebrow">Your queer week in Puerto Vallarta</p>', '<p class="eyebrow">Tu semana queer en Puerto Vallarta</p>'),

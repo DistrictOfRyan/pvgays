@@ -8,7 +8,7 @@ Everything is read back out of the finished docs/index.html and docs/es/index.ht
 merged, translated and blocklisted it), so these pages can never disagree with the home page. Only the two hotels the
 directory knows by their bar alone come from data/topics_extra.json.
 
-    python topics.py            write the twelve pages
+    python topics.py            write the fourteen pages
     python topics.py --check    write them, then fail on a thin page, an em dash, a dead internal link or a blocked venue
 """
 import json
@@ -19,6 +19,7 @@ from collections import Counter, OrderedDict
 from datetime import date, timedelta
 from urllib.parse import quote_plus
 
+import every_week as EW
 import guides as G
 import happy as HH
 import lesbian as LZ
@@ -35,6 +36,7 @@ TOPICS = OrderedDict([
     ("beach", dict(en="gay-beach/", es="es/playa-gay/", door_en="Gay beach", door_es="Playa gay")),
     ("dates", dict(en="gay-events-2027/", es="es/eventos-gay-2027/", door_en="2027 dates", door_es="Fechas 2027")),
     ("hotels", dict(en="gay-hotels/", es="es/hoteles-gay/", door_en="Gay hotels", door_es="Hoteles gay")),
+    ("weekly", dict(en="every-week/", es="es/cada-semana/", door_en="Every week", door_es="Cada semana")),
 ])
 DAYS = {"en": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
         "es": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]}
@@ -152,13 +154,14 @@ class Page:
         title = clean((pick or {}).get("title") or e["title"])
         line = clean((pick or {}).get("pitch") or e.get("line"))
         venue = f'<a href="{esc(maps(e["venue"], e.get("address")))}" target="_blank" rel="noopener">{esc(e["venue"])}</a>' if e.get("venue") else ""
+        area = f' · {esc(clean(e["_area"]))}' if e.get("_area") else ""
         price = f' · {esc(clean(e["price"]))}' if e.get("price") and len(e["price"]) < 40 else ""
-        return (f'<li class="ev{" pick" if pick else ""}"><span class="t">{esc(self.tr(e.get("time_label")))}</span><div>'
+        return (f'<li class="ev{" pick" if pick else ""}"><span class="t">{esc(CLOCK_WORDS.get(e.get("time_label"), self.tr(e.get("time_label"))) if self.lang == "es" else self.tr(e.get("time_label")))}</span><div>'
                 + (f'<span class="tag">{self.L["pick"]}</span>' if pick else "")
                 + (f'<span class="why">{esc(e["why"])}</span>' if e.get("why") else "")
                 + f'<b><a href="{esc(url)}" target="_blank" rel="noopener">{esc(title)}</a>'
                 + (f' <span class="tag" title="{esc(pr["proj_t"])}">{esc(pr["proj"])}</span>' if e.get("projected") else "")
-                + f'</b><span class="v">{venue}{price}</span>' + (f"<p>{esc(line)}</p>" if line else "") + "</div></li>")
+                + f'</b><span class="v">{venue}{area}{price}</span>' + (f"<p>{esc(line)}</p>" if line else "") + "</div></li>")
 
     def ul(self, rows):
         return f'<ul class="rows">{"".join(rows)}</ul>' if rows else ""
@@ -446,6 +449,72 @@ class Page:
                     faq=[("¿Hay un hotel solo para hombres?", f"{names(men)}." if men else "Ninguno que pudiéramos confirmar."), ("¿Hay lugares para mujeres o de mujeres?", f"{names(women)}." if women else "Ninguno que pudiéramos confirmar."),
                          ("¿En qué zona conviene quedarse?", "En la Zona Romántica. Ahí están la mayoría de los bares gay y la playa gay, y llegas caminando.")], ld=ld)
 
+    # ---- every week
+    def blurb(self, venue):
+        """The first sentence of the venue's own entry in the directory."""
+        k = self.norm(venue)
+        hit = next((r for r in self.data if self.norm(r["name"]) == k and r.get("description")), None) or next(
+            (r for r in self.data if r.get("description") and len(k) >= 6 and self.norm(r["name"]).startswith(k + " ")), None)
+        text = clean(hit["description"]) if hit else ""
+        first = re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡])", text)[0]
+        return first if len(first) <= 170 else ""
+
+    def weekly_rows(self):
+        """This week's rows that are on every week, with the venue's line the first time it appears and then the night's own."""
+        raw = json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8"))
+        got, n, need = EW.nights(EW.record(self.start, raw), self.start, raw)
+        byid, seen, out = {e["id"]: e for e in self.week}, set(), []
+        for r in got:
+            e = byid.get(r["id"])
+            if not e or e.get("why") in ("Last date on sale", "Última fecha a la venta"):
+                continue
+            v = self.norm(e["venue"])
+            line = (None if v in seen else self.blurb(e["venue"])) or e.get("line") or ""
+            seen.add(v)
+            out.append(dict(e, line=line, why="", _area=e.get("neighborhood")))
+        return out, n, need
+
+    def getting_there(self):
+        G_ = json.load(open(os.path.join(HERE, "data", "getting_there.json"), encoding="utf-8"))
+        items = "".join(f'<li class="ev"><span class="t">{esc(x[self.lang]["h"])}</span><div><p>{esc(x[self.lang]["p"])}</p><span class="v">'
+                        + " · ".join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(name)}</a>' for name, u in x["sources"])
+                        + "</span></div></li>" for x in G_["facts"])
+        when = day_label(G_["checked"], self.lang, False)
+        head = "Getting there and home" if self.lang == "en" else "Cómo llegar y volver"
+        note = f"Checked {when}. Ask before you ride: prices and rules change." if self.lang == "en" else f"Revisado el {when}. Pregunta antes de subirte: precios y reglas cambian."
+        return f'<section id="getting-there"><h2>{head}</h2><p class="k">{note}</p><ul class="rows">{items}</ul></section>'
+
+    def weekly(self):
+        en = self.lang == "en"
+        rows, n, need = self.weekly_rows()
+        body = ""
+        for i in range(7):
+            day = [e for e in rows if date.fromisoformat(e["date"]).weekday() == i]
+            day.sort(key=lambda e: late(e.get("start_time")))
+            if day:
+                name = DAYS[self.lang][i]
+                head = f"{name}s" if en else (name if name.endswith("s") else name + "s")
+                body += f'<section id="{DAYS["en"][i].lower()}"><h2>{esc(head)}</h2>{self.ul([self.row(e) for e in day])}</section>'
+        body += self.getting_there()
+        how = (f"at least {need} of the last {n} weeks" if need < n else f"each of the last {n} weeks")
+        como = (f"en al menos {need} de las últimas {n} semanas" if need < n else f"en cada una de las últimas {n} semanas")
+        ld = self.ld_events(rows, SITE + TOPICS["weekly"][self.lang])
+        if en:
+            return dict(title="Gay Puerto Vallarta every week: the regular nights",
+                        desc="The gay bar nights, drag shows and parties in Puerto Vallarta that run every week, by weekday, with time, price and area.",
+                        h1="Every week", em="in gay Puerto Vallarta", eyebrow="The regular nights",
+                        lede=f"{len(rows)} nights that were on our calendar {how}, and are on this week. Good for a first visit: pick your day.", body=body,
+                        faq=[("How do you know these happen every week?", f"Each was listed at the same venue on the same weekday {how}. A venue can still change a night, so check its own page before you go."),
+                             ("Where are the one-off shows and parties?", "On the home page. This page leaves them out on purpose."),
+                             ("Which neighborhood are most of these in?", "Each row names its area. Start with the Zona Romántica if you want to walk between them.")], ld=ld)
+        return dict(title="Vallarta gay cada semana: las noches fijas",
+                    desc="Las noches de bar, shows drag y fiestas gay de Puerto Vallarta que se repiten cada semana, por día, con hora, precio y zona.",
+                    h1="Cada semana", em="en Vallarta gay", eyebrow="Las noches fijas",
+                    lede=f"{len(rows)} noches que estuvieron en nuestro calendario {como} y que hay esta semana. Ideal para una primera visita: elige tu día.", body=body,
+                    faq=[("¿Cómo saben que son cada semana?", f"Cada una apareció en el mismo lugar y el mismo día {como}. Un lugar puede cambiar su noche, así que revisa su página antes de ir."),
+                         ("¿Dónde están los shows y fiestas de una sola vez?", "En la página principal. Aquí los dejamos fuera a propósito."),
+                         ("¿En qué zona están?", "Cada renglón dice su zona. Empieza por la Zona Romántica si quieres ir caminando de uno a otro.")], ld=ld)
+
     # ---- the frame
     def html(self, key, p):
         lang, L = self.lang, self.L
@@ -475,6 +544,7 @@ class Page:
                 f'<main>{p["body"]}<section><h2>{L["faq"]}</h2><div class="faq">{faq}</div></section>{again}</main>{G.footer(lang).replace("../" * G.L[lang]["root_rel"], "/")}<script>{JS}{HIDE}</script></body></html>')
 
 
+CLOCK_WORDS = {"Midnight": "Medianoche", "Noon": "Mediodía"}
 HIDE = "document.querySelectorAll('[data-until]').forEach(function(e){if(new Date().toLocaleDateString('en-CA',{timeZone:'America/Mexico_City'})>e.dataset.until)e.remove()});"
 
 
@@ -569,7 +639,7 @@ def check():
             home = open(os.path.join(DOCS, *(["es"] if lang == "es" else []), "index.html"), encoding="utf-8").read()
             if f'href="{root}{t[lang]}"' not in home:
                 say("not linked from the home page")
-    print("topics check:", "OK, 12 pages" if not bad else f"{len(bad)} problems")
+    print("topics check:", f"OK, {2 * len(TOPICS)} pages" if not bad else f"{len(bad)} problems")
     for b in bad:
         print("  -", b)
     return 1 if bad else 0
