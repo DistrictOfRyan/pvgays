@@ -4482,29 +4482,30 @@
   "id": "2026-12-30-19-00-coco-cabaret-humans-bodies-within"
  },
  {
-  "title": "Loteria and karaoke",
+  "title": "Lotería (Mexican Bingo)",
   "date": "2026-12-30",
-  "start_time": "19:00",
-  "time_label": "7pm",
+  "start_time": "20:00",
+  "time_label": "8pm",
   "venue": "Sanctuary PV",
   "address": "Venustiano Carranza 239A",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://www.instagram.com/p/DgvOeSgoABT/",
+  "url": "https://www.facebook.com/events/1932467704577828/",
   "sources": [
+   "https://www.facebook.com/events/1932467704577828/",
    "https://www.instagram.com/p/DgvOeSgoABT/"
   ],
   "lanes": [
    "venue_sites"
   ],
-  "description": "Mexican bingo (Loteria) called by Gabby Colmenares at 7pm every Wednesday, followed by karaoke and music trivia.",
+  "description": "Mexican bingo with a cantor calling rhymes and riddles, tequila shots for the winners, then karaoke with Nick Rogers at 9pm.",
   "category": "games",
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
   "service": false,
   "projected": false,
   "pick": false,
-  "id": "2026-12-30-19-00-sanctuary-pv-loteria-and-karaoke"
+  "id": "2026-12-30-20-00-sanctuary-pv-loteria-mexican-bingo"
  },
  {
   "title": "Movie Watch Party (Happy Hour 12-7)",

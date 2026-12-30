@@ -561,6 +561,12 @@ GEN_KIND = re.compile(r"^(?:nightly |daily |weekly )?(drag shows?|go-?go boys?|k
 HHT = re.compile(r"happy\s*hour", re.I)
 
 
+def one_place(a, b):
+    """"Nacho Daddy's Stage" is Nacho Daddy (its open mic was listed twice for 2027-01-05); names the page keeps apart stay apart."""
+    a, b = sorted((vkey(a), vkey(b)), key=len)
+    return a == b or len(a) >= 5 and a not in NO_FOLD and b.startswith(a + " ")
+
+
 def same_kind(q, r):
     """A happy hour and a party at the same bar at the same hour are two things (2026-12-11: Paco's Ranch's posada on
     Dec 14 was folded into its daily 10pm happy hour row because both started at 10pm)."""
@@ -922,7 +928,7 @@ def main():
                 vt = tokens(r["venue"]) | tokens(q["venue"])
                 a, b = tokens(q["title"]) - vt, tokens(r["title"]) - vt
                 sim = len(a & b) / max(1, min(len(a), len(b))) if a and b else 0
-                if (q["date"] == r["date"] and q["start_time"] and vkey(q["venue"]) == vkey(r["venue"]) and same_kind(q, r)
+                if (q["date"] == r["date"] and q["start_time"] and one_place(q["venue"], r["venue"]) and same_kind(q, r)
                         and circ(q["start_time"], r["start_time"]) <= 15
                         and (sim >= 0.5 or GEN_KIND.match(q["title"]) or GEN_KIND.match(r["title"]))):
                     tw = q
