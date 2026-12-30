@@ -3488,6 +3488,31 @@
   "id": "2026-12-30-11-00-cheeky-pool-club-golden-year-rendezvous-traffic-light-pool-party-flamboya"
  },
  {
+  "title": "Mantamar New Year's Festival",
+  "date": "2026-12-30",
+  "start_time": "11:00",
+  "time_label": "11am",
+  "venue": "Mantamar Beach Club",
+  "address": "Malecón 169",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
+  "sources": [
+   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "The beach club's six-day circuit pool party, 11am to 8pm, December 29 to January 3.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
+ },
+ {
   "title": "Naughty Press Party",
   "date": "2026-12-30",
   "start_time": "11:00",
@@ -4067,31 +4092,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-30-18-00-the-swedes-bar-and-bistro-pink-night"
- },
- {
-  "title": "Walk Like a Man: A Tribute to Frankie Valli",
-  "date": "2026-12-30",
-  "start_time": "17:00",
-  "time_label": "5pm",
-  "venue": "Act2PV",
-  "address": "Basilio Badillo 339",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://act2pv.com/shows/walklikeaman/",
-  "sources": [
-   "https://act2pv.com/shows/walklikeaman/"
-  ],
-  "lanes": [
-   "venues"
-  ],
-  "description": "Paul Fracassi performs Frankie Valli and The Four Seasons hits.",
-  "category": "cabaret",
-  "score": 4,
-  "score_reason": "Rated by where it happens: Act2PV (LGBTQ+ friendly theater).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-30-17-00-act2pv-walk-like-a-man-a-tribute-to-frankie-valli"
  },
  {
   "title": "Cirque du Soleil LUDŌ",
@@ -5089,7 +5089,7 @@
   "id": "2026-12-30-23-00-paco-s-ranch-gogos-show"
  },
  {
-  "title": "Industry New Year’s Celebration Festival Puerto Vallarta",
+  "title": "White Party PV at Industry",
   "date": "2026-12-30",
   "start_time": "23:00",
   "time_label": "11pm",
@@ -5097,14 +5097,15 @@
   "address": "Lázaro Cárdenas 258",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://gaypv.com/event-calendar/circuit-parties/industry-new-years-celebration-festival-puerto-vallarta/?gde=2026-12-30",
+  "url": "https://www.instagram.com/p/DhUE0AOvAB_/",
   "sources": [
+   "https://www.instagram.com/p/DhUE0AOvAB_/",
    "https://gaypv.com/event-calendar/circuit-parties/industry-new-years-celebration-festival-puerto-vallarta/?gde=2026-12-30"
   ],
   "lanes": [
    "aggregators"
   ],
-  "description": "Industry Nightclub's 7-night New Year's Celebration Festival — the hottest circuit parties in Puerto Vallarta, December 28 – January 3 2027",
+  "description": "White Party PV's night at Industry's New Year's festival, with DJs Bravat and Diego Alvarez.",
   "category": "party",
   "score": 5,
   "score_reason": "Rated by where it happens: Industry Night Club PV (gay dance club).",
@@ -5112,31 +5113,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-30-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val"
- },
- {
-  "title": "Mantamar New Year’s Festival Puerto Vallarta",
-  "date": "2026-12-30",
-  "start_time": "23:00",
-  "time_label": "11pm",
-  "venue": "Mantamar Beach Club",
-  "address": "Malecón 169",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
-  "sources": [
-   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "International 6 day New Year's Circuit Pool Party",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-30-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
  },
  {
   "title": "Clothing Optional",
@@ -6197,7 +6173,7 @@
   "venue": "Pool Club PV",
   "address": "Amapas",
   "neighborhood": "Amapas & Conchas Chinas",
-  "price": "about $161 USD with fees",
+  "price": "Sold out",
   "url": "https://www.eventbrite.com/e/new-years-eve-2027-banquet-at-casa-cupula-nye-dinner-pv-tickets-1996319152324",
   "sources": [
    "https://www.eventbrite.com/e/new-years-eve-2027-banquet-at-casa-cupula-nye-dinner-pv-tickets-1996319152324",
@@ -6230,7 +6206,7 @@
   "venue": "Coco Cabaret",
   "address": "Francisco I. Madero #289 Col. Emiliano Zapata",
   "neighborhood": "Zona Romántica",
-  "price": "$757 MXN",
+  "price": "Sold out",
   "url": "https://coco-cabaret.com/event/hedda-lettuce-in-heddas-here-9/",
   "sources": [
    "https://www.eventbrite.com.mx/e/hedda-lettuce-in-heddas-here-tickets-2002944329407",
@@ -7296,7 +7272,7 @@
   "id": "2026-12-31-23-00-paco-s-ranch-gogos-show"
  },
  {
-  "title": "Industry New Year’s Celebration Festival Puerto Vallarta",
+  "title": "Metamorphosis: New Year's Eve at Industry",
   "date": "2026-12-31",
   "start_time": "23:00",
   "time_label": "11pm",
@@ -7304,14 +7280,15 @@
   "address": "Lázaro Cárdenas 258",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://gaypv.com/event-calendar/circuit-parties/industry-new-years-celebration-festival-puerto-vallarta/?gde=2026-12-31",
+  "url": "https://www.instagram.com/p/DhUE0AOvAB_/",
   "sources": [
+   "https://www.instagram.com/p/DhUE0AOvAB_/",
    "https://gaypv.com/event-calendar/circuit-parties/industry-new-years-celebration-festival-puerto-vallarta/?gde=2026-12-31"
   ],
   "lanes": [
    "aggregators"
   ],
-  "description": "Industry Nightclub's 7-night New Year's Celebration Festival — the hottest circuit parties in Puerto Vallarta, December 28 – January 3 2027",
+  "description": "The main night of Industry's New Year's festival, with DJs Ivan Guzman, Luis Vazquez and Diego Alvarez.",
   "category": "party",
   "score": 5,
   "score_reason": "Rated by where it happens: Industry Night Club PV (gay dance club).",
@@ -7321,10 +7298,10 @@
   "id": "2026-12-31-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val"
  },
  {
-  "title": "Mantamar New Year’s Festival Puerto Vallarta",
+  "title": "Mantamar New Year's Festival: main event",
   "date": "2026-12-31",
-  "start_time": "23:00",
-  "time_label": "11pm",
+  "start_time": null,
+  "time_label": "",
   "venue": "Mantamar Beach Club",
   "address": "Malecón 169",
   "neighborhood": "Zona Romántica",
@@ -7336,14 +7313,15 @@
   "lanes": [
    "aggregators"
   ],
-  "description": "International 6 day New Year's Circuit Pool Party",
+  "description": "The main event of the beach club's six-day New Year's festival. The organizer has not posted its hours, so check before you go.",
   "category": "pool",
   "score": 5,
   "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
   "service": false,
   "projected": false,
   "pick": false,
-  "id": "2026-12-31-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
+  "id": "2026-12-31-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta",
+  "time_note": "Main event night; hours not posted"
  },
  {
   "title": "Banderas Bay Wildlife & Birdwatching Tour",
@@ -7478,6 +7456,32 @@
   "id": "2026-12-31-oscar-s-new-year-s-eve-dinner-2-800-4-courses-midnight-toast-fireworks"
  },
  {
+  "title": "Cattriona, winner of La Más Draga",
+  "date": "2027-01-01",
+  "start_time": "00:00",
+  "time_label": "Midnight",
+  "venue": "CC Slaughter's",
+  "address": "Lazaro Cardenas 254",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/p/DhRJcrJESHl/",
+  "sources": [
+   "https://www.instagram.com/p/DhRJcrJESHl/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Show at midnight with Cattriona, winner of La Más Draga season 6, and CC Slaughter's Delta Queens. After the show, international DJ Brian Medina takes over the dance floor.",
+  "category": "drag",
+  "score": 5,
+  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
+  "service": false,
+  "projected": false,
+  "time_note": "Time not posted on its listing",
+  "pick": false,
+  "id": "2027-01-01-00-00-cc-slaughter-s-cattriona-winner-of-la-mas-draga"
+ },
+ {
   "title": "Miss Paco's Ranch XL",
   "date": "2027-01-01",
   "start_time": "00:05",
@@ -7554,6 +7558,31 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-01-10-00-vallarta-gay-community-center-free-rapid-tests"
+ },
+ {
+  "title": "Mantamar New Year's Festival",
+  "date": "2027-01-01",
+  "start_time": "11:00",
+  "time_label": "11am",
+  "venue": "Mantamar Beach Club",
+  "address": "Malecón 169",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
+  "sources": [
+   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "The beach club's six-day circuit pool party, 11am to 8pm, December 29 to January 3.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-01-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
  },
  {
   "title": "Happy Hour",
@@ -8369,31 +8398,6 @@
   "id": "2027-01-01-21-00-the-palm-cabaret-and-bar-sutton-lee-seymour-sasshole"
  },
  {
-  "title": "Ariana Grande – Tribute Starring Patriz",
-  "date": "2027-01-01",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "The Palm Cabaret and Bar",
-  "address": "Olas Altas 508",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://thepalmcabaret.com/event/ariana-grande-tribute-starring-patriz-8/",
-  "sources": [
-   "https://thepalmcabaret.com/event/ariana-grande-tribute-starring-patriz-8/"
-  ],
-  "lanes": [
-   "venues"
-  ],
-  "description": "Ariana Grande’s powerful voice arrives straight to the cabaret stage, featuring Patriz.",
-  "category": "cabaret",
-  "score": 4,
-  "score_reason": "Rated by where it happens: The Palm Cabaret & Bar (LGBTQ+ friendly cabaret).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-01-21-00-the-palm-cabaret-and-bar-ariana-grande-tribute-starring-patriz"
- },
- {
   "title": "Coco's in Control: The Janet Jackson Experience",
   "date": "2027-01-01",
   "start_time": "21:00",
@@ -8596,7 +8600,7 @@
   "id": "2027-01-01-22-00-la-catrina-cantina-stela-rosas-latin-rhythms"
  },
  {
-  "title": "Industry New Year’s Celebration Festival Puerto Vallarta",
+  "title": "Black Party at Industry",
   "date": "2027-01-01",
   "start_time": "23:00",
   "time_label": "11pm",
@@ -8604,14 +8608,15 @@
   "address": "Lázaro Cárdenas 258",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://gaypv.com/event-calendar/circuit-parties/industry-new-years-celebration-festival-puerto-vallarta/?gde=2027-01-01",
+  "url": "https://www.instagram.com/p/DhUE0AOvAB_/",
   "sources": [
+   "https://www.instagram.com/p/DhUE0AOvAB_/",
    "https://gaypv.com/event-calendar/circuit-parties/industry-new-years-celebration-festival-puerto-vallarta/?gde=2027-01-01"
   ],
   "lanes": [
    "aggregators"
   ],
-  "description": "Industry Nightclub's 7-night New Year's Celebration Festival — the hottest circuit parties in Puerto Vallarta, December 28 – January 3 2027",
+  "description": "Friday of Industry's New Year's festival, with DJs Jesus Montanez and Luis Vazquez.",
   "category": "party",
   "score": 5,
   "score_reason": "Rated by where it happens: Industry Night Club PV (gay dance club).",
@@ -8619,31 +8624,6 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-01-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val"
- },
- {
-  "title": "Mantamar New Year’s Festival Puerto Vallarta",
-  "date": "2027-01-01",
-  "start_time": "23:00",
-  "time_label": "11pm",
-  "venue": "Mantamar Beach Club",
-  "address": "Malecón 169",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
-  "sources": [
-   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "International 6 day New Year's Circuit Pool Party",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-01-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
  },
  {
   "title": "¡Díselo a La Drag!",
@@ -8721,6 +8701,32 @@
   "time_note": "Time not posted on its listing",
   "pick": false,
   "id": "2027-01-01-boys-pv-dark-room-cruising"
+ },
+ {
+  "title": "First Saturday of 2027 drag show with Mia Starr",
+  "date": "2027-01-02",
+  "start_time": "00:00",
+  "time_label": "Midnight",
+  "venue": "CC Slaughter's",
+  "address": "Lazaro Cardenas 254",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/p/DhROQsnEddX/",
+  "sources": [
+   "https://www.instagram.com/p/DhROQsnEddX/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Show at midnight with special guest Mia Starr from RuPaul's Drag Race season 18 and local queens, then the dance floor opens with international DJ Pavbloibarra.",
+  "category": "drag",
+  "score": 5,
+  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
+  "service": false,
+  "projected": false,
+  "time_note": "Time not posted on its listing",
+  "pick": false,
+  "id": "2027-01-02-cc-slaughter-s-first-saturday-of-2027-drag-show-with-mia-starr"
  },
  {
   "title": "Miss Paco's Ranch XL",
@@ -8875,6 +8881,31 @@
   "men_only": true,
   "pick": false,
   "id": "2027-01-02-11-00-jet-s-naked-beach-tour-jet-s-public-naked-beach-tour-men-only"
+ },
+ {
+  "title": "Mantamar New Year's Festival",
+  "date": "2027-01-02",
+  "start_time": "11:00",
+  "time_label": "11am",
+  "venue": "Mantamar Beach Club",
+  "address": "Malecón 169",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
+  "sources": [
+   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "The beach club's six-day circuit pool party, 11am to 8pm, December 29 to January 3.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-02-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
  },
  {
   "title": "Meet & Greet: Coco Montrese",
@@ -10118,7 +10149,7 @@
   "id": "2027-01-02-22-00-garbo-piano-bar-showtunes-pop-requests-sing-a-long"
  },
  {
-  "title": "Industry New Year’s Celebration Festival Puerto Vallarta",
+  "title": "Red Room at Industry",
   "date": "2027-01-02",
   "start_time": "23:00",
   "time_label": "11pm",
@@ -10126,14 +10157,15 @@
   "address": "Lázaro Cárdenas 258",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://gaypv.com/event-calendar/circuit-parties/industry-new-years-celebration-festival-puerto-vallarta/?gde=2027-01-02",
+  "url": "https://www.instagram.com/p/DhUE0AOvAB_/",
   "sources": [
+   "https://www.instagram.com/p/DhUE0AOvAB_/",
    "https://gaypv.com/event-calendar/circuit-parties/industry-new-years-celebration-festival-puerto-vallarta/?gde=2027-01-02"
   ],
   "lanes": [
    "aggregators"
   ],
-  "description": "Industry Nightclub's 7-night New Year's Celebration Festival — the hottest circuit parties in Puerto Vallarta, December 28 – January 3 2027",
+  "description": "Saturday of Industry's New Year's festival, with DJs Alex Acosta and Diego Alvarez.",
   "category": "party",
   "score": 5,
   "score_reason": "Rated by where it happens: Industry Night Club PV (gay dance club).",
@@ -10141,57 +10173,6 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-02-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val"
- },
- {
-  "title": "Mantamar New Year’s Festival Puerto Vallarta",
-  "date": "2027-01-02",
-  "start_time": "23:00",
-  "time_label": "11pm",
-  "venue": "Mantamar Beach Club",
-  "address": "Malecón 169",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
-  "sources": [
-   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "International 6 day New Year's Circuit Pool Party",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-02-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
- },
- {
-  "title": "First Saturday of 2027 drag show with Mia Starr",
-  "date": "2027-01-02",
-  "start_time": null,
-  "time_label": "",
-  "venue": "CC Slaughter's",
-  "address": "Lazaro Cardenas 254",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.instagram.com/p/DhROQsnEddX/",
-  "sources": [
-   "https://www.instagram.com/p/DhROQsnEddX/"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Show at midnight with special guest Mia Starr from RuPaul's Drag Race season 18 and local queens, then the dance floor opens with international DJ Pavbloibarra.",
-  "category": "drag",
-  "score": 5,
-  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
-  "service": false,
-  "projected": false,
-  "time_note": "Time not posted on its listing",
-  "pick": false,
-  "id": "2027-01-02-cc-slaughter-s-first-saturday-of-2027-drag-show-with-mia-starr"
  },
  {
   "title": "Weekend Talent Brunch",
@@ -10408,6 +10389,31 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-03-11-00-casa-cupula-big-gay-drag-brunch-at-pool-club-pv"
+ },
+ {
+  "title": "Mantamar New Year's Festival",
+  "date": "2027-01-03",
+  "start_time": "11:00",
+  "time_label": "11am",
+  "venue": "Mantamar Beach Club",
+  "address": "Malecón 169",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
+  "sources": [
+   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "The beach club's six-day circuit pool party, 11am to 8pm, December 29 to January 3.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-03-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
  },
  {
   "title": "Happy Hour",
@@ -11499,7 +11505,7 @@
   "id": "2027-01-03-22-00-social-club-pv-the-arbeda-quartet"
  },
  {
-  "title": "Industry New Year’s Celebration Festival Puerto Vallarta",
+  "title": "New Year's Closing Party at Industry",
   "date": "2027-01-03",
   "start_time": "23:00",
   "time_label": "11pm",
@@ -11507,14 +11513,15 @@
   "address": "Lázaro Cárdenas 258",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://gaypv.com/event-calendar/circuit-parties/industry-new-years-celebration-festival-puerto-vallarta/?gde=2027-01-03",
+  "url": "https://www.instagram.com/p/DhUE0AOvAB_/",
   "sources": [
+   "https://www.instagram.com/p/DhUE0AOvAB_/",
    "https://gaypv.com/event-calendar/circuit-parties/industry-new-years-celebration-festival-puerto-vallarta/?gde=2027-01-03"
   ],
   "lanes": [
    "aggregators"
   ],
-  "description": "Industry Nightclub's 7-night New Year's Celebration Festival — the hottest circuit parties in Puerto Vallarta, December 28 – January 3 2027",
+  "description": "The seventh and last night of Industry's New Year's festival, with DJ Jose Rendon.",
   "category": "party",
   "score": 5,
   "score_reason": "Rated by where it happens: Industry Night Club PV (gay dance club).",
@@ -11522,31 +11529,6 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-03-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val"
- },
- {
-  "title": "Mantamar New Year’s Festival Puerto Vallarta",
-  "date": "2027-01-03",
-  "start_time": "23:00",
-  "time_label": "11pm",
-  "venue": "Mantamar Beach Club",
-  "address": "Malecón 169",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29",
-  "sources": [
-   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "International 6 day New Year's Circuit Pool Party",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-03-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
  },
  {
   "title": "Clothing Optional",

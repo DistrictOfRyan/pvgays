@@ -7,6 +7,7 @@ the next morning.
 Override with the environment variable PV_WEEK_START=YYYY-MM-DD (must be a Monday) or pass --start to a script.
 """
 import datetime as dt
+import re
 import os
 import sys
 
@@ -95,6 +96,18 @@ if __name__ == "__main__":
 
 # ---------------------------------------------------------------- helpers for scrapers that read "Dec 15" style text
 MONTH_ABBR = [m[:3] for m in MONTHS]
+
+
+def night_key(t):
+    """Order inside one day. A midnight or 2am start is the end of that night, not the morning, as on the site (app.js sortKey)."""
+    return "99" if not t else ("3" if t < "06:00" else "1") + t
+
+
+def clock(label):
+    """("9:30", "pm") from a time label; Midnight and Noon count as 12."""
+    low = {"midnight": "12am", "noon": "12pm"}.get((label or "").lower().strip(), (label or "").lower())
+    m = re.match(r"(\d{1,2}(?::\d\d)?)\s*(am|pm)", low)
+    return m.groups() if m else None
 
 
 def window_date(day, month=None, arg=None):

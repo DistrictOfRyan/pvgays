@@ -13,6 +13,7 @@ ES = os.environ.get("PV_LANG") == "es"  # PV_LANG=es checks the Spanish set in c
 CD = "cards/es" if ES else "cards"
 sys.path.insert(0, HERE)
 import es as ESL  # noqa: E402
+import week as WK  # noqa: E402
 tr = ESL.Translator().get if ES else (lambda s: s)
 M = json.load(open(CD + "/cards.json", encoding="utf-8"))
 W = {e["id"]: e for e in json.load(open("data/week_events.json", encoding="utf-8"))}
@@ -42,13 +43,13 @@ if mode == "data":
         if len({e["venue"] for e in evs}) != 3: bad.append(f"{c['card']}: venue repeated")
         drawn = fit[f"c{i + 1}"]["events"]
         if [d["id"] for d in drawn] != c["events"]: bad.append(f"{c['card']}: drawn order differs from manifest")
-        if [e["start_time"] for e in evs] != sorted(e["start_time"] for e in evs): bad.append(f"{c['card']}: not in time order")
+        if [WK.night_key(e["start_time"]) for e in evs] != sorted(WK.night_key(e["start_time"]) for e in evs): bad.append(f"{c['card']}: not in time order")
         tops = [d["id"] for d in drawn if d["top"]]
         if tops != [c["top"]]: bad.append(f"{c['card']}: top pick {tops}")
         txt = fit[f"c{i + 1}"]["text"].replace("\n", " ")
         for e in evs:  # the time and price on the card are the record's own
-            tm = re.match(r"(\d{1,2}(?::\d\d)?)\s*(am|pm)", e["time_label"].lower())
-            if not tm or tm.group(1) not in txt: bad.append(f"{c['card']}: time of {e['id']} not shown")
+            tm = WK.clock(e["time_label"])
+            if not tm or tm[0] not in txt: bad.append(f"{c['card']}: time of {e['id']} not shown")
             if e["price"] and tr(e["price"]).upper() not in txt.upper(): bad.append(f"{c['card']}: price of {e['id']} not shown")
         more = sum(1 for e in W.values() if e["date"] == c["date"]) - 3
         if f"+{more}" not in txt: bad.append(f"{c['card']}: 'more today' count")

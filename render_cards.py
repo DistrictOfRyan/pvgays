@@ -63,8 +63,10 @@ async def main():
         b = await p.chromium.launch()
         pg = await b.new_page(viewport={"width": 1200, "height": 1400}, device_scale_factor=1)
         await pg.goto((OUT / "cards.html").as_uri())
-        await pg.wait_for_load_state("networkidle")
-        await pg.evaluate("document.fonts.ready.then(() => true)")
+        # Wait for the lettering itself, not for a quiet network (that timed out at 30 seconds on December 30 with two sets drawing at once).
+        await pg.evaluate("""() => Promise.all(['400 40px Anton', '400 20px "Hanken Grotesk"', '600 20px "Hanken Grotesk"', '700 20px "Hanken Grotesk"',
+            '500 20px "Cormorant Garamond"', 'italic 500 20px "Cormorant Garamond"', 'italic 600 20px "Cormorant Garamond"']
+            .map(f => document.fonts.load(f, 'AÉñ9'))).then(() => document.fonts.ready).then(() => true)""")
         fonts = await pg.evaluate("[...document.fonts].filter(f => f.status === 'loaded').map(f => f.family)")
         fit = await pg.evaluate(MEASURE)
         for i, c in enumerate(await pg.query_selector_all(".card")):

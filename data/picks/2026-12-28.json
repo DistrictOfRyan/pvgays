@@ -96,56 +96,56 @@
     "rarity": "special: in no other week on the venue calendars we read, 1 night"
    },
    {
+    "id": "2026-12-31-21-00-the-tryst-puerto-vallarta-new-years-eve-at-the-tryst-puerto-vallarta-with",
+    "title": "New Year's Eve with Countess Luann",
+    "venue": null,
+    "pitch": "Countess Luann hosts nine floors up: DJ Mascfish, fireworks and a champagne toast at midnight.",
+    "top": false,
+    "rarity": "special: one night, December 31"
+   },
+   {
     "id": "2026-12-31-20-00-la-noche-2027-new-year-s-eve",
     "title": "New Year's Eve at La Noche",
     "venue": null,
     "pitch": "Freyja Sense and Yaye Monroy host the countdown, and the whole night is dressed in red.",
     "top": false,
     "rarity": "special: one night, December 31"
-   },
-   {
-    "id": "2026-12-31-17-00-vallarta-yacht-rentals-the-escandalo-lgbt-luxury-sunset-cruise",
-    "venue": null,
-    "rarity": "",
-    "title": "LGBT+ Luxury Sunset Cruise",
-    "pitch": "Three hours on the 48-foot yacht Escandalo out of Marina Vallarta, open bar and appetizers.",
-    "top": false
    }
   ],
   "2027-01-01": [
    {
-    "id": "2027-01-01-21-00-the-palm-cabaret-and-bar-sutton-lee-seymour-sasshole",
-    "title": "Sutton Lee Seymour: Sasshole",
+    "id": "2027-01-01-00-00-cc-slaughter-s-cattriona-winner-of-la-mas-draga",
+    "title": "Cattriona at CC Slaughter's",
     "venue": null,
-    "pitch": "The queen of musical comedy returns to The Palm with an all-new, side-splitting show.",
+    "pitch": "The winner of La Más Draga season 6 headlines the midnight show, with the bar's own Delta Queens.",
     "top": true,
-    "rarity": "weekly show: in 16 weeks of the calendars we read"
+    "rarity": "special bar night: one night, January 1"
    },
    {
-    "id": "2027-01-01-23-00-la-catrina-cantina-diselo-a-la-drag",
-    "title": "Diselo a la Drag",
+    "id": "2027-01-01-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta",
+    "title": "New Year's Day at Mantamar",
     "venue": null,
-    "pitch": "Air the dirty laundry with drag, tequila and the greatest hits of Juan Gabriel.",
+    "pitch": "The beach club's circuit pool party runs 11am to 8pm. The festival closes on Sunday.",
     "top": false,
-    "rarity": "unproven: not on our list in any other week, and no season calendar covers it"
+    "rarity": "limited: six days, December 29 to January 3"
    },
    {
-    "id": "2027-01-01-20-00-blue-chairs-big-drag-show",
+    "id": "2027-01-01-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val",
+    "title": "Black Party at Industry",
     "venue": null,
-    "rarity": "",
-    "title": "Big Drag Show at Blue Chairs",
-    "pitch": "Free drag on the 8th-floor rooftop bar at Blue Chairs, glamour by the sea at 8pm.",
-    "top": false
+    "pitch": "One night of the club's New Year's festival, with DJs Jesus Montanez and Luis Vazquez.",
+    "top": false,
+    "rarity": "special bar night: one night, January 1"
    }
   ],
   "2027-01-02": [
    {
-    "id": "2027-01-02-11-00-burly-bottom-designs-meet-and-greet-coco-montrese",
+    "id": "2027-01-02-cc-slaughter-s-first-saturday-of-2027-drag-show-with-mia-starr",
+    "title": "Mia Starr at CC Slaughter's",
     "venue": null,
-    "rarity": "",
-    "title": "Meet and Greet: Coco Montrese",
-    "pitch": "Meet Drag Race star Coco Montrese at Burly Bottom Designs, 11am to noon, every Saturday.",
-    "top": true
+    "pitch": "Mia Starr of Drag Race season 18 headlines at midnight, then DJ Pavblo Ibarra opens the dance floor.",
+    "top": true,
+    "rarity": "special bar night: one night, January 2"
    },
    {
     "id": "2027-01-02-13-00-cheeky-pool-club-bearadise-monthly-pool-party",
@@ -153,41 +153,41 @@
     "venue": null,
     "pitch": "Men only and clothing optional at Cheeky Pool Club with a DJ and go-go bears.",
     "top": false,
-    "rarity": "unproven: not on our list in any other week, and no season calendar covers it"
+    "rarity": "limited: once a month"
    },
    {
-    "id": "2027-01-02-21-00-coco-cabaret-mama-tits-and-the-underwires-sweet-release",
-    "title": "Mama Tits and The Underwires",
+    "id": "2027-01-02-18-00-act2pv-gala-de-los-ballets-rusos-de-diaghilev",
+    "title": "Gala de los Ballets Rusos",
     "venue": null,
-    "pitch": "Jazz, blues and anthems woven with hilarious true stories at Coco Cabaret.",
+    "pitch": "Classical ballet, bold and grand, on the Act2PV stage. The last date on sale is January 16.",
     "top": false,
-    "rarity": "weekly show: in 19 weeks of the calendars we read"
+    "rarity": "closing: 8th of 10 dates, last on January 16"
    }
   ],
   "2027-01-03": [
+   {
+    "id": "2027-01-03-19-00-coco-cabaret-tina-burner-for-the-gays-an-honorable-discharge",
+    "title": "Tina Burner: For The Gays",
+    "venue": null,
+    "pitch": "Opening night: live parodies, costume changes and plenty of camp at Coco Cabaret.",
+    "top": true,
+    "rarity": "special: opening night, 1st of 13 dates"
+   },
    {
     "id": "2027-01-03-17-00-act2pv-joni-leonard-and-neil-oh-canada",
     "title": "Joni, Leonard and Neil: Oh Canada!",
     "venue": null,
     "pitch": "Canadian duo FreePlay turn Joni, Leonard and Neil into a cappella with live-looped harmonies.",
-    "top": true,
+    "top": false,
     "rarity": "limited: Act2PV: FEATURING FREEPLAY SUNDAYS DEC 27, JAN 3, JAN 10 5:00PM"
    },
    {
-    "id": "2027-01-03-21-00-the-palm-cabaret-and-bar-tynomi-banks-she-works-hard-for-the-money",
-    "title": "Tynomi Banks at The Palm",
+    "id": "2027-01-03-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val",
+    "title": "New Year's Closing Party at Industry",
     "venue": null,
-    "pitch": "Tynomi Banks makes a triumphant return to The Palm with She Works Hard for The Money.",
+    "pitch": "The seventh and last night of the club's New Year's festival, with DJ Jose Rendon.",
     "top": false,
-    "rarity": "weekly show: in 11 weeks of the calendars we read"
-   },
-   {
-    "id": "2027-01-03-17-00-coco-cabaret-don-t-cry-for-me-argentina",
-    "title": "Don't Cry for Me Argentina",
-    "venue": null,
-    "pitch": "Powerful live vocals and dramatic choreography to an iconic theatrical score at Coco Cabaret.",
-    "top": false,
-    "rarity": "limited: 3 dates: 2027-01-03, 2027-02-07, 2027-03-07"
+    "rarity": "special bar night: one night, January 3"
    }
   ]
  }

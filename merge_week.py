@@ -1055,6 +1055,14 @@ def main():
         for r in merged:
             if r["url"] == n["url"] and r["date"] == n["date"]:
                 r.update(n["set"])
+    import runs as RUNS                            # a show its own theatre isn't staging that night, whatever another site says (2026-12-30)
+    R = RUNS.Runs()
+    off = [(r, R.off(r["title"], r["venue"], r["date"])) for r in merged]
+    for r, ds in off:
+        if ds:
+            drops["not on its theatre's own calendar that night"] += 1
+            print("NOT ON", r["date"], r["title"], "|", r["venue"], "| real dates:", ", ".join(ds[:6]))
+    merged = [r for r, ds in off if not ds]
     n_before = len(merged)
     merged = BL.keep(merged)                       # blocked venues never reach the week (data/blocklist.json)
     if n_before != len(merged):

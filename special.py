@@ -3,13 +3,18 @@
 The rule: the event of the week and each day's top pick should be a good event that does not happen every week, and
 not just another bar night. A weekly show can still be one of the three picks; it only leads when nothing special is on.
 
-What counts as proof that something repeats, strongest first:
+What counts as proof, strongest first:
   1. data/special_checks.json: a person read the organizer's page. Each row carries the page it came from.
-  2. Act2PV's own show list (act2pv.com/shows), which says "SATURDAYS" or "SUNDAYS DEC 27, JAN 3, JAN 10".
-  3. The same show at the same venue in another week: weeks we have already published (data/seen/<monday>.json), this
+  2. The theatre's own calendar (runs.py, data/runs.json): every date of every show at the Palm, Coco Cabaret and
+     Act2PV, so opening nights, last dates and shows in their second month are facts (2026-12-30: Coco's Bodies had been
+     on every Wednesday since November 11 and still led our lists as a short run).
+  3. Act2PV's own show list (act2pv.com/shows), which says "SATURDAYS" or "SUNDAYS DEC 27, JAN 3, JAN 10".
+  4. The listing's own words: "every Sunday", "nightly", "weekly", "Sundays".
+  5. The same show at the same venue in another week: weeks we have already published (data/seen/<monday>.json), this
      week's calendar, and the months ahead (data/ahead.json: the Palm, Coco Cabaret and GayGuide Vallarta calendars).
 "New to our list" is not proof of special: Act2PV's ballet gala looked new on December 26 and runs every Saturday.
-So an event nobody's season calendar covers is "unproven" and ranks with the weekly shows until someone checks it.
+So an event nobody's season calendar covers is "unproven": ahead of what we know repeats, behind what we know doesn't,
+and it never gets a "one night only" tag until someone checks it.
 
   python special.py                 this week's special and unproven events, by day
   python special.py --save          remember this week's events, so next week can tell what repeats
@@ -32,8 +37,8 @@ import week as WEEK  # noqa: E402
 SEEN = os.path.join(HERE, "data", "seen")
 ACT2 = os.path.join(HERE, "data", "act2_season.json")
 CHECKS = os.path.join(HERE, "data", "special_checks.json")
-ORDER = {"special": 6, "limited": 5, "special bar night": 4, "unproven": 2, "weekly show": 2, "weekly": 1, "weekly bar night": 0}
-LABEL = {"special": "one night, opening or closing night, or a festival", "limited": "a short run, a few dates only",
+ORDER = {"special": 6, "limited": 5, "special bar night": 4, "closing": 4, "unproven": 3, "weekly show": 2, "weekly": 1, "weekly bar night": 0}
+LABEL = {"special": "one night, opening or closing night, or a festival", "limited": "a short run, a few dates only", "closing": "its last date is within two weeks",
          "special bar night": "a one-off, but a bar night", "unproven": "new to our list, nobody's calendar says if it repeats",
          "weekly show": "runs most weeks", "weekly": "runs most weeks", "weekly bar night": "every week at a bar"}
 # Never a headline, however rare: a dinner, a class, a drink deal, a game table.
@@ -42,6 +47,20 @@ STAGE = {"drag", "cabaret", "music", "arts"}
 SEASON_SOURCES = re.compile(r"thepalmcabaret\.com|coco-cabaret\.com|gayguidevallarta\.com")
 STAGE_SOURCES = re.compile(r"thepalmcabaret\.com|coco-cabaret\.com|act2pv")
 FESTIVAL = re.compile(r"(?i)\b(festival|grand finale|opening night|closing night|one night only|final show)\b")
+# A few days in a row under one name ("STUDS New Year's Week", "Kings Fun Wknd") is a short run, not a weekly night.
+MANY_DAYS = re.compile(r"(?i)\b(?:festival|week|weekend|wknd|fin de semana|semana)\b")
+# A sign-up call is not a night out (2026-12-30: "Applications for Miss Paco's Ranch XL 2027 are now open" sat on three nights).
+CALL = re.compile(r"(?i)\b(?:applications?|auditions?|registrations?|inscripciones|convocatoria)\b[^.!?]{0,60}\b(?:open|abiertas?|deadline)\b|\b(?:casting call|call for (?:artists|vendors|performers))\b")
+_DAY = r"(?:mon|tues|wednes|thurs|fri|satur|sun)days?|lunes|martes|mi[e\u00e9]rcoles|jueves|viernes|s[a\u00e1]bados?|domingos?"
+REPEATS = re.compile(r"(?i)\b(?:every|each|cada|todos los|todas las)\s+(?:single\s+)?(?:week|night|day|evening|d[i\u00ed]as?|noches?|%s)\b|\b(?:nightly|weekly|semanal|cada semana)\b|"
+                     r"\b(?:mon|tues|wednes|thurs|fri|satur|sun)days\b" % _DAY)
+MONTHLY = re.compile(r"(?i)\b(?:monthly|once a month|mensual|(?:first|second|third|fourth|last) (?:mon|tues|wednes|thurs|fri|satur|sun)day of (?:the|every|each) month)\b")
+# A price or a plate is not a night out, whatever category a listing files it under ("$5 Wings", "Free Tequila Shot").
+DEAL = re.compile(r"(?i)^\W*(?:\$\d|free\b(?!.*\b(?:show|concert|party)\b)|\d ?x ?\d|\d-for-\d|happy hour)|\b(?:wings|tequila shots?|drink specials?|special treats|open bar)\s*$|^(?!.*\bdrag\b).*\b(?:brunch|dinner|banquet|lunch|breakfast)\b")
+RUN = {"one night": "special", "opening night": "special", "last night": "special", "opening week": "limited", "last week": "limited",
+       "short run": "limited", "once a month": "limited", "closing soon": "closing", "running": "weekly show"}
+# The same night under two names on two calendars.
+ALIAS = [(re.compile(r"\bgo ?gos?\b"), "gogo"), (re.compile(r"\bd[i\u00ed]selo a la drag\b"), "tell it to the drag")]
 STOP = set("the a an at in of and with by to for on night nights show shows live de del la el los las y pv puerto vallarta gay "
            "starring star tribute world famous presents featuring".split())
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
@@ -50,10 +69,19 @@ MON = {m[:3].lower(): i + 1 for i, m in enumerate(WEEK.MONTHS)}
 
 def fold(s):
     s = html.unescape(s or "").lower().replace("\u2019", "").replace("\u2018", "").replace("'", "").replace("&", " ")
-    return re.sub(r"\s+", " ", re.sub(r"[^\w ]+", " ", s)).strip()
+    s = re.sub(r"\s+", " ", re.sub(r"[^\w ]+", " ", s)).strip()
+    for rx, to in ALIAS:
+        s = rx.sub(to, s)
+    return s
+
+
+def venue_name(v):
+    """One name per place: Casa Cupula's pool is listed as Pool Club PV, The Pool Club and Pool Club @ Casa Cupula."""
+    return "casa cupula" if re.match(r"(?i)(?:the )?pool club\b|casa c[u\u00fa]pula\b", v or "") else v
 
 
 def key(title, venue):
+    venue = venue_name(venue)
     vt = set(fold(venue).split())
     words = frozenset(w for w in fold(title).split() if w not in STOP and w not in vt)
     return words, re.sub(r"^(the|la|el)(?=\w)", "", re.sub(r"[^a-z0-9]", "", fold(venue)))[:7]
@@ -131,7 +159,9 @@ def bar_venues():
 
 
 class Judge:
-    def __init__(self, events, seen=None, ahead=None, season=None, checks=None, bars=None):
+    def __init__(self, events, seen=None, ahead=None, season=None, checks=None, bars=None, runs=None):
+        import runs as RUNS
+        self.runs, self.tagline = RUNS.Runs() if runs is None else runs, RUNS.tag
         if seen is None:
             seen = []
             for f in sorted(os.listdir(SEEN)) if os.path.isdir(SEEN) else []:
@@ -167,10 +197,12 @@ class Judge:
         bar = k[1] in self.bars and e["category"] not in ("music", "arts", "cabaret")
         weekly = "weekly bar night" if bar else "weekly show" if e["category"] in STAGE else "weekly"
         once = "special bar night" if bar else "special"
-        for c in self.checks:
-            if c["venue"] and key("", c["venue"])[1] == k[1] and fold(c["title"]) in fold(e["title"]) and c.get("date") in (None, e["date"]):
-                kind = {"special": once, "weekly": weekly}.get(c["kind"], c["kind"])
-                return kind, c["why"]
+        c = self.checked(e)
+        if c:  # "headliner": a visiting star for one night is special wherever it is, a bar included
+            return {"special": once, "weekly": weekly, "headliner": "special"}.get(c["kind"], c["kind"]), c["why"]
+        m = self.runs.moment(e["title"], e["venue"], e["date"])
+        if m:
+            return RUN[m["kind"]], "%s, date %d of %d, %s to %s on the theatre's own calendar" % (m["kind"], m["number"], m["n"], m["first"], m["last"])
         if k[1].startswith("act2pv"):
             for s in self.season:
                 a = key(s["title"], e["venue"])
@@ -183,6 +215,13 @@ class Judge:
         ds = self.dates(e)
         weeks = {monday(d) for d in ds}
         src = " ".join(e.get("sources") or [])
+        says = "%s. %s" % (e["title"], e.get("description") or "")
+        if MONTHLY.search(says):
+            return "special bar night" if bar else "limited", "its own listing says once a month"
+        if REPEATS.search(says) and not FESTIVAL.search(e["title"]):
+            return weekly, "its own listing says %r" % REPEATS.search(says).group(0)
+        if len(weeks) <= 2 and len(ds) >= 2 and MANY_DAYS.search(e["title"]) and (dt.date.fromisoformat(ds[-1]) - dt.date.fromisoformat(ds[0])).days < 12:
+            return "limited", "a festival, %d days from %s to %s" % (len(ds), ds[0], ds[-1])
         if len(weeks) == 1:
             if len(ds) >= 5:
                 return weekly, "on %d days this week" % len(ds)
@@ -195,12 +234,45 @@ class Judge:
             return "limited", "%d dates: %s" % (len(ds), ", ".join(ds[:4]))
         return weekly, "in %d weeks of the calendars we read" % len(weeks)
 
+    def checked(self, e):
+        """The row a person wrote after reading the organizer's page, or None. A row with no venue covers a night that moves."""
+        v = key("", e["venue"])[1]
+        return next((c for c in self.checks if (not c["venue"] or key("", c["venue"])[1] == v) and fold(c["title"]) in fold(e["title"])
+                     and c.get("date") in (None, e["date"])), None)
+
     def headline(self, e):
         """Could this lead a day at all?"""
-        return (e.get("score") or 0) >= 4 and not e.get("service") and not e.get("projected") and e["category"] not in NOT_A_HEADLINE
+        c = self.checked(e)
+        return ((e.get("score") or 0) >= 4 and not e.get("service") and not e.get("projected") and not DEAL.search(e["title"])
+                and not CALL.search(e.get("description") or "") and (e["category"] not in NOT_A_HEADLINE or bool(c and c["kind"] != "weekly")))
 
     def order(self, e):
         return ORDER[self.judge(e)[0]] if self.headline(e) else -1
+
+    def tag(self, e, lang="en"):
+        """The few words printed above a title: what makes tonight different. Empty when we can't prove it."""
+        m = self.runs.moment(e["title"], e["venue"], e["date"])
+        if m:
+            return self.tagline(m, lang)
+        kind, why = self.judge(e)
+        c = self.checked(e)
+        if c and c.get("tag"):
+            return c["tag"][0 if lang == "en" else 1]
+        if "once a month" in why:
+            return "Once a month" if lang == "en" else "Una vez al mes"
+        # "In no other week" is what our lists show, never proof: Casa Cupula's Friday pool party looked like a one-off that way.
+        once = (c and c["why"].startswith("one night")) or re.search(r"(?i)\bone night only\b|\bsolo una noche\b", "%s. %s" % (e["title"], e.get("description") or ""))
+        return ("One night only" if lang == "en" else "Solo una noche") if once else ""
+
+    def usual(self, e, lang="en"):
+        """For a night that repeats: "Every Friday" or "Every night", from the dates we have seen, or ""."""
+        wd = [dt.date.fromisoformat(d).weekday() for d in self.dates(e)]
+        if len(set(wd)) >= 5:
+            return "Every night" if lang == "en" else "Todas las noches"
+        n = dt.date.fromisoformat(e["date"]).weekday()
+        if wd.count(n) < 2:
+            return ""
+        return "Every " + DAYS[n].capitalize() if lang == "en" else "Todos los " + ["lunes", "martes", "mi\u00e9rcoles", "jueves", "viernes", "s\u00e1bados", "domingos"][n]
 
 
 def events_now():
@@ -218,8 +290,8 @@ def save():
 
 
 def selftest():
-    def ev(t, v, d, c="cabaret", s=5, src=()):
-        return {"title": t, "venue": v, "date": d, "category": c, "score": s, "sources": list(src)}
+    def ev(t, v, d, c="cabaret", s=5, src=(), desc=""):
+        return {"title": t, "venue": v, "date": d, "category": c, "score": s, "sources": list(src), "description": desc}
     act = parse_act2("".join("<p>%s</p>" % x for x in [
         "GET TICKETS", "GALA DE LOS BALLETS RUSOS DE DIAGHILEV", "Saturday", ",", "MAINSTAGE", "SATURDAYS", "6:00PM", "GET TICKETS",
         "NIGHTCAP WITH MARK HARTMAN", "NO COVER PIANO BAR", ",", "Saturday", ",", "MAESTRO'S PIANO BAR", "SATURDAYS", "9:00PM", "GET TICKETS",
@@ -238,19 +310,43 @@ def selftest():
          ev("Stayin Alive: Bee Gees Tribute", "Act2PV", "2027-01-10", "music", 4),
          ev("Cowboy Fantasy Night", "The Banana Factory", "2026-12-26", "party", src=["https://www.gayguidevallarta.com/x"]),
          ev("Red Room Disco Night", "Eagle Puerto Vallarta", "2026-12-26", "party"),
-         ev("Trivia", "STUDS Bear & Leather Bar", "2026-12-21", "party")]
-    j = Judge(E, seen=seen, ahead=ahead, season=act, checks=[{"title": "red room", "venue": "Eagle Puerto Vallarta", "kind": "special", "why": "x"}],
-              bars={key("", v)[1] for v in ("The Banana Factory", "Eagle Puerto Vallarta", "STUDS Bear & Leather Bar")})
-    want = ["weekly show", "weekly show", "weekly show", "special", "limited", "special", "special", "special bar night", "special bar night", "weekly bar night"]
+         ev("Trivia", "STUDS Bear & Leather Bar", "2026-12-21", "party"),
+         ev("Humans: Bodies Within", "Coco Cabaret", "2026-12-09"), ev("Humans: Bodies Within", "Coco Cabaret", "2026-12-30"),
+         ev("Hot Go-gos", "Blue Chairs", "2027-01-01", "party", desc="Go-go dancers perform on the rooftop, nightly."),
+         ev("Sunday Pool Party", "The Tryst Puerto Vallarta", "2027-01-03", "party", desc="The Pool Party is every Sunday from 1pm"),
+         ev("Tell It to the Drag!", "La Catrina Cantina", "2027-01-01", "drag"), ev("First Saturday of 2027 drag show with Mia Starr", "CC Slaughter's", "2027-01-02", "drag"),
+         ev("Bearadise Pool Party", "Cheeky Pool Club", "2027-01-02", "party", desc="Join us for a Monthly Pool Party")]
+    seen.append(["\u00a1D\u00edselo a La Drag!", "La Catrina Cantina", "2026-12-18"])
+    import runs as RUNS
+    R = RUNS.Runs({"shows": [{"venue": "Coco Cabaret", "title": "Humans: Bodies Within", "dates": ["2026-11-11", "2026-11-18", "2026-11-25", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-23", "2026-12-30"]},
+                             {"venue": "Coco Cabaret", "title": "Mama Tits", "dates": ["2026-11-28", "2027-04-24"]}]})
+    fest = [ev("STUDS New Year's Week", "STUDS Bear & Leather Bar", "2026-12-%d" % d, "bear") for d in (28, 29, 30, 31)] + [ev("STUDS New Year's Week", "STUDS Bear & Leather Bar", "2027-01-0%d" % d, "bear") for d in (1, 2, 3)]
+    fest += [ev("Temptation Pool Party", "Casa Cupula", "2027-01-01", "party"), ev("Miss Ranch XL", "Paco's Ranch", "2027-01-01", "drag", desc="Applications for Miss Ranch XL 2027 are now open!"),
+             ev("Gay+ Mixer", "Lalo's Karaoke Bar", "2027-01-05", "community"), ev("Support circle", "SETAC", "2027-01-05", "community"), ev("Cattriona, winner", "CC Slaughter's", "2027-01-01", "drag")]
+    seen.append(["Temptation Pool Party", "Pool Club @ Casa Cupula", "2027-01-08"])
+    j = Judge(E + fest, runs=R, seen=seen, ahead=ahead, season=act, checks=[{"title": "red room", "venue": "Eagle Puerto Vallarta", "kind": "special", "why": "x"},
+              {"title": "gay mixer", "venue": None, "kind": "limited", "why": "a new place every week", "tag": ["New place this week", "Nuevo lugar esta semana"]},
+              {"title": "cattriona", "venue": "CC Slaughter's", "date": "2027-01-01", "kind": "headliner", "why": "one night: x"}],
+              bars={key("", v)[1] for v in ("The Banana Factory", "Eagle Puerto Vallarta", "STUDS Bear & Leather Bar", "CC Slaughter's", "Paco's Ranch")})
+    want = ["weekly show", "weekly show", "weekly show", "special", "limited", "special", "special", "special bar night", "special bar night", "weekly bar night",
+            "weekly show", "special", "weekly", "weekly", "weekly show", "unproven", "limited"]
     got = [j.judge(e)[0] for e in E]
     bad = [(e["title"], g, w) for e, g, w in zip(E, got, want) if g != w]
     if act[3]["dates"] != ["2027-01-11", "2027-01-18"]:
         bad.append(("two dates, one month", act[3]["dates"], "Jan 11 and 18"))
     if j.headline(ev("Christmas Dinner", "X", "2026-12-25", "food")) or j.headline(ev("ELO night", "Nacho Daddy", "2026-12-21", "arts", 3)):
         bad.append(("a dinner or a straight bar could lead", True, False))
+    if any(j.headline(ev(t, "X", "2026-12-25", "party")) for t in ("$5 Wings", "Free Tequila Shot", "New Years Eve 2027 Banquet")) or not j.headline(ev("The Tryst Drag Brunch", "X", "2026-12-27", "drag")):
+        bad.append(("a drink deal could lead, or a drag brunch could not", True, False))
+    if [j.tag(E[11]), j.tag(E[11], "es"), j.tag(E[10]), j.tag(E[16])] != ["Last date on sale", "\u00daltima fecha a la venta", "", "Once a month"]:
+        bad.append(("tags", [j.tag(E[11]), j.tag(E[10]), j.tag(E[16])], "Last date on sale, nothing, Once a month"))
+    got2 = [(j.judge(e)[0], j.headline(e), j.tag(e)) for e in fest[6:]]
+    want2 = [("limited", True, ""), ("weekly", True, ""), ("unproven", False, ""), ("limited", True, "New place this week"), ("unproven", False, ""), ("special", True, "One night only")]
+    bad += [(e["title"], g, w) for e, g, w in zip(fest[6:], got2, want2) if g != w]
     for b in bad:
         print("WRONG", b)
-    print("special selftest: %d of %d right" % (len(want) + 2 - len(bad), len(want) + 2))
+    n = len(want) + len(want2) + 4
+    print("special selftest: %d of %d right" % (n - len(bad), n))
     return 1 if bad else 0
 
 

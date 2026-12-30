@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-28-17-00-the-palm-cabaret-and-bar-sol-rose-in-beyond-the-sea-an
  d-beyond@pvgays.com
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20261228T230000Z
 SUMMARY:Sol Rose in Beyond the Sea... and Beyond!
 LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
@@ -22,7 +22,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-19-00-la-catrina-cantina-lettuce-rejoice@pvgays.com
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20261229T010000Z
 SUMMARY:Lettuce Rejoice!
 LOCATION:La Catrina Cantina\, Lázaro Cárdenas 315B\, Puerto Vallarta
@@ -35,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-17-00-coco-cabaret-levi-kreis-home-for-the-holidays@pvgays.c
  om
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20261228T230000Z
 SUMMARY:Levi Kreis: Home for the Holidays
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -48,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-17-00-coco-cabaret-ada-vox-music-speaks@pvgays.com
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20261229T230000Z
 SUMMARY:Ada Vox: Music Speaks
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -61,7 +61,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-18-30-luna-lounge-crazy-senoritas-surviving-2026@pvgays.com
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20261230T003000Z
 SUMMARY:Crazy Senoritas: Surviving 2026
 LOCATION:Luna Lounge\, Av. México 27\, Centro\, Bucerías\, Puerto Vallart
@@ -75,7 +75,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-21-00-the-palm-cabaret-and-bar-ariana-grande-tribute-starrin
  g-patriz@pvgays.com
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20261230T030000Z
 SUMMARY:Ariana Grande: Tribute Starring Patriz
 LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
@@ -87,7 +87,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-21-00-the-palm-cabaret-and-bar-shangela-in-star-struck@pvgay
  s.com
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20261231T030000Z
 SUMMARY:Shangela in Star Struck
 LOCATION:The Palm Cabaret & Bar\, Olas Altas 508\, Puerto Vallarta
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-19-00-coco-cabaret-humans-bodies-within@pvgays.com
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20261231T010000Z
 SUMMARY:Humans: Bodies Within
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-19-30-act2pv-a-very-gaga-holiday@pvgays.com
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20261231T013000Z
 SUMMARY:A Very Gaga Holiday
 LOCATION:Act2PV\, Basilio Badillo\, Puerto Vallarta
@@ -124,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-21-00-coco-cabaret-new-years-eve-with-levi-kreis@pvgays.com
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20270101T030000Z
 SUMMARY:New Year's Eve with Levi Kreis
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -136,8 +136,21 @@ URL:https://pvgays.com/?e=9h8r8n&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-21-00-the-tryst-puerto-vallarta-new-years-eve-at-the-tryst-p
+ uerto-vallarta-with@pvgays.com
+DTSTAMP:20261230T152937Z
+DTSTART:20270101T030000Z
+SUMMARY:New Year's Eve with Countess Luann
+LOCATION:The Tryst Puerto Vallarta\, 138 Púlpito\, Puerto Vallarta
+DESCRIPTION:Countess Luann hosts nine floors up: DJ Mascfish\, fireworks an
+ d a champagne toast at midnight.\nhttps://pvgays.com/?e=1m0lo5p&utm_source
+ =calendar&utm_medium=feed
+URL:https://pvgays.com/?e=1m0lo5p&utm_source=calendar&utm_medium=feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-20-00-la-noche-2027-new-year-s-eve@pvgays.com
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20270101T020000Z
 SUMMARY:New Year's Eve at La Noche
 LOCATION:La Noche\, Lázaro Cárdenas 263\, Puerto Vallarta
@@ -148,73 +161,61 @@ URL:https://pvgays.com/?e=1cnj94u&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-17-00-vallarta-yacht-rentals-the-escandalo-lgbt-luxury-sunse
- t-cruise@pvgays.com
-DTSTAMP:20261230T145748Z
-DTSTART:20261231T230000Z
-SUMMARY:LGBT+ Luxury Sunset Cruise
-LOCATION:Vallarta Yacht Rentals\, the Escándalo\, Mástil 12\, Puerto Vall
- arta
-DESCRIPTION:Three hours on the 48-foot yacht Escandalo out of Marina Vallar
- ta\, open bar and appetizers.\nhttps://pvgays.com/?e=1keovfe&utm_source=ca
- lendar&utm_medium=feed
-URL:https://pvgays.com/?e=1keovfe&utm_source=calendar&utm_medium=feed
+UID:2027-01-01-00-00-cc-slaughter-s-cattriona-winner-of-la-mas-draga@pvgays
+ .com
+DTSTAMP:20261230T152937Z
+DTSTART:20270102T060000Z
+SUMMARY:Cattriona at CC Slaughter's
+LOCATION:CC Slaughter's\, Lázaro Cárdenas 254\, Puerto Vallarta
+DESCRIPTION:Our top pick of the day. The winner of La Más Draga season 6 h
+ eadlines the midnight show\, with the bar's own Delta Queens.\nhttps://pvg
+ ays.com/?e=16jk6e9&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/?e=16jk6e9&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-01-21-00-the-palm-cabaret-and-bar-sutton-lee-seymour-sasshole@p
- vgays.com
-DTSTAMP:20261230T145748Z
-DTSTART:20270102T030000Z
-SUMMARY:Sutton Lee Seymour: Sasshole
-LOCATION:The Palm Cabaret & Bar\, Olas Altas 508\, Puerto Vallarta
-DESCRIPTION:Our top pick of the day. The queen of musical comedy returns to
-  The Palm with an all-new\, side-splitting show.\nhttps://pvgays.com/?e=1f
- b0olc&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/?e=1fb0olc&utm_source=calendar&utm_medium=feed
+UID:2027-01-01-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto
+ -vallarta@pvgays.com
+DTSTAMP:20261230T152937Z
+DTSTART:20270101T170000Z
+SUMMARY:New Year's Day at Mantamar
+LOCATION:Mantamar Beach Club\, Malecón 169\, Puerto Vallarta
+DESCRIPTION:The beach club's circuit pool party runs 11am to 8pm. The festi
+ val closes on Sunday.\nhttps://pvgays.com/?e=fn3qz9&utm_source=calendar&ut
+ m_medium=feed
+URL:https://pvgays.com/?e=fn3qz9&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-01-23-00-la-catrina-cantina-diselo-a-la-drag@pvgays.com
-DTSTAMP:20261230T145748Z
+UID:2027-01-01-23-00-industry-night-club-pv-industry-new-years-celebration-
+ festival-puerto-val@pvgays.com
+DTSTAMP:20261230T152937Z
 DTSTART:20270102T050000Z
-SUMMARY:Diselo a la Drag
-LOCATION:La Catrina Cantina\, Lázaro Cárdenas 315B\, Puerto Vallarta
-DESCRIPTION:Air the dirty laundry with drag\, tequila and the greatest hits
-  of Juan Gabriel.\nhttps://pvgays.com/?e=ti5n0b&utm_source=calendar&utm_me
- dium=feed
-URL:https://pvgays.com/?e=ti5n0b&utm_source=calendar&utm_medium=feed
+SUMMARY:Black Party at Industry
+LOCATION:Industry Night Club PV\, Lázaro Cárdenas 258\, Puerto Vallarta
+DESCRIPTION:One night of the club's New Year's festival\, with DJs Jesus Mo
+ ntanez and Luis Vazquez.\nhttps://pvgays.com/?e=8f0v0q&utm_source=calendar
+ &utm_medium=feed
+URL:https://pvgays.com/?e=8f0v0q&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-01-20-00-blue-chairs-big-drag-show@pvgays.com
-DTSTAMP:20261230T145748Z
-DTSTART:20270102T020000Z
-SUMMARY:Big Drag Show at Blue Chairs
-LOCATION:Blue Chairs\, Calle Malecón # 4\, Puerto Vallarta
-DESCRIPTION:Free drag on the 8th-floor rooftop bar at Blue Chairs\, glamour
-  by the sea at 8pm.\nhttps://pvgays.com/?e=xiyxpq&utm_source=calendar&utm_
- medium=feed
-URL:https://pvgays.com/?e=xiyxpq&utm_source=calendar&utm_medium=feed
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-02-11-00-burly-bottom-designs-meet-and-greet-coco-montrese@pvga
- ys.com
-DTSTAMP:20261230T145748Z
-DTSTART:20270102T170000Z
-SUMMARY:Meet and Greet: Coco Montrese
-LOCATION:Burly Bottom Designs\, Aquiles Serdán 265 D\, Puerto Vallarta
-DESCRIPTION:Our top pick of the day. Meet Drag Race star Coco Montrese at B
- urly Bottom Designs\, 11am to noon\, every Saturday.\nhttps://pvgays.com/?
- e=14krqdx&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/?e=14krqdx&utm_source=calendar&utm_medium=feed
+UID:2027-01-02-cc-slaughter-s-first-saturday-of-2027-drag-show-with-mia-sta
+ rr@pvgays.com
+DTSTAMP:20261230T152937Z
+DTSTART:20270103T060000Z
+SUMMARY:Mia Starr at CC Slaughter's
+LOCATION:CC Slaughter's\, Lázaro Cárdenas 254\, Puerto Vallarta
+DESCRIPTION:Our top pick of the day. Mia Starr of Drag Race season 18 headl
+ ines at midnight\, then DJ Pavblo Ibarra opens the dance floor.\nhttps://p
+ vgays.com/?e=1n58sni&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/?e=1n58sni&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-13-00-cheeky-pool-club-bearadise-monthly-pool-party@pvgays.c
  om
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20270102T190000Z
 SUMMARY:Bearadise Monthly Pool Party
 LOCATION:Cheeky Pool Club\, Venustiano Carranza 527\, Puerto Vallarta
@@ -225,55 +226,55 @@ URL:https://pvgays.com/?e=1dc3m8a&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-02-21-00-coco-cabaret-mama-tits-and-the-underwires-sweet-releas
- e@pvgays.com
-DTSTAMP:20261230T145748Z
-DTSTART:20270103T030000Z
-SUMMARY:Mama Tits and The Underwires
+UID:2027-01-02-18-00-act2pv-gala-de-los-ballets-rusos-de-diaghilev@pvgays.c
+ om
+DTSTAMP:20261230T152937Z
+DTSTART:20270103T000000Z
+SUMMARY:Gala de los Ballets Rusos
+LOCATION:Act2PV\, Basilio Badillo\, Puerto Vallarta
+DESCRIPTION:Classical ballet\, bold and grand\, on the Act2PV stage. The la
+ st date on sale is January 16.\nhttps://pvgays.com/?e=1p9pl3h&utm_source=c
+ alendar&utm_medium=feed
+URL:https://pvgays.com/?e=1p9pl3h&utm_source=calendar&utm_medium=feed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-19-00-coco-cabaret-tina-burner-for-the-gays-an-honorable-dis
+ charge@pvgays.com
+DTSTAMP:20261230T152937Z
+DTSTART:20270104T010000Z
+SUMMARY:Tina Burner – For The Gays: An Honorable Discharge
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
  rto Vallarta
-DESCRIPTION:Jazz\, blues and anthems woven with hilarious true stories at C
- oco Cabaret.\nhttps://pvgays.com/?e=1nu5kry&utm_source=calendar&utm_medium
- =feed
-URL:https://pvgays.com/?e=1nu5kry&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Our top pick of the day. Opening night: live parodies\, costume
+  changes and plenty of camp at Coco Cabaret.\nhttps://pvgays.com/?e=1tfl1z
+ 3&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/?e=1tfl1z3&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-17-00-act2pv-joni-leonard-and-neil-oh-canada@pvgays.com
-DTSTAMP:20261230T145748Z
+DTSTAMP:20261230T152937Z
 DTSTART:20270103T230000Z
 SUMMARY:Joni\, Leonard and Neil: Oh Canada!
 LOCATION:Act2PV\, Basilio Badillo\, Puerto Vallarta
-DESCRIPTION:Our top pick of the day. Canadian duo FreePlay turn Joni\, Leon
- ard and Neil into a cappella with live-looped harmonies.\nhttps://pvgays.c
- om/?e=11dw0xq&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Canadian duo FreePlay turn Joni\, Leonard and Neil into a cappe
+ lla with live-looped harmonies.\nhttps://pvgays.com/?e=11dw0xq&utm_source=
+ calendar&utm_medium=feed
 URL:https://pvgays.com/?e=11dw0xq&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-03-21-00-the-palm-cabaret-and-bar-tynomi-banks-she-works-hard-f
- or-the-money@pvgays.com
-DTSTAMP:20261230T145748Z
-DTSTART:20270104T030000Z
-SUMMARY:Tynomi Banks at The Palm
-LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
-DESCRIPTION:Tynomi Banks makes a triumphant return to The Palm with She Wor
- ks Hard for The Money.\nhttps://pvgays.com/?e=1f724v7&utm_source=calendar&
- utm_medium=feed
-URL:https://pvgays.com/?e=1f724v7&utm_source=calendar&utm_medium=feed
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-03-17-00-coco-cabaret-don-t-cry-for-me-argentina@pvgays.com
-DTSTAMP:20261230T145748Z
-DTSTART:20270103T230000Z
-SUMMARY:Don't Cry for Me Argentina
-LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
- rto Vallarta
-DESCRIPTION:Powerful live vocals and dramatic choreography to an iconic the
- atrical score at Coco Cabaret.\nhttps://pvgays.com/?e=lyucir&utm_source=ca
- lendar&utm_medium=feed
-URL:https://pvgays.com/?e=lyucir&utm_source=calendar&utm_medium=feed
+UID:2027-01-03-23-00-industry-night-club-pv-industry-new-years-celebration-
+ festival-puerto-val@pvgays.com
+DTSTAMP:20261230T152937Z
+DTSTART:20270104T050000Z
+SUMMARY:New Year's Closing Party at Industry
+LOCATION:Industry Night Club PV\, Lázaro Cárdenas 258\, Puerto Vallarta
+DESCRIPTION:The seventh and last night of the club's New Year's festival\, 
+ with DJ Jose Rendon.\nhttps://pvgays.com/?e=1eh8yko&utm_source=calendar&ut
+ m_medium=feed
+URL:https://pvgays.com/?e=1eh8yko&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

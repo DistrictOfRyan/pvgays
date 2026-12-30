@@ -124,8 +124,8 @@ SKY = open(os.path.join(HERE, "docs", "skyline.svg"), encoding="utf-8").read().r
 
 def ev_block(e, title, venue, pitch, top):
     price = tr(e["price"] or "")
-    m = re.match(r"(\d{1,2}(?::\d\d)?)\s*(am|pm)", e["time_label"].lower())
-    tl_html = f'<b>{m.group(1)}</b><small>{m.group(2).upper()}</small>' if m else esc(e["time_label"])
+    m = WK.clock(e["time_label"])
+    tl_html = f'<b>{m[0]}</b><small>{m[1].upper()}</small>' if m else esc(e["time_label"])
     v = venue or VENUE_FIX.get(e["venue"], e["venue"])
     return (f'<article class="ev{" top" if top else ""}" data-id="{esc(e["id"])}">'
             f'{"<span class=tag>%s</span>" % L("top") if top else ""}'
@@ -176,7 +176,7 @@ def build():
     for i, d in enumerate(days):
         dt = date.fromisoformat(d)
         rows = [(BY_ID[pid], t or BY_ID[pid]["title"], v, tr(p), top) for pid, t, v, p, top in PICKS[d]]
-        rows.sort(key=lambda r: r[0]["start_time"] or "99")  # time order; the box goes wherever the pick falls
+        rows.sort(key=lambda r: WK.night_key(r[0]["start_time"]))  # time order; the box goes wherever the pick falls
         more = sum(1 for e in WEEK if e["date"] == d) - len(rows)
         cards.append(f'''<section class="card day" id="c{i + 1}">{papel(i + 1, date.fromisoformat(d))}
   <header><div class="eyebrow">{L("day_eyebrow")}</div><h2 class="dow{' acc' if ES and ESL.DOW[dt.weekday()][:2] in ('mi', 'sá') else ''}">{ESL.DOW[dt.weekday()].capitalize() if ES else DOW[dt.weekday()]}</h2>

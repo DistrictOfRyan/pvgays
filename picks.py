@@ -18,8 +18,10 @@ the listing's own markup. Leave it out when the listing names nobody.
 Rules a picks file must meet (check_cards.py enforces them):
   * every id is a real event on that day; three distinct venues per day; exactly one top pick per day
   * pitches say only what the event's own listing says; no em dashes; La Catrina Cantina is never called a gay bar
-  * a weekly show or bar night never leads a day, or the week, while something special is on (special.py decides which is
-    which; 2026-12-25). `python picks.py --check` enforces it. A person can overrule it with "weekly_ok": "<reason>" on the pick.
+  * a weekly show or bar night is never one of the three, or the event of the week, while something special is on at another
+    venue that day (special.py decides which is which; the lead since 2026-12-25, all three since 2026-12-30: "I want to
+    highlight special events first and foremost as primary events, and then just fill in the gaps with any repeating events").
+    `python picks.py --check` enforces it. A person can overrule it with "weekly_ok": "<reason>" on the pick.
 """
 import json
 import os
@@ -87,6 +89,11 @@ def rank(e, nights=None):
     return r
 
 
+def blocked(e):
+    import blocklist as BL
+    return BL.blocked(e)
+
+
 def past_tops(start):
     """Titles that led a day or a week in the last four picks files: those have had their turn."""
     out = set()
@@ -98,23 +105,32 @@ def past_tops(start):
 
 
 def check(start=None, today=None):
-    """Problems with this week's leads, from today on: weekly while something special was available."""
+    """Problems with this week's picks, from today on: something that repeats while something special was available."""
     start = start or WEEK.week_start().isoformat()
     p, today = load(start), today or WEEK.today_pv().isoformat()
     if not p:
         return ["no picks file for %s" % start]
     events = {e["id"]: e for e in SP.events_now()}
     J, bad = SP.Judge(list(events.values())), []
-    good = SP.ORDER["limited"]
+    good, once = SP.ORDER["limited"], SP.ORDER["special bar night"]
+    # A festival picked on one day has had its turn: nothing repeats inside a week.
+    turn = [(d, SP.key(events[x["id"]]["title"], events[x["id"]]["venue"])) for d, rows in p["days"].items() for x in rows if x["id"] in events]
     for d, rows in p["days"].items():
-        top = next((x for x in rows if x.get("top")), None)
-        e = events.get(top["id"]) if top else None
-        if d < today or not e or top.get("weekly_ok") or J.order(e) >= good:
+        if d < today:
             continue
-        better = [x for x in events.values() if x["date"] == d and J.order(x) >= good and not NEVER.search(x["title"])]
-        if better:
-            bad.append("%s leads with %r (%s) while %s" % (d, top["title"], J.judge(e)[1],
-                       "; ".join("%s at %s is %s" % (x["title"], x["venue"], J.judge(x)[0]) for x in better[:3])))
+        mine = [(x, events[x["id"]]) for x in rows if x["id"] in events]
+        special = [x for x in events.values() if x["date"] == d and J.order(x) >= once and not NEVER.search(x["title"]) and not blocked(x)
+                   and not any(dd != d and SP.same(k, SP.key(x["title"], x["venue"])) for dd, k in turn)]
+        for x, e in mine:
+            if x.get("weekly_ok") or J.order(e) >= (good if x.get("top") else once):
+                continue
+            theirs = {SP.key("", o["venue"])[1] for _, o in mine if o is not e}
+            better = [o for o in special if J.order(o) > J.order(e) and SP.key("", o["venue"])[1] not in theirs and o["id"] not in {q["id"] for q, _ in mine}]
+            if x.get("top"):  # the lead has to be the day's best, so a special in second place counts too
+                better += [o for _, o in mine if o is not e and J.order(o) > J.order(e) and J.order(o) >= good]
+            if better:
+                bad.append("%s %s %r (%s) while %s" % (d, "leads with" if x.get("top") else "picks", x["title"], J.judge(e)[1],
+                           "; ".join("%s at %s is %s" % (o["title"], o["venue"], J.judge(o)[0]) for o in better[:3])))
     w = p.get("eotw") or {}
     e = events.get(w.get("id"))
     if e and not w.get("weekly_ok") and J.order(e) < good and any(J.order(x) >= good for x in events.values()):
@@ -139,7 +155,7 @@ def draft(start=None):
         chosen, venues = [], set()
         for e in day:
             v = e["venue"].lower()
-            if v in venues or rank(e, nights) < 0 or norm_title(e["title"]) in used:
+            if v in venues or rank(e, nights) < 0 or norm_title(e["title"]) in used or blocked(e):
                 continue
             chosen.append(e)
             venues.add(v)
@@ -148,8 +164,8 @@ def draft(start=None):
                 break
         days[d.isoformat()] = [{"id": e["id"], "title": e["title"], "venue": None,
                                 "pitch": first_sentence(e.get("description")) or e["title"] + ".",
-                                "top": i == 0, "rarity": ": ".join(J.judge(e))} for i, e in enumerate(chosen)]
-    best = max((e for e in events if not NEVER.search(e["title"])), key=lambda e: (R(e), e["date"] >= start), default=None)
+                                "top": i == 0, "rarity": ": ".join(J.judge(e))} for i, e in enumerate(chosen)]  # best first
+    best = max((e for e in events if not NEVER.search(e["title"]) and not blocked(e)), key=lambda e: (R(e), e["date"] >= start), default=None)
     out = {"week_start": start, "status": "draft",
            "eotw": {"id": best["id"], "title": best["title"], "pitch": first_sentence(best.get("description"), 200),
                     "why": "", "rarity": ": ".join(J.judge(best))} if best else None,

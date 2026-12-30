@@ -22,5 +22,88 @@
   "kind": "special",
   "why": "Christmas Day of the four-day Making Spirits Wet Festival",
   "evidence": "https://www.eventbrite.com/e/ho-ho-hoe-making-spirits-wet-festival-christmas-pool-party-week-tickets-2007033824196"
+ },
+ {
+  "title": "Cattriona",
+  "venue": "CC Slaughter's",
+  "date": "2027-01-01",
+  "kind": "headliner",
+  "why": "one night: the bar's own poster is dated January 1, 2027",
+  "evidence": "https://www.instagram.com/p/DhRJcrJESHl/"
+ },
+ {
+  "title": "First Saturday of 2027",
+  "venue": "CC Slaughter's",
+  "date": "2027-01-02",
+  "kind": "headliner",
+  "why": "one night: the bar's own poster is dated January 2, 2027",
+  "evidence": "https://www.instagram.com/p/DhROQsnEddX/"
+ },
+ {
+  "title": "New Years Eve at The Tryst",
+  "venue": "The Tryst Puerto Vallarta",
+  "date": "2026-12-31",
+  "kind": "special",
+  "why": "one night: the rooftop's New Year's Eve party, 9pm to midnight",
+  "evidence": "https://www.eventbrite.com/e/new-years-eve-at-the-tryst-puerto-vallarta-with-countess-luann-tickets-2004456685906"
+ },
+ {
+  "title": "New Year's Eve Countdown Party",
+  "venue": "Eagle Puerto Vallarta",
+  "date": "2026-12-31",
+  "kind": "special",
+  "why": "one night: the Eagle's New Year's Eve party",
+  "evidence": "https://eaglepuertovallarta.com/en/schedule"
+ },
+ {
+  "title": "Gay+ Mixer",
+  "venue": null,
+  "kind": "limited",
+  "why": "free, and at a different place every Tuesday, so where it is this week is the news",
+  "tag": [
+   "New place this week",
+   "Nuevo lugar esta semana"
+  ],
+  "evidence": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/"
+ },
+ {
+  "title": "White Party PV at Industry",
+  "venue": "Industry Night Club PV",
+  "date": "2026-12-30",
+  "kind": "special",
+  "why": "one night: named in the club's own New Year's program",
+  "evidence": "https://www.instagram.com/p/DhUE0AOvAB_/"
+ },
+ {
+  "title": "Metamorphosis: New Year's Eve at Industry",
+  "venue": "Industry Night Club PV",
+  "date": "2026-12-31",
+  "kind": "special",
+  "why": "one night: named in the club's own New Year's program",
+  "evidence": "https://www.instagram.com/p/DhUE0AOvAB_/"
+ },
+ {
+  "title": "Black Party at Industry",
+  "venue": "Industry Night Club PV",
+  "date": "2027-01-01",
+  "kind": "special",
+  "why": "one night: named in the club's own New Year's program",
+  "evidence": "https://www.instagram.com/p/DhUE0AOvAB_/"
+ },
+ {
+  "title": "Red Room at Industry",
+  "venue": "Industry Night Club PV",
+  "date": "2027-01-02",
+  "kind": "special",
+  "why": "one night: named in the club's own New Year's program",
+  "evidence": "https://www.instagram.com/p/DhUE0AOvAB_/"
+ },
+ {
+  "title": "New Year's Closing Party at Industry",
+  "venue": "Industry Night Club PV",
+  "date": "2027-01-03",
+  "kind": "special",
+  "why": "one night: named in the club's own New Year's program",
+  "evidence": "https://www.instagram.com/p/DhUE0AOvAB_/"
  }
 ]
