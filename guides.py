@@ -3,9 +3,10 @@
 Each guide is one file in data/guides/<id>.json holding both languages and its sources. This writes
 docs/guides/<slug>/index.html, docs/es/guias/<slug>/index.html, and an index page for each language.
 Text can carry inline links as [label](https://...). Everything else is escaped.
+A guide's "changes" list names the day a fact runs out (a sale ends, a price goes up) and the words to swap once it has.
 
     python guides.py            build every guide
-    python guides.py --check    build, then fail on an em dash, a missing source or a dead internal link
+    python guides.py --check    build, then fail on an em dash, a missing source, a dead internal link or a change that lost its words
 """
 import glob
 import html
@@ -21,6 +22,7 @@ SITE = json.load(open(os.path.join(HERE, "site.json"), encoding="utf-8"))["url"]
 
 from lesbian import GA4  # noqa: E402  (one measurement ID for the whole site)
 import event_ld as EL  # noqa: E402
+import week as WK  # noqa: E402
 
 L = {
     "en": dict(lang="en", locale="en_US", base="guides/", root_rel=2, home="", other_home="es/",
@@ -116,8 +118,29 @@ def nice_date(iso, lang):
     return f"{mo} {int(d)}, {y}" if lang == "en" else f"{int(d)} {mo} {y}"
 
 
-def load():
+def quoted(s):
+    """The words as they sit inside a JSON string."""
+    return json.dumps(s, ensure_ascii=False)[1:-1]
+
+
+def on_day(g, day):
+    """The guide as it reads on that day: every change dated before it has had its words swapped, on the page and on the cards."""
+    for c in g.get("changes", []):
+        if str(day) > c["after"]:
+            for lang in ("en", "es"):
+                text = json.dumps(g[lang], ensure_ascii=False)
+                for old, new in c.get(lang, []):
+                    text = text.replace(quoted(old), quoted(new))
+                g[lang] = json.loads(text)
+    return g
+
+
+def raw():
     return [json.load(open(p, encoding="utf-8")) for p in sorted(glob.glob(os.path.join(GDIR, "*.json")))]
+
+
+def load():
+    return [on_day(g, WK.today_pv()) for g in raw()]
 
 
 def url_of(g, lang):
@@ -187,7 +210,7 @@ def event_desc(blocks, url):
     Search Console flagged the guides' events for a missing description (2026-12-12); this is the page's own text."""
     link = "(" + url + ")"
     plain = lambda t: re.sub(r"\*\*|__", "", LINK.sub(r"\1", t)).strip()
-    cell = sentence = row = ""
+    cell = sentence = row = note = ""
     for b in blocks:
         if b["type"] == "table":
             for r in b.get("rows", []):
@@ -197,18 +220,30 @@ def event_desc(blocks, url):
                         cell = plain(hit)
                     else:  # the cell is only the name: say what the rest of its row says
                         row = plain(hit) + ". " + ". ".join(f"{h}: {plain(c)}" for h, c in zip(b.get("cols", [])[1:], r[1:]) if c)
-        elif b["type"] in ("p", "ul", "callout") and not sentence:
+        elif b["type"] in ("p", "ul", "callout"):
             for t in {"p": [b.get("text", "")], "ul": b.get("items", []), "callout": b.get("paras", [])}[b["type"]]:
                 # one paragraph can name several events: take only the sentence that links to this one
                 s = next((s for s in re.split(r"(?<=[.!?])\s+(?=[\[A-Z¿¡])", t) if link in s), "")
+                if s and b["type"] == "callout":  # a note about buying, not about the event: only when nothing else names it
+                    note = note or plain(s)
+                elif s:
+                    sentence = sentence or plain(s)
                 if s:
-                    sentence = plain(s)
                     break
-    t = cell or sentence or row
+    t = cell or sentence or row or note
     if len(t) > 300:
         cut = t[:300].rsplit(". ", 1)[0]
         t = cut + "." if len(cut) > 80 else t[:297].rsplit(" ", 1)[0] + "..."
     return t
+
+
+def listing(ev):
+    """Offers, image and performer from the listing's own markup, when it has them. Eventbrite keeps naming its lowest tier after
+    that one sells out, so an event can carry the price that is really on sale ("price" in the guide's events list)."""
+    x = EL.extra_guide(ev)
+    if ev.get("price") and x.get("offers"):
+        x["offers"]["price"] = ev["price"]
+    return x
 
 
 def guide_page(g, lang):
@@ -234,7 +269,7 @@ def guide_page(g, lang):
                                 "address": {"@type": "PostalAddress", "addressLocality": "Puerto Vallarta", "addressRegion": "Jalisco", "addressCountry": "MX"}},
                    "url": ev["url"], "organizer": {"@type": "Organization", "name": ev.get("organizer") or ev["name"], "url": ev["url"]},
                    **({"description": d} if (d := event_desc(G["blocks"], ev["url"])) else {}),
-                   **EL.extra_guide(ev)})  # offers, image, performer from the listing's own markup, when it has them
+                   **listing(ev)})
     meta = f'{L[lang]["published"]} {nice_date(g["published"], lang)}'
     if g["updated"] != g["published"]:
         meta += f' · {L[lang]["updated"]} {nice_date(g["updated"], lang)}'
@@ -334,7 +369,7 @@ def check():
         if not g.get("sources"):
             problems.append(f"{g['id']}: no sources")
         for lang in ("en", "es"):
-            txt = json.dumps(g[lang], ensure_ascii=False)
+            txt = json.dumps([g[lang], [c.get(lang) for c in g.get("changes", [])]], ensure_ascii=False)
             if "—" in txt:
                 problems.append(f"{g['id']} {lang}: em dash")
             for m in re.finditer(r"\b(TBD|TODO|XX|lorem)\b", txt):
@@ -345,6 +380,13 @@ def check():
                 tgt = os.path.normpath(os.path.join(os.path.dirname(p), href))
                 if not (os.path.exists(tgt) or os.path.exists(os.path.join(tgt, "index.html"))):
                     problems.append(f"{g['id']} {lang}: dead internal link {href}")
+    for n, g in enumerate(raw()):  # a sentence edited in the guide must not quietly switch off the swap that retires it
+        for c in g.get("changes", []):
+            then = on_day(raw()[n], c["after"])
+            for lang in ("en", "es"):
+                for old, _ in c.get(lang, []):
+                    if quoted(old) not in json.dumps(then[lang], ensure_ascii=False):
+                        problems.append(f"{g['id']} {lang}: the change after {c['after']} looks for words that aren't there: {old[:70]}")
     return problems
 
 
