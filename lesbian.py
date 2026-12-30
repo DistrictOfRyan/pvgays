@@ -86,7 +86,7 @@ U = {
 }
 
 
-GA4 = ('<script async src="https://www.googletagmanager.com/gtag/js?id=G-31TKKTYS37"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-31TKKTYS37");</script>')
+GA4 = ('<script async src="https://www.googletagmanager.com/gtag/js?id=G-31TKKTYS37"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}try{if(/[?&]notme=1/.test(location.search))localStorage.notme=1;if(navigator.webdriver||localStorage.notme)window["ga-disable-G-31TKKTYS37"]=true}catch(e){}gtag("js",new Date());gtag("config","G-31TKKTYS37");</script>')
 
 
 def load():
