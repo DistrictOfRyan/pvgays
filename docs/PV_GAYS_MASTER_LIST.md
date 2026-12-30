@@ -1,4 +1,4 @@
-# PV Gays master list (942 entries, built 2026-12-30)
+# PV Gays master list (943 entries, built 2026-12-30)
 
 ## Bars & clubs (120)
 
@@ -502,7 +502,7 @@
   - Own pages: https://www.instagram.com/eltastingroom.mx/
   - Sources: https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/ https://www.yumpu.com/en/document/view/71301796/fall-2026-issue-of-out-about-pv-magazine
 
-## Shows, cabaret & live music (51)
+## Shows, cabaret & live music (52)
 
 - **ABBA: Golden at The Palm Cabaret & Bar** (5/5) · Zona Romántica
   - When: Mondays 5pm
@@ -715,6 +715,11 @@
   - The second annual Music of the Night: the classical trio CelloVoci with a string quartet and a rhythm trio, covering everyone from Dolly Parton and Leonard Cohen to Coldplay and AC/DC. Drag artist Sutton Lee Seymour hosts again. Last December's show sold out a 900-plus-seat house.
   - Own pages: https://www.teatrovallarta.com/musica/music-of-the-night
   - Sources: https://outandaboutpv.com/cellovocis-music-of-the-night-returns-to-teatro-vallarta/
+- **KEiiNO – Live in Puerto Vallarta** (4/5) · Francisco I. Madero 289 · Zona Romántica
+  - When: January 2027 at Coco Cabaret: Sun 24 at 5pm, Mon 25 at 9pm, Tue 26 at 7pm, Thu 28 at 9pm, Fri 29 at 5pm
+  - The Norwegian trio KEiiNO (Fred Buljo, Alexandra Rotan and Tom Hugo), who won the Eurovision 2019 televote with Spirit in the Sky, play five shows in Coco Cabaret's small room.
+  - Own pages: https://coco-cabaret.com/keiino/
+  - Sources: https://coco-cabaret.com/keiino/
 
 ## Beaches & pool parties (58)
 

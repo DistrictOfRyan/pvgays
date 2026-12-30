@@ -1846,25 +1846,6 @@
    ]
   },
   {
-   "title": "Thursdays at The Cave with Kim Archer",
-   "venue": "The Cave",
-   "address": "",
-   "neighborhood": "",
-   "dates": [],
-   "start_time": "14:00",
-   "category_hint": "music",
-   "description": "Kim Archer plays Thursday afternoons at The Cave.",
-   "url": "https://www.facebook.com/events/1509687351099903/",
-   "posted": "2026-12-30",
-   "quote": "The Cave: Thursdays 2pm",
-   "basis": "Kim Archer's weekly date, listed on Facebook; the listing seen says nothing LGBTQ about the venue",
-   "weekly": "thu",
-   "until": "2027-01-31",
-   "except": [
-    "2026-12-31"
-   ]
-  },
-  {
    "title": "Meatball Mondays",
    "venue": "The Swedes Bar & Bistro",
    "address": "Pulpito 154, at Olas Altas",
@@ -2178,22 +2159,6 @@
    "basis": "At Whiskey Kitchen, which the gay guide lists for its women's night"
   },
   {
-   "title": "Music in the Park with Kim Archer",
-   "venue": "Isla Cuale",
-   "address": "",
-   "neighborhood": "",
-   "dates": [
-    "2027-01-31"
-   ],
-   "start_time": "16:00",
-   "category_hint": "music",
-   "description": "Kim Archer plays in the park on Isla Cuale.",
-   "url": "https://www.facebook.com/events/943406072041275/",
-   "posted": "2026-12-30",
-   "quote": "Isla Cuale: Music in the Park Jan 31 4pm",
-   "basis": "A Kim Archer public park date; its listing seen says nothing LGBTQ"
-  },
-  {
    "title": "Gay+ Mixer at Artwalk Studio Gallery",
    "venue": "Artwalk Studio Gallery",
    "address": "",
@@ -2212,39 +2177,6 @@
    "end_time": "20:00"
   },
   {
-   "title": "Evening of Stars",
-   "venue": "Casa Karma",
-   "address": "",
-   "neighborhood": "Conchas Chinas",
-   "dates": [
-    "2027-01-12"
-   ],
-   "start_time": "18:30",
-   "category_hint": "community",
-   "description": "A fundraiser for Casa Esperanza, the women's shelter.",
-   "url": "https://www.facebook.com/events/1573267547892824/",
-   "posted": "2026-12-30",
-   "quote": "Evening of Stars Jan 12 6:30 to 8:30pm Casa Karma (for Casa Esperanza)",
-   "basis": "A town benefit open to everyone, not an LGBTQ event",
-   "end_time": "20:30"
-  },
-  {
-   "title": "Vallarta Mac & Cheese Cook Off for Casa Esperanza",
-   "venue": "Joint Boutique Hotel",
-   "address": "Insurgentes 108",
-   "neighborhood": "Zona Romantica",
-   "dates": [
-    "2027-01-20"
-   ],
-   "start_time": "13:00",
-   "category_hint": "community",
-   "description": "A mac and cheese cook-off for Casa Esperanza.",
-   "url": "https://www.facebook.com/events/2022982135735603/",
-   "posted": "2026-12-30",
-   "quote": "Mac & Cheese Cook Off Jan 20 1pm Insurgentes 108",
-   "basis": "A town benefit open to everyone, not an LGBTQ event"
-  },
-  {
    "title": "Puerto Vallarta Chili Cook-Off",
    "venue": "La Arenita Salón de Eventos",
    "address": "",
@@ -2259,57 +2191,6 @@
    "posted": "2026-12-30",
    "quote": "Chili Cook-Off Feb 3 11am La Arenita",
    "basis": "A town benefit open to everyone, not an LGBTQ event"
-  },
-  {
-   "title": "Once Upon a Speakeasy",
-   "venue": "La BiB",
-   "address": "",
-   "neighborhood": "",
-   "dates": [
-    "2027-02-06"
-   ],
-   "start_time": "18:00",
-   "category_hint": "community",
-   "price": "$100 early through Jan 9",
-   "description": "A grown-ups-only fundraiser for La BiB, the bilingual children's library, with music and a silent auction.",
-   "url": "https://www.facebook.com/events/1562842972272135/",
-   "posted": "2026-12-30",
-   "quote": "Once Upon a Speakeasy Feb 6 6 to 9pm La BiB ($100 early through Jan 9)",
-   "basis": "A town benefit open to everyone, not an LGBTQ event",
-   "end_time": "21:00"
-  },
-  {
-   "title": "Puppy Love Boat Cruise",
-   "venue": "Puerto Mágico",
-   "address": "",
-   "neighborhood": "",
-   "dates": [
-    "2027-02-21"
-   ],
-   "start_time": "17:00",
-   "category_hint": "boat",
-   "price": "MXN 1,500",
-   "description": "Salty Dog Rescue Brigade's sunset fundraiser cruise. Boarding at 5pm, sailing 6 to 10pm, with Las Mambas playing on board.",
-   "url": "https://www.facebook.com/events/1982588646458634/",
-   "posted": "2026-12-30",
-   "quote": "Puppy Love Boat Cruise Feb 21 boarding 5pm",
-   "basis": "A town benefit open to everyone, not an LGBTQ event"
-  },
-  {
-   "title": "Candlelight: Valentine's Special",
-   "venue": "Teatro Vallarta",
-   "address": "Calle Peru 1105-C, Col. 5 de Diciembre",
-   "neighborhood": "5 de Diciembre",
-   "dates": [
-    "2027-02-14"
-   ],
-   "start_time": null,
-   "category_hint": "music",
-   "description": "A candlelight tribute concert at Teatro Vallarta.",
-   "url": "https://www.facebook.com/events/1245871117764156/",
-   "posted": "2026-12-30",
-   "quote": "Teatro Vallarta: Candlelight Feb 14",
-   "basis": "A town concert open to everyone, not an LGBTQ event"
   }
  ]
 }

@@ -1603,21 +1603,6 @@
     },
     {
      "date": "2027-01-12",
-     "time": "18:30",
-     "time_label": "6:30pm",
-     "title": "Evening of Stars",
-     "venue": "Casa Karma",
-     "url": "https://www.facebook.com/events/1573267547892824/",
-     "source": "facebook.com",
-     "dates": [
-      "2027-01-12"
-     ],
-     "times": [
-      "6:30pm"
-     ]
-    },
-    {
-     "date": "2027-01-12",
      "time": "21:00",
      "time_label": "9pm",
      "title": "Ariana Grande – Tribute Starring Patriz",
@@ -1797,21 +1782,6 @@
      ],
      "times": [
       "6pm"
-     ]
-    },
-    {
-     "date": "2027-01-20",
-     "time": "13:00",
-     "time_label": "1pm",
-     "title": "Vallarta Mac & Cheese Cook Off for Casa Esperanza",
-     "venue": "Joint Boutique Hotel",
-     "url": "https://www.facebook.com/events/2022982135735603/",
-     "source": "facebook.com",
-     "dates": [
-      "2027-01-20"
-     ],
-     "times": [
-      "1pm"
      ]
     },
     {
@@ -2449,21 +2419,6 @@
     },
     {
      "date": "2027-01-31",
-     "time": "16:00",
-     "time_label": "4pm",
-     "title": "Music in the Park with Kim Archer",
-     "venue": "Isla Cuale",
-     "url": "https://www.facebook.com/events/943406072041275/",
-     "source": "facebook.com",
-     "dates": [
-      "2027-01-31"
-     ],
-     "times": [
-      "4pm"
-     ]
-    },
-    {
-     "date": "2027-01-31",
      "time": "17:00",
      "time_label": "5pm",
      "title": "Shine On: An Evening with Pink Floyd",
@@ -2493,7 +2448,7 @@
      ]
     }
    ],
-   "n_rows": 359
+   "n_rows": 356
   },
   {
    "ym": "2027-02",
@@ -3622,21 +3577,6 @@
     },
     {
      "date": "2027-02-06",
-     "time": "18:00",
-     "time_label": "6pm",
-     "title": "Once Upon a Speakeasy",
-     "venue": "La BiB",
-     "url": "https://www.facebook.com/events/1562842972272135/",
-     "source": "facebook.com",
-     "dates": [
-      "2027-02-06"
-     ],
-     "times": [
-      "6pm"
-     ]
-    },
-    {
-     "date": "2027-02-06",
      "time": "19:00",
      "time_label": "7pm",
      "title": "Diva! – 3 Times a Broad!",
@@ -3961,19 +3901,6 @@
      ]
     },
     {
-     "date": "2027-02-14",
-     "time": "",
-     "time_label": "",
-     "title": "Candlelight: Valentine's Special",
-     "venue": "Teatro Vallarta",
-     "url": "https://www.facebook.com/events/1245871117764156/",
-     "source": "facebook.com",
-     "dates": [
-      "2027-02-14"
-     ],
-     "times": []
-    },
-    {
      "date": "2027-02-16",
      "time": "18:00",
      "time_label": "6pm",
@@ -4116,21 +4043,6 @@
      "venue": "Coco Cabaret",
      "url": "https://coco-cabaret.com/event/adele-tribute-starring-gloria-fiona-3/",
      "source": "coco-cabaret.com",
-     "dates": [
-      "2027-02-21"
-     ],
-     "times": [
-      "5pm"
-     ]
-    },
-    {
-     "date": "2027-02-21",
-     "time": "17:00",
-     "time_label": "5pm",
-     "title": "Puppy Love Boat Cruise",
-     "venue": "Puerto Mágico",
-     "url": "https://www.facebook.com/events/1982588646458634/",
-     "source": "facebook.com",
      "dates": [
       "2027-02-21"
      ],
@@ -4305,7 +4217,7 @@
      ]
     }
    ],
-   "n_rows": 273
+   "n_rows": 270
   },
   {
    "ym": "2027-03",
