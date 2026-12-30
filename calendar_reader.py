@@ -555,6 +555,7 @@ _WD = r"(mon|tues?|wed(?:nes)?|thu(?:rs?)?|fri|sat(?:ur)?|sun|lun(?:es)?|martes|
 DATE1 = re.compile(r"(?:\b" + _WD + r",?\s+)?\b" + _MO + r"\b\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b(?!:)(?:\s*,?\s*(20\d\d))?(?!\d)", re.I)
 DATE2 = re.compile(r"(?:\b" + _WD + r",?\s+)?\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:de\s+)?" + _MO + r"\b\.?(?:\s*(?:,|del?)?\s*(20\d\d))?(?!\d)", re.I)
 DATE3 = re.compile(r"\b(20\d\d)-(\d\d)-(\d\d)\b")
+TAIL = re.compile(r"\s*(?:-|\u2013|\u2014|&|to|thru|through|and|al?|y)\s*(?:" + _MO + r"\b\.?\s+)?\d{1,2}(?:st|nd|rd|th)?,?\s+(?:de\s+)?(20\d\d)\b", re.I)      # "January 8-24, 2027" states the year too
 MONTH_YEAR = re.compile(r"\b" + _MO + r"\b\.?,?\s+(?:de\s+)?(?:\d{1,2}(?:st|nd|rd|th)?,?\s+)?(20\d\d)\b", re.I)
 _ES = {"ene": 1, "abr": 4, "ago": 8, "dic": 12}
 _DOW = {"mo": 0, "tu": 1, "we": 2, "th": 3, "fr": 4, "sa": 5, "su": 6, "lu": 0, "ma": 1, "mi": 2, "ju": 3, "vi": 4, "s\u00e1": 5, "do": 6}
@@ -592,6 +593,9 @@ def dates_in(words, today, years=()):
     for a, b, wd, mo, dd, yy in sorted(hits, key=lambda h: (h[0], -(h[1] - h[0]))):
         if a < taken or not mo:
             continue
+        run = None if yy else TAIL.match(words[b:b + 40])
+        if run:                                     # a run says its year once, at the end; "December 28 - January 3, 2027" starts the year before
+            yy = int(run.group(2)) - (1 if run.group(1) and _month(run.group(1)) < mo else 0)
         known = {y for m2, y in years if m2 == mo}
         d = None
         for y in [int(yy)] if yy else [today.year, today.year + 1, today.year - 1]:
@@ -1072,6 +1076,8 @@ def behind(url, get=fetch):
     if LINK_PAGES.match(urllib.parse.urlsplit(url).hostname or ""):
         out += [u for u, _ in ls if host(u) != h and not re.search(r"instagram|tiktok|twitter|x\.com|youtube|spotify|whatsapp|wa\.me|paypal|venmo|cash\.app", host(u))][:8]
     same = [(u, t) for u, t in ls if host(u) == host(p.url)]
+    # an event at /live-music/2027/1/8/some-band sits in the calendar at /live-music
+    out += [m.group(1) for u, _ in same for m in [re.match(r"(https?://[^/]+/[^?#]+?)/20\d\d/\d{1,2}/\d{1,2}/[^/]", u)] if m][:40]
     out += [u for u, t in same if CALENDAR_WORDS.search(t) and len(t) < 40][:4] + [u for u, t in same if re.search(r"/(events?|calendar|shows|schedule|eventos|calendario|agenda|cartelera)/?$", urllib.parse.urlsplit(u).path, re.I)][:3]
     out.append("{0.scheme}://{0.netloc}/".format(urllib.parse.urlsplit(p.url)))
     return [u for u in dict.fromkeys(tidy(u) for u in out) if u.rstrip("/") != url.rstrip("/")][:9]

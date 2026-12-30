@@ -52,6 +52,24 @@ drop: rows whose title is not the name of something people can go to: a button, 
 ours: rows that are LGBTQ+ or that say everyone is welcome: drag, pride, gay, lesbian, bi, trans, queer or bear nights, performers the row calls gay, queer or drag, camp cabaret and diva tributes, events that say all are welcome or allies are welcome. Leave out ordinary concerts, sports, classes, children's events, church services, business and politics, however harmless they look."""
 
 
+def short(name) -> str:
+    """"The Hunt Club \u2014 Live Music Bar in the Tulsa Arts District" -> "The Hunt Club"; "Events | Guthrie Green" -> "Guthrie Green"."""
+    parts = [p.strip() for p in re.split(r"\s+[|\u2013\u2014\u00b7-]\s+", name or "") if p.strip()]
+    return next((p for p in parts if not re.fullmatch(r"(?i)(?:(?:upcoming|all|our|live|full|the) )*(?:events?|calendar|shows?|schedule|home|what'?s on|tickets?|eventos|calendario|inicio|agenda|cartelera)", p)), parts[0] if parts else "")
+
+
+def answer_for(tip, texts) -> str:
+    """The answer one email earned, from what became of its links: what we read, how many events belong on the site, or what is still missing.
+    "" = say nothing: it passed but isn't up yet, or it came out of the spam folder and nothing in it was real."""
+    links = tip.get("links") or []
+    good = next((a for a in links if a["result"] == "source"), None) or next((a for a in links if a["result"] in ("one", "known")), None)
+    if tip.get("from_spam") and not good or good and tip.get("status") == "accepted":
+        return ""
+    kind = "by_hand" if not links else "unread" if not good else "quiet" if good["result"] == "source" and not good.get("count") else good["result"]
+    a = good or (links[0] if links else {})
+    return texts[kind].format(name=short(a.get("name")), n=a.get("count", 0), url=a.get("url", ""), title=(a.get("titles") or [""])[0])
+
+
 # ------------------------------------------------------------------------------------------------ the file
 def load() -> dict:
     with open(FILE, encoding="utf-8") as f:
@@ -179,9 +197,16 @@ def consider(url, words="", channel="hand", today=None, get=None, draw=None, ask
     room, n = collections.Counter(e["venue"] for e in rows).most_common(1)[0]
     place = LOCAL.place(best["name"]) or (LOCAL.place(room) if room and n >= 0.8 * len(rows) else None)
     here = bool(place) or any(LOCAL.place(e["venue"]) for e in rows[:20] if e["venue"]) or bool(re.search(city["here"], page, re.I))
-    if not here:
-        p = (get or CR.fetch)(best["final"] if best["final"].startswith("http") else best["url"])
-        here = p.status == 200 and bool(re.search(city["here"], CR.clean(p.text), re.I))
+    if not here:                                             # the whole page this time, its hidden address too, then the site's front, contact and about pages
+        at = best["final"] if best["final"].startswith("http") else best["url"]
+        root = "/".join(at.split("/")[:3])
+        for u in dict.fromkeys([at, root + "/", root + "/contact", root + "/about"]):
+            p = (get or CR.fetch)(u)
+            if p.status == 200 and re.search(city["here"], p.text, re.I):
+                here = True
+                break
+        if not here and kw["draw"]:                          # a page a script writes says nothing until it is opened
+            here = bool(re.search(city["here"], (kw["draw"](root + "/", ZoneInfo(city["tz"])) or CR.Page(0, "", "", "")).text, re.I))
     if not here:
         return finish("held", "nothing on it says it is in %s" % city["name"], rows)
 
@@ -207,9 +232,10 @@ def consider(url, words="", channel="hand", today=None, get=None, draw=None, ask
            "last_ok": today.isoformat(), "events_found": len(rows), "fails": 0,
            "out": sorted(got["drop"]), "in": [] if ours else sorted(got["ours"] - got["drop"])}
     up = keep(row, rows)
-    if not up:
-        return finish("held", "a regular place with no LGBTQ+ or all-welcome event on its calendar right now", rows)
-    if src is None or len(rows) < 2 and best["kind"] not in ("ics", "facebook", "events calendar", "meetup", "squarespace"):
+    lone = src is None or len(rows) < 2 and best["kind"] not in ("ics", "facebook", "events calendar", "meetup", "squarespace")
+    if lone and not up:
+        return finish("held", "one event, and nothing says it is LGBTQ+ or all welcome", rows)
+    if lone:
         # one event and no calendar behind it: that one goes up by itself
         if save:
             have = {(title_key(e["title"]), e["date"]) for e in data["events"]}
@@ -219,7 +245,7 @@ def consider(url, words="", channel="hand", today=None, get=None, draw=None, ask
     if save:
         data["sources"] = [s for s in data["sources"] if key(s["url"]) != key(row["url"])] + [row]
         write(FILE, data)
-    return finish("source", "", up, row)
+    return finish("source", "" if up else "read every week from now on; nothing LGBTQ+ or all-welcome on it right now", up, row)
 
 
 # ------------------------------------------------------------------------------------------------ reading them again
@@ -338,6 +364,7 @@ def selftest() -> int:
         "https://scam.example/events": ld % ("Gay getaway", events(("Free breakfast", 8, "A 90-minute presentation", "Hotel", "Springfield"), ("Free lunch", 9, "", "Hotel", "Springfield"))),
         "https://single.example/e/prom": ld % ("Queer Prom", events(("Queer Prom", 20, "", "Hall", "Springfield"))),
         "https://tickets.example/events": ld % ("Tickets Springfield", events(("Drag Bingo", 8, "", "The Corner", "Springfield"), ("Jazz trio", 9, "", "Hall", "Springfield"), ("Blues", 10, "", "Grand", "Springfield"))),
+        "https://quiet.example/events": ld % ("Quiet Hall Springfield", events(("Chess", 8, "", "Hall", "Springfield"), ("Budget meeting", 9, "", "Hall", "Springfield"))),
         "https://plain.example/": "<title>Cafe Springfield</title><p>Open daily</p>"}
 
     def get(u, timeout=25):
@@ -369,6 +396,9 @@ def selftest() -> int:
             t = go("https://tickets.example/events")
             ok.append(("a ticket seller isn't the bar it sells for: only its LGBTQ+ rows go up, each with its own venue", t["result"] == "source" and t["source"]["ours"] == "friendly" and t["source"]["venue"] == "" and t["count"] == 1))
             LOCAL.place = lambda *names: None
+            q = go("https://quiet.example/events")
+            ok.append(("a regular place with nothing for us today is still read every week", q["result"] == "source" and q["count"] == 0 and any("quiet" in s["url"] for s in load()["sources"])))
+            web["https://quiet.example/events"] = ld % ("Quiet Hall Springfield", events(("Chess", 15, "", "Hall", "Springfield"), ("Queer Prom Night", 16, "", "Hall", "Springfield")))
             ok.append(("the same calendar sent twice is known", go("http://www.queerbar.example/events/")["result"] == "known"))
             ok.append(("a calendar the weekly run reads already is known", go("https://bigguide.example/x")["result"] == "known"))
             ok.append(("a venue we keep off the site stays off", go("https://kept-off.example/events")["result"] == "refused"))
@@ -387,7 +417,7 @@ def selftest() -> int:
             ok.append(("what waits is on the private list and not in the public file", len(held) == 3 and "scam" not in open(FILE, encoding="utf-8").read()))
             web["https://queerbar.example/events"] = ld % ("The Corner, a gay bar", events(("Karaoke", 15, "", "The Corner", "Springfield"), ("Leather swap", 16, "", "The Corner", "Springfield")))
             rows, rep = refresh(today=day, get=get, ask=ask)
-            ok.append(("next week the new events come in with nobody sending anything", {"Karaoke", "Leather swap", "Drag Queen Christmas", "Community sing", "Queer Prom", "Drag Bingo"} == {r["title"] for r in rows}))
+            ok.append(("next week the new events come in with nobody sending anything", {"Karaoke", "Leather swap", "Drag Queen Christmas", "Community sing", "Queer Prom", "Drag Bingo", "Queer Prom Night"} == {r["title"] for r in rows}))
             ok.append(("each row says whose calendar it is", all(re.match("own calendar: |sent to us, ", r["basis"]) for r in rows)))
             del web["https://queerbar.example/events"]
             for _ in range(3):
@@ -400,6 +430,14 @@ def selftest() -> int:
             ok.append(("a weekend shows on each of its days, a month-long exhibit on none", len(by_day([f, dict(f, last_day="2027-03-01")], {"2027-01-30", "2027-01-31", "2027-02-01"})) == 2))
             ok.append(("addresses are compared by what they open", key("https://m.facebook.com/SomeBar?ref=x") == key("facebook.com/somebar/events")))
             ok.append(("the file passes its own check", check() == 0))
+            words = {k: k + " {name} {n}" for k in ("source", "one", "known", "unread", "by_hand", "quiet")}
+            src = {"result": "source", "name": "Events | Corner Bar", "count": 4}
+            said = lambda *links, **t: answer_for(dict(t, links=list(links)), words)  # noqa: E731
+            ok.append(("the answer names the place, not its page's title", said(src, status="published") == "source Corner Bar 4" and short("The Hunt Club \u2014 Live Music Bar") == "The Hunt Club"))
+            ok.append(("nobody is told their events are up before they are", said(src, status="accepted") == ""))
+            ok.append(("a calendar with nothing for us now gets told so", said(dict(src, count=0), status="published").startswith("quiet")))
+            ok.append(("words alone and a link nobody could read get different answers", (said(status="new")[:7], said({"result": "held", "name": ""}, status="new")[:6]) == ("by_hand", "unread")))
+            ok.append(("the spam folder gets an answer only when its link was real", (said(status="new", from_spam=True), said(src, status="published", from_spam=True)[:6]) == ("", "source")))
         finally:
             FILE = was
             LOCAL.PRIVATE, LOCAL.already, LOCAL.place, LOCAL.refuse = LOCAL_was
