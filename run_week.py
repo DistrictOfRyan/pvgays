@@ -86,6 +86,8 @@ def main():
     results["town"] = run("town", [os.path.join("scrapers", "town.py"), "--week", START], timeout=600)
     # Venues whose own website posts a weekly schedule (the Eagle first). Light, so it runs every build.
     results["venue_sites"] = run("venue_sites", [os.path.join("scrapers", "venue_sites.py"), "--week", START])
+    # Calendars people sent us, each read again every week so nobody sends one twice (data/community_sources.json, 2026-12-30)
+    results["community"] = run("community", ["community_local.py", "--lane", START], timeout=900)
     # Months at a glance: what the venues' own calendars already have one to four months out (cached 3 days)
     results["ahead"] = run("ahead", ["ahead.py"])
     refresh_runs()  # the theatres' own run dates, before the merge drops wrong-night rows and the labels are written (2026-12-30)
@@ -171,7 +173,7 @@ def publish():
     subprocess.check_call([PY, "site_files.py"], cwd=HERE)
     subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json", "data/i18n", "data/ahead.json",
                            "data/seen", "data/act2_season.json", "data/special_checks.json",
-                           "data/runs.json", "data/event_notes.json", "data/week_history.json", "data/getting_there.json"], cwd=HERE)
+                           "data/runs.json", "data/event_notes.json", "data/week_history.json", "data/getting_there.json", "data/community_sources.json"], cwd=HERE)
     if subprocess.call(["git", "diff", "--cached", "--quiet"], cwd=HERE) == 0:
         print("nothing changed since the last build")
     else:

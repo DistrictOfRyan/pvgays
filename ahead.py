@@ -157,6 +157,14 @@ def posted(start, end):
     return out
 
 
+def sent_in(start, end):
+    """Later dates on the calendars people sent us: community_local.py leaves them beside the week's own rows."""
+    p = os.path.join(HERE, "data", "week_raw", "community.json")
+    return [{"date": r["date"], "time": r["start_time"] or "", "title": r["title"], "venue": r["venue"], "url": r["url"], "source": r["source"]}
+            for r in (json.load(open(p, encoding="utf-8")).get("later", []) if os.path.exists(p) else [])
+            if start.isoformat() <= r["date"] <= end.isoformat()]
+
+
 CITY = {"", "puerto vallarta", "pv", "vallarta", "puerto vallarta jalisco", "puerto vallarta mexico"}
 CANON = [(r"\bAmy Amstrong\b", "Amy Armstrong"), (r"\bLatin Rythms\b", "Latin Rhythms"), (r"\bScream Kween\b", "Scream Kweeen"),
          (r"\bArneda Quartet\b", "Arbeda Quartet")]
@@ -178,6 +186,9 @@ def main():
         rows += got
     got = posted(start, end)
     print("venue_posts.json", len(got), file=sys.stderr)
+    rows += got
+    got = sent_in(start, end)
+    print("sent calendars", len(got), file=sys.stderr)
     rows += got
     g = ggv_days(days, cache)
     print("gayguidevallarta.com", len(g), file=sys.stderr)

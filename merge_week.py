@@ -651,7 +651,7 @@ def main():
                 drops[f"{lane}: online only, not in Puerto Vallarta (no queer basis)"] += 1
                 continue
             if lane != "ggv" and vs < 3 and not qt and "gay guide" not in (e.get("queer_basis") or "").lower() \
-                    and not re.search(r"gaypv|gay guide|outandabout|out & about|out x out|outxout|gay stage act|own facebook page", (e.get("queer_basis") or "") + e.get("source", ""), re.I):
+                    and not re.search(r"gaypv|gay guide|outandabout|out & about|out x out|outxout|gay stage act|own facebook page|^own calendar: |^sent to us, ", (e.get("queer_basis") or "") + e.get("source", ""), re.I):
                 drops[f"{lane}: no queer basis"] += 1
                 continue
             if not (e.get("venue") or "").strip():
@@ -691,6 +691,7 @@ def main():
                 own_title = re.sub(rf"\b{re.escape(w)}\w*", "", own_title, flags=re.I)
             act = re.search(r"gay stage act: (.+?), who also plays (.+?), is in it", e.get("queer_basis") or "")
             own_page = re.search(r"own Facebook page: (.+?) \((.+?)\)$", e.get("queer_basis") or "")
+            sent_in = re.match(r"(own calendar|sent to us, LGBTQ\+ or all welcome): (.+)$", e.get("queer_basis") or "")
             if act and e.get("category_hint") == "music" and not DRAG_TEXT.search(e.get("title", "")):
                 # a concert a drag star hosts is a concert (2026-12-30: "Music of the Night" with Sutton Lee Seymour)
                 cat, score, why = "music", 4, f"{act.group(1)} is in it, who also plays {act.group(2)}."
@@ -718,8 +719,12 @@ def main():
                 score, why = vs, f"The venue hosts a queer night in the directory: {m['name']}."
             elif own_page:
                 score, why = max(vs, 4), f"On the Facebook page of {own_page.group(1)}, a {own_page.group(2)}."
+            elif sent_in and sent_in.group(1) == "own calendar":
+                score, why = max(vs, 4), f"On the calendar of {sent_in.group(2)}, an LGBTQ+ place or group."
             elif act:
                 score, why = 4, f"{act.group(1)} is in it, who also plays {act.group(2)}."
+            elif sent_in:
+                score, why = max(vs, 3), f"Everyone is welcome, by the calendar of {sent_in.group(2)}."
             elif e.get("source", "").endswith(("gayguidevallarta.com", "gaypv.com", "outandaboutpv.com")):
                 score, why = 2, "Listed on a gay guide's calendar; nothing in the listing itself is queer."
             else:

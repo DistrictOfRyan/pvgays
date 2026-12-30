@@ -1,0 +1,12 @@
+{
+ "about": "Calendars people sent us, read every week by community_sources.py. ours: all = everything on it goes up (an LGBTQ+ place, group or promoter); friendly = only its LGBTQ+ and all-welcome events. Never write here who sent a link.",
+ "city": {
+  "name": "Puerto Vallarta",
+  "site": "pvgays.com",
+  "tz": "America/Mexico_City",
+  "near": "vallarta|bucer[ií]as|nayarit|sayulita|jalisco|cruz de huanacaxtle|punta (?:de )?mita|san pancho|mismaloya|^\\s*(?:mx|m[eé]xico|pv)?\\s*$",
+  "here": "vallarta|bucer[ií]as|zona rom[aá]ntica|romantic zone|old town pv|olas altas|sayulita|banderas bay|bah[ií]a de banderas|\\bpvr?\\b"
+ },
+ "sources": [],
+ "events": []
+}
