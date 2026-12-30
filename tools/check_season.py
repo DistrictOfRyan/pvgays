@@ -43,7 +43,7 @@ if r.returncode or out[0] != "|".join(["new-year"] * 7) or "".join(eval(out[1]))
 
 if os.path.exists(os.path.join(HERE, "social", "reel.py")):  # the Reel is kept on this computer only
     R = ("import sys,re,datetime as dt;sys.path[:0]=['.','social'];import reel as R;"
-         "f=lambda m:re.sub('<[^>]*>','',R.page([],1,1,dt.date.fromisoformat(m)).split('<svg class=\"fg\"')[1].split('</svg>')[0].split('>',1)[1]);"
+         "f=lambda m:re.sub('<[^>]*>','',R.page([],{'lines':['x']},1,dt.date.fromisoformat(m)).split('<svg class=\"fg\"')[1].split('</svg>')[0].split('>',1)[1]);"
          "print(f('2026-12-28'),f('2027-01-04') or 'plain')")
     r = subprocess.run([sys.executable, "-X", "utf8", "-c", R], cwd=HERE, capture_output=True, text=True, encoding="utf-8")
     if r.stdout.split() != ["20272027", "plain"]:

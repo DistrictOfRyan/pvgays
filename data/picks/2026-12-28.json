@@ -62,11 +62,19 @@
   ],
   "2026-12-30": [
    {
+    "id": "2026-12-30-20-00-teatro-vallarta-cellovoci-music-of-the-night",
+    "title": "Music of the Night",
+    "venue": null,
+    "pitch": "Pop-classical trio CelloVoci with a live orchestra. Drag star Sutton Lee Seymour hosts. From $781 pesos.",
+    "top": true,
+    "rarity": "one night: the theatre's own ticket page sells only December 30"
+   },
+   {
     "id": "2026-12-30-21-00-the-palm-cabaret-and-bar-shangela-in-star-struck",
     "title": "Shangela in Star Struck",
     "venue": null,
     "pitch": "Her last night on The Palm's calendar, and they added a second show at 10:30pm.",
-    "top": true,
+    "top": false,
     "rarity": "last chance: 5 nights since 2026-11-25 on thepalmcabaret.com, this is the last"
    },
    {
@@ -76,14 +84,6 @@
     "pitch": "The eighth Wednesday, and the last one on Coco's calendar: high-precision dance, light and sound.",
     "top": false,
     "rarity": "last chance: 8 Wednesdays since 2026-11-11 on coco-cabaret.com, this is the last"
-   },
-   {
-    "id": "2026-12-30-19-30-act2pv-a-very-gaga-holiday",
-    "title": "A Very Gaga Holiday",
-    "venue": null,
-    "pitch": "The last date on sale. Lady Gaga's biggest hits, turned up for the holidays.",
-    "top": false,
-    "rarity": "last chance: Eventbrite sells it from 2026-11-25 to 2026-12-30, this is the last"
    }
   ],
   "2026-12-31": [

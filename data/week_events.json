@@ -5167,6 +5167,31 @@
   "id": "2026-12-30-ocean-friendly-tours-banderas-bay-wildlife-and-birdwatching-tour"
  },
  {
+  "title": "CelloVoci: Music of the Night",
+  "date": "2026-12-30",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Teatro Vallarta",
+  "address": "Uruguay 184",
+  "neighborhood": "Centro",
+  "price": "from $781 MXN",
+  "url": "https://www.teatrovallarta.com/musica/music-of-the-night-29",
+  "sources": [
+   "https://www.teatrovallarta.com/musica/music-of-the-night-29"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Classical-pop trio CelloVoci (Branden & James and Effie Passero) with a live orchestra of local players under Mark Hartman. Drag star Sutton Lee Seymour is the guest host.",
+  "category": "music",
+  "score": 4,
+  "score_reason": "A concert hosted by a drag star. The trio's show here last December was on a gay guide's calendar.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-20-00-teatro-vallarta-cellovoci-music-of-the-night"
+ },
+ {
   "title": "The Girls From Paco's Ranch",
   "date": "2026-12-31",
   "start_time": "00:00",

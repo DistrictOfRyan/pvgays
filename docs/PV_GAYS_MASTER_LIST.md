@@ -672,7 +672,7 @@
   - When: Show nights
   - A bar that hosts tribute concerts, stand-up comedy in English and Spanish, and cabaret.
   - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2557.html https://www.gayguidevallarta.com/info/N/listinfo_2558.html https://www.gayguidevallarta.com/info/N/listinfo_2559.html
-- **Producciones Noreste (Teatro Vallarta drag cabaret)** (4/5, unverified) · Teatro Vallarta · Centro
+- **Producciones Noreste (Teatro Vallarta drag cabaret)** (4/5) · Teatro Vallarta · Centro
   - When: Per show
   - A production company staging Spanish-language drag cabaret shows at Teatro Vallarta.
   - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2839.html
