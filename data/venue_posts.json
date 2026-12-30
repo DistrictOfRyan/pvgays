@@ -1607,6 +1607,709 @@
    "url": "https://www.instagram.com/p/DhRJcrJESHl/",
    "posted": "2026-12-22",
    "quote": "Comenzando el 2027 con un REYNA DESDE lamasdraga La Gatita Galáctica Ganadora de la temporada 6 Miss thecattriona_ ft Delta Queens ... Live show at Midnight 12:00 am. The poster says JAN 1ST, 2027."
+  },
+  {
+   "title": "Comedy Drag Karaoke with Angie Star",
+   "venue": "The Banana Factory",
+   "address": "Lazaro Cardenas 341",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "21:00",
+   "category_hint": "drag-cabaret",
+   "price": "No cover",
+   "description": "Drag comedy karaoke with Angie Star every Wednesday, no cover.",
+   "url": "https://www.facebook.com/BananaFactoryPV",
+   "posted": "2026-12-30",
+   "quote": "Comedy Drag Karaoke with Angie Star, Wednesdays 9pm, no cover",
+   "basis": "On the own Facebook page of The Banana Factory, a gay bar in our directory",
+   "weekly": "wed",
+   "until": "2027-01-31",
+   "except": [
+    "2026-12-30"
+   ]
+  },
+  {
+   "title": "Zona Dramatica Drag Show",
+   "venue": "The Banana Factory",
+   "address": "Lazaro Cardenas 341",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "21:00",
+   "category_hint": "drag-cabaret",
+   "description": "Thursday drag show at The Banana Factory.",
+   "url": "https://www.facebook.com/BananaFactoryPV",
+   "posted": "2026-12-30",
+   "quote": "Zona Dramatica Drag Show, Thursdays 9pm",
+   "basis": "On the own Facebook page of The Banana Factory, a gay bar in our directory",
+   "weekly": "thu",
+   "until": "2027-01-31",
+   "except": [
+    "2026-12-31"
+   ]
+  },
+  {
+   "title": "Moneyball Karaoke",
+   "venue": "The Banana Factory",
+   "address": "Lazaro Cardenas 341",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "21:00",
+   "category_hint": "music",
+   "description": "Monday night karaoke at The Banana Factory.",
+   "url": "https://www.facebook.com/BananaFactoryPV",
+   "posted": "2026-12-30",
+   "quote": "Moneyball Karaoke, Mondays 9pm",
+   "basis": "On the own Facebook page of The Banana Factory, a gay bar in our directory",
+   "weekly": "mon",
+   "until": "2027-01-31",
+   "except": [
+    "2026-12-28"
+   ]
+  },
+  {
+   "title": "Monthly Cowboy Night",
+   "venue": "The Banana Factory",
+   "address": "Lazaro Cardenas 341",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-30",
+    "2027-02-27",
+    "2027-03-27"
+   ],
+   "start_time": "22:00",
+   "category_hint": "party",
+   "description": "The Banana Factory's monthly cowboy night.",
+   "url": "https://www.facebook.com/BananaFactoryPV",
+   "posted": "2026-12-30",
+   "quote": "Monthly Cowboy Night Jan 30, Feb 27, Mar 27, 10pm",
+   "basis": "On the own Facebook page of The Banana Factory, a gay bar in our directory"
+  },
+  {
+   "title": "Bingo Domingo Drag Bingo with Wendy Warhol",
+   "venue": "El Jardín de la Versalles",
+   "address": "",
+   "neighborhood": "Versalles",
+   "dates": [],
+   "start_time": "17:00",
+   "category_hint": "drag-cabaret",
+   "description": "Sunday drag bingo with Wendy Warhol, 5 to 7pm, hosted by Coco Machete.",
+   "url": "https://www.facebook.com/cocomachete.mx",
+   "posted": "2026-12-30",
+   "quote": "Bingo Domingo, Sundays 5 to 7pm with Wendy Warhol, dates to June",
+   "basis": "Hosted by Coco Machete; drag bingo and garden nights at El Jardín de la Versalles",
+   "end_time": "19:00",
+   "weekly": "sun",
+   "until": "2027-01-31",
+   "except": [
+    "2027-01-03"
+   ]
+  },
+  {
+   "title": "Sunday Garden Trivia",
+   "venue": "El Jardín de la Versalles",
+   "address": "",
+   "neighborhood": "Versalles",
+   "dates": [],
+   "start_time": "19:00",
+   "category_hint": "games",
+   "description": "Trivia in the garden on Sunday evenings, hosted by Coco Machete.",
+   "url": "https://www.facebook.com/cocomachete.mx",
+   "posted": "2026-12-30",
+   "quote": "Sunday Garden Trivia, Sundays 7pm",
+   "basis": "Hosted by Coco Machete; drag bingo and garden nights at El Jardín de la Versalles",
+   "weekly": "sun",
+   "until": "2027-01-31",
+   "except": [
+    "2027-01-03"
+   ]
+  },
+  {
+   "title": "Purr Project - Charity Bingo",
+   "venue": "Nacho Daddy",
+   "address": "Basilio Badillo (number not published)",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "16:00",
+   "category_hint": "games",
+   "description": "Wednesday charity bingo at Nacho Daddy, for the Purr Project from January 6.",
+   "url": "https://www.facebook.com/NachoDaddyPV",
+   "posted": "2026-12-30",
+   "quote": "charity bingo Wednesdays 4pm (Colina clinic from Dec 30, Purr Project from Jan 6)",
+   "basis": "On Nacho Daddy's own Facebook page; a Zona Romantica stage in our directory",
+   "weekly": "wed",
+   "until": "2027-01-31",
+   "except": [
+    "2026-12-30"
+   ]
+  },
+  {
+   "title": "FADO",
+   "venue": "Nacho Daddy",
+   "address": "Basilio Badillo (number not published)",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "17:00",
+   "category_hint": "music",
+   "description": "Fado on Sunday afternoons at Nacho Daddy.",
+   "url": "https://www.facebook.com/NachoDaddyPV",
+   "posted": "2026-12-30",
+   "quote": "FADO, Sundays 5pm from Jan 3",
+   "basis": "On Nacho Daddy's own Facebook page; a Zona Romantica stage in our directory",
+   "weekly": "sun",
+   "until": "2027-01-31",
+   "except": [
+    "2027-01-03"
+   ]
+  },
+  {
+   "title": "Amy Armstrong and Fernando Gonzalez: Back Together Again!",
+   "venue": "Nacho Daddy",
+   "address": "Basilio Badillo (number not published)",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-10"
+   ],
+   "start_time": "17:00",
+   "category_hint": "music",
+   "description": "Amy Armstrong and Fernando Gonzalez reunite on the Nacho Daddy stage.",
+   "url": "https://www.facebook.com/events/2907055703009949/",
+   "posted": "2026-12-30",
+   "quote": "Back Together Again! Jan 3 7:30pm, Jan 10 5pm, Jan 17 7:30pm",
+   "basis": "On Nacho Daddy's own Facebook page; a Zona Romantica stage in our directory"
+  },
+  {
+   "title": "Amy Armstrong and Fernando Gonzalez: Back Together Again!",
+   "venue": "Nacho Daddy",
+   "address": "Basilio Badillo (number not published)",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-17"
+   ],
+   "start_time": "19:30",
+   "category_hint": "music",
+   "description": "Amy Armstrong and Fernando Gonzalez reunite on the Nacho Daddy stage.",
+   "url": "https://www.facebook.com/events/2907055706343282/",
+   "posted": "2026-12-30",
+   "quote": "Back Together Again! Jan 3 7:30pm, Jan 10 5pm, Jan 17 7:30pm",
+   "basis": "On Nacho Daddy's own Facebook page; a Zona Romantica stage in our directory"
+  },
+  {
+   "title": "American Songbirds",
+   "venue": "Nacho Daddy",
+   "address": "Basilio Badillo (number not published)",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-21"
+   ],
+   "start_time": "20:00",
+   "category_hint": "music",
+   "description": "American Songbirds on the Nacho Daddy stage.",
+   "url": "https://www.facebook.com/events/1469101118184335/",
+   "posted": "2026-12-30",
+   "quote": "American Songbirds Jan 21 and Feb 18 8pm",
+   "basis": "On Nacho Daddy's own Facebook page; a Zona Romantica stage in our directory"
+  },
+  {
+   "title": "The Red Sky Ramblers",
+   "venue": "Nacho Daddy",
+   "address": "Basilio Badillo (number not published)",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-24",
+    "2027-02-28"
+   ],
+   "start_time": "16:00",
+   "category_hint": "music",
+   "description": "Red Sky Ramblers play an afternoon set at Nacho Daddy.",
+   "url": "https://www.facebook.com/events/4040888526053059/",
+   "posted": "2026-12-30",
+   "quote": "Red Sky Ramblers Jan 24 and Feb 28 4pm",
+   "basis": "On Nacho Daddy's own Facebook page; a Zona Romantica stage in our directory"
+  },
+  {
+   "title": "The Thursday Pour with Kim Archer and Dashs Robles",
+   "venue": "Opal Bar PV",
+   "address": "Ignacio L. Vallarta 230 (across from Paco's Ranch)",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "21:00",
+   "category_hint": "music",
+   "description": "Kim Archer's Thursday night at Opal Bar, with Dashs Robles.",
+   "url": "https://www.facebook.com/events/1841018941074960/",
+   "posted": "2026-12-30",
+   "quote": "Kim Archer, The Thursday Pour, Thursdays 9pm from Jan 7, with Dashs Robles",
+   "basis": "At Opal Bar PV, a bar in our directory",
+   "weekly": "thu",
+   "until": "2027-01-31",
+   "except": [
+    "2026-12-31"
+   ]
+  },
+  {
+   "title": "Thursdays at The Cave with Kim Archer",
+   "venue": "The Cave",
+   "address": "",
+   "neighborhood": "",
+   "dates": [],
+   "start_time": "14:00",
+   "category_hint": "music",
+   "description": "Kim Archer plays Thursday afternoons at The Cave.",
+   "url": "https://www.facebook.com/events/1509687351099903/",
+   "posted": "2026-12-30",
+   "quote": "The Cave: Thursdays 2pm",
+   "basis": "Kim Archer's weekly date, listed on Facebook; the listing seen says nothing LGBTQ about the venue",
+   "weekly": "thu",
+   "until": "2027-01-31",
+   "except": [
+    "2026-12-31"
+   ]
+  },
+  {
+   "title": "Meatball Mondays",
+   "venue": "The Swedes Bar & Bistro",
+   "address": "Pulpito 154, at Olas Altas",
+   "neighborhood": "Zona Romantica",
+   "dates": [],
+   "start_time": "17:00",
+   "category_hint": "food-brunch",
+   "description": "Monday dinner special of Swedish meatballs; the house recommends a reservation.",
+   "url": "https://www.facebook.com/events/1050416710840563/",
+   "posted": "2026-12-30",
+   "quote": "Swedes: Meatball Mondays 5pm",
+   "basis": "The Swedes is tagged gay owned with gay staff in our directory",
+   "weekly": "mon",
+   "until": "2027-01-31",
+   "except": [
+    "2026-12-28"
+   ]
+  },
+  {
+   "title": "Gabriela Heart - Mystic Women",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-07",
+    "2027-01-21",
+    "2027-02-04"
+   ],
+   "start_time": "18:00",
+   "category_hint": "music",
+   "description": "Gabriela Heart at Black Mirror.",
+   "url": "https://www.facebook.com/events/1654639017741605/",
+   "posted": "2026-12-30",
+   "quote": "Gabriela Heart Jan 7, Jan 21, Feb 4",
+   "basis": "A show at Black Mirror, a Zona Romantica listening room in our directory"
+  },
+  {
+   "title": "Romance - David Garcia Live!",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-09",
+    "2027-02-13"
+   ],
+   "start_time": "18:00",
+   "category_hint": "music",
+   "description": "David Garcia sings at Black Mirror.",
+   "url": "https://www.facebook.com/events/1828526068181180/",
+   "posted": "2026-12-30",
+   "quote": "David Garcia Jan 9, Feb 13",
+   "basis": "A show at Black Mirror, a Zona Romantica listening room in our directory"
+  },
+  {
+   "title": "Her Night Out",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-10",
+    "2027-03-14"
+   ],
+   "start_time": "18:00",
+   "category_hint": "music",
+   "description": "Her Night Out at Black Mirror.",
+   "url": "https://www.facebook.com/events/1136024262621522/",
+   "posted": "2026-12-30",
+   "quote": "Jan 10, Mar 14",
+   "basis": "A show at Black Mirror, a Zona Romantica listening room in our directory"
+  },
+  {
+   "title": "Con Alma y Pasion - Alej Alejandro",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-14",
+    "2027-02-11"
+   ],
+   "start_time": "18:00",
+   "category_hint": "music",
+   "description": "Alej Alejandro at Black Mirror.",
+   "url": "https://www.facebook.com/events/1170459369287856/",
+   "posted": "2026-12-30",
+   "quote": "Alej Alejandro Jan 14, Feb 11",
+   "basis": "A show at Black Mirror, a Zona Romantica listening room in our directory"
+  },
+  {
+   "title": "Brenda Gavino - A Voice & Piano Spell",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-15",
+    "2027-01-29",
+    "2027-02-12"
+   ],
+   "start_time": "18:00",
+   "category_hint": "music",
+   "description": "Brenda Gavino, voice and piano, at Black Mirror.",
+   "url": "https://www.facebook.com/events/2407137600022365/",
+   "posted": "2026-12-30",
+   "quote": "Brenda Gavino Jan 15, Jan 29, Feb 12",
+   "basis": "A show at Black Mirror, a Zona Romantica listening room in our directory"
+  },
+  {
+   "title": "Angeloo Live at Black Mirror",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-16",
+    "2027-02-20"
+   ],
+   "start_time": "18:00",
+   "category_hint": "music",
+   "description": "Angeloo live at Black Mirror.",
+   "url": "https://www.facebook.com/events/1696368145529567/",
+   "posted": "2026-12-30",
+   "quote": "Angeloo Jan 16, Feb 20",
+   "basis": "A show at Black Mirror, a Zona Romantica listening room in our directory"
+  },
+  {
+   "title": "Visions of Love",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-20",
+    "2027-02-17"
+   ],
+   "start_time": "18:00",
+   "category_hint": "music",
+   "description": "Visions of Love at Black Mirror.",
+   "url": "https://www.facebook.com/events/1660194735648525/",
+   "posted": "2026-12-30",
+   "quote": "Visions of Love Jan 20, Feb 17",
+   "basis": "A show at Black Mirror, a Zona Romantica listening room in our directory"
+  },
+  {
+   "title": "Kim Archer - Reignite Your Favorite Songs",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-23",
+    "2027-02-27"
+   ],
+   "start_time": "18:00",
+   "category_hint": "music",
+   "description": "Kim Archer sings soul, rock and folk favorites.",
+   "url": "https://www.facebook.com/events/1057014640682688/",
+   "posted": "2026-12-30",
+   "quote": "Black Mirror night Jan 23, Feb 27",
+   "basis": "A show at Black Mirror, a Zona Romantica listening room in our directory"
+  },
+  {
+   "title": "Gloria Fiona Live at Black Mirror",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-24"
+   ],
+   "start_time": "18:00",
+   "category_hint": "music",
+   "description": "Gloria Fiona live at Black Mirror.",
+   "url": "https://www.facebook.com/events/1048338167698129/",
+   "posted": "2026-12-30",
+   "quote": "Gloria Fiona Jan 24",
+   "basis": "A show at Black Mirror, a Zona Romantica listening room in our directory"
+  },
+  {
+   "title": "They're Either Too Old or Too Young - Robert Ryan",
+   "venue": "Black Mirror",
+   "address": "Naranjo 129",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-30"
+   ],
+   "start_time": "18:00",
+   "category_hint": "music",
+   "description": "Robert Ryan at Black Mirror.",
+   "url": "https://www.facebook.com/events/2295831664448113/",
+   "posted": "2026-12-30",
+   "quote": "Robert Ryan Jan 30",
+   "basis": "A show at Black Mirror, a Zona Romantica listening room in our directory"
+  },
+  {
+   "title": "Open Stage! Calling Local Talent",
+   "venue": "La Chachalaca Bar",
+   "address": "Francisca Rodriguez 136",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-26",
+    "2027-02-23"
+   ],
+   "start_time": "22:00",
+   "category_hint": "drag-cabaret",
+   "description": "Open stage for local talent at La Chachalaca.",
+   "url": "https://www.facebook.com/lachachalacabar",
+   "posted": "2026-12-30",
+   "quote": "Jan 26 and Feb 23 10pm",
+   "basis": "Open stage at La Chachalaca Bar, a gay bar"
+  },
+  {
+   "title": "Open Stage! Calling Local Talent",
+   "venue": "La Chachalaca Bar",
+   "address": "Francisca Rodriguez 136",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-03-23",
+    "2027-04-27",
+    "2027-05-25"
+   ],
+   "start_time": "21:00",
+   "category_hint": "drag-cabaret",
+   "description": "Open stage for local talent at La Chachalaca.",
+   "url": "https://www.facebook.com/lachachalacabar",
+   "posted": "2026-12-30",
+   "quote": "Mar 23, Apr 27, May 25 9pm",
+   "basis": "Open stage at La Chachalaca Bar, a gay bar"
+  },
+  {
+   "title": "Evenings with Bea Arthur",
+   "venue": "La Catrina Cantina",
+   "address": "Lazaro Cardenas 315B, 2nd floor",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-08",
+    "2027-01-22",
+    "2027-02-05",
+    "2027-02-19",
+    "2027-03-05",
+    "2027-03-19"
+   ],
+   "start_time": null,
+   "category_hint": "drag-cabaret",
+   "description": "Beatrix Eglantine Aurthurson's Bea Arthur show of songs and stories. Listings disagree on the start time, so check with La Catrina.",
+   "url": "https://www.facebook.com/events/3881149308691209/",
+   "posted": "2026-12-30",
+   "quote": "Evenings with Bea Arthur, Fridays Jan 8, Jan 22, Feb 5, Feb 19, Mar 5, Mar 19",
+   "basis": "A drag tribute show at La Catrina Cantina, LGBT+ owned and open to everyone"
+  },
+  {
+   "title": "Golden Girls Drag Brunch",
+   "venue": "Playroom PV",
+   "address": "Venustiano Carranza 370",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-24",
+    "2027-02-21"
+   ],
+   "start_time": "12:00",
+   "category_hint": "drag-cabaret",
+   "description": "A drag brunch with the Golden Girls, at PlayRoom.",
+   "url": "https://www.facebook.com/events/2594458291035277/",
+   "posted": "2026-12-30",
+   "quote": "Golden Girls Drag Brunch Jan 24 and Feb 21, noon",
+   "basis": "A drag brunch at Playroom PV, a gay bar"
+  },
+  {
+   "title": "UNCUT XL: Presidents' Day Edition with Matt Suave",
+   "venue": "Amaria The Experience",
+   "address": "Camino Vallejo 1038",
+   "neighborhood": "Paso Ancho",
+   "dates": [
+    "2027-02-14"
+   ],
+   "start_time": "04:00",
+   "category_hint": "party",
+   "description": "Papi PV's late-night party for Presidents' Day weekend, 4 to 8am.",
+   "url": "https://www.facebook.com/events/4835395180082316/",
+   "posted": "2026-12-30",
+   "quote": "UNCUT XL Feb 14 4am",
+   "basis": "Papi PV's gay after-hours party",
+   "end_time": "08:00"
+  },
+  {
+   "title": "Wine & Cheese Wednesday with Kim Archer",
+   "venue": "Jardin Cafe Lounge",
+   "address": "Lazaro Cardenas 326, across from La Catrina Cantina",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-13",
+    "2027-02-03"
+   ],
+   "start_time": "17:30",
+   "category_hint": "music",
+   "description": "Wine, cheese and Kim Archer at Jardin.",
+   "url": "https://www.facebook.com/events/1762987838108038/",
+   "posted": "2026-12-30",
+   "quote": "Jardin Cafe Lounge: Wine & Cheese Jan 13 and Feb 3 5:30pm",
+   "basis": "At Jardin Cafe Lounge, a gay-friendly lounge in our directory"
+  },
+  {
+   "title": "Neat Sundays with Kim Archer",
+   "venue": "Whiskey Kitchen",
+   "address": "",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-10",
+    "2027-01-17"
+   ],
+   "start_time": "17:00",
+   "category_hint": "music",
+   "description": "Kim Archer plays Sunday afternoon at Whiskey Kitchen.",
+   "url": "https://www.facebook.com/events/1708671687578818/",
+   "posted": "2026-12-30",
+   "quote": "Whiskey Kitchen: Neat Sundays Jan 10 and Jan 17 5pm",
+   "basis": "At Whiskey Kitchen, which the gay guide lists for its women's night"
+  },
+  {
+   "title": "Music in the Park with Kim Archer",
+   "venue": "Isla Cuale",
+   "address": "",
+   "neighborhood": "",
+   "dates": [
+    "2027-01-31"
+   ],
+   "start_time": "16:00",
+   "category_hint": "music",
+   "description": "Kim Archer plays in the park on Isla Cuale.",
+   "url": "https://www.facebook.com/events/943406072041275/",
+   "posted": "2026-12-30",
+   "quote": "Isla Cuale: Music in the Park Jan 31 4pm",
+   "basis": "A Kim Archer public park date; its listing seen says nothing LGBTQ"
+  },
+  {
+   "title": "Gay+ Mixer at Artwalk Studio Gallery",
+   "venue": "Artwalk Studio Gallery",
+   "address": "",
+   "neighborhood": "",
+   "dates": [
+    "2027-02-16"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community-support",
+   "price": "Free",
+   "description": "Out & About PV's mixer, marking the ArtWalk's 30th anniversary.",
+   "url": "https://www.facebook.com/events/1510748044432780/",
+   "posted": "2026-12-30",
+   "quote": "Feb 16 Artwalk Studio Gallery",
+   "basis": "An Out & About PV Gay+ Mixer",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Evening of Stars",
+   "venue": "Casa Karma",
+   "address": "",
+   "neighborhood": "Conchas Chinas",
+   "dates": [
+    "2027-01-12"
+   ],
+   "start_time": "18:30",
+   "category_hint": "community",
+   "description": "A fundraiser for Casa Esperanza, the women's shelter.",
+   "url": "https://www.facebook.com/events/1573267547892824/",
+   "posted": "2026-12-30",
+   "quote": "Evening of Stars Jan 12 6:30 to 8:30pm Casa Karma (for Casa Esperanza)",
+   "basis": "A town benefit open to everyone, not an LGBTQ event",
+   "end_time": "20:30"
+  },
+  {
+   "title": "Vallarta Mac & Cheese Cook Off for Casa Esperanza",
+   "venue": "Joint Boutique Hotel",
+   "address": "Insurgentes 108",
+   "neighborhood": "Zona Romantica",
+   "dates": [
+    "2027-01-20"
+   ],
+   "start_time": "13:00",
+   "category_hint": "community",
+   "description": "A mac and cheese cook-off for Casa Esperanza.",
+   "url": "https://www.facebook.com/events/2022982135735603/",
+   "posted": "2026-12-30",
+   "quote": "Mac & Cheese Cook Off Jan 20 1pm Insurgentes 108",
+   "basis": "A town benefit open to everyone, not an LGBTQ event"
+  },
+  {
+   "title": "Puerto Vallarta Chili Cook-Off",
+   "venue": "La Arenita Salón de Eventos",
+   "address": "",
+   "neighborhood": "",
+   "dates": [
+    "2027-02-03"
+   ],
+   "start_time": "11:00",
+   "category_hint": "community",
+   "description": "The 15th annual chili cook-off, raising money for Toys for Tots.",
+   "url": "https://www.facebook.com/events/1375851264590494/",
+   "posted": "2026-12-30",
+   "quote": "Chili Cook-Off Feb 3 11am La Arenita",
+   "basis": "A town benefit open to everyone, not an LGBTQ event"
+  },
+  {
+   "title": "Once Upon a Speakeasy",
+   "venue": "La BiB",
+   "address": "",
+   "neighborhood": "",
+   "dates": [
+    "2027-02-06"
+   ],
+   "start_time": "18:00",
+   "category_hint": "community",
+   "price": "$100 early through Jan 9",
+   "description": "A grown-ups-only fundraiser for La BiB, the bilingual children's library, with music and a silent auction.",
+   "url": "https://www.facebook.com/events/1562842972272135/",
+   "posted": "2026-12-30",
+   "quote": "Once Upon a Speakeasy Feb 6 6 to 9pm La BiB ($100 early through Jan 9)",
+   "basis": "A town benefit open to everyone, not an LGBTQ event",
+   "end_time": "21:00"
+  },
+  {
+   "title": "Puppy Love Boat Cruise",
+   "venue": "Puerto Mágico",
+   "address": "",
+   "neighborhood": "",
+   "dates": [
+    "2027-02-21"
+   ],
+   "start_time": "17:00",
+   "category_hint": "boat",
+   "price": "MXN 1,500",
+   "description": "Salty Dog Rescue Brigade's sunset fundraiser cruise. Boarding at 5pm, sailing 6 to 10pm, with Las Mambas playing on board.",
+   "url": "https://www.facebook.com/events/1982588646458634/",
+   "posted": "2026-12-30",
+   "quote": "Puppy Love Boat Cruise Feb 21 boarding 5pm",
+   "basis": "A town benefit open to everyone, not an LGBTQ event"
+  },
+  {
+   "title": "Candlelight: Valentine's Special",
+   "venue": "Teatro Vallarta",
+   "address": "Calle Peru 1105-C, Col. 5 de Diciembre",
+   "neighborhood": "5 de Diciembre",
+   "dates": [
+    "2027-02-14"
+   ],
+   "start_time": null,
+   "category_hint": "music",
+   "description": "A candlelight tribute concert at Teatro Vallarta.",
+   "url": "https://www.facebook.com/events/1245871117764156/",
+   "posted": "2026-12-30",
+   "quote": "Teatro Vallarta: Candlelight Feb 14",
+   "basis": "A town concert open to everyone, not an LGBTQ event"
   }
  ]
 }

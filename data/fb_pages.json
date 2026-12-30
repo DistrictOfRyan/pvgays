@@ -137,7 +137,7 @@
    "from": "the venue's own website"
   },
   {
-   "page": "pacosranch",
+   "page": "Pacosranchpvm",
    "venue": "Paco's Ranch",
    "gay": "gay nightclub",
    "own_room": true,
@@ -209,7 +209,7 @@
    "from": "our directory"
   },
   {
-   "page": "trystpr",
+   "page": "TrystPuertoVallarta",
    "venue": "The Tryst",
    "gay": "gay hotel",
    "own_room": true,
@@ -260,7 +260,8 @@
    "own_room": true,
    "address": "Lazaro Cardenas 326, across from La Catrina Cantina",
    "neighborhood": "Zona Romantica",
-   "from": "our directory"
+   "from": "our directory",
+   "skip": "no current page found 2026-12-30: this one is gone even signed in"
   },
   {
    "page": "La-Catrina-Cantina-112001270989272",
@@ -278,7 +279,8 @@
    "own_room": true,
    "address": "Lazaro Cardenas 257",
    "neighborhood": "Zona Romantica",
-   "from": "our directory"
+   "from": "our directory",
+   "skip": "no current page found 2026-12-30: this one is gone even signed in"
   },
   {
    "page": "61582391610409",
@@ -585,6 +587,96 @@
    "address": "",
    "neighborhood": "",
    "from": "our directory"
+  },
+  {
+   "page": "ticketspv",
+   "venue": "Tickets PV",
+   "gay": "",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the Facebook read of 2026-12-30"
+  },
+  {
+   "page": "TheGustoLounge",
+   "venue": "The Gusto Lounge",
+   "gay": "",
+   "own_room": true,
+   "address": "",
+   "neighborhood": "",
+   "from": "the Facebook read of 2026-12-30"
+  },
+  {
+   "page": "cococabaretpv",
+   "venue": "Coco Cabaret",
+   "gay": "gay-run cabaret",
+   "own_room": true,
+   "address": "Francisco I. Madero 289",
+   "neighborhood": "Zona Romantica",
+   "from": "the Facebook read of 2026-12-30"
+  },
+  {
+   "page": "aquatadujour",
+   "venue": "Aquata Dujour",
+   "gay": "",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the Facebook read of 2026-12-30"
+  },
+  {
+   "page": "vallartachili",
+   "venue": "Puerto Vallarta Chili Cook-Off",
+   "gay": "",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the Facebook read of 2026-12-30"
+  },
+  {
+   "page": "LaBiBMex",
+   "venue": "La BiB",
+   "gay": "",
+   "own_room": true,
+   "address": "",
+   "neighborhood": "",
+   "from": "the Facebook read of 2026-12-30"
+  },
+  {
+   "page": "i.heart.vallarta",
+   "venue": "I HEART Vallarta",
+   "gay": "",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the Facebook read of 2026-12-30"
+  },
+  {
+   "page": "saltydogrescuebrigade",
+   "venue": "Salty Dog Rescue Brigade",
+   "gay": "",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the Facebook read of 2026-12-30"
+  },
+  {
+   "page": "swedespv",
+   "venue": "The Swedes Bar & Bistro",
+   "gay": "",
+   "own_room": true,
+   "address": "Pulpito 154, at Olas Altas",
+   "neighborhood": "Zona Romantica",
+   "from": "the Facebook read of 2026-12-30"
+  },
+  {
+   "page": "cocomachete.mx",
+   "venue": "Coco Machete",
+   "gay": "",
+   "own_room": true,
+   "address": "",
+   "neighborhood": "Versalles",
+   "from": "the Facebook read of 2026-12-30"
   }
  ]
 }
