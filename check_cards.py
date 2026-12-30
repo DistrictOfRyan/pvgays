@@ -80,7 +80,8 @@ if mode == "copy":
              }
     hits = {k: re.findall(v, text) for k, v in rules.items()}
     if ES:  # names stay as the venue wrote them, so only the pitches are held to Spanish
-        pitches = " ".join(x["pitch"] for c in M for x in c.get("copy", []))
+        # a show's own name in quotes stays as it is ("From the Smokies to the Tonys", 2026-12-30)
+        pitches = " ".join(re.sub(r'"[^"]{3,80}"|\u201c[^\u201d]{3,80}\u201d|\u00ab[^\u00bb]{3,80}\u00bb', " ", x["pitch"]) for c in M for x in c.get("copy", []))
         hits["pitch left in English"] = re.findall(r"\b(?:the|and|with|tickets|free|night|you|your)\b", pitches)  # lowercase: names keep their capitals
     # from the week of January 4, 2027 a caption opens with one event and one question, never a list (the owner's yes, 2026-12-30)
     import datetime as _dt
@@ -99,7 +100,7 @@ if mode == "live":
     DOW = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
     DOW_ES = ["lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"]
     STOP = set("the a an at in of and with de la el los las y en del for to on pv puerto vallarta night show live tribute starring".split())
-    from datetime import date
+    from datetime import date, datetime, timedelta
     import urllib.request
     def raw(u):
         try:
@@ -107,6 +108,22 @@ if mode == "live":
             return urllib.request.urlopen(rq, timeout=40).read().decode("utf-8", "ignore")
         except Exception:
             return ""
+    def own_times(h, day, words):
+        """The start times a page's own data gives for that day, on Vallarta's clock: Playroom writes 9pm on January 8 as 03:00Z on
+        the 9th (2026-12-30). A calendar page holds many events, so there a time counts only next to the title's own words."""
+        found = list(re.finditer(r'"startDate"\s*:\s*"(\d{4}-\d\d-\d\d)T(\d\d:\d\d)(?::\d\d(?:\.\d+)?)?(?:([+-])(\d\d):?(\d\d)|(Z))?"', h))
+        many, out = len({m.group(0) for m in found}) > 1, {}
+        for m in found:
+            t = datetime.fromisoformat(m.group(1) + "T" + m.group(2))
+            if m.group(3) or m.group(6):
+                off = 0 if m.group(6) else int(m.group(3) + "1") * (int(m.group(4)) * 60 + int(m.group(5)))
+                t -= timedelta(minutes=off + 360)
+            if t.date().isoformat() != day:
+                continue
+            if many and words and sum(w in fold(h[max(0, m.start() - 2500):m.end() + 2500]) for w in words) < min(2, len(words)):
+                continue
+            out[t.strftime("%H:%M")] = m.group(0).split('"')[3]
+        return out
     fails, report = [], []
     for c in DAYS:
         for pid in c["events"]:
@@ -116,8 +133,8 @@ if mode == "live":
             ES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
             mo, y = d.month, d.year
             men, mes = EN[mo - 1], ES[mo - 1]
-            date_pats = [rf"\b({men}|{men[:3]}\.?)\s+{dn}\b", rf"\b{dn}\s+(de\s+)?({men}|{mes}|{mes[:3]})\b", rf"{y}-{mo:02d}-{dn:02d}",
-                         rf"\b{mo}/{dn}/({y}|{y % 100})\b", rf"\b{DOW[wd]},?\s+({men}|{men[:3]}\.?)\s+{dn}\b"]
+            date_pats = [rf"\b({men}|{men[:3]}\.?)\s+0?{dn}\b", rf"\b0?{dn}\s+(de\s+)?({men}|{mes}|{mes[:3]})\b", rf"{y}-{mo:02d}-{dn:02d}",
+                         rf"\b0?{mo}/0?{dn}/({y}|{y % 100})\b", rf"\b{DOW[wd]},?\s+({men}|{men[:3]}\.?)\s+0?{dn}\b"]  # Playroom: "vie 08 de ene"
             week_pats = [rf"\bevery\s+{DOW[wd]}\b", rf"\b{DOW[wd]}s\b", rf"\btodos los {DOW_ES[wd]}\b", rf"\bcada {DOW_ES[wd]}\b",
                          r"\bevery ?day\b|\bdaily\b|\bnightly\b"]
             pages = {}
@@ -129,14 +146,11 @@ if mode == "live":
             # structured data beats page text: a startDate for this day must carry this time, in Vallarta's zone
             conflict, ld_ok = None, []
             for u in e["sources"]:
-                h = raw(u)
-                for sd in re.findall(r'"startDate"\s*:\s*"([^"]+)"', h):
-                    m = re.match(r"(\d{4}-\d\d-\d\d)T(\d\d:\d\d)(?::\d\d)?([+-]\d\d:\d\d|Z)?", sd)
-                    if m and m.group(1) == e["date"]:
-                        if m.group(2) == e["start_time"] and m.group(3) in ("-06:00", None):
-                            ld_ok.append(u)
-                        else:
-                            conflict = f"{u} says {sd}"
+                own = own_times(raw(u), e["date"], words)
+                if e["start_time"] in own:
+                    ld_ok.append(u)
+                elif own:
+                    conflict = f"{u} says {' and '.join(own.values())}"
             thin = [u for u, t in pages.items() if len(t) < 800]
             if thin:  # JS pages: read them in a real browser
                 import asyncio

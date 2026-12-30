@@ -296,5 +296,24 @@
   "kind": "special",
   "why": "one day: the club's own poster is for January 3, and each day of its New Year's festival is a different party",
   "evidence": "https://www.instagram.com/reel/DhdfCznShsR/"
+ },
+ {
+  "title": "get the scoop with gouda gabor",
+  "venue": "Nacho Daddy",
+  "date": "2027-01-04",
+  "kind": "limited",
+  "why": "opening night of season 8: every Monday from January 4, by its own ticket page",
+  "tag": [
+   "Season 8 opens",
+   "Empieza la temporada 8"
+  ],
+  "evidence": "https://www.eventbrite.com/e/get-the-scoop-with-gouda-gabor-mark-hartman-tickets-2006234736102"
+ },
+ {
+  "title": "get the scoop with gouda gabor",
+  "venue": "Nacho Daddy",
+  "kind": "weekly",
+  "why": "every Monday from January 4, by its own ticket page",
+  "evidence": "https://www.eventbrite.com/e/get-the-scoop-with-gouda-gabor-mark-hartman-tickets-2006234736102"
  }
 ]

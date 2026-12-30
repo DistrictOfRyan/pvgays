@@ -401,6 +401,17 @@ def event_match(title, eidx):
 _WHAT = None
 
 
+_ACTS = []
+
+
+def known_acts():
+    """The acts who play the gay stages here (data/acts.json), read once."""
+    if not _ACTS:
+        import acts
+        _ACTS.append(acts.Acts())
+    return _ACTS[0]
+
+
 def venue_what(name):
     """What the directory says a place is ("Gay bar", "LGBT+ owned venue open to everyone"), so a rating borrowed
     from the venue explains itself. 2026-12-11: 238 of 467 events said only "Venue score from the directory: X"."""
@@ -735,6 +746,14 @@ def main():
                 score, why = 2, "Listed on a gay guide's calendar; nothing in the listing itself is queer."
             else:
                 score, why = 2, "General listing with a queer angle in its text."
+            # Who is on stage says more than the room (2026-12-30: Amy Armstrong's shows were a 3 because Nacho Daddy is, and
+            # nothing under four can lead a day). A talk show two of them host is a show, not "other".
+            who = act.group(1) if act else (known_acts().find(own_title) or {}).get("name")
+            if who:
+                if score < 4:
+                    score, why = 4, (f"{who} is in it, who also plays {act.group(2)}." if act and fold(act.group(2)) not in fold(e.get("venue", ""))
+                                     else f"{who} is in it, an act from the gay stages here.")
+                cat = "cabaret" if cat == "other" else cat
             # Pink has to mean special (2026-12-11 design review: 276 of 550 events were Súper gay, clinic
             # hours and snorkel tours included, because every event inherited its venue's five).
             service = bool(SERVICE.search(e.get("title", ""))) and not NIGHT_OUT.search(e.get("title", ""))
@@ -767,6 +786,8 @@ def main():
                 # a row copied from an earlier week (the Eagle's last schedule, or a line Burly listed the past two weeks
                 # before this week's list is out) says so (round-9 review: 51 Burly rows carried no label)
                 "projected": e.get("venue_site_mode") == "projected" or e.get("burly_mode") == "projected",
+                # its own page or schedule says it is on every week, so it is never news (special.py reads it)
+                "regular": bool(e.get("recurring_from_schedule")),
                 "_t0": st, "_title0": tidy_title(seo_trim(e["title"].split(" | ")[0])),
             })
     def generic(r):  # the title is just the venue's own name ("The Palm Cabaret", "Coco Cabaret Puerto Vallarta")
@@ -823,6 +844,7 @@ def main():
             if hit.get("category") in ("arts", "other") and r.get("category") not in ("arts", "other", None):
                 hit["category"] = r["category"]  # the drag listing says what the named show is
             hit["service"] = bool(hit.get("service") or r.get("service"))
+            hit["regular"] = bool(hit.get("regular") or r.get("regular"))
             hit["projected"] = bool(hit.get("projected") and r.get("projected"))  # a second, dated listing confirms it
             if "ggv" in r["lanes"] and "ggv" not in hit["lanes"][:1]:
                 pass

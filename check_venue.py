@@ -75,7 +75,7 @@ def main():
             s = pg.evaluate(STATE)
             ok(f"{lang}: picking {top} shows its {n} events and nothing else", s["n"] == n and s["venues"] == [top], s)
             ok(f"{lang}: the page says so and offers the way back", str(n) in s["msg"] and pg.locator("#wvenclear").is_visible(), s["msg"])
-            ok(f"{lang}: the link carries the venue", top.replace(" ", "-") in s["url"], s["url"])
+            ok(f"{lang}: the link carries the venue", re.sub(r"\s+", "-", top) in s["url"], s["url"])  # "Palm Cabaret & Bar" leaves two spaces where the & was
             pg.locator(".day-tab:not(.zero)").nth(1).click()
             s2 = pg.evaluate(STATE)
             ok(f"{lang}: a day then narrows that venue", 0 < s2["n"] <= n and s2["venues"] == [top], s2)

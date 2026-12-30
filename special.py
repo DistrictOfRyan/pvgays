@@ -229,6 +229,8 @@ class Judge:
                 return once, "in no other week on the venue calendars we read, %d night%s" % (len(ds), "" if len(ds) == 1 else "s")
             if FESTIVAL.search(e["title"]):
                 return once, "a festival, or its own opening or closing night"
+            if e.get("regular"):  # 2026-12-30: the Banana Factory's Thursday drag show passed for a one-off its first week with us
+                return weekly, "its own page has it every week"
             return "unproven", "not on our list in any other week, and no season calendar covers it"
         if len(weeks) <= 3 and STAGE_SOURCES.search(src):
             return "limited", "%d dates: %s" % (len(ds), ", ".join(ds[:4]))

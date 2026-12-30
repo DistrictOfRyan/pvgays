@@ -65,7 +65,8 @@ def norm_title(t):
 
 def first_sentence(text, limit=105):
     t = re.sub(r"\s+", " ", (text or "").replace("�", ", ").replace("—", ", ").replace("–", " to ")
-               .replace("*", "")).strip()
+               .replace("*", ""))
+    t = re.sub(r"\s+", " ", re.sub("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]+", " ", t)).strip()  # a listing's emoji
     t = PROMO_OPEN.sub("", t)
     t = t[:1].upper() + t[1:]
     if not t:
@@ -95,9 +96,13 @@ def rank(e, nights=None):
     return r
 
 
+SOLD_OUT = re.compile(r"(?i)\b(sold[ -]?out|agotad[oa]s?)\b")
+
+
 def blocked(e):
+    """Never picked: a venue on the blocklist, or a night nobody can get into any more."""
     import blocklist as BL
-    return BL.blocked(e)
+    return BL.blocked(e) or bool(SOLD_OUT.search("%s %s %s" % (e["title"], e.get("price") or "", e.get("note") or "")))
 
 
 def past_tops(start):
@@ -110,6 +115,20 @@ def past_tops(start):
     return out
 
 
+def past_picks(start):
+    """What the last four weeks' day picks were, as word sets: a regular night we showed lately waits its turn."""
+    out = []
+    for f in sorted(x for x in os.listdir(DIR) if x.endswith(".json") and x[:-5] < start)[-4:]:
+        p = json.load(open(os.path.join(DIR, f), encoding="utf-8"))
+        out += [SP.key(x["title"], "")[0] for rows in p["days"].values() for x in rows]
+    return out
+
+
+def shown(e, past):
+    k = SP.key(e["title"], e["venue"])[0]
+    return sum(SP.same((k, ""), (x, "")) for x in past)
+
+
 MOST_SPECIALS, FEWEST, SHORT, PER_VENUE = 5, 3, 62, 2
 # Names short enough for a slide or a video.
 VENUES = {"The Palm Cabaret and Bar": "The Palm Cabaret", "The Tryst Puerto Vallarta": "The Tryst", "STUDS Bear & Leather Bar": "Studs", "Eagle Puerto Vallarta": "The Eagle",
@@ -118,6 +137,7 @@ DAY_EN = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
 DAY_ES = "lunes martes mi\u00e9rcoles jueves viernes s\u00e1bado domingo".split()
 
 
+FILL = {"drag", "cabaret", "music", "arts", "games", "party", "bear", "women", "trans", "pool", "charity", "holiday"}
 GENERIC = re.compile(r"(?i)^(happy hour|rooftop happy hour|live music|live dj|karaoke( night)?|game nights?|yoga class|zumba classes)$")
 
 
@@ -192,8 +212,9 @@ def last_date(e, J):
 
 
 def choose(pool, J, had=()):
-    """Five from the candidates. Between two equally rare ones, a venue and a day not used yet; two from one venue at most
-    unless nothing else is left; a last date is always in when there is one."""
+    """Five from the candidates: a place not used yet comes first when it has something limited or rarer, so five openings at
+    three theaters never crowd out a festival (2026-12-30, the week of January 4). Then the rarer one, a day not used yet, and
+    two from one venue at most unless nothing else is left. A last date is always in when there is one."""
     out = []
     at = lambda e: sum(venue_of(o) == venue_of(e) for o in out)
     fresh = lambda e: not any(SP.same(SP.key(e["title"], e["venue"]), SP.key(o["title"], o["venue"])) for o in out)
@@ -203,12 +224,12 @@ def choose(pool, J, had=()):
         left = [e for e in left if at(e) < PER_VENUE] or left
         if not left:
             break
-        out.append(min(left, key=lambda e: (-J.order(e), at(e) + any(o["date"] == e["date"] for o in out), pool.index(e))))
+        out.append(min(left, key=lambda e: (at(e) > 0 or J.order(e) < SP.ORDER["limited"], -J.order(e), at(e) + any(o["date"] == e["date"] for o in out), pool.index(e))))
     ends = [e for e in pool if last_date(e, J) and fresh(e)]
     if ends and len(out) == MOST_SPECIALS and not any(last_date(o, J) for o in out):
         e = ends[0]
         same = [o for o in out if venue_of(o) == venue_of(e)]
-        out.remove(same[-1] if len(same) >= PER_VENUE else max(out, key=pool.index))
+        out.remove(same[-1] if same else max(out, key=pool.index))
         out.append(e)
     return sorted(out, key=pool.index)
 
@@ -355,17 +376,25 @@ def check(start=None, today=None):
 def draft(start=None, events=None):
     start = start or WEEK.week_start().isoformat()
     events = SP.events_now() if events is None else events
-    J, had = SP.Judge(events), past_tops(start)
+    J, had, past = SP.Judge(events), past_tops(start), past_picks(start)
     events = [e for e in events if start <= e["date"] <= WEEK.window(start)[-1].isoformat()]
     nights = {}
     for t in {(norm_title(e["title"]), e["date"]) for e in events}:
         nights[t[0]] = nights.get(t[0], 0) + 1
     # Special first (a festival, an opening night, a one-night show), then a short run, and only then the weekly
     # shows and bar nights; within a kind, the old queer-first ranking decides. A repeat lead goes to the back.
-    R = lambda e: 10000 * grade(e, J) + 100 * J.order(e) + rank(e, nights) - (50 if norm_title(e["title"]) in had else 0) - every_night(e, J)
+    # A last night is news even when the show has led before, and comes before a run that is only starting.
+    R = lambda e: (10000 * grade(e, J) + 100 * J.order(e) + rank(e, nights)
+                   + (30 if last_date(e, J) else -50 if norm_title(e["title"]) in had else 0) - every_night(e, J))
+    # A day short of three is filled with that weekday's own nights, bingo and karaoke included, a different one each week.
+    # What is on every night comes last (2026-12-30: a "Nightly local talent show" was a Monday pick).
+    news = lambda e: J.order(e) >= SP.ORDER["unproven"]
+    filler = lambda e: (e["category"] in FILL and e["score"] >= 4 and not e.get("service") and not e.get("projected") and not SP.DEAL.search(e["title"])
+                        and not GENERIC.match(e["title"]))
+    turn = lambda e: (news(e), R(e) if news(e) else 0, not every_night(e, J), -shown(e, past), J.order(e), rank(e, nights))
     days, used = {}, set()
     for d in WEEK.window(start):
-        day = sorted([e for e in events if e["date"] == d.isoformat()], key=R, reverse=True)
+        day = sorted([e for e in events if e["date"] == d.isoformat() and (news(e) or filler(e))], key=turn, reverse=True)
         chosen, venues = [], set()
         for e in day:
             v = e["venue"].lower()
