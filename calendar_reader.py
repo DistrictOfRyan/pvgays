@@ -55,6 +55,12 @@ CALENDAR_PATH = re.compile(r"/[^/]*(?:events?|calendar|schedule|shows|whats-on|e
 EVENT_PATH = re.compile(r"/(?:events?|eventos?|e|shows?|calendar|calendario|whats-on|agenda|cartelera|performances?|productions?|"
                         r"event-details|event-info|concerts?|conciertos?|programa)/[^/?#][^?#]*", re.I)
 CALENDAR_WORDS = re.compile(r"\b(events?|calendar|shows?|schedule|what'?s on|upcoming|eventos?|calendario|agenda|cartelera|programaci[oó]n)\b", re.I)
+# Sites that list everybody's events: only an organizer's, venue's or group's own page there is somebody's calendar. Eventbrite's "browse events" page
+# was taken for one on 2026-12-30, from the menu above a New Year's Eve party.
+PLATFORMS = re.compile(r"(?:^|\.)(?:eventbrite\.[a-z.]+|meetup\.com|ticketleap\.com|humanitix\.com|dice\.fm|simpletix\.com|boletia\.com|lu\.ma|luma\.com|partiful\.com|allevents\.in|bandsintown\.com|"
+                       r"songkick\.com|ticketmaster\.[a-z.]+|axs\.com|zeffy\.com|givebutter\.com|universe\.com|posh\.vip|showclix\.com|etix\.com|seetickets\.[a-z.]+|ticketweb\.com|prekindle\.com|superboletos\.com|"
+                       r"eventim\.[a-z.]+|feverup\.com|airbnb\.[a-z.]+|viator\.com|getyourguide\.[a-z.]+|tripadvisor\.[a-z.]+|yelp\.[a-z.]+|trumba\.com)$")
+NOT_A_GROUP = {"find", "topics", "cities", "apps", "blog", "help", "login", "register", "about", "pro", "lp", "discover", "explore", "events", "event", "create", "pricing", "signin", "search", "home", "e", "d", "b"}
 LINK_PAGES = re.compile(r"^(?:www\.)?(linktr\.ee|beacons\.ai|lnk\.bio|bio\.site|campsite\.bio|taplink\.cc|linkin\.bio|solo\.to|allmylinks\.com|msha\.ke)$")
 
 
@@ -1047,6 +1053,22 @@ def read(url, tz=TZ, today=None, days=120, near="", get=fetch, follow=25, draw=N
     return r
 
 
+def own_page(url) -> bool:
+    """False for a page on a big ticket or listing site that belongs to nobody in particular: its search, its menus, one event."""
+    url = tidy(url)
+    u = urllib.parse.urlsplit(url)
+    h, path = host(url), [x for x in u.path.split("/") if x]
+    if not PLATFORMS.search(h):
+        return True
+    if h.count(".") > 1 and not re.match(r"(?:app|events?|m|mobile|buy|shop|tickets?|secure)\.", h) and not re.fullmatch(r"[a-z]+\.(?:co|com)\.[a-z]{2}", h):
+        return True                                          # corner-bar.ticketleap.com
+    if h == "meetup.com":
+        return bool(path) and path[0].lower() not in NOT_A_GROUP
+    if h in ("lu.ma", "luma.com"):
+        return len(path) == 1 and path[0].lower() not in NOT_A_GROUP
+    return len(path) > 1 and bool(re.fullmatch(r"o|cc|org|hosts?|venues?|v|a|artists?|promoters?|organizers?|groups?|g|user|calendar|c|profile", path[0], re.I))
+
+
 def behind(url, get=fetch):
     """Where a link's calendar probably lives, best guess first: one event's host page, an organizer, the site's own calendar page, or the
     links on a link page."""
@@ -1073,6 +1095,8 @@ def behind(url, get=fetch):
         out.append(m.group(1) + "events/")
     ls = links(p.text, p.url)
     out += [u for u, _ in ls if re.search(r"eventbrite\.[a-z.]+/o/", u)][:1]
+    if PLATFORMS.search(h):                                  # the rest of that page is the ticket site's own menu
+        return [u for u in dict.fromkeys(tidy(u) for u in out) if u.rstrip("/") != url.rstrip("/") and own_page(u)][:3]
     if LINK_PAGES.match(urllib.parse.urlsplit(url).hostname or ""):
         out += [u for u, _ in ls if host(u) != h and not re.search(r"instagram|tiktok|twitter|x\.com|youtube|spotify|whatsapp|wa\.me|paypal|venmo|cash\.app", host(u))][:8]
     same = [(u, t) for u, t in ls if host(u) == host(p.url)]
@@ -1100,6 +1124,10 @@ def read_any(url, get=fetch, draw=render, budget=70, **kw):
     if first["kind"] in ("instagram", "ics", "meetup", "events calendar", "squarespace") or first["kind"] == "facebook" and fb_page(first["url"]):
         if len(first["events"]) >= 2 or first["kind"] in ("instagram", "ics", "facebook"):
             return {"sent": first, "source": first}
+    if not own_page(first["final"] if first["final"].startswith("http") else url):
+        # one event on a ticket site: whose is it? Their page there is the calendar, even with a single date on it
+        mine = [read(u, get=once, **kw) for u in behind(url, once)]
+        return {"sent": first, "source": max((r for r in mine if r["events"]), key=lambda r: len(r["events"]), default=None)}
     if len(first["events"]) >= 2:
         # a front page often shows only the next two or three: the page the site itself calls its calendar may hold them all
         best = first
@@ -1215,6 +1243,10 @@ END:VCALENDAR""".split("\n"))
         "https://front.example/calendar/": ("text/html", "<title>Front</title>" + "".join("<div><h3>Show %s</h3>January %d, 2027, 7 PM</div>" % (w, d) for w, d in zip("One Two Three Four".split(), (6, 7, 8, 9)))),
         "https://doors.example/": ("text/html", "<title>Hall</title><h2>January 2027</h2><div><h3>Band</h3>Jan 20, Doors: 6:00 PM <a href='/event/band'>More</a></div><div><h3>Other</h3>Jan 21, Doors 7 PM</div>"),
         "https://doors.example/event/band": ("text/html", "<title>Band</title><h1>Band</h1><p>Wednesday, January 20, 2027</p><p>Doors: 6:00 PM / Show: 7:30 PM</p>" + "<p>Long story about the band.</p>" * 80),
+        "https://www.eventbrite.com/e/nye-party-tickets-1": ("text/html", '<title>NYE Party</title><a href="https://www.eventbrite.com/d/local/events/">Find Events</a><script type="application/ld+json">%s</script>' % json.dumps(
+            {"@type": "Event", "name": "NYE Party", "startDate": "2027-01-09T22:00:00-06:00", "location": {"@type": "Place", "name": "Corner Bar"}, "organizer": {"@type": "Organization", "name": "Corner Bar", "url": "https://www.eventbrite.com/o/corner-bar-9"}})),
+        "https://www.eventbrite.com/o/corner-bar-9": ("text/html", '<title>Corner Bar</title><script type="application/ld+json">%s</script>' % json.dumps({"@type": "Event", "name": "NYE Party", "startDate": "2027-01-09T22:00:00-06:00"})),
+        "https://www.eventbrite.com/d/local/events/": ("text/html", "<title>Eventbrite</title>" + "".join("<div><h3>Webinar %s</h3>January %d, 2027, 8 PM</div>" % (chr(65 + n), n + 10) for n in range(8))),
         "https://shut.example/": ("text/html", "<title>Shut</title><div><h3>A\u00d1O NUEVO \u00b7 Cerrado</h3>January 8, 2027</div><div><h3>New Coffee Shop Hours</h3>January 9, 2027, 8 AM</div>"
                                   "<div><h3>Trivia</h3>January 10, 2027, 12:00 AM</div><div><h3>Drag Bingo</h3>January 11, 2027, 7 PM</div>")}
 
@@ -1264,6 +1296,9 @@ END:VCALENDAR""".split("\n"))
         ("a title keeps its own words and loses the date around it",
          [trim(x) for x in ("Friday, January 8 - Drag Bingo, 8pm", "Drag Shows Nightly at 10pm and 1am at La Noche", "Queer Prom (January 15, 2027)", "8:00 PM | Raja", "Drag Bingo, January 8, 8pm at the Eagle")] ==
          ["Drag Bingo", "Drag Shows Nightly at 10pm and 1am at La Noche", "Queer Prom", "Raja", "Drag Bingo"]),
+        ("a ticket site's menu is nobody's calendar", (read_any("https://www.eventbrite.com/e/nye-party-tickets-1", get=get, draw=None, tz=cx, today=day)["source"] or {}).get("url") == "https://www.eventbrite.com/o/corner-bar-9"),
+        ("a group's, organizer's or venue's own page is", [own_page(u) for u in ("eventbrite.com/o/corner-bar-9", "corner-bar.ticketleap.com", "meetup.com/queer-hikers/events/", "cornerbar.com/events", "lu.ma/queer", "dice.fm/venue/x",
+                                                                                 "https://www.eventbrite.com/d/local/events/", "eventbrite.com/e/1", "meetup.com/find/?keywords=x", "https://www.eventbrite.com/", "ticketmaster.com/search", "eventbrite.com.mx/d/x/y")] == [True] * 6 + [False] * 6),
         ("tracking tails go", tidy("Example.com/Shows?utm_source=ig&id=4&fbclid=zz") == "https://example.com/Shows?id=4"),
     ]
     for name, good in ok:

@@ -174,6 +174,9 @@ def consider(url, words="", channel="hand", today=None, get=None, draw=None, ask
     kw = {"get": get or CR.fetch, "draw": draw if draw is not None or get is not None else CR.render, "tz": city["tz"], "near": city["near"], "today": today}
     r = CR.read_any(url, **kw)
     sent, src = r["sent"], r["source"]
+    if src is None and len(sent["events"]) > 3 and not CR.own_page(sent["final"] if sent["final"].startswith("http") else url):
+        ans.update(name=sent["name"], url=sent["url"])
+        return finish("held", "a ticket site's search page, not one group's calendar", sent["events"])
     best = src or sent
     ans.update(name=best["name"] or CR.host(best["url"]), url=best["url"])
     if LOCAL.refuse(best["name"], best["url"]):
@@ -232,7 +235,7 @@ def consider(url, words="", channel="hand", today=None, get=None, draw=None, ask
            "last_ok": today.isoformat(), "events_found": len(rows), "fails": 0,
            "out": sorted(got["drop"]), "in": [] if ours else sorted(got["ours"] - got["drop"])}
     up = keep(row, rows)
-    lone = src is None or len(rows) < 2 and best["kind"] not in ("ics", "facebook", "events calendar", "meetup", "squarespace")
+    lone = src is None or len(rows) < 2 and best["kind"] not in ("ics", "facebook", "events calendar", "meetup", "squarespace") and not (CR.PLATFORMS.search(CR.host(best["url"])) and CR.own_page(best["url"]))
     if lone and not up:
         return finish("held", "one event, and nothing says it is LGBTQ+ or all welcome", rows)
     if lone:
