@@ -1,23 +1,10 @@
 {
 "read": {
-"coco-cabaret.com": 1798643076.9482586,
-"thepalmcabaret.com": 1798643076.9482586,
-"act2pv.com": 1798643076.9482586
+"coco-cabaret.com": 1798650200.2903707,
+"thepalmcabaret.com": 1798650200.2903707,
+"act2pv.com": 1798650200.2903707
 },
 "shows": [
-{
-"venue": "Act2PV",
-"title": "A DOLLY PARTON TRIBUTE STARRING VANCIE VEGA",
-"dates": [
-"2027-01-11",
-"2027-01-14",
-"2027-01-21",
-"2027-01-27"
-],
-"url": "https://act2pv.com/shows/totally80s/",
-"tickets": "https://www.eventbrite.com/e/2007327371203",
-"host": "act2pv.com"
-},
 {
 "venue": "Act2PV",
 "title": "A DOLLY PARTON TRIBUTE STARRING VANCIE VEGA",
@@ -52,24 +39,6 @@
 },
 {
 "venue": "Act2PV",
-"title": "A VERY GAGA HOLIDAY",
-"dates": [
-"2027-01-17",
-"2027-01-20",
-"2027-01-27",
-"2027-02-03",
-"2027-02-10",
-"2027-02-17",
-"2027-02-24",
-"2027-03-03",
-"2027-03-09"
-],
-"url": "https://act2pv.com/shows/zoewithaz/",
-"tickets": "https://www.eventbrite.com/e/2008086726455",
-"host": "act2pv.com"
-},
-{
-"venue": "Act2PV",
 "title": "BEYOND THE SEA AND BEYOND",
 "dates": [
 "2027-01-09",
@@ -83,53 +52,12 @@
 },
 {
 "venue": "Act2PV",
-"title": "BROADWAY PIANO BAR",
-"dates": [
-"2026-11-11",
-"2026-11-16",
-"2026-11-23",
-"2026-11-30",
-"2026-12-07",
-"2026-12-14",
-"2026-12-21",
-"2026-12-28",
-"2027-01-04",
-"2027-01-11",
-"2027-01-18",
-"2027-01-25",
-"2027-02-01",
-"2027-02-08",
-"2027-02-15",
-"2027-02-22",
-"2027-03-01",
-"2027-03-08",
-"2027-03-15",
-"2027-03-22",
-"2027-03-29",
-"2027-03-31"
-],
-"url": "https://act2pv.com/shows/duelingpianos/",
-"tickets": "https://www.eventbrite.com/e/2003266346569",
-"host": "act2pv.com"
-},
-{
-"venue": "Act2PV",
 "title": "DAN FERRETTI, WHERE'VE YOU BEEN?",
 "dates": [
 "2027-01-21"
 ],
 "url": "https://act2pv.com/shows/danferretti/",
 "tickets": "https://www.eventbrite.com/e/2007326940916",
-"host": "act2pv.com"
-},
-{
-"venue": "Act2PV",
-"title": "DAN FERRETTI, WHERE'VE YOU BEEN?",
-"dates": [
-"2027-01-21"
-],
-"url": "https://act2pv.com/shows/tonybennett/",
-"tickets": "https://www.eventbrite.com/e/2007728106814",
 "host": "act2pv.com"
 },
 {
@@ -150,6 +78,36 @@
 ],
 "url": "https://act2pv.com/shows/divinebette/",
 "tickets": "https://www.eventbrite.com/e/2005098746326",
+"host": "act2pv.com"
+},
+{
+"venue": "Act2PV",
+"title": "DUELING PIANOS",
+"dates": [
+"2026-11-11",
+"2026-11-18",
+"2026-11-25",
+"2026-12-02",
+"2026-12-09",
+"2026-12-16",
+"2026-12-23",
+"2026-12-30",
+"2027-01-06",
+"2027-01-13",
+"2027-01-20",
+"2027-01-27",
+"2027-02-03",
+"2027-02-10",
+"2027-02-17",
+"2027-02-24",
+"2027-03-03",
+"2027-03-10",
+"2027-03-17",
+"2027-03-24",
+"2027-03-31"
+],
+"url": "https://act2pv.com/shows/duelingpianos/",
+"tickets": "https://www.eventbrite.com/e/2003266346569",
 "host": "act2pv.com"
 },
 {
@@ -504,6 +462,27 @@
 },
 {
 "venue": "Act2PV",
+"title": "THE MAGIC AND MUSIC OF TONY BENNETT",
+"dates": [
+"2027-01-29"
+],
+"url": "https://act2pv.com/shows/tonybennett/",
+"tickets": "https://www.eventbrite.com/e/2007728106814",
+"host": "act2pv.com"
+},
+{
+"venue": "Act2PV",
+"title": "TOTALLY 80’S",
+"dates": [
+"2027-01-11",
+"2027-01-18"
+],
+"url": "https://act2pv.com/shows/totally80s/",
+"tickets": "https://www.eventbrite.com/e/2007327371203",
+"host": "act2pv.com"
+},
+{
+"venue": "Act2PV",
 "title": "WALK LIKE A MAN",
 "dates": [
 "2027-01-06",
@@ -526,6 +505,19 @@
 ],
 "url": "https://act2pv.com/shows/walklikeaman/",
 "tickets": "https://www.eventbrite.com/e/2005225250704",
+"host": "act2pv.com"
+},
+{
+"venue": "Act2PV",
+"title": "ZOË WITH A Z",
+"dates": [
+"2027-01-17",
+"2027-01-31",
+"2027-02-28",
+"2027-03-09"
+],
+"url": "https://act2pv.com/shows/zoewithaz/",
+"tickets": "https://www.eventbrite.com/e/2008086726455",
 "host": "act2pv.com"
 },
 {

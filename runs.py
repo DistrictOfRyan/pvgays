@@ -83,6 +83,17 @@ def ticket_run(page: str) -> tuple:
     return None, None
 
 
+def show_name(page: str) -> str:
+    """The page's own title, unless its first heading names another show: on 2026-12-30 three Act2PV pages still carried the title of
+    the page they were copied from, so Totally 80's was filed as the Dolly Parton tribute and lost its opening night."""
+    import special as SP
+    text = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+    t = text((re.findall(r"<title>(.*?)</title>", page, re.S) or [""])[0]).split("|")[0].strip()
+    head = next((h for h in map(text, re.findall(r"<h[1-3][^>]*>(.*?)</h[1-3]>", page, re.S)) if h), "")
+    words = lambda x: {w for w in SP.fold(x).split() if len(w) > 2}
+    return head if head and words(head) and not words(head) & words(t) else t
+
+
 def act2(old: dict) -> list:
     """Act2PV: its show list says which weekdays, each show's ticket page says from when to when."""
     import special as SP
@@ -99,7 +110,7 @@ def act2(old: dict) -> list:
                 tickets[u] = box.submit(lambda i=m.group(1): ticket_run(get(f"https://www.eventbrite.com/e/{i}")))
             pages.append((u, show, m))
     for u, show, m in pages:
-        t = re.sub(r"\s+", " ", html.unescape((re.findall(r"<title>(.*?)</title>", show, re.S) or [""])[0])).split("|")[0].strip()
+        t = show_name(show)
         first, last = tickets[u].result() if u in tickets else (None, None)
         s = said.get(SP.fold(t)) or next((v for k, v in said.items() if SP.same((frozenset(k.split()), "x"), (frozenset(SP.fold(t).split()), "x"))), {})
         if s.get("dates"):
@@ -301,13 +312,17 @@ def selftest() -> int:
     page = '<script type="application/ld+json">{"@type":"WebPage"}</script><script type="application/ld+json">{"startDate":"2026-11-25T19:30:00-06:00","endDate":"2026-12-30T21:00:00-06:00"}</script>'
     if ticket_run(page) != ("2026-11-25", "2026-12-30") or ticket_run("<p>x</p>") != (None, None):
         bad.append(("ticket page", "", "Nov 25 to Dec 30", ticket_run(page)))
+    copied = "<title>A VERY GAGA HOLIDAY | ACT2PV PUERTO VALLARTA</title><h1></h1><h2>ZO\u00cb WITH A Z</h2><h2>Zo\u00eb Lewis</h2>"
+    own = "<title>A DOLLY PARTON TRIBUTE STARRING VANCIE VEGA | ACT2PV</title><h2>A DOLLY PARTON TRIBUTE</h2>"
+    if (show_name(copied), show_name(own)) != ("ZO\u00cb WITH A Z", "A DOLLY PARTON TRIBUTE STARRING VANCIE VEGA"):
+        bad.append(("show name", show_name(copied), show_name(own), "the heading, then the title"))
     m = R.moment("The Vampire", "Coco Cabaret", "2027-01-04")
     if (tag(m), tag(m, "es"), tag(R.moment("Humans: Bodies Within", "Coco Cabaret", "2026-12-30"), "es"), tag(R.moment("Humans: Bodies Within", "Coco Cabaret", "2026-12-09"))) != \
             ("Closes Jan 11", "Termina el 11 de ene", "\u00daltima fecha a la venta", ""):
         bad.append(("tags", tag(m), tag(m, "es"), ""))
     for b in bad:
         print("WRONG", b)
-    print(f"runs selftest: {len(cases) + len(offs) + 2 - len(bad)} of {len(cases) + len(offs) + 2} right")
+    print(f"runs selftest: {len(cases) + len(offs) + 3 - len(bad)} of {len(cases) + len(offs) + 3} right")
     return 1 if bad else 0
 
 

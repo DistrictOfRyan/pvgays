@@ -4,11 +4,15 @@ data/week_history.json keeps who was listed where and on which weekday for the l
 when it was listed at the same venue on the same weekday in at least three of the last four weeks and is on this week.
 topics.py makes the page from it (/every-week/ and /es/cada-semana/).
 
+What is on almost every night is told once, at the top. After that each weekday shows only the nights that belong to it, and theatre
+runs get their own list, because they end. The first version printed the same go-go show under all seven days (2026-12-30).
+
     python every_week.py --selftest
     python every_week.py --deck FOLDER     draw the pinned-post deck (both languages) from the built pages
 """
 import json
 import os
+import re
 import sys
 from datetime import date
 
@@ -64,6 +68,73 @@ def nights(history, week, events):
     return out, len(weeks), NEED
 
 
+
+
+FACTS = os.path.join(HERE, "data", "regular_nights.json")
+
+
+def facts(lang="en", path=FACTS):
+    """{night: (who goes, what it costs, when to show up, short name, line)}. The first three only when a source says so: each row keeps
+    the address and the exact words, and tools/check_regular_nights.py reads them again."""
+    try:
+        rows = json.load(open(path, encoding="utf-8"))["nights"]
+    except (OSError, ValueError, KeyError):
+        rows = []
+    return {name_key(r["title"], r["venue"]): tuple(r[lang].get(k) or "" for k in ("who", "cost", "arrive", "name", "line")) for r in rows}
+
+
+MOST = 4  # on this many weekdays or more it is an almost-every-night thing
+DAYS = {"en": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "es": ["lunes", "martes", "mi\u00e9rcoles", "jueves", "viernes", "s\u00e1bado", "domingo"]}
+
+
+def name_key(title, venue):
+    """One night by its exact name, however it is hyphenated. A looser match made one party of a bar's three pool parties."""
+    return re.sub(r"[^a-z0-9]", "", SP.fold(title)), SP.key(title, venue)[1]
+
+
+def weekdays(history, week, title, venue):
+    """The weekdays a regular night was listed on in at least two of the last four weeks. Two, because a holiday week gives a
+    nightly show another name: New Year's 2027 had Paco's Ranch down as "Monday to Thursday" when it plays every night."""
+    weeks, k = [w for w in sorted(history) if w <= week][-OF:], name_key(title, venue)
+    return [d for d in range(7) if sum(any(r[0] == d and name_key(r[2], r[1]) == k for r in history[w]) for w in weeks) >= 2]
+
+
+def split(rows, history, week, on_stage):
+    """rows from nights() as (almost every night, {weekday: that day's own nights}). Theatre runs are left out: on_stage(e) says so."""
+    most, own, seen = [], {d: [] for d in range(7)}, set()
+    for e in rows:
+        if on_stage(e):
+            continue
+        d, k = date.fromisoformat(e["date"]).weekday(), name_key(e["title"], e["venue"])
+        days = sorted(set(weekdays(history, week, e["title"], e["venue"])) | {d})
+        if len(days) < MOST:
+            own[d].append(dict(e, days=days))
+        elif k not in seen:
+            seen.add(k)
+            most.append(dict(e, days=days))
+    most.sort(key=lambda e: ("24" + e["start_time"][2:]) if e["start_time"] < "05:00" else e["start_time"])
+    return most, own
+
+
+def day_words(days, lang="en", evening=True):
+    """[3, 4, 5, 6, 0] -> 'Thursday to Monday'; six days -> 'Every night but Tuesday'; seven -> 'Every night'."""
+    N, days = DAYS[lang], sorted(set(days))
+    every = ("Every night" if evening else "Every day") if lang == "en" else ("Todas las noches" if evening else "Todos los d\u00edas")
+    if len(days) == 7:
+        return every
+    if len(days) == 6:
+        out = N[next(d for d in range(7) if d not in days)]
+        return f"{every} but {out}" if lang == "en" else f"{every} menos el {out}"
+    first = [d for d in days if (d - 1) % 7 not in days]
+    if len(first) == 1 and len(days) >= 3:
+        a, b = N[first[0]], N[(first[0] + len(days) - 1) % 7]
+        return f"{a} to {b}" if lang == "en" else f"De {a} a {b}"
+    names = [N[d] for d in days]
+    text = names[0] if len(names) == 1 else ", ".join(names[:-1]) + (" and " if lang == "en" else " y ") + names[-1]
+    return text[0].upper() + text[1:]
+
+
 def selftest():
     import tempfile
     ev = lambda day, title, **kw: dict({"date": day, "venue": "The Bar", "title": title, "score": 5, "category": "drag", "start_time": "21:00"}, **kw)
@@ -84,6 +155,17 @@ def selftest():
             ("another weekday does not count", ("2026-12-29", "Queens Monday") not in names),
             ("a happy hour is not a night", all(t != "Happy Hour" for _, t in names)),
             ("two weeks of history make no claim", nights({k: h[k] for k in sorted(h)[:2]}, "2026-12-14", now)[0] == [])]
+    wk = lambda title, days, venue="The Bar", t="21:00": [ev("2026-12-%02d" % (28 + d) if d < 4 else "2027-01-%02d" % (d - 3), title, venue=venue, start_time=t) for d in days]
+    rows = wk("Hot Go-gos", range(7), t="18:00") + wk("Drag Show", [0, 3, 4, 5, 6]) + wk("Foam Pool Party", [4]) + wk("Naked Pool Party", [5]) + wk("A Tribute", [1], "The Stage")
+    hist = {w: [[date.fromisoformat(e["date"]).weekday(), e["venue"], e["title"].replace("Go-gos", "Gogos")] for e in rows] for w in ("2026-12-07", "2026-12-14", "2026-12-21", "2026-12-28")}
+    hist["2026-12-28"] = [r for r in hist["2026-12-28"] if not (r[2] == "Hot Gogos" and r[0] > 3)]  # a holiday weekend under another name
+    most, own = split(rows, hist, "2026-12-28", lambda e: e["venue"] == "The Stage")
+    want += [("a nightly show is told once", [(e["title"], len(e["days"])) for e in most] == [("Hot Go-gos", 7), ("Drag Show", 5)]),
+             ("two pool parties stay two", [e["title"] for d in (4, 5) for e in own[d]] == ["Foam Pool Party", "Naked Pool Party"]),
+             ("a theatre run is not a regular night", not own[1]),
+             ("day words", [day_words(x) for x in ([0, 3, 4, 5, 6], range(7), [0, 1, 2, 3, 5, 6], [1, 4], [2])]
+              == ["Thursday to Monday", "Every night", "Every night but Friday", "Tuesday and Friday", "Wednesday"]),
+             ("day words in Spanish", [day_words(x, "es") for x in ([0, 1, 2, 3], range(7), [1, 4])] == ["De lunes a jueves", "Todas las noches", "Martes y viernes"])]
     for name, ok in want:
         print("ok  " if ok else "FAIL", name)
     print("every-week selftest: %d of %d right" % (sum(ok for _, ok in want), len(want)))

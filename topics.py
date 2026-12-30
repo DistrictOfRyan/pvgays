@@ -23,6 +23,7 @@ import every_week as EW
 import guides as G
 import happy as HH
 import lesbian as LZ
+import runs as RN
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(HERE, "docs")
@@ -70,6 +71,7 @@ main p.k{max-width:62ch;margin:0 0 14px}main p.k a{color:var(--cream);text-decor
 .tag{display:inline-block;font:600 12px/1 var(--sans);color:var(--cream);background:var(--line-2);border-radius:999px;padding:6px 10px;margin:0 6px 6px 0}
 .pick .tag{background:var(--pink);color:#fff}
 .why{display:block;font:700 11px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#ffc36b;margin-bottom:4px}
+.ev .f{display:block;font:500 15px/1.5 var(--sans);color:var(--ink)}
 details.hh{margin:14px 0 0;border:1px solid var(--line);border-radius:14px;padding:4px 18px}details.hh summary{cursor:pointer;color:var(--cream);font-weight:600;padding:12px 0}
 .places{display:grid;gap:0}.place{padding:18px 0;border-bottom:1px solid var(--line)}
 .place h3{font:600 19px/1.3 var(--sans);color:var(--cream);margin:0 0 2px}.place .kd{font-size:14.5px;color:var(--muted)}
@@ -460,19 +462,51 @@ class Page:
         return first if len(first) <= 170 else ""
 
     def weekly_rows(self):
-        """This week's rows that are on every week, with the venue's line the first time it appears and then the night's own."""
+        """(almost every night, {weekday: its own nights}, theatre runs still on after this week, weeks looked at, weeks needed)."""
         raw = json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8"))
-        got, n, need = EW.nights(EW.record(self.start, raw), self.start, raw)
-        byid, seen, out = {e["id"]: e for e in self.week}, set(), []
-        for r in got:
-            e = byid.get(r["id"])
-            if not e or e.get("why") in ("Last date on sale", "Última fecha a la venta"):
-                continue
-            v = self.norm(e["venue"])
-            line = (None if v in seen else self.blurb(e["venue"])) or e.get("line") or ""
-            seen.add(v)
-            out.append(dict(e, line=line, why="", _area=e.get("neighborhood")))
-        return out, n, need
+        hist, home, R, says = EW.record(self.start, raw), {e["id"]: e for e in self.week}, RN.Runs(), EW.facts(self.lang)
+        got, n, need = EW.nights(hist, self.start, raw)
+        most, own = EW.split([e for e in got if e["id"] in home], hist, self.start, lambda e: bool(R.dates(e["title"], e["venue"], e["date"])))
+
+        def full(e):
+            h = home[e["id"]]
+            who, cost, arrive, name, line = says.get(EW.name_key(e["title"], e["venue"]), ("",) * 5)
+            price = clean(h["price"]) if h.get("price") and len(h["price"]) < 40 else ""
+            return dict(h, title=name or h["title"], line=line or h.get("line"), days=e["days"], who=who, cost=cost or price, arrive=arrive,
+                        facts=[x for x in (who, cost or price, arrive) if x], _area=h.get("neighborhood"))
+        shows, byid = OrderedDict(), {r["id"]: r for r in raw}
+        for e in self.rows:
+            r = byid.get(e["id"])
+            m = r and R.moment(r["title"], r["venue"], r["date"])
+            if m and m["left"] >= 2:
+                k = (e["venue"], m["first"], m["last"], m["n"])  # the run itself: sources spell one show two ways
+                x = shows.setdefault(k, dict(e, nights=[], facts=[]))
+                x["nights"].append((date.fromisoformat(e["date"]).weekday(), e["time_label"]))
+                x["why"] = RN.tag(m, self.lang)
+        return [full(e) for e in most], {d: [full(e) for e in v] for d, v in own.items()}, list(shows.values()), n, need
+
+    def clock(self, e):
+        return CLOCK_WORDS.get(e.get("time_label"), self.tr(e.get("time_label"))) if self.lang == "es" else self.tr(e.get("time_label"))
+
+    def night(self, e, t=None, label="", where=None):
+        """One regular night: when, what, where, then what the venue itself says about who goes, the cost and when to show up."""
+        url = (e.get("sources") or [e.get("url") or ""])[0]
+        spot = f'<a href="{esc(maps(e["venue"], e.get("address")))}" target="_blank" rel="noopener">{esc(e["venue"])}</a>'
+        area = f' · {esc(clean(e["_area"]))}' if e.get("_area") else ""
+        line = clean(e.get("line")) or ("" if e["facts"] else self.blurb(e["venue"]))
+        return (f'<li class="ev"><span class="t">{esc(t or self.clock(e))}</span><div>' + (f'<span class="why">{esc(label)}</span>' if label else "")
+                + f'<b><a href="{esc(url)}" target="_blank" rel="noopener">{esc(clean(e["title"]))}</a></b><span class="v">{where or ""}{spot}{area}</span>'
+                + (f'<span class="f">{esc(" · ".join(e["facts"]))}</span>' if e["facts"] else "") + (f"<p>{esc(line)}</p>" if line else "") + "</div></li>")
+
+    def show(self, e):
+        """A theatre run: its weekdays on the left, then the hour (one for each day when they differ), the stage and the price."""
+        short = [EW.DAYS[self.lang][d][:3].capitalize() for d, _ in e["nights"]]
+        hours = [CLOCK_WORDS.get(t, t) if self.lang == "es" else t for _, t in e["nights"]]
+        when = hours[0] if len(set(hours)) == 1 else ", ".join(f"{d} {h}" for d, h in zip(short, hours))
+        price = clean(e["price"]) if e.get("price") and len(e["price"]) < 40 else ""
+        if re.match(r"sold out|agotado", price, re.I):  # one night of a run, not the run
+            price = "Sold out this week" if self.lang == "en" else "Agotado esta semana"
+        return self.night(dict(e, facts=[price] if price else []), t=", ".join(dict.fromkeys(short)), label=e["why"], where=f"{esc(when)} · ")
 
     def getting_there(self):
         G_ = json.load(open(os.path.join(HERE, "data", "getting_there.json"), encoding="utf-8"))
@@ -486,32 +520,36 @@ class Page:
 
     def weekly(self):
         en = self.lang == "en"
-        rows, n, need = self.weekly_rows()
-        body = ""
+        most, own, shows, n, need = self.weekly_rows()
+        one = sum(map(len, own.values()))
+        sec = lambda i, h, k, items: f'<section id="{i}"><h2>{esc(h)}</h2>' + (f'<p class="k">{esc(k)}</p>' if k else "") + self.ul(items) + "</section>" if items else ""
+        body = sec("most-nights", "Almost every night" if en else "Casi todas las noches",
+                   "On most nights of the week, so you only have to read them once." if en else "Las hay casi todas las noches, así que solo hay que leerlas una vez.",
+                   [self.night(e, label=EW.day_words(e["days"], self.lang, e["start_time"] >= "17:00" or e["start_time"] < "05:00")) for e in most])
         for i in range(7):
-            day = [e for e in rows if date.fromisoformat(e["date"]).weekday() == i]
-            day.sort(key=lambda e: late(e.get("start_time")))
-            if day:
-                name = DAYS[self.lang][i]
-                head = f"{name}s" if en else (name if name.endswith("s") else name + "s")
-                body += f'<section id="{DAYS["en"][i].lower()}"><h2>{esc(head)}</h2>{self.ul([self.row(e) for e in day])}</section>'
+            name = DAYS[self.lang][i]
+            day = sorted(own[i], key=lambda e: late(e.get("start_time")))
+            body += sec(DAYS["en"][i].lower(), f"{name}s" if en else (name if name.endswith("s") else name + "s"), "", [self.night(e) for e in day])
+        body += sec("on-stage", "On stage for a while" if en else "En cartelera", "Theatre shows run for weeks, then end. Each of these plays at least twice more after the date shown this week."
+                    if en else "Los shows de teatro duran semanas y luego terminan. A cada uno de estos le quedan al menos dos fechas más después de esta semana.",
+                    [self.show(e) for e in sorted(shows, key=lambda e: (e["nights"][0][0], late(e["start_time"])))])
         body += self.getting_there()
         how = (f"at least {need} of the last {n} weeks" if need < n else f"each of the last {n} weeks")
         como = (f"en al menos {need} de las últimas {n} semanas" if need < n else f"en cada una de las últimas {n} semanas")
-        ld = self.ld_events(rows, SITE + TOPICS["weekly"][self.lang])
+        ld = self.ld_events(most + [e for d in range(7) for e in own[d]], SITE + TOPICS["weekly"][self.lang])
         if en:
             return dict(title="Gay Puerto Vallarta every week: the regular nights",
-                        desc="The gay bar nights, drag shows and parties in Puerto Vallarta that run every week, by weekday, with time, price and area.",
+                        desc="Which night is for what in gay Puerto Vallarta: the bar nights, drag shows and pool parties that run every week, by weekday, with time and price.",
                         h1="Every week", em="in gay Puerto Vallarta", eyebrow="The regular nights",
-                        lede=f"{len(rows)} nights that were on our calendar {how}, and are on this week. Good for a first visit: pick your day.", body=body,
-                        faq=[("How do you know these happen every week?", f"Each was listed at the same venue on the same weekday {how}. A venue can still change a night, so check its own page before you go."),
+                        lede=f"New here? Which night is for what. First the {len(most)} things that are on almost every night, then the {one} that belong to a day.", body=body,
+                        faq=[("How do you know these happen every week?", f"Each was listed at the same venue on the same weekday {how}, and is on this week. A venue can still change a night, so check its own page before you go."),
                              ("Where are the one-off shows and parties?", "On the home page. This page leaves them out on purpose."),
                              ("Which neighborhood are most of these in?", "Each row names its area. Start with the Zona Romántica if you want to walk between them.")], ld=ld)
         return dict(title="Vallarta gay cada semana: las noches fijas",
-                    desc="Las noches de bar, shows drag y fiestas gay de Puerto Vallarta que se repiten cada semana, por día, con hora, precio y zona.",
+                    desc="Qué noche es para qué en Vallarta gay: noches de bar, shows drag y fiestas de alberca que se repiten cada semana, por día, con hora y precio.",
                     h1="Cada semana", em="en Vallarta gay", eyebrow="Las noches fijas",
-                    lede=f"{len(rows)} noches que estuvieron en nuestro calendario {como} y que hay esta semana. Ideal para una primera visita: elige tu día.", body=body,
-                    faq=[("¿Cómo saben que son cada semana?", f"Cada una apareció en el mismo lugar y el mismo día {como}. Un lugar puede cambiar su noche, así que revisa su página antes de ir."),
+                    lede=f"¿Primera vez aquí? Qué noche es para qué. Primero las {len(most)} cosas que hay casi todas las noches, y luego las {one} que son de un día.", body=body,
+                    faq=[("¿Cómo saben que son cada semana?", f"Cada una apareció en el mismo lugar y el mismo día {como}, y la hay esta semana. Un lugar puede cambiar su noche, así que revisa su página antes de ir."),
                          ("¿Dónde están los shows y fiestas de una sola vez?", "En la página principal. Aquí los dejamos fuera a propósito."),
                          ("¿En qué zona están?", "Cada renglón dice su zona. Empieza por la Zona Romántica si quieres ir caminando de uno a otro.")], ld=ld)
 
