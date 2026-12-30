@@ -1,0 +1,581 @@
+{
+ "about": "Facebook pages whose public event lists scrapers/town.py reads every week, no login. gay = why everything on the page is for our readers; empty = each event has to earn it (acts.py). A new source found on Facebook goes in here.",
+ "pages": [
+  {
+   "page": "CCSlaughtersPV",
+   "venue": "CC Slaughter's",
+   "gay": "gay nightclub",
+   "own_room": true,
+   "address": "Lazaro Cardenas 254",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "industrynightclubpv",
+   "venue": "Industry Night Club PV",
+   "gay": "gay nightclub",
+   "own_room": true,
+   "address": "Lazaro Cardenas 258",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "BlondiesPV",
+   "venue": "Blondies Loft",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Pulpito 115",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "losotrosblondiespv",
+   "venue": "Los Otros Blondies",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Basilio Badillo 258",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "61552706485526",
+   "venue": "Diablos & Daddies",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Basilio Badillo 329",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "divas.bar1",
+   "venue": "Divas Bar",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Francisco I. Madero 388",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "TheEaglePV",
+   "venue": "Eagle Puerto Vallarta",
+   "gay": "gay leather bar",
+   "own_room": true,
+   "address": "Camichín 221",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "elixirmixologybarpv",
+   "venue": "Elixir Mixology Bar",
+   "gay": "lesbian-owned bar",
+   "own_room": true,
+   "address": "Basilio Badillo 419",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "61569548426911",
+   "venue": "Jorge's Bar",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Ignacio L. Vallarta 228, Loc. 14 (Plaza Romy)",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "lachachalacabar",
+   "venue": "La Chachalaca Bar",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Francisca Rodriguez 136",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "Lacuevacantinapv",
+   "venue": "La Cueva Cantina",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Manuel M. Dieguez 315C",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "LookoutBarPv",
+   "venue": "LookOut Bar",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Callejon de la Igualdad 214, Amapas",
+   "neighborhood": "Amapas & Conchas Chinas",
+   "from": "our directory"
+  },
+  {
+   "page": "flamingospvr",
+   "venue": "Mr. Flamingo",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Lazaro Cardenas 247",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "papipv.official",
+   "venue": "Papi PV",
+   "gay": "gay after-hours party",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the venue's own website"
+  },
+  {
+   "page": "pacosranch",
+   "venue": "Paco's Ranch",
+   "gay": "gay nightclub",
+   "own_room": true,
+   "address": "Ignacio L. Vallarta 237",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "61579751512199",
+   "venue": "Playroom PV",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Venustiano Carranza 370 (GP lists Lazaro Cardenas 315G)",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "pvmenschorus",
+   "venue": "Puerto Vallarta Gay Men's Chorus",
+   "gay": "gay chorus",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "our directory"
+  },
+  {
+   "page": "100010239571097",
+   "venue": "Reinas Bar",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Lazaro Cardenas 361",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "StudsBearBar",
+   "venue": "STUDS Bear & Leather Bar",
+   "gay": "gay bear bar",
+   "own_room": true,
+   "address": "Basilio Badillo 283",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "SanctuaryPV",
+   "venue": "Sanctuary PV",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Venustiano Carranza 239A (above Monzon Brewing Co.)",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "BananaFactoryPV",
+   "venue": "The Banana Factory",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Lazaro Cardenas 341",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "thecornerbarpv",
+   "venue": "The Corner Bar",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Basilio Badillo 339 / 330 (ACT2 Plaza)",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "trystpr",
+   "venue": "The Tryst",
+   "gay": "gay hotel",
+   "own_room": true,
+   "address": "Pulpito 138",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "VallartaGayCommunityCenter",
+   "venue": "Vallarta Gay+ Community Center",
+   "gay": "gay community center",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "our directory"
+  },
+  {
+   "page": "61556193794789",
+   "venue": "Vallarta Gay+ Community Center",
+   "gay": "gay community center",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "our directory"
+  },
+  {
+   "page": "pvwetdreams",
+   "venue": "Wet Dreams",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Lazaro Cardenas 312",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "barfrida",
+   "venue": "Bar Frida",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Francisco I. Madero 418 (moved Aug 2025)",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "61552516817487",
+   "venue": "Jardin Cafe Lounge",
+   "gay": "gay-friendly lounge in our directory",
+   "own_room": true,
+   "address": "Lazaro Cardenas 326, across from La Catrina Cantina",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "La-Catrina-Cantina-112001270989272",
+   "venue": "La Catrina Cantina",
+   "gay": "live music bar, cantina and cabaret, LGBT+ owned and open to everyone",
+   "own_room": true,
+   "address": "Lazaro Cardenas 315B, 2nd floor",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "lamargaritapv",
+   "venue": "La Margarita",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Lazaro Cardenas 257",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "61582391610409",
+   "venue": "ONYX PV",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Lazaro Cardenas 522",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "onesixonepv",
+   "venue": "One Six One PV",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Rodolfo Gomez 161",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "thepalmcabaretandbarpvr",
+   "venue": "The Palm Cabaret and Bar",
+   "gay": "gay-run cabaret",
+   "own_room": true,
+   "address": "Olas Altas 508",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "61585718587397",
+   "venue": "The Red Door",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Hamburgo 156-C",
+   "neighborhood": "Versalles & 5 de Diciembre",
+   "from": "our directory"
+  },
+  {
+   "page": "tunnelbarpv",
+   "venue": "Tunnel Bar PV",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Basilio Badillo 447-A",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "61565360182453",
+   "venue": "B-Mine Bar",
+   "gay": "gay bar",
+   "own_room": true,
+   "address": "Lazaro Cardenas 328",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "casacupula",
+   "venue": "Casa Cupula",
+   "gay": "gay hotel",
+   "own_room": true,
+   "address": "Callejon de la Igualdad 129",
+   "neighborhood": "Amapas & Conchas Chinas",
+   "from": "our directory"
+  },
+  {
+   "page": "MantamarBeachClub",
+   "venue": "Mantamar Beach Club",
+   "gay": "gay beach club",
+   "own_room": true,
+   "address": "Malecon 169 (Almar Resort)",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "AlmarResort",
+   "venue": "Almar Resort",
+   "gay": "gay resort",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the venue's own website"
+  },
+  {
+   "page": "Act2pvTheater",
+   "venue": "Act2PV",
+   "gay": "gay-run theater",
+   "own_room": true,
+   "address": "Basilio Badillo / Insurgentes 339",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "100048490912316",
+   "venue": "Blue Chairs",
+   "gay": "gay resort",
+   "own_room": true,
+   "address": "Malecon 4",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "PinataPVHotel",
+   "venue": "Piñata PV",
+   "gay": "gay hotel",
+   "own_room": true,
+   "address": "Venustiano Carranza 322",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "101934787893086",
+   "venue": "Bearadise",
+   "gay": "bear events",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "our directory"
+  },
+  {
+   "page": "colectivovallarta.lgbt",
+   "venue": "Colectivo Vallarta LGBT",
+   "gay": "LGBT group",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "our directory"
+  },
+  {
+   "page": "ACT.LGBT.PuertoVallarta",
+   "venue": "ACT LGBT Puerto Vallarta",
+   "gay": "LGBT business group",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "our directory"
+  },
+  {
+   "page": "100090237799268",
+   "venue": "Puerto Vallarta Lesbian Pride",
+   "gay": "lesbian event",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the venue's own website"
+  },
+  {
+   "page": "SapphireSocialPV",
+   "venue": "Sapphire Social PV",
+   "gay": "lesbian group",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "our directory"
+  },
+  {
+   "page": "61574346164128",
+   "venue": "Flamboyant Ventures",
+   "gay": "gay party maker",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the venue's own website"
+  },
+  {
+   "page": "CasaTerzaPV",
+   "venue": "Casa Terza",
+   "gay": "women's guesthouse",
+   "own_room": true,
+   "address": "Calle Jacarandas 583, Alta Vista (postal code 48380, shared with the Zona Romántica's Emiliano Zapata), five minutes from the Zona Romántica",
+   "neighborhood": "Alta Vista",
+   "from": "our directory"
+  },
+  {
+   "page": "100083578632230",
+   "venue": "Colectivo Vallarta Trans",
+   "gay": "trans group",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "our directory"
+  },
+  {
+   "page": "GayGuidePV",
+   "venue": "GayGuide Vallarta",
+   "gay": "gay guide",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the venue's own website"
+  },
+  {
+   "page": "briankentproductions",
+   "venue": "Brian Kent Productions",
+   "gay": "gay party maker",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "our directory"
+  },
+  {
+   "page": "pvdelicepartycruise",
+   "venue": "Delice PV Party Cruise",
+   "gay": "gay cruise",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the venue's own website"
+  },
+  {
+   "page": "jetsnakedbeach",
+   "venue": "Jet's Naked Beach",
+   "gay": "gay boat trips",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the venue's own website"
+  },
+  {
+   "page": "NachoDaddyPV",
+   "venue": "Nacho Daddy",
+   "gay": "",
+   "own_room": true,
+   "address": "Basilio Badillo (number not published)",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "BlackMirrorPV",
+   "venue": "Black Mirror",
+   "gay": "",
+   "own_room": true,
+   "address": "Naranjo 129",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "AwaysisPV",
+   "venue": "Awaysis",
+   "gay": "",
+   "own_room": true,
+   "address": "Aquiles Serdan 625",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "TeatroVallarta",
+   "venue": "Teatro Vallarta",
+   "gay": "",
+   "own_room": true,
+   "address": "Calle Peru 1105-C, Col. 5 de Diciembre",
+   "neighborhood": "Versalles & 5 de Diciembre",
+   "from": "our directory"
+  },
+  {
+   "page": "KookyPV",
+   "venue": "Kooky Karaoke & Drinks",
+   "gay": "",
+   "own_room": true,
+   "address": "Lazaro Cardenas 315-A",
+   "neighborhood": "Zona Romantica",
+   "from": "our directory"
+  },
+  {
+   "page": "ElReyBarPV",
+   "venue": "El Rey Bar & Grill",
+   "gay": "",
+   "own_room": true,
+   "address": "Vienna 200, Colonia Versalles",
+   "neighborhood": "Versalles & 5 de Diciembre",
+   "from": "our directory"
+  },
+  {
+   "page": "lagataforobar",
+   "venue": "La Gata Foro Bar",
+   "gay": "",
+   "own_room": true,
+   "address": "Matamoros 869-A, near Allende",
+   "neighborhood": "Centro",
+   "from": "our directory"
+  },
+  {
+   "page": "artvallarta",
+   "venue": "Art VallARTa",
+   "gay": "",
+   "own_room": true,
+   "address": "",
+   "neighborhood": "",
+   "from": "the venue's own website"
+  },
+  {
+   "page": "elcarnavalpv",
+   "venue": "Carnaval Puerto Vallarta",
+   "gay": "",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "the venue's own website"
+  },
+  {
+   "page": "L.O.C.A.PV",
+   "venue": "Ladies Outdoor Club Adventures",
+   "gay": "women's group",
+   "own_room": false,
+   "address": "",
+   "neighborhood": "",
+   "from": "our directory"
+  }
+ ]
+}
