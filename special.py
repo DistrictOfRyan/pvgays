@@ -260,7 +260,7 @@ class Judge:
             return c["tag"][0 if lang == "en" else 1]
         if "once a month" in why:
             return "Once a month" if lang == "en" else "Una vez al mes"
-        if why.startswith("a festival, "):
+        if re.match(r"a festival, \d", why):
             n = re.search(r"\d+", why).group(0)
             return "%s days only" % n if lang == "en" else "Solo %s d\u00edas" % n
         # "In no other week" is what our lists show, never proof: Casa Cupula's Friday pool party looked like a one-off that way.
