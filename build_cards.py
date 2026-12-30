@@ -20,10 +20,12 @@ sys.path.insert(0, HERE)
 import week as WK  # noqa: E402
 import picks as PK  # noqa: E402
 import es as ESL  # noqa: E402
+import special as SP  # noqa: E402
 START = WK.week_start()
 DAYS7 = [d.isoformat() for d in WK.window()]
 WEEK = [e for e in json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8")) if e["date"] in DAYS7]
 BY_ID = {e["id"]: e for e in WEEK}
+JUDGE = SP.Judge(json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8")))  # why each event is worth this week
 PFILE = PK.load()
 if not PFILE:
     raise SystemExit("no picks file for %s: run `python picks.py --draft` first, then edit it" % START)
@@ -46,6 +48,8 @@ S = {  # the card chrome, by hand in both languages
              "<b>{total}</b> eventos esta semana, de {hosts} calendarios. Aquí van los tres que elegiríamos cada día."),
     "eotw": ("Event of the week", "Evento de la semana"),
     "top": ("Top pick", "El favorito"),
+    "not_weekly": ("Not every week", "No pasa cada semana"),
+    "cover_more": ("<b>{total}</b> events this week. Swipe for every day.", "<b>{total}</b> eventos esta semana. Desliza para ver cada día."),
     "day_eyebrow": ("PV Gays · the week", "PV Gays · la semana"),
     "legend": ("How queer it is, not how good it is", "Qué tan queer es, no qué tan bueno es"),
     "more": ("<b>+{more}</b> more {dow} in the full guide", "<b>+{more}</b> más del {dow} en la guía"),
@@ -127,11 +131,39 @@ def ev_block(e, title, venue, pitch, top):
     m = WK.clock(e["time_label"])
     tl_html = f'<b>{m[0]}</b><small>{m[1].upper()}</small>' if m else esc(e["time_label"])
     v = venue or VENUE_FIX.get(e["venue"], e["venue"])
+    why = JUDGE.label(e, LANG)
     return (f'<article class="ev{" top" if top else ""}" data-id="{esc(e["id"])}">'
             f'{"<span class=tag>%s</span>" % L("top") if top else ""}'
-            f'<div class="tm">{tl_html}</div><div class="bd"><h3>{esc(title)}</h3>'
+            f'<div class="tm">{tl_html}</div><div class="bd">{f"<div class=\'why w{JUDGE.tier(e)}\'>{esc(why)}</div>" if why else ""}<h3>{esc(title)}</h3>'
             f'<div class="where">{esc(v)}{(" · " + esc(price)) if price else ""}</div>'
             f'<p>{esc(pitch)}</p><div class="meta">{horses(e["score"])}<span class="src">{esc(host(best_source(e)))}</span></div></div></article>')
+
+
+def five():
+    """The week's specials for the cover, best first: (event, title, venue, reason, the checked line)."""
+    out = []
+    for e, x in PK.specials(PFILE, list(BY_ID.values()), JUDGE):
+        venue = x.get("venue") or PK.VENUES.get(e["venue"]) or VENUE_FIX.get(e["venue"], e["venue"])
+        short = (x.get("short_es") if ES else x.get("short")) or ""
+        out.append((e, (x.get("title") or e["title"]).strip(" .:-"), venue, JUDGE.tag(e, LANG), short))
+    return out
+
+
+def day_of(e):
+    d = date.fromisoformat(e["date"])
+    return "%s %d" % (ESL.DOW[d.weekday()].capitalize(), d.day) if ES else "%s %d" % (DOW[d.weekday()], d.day)
+
+
+def cover_list(rows, total):
+    """The cover names the best one and lists the rest, each with why and when."""
+    out = []
+    for n, (e, title, venue, why, short) in enumerate(rows):
+        t = WK.clock(e["time_label"])
+        when = "%s, %s %s" % (day_of(e), t[0], t[1].upper()) if t else day_of(e)
+        out.append(f'<li class="{"best" if n == 0 else ""}"><div class="why w2">{esc(why)} · {esc(when)}</div><h3>{esc(title)}</h3>'
+                   f'<div class="where">{esc(venue)}</div>{f"<p>{esc(short)}</p>" if n == 0 and short else ""}</li>')
+    return (f'<div class="nw">{L("not_weekly")}</div><ol class="five">{"".join(out)}</ol>'
+            f'<p class="count">{L("cover_more").format(total=total)}</p>')
 
 
 def build():
@@ -158,8 +190,18 @@ def build():
                                                         WK.MONTH_ABBR[ed.month - 1], ed.day, eotw["time_label"]))
     total = len(WEEK)
     hosts = len({host(u) for e in WEEK for u in e["sources"]})
-    # cover
-    cards.append(f'''<section class="card cover" id="c0">{papel(0)}
+    # cover: this week's specials, or the event of the week when nothing can be proven special
+    best = five()
+    if best:
+        cards.append(f'''<section class="card cover list" id="c0">{papel(0)}
+  <div class="eyebrow">{L("eyebrow")}</div>
+  <h1 class="wm">PV <span>Gays</span></h1>
+  <div class="dates">{esc(ESL.week_label(WK.window()) if ES else WK.label())}</div>
+  {cover_list(best, total)}
+  {SKY}
+</section>''')
+    else:
+        cards.append(f'''<section class="card cover" id="c0">{papel(0)}
   <div class="eyebrow">{L("eyebrow")}</div>
   <h1 class="wm">PV <span>Gays</span></h1>
   <div class="dates">{esc(ESL.week_label(WK.window()) if ES else WK.label())}</div>
@@ -172,7 +214,8 @@ def build():
   <div class="legend"><span class="lt">{L("legend")}</span>{"".join(f'<div>{horses(n)}</div>' for n, _ in sorted(TIERS))}</div>
   {SKY}
 </section>''')
-    manifest.append({"card": "cover", "events": [eotw["id"]]})
+    manifest.append({"card": "cover", "events": [r[0]["id"] for r in best] or [eotw["id"]],
+                     "why": [r[3] for r in best]})
     for i, d in enumerate(days):
         dt = date.fromisoformat(d)
         rows = [(BY_ID[pid], t or BY_ID[pid]["title"], v, tr(p), top) for pid, t, v, p, top in PICKS[d]]
@@ -187,6 +230,7 @@ def build():
 </section>''')
         manifest.append({"card": DOW[dt.weekday()].lower(), "date": d, "more": more,
                          "events": [r[0]["id"] for r in rows], "top": [r[0]["id"] for r in rows if r[4]][0],
+                         "why": [JUDGE.label(r[0], LANG) for r in rows],
                          "copy": [{"id": r[0]["id"], "title": r[1], "pitch": r[3]} for r in rows]})
     stats = json.load(open(os.path.join(HERE, "data", "week_stats.json"), encoding="utf-8"))
     dup = stats["merged_duplicates"]  # merge_week counts both kinds of duplicate
@@ -206,16 +250,20 @@ def build():
     json.dump(manifest, open(os.path.join(OUT, "cards.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # the post's caption, in the card set's language (Spanish goes out in the morning, English that evening)
     where = ewhere.split(" · ")[0]
+    lead = ("Evento de la semana: %s, en %s. %s" if ES else "Event of the week: %s, at %s. %s") % (et, where, E["pitch"])
+    if best:
+        lead = "%s: %s." % (L("not_weekly"), "; ".join("%s (%s, %s), %s" % (title, why.lower(), day_of(e).lower() if ES else day_of(e), venue)
+                                                    for e, title, venue, why, _ in best))
     if ES:
         cap = (f"Tu semana queer en Puerto Vallarta, {ESL.week_label(WK.window()).lower()}. 🌴\n\n"
                f"{total} eventos de {hosts} calendarios, y estos son los tres que elegiríamos cada día. "
-               f"Evento de la semana: {et}, en {where}. {E['pitch']}\n\n"
+               f"{lead}\n\n"
                f"Desliza para ver toda la semana y encuentra los {total} en pvgays.com/es (link en la bio).\n\n"
                "#PuertoVallarta #VallartaGay #GayPV #ZonaRomantica #LGBTQ #OrgulloLGBT")
     else:
         cap = (f"Your queer week in Puerto Vallarta, {WK.label()}. 🌴\n\n"
                f"{total} events from {hosts} calendars, and these are the three we'd pick each day. "
-               f"Event of the week: {et}, at {where}. {E['pitch']}\n\n"
+               f"{lead}\n\n"
                f"Swipe through the week, then find all {total} at pvgays.com (link in bio).\n\n"
                "#PuertoVallarta #GayPV #VallartaGay #ZonaRomantica #LGBTQ #GayMexico")
     open(os.path.join(OUT, "caption.txt"), "w", encoding="utf-8").write(cap + "\n")

@@ -10,7 +10,7 @@ MEASURE = r"""() => {
   const out = [];
   for (const c of document.querySelectorAll('.card')) {
     const cr = c.getBoundingClientRect(), probs = [];
-    const texts = c.querySelectorAll('h1,h2,h3,p,.where,.tm,.tag,.dates,.eyebrow,.dd,.dow,.meta,footer,.legend,.send,.fine');
+    const texts = c.querySelectorAll('h1,h2,h3,p,.why,.nw,.where,.tm,.tag,.dates,.eyebrow,.dd,.dow,.meta,footer,.legend,.send,.fine');
     for (const el of texts) {
       const r = el.getBoundingClientRect();
       if (r.width === 0) continue;
@@ -20,7 +20,7 @@ MEASURE = r"""() => {
         probs.push(`clipped: ${el.textContent.trim().slice(0, 40)}`);
     }
     // blocks must not overlap each other, the header or the footer
-    const blocks = [...c.querySelectorAll('header,.ev,footer,.eotw,.legend,.lede,.wm,.big,.fine,.send')].map(e => [e, e.getBoundingClientRect()]);
+    const blocks = [...c.querySelectorAll('header,.ev,footer,.eotw,.legend,.lede,.wm,.big,.fine,.send,.nw,.five li,.count')].map(e => [e, e.getBoundingClientRect()]);
     for (let i = 0; i < blocks.length; i++) for (let j = i + 1; j < blocks.length; j++) {
       const [a, ra] = blocks[i], [b, rb] = blocks[j];
       if (a.contains(b) || b.contains(a)) continue;

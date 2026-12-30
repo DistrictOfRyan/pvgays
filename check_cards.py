@@ -53,6 +53,11 @@ if mode == "data":
             if e["price"] and tr(e["price"]).upper() not in txt.upper(): bad.append(f"{c['card']}: price of {e['id']} not shown")
         more = sum(1 for e in W.values() if e["date"] == c["date"]) - 3
         if f"+{more}" not in txt: bad.append(f"{c['card']}: 'more today' count")
+    for i, c in enumerate(M):  # the reason printed with an event is the one the calendar proves (2026-12-30)
+        drawn = fold(fit.get("c%d" % i, {}).get("text", ""))
+        for why in c.get("why") or []:
+            if why and fold(why) not in drawn:
+                bad.append(f"{c['card']}: reason {why!r} not shown")
     rows = [d["top"] for d in DAYS]
     print(f"day cards {len(DAYS)} problems {len(bad)} {bad[:6]}"); sys.exit(0 if len(DAYS) == 7 and not bad else 1)
 
