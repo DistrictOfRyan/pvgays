@@ -146,8 +146,8 @@ ALIASES = {
     "tile park farmers market": "olas altas farmers market",
     "papi pv": "papi pv afterhours nye weekend 2026",
     "signature lounge at pinnacle": "womens happy hour meetup at signature lounge",
-    # the cantina opened as Diablitos Cantina (Oct 2023) and bills itself Diablos & Daddies this season; same room
-    "diablitos cantina": "diablos & daddies",
+    # Diablitos Cantina (Madero 235 since October 2026) is NOT Diablos & Daddies (Basilio Badillo 329c): the cantina's own posts say so.
+    # Joined here until 2026-12-30, they sent people to the wrong bar and hid the cantina's Monday happy hour.
     "diablos and daddies": "diablos & daddies",
 }
 STOP = {"the", "bar", "pv", "cafe", "restaurante", "y", "and", "de", "la", "el", "los", "lounge",
@@ -635,7 +635,7 @@ def lane(target_week, write=True):
     skipped = {"pure happy hour": 0, "venue has its own calendar": 0, "outside week": 0,
                "every-night fixture": 0, "already in his every-day list": 0, "his CLOSED row names the venue that day": 0}
     # A day's CLOSED row wins over a row at the same venue that day (round-7 review: Monday listed Diablos & Daddies
-    # as closed AND a happy hour at Diablitos Cantina, the same room; the directory card says closed Mondays too)
+    # as closed AND a happy hour there; the directory card says closed Mondays too)
     # Keyed by weekday, read from his transcribed guides of the last three weeks, so a projected week (no guide of its
     # own yet) still knows Diablos & Daddies is shut on Mondays.
     closed = {}

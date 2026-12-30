@@ -1,0 +1,1531 @@
+{
+ "checked": "2026-12-30",
+ "note": "Who goes, the cost and when to show up, only as the venue or a listing says it. tools/check_regular_nights.py reads every address again.",
+ "instagram": {
+  "La Chachalaca Bar": "chachalacabar",
+  "La Noche": "lanochebarpv",
+  "Jardin Cafe Lounge": "jardincafelounge",
+  "The Banana Factory": "bananafactorypv",
+  "Tunnel Bar PV": "tunnelbarpv",
+  "Diablitos Cantina": "diablitoscantinapv"
+ },
+ "nights": [
+  {
+   "title": "Gogos Show",
+   "venue": "Paco's Ranch",
+   "en": {
+    "name": "Go-go show",
+    "who": "Gay nightclub, 18+",
+    "cost": "$50 to $150 MXN cover, by the night",
+    "arrive": "Sets at 11, 11:30, 1:30 and 3",
+    "line": ""
+   },
+   "es": {
+    "name": "Show de go-gos",
+    "who": "Antro gay, 18+",
+    "cost": "Cover de $50 a $150 MXN, según la noche",
+    "arrive": "Sets a las 11, 11:30, 1:30 y 3",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-pacos-ranch/?gde=2026-12-28",
+     "words": "Puerto Vallarta's oldest gay nightclub"
+    },
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-pacos-ranch/?gde=2026-12-28",
+     "words": "Audience & entry Adults Only (18+)"
+    },
+    {
+     "field": "cost",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-pacos-ranch/?gde=2026-12-28",
+     "words": "Monday–Tuesday: 50 MXN · Wednesday, Thursday and Sunday: 100 MXN · Friday–Saturday: 150 MXN"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.gayguidevallarta.com/calendar/event/8623",
+     "words": "every night, four sets: 11pm, 11:30pm, 1:30 am and 3 am."
+    }
+   ]
+  },
+  {
+   "title": "Four Hours of Happy",
+   "venue": "La Chachalaca Bar",
+   "en": {
+    "name": "Four-hour happy hour",
+    "who": "Fine if you come alone",
+    "cost": "Cocktails $70 MXN, margaritas $90",
+    "arrive": "5 to 9pm, every day",
+    "line": ""
+   },
+   "es": {
+    "name": "Happy hour de cuatro horas",
+    "who": "Si vienes solo, hay lugar",
+    "cost": "Cocteles $70 MXN, margaritas $90",
+    "arrive": "De 5 a 9pm, todos los días",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://www.instagram.com/p/DhD5E5hxfPj/",
+     "words": "Coming solo? There’s always room for you here."
+    },
+    {
+     "field": "cost",
+     "url": "https://www.instagram.com/p/Dg0Ts0Augzp/",
+     "words": "House Cocktails – $70"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.instagram.com/p/Dg0Ts0Augzp/",
+     "words": "House Margaritas – $90"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.instagram.com/p/Dg0Ts0Augzp/",
+     "words": "EXTENDED HAPPY HOUR | EVERY DAY, 5–9 PM"
+    }
+   ]
+  },
+  {
+   "title": "Hot Gogos",
+   "venue": "Blue Chairs",
+   "en": {
+    "name": "Go-go boys on the rooftop",
+    "who": "",
+    "cost": "Free",
+    "arrive": "Out among the guests from 6pm",
+    "line": ""
+   },
+   "es": {
+    "name": "Go-gos en la azotea",
+    "who": "",
+    "cost": "Gratis",
+    "arrive": "Entre la gente desde las 6pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "cost",
+     "url": "https://www.bluechairs.com/entertainment/",
+     "words": "The show is free for guests and visitors"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.bluechairs.com/entertainment/",
+     "words": "Our go-go boys are around from 6:00 p.m., mingling with guests"
+    },
+    {
+     "field": "name",
+     "url": "https://www.bluechairs.com/entertainment/",
+     "words": "At The Rooftop, on the stage, around the tables, and pool!"
+    }
+   ]
+  },
+  {
+   "title": "Trivia & Tacos At STUDS Puerto Vallarta",
+   "venue": "STUDS Bear & Leather Bar",
+   "en": {
+    "name": "Trivia & Tacos",
+    "who": "Everyone welcome, 18+",
+    "cost": "No cover",
+    "arrive": "Sign up from 5:30pm",
+    "line": ""
+   },
+   "es": {
+    "name": "Trivia y tacos",
+    "who": "Todos bienvenidos, 18+",
+    "cost": "Sin cover",
+    "arrive": "Inscripción desde las 5:30pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/trivia-tacos-studs-puerto-vallarta/?gde=2026-12-28",
+     "words": "Everyone welcome"
+    },
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/trivia-tacos-studs-puerto-vallarta/?gde=2026-12-28",
+     "words": "18+"
+    },
+    {
+     "field": "cost",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/trivia-tacos-studs-puerto-vallarta/?gde=2026-12-28",
+     "words": "No cover"
+    },
+    {
+     "field": "arrive",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/trivia-tacos-studs-puerto-vallarta/?gde=2026-12-28",
+     "words": "Sign-ups at 5:30 PM"
+    }
+   ]
+  },
+  {
+   "title": "Big Drag Show",
+   "venue": "Blue Chairs",
+   "en": {
+    "name": "Big Drag Show",
+    "who": "Everyone welcome",
+    "cost": "No cover",
+    "arrive": "On the rooftop at 8pm",
+    "line": ""
+   },
+   "es": {
+    "name": "Gran show drag",
+    "who": "Todos bienvenidos",
+    "cost": "Sin cover",
+    "arrive": "En la azotea a las 8pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "words": "Everyone is invited to witness the spectacular Grand Drag Show"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "words": "Admission: NO COVER!"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11409",
+     "words": "Join us Thursday through Monday at 8:00 PM"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.bluechairs.com/entertainment/",
+     "words": "At The Rooftop, on the stage, around the tables, and pool!"
+    }
+   ]
+  },
+  {
+   "title": "Go-Go Boys at La Noche Puerto Vallarta",
+   "venue": "La Noche",
+   "en": {
+    "name": "Go-go boys",
+    "who": "Gay bar, 18+",
+    "cost": "No cover",
+    "arrive": "Sets at 9:45 and 11, nonstop from 12:15",
+    "line": ""
+   },
+   "es": {
+    "name": "Go-go boys",
+    "who": "Bar gay, 18+",
+    "cost": "Sin cover",
+    "arrive": "Sets 9:45 y 11, sin parar desde las 12:15",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://www.instagram.com/lanochebarpv/",
+     "words": "premier gay bar"
+    },
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/go-go-boys/go-go-boys-at-la-noche/?gde=2026-12-28",
+     "words": "No cover, 18+."
+    },
+    {
+     "field": "cost",
+     "url": "https://gaypv.com/event-calendar/go-go-boys/go-go-boys-at-la-noche/?gde=2026-12-28",
+     "words": "No cover, 18+."
+    },
+    {
+     "field": "arrive",
+     "url": "https://gaypv.com/event-calendar/go-go-boys/go-go-boys-at-la-noche/?gde=2026-12-28",
+     "words": "sets at 9:45 and 11 PM, then nonstop from 12:15 AM until close."
+    }
+   ]
+  },
+  {
+   "title": "Daddy's House",
+   "venue": "Eagle Puerto Vallarta",
+   "en": {
+    "name": "Daddy's House",
+    "who": "Gay leather bar",
+    "cost": "No cover",
+    "arrive": "Daddies over 45 get a free drink",
+    "line": ""
+   },
+   "es": {
+    "name": "Daddy's House",
+    "who": "Bar leather gay",
+    "cost": "Sin cover",
+    "arrive": "Trago gratis para daddies de más de 45",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://eaglepuertovallarta.com/en",
+     "words": "The Eagle is a gay leather bar in Zona Romántica"
+    },
+    {
+     "field": "cost",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Monday–Wednesday No cover"
+    },
+    {
+     "field": "arrive",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Daddies over 45 get a free drink."
+    }
+   ]
+  },
+  {
+   "title": "Monday Disco Night STUDS",
+   "venue": "STUDS Bear & Leather Bar",
+   "en": {
+    "name": "Monday Disco",
+    "who": "Everyone welcome",
+    "cost": "No cover, except peak weeks",
+    "arrive": "9pm to close",
+    "line": ""
+   },
+   "es": {
+    "name": "Lunes de disco",
+    "who": "Todos bienvenidos",
+    "cost": "Sin cover, salvo semanas pico",
+    "arrive": "De 9pm al cierre",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://www.studsbarpv.com.mx/monday-disco-night",
+     "words": "everyone is welcome"
+    },
+    {
+     "field": "cost",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/trivia-tacos-studs-puerto-vallarta/?gde=2026-12-28",
+     "words": "Typically Monday and Tuesday do not have a cover unless that is on a peak week."
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.studsbarpv.com.mx/monday-disco-night",
+     "words": "Every Monday from 9PM to close"
+    }
+   ]
+  },
+  {
+   "title": "Queens of the Night",
+   "venue": "La Noche",
+   "en": {
+    "name": "Queens of the Night",
+    "who": "Gay bar, 18+",
+    "cost": "No cover",
+    "arrive": "Doors at 8, three shows from 9",
+    "line": ""
+   },
+   "es": {
+    "name": "Queens of the Night, show drag",
+    "who": "Bar gay, 18+",
+    "cost": "Sin cover",
+    "arrive": "Abre a las 8, tres shows desde las 9",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://www.instagram.com/lanochebarpv/",
+     "words": "premier gay bar"
+    },
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-28",
+     "words": "no cover, 18+."
+    },
+    {
+     "field": "cost",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-28",
+     "words": "No, there is no cover charge."
+    },
+    {
+     "field": "arrive",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-28",
+     "words": "arrive when La Noche opens at 8:00 PM."
+    },
+    {
+     "field": "arrive",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-la-noche/?gde=2026-12-28",
+     "words": "three shows between 9:00 PM and about 12:15 AM"
+    }
+   ]
+  },
+  {
+   "title": "The Girls From Paco's Ranch",
+   "venue": "Paco's Ranch",
+   "en": {
+    "name": "The Girls From Paco's Ranch",
+    "who": "Gay nightclub, 18+",
+    "cost": "$50 to $150 MXN cover, by the night",
+    "arrive": "Doors at 10, second show at 3am",
+    "line": "The house drag show at the city's oldest gay nightclub."
+   },
+   "es": {
+    "name": "Las chicas de Paco's Ranch",
+    "who": "Antro gay, 18+",
+    "cost": "Cover de $50 a $150 MXN, según la noche",
+    "arrive": "Abre a las 10, segundo show a las 3am",
+    "line": "El show drag de la casa en el antro gay más antiguo de la ciudad."
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-pacos-ranch/?gde=2026-12-28",
+     "words": "Puerto Vallarta's oldest gay nightclub"
+    },
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-pacos-ranch/?gde=2026-12-28",
+     "words": "Audience & entry Adults Only (18+)"
+    },
+    {
+     "field": "cost",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-pacos-ranch/?gde=2026-12-28",
+     "words": "Monday–Tuesday: 50 MXN · Wednesday, Thursday and Sunday: 100 MXN · Friday–Saturday: 150 MXN"
+    },
+    {
+     "field": "arrive",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-pacos-ranch/?gde=2026-12-28",
+     "words": "Doors open 10:00 PM. First drag show around midnight, second drag show 3:00 AM."
+    }
+   ]
+  },
+  {
+   "title": "Industry Staff Night",
+   "venue": "Jardin Cafe Lounge",
+   "en": {
+    "name": "Industry Staff Night",
+    "who": "Everyone welcome",
+    "cost": "",
+    "arrive": "",
+    "line": ""
+   },
+   "es": {
+    "name": "Noche de la gente de bares",
+    "who": "Todos bienvenidos",
+    "cost": "",
+    "arrive": "",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://www.instagram.com/jardincafelounge/",
+     "words": "LGBTQ+ All Welcome"
+    }
+   ]
+  },
+  {
+   "title": "Musical Martes",
+   "venue": "Cheeky Lounge",
+   "en": {
+    "name": "Musical Martes",
+    "who": "A room that knows every word",
+    "cost": "",
+    "arrive": "Show tunes on the big screen, 3 to 7pm",
+    "line": ""
+   },
+   "es": {
+    "name": "Martes de musicales",
+    "who": "Gente que se sabe todas las letras",
+    "cost": "",
+    "arrive": "Musicales en pantalla gigante, de 3 a 7pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://cheekypv.com/cheeky-events/musical-martes/",
+     "words": "a room full of people who know every word"
+    },
+    {
+     "field": "arrive",
+     "url": "https://cheekypv.com/cheeky-events/musical-martes/",
+     "words": "Showtunes on our 150″ screen from 3pm to 7pm, every Tuesday"
+    }
+   ]
+  },
+  {
+   "title": "Tuesday Stripped Down Bingo At STUDS",
+   "venue": "STUDS Bear & Leather Bar",
+   "en": {
+    "name": "Stripped Down Bingo",
+    "who": "Everyone welcome",
+    "cost": "No cover",
+    "arrive": "Doors at 8, first game at 8:30",
+    "line": ""
+   },
+   "es": {
+    "name": "Bingo Stripped Down",
+    "who": "Todos bienvenidos",
+    "cost": "Sin cover",
+    "arrive": "Abre a las 8, primer juego a las 8:30",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/tuesday-stripped-down-bingo-at-studs/?gde=2026-12-29",
+     "words": "EVERYONE WELCOME"
+    },
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/tuesday-stripped-down-bingo-at-studs/?gde=2026-12-29",
+     "words": "High-Energy, Social, Mixed Crowd"
+    },
+    {
+     "field": "cost",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/tuesday-stripped-down-bingo-at-studs/?gde=2026-12-29",
+     "words": "No Cover"
+    },
+    {
+     "field": "arrive",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/tuesday-stripped-down-bingo-at-studs/?gde=2026-12-29",
+     "words": "Doors Open: 8:00 PM"
+    },
+    {
+     "field": "arrive",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/tuesday-stripped-down-bingo-at-studs/?gde=2026-12-29",
+     "words": "1st Bingo Game: 8:30 PM"
+    }
+   ]
+  },
+  {
+   "title": "Dirty Bitches",
+   "venue": "Blue Chairs",
+   "en": {
+    "name": "Dirty Bitches drag show",
+    "who": "",
+    "cost": "Free",
+    "arrive": "On the rooftop, 8 to 10pm",
+    "line": ""
+   },
+   "es": {
+    "name": "Dirty Bitches, show drag",
+    "who": "",
+    "cost": "Gratis",
+    "arrive": "En la azotea, de 8 a 10pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "cost",
+     "url": "https://www.bluechairs.com/entertainment/",
+     "words": "The show is free for guests and visitors"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.bluechairs.com/entertainment/",
+     "words": "Monday to Sunday, from 8:00 PM to 10:00 PM"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.bluechairs.com/entertainment/",
+     "words": "At The Rooftop, on the stage, around the tables, and pool!"
+    }
+   ]
+  },
+  {
+   "title": "Underwear Night",
+   "venue": "Eagle Puerto Vallarta",
+   "en": {
+    "name": "Underwear Night",
+    "who": "Gay leather bar",
+    "cost": "No cover",
+    "arrive": "Two-for-one beer and well drinks, 7 to 9pm",
+    "line": ""
+   },
+   "es": {
+    "name": "Noche de ropa interior",
+    "who": "Bar leather gay",
+    "cost": "Sin cover",
+    "arrive": "2x1 en cerveza y tragos de la casa, de 7 a 9pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://eaglepuertovallarta.com/en",
+     "words": "The Eagle is a gay leather bar in Zona Romántica"
+    },
+    {
+     "field": "cost",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Monday–Wednesday No cover"
+    },
+    {
+     "field": "arrive",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Happy hour is Monday to Saturday from 7 PM to 9 PM, with 2-for-1 beer and well drinks."
+    }
+   ]
+  },
+  {
+   "title": "Bahía Jazz Trio",
+   "venue": "Social Club PV",
+   "en": {
+    "name": "Bahía Jazz Trio",
+    "who": "",
+    "cost": "",
+    "arrive": "Open 9pm to 3am",
+    "line": ""
+   },
+   "es": {
+    "name": "Bahía Jazz Trio",
+    "who": "",
+    "cost": "",
+    "arrive": "Abierto de 9pm a 3am",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "arrive",
+     "url": "https://outandaboutpv.com/the-social-club-brings-live-jazz-and-craft-cocktails-to-puerto-vallarta-nights/",
+     "words": "Open seven nights a week from 9 p.m. to 3 a.m."
+    }
+   ]
+  },
+  {
+   "title": "Big A$$ Drink Night",
+   "venue": "The Banana Factory",
+   "en": {
+    "name": "Big Drink Night",
+    "who": "Everyone welcome",
+    "cost": "No cover, 40 oz drinks $180 MXN",
+    "arrive": "",
+    "line": ""
+   },
+   "es": {
+    "name": "Noche de tragos gigantes",
+    "who": "Todos bienvenidos",
+    "cost": "Sin cover, tragos de 40 oz a $180 MXN",
+    "arrive": "",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://bananafactorypv.com/",
+     "words": "a casual, air-conditioned neighborhood gay bar"
+    },
+    {
+     "field": "who",
+     "url": "https://bananafactorypv.com/",
+     "words": "welcoming environment for everyone"
+    },
+    {
+     "field": "cost",
+     "url": "https://bananafactorypv.com/",
+     "words": "No, there is never a cover charge at The Banana Factory."
+    },
+    {
+     "field": "cost",
+     "url": "https://www.instagram.com/p/DgIurKXnboH/",
+     "words": "Get 40oz drinks for 180 pesos"
+    }
+   ]
+  },
+  {
+   "title": "Gloria Fiona",
+   "venue": "La Catrina Cantina",
+   "en": {
+    "name": "Gloria Fiona, live",
+    "who": "Everyone welcome",
+    "cost": "Free",
+    "arrive": "",
+    "line": ""
+   },
+   "es": {
+    "name": "Gloria Fiona en vivo",
+    "who": "Todos bienvenidos",
+    "cost": "Gratis",
+    "arrive": "",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://lacatrinacantinapv.com/",
+     "words": "Everyone is welcome."
+    },
+    {
+     "field": "cost",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11376",
+     "words": "admission is completely free."
+    }
+   ]
+  },
+  {
+   "title": "Pink Night",
+   "venue": "The Swedes Bar & Bistro",
+   "en": {
+    "name": "Pink Night",
+    "who": "",
+    "cost": "Cosmo or frozen rosé 2x1, $80 MXN",
+    "arrive": "5pm to close",
+    "line": ""
+   },
+   "es": {
+    "name": "Noche rosa",
+    "who": "",
+    "cost": "2x1 en cosmopolitan o frozen rosé, $80 MXN",
+    "arrive": "De 5pm al cierre",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "cost",
+     "url": "https://www.gayguidevallarta.com/calendar/event/7805",
+     "words": "Aprovecha el 2x1 individual en Cosmopolitan o Frozen Rosé por solo $80 pesos ($4 USD)."
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.gayguidevallarta.com/calendar/event/7805",
+     "words": "todos los miércoles de 5:00 PM hasta el cierre."
+    }
+   ]
+  },
+  {
+   "title": "Fetish Sling Night",
+   "venue": "Eagle Puerto Vallarta",
+   "en": {
+    "name": "Fetish Sling Night",
+    "who": "Gay leather bar",
+    "cost": "No cover",
+    "arrive": "Come in gear, get a free drink",
+    "line": ""
+   },
+   "es": {
+    "name": "Fetish Sling Night",
+    "who": "Bar leather gay",
+    "cost": "Sin cover",
+    "arrive": "Si vienes en gear, trago gratis",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://eaglepuertovallarta.com/en",
+     "words": "The Eagle is a gay leather bar in Zona Romántica"
+    },
+    {
+     "field": "cost",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Monday–Wednesday No cover"
+    },
+    {
+     "field": "arrive",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Come in gear and get a free drink."
+    }
+   ]
+  },
+  {
+   "title": "Thrifty Thursday At Pool Club PV",
+   "venue": "Casa Cúpula",
+   "en": {
+    "name": "Thrifty Thursday pool party",
+    "who": "Everyone over 18, clothing optional",
+    "cost": "No cover",
+    "arrive": "3 to 8pm",
+    "line": ""
+   },
+   "es": {
+    "name": "Jueves de alberca sin cover",
+    "who": "Mayores de 18, ropa opcional",
+    "cost": "Sin cover",
+    "arrive": "De 3 a 8pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://www.eventbrite.com/e/thrifty-thursday-pool-party-no-cover-day-3-8-pm-tickets-2005911894474",
+     "words": "EVERYBODY OVER 18 IS WELCOME"
+    },
+    {
+     "field": "who",
+     "url": "https://www.eventbrite.com/e/thrifty-thursday-pool-party-no-cover-day-3-8-pm-tickets-2005911894474",
+     "words": "LGBT clothing-optional pool parties"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.eventbrite.com/e/thrifty-thursday-pool-party-no-cover-day-3-8-pm-tickets-2005911894474",
+     "words": "NO COVER | FREE ACCESS DAY"
+    },
+    {
+     "field": "arrive",
+     "url": "https://gaypv.com/event-calendar/pool-party/thrifty-thursday-at-pool-club-pv-at-casa-cupula/?gde=2026-12-31",
+     "words": "No cover, clothing optional, 3-8 PM."
+    }
+   ]
+  },
+  {
+   "title": "Drag Shows",
+   "venue": "The Top Sky Bar PV",
+   "en": {
+    "name": "Drag at The Top",
+    "who": "Open to all visitors, 18+",
+    "cost": "$500 MXN food and drink minimum",
+    "arrive": "Dinner and the sunset from 4pm",
+    "line": ""
+   },
+   "es": {
+    "name": "Drag en The Top",
+    "who": "Abierto a todos, 18+",
+    "cost": "Consumo mínimo de $500 MXN",
+    "arrive": "Cena y atardecer desde las 4pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-the-top-sky-bar/?gde=2026-12-31",
+     "words": "The Top is open to all visitors"
+    },
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-the-top-sky-bar/?gde=2026-12-31",
+     "words": "Audience & entry Adults Only (18+)"
+    },
+    {
+     "field": "cost",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-the-top-sky-bar/?gde=2026-12-31",
+     "words": "entry with a $500 MXN minimum food & drink consumption for guests not staying at Almar Resort."
+    },
+    {
+     "field": "arrive",
+     "url": "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-the-top-sky-bar/?gde=2026-12-31",
+     "words": "Restaurant opens at 4:00 PM for dinner and sunset views before the 8:00 PM show"
+    }
+   ]
+  },
+  {
+   "title": "Movie Nights",
+   "venue": "Tunnel Bar PV",
+   "en": {
+    "name": "Movie night",
+    "who": "Small neighborhood bar",
+    "cost": "",
+    "arrive": "Film at 7:30pm",
+    "line": ""
+   },
+   "es": {
+    "name": "Noche de cine",
+    "who": "Bar chico de barrio",
+    "cost": "",
+    "arrive": "Película a las 7:30pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://www.instagram.com/p/DeMvTaYjLri/",
+     "words": "We’re a small neighborhood bar in East Emiliano"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.instagram.com/p/DcuYjc5jM-W/",
+     "words": "Thursday • 7:30 PM • Tunnel Bar"
+    }
+   ]
+  },
+  {
+   "title": "Thursday Fetish Night At STUDS",
+   "venue": "STUDS Bear & Leather Bar",
+   "en": {
+    "name": "Fetish Night",
+    "who": "Leather and gear welcome",
+    "cost": "No cover on regular Thursdays",
+    "arrive": "Shows at 10:30 and midnight",
+    "line": ""
+   },
+   "es": {
+    "name": "Noche fetish",
+    "who": "Cuero y gear bienvenidos",
+    "cost": "Sin cover los jueves normales",
+    "arrive": "Shows a las 10:30 y a medianoche",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/thursday-fetish-night-at-studs/?gde=2026-12-31",
+     "words": "leather and gear welcome"
+    },
+    {
+     "field": "cost",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/thursday-fetish-night-at-studs/?gde=2026-12-31",
+     "words": "No cover on regular Thursdays"
+    },
+    {
+     "field": "arrive",
+     "url": "https://gaypv.com/event-calendar/bear-and-leather/thursday-fetish-night-at-studs/?gde=2026-12-31",
+     "words": "Arrive in your favorite kink look and enjoy a free drink on us"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.studsbarpv.com.mx/fetish-night",
+     "words": "Live shows kick off at 10:30 PM and again at Midnight"
+    }
+   ]
+  },
+  {
+   "title": "DJ Yaver Clash",
+   "venue": "El Soñador",
+   "en": {
+    "name": "Live DJs",
+    "who": "",
+    "cost": "No cover",
+    "arrive": "A different DJ each night, from 10pm",
+    "line": ""
+   },
+   "es": {
+    "name": "DJs en vivo",
+    "who": "",
+    "cost": "Sin cover",
+    "arrive": "Un DJ distinto cada noche, desde las 10pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "cost",
+     "url": "https://showmepv.com/events/live-dj-on-rotation-oscar-rubio",
+     "words": "Free / No Cover"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11253",
+     "words": "From Thursday to Sunday, starting at 10:00 PM"
+    },
+    {
+     "field": "arrive",
+     "url": "https://showmepv.com/events/live-dj-on-rotation-oscar-rubio",
+     "words": "a different DJ takes over the decks"
+    }
+   ]
+  },
+  {
+   "title": "DJ Oscar Rubio",
+   "venue": "El Soñador",
+   "en": {
+    "name": "Live DJs",
+    "who": "",
+    "cost": "No cover",
+    "arrive": "A different DJ each night, from 10pm",
+    "line": ""
+   },
+   "es": {
+    "name": "DJs en vivo",
+    "who": "",
+    "cost": "Sin cover",
+    "arrive": "Un DJ distinto cada noche, desde las 10pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "cost",
+     "url": "https://showmepv.com/events/live-dj-on-rotation-oscar-rubio",
+     "words": "Free / No Cover"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11253",
+     "words": "From Thursday to Sunday, starting at 10:00 PM"
+    },
+    {
+     "field": "arrive",
+     "url": "https://showmepv.com/events/live-dj-on-rotation-oscar-rubio",
+     "words": "a different DJ takes over the decks"
+    }
+   ]
+  },
+  {
+   "title": "Temptation Pool Party",
+   "venue": "Casa Cúpula",
+   "en": {
+    "name": "Temptation pool party",
+    "who": "Men only, 18+",
+    "cost": "",
+    "arrive": "3 to 8pm, clothing optional",
+    "line": ""
+   },
+   "es": {
+    "name": "Temptation, fiesta de alberca",
+    "who": "Solo hombres, 18+",
+    "cost": "",
+    "arrive": "De 3 a 8pm, ropa opcional",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/pool-party/nkd-friday-pool-party-at-pool-club-pv/?gde=2027-01-01",
+     "words": "every Friday men only clothing optional pool party"
+    },
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/pool-party/nkd-friday-pool-party-at-pool-club-pv/?gde=2027-01-01",
+     "words": "Audience & entry Men Only (18+)"
+    },
+    {
+     "field": "arrive",
+     "url": "https://gaypv.com/event-calendar/pool-party/nkd-friday-pool-party-at-pool-club-pv/?gde=2027-01-01",
+     "words": "from 3-8 pm."
+    }
+   ]
+  },
+  {
+   "title": "Jockstrap Night",
+   "venue": "Eagle Puerto Vallarta",
+   "en": {
+    "name": "Jockstrap Night",
+    "who": "Gay leather bar",
+    "cost": "$100 MXN after 9pm, drink included",
+    "arrive": "Free drink in a jockstrap",
+    "line": ""
+   },
+   "es": {
+    "name": "Noche de jockstrap",
+    "who": "Bar leather gay",
+    "cost": "$100 MXN después de las 9pm, con un trago",
+    "arrive": "Trago gratis si vienes en jockstrap",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://eaglepuertovallarta.com/en",
+     "words": "The Eagle is a gay leather bar in Zona Romántica"
+    },
+    {
+     "field": "cost",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Thursday–Saturday 100 MXN after 9 PM"
+    },
+    {
+     "field": "cost",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Includes a free drink"
+    },
+    {
+     "field": "arrive",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Free drink in a jockstrap."
+    }
+   ]
+  },
+  {
+   "title": "Jet's Public Naked Beach Tour",
+   "venue": "Jet's Naked Beach Tour",
+   "en": {
+    "name": "Naked beach boat trip",
+    "who": "Men only, 18+",
+    "cost": "$149 USD",
+    "arrive": "Check in 10:30am, boat leaves at 11",
+    "line": ""
+   },
+   "es": {
+    "name": "Paseo en barco a la playa nudista",
+    "who": "Solo hombres, 18+",
+    "cost": "$149 USD",
+    "arrive": "Registro 10:30am, el barco sale a las 11",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://jetsnakedbeach.com/naked-beach-ticket-pv/",
+     "words": "Men only 18+"
+    },
+    {
+     "field": "cost",
+     "url": "https://jetsnakedbeach.com/naked-beach-ticket-pv/",
+     "words": "People $ 149"
+    },
+    {
+     "field": "arrive",
+     "url": "https://jetsnakedbeach.com/naked-beach-ticket-pv/",
+     "words": "1030 am check-in at La Chachalaca Bar"
+    },
+    {
+     "field": "arrive",
+     "url": "https://jetsnakedbeach.com/naked-beach-ticket-pv/",
+     "words": "11 am departure from Los Muertos Pier"
+    },
+    {
+     "field": "cost",
+     "url": "https://fareharbor.com/api/v1/companies/jetsprivateboattours/",
+     "words": "\"processor_currency\":\"usd\""
+    }
+   ]
+  },
+  {
+   "title": "Meet & Greet: Coco Montrese",
+   "venue": "Burly Bottom Designs",
+   "en": {
+    "name": "Meet Coco Montrese",
+    "who": "",
+    "cost": "",
+    "arrive": "11am to noon, through January 30",
+    "line": ""
+   },
+   "es": {
+    "name": "Conoce a Coco Montrese",
+    "who": "",
+    "cost": "",
+    "arrive": "De 11am a mediodía, hasta el 30 de enero",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "arrive",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11348",
+     "words": "every Saturday from 11:00 AM to 12:00 PM, from November 7 to January 30."
+    }
+   ]
+  },
+  {
+   "title": "Puerco Fest",
+   "venue": "Diablitos Cantina",
+   "en": {
+    "name": "Puerco Fest",
+    "who": "Daddies, bears and vaqueros",
+    "cost": "",
+    "arrive": "",
+    "line": ""
+   },
+   "es": {
+    "name": "Puerco Fest",
+    "who": "Daddies, osos y vaqueros",
+    "cost": "",
+    "arrive": "",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://www.instagram.com/diablitoscantinapv/",
+     "words": "DADDIES, BEARS and VAQUEROS, everyone is welcome"
+    }
+   ]
+  },
+  {
+   "title": "Jet's Sunset & Bioluminescence Plankton Tour",
+   "venue": "Jet's Naked Beach Tour",
+   "en": {
+    "name": "Sunset and glowing plankton boat trip",
+    "who": "Everyone welcome",
+    "cost": "",
+    "arrive": "Check in 30 minutes early at La Chachalaca",
+    "line": ""
+   },
+   "es": {
+    "name": "Barco al atardecer con plancton luminoso",
+    "who": "Todos bienvenidos",
+    "cost": "",
+    "arrive": "Registro 30 minutos antes en La Chachalaca",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://fareharbor.com/api/v1/companies/jetsprivateboattours/items/737838/calendar/2027/01/",
+     "words": "Public tour, everyone welcome."
+    },
+    {
+     "field": "arrive",
+     "url": "https://fareharbor.com/api/v1/companies/jetsprivateboattours/items/737838/",
+     "words": "Check-in:** Starts 30 mins before departure."
+    },
+    {
+     "field": "arrive",
+     "url": "https://fareharbor.com/api/v1/companies/jetsprivateboattours/items/737838/",
+     "words": "Meeting Point: La Chachalaca"
+    }
+   ]
+  },
+  {
+   "title": "Vaqueros Night",
+   "venue": "Diablitos Cantina",
+   "en": {
+    "name": "Vaqueros Night",
+    "who": "Daddies, bears and vaqueros",
+    "cost": "",
+    "arrive": "Mexican cowboy night, 7pm to 2am",
+    "line": ""
+   },
+   "es": {
+    "name": "Noche de vaqueros",
+    "who": "Daddies, osos y vaqueros",
+    "cost": "",
+    "arrive": "Noche mexicana, de 7pm a 2am",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://www.instagram.com/diablitoscantinapv/",
+     "words": "DADDIES, BEARS and VAQUEROS, everyone is welcome"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.instagram.com/p/DeCbRumxoq-/",
+     "words": "Todos los sábados de 7 pm a 2 am."
+    }
+   ]
+  },
+  {
+   "title": "Salsa Night",
+   "venue": "La Catrina Cantina",
+   "en": {
+    "name": "Salsa Night",
+    "who": "Everyone welcome",
+    "cost": "No cover",
+    "arrive": "",
+    "line": ""
+   },
+   "es": {
+    "name": "Noche de salsa",
+    "who": "Todos bienvenidos",
+    "cost": "Sin cover",
+    "arrive": "",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://lacatrinacantinapv.com/",
+     "words": "Everyone is welcome."
+    },
+    {
+     "field": "cost",
+     "url": "https://showmepv.com/events/alex-wera-latin-music",
+     "words": "No Cover"
+    }
+   ]
+  },
+  {
+   "title": "The Arbeda Quartet",
+   "venue": "Social Club PV",
+   "en": {
+    "name": "The Arbeda Quartet",
+    "who": "",
+    "cost": "",
+    "arrive": "Open 9pm to 3am",
+    "line": ""
+   },
+   "es": {
+    "name": "The Arbeda Quartet",
+    "who": "",
+    "cost": "",
+    "arrive": "Abierto de 9pm a 3am",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "arrive",
+     "url": "https://outandaboutpv.com/the-social-club-brings-live-jazz-and-craft-cocktails-to-puerto-vallarta-nights/",
+     "words": "Open seven nights a week from 9 p.m. to 3 a.m."
+    }
+   ]
+  },
+  {
+   "title": "Big Gay Drag Brunch At Pool Club PV",
+   "venue": "Casa Cúpula",
+   "en": {
+    "name": "Big Gay Drag Brunch",
+    "who": "Open to the public, 18+",
+    "cost": "",
+    "arrive": "11am to 2pm, buffet and a mimosa",
+    "line": ""
+   },
+   "es": {
+    "name": "Big Gay Drag Brunch",
+    "who": "Abierto al público, 18+",
+    "cost": "",
+    "arrive": "De 11am a 2pm, buffet y una mimosa",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/drag-brunch/big-gay-drag-brunch/?gde=2027-01-03",
+     "words": "open to the public, not just Casa Cupula hotel guests."
+    },
+    {
+     "field": "who",
+     "url": "https://gaypv.com/event-calendar/drag-brunch/big-gay-drag-brunch/?gde=2027-01-03",
+     "words": "Audience & entry Adults Only (18+)"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.eventbrite.com/e/big-gay-drag-brunch-at-pool-club-pv-11am-2pm-sunday-brunch-tickets-2002466696795",
+     "words": "Regular schedule | Every Sunday: 11 AM – 2 PM"
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.eventbrite.com/e/big-gay-drag-brunch-at-pool-club-pv-11am-2pm-sunday-brunch-tickets-2002466696795",
+     "words": "Tickets on Eventbrite include buffet access and one mimosa per guest."
+    }
+   ]
+  },
+  {
+   "title": "Beer Bust",
+   "venue": "Diablitos Cantina",
+   "en": {
+    "name": "Beer Bust",
+    "who": "Daddies, bears and vaqueros",
+    "cost": "No cover",
+    "arrive": "2 to 5pm",
+    "line": ""
+   },
+   "es": {
+    "name": "Beer Bust",
+    "who": "Daddies, osos y vaqueros",
+    "cost": "Sin cover",
+    "arrive": "De 2 a 5pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://www.instagram.com/diablitoscantinapv/",
+     "words": "DADDIES, BEARS and VAQUEROS, everyone is welcome"
+    },
+    {
+     "field": "cost",
+     "url": "https://www.instagram.com/p/DgDWGslx6zU/",
+     "words": "NO COVER."
+    },
+    {
+     "field": "arrive",
+     "url": "https://www.instagram.com/p/DgDWGslx6zU/",
+     "words": "Sundays 2 pm to 5 pm."
+    }
+   ]
+  },
+  {
+   "title": "Sundays Fundays",
+   "venue": "La Catrina Cantina",
+   "en": {
+    "name": "Sunday Funday",
+    "who": "Everyone welcome",
+    "cost": "No cover",
+    "arrive": "From 4:30pm into the evening",
+    "line": ""
+   },
+   "es": {
+    "name": "Domingo de fiesta",
+    "who": "Todos bienvenidos",
+    "cost": "Sin cover",
+    "arrive": "Desde las 4:30pm hasta la noche",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://showmepv.com/events/sundays-fundays",
+     "words": "Everyone welcome, no cover!"
+    },
+    {
+     "field": "cost",
+     "url": "https://showmepv.com/events/sundays-fundays",
+     "words": "Everyone welcome, no cover!"
+    },
+    {
+     "field": "arrive",
+     "url": "https://showmepv.com/events/sundays-fundays",
+     "words": "The party kicks off at 4:30 PM and runs into the evening"
+    }
+   ]
+  },
+  {
+   "title": "Sunday Funday",
+   "venue": "Eagle Puerto Vallarta",
+   "en": {
+    "name": "Sunday Funday beer bust",
+    "who": "Gay leather bar",
+    "cost": "$100 MXN cover",
+    "arrive": "Free burgers while they last",
+    "line": ""
+   },
+   "es": {
+    "name": "Beer bust del domingo",
+    "who": "Bar leather gay",
+    "cost": "Cover de $100 MXN",
+    "arrive": "Hamburguesas gratis hasta agotar",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://eaglepuertovallarta.com/en",
+     "words": "The Eagle is a gay leather bar in Zona Romántica"
+    },
+    {
+     "field": "cost",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "100 MXN cover. Beer bust and free burgers while supplies last."
+    },
+    {
+     "field": "arrive",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Sunday 100 MXN from 4 PM"
+    },
+    {
+     "field": "arrive",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Sunday Funday includes free burgers while supplies last"
+    }
+   ]
+  },
+  {
+   "title": "Soul Divas – Starring Diana Villamonte",
+   "venue": "La Catrina Cantina",
+   "en": {
+    "name": "Soul Divas with Diana Villamonte",
+    "who": "Everyone welcome",
+    "cost": "No cover",
+    "arrive": "Listed for both 6 and 6:30",
+    "line": ""
+   },
+   "es": {
+    "name": "Soul Divas con Diana Villamonte",
+    "who": "Todos bienvenidos",
+    "cost": "Sin cover",
+    "arrive": "Aparece a las 6 y a las 6:30",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://lacatrinacantinapv.com/",
+     "words": "Everyone is welcome."
+    },
+    {
+     "field": "cost",
+     "url": "https://showmepv.com/events/soul-divas-starring-diana-villamonte",
+     "words": "No Cover!"
+    },
+    {
+     "field": "arrive",
+     "url": "https://showmepv.com/events/soul-divas-starring-diana-villamonte",
+     "words": "6:30 PM"
+    },
+    {
+     "field": "arrive",
+     "url": "https://showmepv.com/events/soul-divas-starring-diana-villamonte",
+     "words": "6:00 PM"
+    }
+   ]
+  },
+  {
+   "title": "Movie Night on the Rooftop",
+   "venue": "Eagle Puerto Vallarta",
+   "en": {
+    "name": "Rooftop movie",
+    "who": "Gay leather bar",
+    "cost": "$100 MXN Sunday cover",
+    "arrive": "",
+    "line": ""
+   },
+   "es": {
+    "name": "Cine en la azotea",
+    "who": "Bar leather gay",
+    "cost": "Cover de $100 MXN los domingos",
+    "arrive": "",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "who",
+     "url": "https://eaglepuertovallarta.com/en",
+     "words": "The Eagle is a gay leather bar in Zona Romántica"
+    },
+    {
+     "field": "cost",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "Sunday 100 MXN from 4 PM"
+    },
+    {
+     "field": "arrive",
+     "url": "https://eaglepuertovallarta.com/en/schedule",
+     "words": "8:00 p.m. Movie Night on the Rooftop"
+    }
+   ]
+  },
+  {
+   "title": "Sunday Drag Brunch",
+   "venue": "Blue Chairs",
+   "en": {
+    "name": "Sunday drag brunch",
+    "who": "",
+    "cost": "",
+    "arrive": "9am to 2pm, with live drag",
+    "line": ""
+   },
+   "es": {
+    "name": "Brunch drag del domingo",
+    "who": "",
+    "cost": "",
+    "arrive": "De 9am a 2pm, con drag en vivo",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "arrive",
+     "url": "https://www.bluechairs.com/events/",
+     "words": "Every Sunday from 9:00 AM to 2:00 PM with live drag shows"
+    }
+   ]
+  },
+  {
+   "title": "NFL Sundays",
+   "venue": "El Soñador",
+   "en": {
+    "name": "NFL Sundays",
+    "who": "",
+    "cost": "",
+    "arrive": "Burgers and pizza, noon to 8pm",
+    "line": ""
+   },
+   "es": {
+    "name": "Domingos de NFL",
+    "who": "",
+    "cost": "",
+    "arrive": "Hamburguesas y pizza, de mediodía a 8pm",
+    "line": ""
+   },
+   "facts": [
+    {
+     "field": "arrive",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11318",
+     "words": "available from noon until 8:00 PM."
+    }
+   ]
+  }
+ ],
+ "skip": [
+  {
+   "title": "Naughty Press Party",
+   "venue": "Burly Bottom Designs",
+   "why": "A private booking for groups of 5 to 10, not a night anyone can walk into."
+  },
+  {
+   "title": "Flogging Demonstration with Leather Dave",
+   "venue": "Eagle Puerto Vallarta",
+   "why": "Not on the bar's own schedule when read on 2026-12-30."
+  }
+ ]
+}

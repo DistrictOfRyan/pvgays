@@ -353,23 +353,23 @@
   "area": "Zona Romantica"
  },
  {
-  "name": "Diablos and Daddies",
+  "name": "Diablos & Daddies",
   "category": "Bars & clubs",
   "subcategory": "Bear bar",
   "kind": "venue",
   "neighborhood": "Zona Romantica",
   "address": "Basilio Badillo 329c",
-  "when": "Listed as open daily 6pm to 2am; hosts Bearadise's Tummy Tuesday on Dec 29, 4 to 6pm",
+  "when": "Closed Mondays; hosted Bearadise's Tummy Tuesday on Dec 29",
   "price": "",
-  "description": "Bear bar on Basilio Badillo. Out & About PV now lists Diablos and Daddies at the same street number where Diablitos Cantina opened in October 2023; no article confirms it is a rename. Tummy Tuesday is on the bear calendar for December 8, 2026.",
+  "description": "Bear bar on Basilio Badillo, at the street number where Diablitos Cantina opened in 2023. They are two separate bars now: Diablitos moved to Madero 235.",
   "queer_level": 5,
   "queer_level_reason": "Bear bar listed on gay guides and the bear event calendar",
   "obscure": false,
-  "status": "merged",
-  "last_seen": "2026-12-08",
+  "status": "active",
+  "last_seen": "2026-12",
   "website": "",
-  "instagram": "",
-  "facebook": "",
+  "instagram": "https://www.instagram.com/diablosanddaddies/",
+  "facebook": "https://www.facebook.com/profile.php?id=61593410590165",
   "sources": [
    "https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/",
    "https://thebearcalendar.com/events/",
@@ -384,8 +384,7 @@
   "section": "Bars & clubs",
   "score": 5,
   "score_reason": "Bear bar listed on gay guides and the bear event calendar",
-  "area": "Zona Romantica",
-  "merged_into": "diablitos-cantina"
+  "area": "Zona Romantica"
  },
  {
   "name": "Divas Bar",
@@ -11148,17 +11147,17 @@
   "area": "Zona Romantica"
  },
  {
-  "name": "Diablos & Daddies (Diablitos Cantina)",
+  "name": "Diablitos Cantina",
   "category": "Bars & clubs",
   "subcategory": "Bear cantina",
   "kind": "venue",
   "neighborhood": "Zona Romantica",
-  "address": "Basilio Badillo 329",
-  "when": "Tue-Sun, dark room 6pm to 2am, closed Mondays; hosts Bearadise's Tummy Tuesday on Dec 29, 4 to 6pm",
+  "address": "Francisco I. Madero 235",
+  "when": "Every night 6pm to 2am; Saturdays from 2pm, Sunday beer bust 2 to 5pm",
   "price": "",
-  "description": "Bear cantina on Basilio Badillo with Mexican devil decor and an outdoor patio. It opened in October 2023 as Diablitos Cantina and goes by Diablos & Daddies this season. Theme nights rotate through leather, vaqueros, beer bust and Bears, Jocks and COCKtails.",
+  "description": "Mexican-owned bear cantina with its own devil. It opened in October 2023 and moved this fall to a new home at Madero 235. Saturday is the Mexican cowboy night, and the Sunday beer bust has no cover. It is a different bar from Diablos & Daddies.",
   "queer_level": 5,
-  "queer_level_reason": "Out x Out lists it as a bear bar; Out & About PV calls it a gay bar",
+  "queer_level_reason": "Its own Instagram: daddies, bears and vaqueros, everyone is welcome",
   "obscure": false,
   "status": "active",
   "last_seen": "2026-12",
@@ -11166,12 +11165,14 @@
   "instagram": "https://www.instagram.com/diablitoscantinapv",
   "facebook": "https://www.facebook.com/p/Diablitos-Cantina-61552706485526",
   "sources": [
-   "https://outxout.com/venue/diablitoscantinapuertovallarta",
-   "https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/",
-   "https://www.instagram.com/reel/DgVViy2N-oH/",
-   "https://www.instagram.com/reel/DgnqqsANDbm/",
+   "https://www.instagram.com/p/DeIAurgiS1j/",
+   "https://www.instagram.com/p/Dec7KzYCrzf/",
+   "https://www.instagram.com/p/DeKMNoRR6gg/",
+   "https://www.instagram.com/p/DeCbRumxoq-/",
+   "https://www.instagram.com/p/DgDWGslx6zU/",
    "https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/",
-   "https://thebearcalendar.com/events/"
+   "https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/",
+   "https://outxout.com/venue/diablitoscantinapuertovallarta"
   ],
   "lane": "nightlife",
   "lanes": [
@@ -11181,7 +11182,7 @@
   "orig_category": "Bars & clubs",
   "section": "Bars & clubs",
   "score": 5,
-  "score_reason": "Out x Out lists it as a bear bar; Out & About PV calls it a gay bar",
+  "score_reason": "Its own Instagram: daddies, bears and vaqueros, everyone is welcome",
   "area": "Zona Romantica"
  },
  {

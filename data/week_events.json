@@ -6647,33 +6647,6 @@
   "id": "2026-12-31-19-00-le-bistro-new-year-s-eve-dinner-3-800-premium-open-bar-live-music-dancing"
  },
  {
-  "title": "Drag Shows",
-  "date": "2026-12-31",
-  "start_time": "19:30",
-  "time_label": "7:30pm",
-  "venue": "The Top Sky Bar PV",
-  "address": "Almar Resort",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.instagram.com/p/DhBGHV8myOs/",
-  "sources": [
-   "https://www.instagram.com/p/DhBGHV8myOs/",
-   "https://gaypv.com/event-calendar/drag-shows/drag-shows-at-the-top-sky-bar/?gde=2026-12-31"
-  ],
-  "lanes": [
-   "aggregators",
-   "venue_sites"
-  ],
-  "description": "Drag shows with The Top's queens on the Almar Resort rooftop, Thursday to Saturday.",
-  "category": "drag",
-  "score": 5,
-  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-19-30-the-top-sky-bar-pv-drag-shows-at-the-top-sky-bar"
- },
- {
   "title": "Movie Nights",
   "date": "2026-12-31",
   "start_time": "19:30",
@@ -6697,31 +6670,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-19-30-tunnel-bar-pv-movie-nights"
- },
- {
-  "title": "Movie Picnic",
-  "date": "2026-12-31",
-  "start_time": "19:30",
-  "time_label": "7:30pm",
-  "venue": "Jardín Hotel Puerto de Luna",
-  "address": "",
-  "neighborhood": "Zona Romántica",
-  "price": "$50 MXN",
-  "url": "https://www.gayguidevallarta.com/calendar/event/9888",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/9888"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Movie Picnic returns to celebrate its twelfth anniversary in the 2026-2027 season!",
-  "category": "arts",
-  "score": 4,
-  "score_reason": "Rated by where it happens: Jardin Cafe Lounge (owned by a married same-sex couple, per Out & About PV).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-19-30-jardin-hotel-puerto-de-luna-movie-picnic"
  },
  {
   "title": "2027 New Year's Eve",
@@ -6826,32 +6774,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-20-00-the-tryst-puerto-vallarta-countess-cabaret-luann-de-lesseps"
- },
- {
-  "title": "Flogging Demonstration with Leather Dave",
-  "date": "2026-12-31",
-  "start_time": "20:00",
-  "time_label": "8pm",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "",
-  "category": "bear",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-31-20-00-eagle-puerto-vallarta-flogging-demonstration-with-leather-dave"
  },
  {
   "title": "New Year's Eve 2027",
@@ -7106,32 +7028,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-20-00-xalli-club-new-year-s-eve-4-courses-dj-fireworks-south-hotel-zone-322-303"
- },
- {
-  "title": "Leather Night",
-  "date": "2026-12-31",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Flogging by the leather daddy, with a weekly guest sub. Harness, boots and jockstrap. Wear leather or gear.",
-  "category": "bear",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-31-21-00-eagle-puerto-vallarta-leather-night"
  },
  {
   "title": "New Year's Eve countdown with Tia Gloria",
@@ -7705,8 +7601,8 @@
   ],
   "description": "Mangos Beach Club, call ahead: New Year's Eve, $1,889. Steak dinner, sparkling wine, 12 grapes, DJ, fireworks. WhatsApp 322 172 8939. From Burly Bottom Designs' gay guide for this week.",
   "category": "pool",
-  "score": 3,
-  "score_reason": "Rated by where it happens: Los Mangos Library Cultural Center (listed as gay friendly on GayGuide Vallarta).",
+  "score": 2,
+  "score_reason": "Rated by where it happens: Mangos Beach Club (on Burly Bottom Designs' holiday list for his mostly gay readers).",
   "service": false,
   "projected": false,
   "note": "MX$1,889. Steak dinner, sparkling wine, 12 grapes, DJ, fireworks. WhatsApp 322 172 8939",
@@ -8896,32 +8792,6 @@
   "id": "2027-01-01-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
  },
  {
-  "title": "DJ Yaver Clash",
-  "date": "2027-01-01",
-  "start_time": "22:00",
-  "time_label": "10pm",
-  "venue": "El Soñador",
-  "address": "Calle Ignacio Luis Vallarta 229",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
-  "sources": [
-   "https://www.instagram.com/reel/Dhdncz5tCM8/",
-   "https://www.gayguidevallarta.com/calendar/event/11253"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Things heat up on the weekend at El Soñador! From Thursday to Sunday, starting at 10:00 PM, join us for our DJ Nights—the perfect party to enjoy great drinks, dance to the best beats, and experience an unforgettable night with friends, right in the heart of…",
-  "category": "party",
-  "score": 4,
-  "score_reason": "Rated by where it happens: El Sonador Bar (gay-owned since May 2026, welcoming).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-01-22-00-el-sonador-live-dj-nights-at-el-sonador"
- },
- {
   "title": "Live Burlesque with Joi Carter",
   "date": "2027-01-01",
   "start_time": "22:00",
@@ -9768,32 +9638,6 @@
   "id": "2027-01-02-17-00-the-palm-cabaret-and-bar-circoncierto-by-tromba-vetusta"
  },
  {
-  "title": "Rooftop Pickleball: Sunset Dinks",
-  "date": "2027-01-02",
-  "start_time": "17:00",
-  "time_label": "5pm",
-  "venue": "Eagle Puerto Vallarta",
-  "address": "Camichín 221",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://eaglepuertovallarta.com/en/schedule",
-  "sources": [
-   "https://eaglepuertovallarta.com/en/schedule"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Sunset playlist and spritz specials.",
-  "category": "fitness",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "men_only": false,
-  "pick": false,
-  "id": "2027-01-02-17-00-eagle-puerto-vallarta-rooftop-pickleball-sunset-dinks"
- },
- {
   "title": "The Beatles: Now And Then",
   "date": "2027-01-02",
   "start_time": "17:00",
@@ -10103,6 +9947,32 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-02-19-30-nacho-daddy-heaven-hell-and-back-again-amy-armstrong"
+ },
+ {
+  "title": "Movie Picnic: The Wild Robot",
+  "date": "2027-01-02",
+  "start_time": "19:30",
+  "time_label": "7:30pm",
+  "venue": "Jardín Hotel Puerto de Luna",
+  "address": "Blvd. Francisco Medina Ascencio 2450",
+  "neighborhood": "Hotel Zone",
+  "price": "$70 MXN",
+  "url": "https://www.facebook.com/events/1174798665333834/",
+  "sources": [
+   "https://www.facebook.com/events/1174798665333834/",
+   "https://www.gayguidevallarta.com/calendar/event/9888"
+  ],
+  "lanes": [
+   "ggv"
+  ],
+  "description": "The Wild Robot (2024), in Spanish, outdoors behind the Food Park. Bring a cushion or a blanket; your own food and drinks are allowed.",
+  "category": "arts",
+  "score": 2,
+  "score_reason": "Listed on a gay guide's calendar; nothing in the listing itself is queer.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-02-19-30-jardin-hotel-puerto-de-luna-movie-picnic-the-wild-robot"
  },
  {
   "title": "Big Drag Show",

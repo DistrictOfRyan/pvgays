@@ -211,8 +211,8 @@ def main():
              (r"\bMadonna\s*-\s*Tribute Starring Waleska\b", "Madonna: Tribute Starring Waleska"),
              (r"\bMama Tits: Sweet Release\b", "Mama Tits & The Underwires: Sweet Release"),
              (r"\bMama Tits & the Underwires\b", "Mama Tits & The Underwires"),
-             (r"\bPedro Aviles\b", "Pedro Avilez"), (r"\bN K D\b", "NKD"), (r"\bThree hens & a Rooster\b", "Three Hens & a Rooster"),
-             (r"\b(Olas Altas|Bucer[ií]as) Farmer's Market\b", r"\1 Farmers Market"), (r"\bLeather night at Diablitos\b", "Leather night at Diablos & Daddies"),
+             (r"\bPedro Aviles\b", "Pedro Avilez"), (r"\bPartiz\b", "Patriz"), (r"\bN K D\b", "NKD"), (r"\bThree hens & a Rooster\b", "Three Hens & a Rooster"),
+             (r"\b(Olas Altas|Bucer[ií]as) Farmer's Market\b", r"\1 Farmers Market"),
              (r"\bQueens Of The Night\b", "Queens of the Night"), (r"\bScream Kween\b", "Scream Kweeen"), (r"\bfrozen rose\b", "frozen rosé")]
     NOWHERE = "Bay-wide & online"
     def accent(v):
@@ -349,7 +349,7 @@ def main():
     # and GayGuide 10319 ("Lenchas Night") is the Noche de Lenchas December posada.
     VENUE_NAME = {"the palm cabaret and bar": "The Palm Cabaret & Bar", "anonimo": "Anónimo Video Bar",
                   # round 6: one bar, one sauna, one name in every section
-                  "diablitos cantina": "Diablos & Daddies", "diablos and daddies": "Diablos & Daddies",
+                  "diablos and daddies": "Diablos & Daddies",
                   "botanical gardens pv": "Vallarta Botanical Garden"}  # Spartacus aliases removed 2026-12-23 (data/blocklist.json)
     # rows whose venue name is not a directory name, placed from the directory card they belong to (round 6: seven rows had no area)
     VENUE_AREA = {"signature lounge at pinnacle": "Amapas & Conchas Chinas",  # pinnacle-resorts-day-pass: Pulpito 180

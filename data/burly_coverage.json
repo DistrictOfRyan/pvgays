@@ -1,28 +1,49 @@
 {
- "built": "2026-12-11T10:27:24",
+ "built": "2026-12-30T11:34:12",
  "venues": [
   {
-   "venue": "ACT2 Theatre",
-   "burly_rows": 14,
+   "venue": "888 Connection Wellness Spa",
+   "burly_rows": 1,
    "burly_files": [
-    "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-14.txt"
    ],
    "in_directory": [
-    "Act2PV"
+    "888 Connection Wellness Spa"
+   ],
+   "in_sources": [],
+   "events_this_week": 0,
+   "status": "directory only"
+  },
+  {
+   "venue": "ACT2 Theatre",
+   "burly_rows": 35,
+   "burly_files": [
+    "2026-11-30.txt",
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
+   ],
+   "in_directory": [
+    "Act2PV",
+    "Latina Royale (Act2PV December shows)",
+    "Monday Musical Mash-Up Piano Bar and Open Mic at Act2PV",
+    "Maestro's Piano Bar at Act2PV"
    ],
    "in_sources": [
     "Act2PV (Act II Vallarta)"
    ],
-   "events_this_week": 15,
+   "events_this_week": 10,
    "status": "covered"
   },
   {
    "venue": "Alano Club",
-   "burly_rows": 14,
+   "burly_rows": 28,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt"
    ],
    "in_directory": [
     "Alano Club of Puerto Vallarta (12-step meetings)"
@@ -33,10 +54,13 @@
   },
   {
    "venue": "Anonimo Video Bar",
-   "burly_rows": 4,
+   "burly_rows": 11,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Anonimo Video Bar"
@@ -47,24 +71,30 @@
   },
   {
    "venue": "Apaches",
-   "burly_rows": 2,
+   "burly_rows": 6,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Los Amigos"
    ],
    "in_sources": [],
-   "events_this_week": 8,
+   "events_this_week": 2,
    "status": "covered"
   },
   {
    "venue": "Awaysis",
-   "burly_rows": 15,
+   "burly_rows": 34,
    "burly_files": [
     "2026-11-30.txt",
     "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
@@ -72,15 +102,18 @@
     "Awaysis Bar & Restaurant"
    ],
    "in_sources": [],
-   "events_this_week": 0,
-   "status": "directory only"
+   "events_this_week": 5,
+   "status": "covered"
   },
   {
    "venue": "Bar Frida y Restaurante",
-   "burly_rows": 12,
+   "burly_rows": 29,
    "burly_files": [
     "2026-11-30.txt",
     "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
@@ -92,24 +125,30 @@
   },
   {
    "venue": "Black Mirror",
-   "burly_rows": 5,
+   "burly_rows": 16,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Black Mirror"
    ],
    "in_sources": [],
-   "events_this_week": 0,
-   "status": "directory only"
+   "events_this_week": 4,
+   "status": "covered"
   },
   {
    "venue": "Blondies Loft and Slush Bar",
-   "burly_rows": 2,
+   "burly_rows": 5,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Blondies Loft + Slushbar"
@@ -120,10 +159,13 @@
   },
   {
    "venue": "Blue Chairs Rooftop Bar",
-   "burly_rows": 6,
+   "burly_rows": 13,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Hot Gogos at Blue Chairs Rooftop Bar",
@@ -131,18 +173,22 @@
     "Big Drag Show at Blue Chairs Rooftop Bar"
    ],
    "in_sources": [],
-   "events_this_week": 22,
+   "events_this_week": 16,
    "status": "covered"
   },
   {
    "venue": "Bolita Vaqueros Bar",
-   "burly_rows": 2,
+   "burly_rows": 6,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
-    "Bolita Vaqueros Bar"
+    "Bolita Vaqueros Bar",
+    "Vaqueros Vallarta"
    ],
    "in_sources": [],
    "events_this_week": 0,
@@ -150,10 +196,13 @@
   },
   {
    "venue": "Boys PV",
-   "burly_rows": 14,
+   "burly_rows": 33,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "BOYS PV Cruising Bar"
@@ -164,16 +213,17 @@
   },
   {
    "venue": "Casa Cupula",
-   "burly_rows": 5,
+   "burly_rows": 6,
    "burly_files": [
+    "2026-12-28.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
     "Big Gay Drag Brunch at Casa Cupula",
     "Casa Cupula Hotel",
-    "NKD Friday pool at Casa Cupula (The Pool Club PV)",
+    "NKD pool party at Casa Cupula (The Pool Club PV)",
     "Recovery Day pool at Casa Cupula (The Pool Club PV)",
-    "Summer Pool Parties at Casa Cupula (per banner)",
+    "Summer Pool Parties at Casa Cupula",
     "Sunday T-Dance at Casa Cupula (The Pool Club PV)",
     "The Pool Club at Casa Cupula",
     "Thrifty Thursday pool at Casa Cupula (The Pool Club PV)",
@@ -186,39 +236,48 @@
   },
   {
    "venue": "CC Slaughters",
-   "burly_rows": 4,
+   "burly_rows": 10,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "CC Slaughter's",
     "Happy hour at CC Slaughters"
    ],
    "in_sources": [],
-   "events_this_week": 0,
-   "status": "directory only"
+   "events_this_week": 3,
+   "status": "covered"
   },
   {
    "venue": "Chachalaca Bar",
-   "burly_rows": 2,
+   "burly_rows": 10,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "La Chachalaca Bar"
    ],
    "in_sources": [],
-   "events_this_week": 0,
-   "status": "directory only"
+   "events_this_week": 11,
+   "status": "covered"
   },
   {
    "venue": "Cheeky Lounge",
-   "burly_rows": 3,
+   "burly_rows": 12,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Cheeky Lounge",
@@ -226,15 +285,18 @@
     "Mid-Week Chill pool day at Cheeky Pool Club"
    ],
    "in_sources": [],
-   "events_this_week": 4,
+   "events_this_week": 6,
    "status": "covered"
   },
   {
    "venue": "Cheeky Pool Club",
-   "burly_rows": 18,
+   "burly_rows": 39,
    "burly_files": [
     "2026-11-30.txt",
     "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
@@ -243,31 +305,33 @@
     "Mid-Week Chill pool day at Cheeky Pool Club"
    ],
    "in_sources": [],
-   "events_this_week": 4,
+   "events_this_week": 6,
    "status": "covered"
   },
   {
    "venue": "Club-Sauna Spartacus",
-   "burly_rows": 8,
+   "burly_rows": 26,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
-   "in_directory": [
-    "Live DJ at Spartacus Sauna for Men",
-    "Spartacus Sauna for Men",
-    "Spartacus Spa (rooftop pool, men only)"
-   ],
+   "in_directory": [],
    "in_sources": [],
-   "events_this_week": 4,
-   "status": "covered"
+   "events_this_week": 0,
+   "status": "missing"
   },
   {
    "venue": "Coco's Cabaret",
-   "burly_rows": 14,
+   "burly_rows": 32,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "AirOtic Soiree at Coco Cabaret",
@@ -282,29 +346,35 @@
    "in_sources": [
     "Coco Cabaret"
    ],
-   "events_this_week": 23,
+   "events_this_week": 20,
    "status": "covered"
   },
   {
    "venue": "Daiquiri Dick's",
-   "burly_rows": 6,
+   "burly_rows": 14,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Daiquiri Dick's"
    ],
    "in_sources": [],
-   "events_this_week": 7,
-   "status": "covered"
+   "events_this_week": 0,
+   "status": "directory only"
   },
   {
    "venue": "Di Vino Dante",
-   "burly_rows": 13,
+   "burly_rows": 35,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Di Vino Dante"
@@ -315,10 +385,13 @@
   },
   {
    "venue": "Diablitos Cantina",
-   "burly_rows": 15,
+   "burly_rows": 42,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Diablitos Cantina"
@@ -329,24 +402,30 @@
   },
   {
    "venue": "Diablos & Daddies",
-   "burly_rows": 4,
+   "burly_rows": 10,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
-    "Diablos and Daddies"
+    "Diablos & Daddies"
    ],
    "in_sources": [],
-   "events_this_week": 0,
-   "status": "directory only"
+   "events_this_week": 1,
+   "status": "covered"
   },
   {
    "venue": "Divas Bar",
-   "burly_rows": 6,
+   "burly_rows": 22,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Divas Bar",
@@ -358,10 +437,11 @@
   },
   {
    "venue": "El Colibri Bar",
-   "burly_rows": 4,
+   "burly_rows": 6,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt"
    ],
    "in_directory": [
     "El Colibri Bar"
@@ -385,39 +465,61 @@
   },
   {
    "venue": "El Sonador",
-   "burly_rows": 12,
+   "burly_rows": 17,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "8-Ball Pool Tournament at El Soñador",
     "El Sonador Bar"
    ],
    "in_sources": [],
-   "events_this_week": 9,
+   "events_this_week": 10,
+   "status": "covered"
+  },
+  {
+   "venue": "El Soñador",
+   "burly_rows": 10,
+   "burly_files": [
+    "2026-12-14.txt",
+    "2026-12-21.txt"
+   ],
+   "in_directory": [
+    "8-Ball Pool Tournament at El Soñador",
+    "El Sonador Bar"
+   ],
+   "in_sources": [],
+   "events_this_week": 10,
    "status": "covered"
   },
   {
    "venue": "Elixir Mixology Bar",
-   "burly_rows": 2,
+   "burly_rows": 8,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Elixir Mixology Bar"
    ],
    "in_sources": [],
-   "events_this_week": 0,
-   "status": "directory only"
+   "events_this_week": 1,
+   "status": "covered"
   },
   {
    "venue": "Garbo Piano Bar",
-   "burly_rows": 10,
+   "burly_rows": 20,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Garbo Piano Bar",
@@ -426,6 +528,18 @@
    "in_sources": [],
    "events_this_week": 0,
    "status": "directory only"
+  },
+  {
+   "venue": "Holiday Dinners & Parties",
+   "burly_rows": 2,
+   "burly_files": [
+    "2026-12-21.txt",
+    "2026-12-28.txt"
+   ],
+   "in_directory": [],
+   "in_sources": [],
+   "events_this_week": 0,
+   "status": "missing"
   },
   {
    "venue": "IK Mixology",
@@ -442,10 +556,13 @@
   },
   {
    "venue": "Industry Night Club PV",
-   "burly_rows": 7,
+   "burly_rows": 16,
    "burly_files": [
     "2026-11-30.txt",
     "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
@@ -462,36 +579,43 @@
     "Out x Out - Industry venue page",
     "Industry Night Club"
    ],
-   "events_this_week": 0,
-   "status": "directory only"
+   "events_this_week": 7,
+   "status": "covered"
   },
   {
    "venue": "Jardin Cafe Lounge",
-   "burly_rows": 14,
+   "burly_rows": 33,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
-    "Jardin Cafe Lounge"
+    "Jardin Cafe Lounge",
+    "Los Cuentos Jardín / El Jardín de la Versalles"
    ],
    "in_sources": [],
-   "events_this_week": 1,
+   "events_this_week": 3,
    "status": "covered"
   },
   {
    "venue": "Jorge's Bar",
-   "burly_rows": 2,
+   "burly_rows": 5,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Jorge's Bar"
    ],
    "in_sources": [],
-   "events_this_week": 7,
-   "status": "covered"
+   "events_this_week": 0,
+   "status": "directory only"
   },
   {
    "venue": "Kaiser Maximilian",
@@ -508,10 +632,12 @@
   },
   {
    "venue": "Kooky Karaoke & Drinks",
-   "burly_rows": 2,
+   "burly_rows": 4,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Kooky Karaoke & Drinks"
@@ -522,10 +648,13 @@
   },
   {
    "venue": "La Cantina Margarita",
-   "burly_rows": 14,
+   "burly_rows": 34,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "La Margarita"
@@ -536,16 +665,19 @@
   },
   {
    "venue": "La Catrina Cantina",
-   "burly_rows": 11,
+   "burly_rows": 31,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "La Catrina Cantina"
    ],
    "in_sources": [],
-   "events_this_week": 23,
+   "events_this_week": 28,
    "status": "covered"
   },
   {
@@ -563,10 +695,12 @@
   },
   {
    "venue": "La Noche",
-   "burly_rows": 2,
+   "burly_rows": 5,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "La Noche",
@@ -575,7 +709,7 @@
     "Noche de Lenchas: Posada Sáfica"
    ],
    "in_sources": [],
-   "events_this_week": 14,
+   "events_this_week": 15,
    "status": "covered"
   },
   {
@@ -593,10 +727,13 @@
   },
   {
    "venue": "Lalo's Bar",
-   "burly_rows": 2,
+   "burly_rows": 5,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Lalo's Bar"
@@ -633,10 +770,13 @@
   },
   {
    "venue": "Los Otros Blondies PV",
-   "burly_rows": 2,
+   "burly_rows": 5,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Los Otros Blondies"
@@ -659,6 +799,17 @@
    "status": "directory only"
   },
   {
+   "venue": "Malecon Street Party",
+   "burly_rows": 1,
+   "burly_files": [
+    "2026-12-28.txt"
+   ],
+   "in_directory": [],
+   "in_sources": [],
+   "events_this_week": 0,
+   "status": "missing"
+  },
+  {
    "venue": "Mangos Beach Club",
    "burly_rows": 1,
    "burly_files": [
@@ -673,9 +824,10 @@
   },
   {
    "venue": "Mantamar Beach Club",
-   "burly_rows": 6,
+   "burly_rows": 9,
    "burly_files": [
     "2026-11-30.txt",
+    "2026-12-28.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
@@ -691,15 +843,18 @@
     "Mantamar Beach Club",
     "TicketFairy - Mantamar page"
    ],
-   "events_this_week": 3,
+   "events_this_week": 7,
    "status": "covered"
   },
   {
    "venue": "Mas Blondies",
-   "burly_rows": 2,
+   "burly_rows": 5,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Mas Blondies"
@@ -736,38 +891,59 @@
   },
   {
    "venue": "Mr. Flamingo",
-   "burly_rows": 2,
+   "burly_rows": 5,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Mr. Flamingo"
    ],
    "in_sources": [],
-   "events_this_week": 0,
-   "status": "directory only"
+   "events_this_week": 7,
+   "status": "covered"
   },
   {
    "venue": "Nacho Daddy",
-   "burly_rows": 16,
+   "burly_rows": 37,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
-    "Happy Hour Trivia at Nacho Daddy"
+    "Happy Hour Trivia at Nacho Daddy",
+    "Nacho Daddy"
    ],
    "in_sources": [],
-   "events_this_week": 19,
+   "events_this_week": 13,
    "status": "covered"
   },
   {
    "venue": "Olas Altas",
-   "burly_rows": 2,
+   "burly_rows": 3,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-21.txt"
+   ],
+   "in_directory": [
+    "Olas Altas Farmers Market"
+   ],
+   "in_sources": [],
+   "events_this_week": 1,
+   "status": "covered"
+  },
+  {
+   "venue": "Olas Atlas",
+   "burly_rows": 1,
+   "burly_files": [
+    "2026-12-14.txt"
    ],
    "in_directory": [
     "Olas Altas Farmers Market"
@@ -778,10 +954,13 @@
   },
   {
    "venue": "One Six One PV",
-   "burly_rows": 6,
+   "burly_rows": 13,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "One Six One PV"
@@ -792,10 +971,13 @@
   },
   {
    "venue": "Onyx",
-   "burly_rows": 8,
+   "burly_rows": 21,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "ONYX PV"
@@ -806,10 +988,13 @@
   },
   {
    "venue": "Opal Bar PV",
-   "burly_rows": 6,
+   "burly_rows": 15,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Opal Bar PV"
@@ -833,24 +1018,30 @@
   },
   {
    "venue": "Paco's Ranch",
-   "burly_rows": 4,
+   "burly_rows": 9,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Paco's Ranch",
     "Gogos Show and The Girls From Paco's Ranch at Paco's Ranch"
    ],
    "in_sources": [],
-   "events_this_week": 28,
+   "events_this_week": 11,
    "status": "covered"
   },
   {
    "venue": "Papi Beach",
-   "burly_rows": 1,
+   "burly_rows": 4,
    "burly_files": [
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Papi Beach (men-only boat-only beach party)"
@@ -861,12 +1052,29 @@
   },
   {
    "venue": "Papi PV",
-   "burly_rows": 1,
+   "burly_rows": 2,
    "burly_files": [
+    "2026-12-28.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
-    "PAPI PV Afterhours NYE Weekend 2026"
+    "PAPI PV Afterhours NYE Weekend 2026",
+    "Papi PV"
+   ],
+   "in_sources": [],
+   "events_this_week": 1,
+   "status": "covered"
+  },
+  {
+   "venue": "Players Bar and Food",
+   "burly_rows": 3,
+   "burly_files": [
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
+   ],
+   "in_directory": [
+    "Players Sports Bar"
    ],
    "in_sources": [],
    "events_this_week": 0,
@@ -874,31 +1082,37 @@
   },
   {
    "venue": "Playroom - Gamer Cafe & Bar",
-   "burly_rows": 14,
+   "burly_rows": 35,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Playroom PV"
    ],
    "in_sources": [],
-   "events_this_week": 0,
-   "status": "directory only"
+   "events_this_week": 13,
+   "status": "covered"
   },
   {
    "venue": "Pool Club (Casa Cupula)",
-   "burly_rows": 9,
+   "burly_rows": 28,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Big Gay Drag Brunch at Casa Cupula",
     "Casa Cupula Hotel",
-    "NKD Friday pool at Casa Cupula (The Pool Club PV)",
+    "NKD pool party at Casa Cupula (The Pool Club PV)",
     "Recovery Day pool at Casa Cupula (The Pool Club PV)",
-    "Summer Pool Parties at Casa Cupula (per banner)",
+    "Summer Pool Parties at Casa Cupula",
     "Sunday T-Dance at Casa Cupula (The Pool Club PV)",
     "The Pool Club at Casa Cupula",
     "Thrifty Thursday pool at Casa Cupula (The Pool Club PV)",
@@ -918,9 +1132,9 @@
    "in_directory": [
     "Big Gay Drag Brunch at Casa Cupula",
     "Casa Cupula Hotel",
-    "NKD Friday pool at Casa Cupula (The Pool Club PV)",
+    "NKD pool party at Casa Cupula (The Pool Club PV)",
     "Recovery Day pool at Casa Cupula (The Pool Club PV)",
-    "Summer Pool Parties at Casa Cupula (per banner)",
+    "Summer Pool Parties at Casa Cupula",
     "Sunday T-Dance at Casa Cupula (The Pool Club PV)",
     "The Pool Club at Casa Cupula",
     "Thrifty Thursday pool at Casa Cupula (The Pool Club PV)",
@@ -933,10 +1147,13 @@
   },
   {
    "venue": "Qulture",
-   "burly_rows": 10,
+   "burly_rows": 22,
    "burly_files": [
     "2026-11-30.txt",
     "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
@@ -948,38 +1165,47 @@
   },
   {
    "venue": "Reinas",
-   "burly_rows": 2,
+   "burly_rows": 8,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Reinas Bar"
    ],
    "in_sources": [],
-   "events_this_week": 7,
-   "status": "covered"
+   "events_this_week": 0,
+   "status": "directory only"
   },
   {
    "venue": "Sanctuary PV",
-   "burly_rows": 17,
+   "burly_rows": 43,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Sanctuary PV"
    ],
    "in_sources": [],
-   "events_this_week": 1,
+   "events_this_week": 3,
    "status": "covered"
   },
   {
    "venue": "Santos & Pecadores",
-   "burly_rows": 14,
+   "burly_rows": 33,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Santos & Pecadores Vallarta"
@@ -998,15 +1224,18 @@
     "Si Señor Beach"
    ],
    "in_sources": [],
-   "events_this_week": 1,
+   "events_this_week": 2,
    "status": "covered"
   },
   {
    "venue": "Signature Lounge at Pinnacle",
-   "burly_rows": 2,
+   "burly_rows": 5,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Women's happy hour meetup at Signature Lounge"
@@ -1017,14 +1246,20 @@
   },
   {
    "venue": "Social Club PV",
-   "burly_rows": 12,
+   "burly_rows": 30,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "The Social Club PV",
-    "PV Lesbian Social Club"
+    "PV Lesbian Social Club",
+    "Expats in Vallarta (social group)",
+    "Bahía Social Sports Club",
+    "Sapphire Social P.V."
    ],
    "in_sources": [],
    "events_this_week": 0,
@@ -1032,10 +1267,13 @@
   },
   {
    "venue": "Studs Bear & Leather Bar",
-   "burly_rows": 17,
+   "burly_rows": 39,
    "burly_files": [
     "2026-11-30.txt",
     "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
@@ -1045,18 +1283,24 @@
     "Sunday Drag Brunch at STUDS Bear & Leather Bar",
     "Strip Down Bingo at STUDS",
     "Puerto Vallarta Leather Fever (STUDS)",
-    "STUDS New Year's Week festival"
+    "STUDS New Year's Week festival",
+    "Bay of Pigs PV Tea Dance Boat Party (STUDS, Vallarta Pride)",
+    "STUDS Studio and Podcast (What A STUD)",
+    "The Gear Shop by STUDS"
    ],
    "in_sources": [],
-   "events_this_week": 14,
+   "events_this_week": 15,
    "status": "covered"
   },
   {
    "venue": "The Banana Factory",
-   "burly_rows": 14,
+   "burly_rows": 38,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Bananas Bingo at The Banana Factory",
@@ -1065,15 +1309,30 @@
     "The Grill by Banana Factory"
    ],
    "in_sources": [],
-   "events_this_week": 10,
+   "events_this_week": 16,
    "status": "covered"
   },
   {
+   "venue": "The Connie",
+   "burly_rows": 1,
+   "burly_files": [
+    "2026-12-14.txt"
+   ],
+   "in_directory": [
+    "The Connie"
+   ],
+   "in_sources": [],
+   "events_this_week": 0,
+   "status": "directory only"
+  },
+  {
    "venue": "The Corner Bar",
-   "burly_rows": 3,
+   "burly_rows": 5,
    "burly_files": [
     "2026-11-30.txt",
     "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
@@ -1085,10 +1344,13 @@
   },
   {
    "venue": "The Palm Cabaret",
-   "burly_rows": 14,
+   "burly_rows": 34,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "ABBA: Golden at The Palm Cabaret & Bar",
@@ -1097,7 +1359,6 @@
     "Gaga: A Confession with Maru Prado at The Palm Cabaret & Bar",
     "Miss Conception: Scream Kweeen at The Palm Cabaret",
     "Sargento: Biggest Broadway Sing Along at The Palm Cabaret & Bar",
-    "Sherry Vine: Dirty Blonde at The Palm Cabaret & Bar",
     "Sutton Lee Seymour: Sasshole at The Palm Cabaret & Bar",
     "Tynomi Banks: She Works Hard for the Money at The Palm Cabaret & Bar",
     "The Palm Cabaret & Bar"
@@ -1105,29 +1366,35 @@
    "in_sources": [
     "The Palm Cabaret and Bar"
    ],
-   "events_this_week": 21,
+   "events_this_week": 20,
    "status": "covered"
   },
   {
    "venue": "The Red Door",
-   "burly_rows": 6,
+   "burly_rows": 15,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "The Red Door"
    ],
    "in_sources": [],
-   "events_this_week": 0,
-   "status": "directory only"
+   "events_this_week": 2,
+   "status": "covered"
   },
   {
    "venue": "The Swedes",
-   "burly_rows": 4,
+   "burly_rows": 12,
    "burly_files": [
     "2026-11-30.txt",
     "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
@@ -1139,10 +1406,12 @@
   },
   {
    "venue": "The Top Sky Bar (Alamar)",
-   "burly_rows": 2,
+   "burly_rows": 4,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt"
    ],
    "in_directory": [
     "The Top Sky Bar PV",
@@ -1161,20 +1430,23 @@
    "in_directory": [
     "The Tryst Rooftop Bar",
     "Sunday Drag Brunch at The Tryst",
-    "The Tryst holiday programming (Christmas dinner show, tea dance, drag brunch)",
+    "The Tryst holiday programming (Christmas dinner, New Year's Eve with Countess Luann)",
     "The Tryst rooftop pool party and drag brunch",
-    "Rooftop pool party at The Tryst"
+    "Rooftop pool party at The Tryst",
+    "The Courtyard at The Tryst"
    ],
    "in_sources": [],
-   "events_this_week": 2,
+   "events_this_week": 5,
    "status": "covered"
   },
   {
    "venue": "Tile Park Farmers Market",
-   "burly_rows": 2,
+   "burly_rows": 4,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt"
    ],
    "in_directory": [
     "Olas Altas Farmers Market"
@@ -1185,10 +1457,12 @@
   },
   {
    "venue": "Tommy's Bar & Lounge",
-   "burly_rows": 2,
+   "burly_rows": 4,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt"
    ],
    "in_directory": [
     "Tommy's Bar & Lounge"
@@ -1199,43 +1473,52 @@
   },
   {
    "venue": "Trovasi Cafe",
-   "burly_rows": 14,
+   "burly_rows": 34,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Trovasi Cafe"
    ],
    "in_sources": [],
-   "events_this_week": 7,
+   "events_this_week": 4,
    "status": "covered"
   },
   {
    "venue": "Tryst Rooftop Bar",
-   "burly_rows": 6,
+   "burly_rows": 10,
    "burly_files": [
     "2026-11-30.txt",
     "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
     "holidays-2026.txt"
    ],
    "in_directory": [
     "The Tryst Rooftop Bar",
     "Sunday Drag Brunch at The Tryst",
-    "The Tryst holiday programming (Christmas dinner show, tea dance, drag brunch)",
+    "The Tryst holiday programming (Christmas dinner, New Year's Eve with Countess Luann)",
     "The Tryst rooftop pool party and drag brunch",
-    "Rooftop pool party at The Tryst"
+    "Rooftop pool party at The Tryst",
+    "The Courtyard at The Tryst"
    ],
    "in_sources": [],
-   "events_this_week": 2,
+   "events_this_week": 5,
    "status": "covered"
   },
   {
    "venue": "Tunnel Bar PV",
-   "burly_rows": 13,
+   "burly_rows": 35,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Tunnel Bar PV"
@@ -1246,17 +1529,20 @@
   },
   {
    "venue": "Vallarta Gay Center",
-   "burly_rows": 3,
+   "burly_rows": 5,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt"
    ],
    "in_directory": [
     "Beard Group at Vallarta Gay+ Community Center",
     "Free rapid HIV, syphilis and hepatitis C tests at Vallarta Gay+ Community Center",
     "Spanish Community Class at the Vallarta Gay+ Community Center",
     "Vallarta Gay+ Community Center (VGCC)",
-    "Duckathon (benefit for the Gay+ Community Center)"
+    "Duckathon (benefit for the Gay+ Community Center)",
+    "Men of Tita 2027 calendar (benefits the Vallarta Gay+ Community Center)"
    ],
    "in_sources": [
     "Vallarta Gay+ Community Center (directory listing)"
@@ -1266,17 +1552,20 @@
   },
   {
    "venue": "Vallarta Gay Community Center",
-   "burly_rows": 2,
+   "burly_rows": 4,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt"
    ],
    "in_directory": [
     "Beard Group at Vallarta Gay+ Community Center",
     "Free rapid HIV, syphilis and hepatitis C tests at Vallarta Gay+ Community Center",
     "Spanish Community Class at the Vallarta Gay+ Community Center",
     "Vallarta Gay+ Community Center (VGCC)",
-    "Duckathon (benefit for the Gay+ Community Center)"
+    "Duckathon (benefit for the Gay+ Community Center)",
+    "Men of Tita 2027 calendar (benefits the Vallarta Gay+ Community Center)"
    ],
    "in_sources": [
     "Vallarta Gay+ Community Center (directory listing)"
@@ -1286,17 +1575,20 @@
   },
   {
    "venue": "Vallarta Gay+ Center",
-   "burly_rows": 2,
+   "burly_rows": 4,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt"
    ],
    "in_directory": [
     "Beard Group at Vallarta Gay+ Community Center",
     "Free rapid HIV, syphilis and hepatitis C tests at Vallarta Gay+ Community Center",
     "Spanish Community Class at the Vallarta Gay+ Community Center",
     "Vallarta Gay+ Community Center (VGCC)",
-    "Duckathon (benefit for the Gay+ Community Center)"
+    "Duckathon (benefit for the Gay+ Community Center)",
+    "Men of Tita 2027 calendar (benefits the Vallarta Gay+ Community Center)"
    ],
    "in_sources": [
     "Vallarta Gay+ Community Center (directory listing)"
@@ -1306,10 +1598,13 @@
   },
   {
    "venue": "Wet Dreams",
-   "burly_rows": 2,
+   "burly_rows": 5,
    "burly_files": [
     "2026-11-30.txt",
-    "2026-12-07.txt"
+    "2026-12-07.txt",
+    "2026-12-14.txt",
+    "2026-12-21.txt",
+    "2026-12-28.txt"
    ],
    "in_directory": [
     "Wet Dreams"
@@ -1317,6 +1612,19 @@
    "in_sources": [],
    "events_this_week": 0,
    "status": "directory only"
+  },
+  {
+   "venue": "Whiskey Kitchen",
+   "burly_rows": 1,
+   "burly_files": [
+    "2026-12-14.txt"
+   ],
+   "in_directory": [
+    "Thursday Girls' Night at Whiskey Kitchen"
+   ],
+   "in_sources": [],
+   "events_this_week": 7,
+   "status": "covered"
   },
   {
    "venue": "Xalli Club",

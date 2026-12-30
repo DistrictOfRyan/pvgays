@@ -23,6 +23,8 @@ import special as SP
 HERE = os.path.dirname(os.path.abspath(__file__))
 HISTORY = os.path.join(HERE, "data", "week_history.json")
 NEED, OF, KEEP = 3, 4, 8
+# "New Year's Eve dinner and drag at The Top" stood in for the bar's Thursday drag show and came out as an "every Thursday" thing (2026-12-30)
+HOLIDAY = re.compile(r"(?i)new year|\bnye\b|a\u00f1o nuevo|fin de a\u00f1o|christmas|x-?mas|navid|posada|halloween|muertos|thanksgiving|bearsgiving|valentin|easter|pascua")
 NOT_A_NIGHT = {"fitness", "classes", "food", "tour", "games", "community", "charity"}
 
 
@@ -59,7 +61,7 @@ def nights(history, week, events):
     if len(weeks) < NEED:
         return [], len(weeks), NEED
     out, seen = [], []
-    for e in sorted((e for e in events if usable(e)), key=lambda e: (e["date"], e["start_time"])):
+    for e in sorted((e for e in events if usable(e) and not HOLIDAY.search(e["title"])), key=lambda e: (e["date"], e["start_time"])):
         d, k = date.fromisoformat(e["date"]).weekday(), SP.key(e["title"], e["venue"])
         on = sum(any(r[0] == d and SP.same(k, SP.key(r[2], r[1])) for r in history[w]) for w in weeks)
         if on >= NEED and not any(a == d and SP.same(k, b) for a, b in seen):
@@ -74,13 +76,25 @@ FACTS = os.path.join(HERE, "data", "regular_nights.json")
 
 
 def facts(lang="en", path=FACTS):
-    """{night: (who goes, what it costs, when to show up, short name, line)}. The first three only when a source says so: each row keeps
-    the address and the exact words, and tools/check_regular_nights.py reads them again."""
+    """{night: (who goes, what it costs, when to show up, short name, line)}. The first three only while a source says so: each row
+    keeps the address and the exact words, tools/check_regular_nights.py reads them again every week, and what is gone is not printed."""
     try:
         rows = json.load(open(path, encoding="utf-8"))["nights"]
     except (OSError, ValueError, KeyError):
         rows = []
-    return {name_key(r["title"], r["venue"]): tuple(r[lang].get(k) or "" for k in ("who", "cost", "arrive", "name", "line")) for r in rows}
+    out = {}
+    for r in rows:
+        lapsed = {f["field"] for f in r.get("facts") or [] if f.get("gone")}
+        out[name_key(r["title"], r["venue"])] = tuple("" if k in lapsed else r[lang].get(k) or "" for k in ("who", "cost", "arrive", "name", "line"))
+    return out
+
+
+def left_out(path=FACTS):
+    """Listed every week and still not a night to walk into: a private booking, or one the bar's own schedule doesn't have. Each says why."""
+    try:
+        return {name_key(r["title"], r["venue"]) for r in json.load(open(path, encoding="utf-8")).get("skip", [])}
+    except (OSError, ValueError):
+        return set()
 
 
 MOST = 4  # on this many weekdays or more it is an almost-every-night thing
@@ -100,11 +114,11 @@ def weekdays(history, week, title, venue):
     return [d for d in range(7) if sum(any(r[0] == d and name_key(r[2], r[1]) == k for r in history[w]) for w in weeks) >= 2]
 
 
-def split(rows, history, week, on_stage):
+def split(rows, history, week, on_stage, skip=None):
     """rows from nights() as (almost every night, {weekday: that day's own nights}). Theatre runs are left out: on_stage(e) says so."""
-    most, own, seen = [], {d: [] for d in range(7)}, set()
+    most, own, seen, skip = [], {d: [] for d in range(7)}, set(), left_out() if skip is None else skip
     for e in rows:
-        if on_stage(e):
+        if on_stage(e) or name_key(e["title"], e["venue"]) in skip:
             continue
         d, k = date.fromisoformat(e["date"]).weekday(), name_key(e["title"], e["venue"])
         days = sorted(set(weekdays(history, week, e["title"], e["venue"])) | {d})
@@ -144,13 +158,14 @@ def selftest():
     h = {}
     for wk, (mon, tue) in weeks:
         h = record(wk, [ev(mon, "Queens Monday")] + ([ev(tue, "Twice Tuesday")] if tue else []) + [ev(mon, "Happy Hour"), ev(mon, "Meeting", service=True)], path)
-    now = [ev("2026-12-28", "Queens Monday"), ev("2026-12-29", "Twice Tuesday"), ev("2026-12-30", "New Wednesday"),
+    now = [ev("2026-12-28", "Queens Monday New Year's Eve Party", start_time="20:00"), ev("2026-12-28", "Queens Monday"), ev("2026-12-29", "Twice Tuesday"), ev("2026-12-30", "New Wednesday"),
            ev("2026-12-28", "Happy Hour"), ev("2026-12-29", "Queens Monday")]
     got, n, need = nights(h, "2026-12-28", now)
     names = [(e["date"], e["title"]) for e in got]
     want = [("four weeks are looked at", (n, need) == (4, 3)),
             ("a night in all four weeks is on", ("2026-12-28", "Queens Monday") in names),
             ("a night in three of four is on", ("2026-12-29", "Twice Tuesday") in names),
+            ("a holiday party standing in for it is not", all("New Year" not in t for _, t in names)),
             ("a new night is not", all(t != "New Wednesday" for _, t in names)),
             ("another weekday does not count", ("2026-12-29", "Queens Monday") not in names),
             ("a happy hour is not a night", all(t != "Happy Hour" for _, t in names)),
@@ -166,6 +181,13 @@ def selftest():
              ("day words", [day_words(x) for x in ([0, 3, 4, 5, 6], range(7), [0, 1, 2, 3, 5, 6], [1, 4], [2])]
               == ["Thursday to Monday", "Every night", "Every night but Friday", "Tuesday and Friday", "Wednesday"]),
              ("day words in Spanish", [day_words(x, "es") for x in ([0, 1, 2, 3], range(7), [1, 4])] == ["De lunes a jueves", "Todas las noches", "Martes y viernes"])]
+    f = os.path.join(os.path.dirname(path), "f.json")
+    say = {"who": "Everyone", "cost": "Free", "arrive": "At nine", "name": "Drag"}
+    json.dump({"nights": [{"title": "Drag Show", "venue": "The Bar", "en": say, "es": say, "facts": [{"field": "cost", "gone": "2027-01-10"}, {"field": "who"}]}],
+               "skip": [{"title": "Drag Show", "venue": "The Bar"}]}, open(f, "w", encoding="utf-8"))
+    left = split(rows, hist, "2026-12-28", lambda e: False, left_out(f))[0]
+    want += [("a price its page no longer has is not printed", facts("en", f)[name_key("Drag Show", "The Bar")] == ("Everyone", "", "At nine", "Drag", "")),
+             ("what is not a night to walk into is left out", [e["title"] for e in left] == ["Hot Go-gos"])]
     for name, ok in want:
         print("ok  " if ok else "FAIL", name)
     print("every-week selftest: %d of %d right" % (sum(ok for _, ok in want), len(want)))

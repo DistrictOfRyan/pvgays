@@ -352,7 +352,7 @@ def master_index():
             continue
         AREA[e["name"]] = hood(e.get("neighborhood") or e.get("area") or "", e.get("address") or "")
         if e.get("kind") in PLACE_KINDS:
-            # "Diablos & Daddies (Diablitos Cantina)": the name in brackets is the same room under its other name
+            # "Name (Other Name)": the name in brackets is the same room under its other name
             alts = [a for a in re.findall(r"\(([^()]+)\)", e["name"])  # a business's other name, never a place it sits in
                     if re.search(r"(?i)\b(cantina|bar|club|cabaret|lounge|caf[eé]|restaurante?|sauna|disco|antro)\b", a)]
             for nm in {e["name"], e.get("venue_label") or "", e.get("short_name") or "", *alts}:
@@ -411,6 +411,11 @@ def venue_what(name):
     return _WHAT.get(name, "")
 
 
+# plain words that begin the names of unrelated places: "Jardin Cafe Lounge" once rated a hotel garden's film night a four, and a
+# library called Los Mangos rated the Mangos beach club (2026-12-30). A name that is only one of these has to match whole.
+PLAIN_NAMES = {"jardin", "jardines", "mangos", "casa", "playa", "plaza", "mercado", "terraza", "teatro", "villa", "isla", "luna"}
+
+
 def venue_match(venue, idx):
     k = vkey(venue)
     if len(k) < 4:
@@ -420,7 +425,7 @@ def venue_match(venue, idx):
         exact = mk == k
         # containment only when the shorter name STARTS the longer one ("apaches" -> "apaches martini"),
         # so a generic "adventures" can't borrow "walking adventures"' score
-        contained = len(k) >= 5 and len(mk) >= 5 and (mk.startswith(k + " ") or k.startswith(mk + " "))
+        contained = len(k) >= 5 and len(mk) >= 5 and min(k, mk, key=len) not in PLAIN_NAMES and (mk.startswith(k + " ") or k.startswith(mk + " "))
         if exact or (contained and how == "place"):
             cand = {"score": sc, "name": nm, "how": how}
             if best is None or (cand["how"] == "place", sc) > (best["how"] == "place", best["score"]):

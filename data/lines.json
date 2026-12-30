@@ -1,13 +1,33 @@
 {
+"14 th anniversary|spartacus sauna for men|22:00": {
+"en": "Free entry until 10 to toast 14 years in a freshly renovated sauna.",
+"es": "Entrada gratis hasta las 10 para brindar por 14 años en un sauna recién remodelado.",
+"src": "770f6c39f0"
+},
 "2x1 happy hour|mr flamingo|14:00": {
 "en": "Two-for-one drinks all afternoon into the evening at this open-air corner bar on Lázaro Cárdenas.",
 "es": "Dos por uno toda la tarde hasta la noche en este bar al aire libre en la esquina de Lázaro Cárdenas.",
 "src": "8679a6db25"
 },
+"300 mxn|eagle puerto vallarta|19:00": {
+"en": "300 MXN gets you in at the Eagle, where the night has a theme and the rooftop has a pickleball court.",
+"es": "300 MXN te abren la puerta en el Eagle, donde la noche tiene tema y la azotea tiene cancha de pickleball.",
+"src": "943034150d"
+},
+"322 trivia|whiskey kitchen|17:00": {
+"en": "Monday trivia from 5 to 6pm with food and drink offers. One happy hour to prove you know things.",
+"es": "Trivia los lunes de 5 a 6pm con ofertas de comida y bebida. Una hora feliz para demostrar que sí sabes.",
+"src": "933d660936"
+},
 "45 peso sliders|qulture|": {
 "en": "Sliders for 45 pesos at Qulture, where the courtyard comes with artists' studios and a circle bar.",
 "es": "Sliders a 45 pesos en Qulture, con estudios de artistas y bar circular en el patio.",
 "src": "3498e17d5c"
+},
+"5 wings|divas bar|20:00": {
+"en": "$5 wings at 8pm, then stay for the drag shows this pop bar runs daily.",
+"es": "Alas a $5 a las 8pm, y te quedas por los shows de drag que este bar tiene a diario.",
+"src": "0eb8d4b30b"
 },
 "8 ball pool tournament|el sonador|19:00": {
 "en": "Eight-ball, beers and real competition every Thursday at 7, $200 MXN to play.",
@@ -44,10 +64,25 @@
 "es": "Clásicos de Abba y un público listo para cantar, 757 pesos por un viaje a la época dorada del pop.",
 "src": "508bd4611a"
 },
+"absolutely divine the legendary live era of bette midler|coco cabaret|": {
+"en": "A tribute to Bette Midler's legendary live era, staged at Coco Cabaret.",
+"es": "Un tributo a la era en vivo de Bette Midler, en el escenario de Coco Cabaret.",
+"src": "24d9625ea9"
+},
 "absolutely divine the legendary live era of bette midler|coco cabaret|21:00": {
 "en": "Cate Elizabeth channels Bette Midler with the Harlettes and a live band. Divine, literally.",
 "es": "Cate Elizabeth se transforma en Bette Midler con las Harlettes y banda en vivo. Divina, literal.",
 "src": "41e03dd320"
+},
+"ada vox music speaks|coco cabaret|17:00": {
+"en": "Ada Vox brings the big voice to Music Speaks at 5pm, $757 MXN. Ballads and pop hits, belted.",
+"es": "Ada Vox trae su voz enorme a Music Speaks a las 5pm, $757 MXN. Baladas y pop a todo pulmón.",
+"src": "aed4b36fbe"
+},
+"adam vox|la catrina cantina|19:30": {
+"en": "Country open stage with Adam Vox at 7:30pm. Sing, dance, or just soak in the Texas.",
+"es": "Open stage de country con Adam Vox a las 7:30pm. Canta, baila o solo disfruta el ambiente tejano.",
+"src": "ff8660b9e5"
 },
 "adele tribute starring gloria fiona|coco cabaret|17:00": {
 "en": "Gloria Fiona channels Adele with a 9-piece band, $757 MXN. Hello from the front row.",
@@ -79,6 +114,16 @@
 "es": "Amy Armstrong se luce con guitarra y violín a las 7:30pm. Rock con cuerdas, quién lo diría.",
 "src": "0f76c973f6"
 },
+"amy armstrong heaven hell back again|nacho daddy|19:30": {
+"en": "Amy Armstrong and Mark Hartman on piano, every Saturday: music, laughs and real onstage chemistry.",
+"es": "Amy Armstrong y Mark Hartman al piano cada sábado: música, risas y química de verdad en el escenario.",
+"src": "284297d747"
+},
+"amy armstrong s pre new year s eve show|nacho daddy|19:00": {
+"en": "Amy Armstrong starts the countdown at 7pm, from $700 MXN. Early enough to still be somewhere else at midnight.",
+"es": "Amy Armstrong adelanta la cuenta regresiva a las 7pm, desde $700 MXN. Te da tiempo de estar en otro lado a medianoche.",
+"src": "74bb9ab602"
+},
 "amy winehouse forever starring patriz|the palm cabaret and bar|19:00": {
 "en": "Patriz channels Amy Winehouse in a live concert directed by Selena Luna.",
 "es": "Patriz revive a Amy Winehouse en concierto en vivo dirigido por Selena Luna.",
@@ -104,10 +149,20 @@
 "es": "Delilah Beaucoup revive a Annie Lennox y Eurythmics en vivo, $757 MXN.",
 "src": "f3771018d6"
 },
+"annual panty party|nacho daddy|14:00": {
+"en": "The annual panty party takes over the Tex-Mex spot. Pants off, nachos close behind.",
+"es": "La fiesta anual de calzones se apodera del lugar tex-mex. Sin pantalón, con nachos.",
+"src": "44701c3b75"
+},
 "arbeda quartet|social club pv|22:00": {
 "en": "The Arbeda Quartet at Social Club PV, 10pm, for a night of live music.",
 "es": "El Arbeda Quartet en Social Club PV, 10pm, para una noche de música en vivo.",
 "src": "eaf7873cb6"
+},
+"ariana grande tribute starring patriz|the palm cabaret and bar|21:00": {
+"en": "Patriz takes on Ariana Grande's big voice at 9pm. A tribute that goes straight for the high notes.",
+"es": "Patriz se echa encima la voz enorme de Ariana Grande a las 9pm. Un tributo que va directo a las notas altas.",
+"src": "bf7a15f2f5"
 },
 "arneda quartet jazz|garbo piano bar|": {
 "en": "Jazz at a piano bar pouring since 2002, so the room knows its way around a standard.",
@@ -139,6 +194,11 @@
 "es": "2x1 en alitas y 3x2 en cerveza de 8 a 9pm, y luego a ver qué trae Back in Time.",
 "src": "f2c00f315a"
 },
+"back together again amy armstrong and fernando gonzalez|nacho daddy|19:30": {
+"en": "Amy Armstrong and Fernando Gonzalez reunite for three shows, $757 MXN. Two singers, one stage, no excuses.",
+"es": "Amy Armstrong y Fernando Gonzalez se reúnen para tres shows, $757 MXN. Dos voces, un escenario, sin pretextos.",
+"src": "9acd51bbe1"
+},
 "bahia jazz trio|social club pv|21:00": {
 "en": "Bahia Jazz Trio at Social Club PV, 9pm. Jazz and a cocktail, no dress code drama.",
 "es": "Bahia Jazz Trio en Social Club PV, 9pm. Jazz y un trago, sin drama de vestimenta.",
@@ -163,6 +223,11 @@
 "en": "DJ Kiro Sama, cold cocktails and sand underfoot on Los Muertos Beach, 1 to 5.",
 "es": "DJ Kiro Sama, cocteles bien fríos y arena bajo los pies en Los Muertos, de 1 a 5.",
 "src": "1f5eb33912"
+},
+"bearadise monthly pool party|cheeky pool club|13:00": {
+"en": "Bearadise's monthly pool party at 1pm: men only, clothing-optional, with DJ, go-go bears and special entertainment. Ticketed.",
+"es": "La pool party mensual de Bearadise a la 1pm: solo hombres, clothing-optional, con DJ, go-go bears y entretenimiento especial. Con boleto.",
+"src": "2d5c1c0d21"
 },
 "beard group|vallarta gay community center|11:00": {
 "en": "Coffee and conversation with the Beard Group every Thursday at 11am, free at the Community Center.",
@@ -199,25 +264,60 @@
 "es": "Brunch con drag junto a la alberca por $63 a $73, para que la peluca siga impecable y tú también.",
 "src": "902247b0e3"
 },
+"bingo bitch karaoke retro dj night|onyx|19:00": {
+"en": "Bingo first, then karaoke, then a retro DJ. Three ways to embarrass yourself in one night, all at 7pm.",
+"es": "Primero bingo, luego karaoke y al final DJ retro. Tres formas de hacer el ridículo en una noche, desde las 7pm.",
+"src": "1e660896f4"
+},
+"bingo bitch|awaysis bar restaurant|19:00": {
+"en": "Bingo Bitch at 7pm: the bar for everyone gets a little competitive, and honestly, so do you.",
+"es": "Bingo Bitch a las 7pm: el bar para todos se pone competitivo, y tú también, ni lo niegues.",
+"src": "ef098d7c6d"
+},
+"bingo bitch|awaysis|15:00": {
+"en": "Bingo Bitch at 3, where the cards are cheap and the trash talk is free.",
+"es": "Bingo Bitch a las 3, donde el cartón es barato y la mala leche es gratis.",
+"src": "b384e82e72"
+},
 "bingo bitch|awaysis|19:00": {
 "en": "Bingo Bitch at 7pm. Same cards, sharper tongue.",
 "es": "Bingo Bitch a las 7pm. Los mismos cartones, lengua más filosa.",
 "src": "3477893194"
+},
+"bingo domingo drag bingo|jardin cafe lounge|17:00": {
+"en": "Drag bingo at 5pm in the garden lounge, where the coffee crowd turns into the game-night crowd.",
+"es": "Bingo con drags a las 5pm en el jardín, donde la clientela del café se vuelve la de juegos.",
+"src": "84467cd8e0"
+},
+"black party at industry|industry night club pv|23:00": {
+"en": "Friday of Industry's New Year's festival, with DJs Jesus Montanez and Luis Vazquez from 11pm.",
+"es": "El viernes del festival de Año Nuevo de Industry, con Jesus Montanez y Luis Vazquez desde las 11pm.",
+"src": "7bb66d1a01"
 },
 "board game club|playroom gamer cafe bar|16:00": {
 "en": "Board games at the gamer cafe, 4 to 7pm. Show up solo, leave with a rival.",
 "es": "Juegos de mesa en el gamer cafe, de 4 a 7pm. Llega solo, vete con un rival.",
 "src": "8f4d3eba36"
 },
+"board game club|playroom pv|16:00": {
+"en": "Board Game Club from 4 to 7pm: board games, specialty cocktails, and a sex-positive crowd.",
+"es": "Board Game Club de 4 a 7pm: juegos de mesa, cocteles de especialidad y ambiente sex-positive.",
+"src": "355ea8ef7c"
+},
 "boogie nights with joi carter|la catrina cantina|20:00": {
 "en": "Joi Carter hosts 90s dance and house all night. A throwback that keeps you moving.",
 "es": "Joi Carter con dance y house de los 90 toda la noche. Un viaje al pasado que no te deja quieto.",
 "src": "ae2bc1367c"
 },
+"boxing day minus the boxers festival grand finale|cheeky pool club|11:00": {
+"en": "The clothes come off at 11am for the festival finale, running to 6pm. VIP adds the NKD Pool Party.",
+"es": "A las 11am se quita la ropa para el gran final del festival, hasta las 6pm. El VIP suma el NKD Pool Party.",
+"src": "43c1690f3c"
+},
 "boys on fire villains|coco cabaret|19:00": {
-"en": "Male burlesque villains, sixth season, athletic and seductive. Dress like the bad guy.",
-"es": "Villanos del burlesque masculino, sexta temporada, atléticos y seductores. Ve de malo.",
-"src": "2d88a3530b"
+"en": "Season 6 goes wickedly villainous, and the male burlesque is still the hottest in town. From $700 MXN.",
+"es": "La temporada 6 llega con villanos, y el burlesque masculino sigue siendo el más candente de la ciudad. Desde $700 MXN.",
+"src": "b6fcd5637e"
 },
 "boys on fire villains|coco cabaret|21:00": {
 "en": "Male burlesque villains, sixth season, athletic and seductive. Dress like the bad guy.",
@@ -229,20 +329,55 @@
 "es": "Clásicos de Beatles y Coldplay reinventados en vivo por Branden & James.",
 "src": "5d8c1bf9d7"
 },
+"brenda gavino a voice piano spell|black mirror|18:00": {
+"en": "Brenda Gaviño sings with piano at this small music lounge for $400 MXN. A voice and a piano, no filler.",
+"es": "Brenda Gaviño canta con piano en este pequeño lounge por $400 MXN. Voz y piano, sin relleno.",
+"src": "cb651e8a1e"
+},
+"broadway american idol and star trek stars headline christmas wishes fundraiser|villa tita casitas|18:00": {
+"en": "Broadway, Idol and Star Trek names at 6pm for a children's charity, $2,000 MXN a head.",
+"es": "Voces de Broadway, Idol y Star Trek a las 6 por una causa infantil, $2,000 MXN por persona.",
+"src": "56b03216d7"
+},
 "bruce springsteen tribute starring mau jimenez|the palm cabaret and bar|17:00": {
 "en": "Mau Jiménez and live band bring Springsteen anthems, $757 MXN. Born to rock.",
 "es": "Mau Jiménez y banda en vivo traen los himnos de Springsteen, $757 MXN. Born to rock.",
 "src": "d16059c981"
+},
+"cards classic games meet up|playroom pv|16:00": {
+"en": "Cards and classic games at 4pm, with specialty cocktails to keep it lively.",
+"es": "Cartas y juegos clásicos a las 4pm, con cócteles de especialidad para animar.",
+"src": "b7f7aabce4"
 },
 "carlos santana the gipsy kings a tribute|act2pv|17:00": {
 "en": "Santana and Gipsy Kings riffs by Giorgio Rafael Morales, with a live band behind him.",
 "es": "Riffs de Santana y Gipsy Kings por Giorgio Rafael Morales, con banda en vivo detrás.",
 "src": "b05f850ccf"
 },
+"cartas drinks specials 50|playroom pv|18:00": {
+"en": "House cocktails at $80 to $110, then a beach toast and fireworks at 11:45pm on Basilio Badillo. Budget-friendly countdown.",
+"es": "Cócteles de la casa de $80 a $110, y brindis con fuegos artificiales a las 11:45pm en la playa Basilio Badillo.",
+"src": "4c24add393"
+},
+"cattriona winner of la mas draga|cc slaughter s|00:00": {
+"en": "Cattriona of La Más Draga season 6 at midnight, then DJ Brian Medina takes the floor.",
+"es": "Cattriona, ganadora de La Más Draga 6, a medianoche, y luego el DJ Brian Medina en la pista.",
+"src": "05d3e2f373"
+},
 "cecille you ask she delivers|the palm cabaret and bar|21:00": {
 "en": "Cecille takes your requests at 9pm, Starboys Dancers in tow, for $757 MXN.",
 "es": "Cecille toma tus peticiones a las 9pm, con los Starboys Dancers, por $757 MXN.",
 "src": "f129d41174"
+},
+"celebrate christmas|si senor beach|17:00": {
+"en": "Three courses by the sea on the 24th and 25th, $949 MXN per person, sand under the table.",
+"es": "Tres tiempos frente al mar el 24 y 25, $949 MXN por persona, con la arena bajo la mesa.",
+"src": "3d2bcc0b6b"
+},
+"celebrate new years in puerto vallarta an lgbtqia group trip in mexico|puerto vallarta jalisco mexico|15:00": {
+"en": "New Year's with a queer group trip, ocean sunsets and rooftop celebrations. Not just a vacation.",
+"es": "Año Nuevo con un grupo LGBTQIA+, atardeceres y fiestas en la azotea. No es solo un viaje.",
+"src": "419c2950d5"
 },
 "celebration of the legendary carlos santana|nacho daddy|19:30": {
 "en": "Mario Osuma plays the Santana songbook on Latin guitar at 7:30pm.",
@@ -254,15 +389,165 @@
 "es": "Mariana Vigueras renueva el cancionero de Céline en The Palm por $757 MXN.",
 "src": "bd108a281d"
 },
+"cellovoci music of the night|teatro vallarta|20:00": {
+"en": "CelloVoci, a live orchestra under Mark Hartman, and Sutton Lee Seymour as guest host, from $781 MXN.",
+"es": "CelloVoci, orquesta en vivo bajo Mark Hartman y Sutton Lee Seymour como anfitriona, desde $781 MXN.",
+"src": "5be8219e41"
+},
+"champagne dream|la chachalaca bar|20:00": {
+"en": "The gay video bar by the Los Muertos pier opens its New Year's party at 8pm. Rooftop views included.",
+"es": "El video bar gay junto al muelle de Los Muertos abre su fiesta de Año Nuevo a las 8pm. Con vista desde la terraza.",
+"src": "c98997af3e"
+},
+"chili dog day|tunnel bar pv|": {
+"en": "Sugarbaker's award-winning chili on hot dogs, served up at the sleek new cocktail bar. Chili on a dog is a food group.",
+"es": "El chile premiado de Sugarbaker sobre hot dogs, en el nuevo bar de cocteles. Chile con perro: un grupo alimenticio.",
+"src": "b4fb4dfb74"
+},
+"chris lopez holiday soul night|the palm cabaret and bar|21:00": {
+"en": "Soul, R&B and blues at 9pm with special guests, $757 MXN. Holiday feelings, properly sung.",
+"es": "Soul, R&B y blues a las 9pm con invitados especiales, $757 MXN. Espíritu navideño bien cantado.",
+"src": "3e1b9d0bbc"
+},
 "christmas at black mirror|black mirror|19:00": {
 "en": "Holiday entertainment at Black Mirror for $500 MXN. Leave the ordinary at the door.",
 "es": "Entretenimiento navideño en Black Mirror por $500 MXN. Deja lo ordinario en la puerta.",
 "src": "40326d7ec0"
 },
+"christmas brunch|jardin cafe lounge|11:00": {
+"en": "First Christmas Day brunch: all you can eat for 299 MXN, 2-for-1 mimosas and live music from 11:45.",
+"es": "Primer brunch de Navidad: todo lo que puedas comer por 299 MXN, mimosas 2x1 y música en vivo desde las 11:45.",
+"src": "4671cd1824"
+},
+"christmas day beer bust|eagle puerto vallarta|19:00": {
+"en": "Christmas beer bust from 7pm: 2-for-1 beers and free turkey sliders while they last, $100 at the door.",
+"es": "Beer bust navideño desde las 7pm: cervezas 2x1 y sliders de pavo gratis hasta agotar, $100 en la puerta.",
+"src": "5339ad10df"
+},
+"christmas day dinner 3 course menu by the sea 322 222 5225|la palapa|": {
+"en": "A three-course Christmas menu right on the beach, call ahead to sort it. Sand, sea and a proper dinner since 1959.",
+"es": "Menú navideño de tres tiempos frente al mar, llama antes para apartar. Arena, mar y cena formal desde 1959.",
+"src": "70224ab654"
+},
+"christmas day dinner 3 course menu by the sea 322 223 5568|el dorado|": {
+"en": "Three courses by the sea on Christmas Day, call ahead to arrange it. Beachfront since 1959, seafood and Mexican classics.",
+"es": "Tres tiempos junto al mar en Navidad, llama antes para coordinar. Frente a la playa desde 1959, mariscos y clásicos mexicanos.",
+"src": "81ac0123f8"
+},
+"christmas day dinner|oscar s|17:30": {
+"en": "Four courses, turkey or roast beef, $1,300, served 5:30 to 9:30pm on Christmas Day.",
+"es": "Cuatro tiempos, pavo o roast beef, $1,300, de 5:30 a 9:30pm el día de Navidad.",
+"src": "3d22f4d577"
+},
+"christmas day dinner|qulture|17:00": {
+"en": "Christmas dinner from $610, soup or salad then a main priced to match. Open seating, so no stress about the clock.",
+"es": "Cena navideña desde $610, sopa o ensalada y el plato fuerte a tu precio. Asientos libres, sin estrés con el reloj.",
+"src": "31e4b0635f"
+},
+"christmas day prix fixe dinner|the tryst courtyard|20:00": {
+"en": "A Christmas Day prix-fixe dinner at 8pm for $2,200. Book on OpenTable.",
+"es": "Cena de Navidad a precio fijo a las 8pm por $2,200. Reserva en OpenTable.",
+"src": "3e2585057c"
+},
+"christmas day rooftop party|eagle puerto vallarta|16:00": {
+"en": "Christmas Day jockstrap lunch then jockstrap pickleball on the roof. 200 MXN, free for members.",
+"es": "Comida de jockstrap en Navidad y luego pickleball de jockstrap en la terraza. 200 MXN, gratis para socios.",
+"src": "9d3a702e75"
+},
+"christmas dinner and drag|the top sky bar pv|19:30": {
+"en": "Cecille and The Top Queens perform while you eat Christmas dinner, $1,300 MXN each, adults only on the roof.",
+"es": "Cecille y The Top Queens actúan mientras cenas en Navidad, $1,300 MXN por persona, solo adultos en la terraza.",
+"src": "25bd1157f3"
+},
+"christmas dinner buffet sold out|bar frida restaurante|17:00": {
+"en": "The Christmas buffet is sold out, so save your appetite for the separate New Year's Day one.",
+"es": "El buffet de Navidad ya se agotó; guarda el apetito para el del Año Nuevo, que es aparte.",
+"src": "6bc76258cc"
+},
+"christmas dinner buffet|bar frida restaurante|17:00": {
+"en": "Turkey, glazed ham and all the sides in an all-inclusive buffet for $595 pesos. Reserve your time slot.",
+"es": "Pavo, jamón glaseado y todos los acompañantes en buffet todo incluido por $595 pesos. Aparta tu horario.",
+"src": "5964e4c294"
+},
+"christmas dinner|mismaloya grill|19:00": {
+"en": "Turkey, pork, mahi or filet from $559, with sittings at 4:45 and 7pm. A terrace south of town since 1995.",
+"es": "Pavo, cerdo, mahi o filete desde $559, con turnos a las 4:45 y 7pm. Terraza al sur de la ciudad desde 1995.",
+"src": "d95cd5298e"
+},
+"christmas dinner|quinta maria cortez beach hotel|17:00": {
+"en": "Christmas dinner at $125 per person, beachfront at La Ola inside Quinta María Cortés.",
+"es": "Cena de Navidad a $125 por persona, frente al mar en La Ola, dentro de Quinta María Cortés.",
+"src": "573291774f"
+},
+"christmas dinner|the swedes bar bistro|17:00": {
+"en": "Christmas dinner on the 24th and 25th, MX$895, by reservation only. Seasonal plates, festive night.",
+"es": "Cena de Navidad el 24 y 25, MX$895, solo con reservación. Platos de temporada y noche festiva.",
+"src": "0976bffb31"
+},
+"christmas eve dinner 3 course menu by the sea 322 222 5225|la palapa|": {
+"en": "A three-course Christmas Eve menu right by the sea, from a beachfront spot serving since 1959.",
+"es": "Menú de tres tiempos en Nochebuena frente al mar, en un lugar de playa que sirve desde 1959.",
+"src": "ea57f3bd20"
+},
+"christmas eve dinner 3 course menu by the sea 322 223 5568|el dorado|": {
+"en": "Three courses on Los Muertos Beach for Christmas Eve. Seafood and Mexican classics since 1959.",
+"es": "Tres tiempos en la playa Los Muertos para Nochebuena. Mariscos y clásicos mexicanos desde 1959.",
+"src": "a5893d9d42"
+},
+"christmas eve dinner 3 course menu or regular menu 322 223 4598|le bistro|": {
+"en": "Christmas Eve dinner with a three-course menu or the regular one. Call ahead to pick your path.",
+"es": "Cena de Nochebuena con menú de tres tiempos o el regular. Llama para elegir tu camino.",
+"src": "2cddc58635"
+},
+"christmas eve dinner under the stars|eagle puerto vallarta|18:00": {
+"en": "Rooftop dinner under the stars from 6pm, 500 MXN; after-dinner entry 100 MXN, no wristband.",
+"es": "Cena en la terraza bajo las estrellas desde las 6pm, 500 MXN; entrada después de cenar 100 MXN, sin pulsera.",
+"src": "104bed1e5d"
+},
+"christmas eve dinner|ik mixology|": {
+"en": "Three courses and a decorated table for $1,349 on Christmas Eve. Call ahead to sort your night.",
+"es": "Tres tiempos y mesa decorada por $1,349 en Nochebuena. Llama para apartar tu noche.",
+"src": "9e189689f5"
+},
+"christmas eve dinner|kaiser maximilian|18:00": {
+"en": "Three courses and live music for $1,299 on Christmas Eve. The bistro has been doing this since 1995.",
+"es": "Tres tiempos y música en vivo por $1,299 en Nochebuena. El bistro lleva en esto desde 1995.",
+"src": "770426de46"
+},
+"christmas eve dinner|oscar s|17:30": {
+"en": "Christmas Eve dinner from 5:30 to 9:30pm, $1,300: four courses, turkey or roast beef.",
+"es": "Cena de Nochebuena de 5:30 a 9:30pm, $1,300: cuatro tiempos, pavo o roast beef.",
+"src": "8b5b90af8b"
+},
+"christmas eve dinner|qulture|16:00": {
+"en": "Christmas Eve dinner from 4pm, from $610: soup or salad, main, dessert, open seating.",
+"es": "Cena de Nochebuena desde las 4pm, desde $610: sopa o ensalada, plato fuerte y postre, sin reserva de mesa.",
+"src": "8cc676d1cc"
+},
+"christmas in mexico|black mirror|18:00": {
+"en": "Christmas in Mexico at 6pm, $1,000 MXN: flavors, music and traditions in a small live music lounge.",
+"es": "Christmas in Mexico a las 6pm, $1,000 MXN: sabores, música y tradiciones en un lounge íntimo de música en vivo.",
+"src": "e9df6673d2"
+},
+"christmas karaoke|awaysis bar restaurant|19:00": {
+"en": "Christmas karaoke with free eggnog and candy canes, plus a call for someone to lead The Twelve Days of Christmas.",
+"es": "Karaoke navideño con eggnog y bastones de caramelo gratis, y buscan a alguien que arranque The Twelve Days of Christmas.",
+"src": "8920d86c6c"
+},
+"christmas karaoke|awaysis|19:00": {
+"en": "Christmas karaoke at 7pm. Fa la la, or however you belt it out.",
+"es": "Karaoke navideño a las 7pm. Fa la la, o como te salga el grito.",
+"src": "3d7772ba37"
+},
 "christmas pool party tummy tuesday|cheeky pool club|15:00": {
 "en": "Go-go bears, a live DJ and Santa hats welcome at the Christmas pool party.",
 "es": "Osos go-go, DJ en vivo y gorros de Santa bienvenidos en la fiesta navideña en la alberca.",
 "src": "2b55dbf404"
+},
+"christmas special treats|the banana factory|21:00": {
+"en": "Christmas gets naughty and steamy at 9pm with a special show. Drag, go-go and karaoke under one roof.",
+"es": "La Navidad se pone traviesa y caliente a las 9pm con show especial. Drag, go-go y karaoke bajo un mismo techo.",
+"src": "28c9911fb8"
 },
 "christmas wishes fundraiser at villa tita|villa tita casitas|18:00": {
 "en": "A little Broadway, a little Hollywood, and holiday cheer for local kids.",
@@ -289,6 +574,11 @@
 "es": "Un espectáculo acuático de Cirque de 85 minutos en Nuevo Vallarta, con cena opcional.",
 "src": "114c1c9546"
 },
+"clase de espanol con angel davish|playroom pv|16:00": {
+"en": "Spanish class with Angel Davish at 4pm. Come practice, the bar has cocktails and board games too.",
+"es": "Clase de español con Angel Davish a las 4pm. Ven a practicar; el bar también tiene cócteles y juegos de mesa.",
+"src": "6814c14a36"
+},
 "clothing optional 60 pink drinks|cheeky pool club|": {
 "en": "Clothing optional, and pink drinks for $60. The dress code is basically a suggestion.",
 "es": "Sin ropa obligatoria y bebidas rosas a $60. El código de vestimenta es más bien una sugerencia.",
@@ -298,6 +588,16 @@
 "en": "Clothing optional at the pool club. Pack light, or don't pack much at all.",
 "es": "Ropa opcional en el pool club. Empaca ligero, o casi nada.",
 "src": "84a6cc8793"
+},
+"club de tejido|playroom pv|14:00": {
+"en": "Knitting club at 2pm, with specialty cocktails and board games on hand.",
+"es": "Club de tejido a las 2pm, con cócteles de especialidad y juegos de mesa.",
+"src": "9bd4495708"
+},
+"coco montrese|la catrina cantina|21:30": {
+"en": "CoCo Montrese takes over Open Mic, and there's no cover.",
+"es": "CoCo Montrese se adueña del Open Mic, y sin cover.",
+"src": "5e09a18577"
 },
 "coco s in control the janet jackson experience|coco cabaret|21:00": {
 "en": "Coco Montrese channels Janet Jackson at 9pm for $757 MXN. Dance routines and surprises included.",
@@ -329,15 +629,55 @@
 "es": "Armonías en loop con piano, guitarra y percusión por $649 MXN. Éxitos navideños, pero con onda.",
 "src": "b475590f21"
 },
+"copacabana a night of barry manilow starring nick rogers|the palm cabaret and bar|19:00": {
+"en": "Nick Rogers sings Barry Manilow at 7pm, $757 MXN. You know every word, so just admit it.",
+"es": "Nick Rogers canta a Barry Manilow a las 7pm, $757 MXN. Te sabes todas las letras, admítelo.",
+"src": "4f51d97ccd"
+},
 "cosmosis tromba vetusta live|elixir mixology bar|20:00": {
 "en": "Costa Rican duo Tromba Vetusta mix tango, bolero and swing with theater.",
 "es": "El dúo costarricense Tromba Vetusta mezcla tango, bolero y swing con teatro.",
 "src": "4d69611be2"
 },
+"countdown and fireworks on the boardwalk free|malecon|": {
+"en": "Midnight countdown and fireworks on the boardwalk, free. The whole city in one place at one time.",
+"es": "Cuenta regresiva y fuegos artificiales a medianoche en el malecón, gratis. Toda la ciudad en un solo lugar.",
+"src": "dc1f447f05"
+},
+"countdown and fireworks on the boardwalk free|malecon|19:30": {
+"en": "Live music, dancing and bay-wide fireworks at midnight on the Malecon. Free, and packed, so arrive early.",
+"es": "Música en vivo, baile y fuegos artificiales a medianoche en el Malecón. Gratis y llenísimo, llega temprano.",
+"src": "e59a8817c3"
+},
+"countess cabaret luann de lesseps|the tryst puerto vallarta|20:00": {
+"en": "Countess Luann does dinner and a show in The Courtyard at 8pm, $3,300 MXN with dinner. Then she hosts the rooftop.",
+"es": "Cena y show con Countess Luann en The Courtyard a las 8pm, $3,300 MXN. Luego anima la fiesta de la azotea.",
+"src": "61ce7b3197"
+},
+"country line dancing|la catrina cantina|17:00": {
+"en": "Depris teaches country line dancing at 5pm, boots optional but strongly encouraged.",
+"es": "Depris da clase de country line dancing a las 5pm: las botas son opcionales, pero muy recomendadas.",
+"src": "55fa381a77"
+},
+"cowboy fantasy night|the banana factory|21:00": {
+"en": "Cowboy style at 9pm, with karaoke, drag and go-go dancers already in the house.",
+"es": "Noche vaquera desde las 9pm, con karaoke, drag y go-go dancers ya en la casa.",
+"src": "02f661baf0"
+},
+"cowboy night at banana factory showtunes pop sing a long at garbo|garbo piano bar|22:00": {
+"en": "Showtunes, pop and a sing-a-long at 10pm, the kind of night where the whole bar joins in.",
+"es": "Showtunes, pop y sing-a-long a las 10pm, de esas noches en que todo el bar canta contigo.",
+"src": "f41d02e227"
+},
 "crazy senoritas surviving|luna lounge|18:30": {
 "en": "Drag comedy with big songs, costumes and audience interaction, back for a Surviving 2026 season.",
 "es": "Comedia drag con canciones, vestuarios e interacción con el público, de regreso con la temporada Surviving 2026.",
 "src": "0ae71fab3a"
+},
+"cribbage|awaysis|12:00": {
+"en": "Cribbage at noon. Yes, cards before lunch, and honestly, why not.",
+"es": "Cribbage al mediodía. Sí, cartas antes de comer, y la verdad, ¿por qué no?",
+"src": "6f4ec71b58"
 },
 "cuates lgbtq sunset yacht cruise|cuates lgbtq sunset yacht cruise|17:00": {
 "en": "Twelve guests, a 48-foot yacht, open bar and bites at sunset. $159 USD, and the twelve go fast.",
@@ -359,15 +699,30 @@
 "es": "Noche de cuero de 6pm a 2am, y el Dark Room abierto todo el tiempo. Ponte el atuendo.",
 "src": "cff9211e36"
 },
+"d d one shot|playroom pv|16:30": {
+"en": "A whole D&D adventure in one afternoon, 4:30pm, six seats, $150 with $50 back for food or drink.",
+"es": "Una aventura completa de D&D en una tarde, 4:30pm, seis lugares, $150 con $50 para comida o bebida.",
+"src": "4f88bff87f"
+},
 "daddy s house|eagle puerto vallarta|21:00": {
 "en": "Over 45? Your first drink is on the house at this leather bar's daddy night.",
 "es": "¿Más de 45? La primera copa va por cuenta de la casa en la noche de daddies de este bar leather.",
 "src": "e780387551"
 },
+"daddy s night|studs bear leather bar|20:00": {
+"en": "Sunday belongs to the daddies and the men who like them, at the men-only bear and leather bar. Happy hour 3 to 8pm.",
+"es": "El domingo es de los daddies y de quienes gustan de ellos, en el bar bear y leather solo para hombres. Happy hour de 3 a 8pm.",
+"src": "0c8242e532"
+},
 "danza folklorica|botanical gardens pv|14:00": {
 "en": "Folkloric dance in the botanical garden, 2pm. Music and color in one of Vallarta's prettiest settings.",
 "es": "Danza folklórica en el jardín botánico, 2pm. Música y color en uno de los rincones más lindos de Vallarta.",
 "src": "643febcb08"
+},
+"dark room always open|diablitos cantina|18:00": {
+"en": "The Dark Room stays open 6pm to 2am. Some doors you just walk through.",
+"es": "El Dark Room abre de 6pm a 2am. Hay puertas que se cruzan sin pensarlo.",
+"src": "ade2b5056f"
 },
 "dark room open|diablitos cantina|18:00": {
 "en": "The dark room opens at 6pm and runs till 2am at this bear cantina. What happens there stays there.",
@@ -379,10 +734,20 @@
 "es": "Delilah Beaucoup canta jazz y blues clásicos con trío, 5pm en Nacho Daddy.",
 "src": "47af6a750c"
 },
+"diana villamonte luis villanueva|la catrina cantina|18:30": {
+"en": "Diana Villamonte and Luis Villanueva share the stage at 6:30pm. Two voices, one cantina, zero reason to stay home.",
+"es": "Diana Villamonte y Luis Villanueva comparten escenario a las 6:30pm. Dos voces, una cantina, cero pretextos para quedarse en casa.",
+"src": "14f6c3bb46"
+},
 "diana villamonte|la catrina cantina|18:30": {
 "en": "Diana Villamonte brings R&B, soul and powerhouse vocals. Clear your throat, she'll make you want to sing along.",
 "es": "Diana Villamonte trae R&B, soul y voz de potencia. Aclara la garganta, vas a querer cantar con ella.",
 "src": "5588ab1c43"
+},
+"diana villamonte|la catrina cantina|21:00": {
+"en": "Open mic hosted by Diana Villamonte at 9pm. Grab the mic or cheer on whoever does.",
+"es": "Open mic con Diana Villamonte a las 9pm. Agarra el micrófono o apoya a quien se anime.",
+"src": "3f9e1ed2ed"
 },
 "dirty bitches nightly drag show|blue chairs|20:00": {
 "en": "Free nightly drag and comedy on the rooftop stage at Blue Chairs.",
@@ -394,10 +759,35 @@
 "es": "Drag y comedia gratis en la azotea a las 8pm. Tu cartera puede quedarse en casa.",
 "src": "f76340484f"
 },
+"diselo a la drag|la catrina cantina|23:00": {
+"en": "Air the dirty laundry, shake off the wig and let the tequila flow at 11pm. Drama, laughter and Juan Gabriel hits.",
+"es": "Saca los trapitos al sol, suéltate la peluca y deja correr el tequila a las 11pm. Drama, risas y éxitos de Juan Gabriel.",
+"src": "a56acd7771"
+},
 "diva 3 times a broad|the palm cabaret and bar|19:00": {
 "en": "Delta Miles, Qya Cristál and Roxy Pops sing live in a fourth-season drag romp, 7pm, $757 MXN.",
 "es": "Delta Miles, Qya Cristál y Roxy Pops cantan en vivo en su cuarta temporada drag, 7pm, 757 MXN.",
 "src": "4f347e50d0"
+},
+"diva s posada|divas bar|20:00": {
+"en": "Diva's Posada at 8pm with $5 wings. Cheap eats and drag, a solid combo.",
+"es": "Diva's Posada a las 8pm con alitas a $5. Comida barata y drag, buena combinación.",
+"src": "84afc6257c"
+},
+"divine a bette midler live experience|act2pv|": {
+"en": "Bette Midler, live and loud in a proper theater complex. The Divine Miss M deserves the spotlight.",
+"es": "Bette Midler en vivo en un complejo de teatro de verdad. La Divine Miss M se merece el escenario.",
+"src": "669d591d52"
+},
+"dj cardov|el sonador|22:00": {
+"en": "DJ Cardov takes over at 10pm, part of El Soñador's Thursday-to-Sunday run. Drinks, beats, friends, repeat.",
+"es": "DJ Cardov se apodera de la consola a las 10pm, dentro de las noches de jueves a domingo en El Soñador. Tragos, música, amigos, y otra vez.",
+"src": "c9cf7e2236"
+},
+"dj oscar rubio|el sonador|22:00": {
+"en": "DJ Oscar Rubio works the decks from 10pm, Thursday through Sunday. Drinks in hand, feet moving.",
+"es": "DJ Oscar Rubio pone la música desde las 10pm, de jueves a domingo. Trago en mano y a bailar.",
+"src": "22df7d4095"
 },
 "dj pool parties mantamar beach club|mantamar beach club|11:00": {
 "en": "Mantamar's DJ pool parties run Friday through Sunday from 11am. Adults only, infinity pool, go.",
@@ -409,20 +799,70 @@
 "es": "Fiestas de DJ en alberca viernes, sábado y domingo en beach club solo adultos con alberca infinita.",
 "src": "82a5ba5ba2"
 },
+"dj yaver clash|el sonador|22:00": {
+"en": "DJ Yaver Clash takes the decks at 10pm, so the weekend starts Thursday and doesn't quit till Sunday.",
+"es": "DJ Yaver Clash prende la consola a las 10pm: el fin empieza el jueves y aguanta hasta el domingo.",
+"src": "a3b8accce1"
+},
+"dnd mesa en espanol|playroom pv|16:30": {
+"en": "A Dungeons & Dragons table played entirely in Spanish, with board games and cocktails on hand.",
+"es": "Mesa de Dungeons & Dragons en español, con juegos de mesa y cócteles a la mano.",
+"src": "69b2a4ae13"
+},
+"doggie fashion show|whiskey kitchen|16:00": {
+"en": "Dogs in Christmas outfits at 4, all for Sula Society. Cute with a purpose.",
+"es": "Perros en traje navideño a las 4, todo para Sula Society. Tierno y con causa.",
+"src": "6f01df7733"
+},
+"don t cry for me argentina|coco cabaret|17:00": {
+"en": "Big live vocals, dramatic choreography and a full stage ensemble. $757 MXN.",
+"es": "Voces en vivo potentes, coreografía dramática y ensamble completo en escena. $757 MXN.",
+"src": "2b60b7df0c"
+},
+"draft night lgbtq magic|playroom pv|19:00": {
+"en": "Draft Night at 7pm: $450 gets you 3 packs, $400 for WhatsApp group members. Collector Booster for the winner.",
+"es": "Draft Night a las 7pm: $450 incluye 3 sobres, $400 para miembros del grupo de WhatsApp. Collector Booster al ganador.",
+"src": "2a1b08ee84"
+},
+"drag karaoke with velocity metropolis|bar frida restaurante|21:00": {
+"en": "Velocity Metropolis hosts drag karaoke from 9 to 11 PM. Grab the mic and let the queen judge you kindly.",
+"es": "Velocity Metropolis conduce karaoke con drag de 9 a 11 PM. Toma el micrófono y deja que la reina te juzgue con cariño.",
+"src": "d5a514b7dc"
+},
+"drag shows at la noche puerto vallarta|la noche|21:00": {
+"en": "Three drag shows from 9pm with go-go boys between sets, no cover, 18+. Three floors and 25+ martinis upstairs.",
+"es": "Tres shows de drag desde las 9pm con go-go boys entre sets, sin cover, 18+. Tres pisos y más de 25 martinis.",
+"src": "2a38b945fe"
+},
 "drag shows at the top sky bar|the top sky bar pv|20:00": {
 "en": "Drag up on the rooftop, adults only, sunset and DJs included. Dress for the altitude.",
 "es": "Drag en la azotea, solo adultos, con atardecer y DJs. Vístete para la altura.",
 "src": "480d026825"
+},
+"drag shows|the top sky bar pv|19:30": {
+"en": "The Top's queens take the Almar Resort rooftop at 7:30pm, Thursday to Saturday.",
+"es": "Las reinas de The Top se suben a la azotea del Almar Resort a las 7:30pm, de jueves a sábado.",
+"src": "f0f999a741"
 },
 "drag shows|the top sky bar pv|20:00": {
 "en": "Rooftop drag at 8pm, adults only, with sunset and DJs doing the rest.",
 "es": "Drag en la azotea a las 8pm, solo adultos, con atardecer y DJs poniendo el resto.",
 "src": "ebabf6e1e6"
 },
+"drag show|divas bar|21:00": {
+"en": "A drag show at 9pm in a bar wallpapered with classic movie posters. Camp from the door.",
+"es": "Drag show a las 9pm en un bar tapizado con pósters de cine clásico. Camp desde la entrada.",
+"src": "1d76a76884"
+},
 "drawing class|eagle puerto vallarta|19:00": {
 "en": "Nude models, paper and pencils provided, all levels, 300 MXN with Hector Belloc.",
 "es": "Modelos desnudos, papel y lápiz incluidos, todos los niveles, 300 MXN con Hector Belloc.",
 "src": "b6789eaac0"
+},
+"drawing class|eagle puerto vallarta|20:00": {
+"en": "Nude models, paper and pencils provided, all levels welcome. 300 MXN with Aldo at 8pm.",
+"es": "Modelos desnudos, papel y lápiz incluidos, todos los niveles. 300 MXN con Aldo a las 8pm.",
+"src": "1060783f84"
 },
 "drawing for beginners|vallarta gay community center|18:30": {
 "en": "Unleash your inner artist at this free drawing class for beginners.",
@@ -444,10 +884,25 @@
 "es": "Dungeons and Dragons a las 4:30, y jugar te gana una bebida. Tira los dados y gánate el trago.",
 "src": "4c0a49d717"
 },
+"dungeons dragons w keith|playroom pv|16:30": {
+"en": "Dungeons & Dragons with Keith at 4:30pm, board games and cocktails in the same room.",
+"es": "Dungeons & Dragons con Keith a las 4:30pm, juegos de mesa y cócteles en el mismo lugar.",
+"src": "f79dcf78be"
+},
 "el tuito walk|act2pv|08:45": {
 "en": "Sunday walk to El Tuito, meet outside Act2PV at 8:45am.",
 "es": "Caminata dominical a El Tuito, nos vemos afuera de Act2PV a las 8:45am.",
 "src": "e0285d448e"
+},
+"elf watch party|cheeky lounge|19:00": {
+"en": "Elf at 7 with free popcorn and cocktails. Sing along, nobody's judging.",
+"es": "Elf a las 7 con palomitas gratis y cócteles. Canta a todo pulmón, nadie juzga.",
+"src": "001f307a61"
+},
+"elixir mixology lab with joi carter|elixir mixology bar|20:00": {
+"en": "Joi Carter runs the mixology lab at 8 in a bar that's a safe space for women.",
+"es": "Joi Carter dirige el laboratorio de mixología a las 8 en un bar seguro para mujeres.",
+"src": "302dbb1e72"
 },
 "english for beginners|vallarta gay community center|17:00": {
 "en": "English for Beginners at the Vallarta Gay + Community Center, 5pm. Free start, no shame.",
@@ -459,6 +914,26 @@
 "es": "Epic Tuesday en Playroom Gamer Cafe and Bar, 9pm. Juegos, tragos y una razón para salir de casa.",
 "src": "83042cfccb"
 },
+"epic tuesday|playroom pv|21:00": {
+"en": "Board games and cocktails at 9pm: a Tuesday that finally earns its name.",
+"es": "Juegos de mesa y cocteles a las 9pm: un martes que por fin hace honor a su nombre.",
+"src": "ead1dea927"
+},
+"every saturday|olas atlas|09:00": {
+"en": "Saturdays from 9am to 2pm at Olas Atlas. Block out the morning.",
+"es": "Sábados de 9am a 2pm en Olas Atlas. Aparta la mañana.",
+"src": "f12c4c8130"
+},
+"fado with ale matus and dabit azofeifa|nacho daddy|17:00": {
+"en": "Fado with Tromba Vetusta, first Sunday of the month at 5pm. Intimate and acoustic, Portugal in the room.",
+"es": "Fado con Tromba Vetusta, primer domingo del mes a las 5pm. Íntimo y acústico, Portugal en la sala.",
+"src": "5b8aa81986"
+},
+"fado|nacho daddy|17:00": {
+"en": "Tromba Vetusta brings Portugal's traditional fado to the room, acoustic and intimate, first Sunday at 5pm.",
+"es": "Tromba Vetusta trae el fado tradicional de Portugal, acústico e íntimo, primer domingo a las 5pm.",
+"src": "3490de611b"
+},
 "fantasia epica|playroom gamer cafe bar|20:00": {
 "en": "Fantasia Epica at Playroom Gamer Cafe & Bar, 8pm.",
 "es": "Fantasia Epica en Playroom Gamer Cafe & Bar, 8pm.",
@@ -469,10 +944,40 @@
 "es": "Llega en gear a las 9pm y tu primera bebida va gratis. Vístete de rigor y ahorra unos pesos.",
 "src": "44734d161e"
 },
+"first saturday of drag show with mia starr|cc slaughter s|": {
+"en": "Mia Starr from Drag Race season 18 hits the midnight show, then DJ Pavbloibarra takes over the floor.",
+"es": "Mia Starr de Drag Race temporada 18 en el show de medianoche, y luego DJ Pavbloibarra prende la pista.",
+"src": "b7ea658bec"
+},
+"first saturday of drag show with mia starr|cc slaughter s|00:00": {
+"en": "Mia Starr from RuPaul's Drag Race season 18 at midnight, then DJ Pavbloibarra on the floor.",
+"es": "Mia Starr de RuPaul's Drag Race temporada 18 a medianoche, y luego el DJ Pavbloibarra en la pista.",
+"src": "f7a52acafb"
+},
+"fleetwood mac the eagles tribute show|the palm cabaret and bar|17:00": {
+"en": "Fleetwood Mac and The Eagles tribute at 5pm, $757 MXN. Classic rock, live and loud.",
+"es": "Tributo a Fleetwood Mac y The Eagles a las 5pm, $757 MXN. Rock clásico en vivo y con fuerza.",
+"src": "e39d1309c2"
+},
+"flogging demonstration with leather dave|eagle puerto vallarta|20:00": {
+"en": "Leather Dave gives a flogging demo at 8pm. Watch, learn, or just admire the technique.",
+"es": "Leather Dave da una demo de flogging a las 8pm. Mira, aprende o solo admira la técnica.",
+"src": "79e4251abc"
+},
+"forbidden fruit feather|casa cupula|15:00": {
+"en": "Men only, clothing optional, 3 to 8 PM: the closing splash of the New Year's in Paradise festival.",
+"es": "Solo hombres, sin ropa obligatoria, de 3 a 8 PM: el cierre del festival New Year's in Paradise.",
+"src": "90981dc17a"
+},
 "forever in blue jeans neil diamond the tribute|coco cabaret|17:00": {
 "en": "Neil Diamond's legacy gets the tribute treatment at Coco Cabaret, 5pm.",
 "es": "El legado de Neil Diamond tiene su tributo en Coco Cabaret, 5pm.",
 "src": "7f40ea1712"
+},
+"four fantastic tenors|la catrina cantina|17:00": {
+"en": "Four tenors, one stage, 5pm. Powerful voices and timeless songs, no filler.",
+"es": "Cuatro tenores en un escenario a las 5pm. Voces potentes y canciones de siempre, sin relleno.",
+"src": "f9b26e9aaf"
 },
 "four hours of happy extended happy hour|la chachalaca bar|17:00": {
 "en": "Four hours of 2x1 drinks from 5 to 9pm, then local talent takes the rooftop.",
@@ -498,6 +1003,11 @@
 "en": "Roy Cruz channels Freddie at The Palm from $700 MXN, live voice and all.",
 "es": "Roy Cruz canaliza a Freddie en The Palm desde $700 MXN, con voz en vivo y todo.",
 "src": "cb44e0d094"
+},
+"free drawing class|vallarta gay community center|18:30": {
+"en": "Free drawing class at the community center, donation optional. Show up and sketch, no talent required.",
+"es": "Clase de dibujo gratis en el centro comunitario, donación voluntaria. Llega y dibuja, sin presión.",
+"src": "9635be23d6"
 },
 "free rapid tests|vallarta gay community center|10:00": {
 "en": "Free rapid tests for HIV, syphilis and hepatitis B and C. No appointment needed.",
@@ -539,6 +1049,11 @@
 "es": "Noche de Jockstrap en STUDS de 9pm a 3am. Tres pisos de música y ambiente de bar bear.",
 "src": "5ae7545263"
 },
+"friday special|apaches|16:00": {
+"en": "Tequila Sunrise at a special price and tequila shots from 4 to 7pm. Olas Altas starts the weekend early.",
+"es": "Tequila Sunrise a precio especial y shots de tequila de 4 a 7pm. Olas Altas arranca el fin de semana temprano.",
+"src": "2776065dba"
+},
 "gaga a confession starring maru prado|the palm cabaret and bar|21:00": {
 "en": "Maru Prado does Gaga at 9pm for $757 MXN: vocals, costumes, choreography.",
 "es": "Maru Prado hace a Gaga a las 9pm por $757 MXN: voz, vestuario, coreografía.",
@@ -554,6 +1069,11 @@
 "es": "Cada martes a las 4 un juego nuevo en el centro comunitario. Llega tímido, sal con rivales.",
 "src": "c9a81167bf"
 },
+"game on with christian wheel of fortune|la catrina cantina|16:30": {
+"en": "Free Friday game night at La Catrina Cantina: Wheel of Fortune, teams of four, prizes on the line.",
+"es": "Noche de juegos gratis el viernes en La Catrina Cantina: Wheel of Fortune, equipos de cuatro y premios.",
+"src": "e1dbf21870"
+},
 "garth the ultimate concert experience|coco cabaret|17:00": {
 "en": "Brad Mallett and an all-star cast do Garth for $757 MXN, harmonies and all.",
 "es": "Brad Mallett y un elenco de lujo hacen a Garth por $757 MXN, armonías incluidas.",
@@ -564,15 +1084,35 @@
 "es": "El slang gay que de verdad necesitas para sobrevivir PV, en el Eagle. Ya hay clase.",
 "src": "98438fe24f"
 },
+"gay men 50 group|vallarta gay center|16:00": {
+"en": "Gay men 50+ meet at 4pm at the Vallarta Gay+ Center.",
+"es": "Hombres gay 50+ se reúnen a las 4pm en el Vallarta Gay+ Center.",
+"src": "366ec875fb"
+},
 "gay men 50 group|vallarta gay community center|16:00": {
 "en": "A safe, inclusive afternoon of conversation and support for gay men 50 and over.",
 "es": "Una tarde segura e inclusiva de conversación y apoyo para hombres gay de 50 años en adelante.",
 "src": "e72d7f7ce3"
 },
+"gay mixer at 888 connection well|888 connection wellness|18:00": {
+"en": "Gay+ Mixer at 6 with free appetizers, raffles and drinks from 80 pesos.",
+"es": "Gay+ Mixer a las 6 con botanas gratis, rifas y bebidas desde 80 pesos.",
+"src": "c7b38c6f85"
+},
 "gay mixer at the connie|the connie|17:00": {
 "en": "First look at The Connie, the new private club in Amapas, with drinks and a pool.",
 "es": "Primer vistazo a The Connie, el nuevo club privado en Amapas, con bebidas y alberca.",
 "src": "36ee8011f9"
+},
+"gay mixer pool club|casa cupula|18:00": {
+"en": "A holiday season mixer with drinks and conversation at Pool Club, Tuesday Dec. 22, 6 to 8pm. Come say hi.",
+"es": "Mixer de temporada con drinks y conversación en Pool Club, martes 22 de dic., de 6 a 8pm. Ven a saludar.",
+"src": "461ad7b7ab"
+},
+"gay mixer|cheeky lounge|18:00": {
+"en": "Free drinks-and-talk mixer at 6pm, the last one of the year. New friends, zero cover.",
+"es": "Mixer gratis a las 6pm, el último del año: drinks, plática y caras nuevas sin cover.",
+"src": "19b4caefc9"
 },
 "gay mixer|the connie|17:00": {
 "en": "First look at The Connie, a new private club in Amapas, at the Dec 15 mixer.",
@@ -589,10 +1129,30 @@
 "es": "Tacos, tequila y las tentaciones de la ciudad a las 8:30pm. Un recorrido gay para curiosos.",
 "src": "66540d2de8"
 },
+"gaymer night card games|playroom pv|20:00": {
+"en": "Card games at 8pm in a bar with board games and specialty cocktails. Shy? This is your crowd.",
+"es": "Juegos de cartas a las 8pm en un bar con juegos de mesa y cócteles. ¿Tímido? Esta es tu gente.",
+"src": "ea14dcd167"
+},
 "gaymer nights|playroom gamer cafe bar|20:00": {
 "en": "Gaymer Nights at 8pm in a gamer cafe and bar. Finally, a place where shy guys can blame the controller.",
 "es": "Gaymer Nights a las 8pm en un café bar gamer. Por fin, un lugar donde los tímidos culpan al control.",
 "src": "7579b3747a"
+},
+"gaymer nights|playroom pv|20:00": {
+"en": "Board games and specialty cocktails at 8pm: flirting over a dice roll is a valid strategy.",
+"es": "Juegos de mesa y cocteles de especialidad a las 8pm: coquetear entre dados es estrategia válida.",
+"src": "5025c61eff"
+},
+"gloria fiona and ivm live rock|captain don s|15:00": {
+"en": "Gloria Fiona and IVM play rock at 3pm. A Wednesday afternoon with guitars beats a nap.",
+"es": "Gloria Fiona y IVM tocan rock a las 3pm. Un miércoles con guitarras le gana a la siesta.",
+"src": "9df9316eb8"
+},
+"gloria fiona live|black mirror|18:00": {
+"en": "Gloria Fiona live at 6pm, $400 MXN, in a small lounge built for exactly this.",
+"es": "Gloria Fiona en vivo a las 6pm, $400 MXN, en un lounge pequeño hecho justo para esto.",
+"src": "411907d6e8"
 },
 "gloria fiona|la catrina cantina|17:00": {
 "en": "Gloria Fiona sings ballads to country and rock at La Catrina Cantina, 5pm, free entry.",
@@ -604,15 +1164,30 @@
 "es": "Tres tandas de go-go, sin cover, 18+. Ve midiendo tu ritmo.",
 "src": "beefbfce00"
 },
+"go go s|cc slaughters|12:00": {
+"en": "Go-go's at noon. Yes, noon. The dancers start before your brunch does.",
+"es": "Go-go's al mediodía. Sí, mediodía. Los bailarines empiezan antes que tu brunch.",
+"src": "f30d634aed"
+},
 "gogos show|paco s ranch|23:00": {
 "en": "Nightly go-go show from 11pm at the oldest gay club in town.",
 "es": "Show de gogos cada noche desde las 11pm en el club gay más antiguo de la ciudad.",
 "src": "c69a967a61"
 },
+"golden year rendezvous traffic light pool party flamboyant ventures new years in paradise|cheeky pool club|11:00": {
+"en": "Traffic light pool party, 11am to 6pm. Clothing optional, so pack accordingly.",
+"es": "Fiesta en la alberca con semáforo, de 11am a 6pm. Sin ropa obligatoria, así que ven preparado.",
+"src": "59e9d7ff9d"
+},
 "half price wine|qulture|12:00": {
 "en": "Half-price wine from noon to 10 at an art gallery bar. Culture, but make it a bargain.",
 "es": "Vino a mitad de precio de mediodía a 10 en un bar galería. Cultura, pero con descuento.",
 "src": "d881a6dd48"
+},
+"half price wine|qulture|13:00": {
+"en": "Half price wine from 1 to 10, so pace yourself accordingly.",
+"es": "Vino a mitad de precio de 1 a 10, así que dosifícate con estilo.",
+"src": "e326a2143b"
 },
 "happy hour studs|studs bear leather bar|15:00": {
 "en": "Happy hour runs 3 to 8 daily at the bear and leather bar with go-go shows.",
@@ -644,6 +1219,11 @@
 "es": "Dos por uno de 2 a 9pm en la esquina tiki al aire libre. Las matemáticas nunca fueron tan divertidas.",
 "src": "93d91ce9ea"
 },
+"happy hour|mr flamingo|14:00|2 to 7pm": {
+"en": "Two-for-one drinks from 2 to 7pm at the open-air tiki bar on the corner. Get there before the evening crowd does.",
+"es": "Dos por uno de 2 a 7pm en el tiki bar de la esquina. Llega antes de que se llene.",
+"src": "ba3e6346a9"
+},
 "happy hour|nacho daddy|16:00": {
 "en": "Beers at 25 pesos and margaritas at 40 from four to six, Monday through Friday.",
 "es": "Cervezas a 25 pesos y margaritas a 40 de cuatro a seis, de lunes a viernes.",
@@ -669,6 +1249,16 @@
 "es": "Happy hour en el patio de un café gay, el lugar de desayunos y comidas que alarga la tarde.",
 "src": "678048622c"
 },
+"happy new year|the banana factory|21:00": {
+"en": "No cover, plenty of glitz, and Angie Star kicking off the countdown to 2027. Midnight in a glass.",
+"es": "Sin cover, mucho brillo y Angie Star arrancando la cuenta regresiva rumbo a 2027. La medianoche en un vaso.",
+"src": "fedab776bd"
+},
+"heaven hell and back again amy armstrong|nacho daddy|19:30": {
+"en": "Amy Armstrong with Mark Hartman on piano, Saturdays at 7:30. Sing along, laugh, repeat.",
+"es": "Amy Armstrong con Mark Hartman al piano, sábados a las 7:30. Canta, ríe y repite.",
+"src": "867c144d26"
+},
 "hedda lettuce in hedda s here|coco cabaret|19:00": {
 "en": "Hedda Lettuce sings 100% live and skewers everything in sight. Biting wit, zero playback.",
 "es": "Hedda Lettuce canta 100% en vivo y se burla de todo. Ingenio filoso, cero playback.",
@@ -678,6 +1268,16 @@
 "en": "Hedda Lettuce calls bingo from 4 to 6, from $300 MXN. Fourth season of chaos.",
 "es": "Hedda Lettuce canta bingo de 4 a 6, desde 300 MXN. Cuarta temporada de caos.",
 "src": "01133d3e9a"
+},
+"ho ho hoe making spirits wet festival|cheeky pool club|11:00": {
+"en": "Four days, six festive pool parties, two venues, from $530 MXN. Ho Ho Hoe makes spirits wet, not just bright.",
+"es": "Cuatro días, seis fiestas de alberca, dos sedes, desde $530 MXN. Ho Ho Hoe moja los espíritus, no solo los alegra.",
+"src": "63f2aecdcf"
+},
+"hot go gos|blue chairs|18:00": {
+"en": "Go-go dancers on the rooftop stage, around the tables and by the pool. Free, and the view does the rest.",
+"es": "Go-go dancers en la terraza, entre las mesas y junto a la alberca. Gratis, y la vista hace el resto.",
+"src": "d29a14eb23"
 },
 "hot gogos|blue chairs|18:00": {
 "en": "Free go-go dancers on the rooftop stage, working the tables and the pool too.",
@@ -689,15 +1289,35 @@
 "es": "Danza de alta precisión, luces futuristas y sonido envolvente por $757 MXN en Coco Cabaret.",
 "src": "a51a898a8e"
 },
+"industry new years celebration festival puerto vallarta|industry night club pv|23:00": {
+"en": "Seven nights of circuit parties from Dec 28 to Jan 3, 2027.",
+"es": "Siete noches de fiestas circuit del 28 de dic al 3 de ene de 2027.",
+"src": "9b90d4f8f6"
+},
 "industry night|tunnel bar pv|": {
 "en": "Industry Night at Tunnel Bar PV: craft cocktails for people who work in bars. They get it.",
 "es": "Industry Night en Tunnel Bar PV: cocteles de autor para quienes trabajan en bares. Ellos entienden.",
 "src": "5b88f05b8d"
 },
+"industry s new year s after party|industry night club pv|03:00": {
+"en": "From 3 to 7:30am, once the New Year's party winds down. It needs its own ticket, so plan accordingly.",
+"es": "De 3 a 7:30am, cuando la fiesta de Año Nuevo ya bajó. Necesita su propio boleto, así que ve prevenido.",
+"src": "a9e2060fb8"
+},
 "industry staff night|jardin cafe lounge|15:00": {
 "en": "Industry staff night from 3 to 11 at a garden lounge run by a married same-sex couple.",
 "es": "Noche de staff de 3 a 11 en un lounge de jardín de una pareja del mismo sexo.",
 "src": "1b5b0549e7"
+},
+"james taylor jim croce storytellers|the palm cabaret and bar|17:00": {
+"en": "Jeremy Dylan and Bob Beck play Taylor and Croce acoustic at 5pm, $757 MXN.",
+"es": "Jeremy Dylan y Bob Beck tocan a Taylor y Croce en acústico a las 5pm, $757 MXN.",
+"src": "f6791b9d8c"
+},
+"jason mathis j notes|black mirror|18:00": {
+"en": "Jason Mathis brings soulful vocals and feel-good favorites at 6pm for $400 MXN.",
+"es": "Jason Mathis trae voz soul y favoritos para cantar a las 6pm por $400 MXN.",
+"src": "8e59611177"
 },
 "jeopardy live|la catrina cantina|16:30": {
 "en": "Jeopardy Live! at 4:30pm, free, teams of up to four playing for a prize package.",
@@ -734,6 +1354,11 @@
 "es": "John Michael Dias canta a las 7pm. Una voz que merece que te pongas una camisa decente.",
 "src": "7c5dfb6e20"
 },
+"joni leonard neil oh canada|act2pv|17:00": {
+"en": "Canadian duo FreePlay salutes Joni, Leonard and Neil at 5pm, $649 MXN, tariff-free.",
+"es": "El dúo canadiense FreePlay homenajea a Joni, Leonard y Neil a las 5pm, $649 MXN, libre de aranceles.",
+"src": "18bdd5debd"
+},
 "just between us robert ryan|black mirror|18:00": {
 "en": "Robert Ryan and pianist Bing Young on songs that laugh, love and sting, 6pm, $400 MXN.",
 "es": "Robert Ryan y el pianista Bing Young con canciones que ríen, enamoran y pican, 6pm, $400 MXN.",
@@ -759,6 +1384,11 @@
 "es": "Velicity Metropolis lleva el karaoke de 9 a 11pm, happy hour todo el día.",
 "src": "bc1129dd0c"
 },
+"karaoke sundays with fernandrag|the red door bar pv|20:00": {
+"en": "Fernandrag hosts karaoke at 8pm, and singing gets you a free tequila shot.",
+"es": "Fernandrag lleva el karaoke a las 8pm, y cantar te gana un tequila gratis.",
+"src": "e1d64db79b"
+},
 "karaoke sundays with fernandrag|the red door|20:00": {
 "en": "Fernandrag hosts karaoke, and a song earns you a free tequila shot. Worth the risk.",
 "es": "Fernandrag lleva el karaoke y una canción te gana un tequila gratis. Vale el riesgo.",
@@ -769,15 +1399,55 @@
 "es": "Happy hour y karaoke de 2 a 5. El valor líquido viene incluido.",
 "src": "8d41e39140"
 },
+"karaoke|awaysis|19:00": {
+"en": "Karaoke at 7. Somebody has to go first, and it might as well be you.",
+"es": "Karaoke a las 7. Alguien tiene que empezar, y bien podría ser tú.",
+"src": "6306ca1a14"
+},
+"karaoke|jardin cafe lounge|20:00": {
+"en": "Karaoke at 8 in the garden, with cheese plates if your voice needs backup.",
+"es": "Karaoke a las 8 en el jardín, con tablas de quesos por si la voz necesita refuerzo.",
+"src": "66b6ad00a0"
+},
+"karaoke|players bar and food|19:00": {
+"en": "Karaoke at 7pm. Somebody's going to belt a ballad, might as well be you.",
+"es": "Karaoke a las 7pm. Alguien va a soltar una balada, mejor que seas tú.",
+"src": "95a546c2ba"
+},
 "kennedy morgan holiday spirits|black mirror|19:00": {
 "en": "Kennedy Morgan's holiday show, $500 MXN. A message from someone you thought was out of reach.",
 "es": "El show navideño de Kennedy Morgan, $500 MXN. Un mensaje de alguien que creías inalcanzable.",
 "src": "28f64b2a09"
 },
+"kim archer reignite your favorite songs|black mirror|18:00": {
+"en": "Award-winning vocalist and guitarist Kim Archer takes on your favorite songs at 6pm, $400 MXN.",
+"es": "La galardonada cantante y guitarrista Kim Archer revive tus canciones favoritas a las 6pm, $400 MXN.",
+"src": "81ca4e55fb"
+},
+"kim archer then mau|awaysis|15:00": {
+"en": "Kim Archer from 3 to 5, then Mau from 6 to 8, on New Year's Eve at Awaysis.",
+"es": "Kim Archer de 3 a 5 y luego Mau de 6 a 8, en la víspera de Año Nuevo en Awaysis.",
+"src": "e4e932b63b"
+},
+"kim kuzma best of acustico|the palm cabaret and bar|17:00": {
+"en": "Kim Kuzma celebrates two decades of music in Puerto Vallarta with Best of Acústico. $757 MXN.",
+"es": "Kim Kuzma celebra dos décadas de música en Puerto Vallarta con Best of Acústico. $757 MXN.",
+"src": "4101c9d2d0"
+},
 "kinky karaoke|sanctuary pv|20:00": {
 "en": "Free karaoke at 8. Grab the mic or just judge everyone who does.",
 "es": "Karaoke gratis a las 8. Toma el micro o dedícate a juzgar a quien lo tome.",
 "src": "a22d735064"
+},
+"kiss goodbye|cheeky lounge|": {
+"en": "Free champagne toast at midnight, the ball drop on the big screen, no cover. Bar open noon to 2am.",
+"es": "Brindis de champán gratis a medianoche, la caída de la bola en pantalla y sin cover. Bar abierto de mediodía a 2am.",
+"src": "cc5fb722fe"
+},
+"la muxe drag show happy hour 6 8|bolita vaqueros bar|22:30|6 to 8pm": {
+"en": "La Muxe drag show at 10:30, with happy hour 6 to 8: MX$60 margaritas, 2x1 vodka, MX$30 beer.",
+"es": "Show de La Muxe a las 10:30, con happy hour de 6 a 8: margaritas a MX$60, vodka 2x1, cerveza a MX$30.",
+"src": "1e0b9dc089"
 },
 "ladies night 2x1 wings 3x2 beer 8 9|santos pecadores|20:00": {
 "en": "Ladies Night with 2x1 wings and 3x2 beer from 8 to 9.",
@@ -788,6 +1458,16 @@
 "en": "2x1 wings and 3x2 beer from 8 to 9pm. Ladies, the math favors you.",
 "es": "2x1 en alitas y 3x2 en cerveza de 8 a 9pm. Damas, las cuentas les favorecen.",
 "src": "4bf3956e92"
+},
+"las mambas live|awaysis bar restaurant|15:00": {
+"en": "Las Mambas play live every Saturday at 3pm. A bar for everyone with a kitchen, games and drinks.",
+"es": "Las Mambas tocan en vivo cada sábado a las 3pm. Un bar para todos con cocina, juegos y bebidas.",
+"src": "6a370126aa"
+},
+"las mambas live|awaysis|15:00": {
+"en": "Las Mambas live at 3pm. Saturday afternoon, sorted.",
+"es": "Las Mambas en vivo a las 3pm. Sábado resuelto.",
+"src": "af141e1bef"
 },
 "latin music|garbo piano bar|22:00": {
 "en": "Latin Music at Garbo Piano Bar, 10pm. A piano bar since 2002 switching to Latin rhythms.",
@@ -809,6 +1489,16 @@
 "es": "LCR a las 4pm: tira los dados y conserva la dignidad si puedes.",
 "src": "93a4300318"
 },
+"leather and flogging night with leather dave|eagle puerto vallarta|20:00": {
+"en": "Harness, boots, jockstrap: Leather Dave hosts at 8, so dress the part.",
+"es": "Arnés, botas y jockstrap: Leather Dave recibe a las 8, así que vístete para la ocasión.",
+"src": "cf7b9d1561"
+},
+"leather lights christmas dinner on the rooftop|eagle puerto vallarta|18:00": {
+"en": "Christmas dinner on the rooftop, 500 MXN, doors at 6. No wristband, just you and the holiday spread.",
+"es": "Cena navideña en la azotea, 500 MXN, puertas a las 6. Sin pulsera, solo tú y la cena.",
+"src": "0c56a76dbd"
+},
 "leather night|eagle puerto vallarta|21:00": {
 "en": "Harness, boots, jockstrap: the Eagle's Leather Night dress code is not subtle, and that's the point.",
 "es": "Arnés, botas y jockstrap: el código de Leather Night en el Eagle no es sutil, y de eso se trata.",
@@ -823,6 +1513,16 @@
 "en": "A Sapphic posada at Pez Luna, running 8pm to 2am. Get dressed and go be somebody's holiday story.",
 "es": "Posada sáfica en Pez Luna, de 8pm a 2am. Ponte guapa y vete a ser la historia navideña de alguien.",
 "src": "0dd99a127b"
+},
+"lettuce rejoice|la catrina cantina|19:00": {
+"en": "Hedda Lettuce serves bawdy Christmas songs, fresh comedy and live singing.",
+"es": "Hedda Lettuce trae villancicos picantes, comedia fresca y canto en vivo.",
+"src": "0dff769d45"
+},
+"levi kreis home for the holidays|coco cabaret|17:00": {
+"en": "Tony Award winner Levi Kreis brings his intimate holiday concert to Coco Cabaret at 5pm, $865 MXN.",
+"es": "El ganador del Tony Levi Kreis trae su concierto navideño íntimo a Coco Cabaret a las 5pm, $865 MXN.",
+"src": "9cf87d076f"
 },
 "lgbt luxury sunset cruise|lgbt luxury sunset cruise|17:00": {
 "en": "Three hours on a 48-foot yacht with open bar and appetizers, about $140 USD.",
@@ -849,6 +1549,21 @@
 "es": "Un lugar en un Sea Ray de 48 pies rumbo a Los Arcos, con barra libre. Sin rentar el yate entero.",
 "src": "503aaa51f5"
 },
+"lip sync show off|la catrina cantina|20:30": {
+"en": "No lyrics on screen, just your talent, attitude and showmanship.",
+"es": "Sin letra en pantalla: puro talento, actitud y showmanship.",
+"src": "5238c89762"
+},
+"liquid gold two pool clubs one ticket|cheeky pool club|11:00": {
+"en": "One $650 MXN ticket, two pool clubs: Cheeky 11am to 6pm, Casa Cupula 3 to 8pm. Men only, clothing optional.",
+"es": "Un boleto de $650 MXN, dos pool clubs: Cheeky de 11am a 6pm y Casa Cupula de 3 a 8pm. Solo hombres, ropa opcional.",
+"src": "ce1444c801"
+},
+"live burlesque with joi carter|social club pv|22:00": {
+"en": "Joi Carter takes the stage at 10pm for live burlesque. Late, live and just the right amount of tease.",
+"es": "Joi Carter sube al escenario a las 10pm con burlesque en vivo. Tarde, en vivo y con el tease justo.",
+"src": "c35a73e7a0"
+},
 "live dj nights at el sonador|el sonador|22:00": {
 "en": "Live DJ Nights at El Soñador, 10pm Fridays and Saturdays. The weekend heats up on the dance floor.",
 "es": "Noches de DJ en vivo en El Soñador, 10pm viernes y sábados. El fin de semana se calienta en la pista.",
@@ -858,6 +1573,11 @@
 "en": "DJ nights Friday and Saturday from 10pm. The weekend starts when the bass does.",
 "es": "Noches de DJ viernes y sábado desde las 10pm. El fin de semana arranca cuando arranca el bajo.",
 "src": "ac4dea9ee9"
+},
+"live dj on rotation|el sonador|22:00": {
+"en": "DJ nights Thursday through Sunday from 10pm. Great drinks, good beats, and a reason to stay out.",
+"es": "Noches de DJ de jueves a domingo desde las 10pm. Buenas bebidas, buenos beats y razón para quedarte.",
+"src": "5fa1a30e0b"
 },
 "live dj|spartacus sauna for men|20:00": {
 "en": "Live DJ every weekend at the sauna. The rooftop bar is where you cool off.",
@@ -894,6 +1614,26 @@
 "es": "Losanna Díaz, campeona de KWC, trae su voz poderosa a La Catrina a las 9pm. Carisma incluido.",
 "src": "7523634cce"
 },
+"losanna|social club pv|22:00": {
+"en": "Losanna at Social Club PV, 10pm. The listing is thin, but the name is doing the talking.",
+"es": "Losanna en Social Club PV, 10pm. La lista es breve, pero el nombre habla por sí solo.",
+"src": "f3403a5398"
+},
+"loteria and karaoke|sanctuary pv|19:00": {
+"en": "Gabby Colmenares calls the Loteria at 7pm, then karaoke and music trivia keep the night going.",
+"es": "Gabby Colmenares canta la Lotería a las 7pm, y luego karaoke y trivia musical alargan la noche.",
+"src": "d81be168b4"
+},
+"loteria mexican bingo|sanctuary pv|20:00": {
+"en": "Grab a tabla and a bean: the cantor calls rhymes and riddles, and the mischief is included.",
+"es": "Agarra tu tabla y tu frijol: el cantor suelta rimas y adivinanzas, y el relajo viene incluido.",
+"src": "8af0416457"
+},
+"love in the new year|black mirror|18:00": {
+"en": "Kimberly G. sings the love songs that still get you, in a small lounge built for live sets. $400 MXN.",
+"es": "Kimberly G. canta las canciones de amor que todavía te pegan, en un lounge hecho para shows en vivo. $400 MXN.",
+"src": "8cec81d80f"
+},
 "luis and friends|la catrina cantina|18:30": {
 "en": "Luis Villanueva hosts a brand-new weekly show, with a different special guest every Wednesday.",
 "es": "Luis Villanueva conduce un show nuevo cada semana, con invitado especial distinto cada miércoles.",
@@ -914,6 +1654,31 @@
 "es": "Mama Tits y The Underwires con jazz, blues e historias reales por $757 MXN.",
 "src": "558ff87475"
 },
+"mantamar new year s festival main event|mantamar beach club|": {
+"en": "The main event of Mantamar's six-day New Year's festival. Hours aren't posted yet, so check first.",
+"es": "El evento estelar del festival de Año Nuevo de Mantamar. Aún no publican horarios, confirma antes.",
+"src": "06804208c3"
+},
+"mantamar new year s festival|mantamar beach club|11:00": {
+"en": "Six days of infinity-pool partying, 11am to 8pm, Dec 29 to Jan 3. Pace yourself.",
+"es": "Seis días de fiesta en la alberca infinita, de 11am a 8pm, del 29 de dic al 3 de ene. Tómalo con calma.",
+"src": "42b49efa65"
+},
+"mantamar new years festival puerto vallarta|mantamar beach club|23:00": {
+"en": "Six days of circuit pool parties from 11pm. Pace yourself, it's a marathon.",
+"es": "Seis días de fiestas de alberca desde las 11pm. Ve con calma, es maratón.",
+"src": "31c91363e3"
+},
+"mantamar new years festival|mantamar beach club|11:00": {
+"en": "Infinity pool, DJ days and NYE 2027 at the beach club, from about $126 USD.",
+"es": "Alberca infinita, DJ y año nuevo 2027 en el beach club, desde unos $126 USD.",
+"src": "e8d05258bc"
+},
+"margaritas and martinis|kevin s hideaway|16:00": {
+"en": "Two-for-one margaritas and martinis on the Olas Altas balcony from 4 to 7pm. Cheap drinks, sea air, easy math.",
+"es": "Margaritas y martinis 2x1 en el balcón de Olas Altas de 4 a 7pm. Cuentas claras y brisa de mar.",
+"src": "0289b73ba8"
+},
 "martini time in vallarta|whiskey kitchen|12:00": {
 "en": "Martinis at $25 pesos Monday to Wednesday, 12 to 4, with a main course or sandwich.",
 "es": "Martinis a 25 pesos de lunes a miércoles, de 12 a 4, con plato fuerte o sándwich.",
@@ -923,6 +1688,11 @@
 "en": "Mayra & Martín at 8pm. Italian seafood and live music to end your week right.",
 "es": "Mayra & Martín a las 8pm. Mariscos italianos y música en vivo para cerrar bien la semana.",
 "src": "501e439100"
+},
+"meet click|el sonador|18:00": {
+"en": "Fourth edition of Meet & Click at El Soñador, December 23rd at 6pm. Come connect and make something happen.",
+"es": "Cuarta edición de Meet & Click en El Soñador, 23 de diciembre a las 6pm. Ven a conectar y crear oportunidades.",
+"src": "dcb4fe5fcd"
 },
 "meet greet coco montrese|burly bottom designs|11:00": {
 "en": "Meet Coco Montrese, 11am to noon. A Drag Race legend, every Saturday.",
@@ -939,10 +1709,25 @@
 "es": "Gratis y sin reservación: conoce a los artistas en galería gay-owned, con vino y tapas de Di Vino Dante.",
 "src": "5ad540dc6f"
 },
+"metamorphosis new year s eve at industry|industry night club pv|23:00": {
+"en": "Industry's big New Year's night at 11pm with DJs Ivan Guzman, Luis Vazquez and Diego Alvarez. Countdown with company.",
+"es": "La gran noche de Año Nuevo en Industry a las 11pm con DJs Ivan Guzman, Luis Vazquez y Diego Alvarez. Cuenta regresiva acompañado.",
+"src": "7aa90f7c56"
+},
 "michael jackson tribute|coco cabaret|19:00": {
 "en": "Armando Belmonte brings the King of Pop's classics with dance and live vocals.",
 "es": "Armando Belmonte trae los clásicos del Rey del Pop con baile y voces en vivo.",
 "src": "1cc8d78a3a"
+},
+"michele lorusso art exhibition|la piazzetta|18:00": {
+"en": "Free canapés and drinks with Michele Lorusso's art at La Piazzetta, 6pm. Italian hospitality, no cover charge.",
+"es": "Canapés y bebidas gratis con el arte de Michele Lorusso en La Piazzetta, 6pm. Hospitalidad italiana sin costo.",
+"src": "d17c9ecf93"
+},
+"miss conception naughty or nice|the palm cabaret and bar|19:00": {
+"en": "Horror villains turned into comedy, music and glamour, with Miss Concepción at the wheel. $757 MXN.",
+"es": "Los villanos del cine de terror hechos comedia, música y glamour, con Miss Concepción al frente. $757 MXN.",
+"src": "5623521f32"
 },
 "miss conception scream kweeen|the palm cabaret and bar|21:00": {
 "en": "Miss Concepción turns horror villains into comedy and glamour at 9pm.",
@@ -959,15 +1744,40 @@
 "es": "Villanos de terror convertidos en canto y comedia, 9pm en The Palm por $757 MXN.",
 "src": "008a4db1c4"
 },
+"miss paco s ranch xl|paco s ranch|00:05": {
+"en": "Applications for Miss Paco's Ranch XL 2027 are open. The oldest gay club in town wants its next crown holder.",
+"es": "Ya están abiertas las solicitudes para Miss Paco's Ranch XL 2027. El club gay más antiguo de la ciudad busca a su próxima reina.",
+"src": "544ee5a7ec"
+},
+"monaco at awaysis|awaysis bar restaurant|15:00": {
+"en": "Monaco plays a Friday afternoon party at a bar that calls itself the bar for everyone.",
+"es": "Monaco toca en la fiesta de viernes por la tarde en un bar que se dice el bar de todos.",
+"src": "4663dfabf7"
+},
+"monaco at awaysis|awaysis|15:00": {
+"en": "Monaco at 3pm, at the bar that bills itself as the bar for everyone.",
+"es": "Monaco a las 3pm en el bar que se dice el bar de todos.",
+"src": "f9d9418732"
+},
 "monday disco night studs|studs bear leather bar|21:00": {
 "en": "Three floors of disco at STUDS, 9pm to 3am, in Zona Romántica.",
 "es": "Tres pisos de disco en STUDS, de 9pm a 3am, en la Zona Romántica.",
 "src": "50f04ea538"
 },
+"monday musical mashup piano bar open mic|act2pv|19:30": {
+"en": "Free piano bar and open mic at 7:30pm with David Maiocco and Cate Elizabeth. Grab the mic or just the stool.",
+"es": "Piano bar y micrófono abierto gratis a las 7:30pm con David Maiocco y Cate Elizabeth. Canta o solo pide lugar.",
+"src": "17b637b53d"
+},
 "monday musical mashup piano bar open mic|act2pv|21:00": {
 "en": "No cover, David Maiocco at the piano, and you on the mic. Monday's excuse to sing.",
 "es": "Sin cover, David Maiocco al piano y tú al micrófono. La excusa perfecta para cantar en lunes.",
 "src": "5ad234fb45"
+},
+"moonwalk|social club pv|19:00": {
+"en": "Moonwalk at Social Club PV, 7pm. One name, one time, and a bar full of people.",
+"es": "Moonwalk en Social Club PV, 7pm. Un nombre, una hora y un bar lleno de gente.",
+"src": "60eedde55b"
 },
 "motown beyond featuring gabriela heart|act2pv|17:00": {
 "en": "Gabriela Heart brings Motown to the Act2PV stage at 5, and the classics still make you move.",
@@ -979,15 +1789,40 @@
 "es": "Los grandes éxitos de Motown desde $1,100 MXN con Patriz y Jason Mathis-Price. Vas a cantar, es inevitable.",
 "src": "3f353d1715"
 },
+"movie night on the rooftop|eagle puerto vallarta|20:00": {
+"en": "Movie night on the rooftop at 8pm. A screen, a crowd and the open sky above Camichín.",
+"es": "Noche de cine en la azotea a las 8pm. Pantalla, gente y el cielo abierto sobre Camichín.",
+"src": "5f6107dd45"
+},
 "movie nights|tunnel bar pv|19:30": {
 "en": "Movie night at a craft-cocktail bar. Sip something good and let the film do the talking.",
 "es": "Noche de cine en un bar de cocteles de autor. Pide algo bueno y deja que la película hable.",
 "src": "aa9628fd6a"
 },
+"movie picnic the wild robot|jardin hotel puerto de luna|19:30": {
+"en": "The Wild Robot in Spanish under the stars for $70 MXN. Bring a cushion; your own snacks are welcome.",
+"es": "The Wild Robot en español bajo las estrellas por $70 MXN. Trae cojín; tu comida y bebida son bienvenidas.",
+"src": "7b03cf501f"
+},
 "movie picnic|jardin hotel puerto de luna|19:30": {
 "en": "Movie Picnic marks its twelfth anniversary season, 7:30 at Jardín Hotel Puerto de Luna, $50.",
 "es": "Movie Picnic cumple su doceava temporada, 7:30 en Jardín Hotel Puerto de Luna, $50.",
 "src": "cde0e299b0"
+},
+"movie watch party happy hour 12 7|cheeky lounge|19:00|12 to 7pm": {
+"en": "A movie watch party at 7pm, with happy hour running 12 to 7 so you can pre-game on frozen rosé.",
+"es": "Fiesta de película a las 7pm, con happy hour de 12 a 7 para llegar ya refrescado con rosé congelado.",
+"src": "0cd5785327"
+},
+"museum night|museo naval mexico puerto vallarta|18:00": {
+"en": "The Naval Historical Museum opens its doors in the evening, 6pm on the last Saturday of the month.",
+"es": "El Museo Naval abre sus puertas de noche, 6pm el último sábado del mes.",
+"src": "a535f811a4"
+},
+"musical dreams 2 la magia de disney se hace realidad|coco cabaret|17:00": {
+"en": "The Coco Cabaret musical theatre school takes on Disney at 5pm, $324 MXN. Bring the kids or your inner one.",
+"es": "La escuela de teatro musical de Coco Cabaret canta a Disney a las 5pm, $324 MXN. Ven con los niños o con tu niño interior.",
+"src": "57fc34d304"
 },
 "musical martes|cheeky lounge|15:00": {
 "en": "Showtunes on a 150-inch screen, 3 to 7pm. Belt it out, they won't judge.",
@@ -995,14 +1830,19 @@
 "src": "5c35f1dc0a"
 },
 "n k d pool party|casa cupula|15:00": {
-"en": "Clothing-optional pool party Saturdays 3 to 8pm, about $40 USD with fees. Pack light, literally.",
-"es": "Fiesta en alberca clothing-optional sábados de 3 a 8pm, como $40 USD con cargos. Empaca ligero, literal.",
-"src": "604f33eb57"
+"en": "N K D pool party every Saturday at 3pm, about $40 USD with fees. Clothing optional, so pack light.",
+"es": "N K D pool party cada sábado a las 3pm, unos $40 USD con cargos. Clothing optional, así que viaja ligero.",
+"src": "052edc985a"
 },
 "nacho granados on demand|la catrina cantina|20:00": {
 "en": "Nacho Granados sings your requests in English and Spanish at 8pm. Cocktail in hand, song in heart.",
 "es": "Nacho Granados canta tus peticiones en inglés y español a las 8pm. Con cóctel en mano y canción en el corazón.",
 "src": "15b04529f2"
+},
+"naughty or nice christmas party|el sonador|20:00": {
+"en": "No cover Christmas party at 8pm, regulars and newcomers alike. Tinsel optional.",
+"es": "Fiesta navideña sin cover a las 8pm, para clientes fieles y nuevos. El oropel es opcional.",
+"src": "377799fbd8"
 },
 "naughty press party|burly bottom designs|11:00": {
 "en": "The shop closes, the wine flows, and $1,500 MXN gets you in on the private press party.",
@@ -1014,10 +1854,230 @@
 "es": "Kim Archer, acústico y sin cover. Noche barata y buena excusa para salir de casa.",
 "src": "c90d4422fb"
 },
+"new dnd campaign|playroom gamer cafe bar|20:00": {
+"en": "A fresh D&D campaign at 8pm, dice and all. For when the group chat needs a new obsession.",
+"es": "Campaña nueva de D&D a las 8pm, dados incluidos. Para cuando el grupo necesita otra obsesión.",
+"src": "add127be31"
+},
+"new dnd campaign|playroom pv|20:00": {
+"en": "A new DND campaign starts at 8pm in a sex-positive bar with board games and cocktails. Roll for initiative.",
+"es": "Nueva campaña de DND a las 8pm en un bar sex-positive con juegos de mesa y cócteles. Tira iniciativa.",
+"src": "d3f87bea82"
+},
+"new year s closing party at industry|industry night club pv|23:00": {
+"en": "The seventh and final night of Industry's New Year's festival, with DJ Jose Rendon from 11pm.",
+"es": "La séptima y última noche del festival de Año Nuevo de Industry, con el DJ Jose Rendon desde las 11pm.",
+"src": "179aaa405d"
+},
+"new year s day dinner buffet|bar frida restaurante|17:00": {
+"en": "All you can eat turkey, glazed ham and the trimmings for $595 MXN. Seatings at 5, 7 and 9pm.",
+"es": "Todo lo que puedas comer: pavo, jamón glaseado y guarniciones por $595 MXN. Turnos a las 5, 7 y 9pm.",
+"src": "1eb072abae"
+},
+"new year s day dinner buffet|bar frida restaurante|21:00": {
+"en": "New Year's Day buffet for $595 pesos, with seatings at 5, 7 and 9pm. Start 2027 with a full plate.",
+"es": "Buffet de Año Nuevo por $595 pesos, con turnos a las 5, 7 y 9pm. Empieza 2027 con el plato lleno.",
+"src": "53b29d330d"
+},
+"new year s eve 4 courses dj fireworks south hotel zone 322 303 2639|xalli club|20:00": {
+"en": "Four courses, a DJ and fireworks from 8pm to 2am on the south shore. Call 322 303 2639.",
+"es": "Cuatro tiempos, DJ y fuegos artificiales de 8pm a 2am en la zona sur. Llama al 322 303 2639.",
+"src": "1497fe6406"
+},
+"new year s eve at apaches|apaches|": {
+"en": "No cover, and the street party is right outside the door. Cosmopolitans $80 pesos, three tequila shots $100.",
+"es": "Sin cover y con la fiesta de la calle justo afuera. Cosmopolitans a $80 pesos y tres shots de tequila a $100.",
+"src": "f137f97e99"
+},
+"new year s eve at cc slaughter s|cc slaughter s|22:00": {
+"en": "Guest DJ Brian Medina goes back to back with resident Jzuart, go-go dancers all night, drag show at 10pm.",
+"es": "El DJ invitado Brian Medina va back to back con el residente Jzuart, go-go toda la noche y show de drag a las 10pm.",
+"src": "a6b436228b"
+},
+"new year s eve banquet at casa cupula|casa cupula|18:30": {
+"en": "An all-you-can-eat buffet with traditional dishes and live entertainment at Pool Club PV. Sold out, but we can dream.",
+"es": "Bufet ilimitado con platillos tradicionales y entretenimiento en vivo en Pool Club PV. Agotado, pero soñar es gratis.",
+"src": "d008614e53"
+},
+"new year s eve beach bash|el dorado|20:00": {
+"en": "Five courses and a premium open bar all night for $5,200 on Los Muertos Beach. Pace yourself.",
+"es": "Cinco tiempos y barra libre premium toda la noche por $5,200 en la playa Los Muertos. Tómatelo con calma.",
+"src": "572e9b4349"
+},
+"new year s eve beach bash|la palapa|20:00": {
+"en": "Five courses and a premium open bar all night for $5,200, right on the sand since 1959.",
+"es": "Cinco tiempos y barra libre premium toda la noche por $5,200, sobre la arena desde 1959.",
+"src": "5be4bcf4b7"
+},
+"new year s eve countdown party|eagle puerto vallarta|21:00": {
+"en": "Rooftop countdown: 300 MXN before midnight, 100 MXN after. No wristband needed.",
+"es": "Cuenta regresiva en la terraza: 300 MXN antes de medianoche, 100 MXN después. Sin pulsera.",
+"src": "ce34f78f54"
+},
+"new year s eve countdown with tia gloria|studs bear leather bar|21:00": {
+"en": "Doors at 9pm, Tia Gloria hosts from 10:30, and a free lemon drop shot lands at midnight. Bear bar, big night.",
+"es": "Puertas a las 9pm, Tia Gloria conduce desde las 10:30 y a medianoche cae un shot de lemon drop gratis.",
+"src": "2b9623f300"
+},
+"new year s eve dinner and drag at the top|the top sky bar pv|21:00": {
+"en": "Four courses on the Almar roof with Ariel The Top, the Queens and the Starboy Dancers, 9pm to 1am. Drinks extra.",
+"es": "Cuatro tiempos en la azotea de Almar con Ariel The Top, las Queens y los Starboy Dancers, 9pm a 1am. Bebidas aparte.",
+"src": "c4050275aa"
+},
+"new year s eve dinner at awaysis|awaysis|14:30": {
+"en": "Four courses, grilled jumbo shrimp, 12 oz prime rib and champagne, $1,150 MXN. Seatings 2:30 to 7:30 PM.",
+"es": "Cuatro tiempos con camarón jumbo, 12 oz de prime rib y champán, $1,150 MXN. Turnos de 2:30 a 7:30 PM.",
+"src": "79a4a334c5"
+},
+"new year s eve dinner slice smash|awaysis|14:30": {
+"en": "Four courses, 12 oz prime rib and champagne for $1,150, 2:30 to 7:30pm. New Year's Eve done properly.",
+"es": "Cuatro tiempos, 12 oz de prime rib y champán por $1,150, de 2:30 a 7:30pm. Año Nuevo bien celebrado.",
+"src": "806db6aeec"
+},
+"new year s eve dinner|le bistro|19:00": {
+"en": "Premium open bar, live music and dancing from 7pm to 1am for $3,800. The dinner that turns into a party.",
+"es": "Barra libre premium, música en vivo y baile de 7pm a 1am por $3,800. La cena que se convierte en fiesta.",
+"src": "f4dbe3bf1a"
+},
+"new year s eve dinner|oscar s|": {
+"en": "Four courses, a midnight toast and fireworks for $2,800. Call ahead and let Oscar's handle the countdown.",
+"es": "Cuatro tiempos, brindis de medianoche y fuegos artificiales por $2,800. Llama antes y deja que Oscar's lleve la cuenta regresiva.",
+"src": "46268c2ad3"
+},
+"new year s eve dinner|qulture|16:00": {
+"en": "New Year's Eve dinner from $610, open seating, priced by main. Your table, your rules, your bill.",
+"es": "Cena de Año Nuevo desde $610, asientos libres, precio según el plato fuerte. Tu mesa, tus reglas, tu cuenta.",
+"src": "74b273b2ad"
+},
+"new year s eve menu|quinta maria cortez beach hotel|20:00": {
+"en": "A New Year's Eve menu by the ocean at La Ola, inside the beach hotel. Salt air and a reason to dress up.",
+"es": "Menú de Año Nuevo junto al mar en La Ola, dentro del hotel. Aire salado y una buena razón para arreglarte.",
+"src": "82858e06b6"
+},
+"new year s eve on the malecon|malecon|18:00": {
+"en": "Free live bands from 6 PM, mariachi at 10:30, then a drone show and fireworks over the bay at midnight.",
+"es": "Bandas gratis desde las 6 PM, mariachi a las 10:30 y a medianoche drones y fuegos sobre la bahía.",
+"src": "fc0ff4665e"
+},
+"new year s eve on the tryst rooftop|the tryst puerto vallarta|21:00": {
+"en": "Countess Luann hosts nine floors up, with DJ Mascfish, go-go dancers and a midnight champagne toast. $100 USD, $25 back.",
+"es": "Countess Luann recibe nueve pisos arriba, con DJ Mascfish, go-go dancers y brindis de champán a medianoche. $100 USD, $25 de consumo.",
+"src": "21853a36e6"
+},
+"new year s eve party at jardin|jardin cafe lounge|19:00": {
+"en": "A married couple's cafe lounge throws a New Year's party from 7pm. Coffee by day, karaoke by night.",
+"es": "Un café lounge de pareja casada arranca el Año Nuevo a las 7pm. Café de día, karaoke de noche.",
+"src": "f25cc1bc58"
+},
+"new year s eve party at playroom|playroom pv|19:00": {
+"en": "Regular cover, $50 back in drinks, and at 11:45 the party hits the beach for a toast and fireworks.",
+"es": "Cover regular con $50 de vuelta en bebidas, y a las 11:45 el party se va a la playa para el brindis y los fuegos.",
+"src": "e5aa293663"
+},
+"new year s eve party no cover|the corner bar|20:00": {
+"en": "No cover from 8pm to 2am at a bar known for signature cocktails and friendly bartenders. Free to walk in, hard to leave.",
+"es": "Sin cover de 8pm a 2am en un bar de cócteles de autor y bartenders amables. Entras gratis, cuesta salir.",
+"src": "e90e48eef1"
+},
+"new year s eve party|si senor beach|19:00": {
+"en": "Four-course gala dinner, DJ, dance floor and fireworks over the bay, $2,790 MXN per person from 7pm. Sand under your feet.",
+"es": "Cena de gala de cuatro tiempos, DJ, pista de baile y fuegos artificiales sobre la bahía, $2,790 MXN por persona desde las 7pm.",
+"src": "67942130ce"
+},
+"new year s eve reception|las carmelitas|21:00": {
+"en": "A $1,990 reception on the hilltop with bay views and margaritas. The view does half the flirting.",
+"es": "Recepción de $1,990 en el cerro con vista a la bahía y margaritas. La vista hace la mitad del coqueteo.",
+"src": "b23a2820e7"
+},
+"new year s eve street party on olas altas|andale restaurant bar|": {
+"en": "Ándale plans to shut Olas Altas for a free street party: DJ, music all night, a lighted disco ball. No tickets, no list.",
+"es": "Ándale planea cerrar Olas Altas para una fiesta gratuita: DJ, música toda la noche y bola disco iluminada. Sin boletos ni lista.",
+"src": "142da429ee"
+},
+"new year s eve two djs two floors|el sonador|21:00": {
+"en": "STRK and Morlune on house from 9pm to 3am, two floors to pick from, no cover. Free is a lovely word.",
+"es": "STRK y Morlune con house de 9pm a 3am, dos pisos a escoger y sin cover. Gratis suena muy bien.",
+"src": "b363473914"
+},
+"new year s eve|blue chairs|20:00": {
+"en": "Four-course dinner, drag show, DJ, fireworks and a champagne toast over the bay from 8pm. Beachfront and loud.",
+"es": "Cena de cuatro tiempos, show de drag, DJ, fuegos artificiales y brindis con champán frente a la bahía desde las 8pm.",
+"src": "83ab964664"
+},
+"new year s eve|la leche|": {
+"en": "A six-course New Year's Eve menu at $2,500 near Plaza Caracol. Call ahead, then count the courses.",
+"es": "Menú de seis tiempos en Año Nuevo por $2,500, cerca de Plaza Caracol. Llama antes y a contar platillos.",
+"src": "35e9008e21"
+},
+"new year s eve|la noche|20:00": {
+"en": "Freyja Sense and Yaye Monroy host the countdown at 8pm. Glamour and drama on three floors, as it should be.",
+"es": "Freyja Sense y Yaye Monroy conducen la cuenta regresiva a las 8pm. Glamour y drama en tres pisos, como debe ser.",
+"src": "58217197bb"
+},
+"new year s eve|mangos beach club|": {
+"en": "Steak dinner, sparkling wine, 12 grapes, a DJ and fireworks for $1,889. Call ahead, WhatsApp 322 172 8939.",
+"es": "Cena de carne, vino espumoso, 12 uvas, DJ y fuegos artificiales por $1,889. Llama antes, WhatsApp 322 172 8939.",
+"src": "6f501251aa"
+},
+"new year s eve|meson iberico|20:00": {
+"en": "Five courses, live music, a DJ and a cava toast for $3,000 in Marina Vallarta. Pace yourself.",
+"es": "Cinco tiempos, música en vivo, DJ y brindis con cava por $3,000 en Marina Vallarta. Ve con hambre.",
+"src": "c68a55295f"
+},
+"new year s fireworks party at casa cupula|casa cupula|22:00": {
+"en": "Fireworks over the bay from 10 PM to 1 AM, about $39 USD with fees. Welcome 2027 with a view.",
+"es": "Fuegos artificiales sobre la bahía de 10 PM a 1 AM, unos $39 USD con cargos. Recibe el 2027 con vista.",
+"src": "b4c9727e0d"
+},
+"new year s week at studs daddy s night|studs bear leather bar|20:00": {
+"en": "Daddies and the men who appreciate them get their own Sunday at STUDS, with happy hour 3 to 8pm before it.",
+"es": "Los daddies y quienes los aprecian tienen su domingo en STUDS, con happy hour de 3 a 8pm antes.",
+"src": "61399d8676"
+},
+"new years eve at the tryst puerto vallarta with countess luann|the tryst puerto vallarta|21:00": {
+"en": "Countess Luann and DJ Mascfish on the rooftop, about $109 USD with fees. Ring it in with a legend.",
+"es": "Countess Luann y DJ Mascfish en la terraza, unos $109 USD con cargos. Recibe el año con una leyenda.",
+"src": "737c05965b"
+},
+"new years eve banquet at casa cupula nye dinner pv|pool club pv|18:30": {
+"en": "An all-you-can-eat buffet and live entertainment to send off the year at 6:30pm. Sold out, so live it through the photos.",
+"es": "Buffet libre y show en vivo para despedir el año a las 6:30pm. Agotado, así que tómalo en fotos.",
+"src": "f573309bd0"
+},
+"new years eve dinner|the top sky bar pv|21:00": {
+"en": "A rooftop New Year's dinner at the adults-only sky bar, about $204 to $354 USD with fees.",
+"es": "Cena de Año Nuevo en la terraza del sky bar para adultos, de $204 a $354 USD con cargos.",
+"src": "ce4c970683"
+},
+"new years eve with levi kreis|coco cabaret|21:00": {
+"en": "Tony Award winner Levi Kreis does blues, rock, soul and Broadway at $865 MXN. Intimate and festive.",
+"es": "Levi Kreis, ganador del Tony, con blues, rock, soul y Broadway por $865 MXN. Íntimo y festivo.",
+"src": "e606426c1a"
+},
+"new years fireworks party casa cupula pool club fiesta ano nuevo|pool club pv|22:00": {
+"en": "Fireworks at Pool Club from 10pm to 1am, about $39 USD with fees. Casa Cupula knows how to count down.",
+"es": "Fuegos artificiales en Pool Club de 10pm a 1am, unos $39 USD con cargos. Casa Cupula sabe recibir el año.",
+"src": "2da386c29a"
+},
+"new years|la catrina cantina|19:00": {
+"en": "All-you-can-eat buffet from 7 to 9pm, open bar all night and a champagne toast. Pace yourself accordingly.",
+"es": "Buffet todo lo que puedas comer de 7 a 9pm, barra libre toda la noche y brindis con champán. Dosifícate.",
+"src": "678f1d3658"
+},
 "nfl sundays|el sonador|12:00": {
 "en": "Burgers, pizzas and pool games from noon to 8, with the NFL on. Football with a side of actual fun.",
 "es": "Hamburguesas, pizzas y billar de mediodía a 8, con la NFL puesta. Futbol americano con diversión de verdad.",
 "src": "0218667e6c"
+},
+"nightcap piano bar with mark hartman|act2pv|21:00": {
+"en": "Mark Hartman at the piano at 9pm, and it's free, so no excuse to stay home.",
+"es": "Mark Hartman al piano a las 9pm, y es gratis, así que no hay pretexto para quedarse en casa.",
+"src": "9afd86cabd"
+},
+"nightly local talent show|la chachalaca bar|21:00": {
+"en": "Local talent takes the stage nightly at 9pm, no cover, with Chacha Queen Barbiana featured. Social hour from 5 to 9pm.",
+"es": "Talento local en el escenario cada noche a las 9pm, sin cover, con Chacha Queen Barbiana. Hora social de 5 a 9pm.",
+"src": "ecaaf059f1"
 },
 "nina simone live jazz|social club pv|19:00": {
 "en": "Live jazz at 7pm from Nina Simone's songbook.",
@@ -1039,6 +2099,11 @@
 "es": "Asesoría nutricional gratis para cuidar tu salud. Sin trucos, solo buenos consejos.",
 "src": "b0e57de3d1"
 },
+"nye after party venue and time to be announced|papi pv|": {
+"en": "The NYE after-party for men 18+, with venue and time still to be announced. Call ahead and stay tuned.",
+"es": "La after-party de Año Nuevo para hombres 18+, con sede y hora por anunciar. Llama antes y mantente al pendiente.",
+"src": "3fc2be7beb"
+},
 "oda by tromba vetusta|coco cabaret|17:00": {
 "en": "Tromba Vetusta's avant-garde ODA at Coco Cabaret, 5pm, $865 MXN.",
 "es": "ODA, lo avant-garde de Tromba Vetusta en Coco Cabaret, 5pm, $865 MXN.",
@@ -1049,6 +2114,21 @@
 "es": "Mercado de agricultores sábado por la mañana en Zona Romántica, 9am. Solo en temporada alta.",
 "src": "5e3499bf3d"
 },
+"on the rooftop 300 mxn|eagle puerto vallarta|18:00": {
+"en": "Rooftop at 6pm, 300 MXN. Up top where the pickleball court lives and the night gets going.",
+"es": "Azotea a las 6pm, 300 MXN. Arriba, donde vive la cancha de pickleball y arranca la noche.",
+"src": "a30193cec2"
+},
+"open bar until|las carmelitas|13:00": {
+"en": "Open bar from 1pm at a hilltop spot with views over Banderas Bay. Margaritas with a side of altitude.",
+"es": "Barra libre desde la 1pm en un lugar en la colina con vista a Bahía de Banderas. Margaritas con altura.",
+"src": "9994283b5f"
+},
+"open late kitchen|the grill by banana factory|02:00": {
+"en": "Kitchen stays open until 2am daily, so your late craving for a burger has somewhere to go.",
+"es": "La cocina abre hasta las 2am todos los días, así que tu antojo de hamburguesa tiene dónde caer.",
+"src": "8aec579ed7"
+},
 "open mic hosted by gloria fiona|la catrina cantina|21:00": {
 "en": "Open mic at 9pm hosted by Gloria Fiona. Singers welcome, shower legends encouraged.",
 "es": "Micrófono abierto a las 9pm con Gloria Fiona. Cantantes bienvenidos, leyendas de regadera también.",
@@ -1058,6 +2138,21 @@
 "en": "Adam Vox hands over the mic at 9:30pm. Sing, dance or surprise the room, it's open stage.",
 "es": "Adam Vox suelta el micrófono a las 9:30pm. Canta, baila o sorprende al público, es open stage.",
 "src": "1ff9b145e3"
+},
+"opening|garbo piano bar|21:00": {
+"en": "Opening night at the piano bar that has been serving jazz, Broadway and cabaret since 2002.",
+"es": "Noche de apertura en el piano bar que sirve jazz, Broadway y cabaret desde 2002.",
+"src": "d107ba7c39"
+},
+"out about pv mixer at the pool club|casa cupula|": {
+"en": "An Out & About PV mixer at the Casa Cupula Pool Club, with music and friends. Pool, tunes, people: a solid Tuesday.",
+"es": "Mixer de Out & About PV en el Pool Club de Casa Cupula, con música y amistades. Alberca, música y gente: buen plan.",
+"src": "63b6ec07ee"
+},
+"p nk tribute with evajiba|coco cabaret|21:00": {
+"en": "evajiba does P!NK at Coco Cabaret, 9pm. A tribute loud enough to wake the neighbors you haven't met yet.",
+"es": "evajiba le hace tributo a P!NK en Coco Cabaret, 9pm. Un show que se oye hasta en la banqueta de enfrente.",
+"src": "cf7eeba732"
 },
 "paco s happy hour|paco s ranch|22:00": {
 "en": "The Posada at Paco's Ranch is a wristband affair, so grab yours before they run out.",
@@ -1073,6 +2168,21 @@
 "en": "A catamaran to a private beach with DJ sets and live shows. Passes from $99 USD.",
 "es": "Catamarán a una playa privada con DJ y shows en vivo. Pases desde $99 USD.",
 "src": "849087b943"
+},
+"papi pv new years after parties puerto vallarta|carmino vallejo 1038 paso ancho puerto vallarta|04:00": {
+"en": "Papi PV's annual after-party kicks off at 4am on Carmino Vallejo 1038. The night that refuses to end.",
+"es": "El after-party anual de Papi PV arranca a las 4am en Carmino Vallejo 1038. La noche que se niega a terminar.",
+"src": "ddd5ad117c"
+},
+"paul lions electric light orchestra|nacho daddy|19:30": {
+"en": "Paul Lions leads a 7-piece band through ELO's hits at 7:30pm. Mr. Blue Sky, live and loud.",
+"es": "Paul Lions dirige una banda de 7 músicos con los éxitos de ELO a las 7:30pm. Mr. Blue Sky en vivo y fuerte.",
+"src": "385c0b12a3"
+},
+"piano man etienne|la catrina cantina|17:00": {
+"en": "A French Canadian pianist straight from Montréal takes the keys at 5pm.",
+"es": "Un pianista franco-canadiense recién llegado de Montréal se sienta al piano a las 5pm.",
+"src": "2fae76f4db"
 },
 "pink night|the swedes bar bistro|17:00": {
 "en": "Two Cosmopolitans or Frozen Rosés for $80 pesos, every Wednesday from 5pm. Cheaper than a bad date.",
@@ -1094,6 +2204,21 @@
 "es": "Pizza y anime a las 6pm. Carbohidratos y caricaturas, la pareja perfecta.",
 "src": "cfda0de74a"
 },
+"pour que no|the red door|18:00": {
+"en": "Free drag and cocktails with Aquata Dujour from 6pm. Weekend starts here, wallet stays happy.",
+"es": "Drag y cocteles gratis con Aquata Dujour desde las 6pm. Aquí arranca el fin, la cartera descansa.",
+"src": "dab875a00e"
+},
+"private beach tour sundays|papi beach|15:00": {
+"en": "A private beach tour from 3 to 9pm. Sunday just got a better plan.",
+"es": "Tour de playa privada de 3 a 9pm. El domingo ya tiene mejor plan.",
+"src": "4a09988656"
+},
+"private beach tour sundays|papi pv|15:00": {
+"en": "A private beach tour from 3pm to 9pm, for men 18 and up. No phones or cameras in the place.",
+"es": "Tour privado a la playa de 3pm a 9pm, para hombres de 18 en adelante. Sin celulares ni cámaras.",
+"src": "3801ec41d6"
+},
 "private spanish class|spanish experience center|09:00": {
 "en": "Daily Spanish classes in a renovated hacienda a block from the beach. Practical and fun.",
 "es": "Clases de español diarias en una hacienda renovada a una cuadra de la playa. Prácticas y divertidas.",
@@ -1103,6 +2228,11 @@
 "en": "Professional bilingual psychological support, now offered at the community center.",
 "es": "Apoyo psicológico profesional y bilingüe, ahora en el centro comunitario.",
 "src": "8874a66799"
+},
+"puerco fest|diablitos cantina|14:00": {
+"en": "Puerco Fest from 2 to 6pm. Pig out, literally.",
+"es": "Puerco Fest de 2 a 6pm. Date un festín de puerco, literal.",
+"src": "bc08a1a3d6"
 },
 "puerto vallarta art walk 27 every wednesday in centro historico|centro historico|18:00": {
 "en": "Thirteen galleries, self-guided and free, every Wednesday from 6 to 10pm in Centro Histórico.",
@@ -1114,6 +2244,11 @@
 "es": "Trece galerías, gratis y a tu ritmo, miércoles de 6 a 10pm hasta mayo.",
 "src": "c32d1d525a"
 },
+"purple guns|awaysis bar restaurant|15:00": {
+"en": "Purple Guns take the Thursday afternoon party at 3pm, in a bar that welcomes everyone.",
+"es": "Purple Guns amenizan la fiesta del jueves a las 3pm, en un bar donde todos caben.",
+"src": "6e20860409"
+},
 "purple guns|awaysis|15:00": {
 "en": "Purple Guns at 3pm, at the bar that calls itself the one for everyone.",
 "es": "Purple Guns a las 3pm, en el bar que se dice para todos.",
@@ -1123,6 +2258,11 @@
 "en": "Joi Carter sings Prince's hits across rock, funk, pop and soul at 9pm.",
 "es": "Joi Carter canta los éxitos de Prince entre rock, funk, pop y soul a las 9pm.",
 "src": "71135af8a1"
+},
+"purr project charity bingo|nacho daddy|16:00": {
+"en": "Doors at 3:15pm, games at 4pm: bingo prizes and a shelter full of cats who thank you.",
+"es": "Puertas a las 3:15pm, juegos a las 4pm: premios de bingo y gatitos del refugio que te lo agradecen.",
+"src": "2833973f71"
 },
 "pv lesbian social club|signature lounge at pinnacle|17:30": {
 "en": "Lesbians take over Signature Lounge at Pinnacle from 5:30 to 8pm. Go say hi.",
@@ -1139,15 +2279,45 @@
 "es": "Las reinas más calientes del puerto suben al escenario a las 9pm, con tres pisos de martinis y jardín en la azotea.",
 "src": "9110071f90"
 },
+"queer tea circle|vallarta gay community center|18:00": {
+"en": "A bi-weekly tea circle to connect and heal, facilitated by herbalist Jae Sanchez. Free, warm, and open.",
+"es": "Círculo de té quincenal para conectar y sanar, facilitado por la herbolista Jae Sanchez. Gratis y en buena compañía.",
+"src": "c2dcfcffbd"
+},
 "raices coloridas|arte vallarta museo|11:00": {
 "en": "Early artists of Puerto Vallarta on view at this bilingual nonprofit art center.",
 "es": "Los primeros artistas de Puerto Vallarta en este centro de arte bilingüe sin fines de lucro.",
 "src": "5e00a57a15"
 },
+"red room at industry|industry night club pv|23:00": {
+"en": "Saturday of Industry's New Year's festival, with DJs Alex Acosta and Diego Alvarez from 11pm.",
+"es": "El sábado del festival de Año Nuevo de Industry, con Alex Acosta y Diego Alvarez desde las 11pm.",
+"src": "b6c47bbbe1"
+},
+"red room disco night|eagle puerto vallarta|21:00": {
+"en": "DJ Mati takes the Red Rüm at 9pm, and the leather bar crowd knows the way.",
+"es": "DJ Mati se apodera del Red Rüm a las 9pm, y la clientela leather ya sabe el camino.",
+"src": "2826b05019"
+},
+"restorative yoga with christopher|eagle puerto vallarta|12:00": {
+"en": "Restorative yoga indoors at noon, 300 MXN. Stretch it out before the leather and fetish crowd arrives tonight.",
+"es": "Yoga restaurativa bajo techo al mediodía, 300 MXN. Estírate antes de que llegue el cuero y el fetish esta noche.",
+"src": "d97910d9d0"
+},
+"restorative yoga with christopher|eagle puerto vallarta|18:00": {
+"en": "Restorative yoga with Christopher on the rooftop, 6pm, 300 MXN. Slow down, then go find the theme night.",
+"es": "Yoga restaurativo con Christopher en la terraza, 6pm, 300 MXN. Baja revoluciones y luego ve a la noche temática.",
+"src": "bc641bd0db"
+},
 "rewind monaco gina daniel|the palm cabaret and bar|17:00": {
 "en": "Gina Ibarra, Daniel Celis and the Mónaco Band PV run through five decades of hits for $757 MXN.",
 "es": "Gina Ibarra, Daniel Celis y la Mónaco Band PV recorren cinco décadas de éxitos por $757 MXN.",
 "src": "4d6ecdddbe"
+},
+"rewind the music that shaped our lives|the palm cabaret and bar|17:00": {
+"en": "Gina Ibarra, Daniel Celis and the Mónaco Band PV run through five decades of songs at The Palm, 5pm.",
+"es": "Gina Ibarra, Daniel Celis y la Mónaco Band PV recorren cinco décadas de canciones en The Palm, 5pm.",
+"src": "b4d7eac993"
 },
 "rhythm on the rocks line dance|vallarta gay community center|18:00": {
 "en": "Line dancing at 6pm: learn new steps, build confidence, get moving.",
@@ -1158,6 +2328,11 @@
 "en": "Velvet Storm 3 and Bingo Bitch 7 rock Awaysis, 2 to 5pm, with happy hour in the mix.",
 "es": "Velvet Storm 3 y Bingo Bitch 7 sacuden Awaysis, 2 a 5pm, con happy hour de por medio.",
 "src": "b5bd96b044"
+},
+"rocking party with velvet storm|awaysis bar restaurant|15:00": {
+"en": "Velvet Storm rocks Awaysis at 3pm. Live music and a full kitchen, a few blocks up from the river.",
+"es": "Velvet Storm rockea en Awaysis a las 3pm. Música en vivo y cocina completa, a unas cuadras del río.",
+"src": "a26b7b4ae3"
 },
 "rocking party with velvet storm|awaysis|15:00": {
 "en": "Velvet Storm rocks the house from 3pm. Show up and let it shake you.",
@@ -1194,10 +2369,20 @@
 "es": "Pickleball en la azotea con playlist al atardecer y spritz especiales. Dinkea con medida.",
 "src": "b8cf219c8c"
 },
+"rooftop pickleball|eagle puerto vallarta|16:00": {
+"en": "Rooftop pickleball at 4pm, 300 MXN a session, water and towels free. Paddle up.",
+"es": "Pickleball en la azotea a las 4pm, 300 MXN la sesión, agua y toallas gratis. A darle.",
+"src": "96c8561f08"
+},
 "rouge cabaret|coco cabaret|17:00": {
-"en": "Rouge Cabaret brings Parisian seduction to Coco Cabaret, 5pm, $757 MXN.",
-"es": "Rouge Cabaret trae la seducción parisina a Coco Cabaret, 5pm, $757 MXN.",
-"src": "f272a5782b"
+"en": "FEBO Entertainment brings Parisian cabaret to Coco Cabaret at 5pm: passion, dance and seduction.",
+"es": "FEBO Entertainment trae cabaret parisino a Coco Cabaret a las 5pm: pasión, baile y seducción.",
+"src": "7e38fc7360"
+},
+"sabadrink promos en litros|playroom pv|20:00": {
+"en": "Liter promo night at the sex-positive bar: drinks by the liter, board games if you get shy.",
+"es": "Noche de promos en litros en el bar sex-positive: chelas por litro y juegos de mesa si te da pena.",
+"src": "2d318c7cd5"
 },
 "salsa class|vallarta gay community center|18:30": {
 "en": "Salsa class at 6:30pm: add rhythm to your Monday at the center.",
@@ -1214,10 +2399,20 @@
 "es": "Salsa en vivo con Roberto Díaz y Alex Wera, 8pm. Ritmos latinos en La Catrina.",
 "src": "6a24058372"
 },
+"sanctuary sings karaoke with nick rogers|sanctuary pv|21:00": {
+"en": "Nick Rogers hosts karaoke after the lotería at 9pm. Warm up your voice, or just your nerve.",
+"es": "Nick Rogers lleva el karaoke después de la lotería, a las 9pm. Calienta la voz o el valor.",
+"src": "de32fc4871"
+},
 "sanctuary sings karaoke|sanctuary pv|21:00": {
 "en": "Karaoke from 9pm to midnight at the new spot in the old Los Amigos space. Fresh bar, familiar songs.",
 "es": "Karaoke de 9pm a medianoche en el nuevo lugar del antiguo Los Amigos. Bar nuevo, canciones de siempre.",
 "src": "d8ea95c1ed"
+},
+"santa s red hot temptations making spirits wet festival|cheeky pool club|12:00": {
+"en": "Free wieners at noon at a clothing-optional pool party. Minimum spend applies, dignity optional.",
+"es": "Wieners gratis al mediodía en una fiesta de alberca sin ropa. Hay consumo mínimo, la pena es opcional.",
+"src": "2e98b4302c"
 },
 "sarah joy to the world|act2pv|19:30": {
 "en": "Sarah Joy brings the holiday chaos for $649 MXN at 7:30pm.",
@@ -1239,20 +2434,40 @@
 "es": "Scrabble Club en Qulture, 12:30pm, con happy hour todo el día. Letras y vino, buena combinación.",
 "src": "9133a86f13"
 },
+"seatings|oscar s|17:30": {
+"en": "Seatings from 5:30pm at Oscar's, so pick your hour and settle in for the evening.",
+"es": "Turnos desde las 5:30pm en Oscar's: elige tu hora y acomódate para la noche.",
+"src": "1c5ce2360a"
+},
 "selena tribute como la flor starring losana|the palm cabaret and bar|19:00": {
 "en": "Losana and a team of dancers do Selena's hits. Bidi bidi bom, you'll be dancing too.",
 "es": "Losana y su equipo de bailarines con los éxitos de Selena. Bidi bidi bom, vas a bailar también.",
 "src": "22ecb48843"
 },
 "shangela in star struck|the palm cabaret and bar|21:00": {
-"en": "Shangela brings Star Struck to the stage at 9pm for $757 MXN. Larger than life, and then some.",
-"es": "Shangela trae Star Struck al escenario a las 9pm por $757 MXN. Más grande que la vida, y de sobra.",
-"src": "a857afd330"
+"en": "Shangela at 9pm, larger than life on a cabaret stage. Dress like you mean it.",
+"es": "Shangela a las 9pm, gigante en el escenario del cabaret. Vístete como si lo sintieras.",
+"src": "e31de37594"
+},
+"shangela in star struck|the palm cabaret and bar|22:30": {
+"en": "Shangela brings her larger-than-life cabaret to The Palm at 10:30pm for $757 MXN. Star power, plainly.",
+"es": "Shangela trae su cabaret descomunal a The Palm a las 10:30pm por $757 MXN. Puro poder de estrella.",
+"src": "4f15d3b46d"
 },
 "shannon maracle blues|la catrina cantina|19:00": {
 "en": "Shannon Maracle's blues fill the room with soul. Voice and presence, nothing else needed.",
 "es": "El blues de Shannon Maracle llena el lugar de alma. Voz y presencia, nada más.",
 "src": "dfa5670915"
+},
+"sherry vine dirty blonde|the palm cabaret and bar|21:00": {
+"en": "Sherry Vine brings R-rated parodies and live vocals to The Palm at 9pm. Adults only, obviously.",
+"es": "Sherry Vine llega a The Palm a las 9pm con parodias R-rated y voz en vivo. Solo adultos, obvio.",
+"src": "e9f1eb2faf"
+},
+"shine on an evening with pink floyd|coco cabaret|17:00": {
+"en": "Pink Floyd's art-rock anthems played live at 5pm, $757 MXN. Bring your air guitar.",
+"es": "Los himnos de art-rock de Pink Floyd en vivo a las 5pm, $757 MXN. Trae tu guitarra imaginaria.",
+"src": "c431aa02e8"
 },
 "shoe drive|reinas|14:00": {
 "en": "New shoes for local kids aged 4 to 12, drop them at Reinas and feel good about your afternoon.",
@@ -1264,15 +2479,35 @@
 "es": "Proyecciones de Broadway, sing-alongs y cabaret, gratis, de 3pm a 7pm.",
 "src": "acb4ae1553"
 },
+"showtunes pop requests sing a long|garbo piano bar|22:00": {
+"en": "Showtunes, pop and requests at 10pm. The piano bar has been at this since 2002 for a reason.",
+"es": "Showtunes, pop y peticiones a las 10pm. Este piano bar lleva en esto desde 2002 por algo.",
+"src": "cfe7150078"
+},
 "smart ass trivia with aj at 7|awaysis|14:00": {
 "en": "Happy hour 2 to 5, then Smart-Ass Trivia with AJ at 7. Come for the drinks, stay to prove a point.",
 "es": "Happy hour de 2 a 5 y luego trivia con AJ a las 7. Ven por la bebida, quédate a demostrar que sabes.",
 "src": "e5741037aa"
 },
+"smart ass trivia with aj|awaysis bar restaurant|19:00": {
+"en": "Smart-Ass Trivia with AJ at 7pm, in a bar that calls itself the bar for everyone.",
+"es": "Trivia Smart-Ass con AJ a las 7pm, en un bar que se llama a sí mismo el bar de todos.",
+"src": "209f1b3d5c"
+},
 "smart ass trivia with aj|awaysis|19:00": {
 "en": "Trivia with AJ at 7pm, where being a smart-ass is finally the point.",
 "es": "Trivia con AJ a las 7pm, donde ser sabelotodo por fin suma puntos.",
 "src": "b3cef2f532"
+},
+"sol rose in beyond the sea and beyond|the palm cabaret and bar|17:00": {
+"en": "Swing, jazz and Bobby Darin style, with a live band and dancers, for $757 MXN.",
+"es": "Swing, jazz y el estilo de Bobby Darin, con banda en vivo y bailarines, por $757 MXN.",
+"src": "cff95c835e"
+},
+"soul divas starring diana villamonte|la catrina cantina|18:00": {
+"en": "Diana Villamonte, one of the town's most celebrated voices, takes on the soul divas at 6pm.",
+"es": "Diana Villamonte, una de las voces más celebradas de la ciudad, le entra a las divas del soul a las 6pm.",
+"src": "d15d990015"
 },
 "soul line dancing|la cantina margarita|17:00": {
 "en": "Soul line dancing, 5 to 7. No partner, no problem, just follow the line.",
@@ -1304,10 +2539,35 @@
 "es": "Español para Principiantes en el Centro Gay + Comunitario, 4pm. Empieza desde cero, sin pena.",
 "src": "f93d8d412c"
 },
+"special holigay hours|burly bottom designs|11:00": {
+"en": "Special seasonal hours from 11am: outfits with attitude and gifts with style, all in one stop.",
+"es": "Horario especial de temporada desde las 11am: outfits con actitud y regalos con estilo en una sola parada.",
+"src": "6b2b0acd80"
+},
+"spencer todd|la catrina cantina|18:00": {
+"en": "Spencer & Todd play the country hits at 6pm. Stomp your boots, or just tap along.",
+"es": "Spencer & Todd tocan los hits de country a las 6pm. Pisa fuerte con las botas o solo marca el ritmo.",
+"src": "95f4d59c89"
+},
 "sports on screen|nacho daddy|11:00": {
 "en": "Tex-Mex, drinks and every sport on screen, a few blocks from the bars.",
 "es": "Tex-Mex, bebidas y todos los deportes en pantalla, a unas cuadras de los bares.",
 "src": "6c3d0432bb"
+},
+"starman david bowie tribute starring jordon carnegie|coco cabaret|17:00": {
+"en": "Jordon Carnegie channels Ziggy Stardust at 5pm, $757 MXN. Glam rock on a cabaret stage, glitter presumably included.",
+"es": "Jordon Carnegie se vuelve Ziggy Stardust a las 5pm, $757 MXN. Glam rock en escenario de cabaret, con brillo incluido.",
+"src": "3301e565ca"
+},
+"stela rosas latin rhythms|la catrina cantina|22:00": {
+"en": "Stela Rosas brings salsa, cumbia and more at 10pm, no cover. Latin rhythms and everyone's invited to dance.",
+"es": "Stela Rosas trae salsa, cumbia y más a las 10pm, sin cover. Ritmos latinos y todos invitados a bailar.",
+"src": "ea0be64237"
+},
+"stella rosas latin rhythms|la catrina cantina|22:00": {
+"en": "Stella Rosas brings salsa and cumbia at 10pm, no cover. Just move your hips.",
+"es": "Stella Rosas trae salsa y cumbia a las 10pm, sin cover. Solo mueve las caderas.",
+"src": "2fa597b9f2"
 },
 "stella rosas latin rythms|la catrina cantina|22:00": {
 "en": "Stella Rosas spins salsa and cumbia at 10pm, no cover. Everyone's invited to dance.",
@@ -1318,6 +2578,16 @@
 "en": "Tia Gloria hosts drag bingo at the bear bar, with prizes and a 2x1 drink before 8.",
 "es": "Tia Gloria presenta bingo drag en el bar bear, con premios y bebida 2x1 antes de las 8.",
 "src": "8f6af3b82e"
+},
+"studs new years week puerto vallarta|studs bear leather bar|21:00": {
+"en": "Seven days, seven nights: bears, leather lovers and kinksters together for NYE.",
+"es": "Siete días, siete noches: osos, amantes del cuero y kinksters juntos en año nuevo.",
+"src": "5ee56bae86"
+},
+"studs new years week vip package|basilio badillo 283 48380 puerto vallarta mexico|20:00": {
+"en": "The bear, leather and fetish spot throws its biggest week of the year.",
+"es": "El punto de osos, cuero y fetish celebra su semana más grande del año.",
+"src": "decec885a1"
 },
 "sunday daddies night at studs|studs bear leather bar|20:00": {
 "en": "Daddies and the men who like them, at the men-only bear and leather bar. Happy hour 3 to 8pm, so pace yourself.",
@@ -1359,6 +2629,11 @@
 "es": "Fiesta en la alberca de la azotea cada domingo, de 1 a 7, con DJ J Zuart y DJ Marcos De Coss.",
 "src": "d86bef713f"
 },
+"sunday pool party|the tryst puerto vallarta|13:00": {
+"en": "Rooftop pool, 1pm to 7pm, with DJ J Zuart and DJ Marcos De Coss on the decks.",
+"es": "Alberca en la azotea de 1pm a 7pm, con DJ J Zuart y DJ Marcos De Coss en las tornamesas.",
+"src": "3ca760e89b"
+},
 "sunday pool party|the tryst rooftop bar|13:00": {
 "en": "DJs J Zuart and Marcos De Coss on a gay hotel rooftop from 1 to 7. Sunscreen and nerve, in that order.",
 "es": "DJ J Zuart y Marcos De Coss en la azotea de un hotel gay de 1 a 7. Bloqueador y descaro, en ese orden.",
@@ -1388,6 +2663,11 @@
 "en": "Free sunset mixer at the infinity pool from 6pm. Mingle with guests and old friends.",
 "es": "Mixer gratis al atardecer en la alberca infinity desde las 6pm. Convive con huéspedes y amigos.",
 "src": "a2120c850c"
+},
+"sunset social mixers|casa cupula|18:00": {
+"en": "An early pool mixer from 6 PM. Perfect for the shy: you can hide behind a cocktail and still look social.",
+"es": "Un mixer temprano en la alberca desde las 6 PM. Ideal para los tímidos: te escondes tras un trago y pareces sociable.",
+"src": "438b8e9de7"
 },
 "sunset yacht cruise|estigo|16:30": {
 "en": "A sunset cruise from Estigo at 4:30pm: get on the water and let the sky do the rest.",
@@ -1425,9 +2705,44 @@
 "src": "1d60edd10a"
 },
 "sutton lee seymour sasshole|the palm cabaret and bar|21:00": {
-"en": "Sutton Lee Seymour celebrates 12 years in Vallarta with unfiltered comedy and live vocals.",
-"es": "Sutton Lee Seymour celebra 12 años en Vallarta con comedia sin filtro y voces en vivo.",
-"src": "1d60edd10a"
+"en": "Sutton Lee Seymour returns with an all-new show from $700 MXN. Two sold-out seasons say the queen delivers.",
+"es": "Sutton Lee Seymour vuelve con show nuevo desde $700 MXN. Dos temporadas agotadas dicen que la reina cumple.",
+"src": "255b17e8c1"
+},
+"sylvie and the zippers live|awaysis|19:00": {
+"en": "Sylvie and The Zippers live at 7pm, at the bar for everyone.",
+"es": "Sylvie and The Zippers en vivo a las 7pm, en el bar de todos.",
+"src": "0f677cd515"
+},
+"tangolero tromba vetusta|black mirror|18:00": {
+"en": "Tango, bolero, dance and circus arts at $700 MXN. A little of everything, all at once.",
+"es": "Tango, bolero, baile y circo por $700 MXN. Un poco de todo, todo a la vez.",
+"src": "6b3af9eed7"
+},
+"tcg lgbtq meet up|playroom pv|18:00": {
+"en": "A queer trading card game meetup at a bar with board games and specialty cocktails.",
+"es": "Encuentro LGBTQ+ de juegos de cartas en un bar con juegos de mesa y cócteles especiales.",
+"src": "5a990bb812"
+},
+"tcg magic the gathering pokemon lorcana yugioh|playroom pv|19:00": {
+"en": "Cards at 7pm, specialty cocktails at hand: nerd night with a side of flirt.",
+"es": "Cartas a las 7pm y cocteles de especialidad: noche de ñoños con su toque de coqueteo.",
+"src": "1f845c62c5"
+},
+"tcg magic the gathering|playroom gamer cafe bar|19:00": {
+"en": "Cards at 7pm, and a gamer cafe bar to soften the losses. Nerds welcome.",
+"es": "Cartas a las 7pm y un cafe bar gamer para sobrellevar las derrotas. Nerds bienvenidos.",
+"src": "a60bddf422"
+},
+"tcg magic the gathering|playroom pv|19:00": {
+"en": "Cards at 7pm in a bar with board games and cocktails. Nerds, this one's for you.",
+"es": "Cartas a las 7pm en un bar con juegos de mesa y cócteles. Nerdos, esto es para ustedes.",
+"src": "6dad05f5e6"
+},
+"tcg meet up beginners always welcome|playroom pv|18:00": {
+"en": "A card game meet-up at 6pm where beginners are welcome. Board games, specialty cocktails and no pressure to know the meta.",
+"es": "Encuentro de juegos de cartas a las 6pm donde principiantes son bienvenidos. Juegos de mesa, cocteles y cero presión por saber el meta.",
+"src": "dd760b06a4"
 },
 "tell it to the drag|la catrina cantina|23:00": {
 "en": "Tell It to the Drag! at 11pm: air dirty laundry, sip tequila, and hear Juan Gabriel hits.",
@@ -1435,9 +2750,14 @@
 "src": "6e1fb66a2d"
 },
 "temptation pool party|casa cupula|15:00": {
-"en": "Temptation Pool Party at Casa Cupula, 3 to 8pm Friday, resident DJs and Alan Cabrera, $23.18 USD.",
-"es": "Temptation Pool Party en Casa Cupula, viernes de 3 a 8pm, DJs residentes y Alan Cabrera, $23.18 USD.",
-"src": "d1e4f92459"
+"en": "Friday's Temptation Pool Party is for men, with resident DJs and Alan Cabrera hosting. About $23 USD.",
+"es": "La Temptation Pool Party del viernes es solo para hombres, con DJs residentes y Alan Cabrera de anfitrión. Unos $23 USD.",
+"src": "54d4d09e45"
+},
+"texas embassy blues band happy hour 4 6|nacho daddy|20:30|4 to 6pm": {
+"en": "Blues at 8:30, and happy hour 4 to 6 with MX$25 Corona or Pacífico and MX$40 house margaritas.",
+"es": "Blues a las 8:30, y happy hour de 4 a 6 con Corona o Pacífico a MX$25 y margaritas de la casa a MX$40.",
+"src": "f395b7418d"
 },
 "texas embassy blues band|nacho daddy|20:30": {
 "en": "Texas Embassy Blues Band upstairs at 8:30pm. Tex-Mex and blues to start the weekend.",
@@ -1453,6 +2773,16 @@
 "en": "The Arbeda Quartet with Montse, live at 10pm. Late set, good reason to stay out.",
 "es": "The Arbeda Quartet con Montse, en vivo a las 10pm. Set tardío, buena razón para seguir fuera.",
 "src": "37dff8f22a"
+},
+"the arbeda quartet|social club pv|22:00": {
+"en": "The Arbeda Quartet plays at 10pm. Live strings to close out the night properly.",
+"es": "The Arbeda Quartet toca a las 10pm. Cuerdas en vivo para cerrar bien la noche.",
+"src": "7299c6d37f"
+},
+"the availables|awaysis|19:00": {
+"en": "Three hours of songs built for dancing and singing along. The Availables at Awaysis, 7pm.",
+"es": "Tres horas de canciones para bailar y cantar. The Availables en Awaysis, 7pm.",
+"src": "47f8ac7b59"
 },
 "the beatles now and then|act2pv|17:00": {
 "en": "A new Beatles tribute band from Giorgio Morales of Los Bambinos, 5pm, $757 MXN.",
@@ -1474,10 +2804,15 @@
 "es": "Bourbon y música a las 7pm. Una forma civilizada de empezar el desmadre.",
 "src": "83249f573e"
 },
+"the eagle christmas market|eagle puerto vallarta|16:00": {
+"en": "A rooftop Christmas market stacked with the usual Sunday Funday at Eagle. Vendors get in free.",
+"es": "Mercadito navideño en la terraza, junto al Sunday Funday de Eagle. Los vendedores entran gratis.",
+"src": "c27c82afb5"
+},
 "the girls from paco s ranch|paco s ranch|00:00": {
-"en": "Midnight and 3 AM drag sets at the oldest gay club in town, running since 1989.",
-"es": "Drag a medianoche y a las 3 AM en el club gay más viejo de la ciudad, desde 1989.",
-"src": "3071df239c"
+"en": "Miss Paco's Ranch XL 2027 applications are open, and the oldest gay club in town wants a queen.",
+"es": "Ya abrieron las solicitudes para Miss Paco's Ranch XL 2027 en el club gay más viejo de la ciudad.",
+"src": "9c3a9a05fa"
 },
 "the girls from|paco s ranch|00:00": {
 "en": "Midnight drag at the oldest gay club in town, with a 3 AM encore for the night owls.",
@@ -1494,6 +2829,16 @@
 "es": "Cuatro voces reviven a Sinatra y Dean a las 5pm, $757 MXN. Swing de traje.",
 "src": "a30c80aaa4"
 },
+"the rat pack show|the palm cabaret and bar|19:00": {
+"en": "Las Vegas glamour, the Rat Pack way, at 7pm. From $700 MXN.",
+"es": "Glamour de Las Vegas, al estilo Rat Pack, a las 7pm. Desde $700 MXN.",
+"src": "32b9169161"
+},
+"the red bingo with wendy warhol|the red door bar pv|18:00": {
+"en": "Wendy Warhol calls the bingo in Versalles at 6pm, with prizes and happy hour from 5 to 8pm.",
+"es": "Wendy Warhol canta el bingo en Versalles a las 6pm, con premios y happy hour de 5 a 8pm.",
+"src": "55b29c2a0d"
+},
 "the red bingo with wendy warhol|the red door|18:00": {
 "en": "Wendy Warhol calls the bingo, happy hour runs 5 to 8pm.",
 "es": "Wendy Warhol canta el bingo, happy hour de 5 a 8pm.",
@@ -1503,6 +2848,16 @@
 "en": "Hard bop at 10pm, the kind of jazz that makes shy people suddenly interesting.",
 "es": "Hard bop a las 10pm, jazz del que vuelve interesante hasta al más tímido.",
 "src": "da1610705b"
+},
+"the streisand effect starring partiz|the palm cabaret and bar|19:00": {
+"en": "Back by popular demand: Patriz in the Streisand role, $757 MXN a seat.",
+"es": "Por demanda popular: Patriz en el papel de Streisand, $757 MXN el asiento.",
+"src": "dec690b6ac"
+},
+"the tryst drag brunch|the tryst puerto vallarta|12:00": {
+"en": "Drag brunch at noon, then straight into the Sunday pool party. Pace yourself.",
+"es": "Brunch con drags al mediodía y de ahí directo a la fiesta en la alberca. Ve con calma.",
+"src": "a4bf9866c5"
 },
 "the tryst drag brunch|the tryst rooftop bar|12:00": {
 "en": "Noon drag brunch on the rooftop, then the pool party rolls right in. Pace yourself accordingly.",
@@ -1524,6 +2879,16 @@
 "es": "Hard bop con The Socialites a las 10pm. Jazz inteligente para una noche larga.",
 "src": "02ada8fc09"
 },
+"thicc with murff|papi pv|04:00": {
+"en": "DJ Murff spins by the pool from 4 to 8 AM, and Ubers leave Lázaro Cárdenas Park at 3:30. Pace yourself.",
+"es": "DJ Murff toca junto a la alberca de 4 a 8 AM, y los Ubers salen del Parque Lázaro Cárdenas a las 3:30. Mide tu ritmo.",
+"src": "f8abbf5d67"
+},
+"thrifty thursday at pool club pv|casa cupula|15:00": {
+"en": "Free entry from 3pm and house DJs spinning pop and house hits by the pool. That is the whole Thursday.",
+"es": "Entrada gratis desde las 3pm y DJs de house con pop y house hits junto a la alberca. Todo tu jueves.",
+"src": "11707e4c6a"
+},
 "thrifty thursday pool party|casa cupula|15:00": {
 "en": "Free Thursday at 3pm: house DJs, pop and house hits, and a pool to cool off in.",
 "es": "Jueves gratis a las 3pm: DJs de casa, éxitos pop y house, y alberca para refrescarte.",
@@ -1538,6 +2903,11 @@
 "en": "Tina Burner with live parodies, costume changes and campy humor. A discharge worth showing up for.",
 "es": "Tina Burner con parodias en vivo, cambios de vestuario y humor camp. Una baja que vale la pena presenciar.",
 "src": "047525df85"
+},
+"tina the tribute starring diana villamonte|the palm cabaret and bar|19:00": {
+"en": "Diana Villamonte channels the Queen of Rock 'n' Roll at 7pm, $757 MXN.",
+"es": "Diana Villamonte encarna a la Reina del Rock 'n' Roll a las 7pm, $757 MXN.",
+"src": "681cf1bfbb"
 },
 "tonny kenneth reimagined|la catrina cantina|19:00": {
 "en": "Tonny Kenneth brings visuals, costume changes and rock-to-pop hits to La Catrina Cantina.",
@@ -1589,15 +2959,45 @@
 "es": "2x1 en drinks de la casa de 3 a 6pm, y el Dark Room abre a las 6.",
 "src": "1c9f212ad4"
 },
+"tuesday stripped down bingo at studs|studs bear leather bar|20:30": {
+"en": "Tia Gloria hosts drag bingo at the bear and leather bar, prizes from local sponsors, first game at 8:30pm.",
+"es": "Tia Gloria conduce bingo drag en el bar bear, con premios de patrocinadores locales, primer juego a las 8:30pm.",
+"src": "ff9c0d714c"
+},
+"tummy tuesday jockstrap edition|diablos and daddies|": {
+"en": "Jockstrap edition of Tummy Tuesday, with a free welcome shot to get you in the door.",
+"es": "Tummy Tuesday en versión jockstrap, con un shot de bienvenida gratis para arrancar.",
+"src": "56becc4bd8"
+},
 "tynomi banks she works hard for the money|the palm cabaret and bar|21:00": {
 "en": "Tynomi Banks with The Velvet Boys, $757 MXN. High fashion and hard work.",
 "es": "Tynomi Banks con The Velvet Boys, $757 MXN. Alta moda y trabajo duro.",
 "src": "2711f45665"
 },
+"uncut xl new years afters with joshua ruiz cindel|papi pv|04:00": {
+"en": "4am afters with Joshua Ruiz and Cindel, phones and cameras stay out of the play area.",
+"es": "After a las 4am con Joshua Ruiz y Cindel; celulares y cámaras fuera de la zona de juego.",
+"src": "fa03c99a8e"
+},
+"uncut xl with joshua ruiz and cindel|papi pv|04:00": {
+"en": "The after-party runs 4 to 8 AM Thursday, out in the open at Amaria. No phones, no cameras.",
+"es": "La after-party es de 4 a 8 AM el jueves, al aire libre en Amaria. Sin celulares ni cámaras.",
+"src": "b5651db145"
+},
 "underwear night|eagle puerto vallarta|21:00": {
 "en": "Underwear Night at the Eagle: strip down to the essentials, 9pm. Rooftop pickleball optional.",
 "es": "Underwear Night en el Eagle: quédate en lo esencial, 9pm. El pickleball en la azotea es opcional.",
 "src": "e13e7107ba"
+},
+"unlimited tacos with live dj|the tryst puerto vallarta|": {
+"en": "Unlimited tacos for 400 MXN in the courtyard, with a live DJ keeping the party going.",
+"es": "Tacos ilimitados por 400 MXN en el patio, con DJ en vivo que le pone ritmo a la fiesta.",
+"src": "77b6f2eae0"
+},
+"unlimited tacos with live dj|the tryst rooftop bar|": {
+"en": "Unlimited tacos for 400 MXN in the Courtyard, with a live DJ working the room.",
+"es": "Tacos ilimitados por 400 MXN en el Courtyard, con DJ en vivo poniendo el ambiente.",
+"src": "09bdce66d1"
 },
 "vallarta botanical gardens hike|act2pv|08:30": {
 "en": "Guided hike to the Botanical Gardens, meeting at Act2PV Fridays at 8:30am.",
@@ -1619,10 +3019,30 @@
 "es": "Noche de vaqueros de 7pm a 2am, Dark Room abierto todo el tiempo. Las botas se sugieren solas.",
 "src": "2572abe565"
 },
+"velvet storm|awaysis|15:00": {
+"en": "Classic rock, pop and a little disco from 3 PM, then The Availables take over at 7. Pace yourself.",
+"es": "Rock clásico, pop y un poco de disco desde las 3 PM, y a las 7 llegan The Availables. Ve con calma.",
+"src": "3ecdea8dfc"
+},
+"visions of love miana melendez|black mirror|18:00": {
+"en": "Miana Melendez sings Visions of Love live at Black Mirror at 6pm, $400 MXN. Music and romance in a small lounge.",
+"es": "Miana Melendez canta Visions of Love en vivo en Black Mirror a las 6pm, $400 MXN. Música y romance en un lounge íntimo.",
+"src": "7889c79eec"
+},
 "walk like a man a tribute to frankie valli|act2pv|17:00": {
 "en": "Paul Fracassi takes on Frankie Valli and The Four Seasons. Four seasons of hits, one voice.",
 "es": "Paul Fracassi interpreta a Frankie Valli y The Four Seasons. Cuatro estaciones de éxitos, una voz.",
 "src": "51ab42ea48"
+},
+"watch party wednesday christmas vacation|cheeky lounge|19:00": {
+"en": "Christmas Vacation on the screen at Cheeky Lounge, 7pm, with free popcorn and cocktails on the side.",
+"es": "Christmas Vacation en pantalla en Cheeky Lounge, 7pm, con palomitas gratis y cocteles a un lado.",
+"src": "ca33002d3c"
+},
+"watch party wednesday elf|cheeky lounge|19:00": {
+"en": "Elf on the screen, free popcorn in hand, carols optional but likely.",
+"es": "Elf en pantalla, palomitas gratis y villancicos a todo volumen, aunque no quieras.",
+"src": "5221953349"
 },
 "waterfall hike|lazaro cardenas park|10:00": {
 "en": "A guided trek to a Vallarta waterfall, wheels up from Lazaro Cardenas Park at 10am any day you like.",
@@ -1638,6 +3058,21 @@
 "en": "Live music with weekend brunch at Jardín Café Lounge.",
 "es": "Música en vivo con el brunch de fin de semana en Jardín Café Lounge.",
 "src": "0777c291fe"
+},
+"white diamonds pool party|cheeky pool club|11:00": {
+"en": "White and silver, men only, clothing optional, 11 AM to 6 PM. Day two of New Year's in Paradise.",
+"es": "Blanco y plata, solo hombres, sin ropa obligatoria, de 11 AM a 6 PM. Día dos de New Year's in Paradise.",
+"src": "ed5b06fa36"
+},
+"white party pv at industry|industry night club pv|23:00": {
+"en": "White Party PV takes over Industry at 11pm with DJs Bravat and Diego Alvarez. Dress white, dance till the year gives up.",
+"es": "White Party PV se apodera de Industry a las 11pm con los DJs Bravat y Diego Alvarez. De blanco y a bailar hasta que el año se rinda.",
+"src": "1205b0ae31"
+},
+"wine food pairing|whiskey kitchen|16:00": {
+"en": "A sommelier-led wine and food pairing, Dec 29, $500 MXN per person.",
+"es": "Maridaje de vino y comida guiado por sommelier, 29 de dic, $500 MXN por persona.",
+"src": "f7d9f3329a"
 },
 "women s wednesday bogo until 9 burritox ladies special|opal bar pv|17:00": {
 "en": "Ladies take over Opal from 5, with BOGO till 9 and a BurritoX special to keep the night going.",
@@ -1659,15 +3094,40 @@
 "es": "Yoga en el Centro Comunitario Gay+ de Vallarta, sábados 10am. Un espacio gratis para respirar y reconectar.",
 "src": "73e5ea0de3"
 },
+"yoga for beginners with christopher|eagle puerto vallarta|12:00": {
+"en": "Beginner yoga indoors at noon, 300 MXN. Everyone starts somewhere, and this is a fine somewhere.",
+"es": "Yoga para principiantes bajo techo a mediodía, 300 MXN. Todos empezamos en algún lado, y este es buen lugar.",
+"src": "014a17b37a"
+},
+"yoga gentle flow restore with steve|eagle puerto vallarta|19:00": {
+"en": "Gentle flow and restore yoga with Steve at 7pm, 300 MXN, in a leather bar. Stretch first, leather after.",
+"es": "Yoga gentle flow y restore con Steve a las 7pm, 300 MXN, en un bar leather. Primero estira, luego el cuero.",
+"src": "c87a87ae21"
+},
 "yoga men s sexual wellness|eagle puerto vallarta|10:00": {
 "en": "Men's sexual wellness yoga at 10am, 200 MXN. Stretch and breathe.",
 "es": "Yoga de bienestar sexual para hombres a las 10am, 200 MXN. Estira y respira.",
 "src": "24b86d9663"
 },
+"yoga with steve|eagle puerto vallarta|19:00": {
+"en": "Morning yoga with Steve on the Eagle rooftop, 300 MXN. Stretch out before the leather comes out.",
+"es": "Yoga con Steve en la terraza del Eagle, 300 MXN. Estírate antes de que salga el cuero.",
+"src": "424ae474b0"
+},
 "yoga|eagle puerto vallarta|10:00": {
 "en": "10am yoga, clothing optional, 200 MXN. Stretch first, tan later.",
 "es": "Yoga a las 10am, sin ropa, 200 MXN. Primero estira, luego te asoleas.",
 "src": "7dedde6254"
+},
+"zacks dnd table|playroom pv|20:00": {
+"en": "Board games and specialty cocktails at a sex-positive bar. Dungeon master optional.",
+"es": "Juegos de mesa y cócteles de especialidad en un bar sex-positive. El dungeon master es opcional.",
+"src": "f47841325e"
+},
+"zoe lewis a very chilli christmas|the palm cabaret and bar|17:00": {
+"en": "Zoe Lewis mixes flamenco guitar, percussion, swing and Christmas classics at The Palm, 5pm, $757 MXN.",
+"es": "Zoe Lewis mezcla guitarra flamenca, percusión, swing y clásicos navideños en The Palm, 5pm, $757 MXN.",
+"src": "adcb439006"
 },
 "zumba classes|vallarta gay community center|18:30": {
 "en": "Zumba at 6:30pm, all levels, in a safe and inclusive room. Sweat with the community.",

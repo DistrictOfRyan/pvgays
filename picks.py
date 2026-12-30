@@ -134,10 +134,16 @@ def grade(e, J):
     return t if t == 2 or J.order(e) >= 0 else -1
 
 
+def every_night(e, J):
+    """A thin day is filled with that weekday's own nights first: what is on every night can wait (2026-12-30, "Nightly local
+    talent show" was a Monday pick). Twenty points, two steps of the score."""
+    return 20 if J.usual(e) == "Every night" else 0
+
+
 def weight(e, J, pick=0):
     """The home page's order, worked out here so the page and the replay can't disagree. `pick` is 2 for a day's top pick."""
     return (grade(e, J) * 10000 + pick * 200 + e["score"] * 10 + {"drag": 6, "women": 6, "party": 5, "bear": 5, "pool": 4, "music": 3}.get(e["category"], 0)
-            - (40 if e.get("projected") else 0) - (30 if GENERIC.match(e["title"]) else 0))
+            - (40 if e.get("projected") else 0) - (30 if GENERIC.match(e["title"]) else 0) - every_night(e, J))
 
 
 def show_ids(events):
@@ -356,7 +362,7 @@ def draft(start=None, events=None):
         nights[t[0]] = nights.get(t[0], 0) + 1
     # Special first (a festival, an opening night, a one-night show), then a short run, and only then the weekly
     # shows and bar nights; within a kind, the old queer-first ranking decides. A repeat lead goes to the back.
-    R = lambda e: 10000 * grade(e, J) + 100 * J.order(e) + rank(e, nights) - (50 if norm_title(e["title"]) in had else 0)
+    R = lambda e: 10000 * grade(e, J) + 100 * J.order(e) + rank(e, nights) - (50 if norm_title(e["title"]) in had else 0) - every_night(e, J)
     days, used = {}, set()
     for d in WEEK.window(start):
         day = sorted([e for e in events if e["date"] == d.isoformat()], key=R, reverse=True)
@@ -400,8 +406,8 @@ def selftest():
          ev("d", "Delta", "Coco Cabaret", "2027-01-06"), ev("e", "Echo", "The Palm Cabaret and Bar", "2027-01-07"),
          ev("g", "Golf", "La Catrina Cantina", "2027-01-09"), ev("f", "Foxtrot", "Act2PV", "2027-01-10", "music", 4),
          ev("h", "Hotel", "Coco Cabaret", "2027-01-08"), ev("m", "Gay+ Mixer", "Lalo's Bar", "2027-01-05", "community"),
-         ev("w", "Weekly Bingo", "La Noche", "2027-01-08", "drag")]
-    J = SP.Judge(E, runs=R, season=[], bars=set(), seen=[["Weekly Bingo", "La Noche", "2027-01-01"]], ahead=[],
+         ev("w", "Weekly Bingo", "La Noche", "2027-01-08", "drag"), ev("n", "House Show", "The Bar", "2027-01-08", "drag")]
+    J = SP.Judge(E, runs=R, season=[], bars=set(), seen=[["Weekly Bingo", "La Noche", "2027-01-01"]] + [["House Show", "The Bar", "2027-01-0%d" % d] for d in range(1, 8)], ahead=[],
                  checks=[{"title": "gay mixer", "venue": None, "kind": "limited", "why": "moves", "tag": ["New place this week", "x"]}])
     by = {e["id"]: e for e in E}
     five = [e["id"] for e, _ in specials({"week_start": "2027-01-04"}, E, J)]
@@ -420,6 +426,7 @@ def selftest():
              ("a weekly night fails", any("'Weekly Bingo'" in x for x in said([item("a"), item("d"), item("w")])), said([item("a"), item("d"), item("w")])),
              ("three from one venue fail", any("one venue" in x for x in said([item("a"), item("b"), item("c"), item("d")])), ""),
              ("a made-up hook fails", any("the hook says" in x for x in said([item("a"), item("d"), item("e")], hook=["Legend", "returns", "Friday"])), ""),
+             ("a weekly night before an every-night one", weight(by["w"], J) > weight(by["n"], J) and J.usual(by["n"]) == "Every night", (weight(by["w"], J), weight(by["n"], J), J.usual(by["n"]))),
              ("a draft is not held to it", not block_problems({"week_start": "2027-01-04", "status": "draft", "specials": {"items": [item("a", short="")]}}, by, J), "")]
     for name, ok, got in tests:
         if not ok:

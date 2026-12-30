@@ -20,6 +20,7 @@ CSS = """<style>.week{list-style:none;flex:1;display:flex;flex-direction:column;
 .week .where{margin-top:7px;font:600 24px/1.25 var(--sans);color:var(--ink)}
 .week .tip{margin-top:5px;font:500 24px/1.25 var(--sans);color:var(--pink-hi,#ff5c9a)}
 .week.mid li{padding:19px 0}.week.mid h3{font-size:39px}.week.mid .where,.week.mid .tip{font-size:26px}
+.week.sm li{padding:13px 0}.week.sm i{font-size:40px}.week.sm h3{font-size:33px}.week.sm .where{margin-top:4px}.week.sm .where,.week.sm .tip{font-size:22px}
 .week.big li{padding:27px 0;grid-template-columns:170px 1fr}.week.big i{font-size:52px}.week.big h3{font-size:46px}.week.big .where,.week.big .tip{font-size:30px}
 .deck .dow.long{font-size:150px}
 .info li{grid-template-columns:1fr;row-gap:6px}.info h3{font-size:30px;color:var(--pink)}.info p{font:500 27px/1.36 var(--sans);color:var(--ink)}
@@ -70,42 +71,60 @@ def build(lang, out):
         return (f'<li><i style="font-size:36px">{esc(when)}</i><div><h3>{L("Cabaret and tribute shows", "Cabaret y tributos")}</h3>'
                 f'<div class="where">The Palm · Coco Cabaret · Act2PV · {L("most are", "casi todos")} {esc(price)}</div></div></li>')
 
+    SIZES = ["big", "mid", "", "sm"]
+    tight = {}  # card number -> how many steps it had to give: first the type size, then a row at a time
+
     def card(i, eyebrow, name, rows, days=False):
-        best, venues = [], set()
-        for e in sorted(rows, key=lambda e: (e["venue"] in venues, -e["score"], TP.late(e["start_time"]))) if len(rows) > MOST else rows:
-            if len(best) < MOST - days:
+        best, venues, step = [], set(), tight.get(i, 0)
+        full = min(len(rows), MOST - days)
+        start = 0 if full < 5 else 1 if full < 7 else 2
+        hold = full - max(0, step - (len(SIZES) - 1 - start))
+        for e in sorted(rows, key=lambda e: (e["venue"] in venues, -e["score"], TP.late(e["start_time"]))) if len(rows) > hold else rows:
+            if len(best) < hold:
                 venues.add(e["venue"])
                 best.append(e)
         best.sort(key=lambda e: TP.late(e["start_time"]))
         extra = cabaret() if days else ""
-        more, size = len(rows) - len(best), "big" if len(best) < 5 else "mid" if len(best) < 7 else ""
+        more, size = len(rows) - len(best), SIZES[min(start + step, len(SIZES) - 1)]
         foot = L(f"+{more} more at {url}", f"+{more} más en {url}") if more else url
         return (f'<section class="card day deck" id="c{i}">{BC.papel(i)}<header><div class="eyebrow">{eyebrow}</div><div class="dow{" acc" if re.search("[ÁÉÍÓÚáéíóú]", name) else ""}{" long" if len(name) > 9 else ""}">{name}</div></header>'
                 f'<ul class="week {size}">{"".join(item(e, days) for e in best)}{extra}</ul><footer>{esc(foot)}</footer></section>')
 
-    cards.append(card(1, L("Read it once", "Léelo una vez"), L("Most nights", "Casi diario"), most, days=True))
-    for i in range(7):
-        cards.append(card(i + 2, L("Every", "Cada"), TP.DAYS[lang][i], sorted(own[i], key=lambda e: TP.late(e["start_time"]))))
     facts = json.load(open(os.path.join(HERE, "data", "getting_there.json"), encoding="utf-8"))["facts"]
     items = "".join(f'<li><h3>{esc(x[lang]["h"])}</h3><p>{esc(x[lang]["p"])}</p></li>' for x in facts)
-    cards.append(f'<section class="card day deck" id="c9">{BC.papel(9)}<header><div class="eyebrow">{L("Getting there and home", "Cómo llegar y volver")}</div>'
-                 f'<div class="dow">{L("Rides", "Traslados")}</div></header><ul class="week info">{items}</ul><footer>{esc(url)}</footer></section>')
+    front = cards[:]
+
+    def deck():
+        cards = front[:]
+        cards.append(card(1, L("Read it once", "Léelo una vez"), L("Most nights", "Casi diario"), most, days=True))
+        for i in range(7):
+            cards.append(card(i + 2, L("Every", "Cada"), TP.DAYS[lang][i], sorted(own[i], key=lambda e: TP.late(e["start_time"]))))
+        cards.append(f'<section class="card day deck" id="c9">{BC.papel(9)}<header><div class="eyebrow">{L("Getting there and home", "Cómo llegar y volver")}</div>'
+                     f'<div class="dow">{L("Rides", "Traslados")}</div></header><ul class="week info">{items}</ul><footer>{esc(url)}</footer></section>')
+        return cards
+
     d = os.path.join(out, lang)
     os.makedirs(d, exist_ok=True)
-    page = open(os.path.join(HERE, "cards_template.html"), encoding="utf-8").read().replace("</head>", CSS + "</head>").replace("%%CARDS%%", "\n".join(cards))
+    frame = open(os.path.join(HERE, "cards_template.html"), encoding="utf-8").read().replace("</head>", CSS + "</head>")
     src = os.path.join(d, "deck.html")
-    open(src, "w", encoding="utf-8").write(page)
-    bad = []
+    OVER = """c => [...c.querySelectorAll('header,ul li,footer,.lede,.wm')].filter(e => { const r = e.getBoundingClientRect(), k = c.getBoundingClientRect(), f = c.querySelector('footer');
+        return r.left < k.left + 40 || r.right > k.right - 40 || r.top < k.top + 100 || r.bottom > k.bottom - 20 || e.scrollWidth > e.clientWidth + 1
+               || (f && e !== f && r.bottom > f.getBoundingClientRect().top + 1) }).map(e => e.textContent.slice(0, 40))"""
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": 1200, "height": 1400})
-        pg.goto("file:///" + os.path.abspath(src).replace("\\", "/"), wait_until="networkidle")
-        pg.evaluate("document.fonts.ready")
+        for _ in range(9):  # a card that runs over gives up type size first, then its last row, until everything fits
+            cards = deck()
+            open(src, "w", encoding="utf-8").write(frame.replace("%%CARDS%%", "\n".join(cards)))
+            pg.goto("file:///" + os.path.abspath(src).replace("\\", "/"), wait_until="networkidle")
+            pg.evaluate("document.fonts.ready")
+            bad = [(i, over) for i, c in enumerate(pg.query_selector_all(".card")) for over in [c.evaluate(OVER)] if over]
+            again = [i for i, _ in bad if 1 <= i <= 8]
+            if not again:
+                break
+            for i in again:
+                tight[i] = tight.get(i, 0) + 1
         for i, c in enumerate(pg.query_selector_all(".card")):
-            over = c.evaluate("""c => [...c.querySelectorAll('header,ul li,footer,.lede,.wm')].filter(e => { const r = e.getBoundingClientRect(), k = c.getBoundingClientRect();
-                return r.left < k.left + 40 || r.right > k.right - 40 || r.top < k.top + 100 || r.bottom > k.bottom - 20 || e.scrollWidth > e.clientWidth + 1 }).map(e => e.textContent.slice(0, 40))""")
-            if over:
-                bad.append((i, over))
             c.screenshot(path=os.path.join(d, f"{i + 1:02d}.png"))
         b.close()
     print(f"deck {lang}: {len(cards)} cards, {len(most)} nightly and {sum(map(len, own.values()))} day nights, {len(bad)} cards with layout problems {bad[:3]}")

@@ -1,6 +1,6 @@
-# PV Gays master list (933 entries, built 2026-12-30)
+# PV Gays master list (934 entries, built 2026-12-30)
 
-## Bars & clubs (119)
+## Bars & clubs (120)
 
 - **Anónimo Video Bar** (5/5, deep cut) · Rodolfo Gómez 157 · Zona Romántica
   - When: Hours last posted: 4pm-2am
@@ -46,6 +46,11 @@
   - When: Sundays at STUDS Bear Bar.
   - Sunday Daddies night at STUDS Bear & Leather Bar.
   - Sources: https://gaypv.com/event-calendar/partiescircuitbar-events/trivia-tacos-studs-puerto-vallarta/ https://thegaypassport.com/?p=6064271
+- **Diablos & Daddies** (5/5) · Basilio Badillo 329c · Zona Romántica
+  - When: Closed Mondays; hosted Bearadise's Tummy Tuesday on Dec 29
+  - Bear bar on Basilio Badillo, at the street number where Diablitos Cantina opened in 2023. They are two separate bars now: Diablitos moved to Madero 235.
+  - Own pages: https://www.instagram.com/diablosanddaddies/
+  - Sources: https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://thebearcalendar.com/events/ https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/
 - **Divas Bar** (5/5) · Francisco I. Madero 388 · Zona Romántica
   - When: Daily drag shows, open from 2pm
   - Small pop bar with daily drag shows and classic movie poster decor. Hosted a Las Más Divas de Vallarta show Aug 31, 2026.
@@ -274,11 +279,11 @@
   - Wine and tapas bar next to Galleria Dante, looking onto its sculpture garden. Mexican and Latin American wines, Mediterranean plates and house cocktails.
   - Own pages: http://www.divinodante.com https://www.instagram.com/divinodante/
   - Sources: https://wanderlog.com/place/details/1400886/di-vino-dante https://banderasnews.com/?p=42941 https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/
-- **Diablos & Daddies (Diablitos Cantina)** (5/5) · Basilio Badillo 329 · Zona Romántica
-  - When: Tue-Sun, dark room 6pm to 2am, closed Mondays; hosts Bearadise's Tummy Tuesday on Dec 29, 4 to 6pm
-  - Bear cantina on Basilio Badillo with Mexican devil decor and an outdoor patio. It opened in October 2023 as Diablitos Cantina and goes by Diablos & Daddies this season. Theme nights rotate through leather, vaqueros, beer bust and Bears, Jocks and COCKtails.
+- **Diablitos Cantina** (5/5) · Francisco I. Madero 235 · Zona Romántica
+  - When: Every night 6pm to 2am; Saturdays from 2pm, Sunday beer bust 2 to 5pm
+  - Mexican-owned bear cantina with its own devil. It opened in October 2023 and moved this fall to a new home at Madero 235. Saturday is the Mexican cowboy night, and the Sunday beer bust has no cover. It is a different bar from Diablos & Daddies.
   - Own pages: https://www.instagram.com/diablitoscantinapv
-  - Sources: https://outxout.com/venue/diablitoscantinapuertovallarta https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/ https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://thebearcalendar.com/events/
+  - Sources: https://www.instagram.com/p/DeIAurgiS1j/ https://www.instagram.com/p/Dec7KzYCrzf/ https://www.instagram.com/p/DeKMNoRR6gg/ https://www.instagram.com/p/DeCbRumxoq-/ https://www.instagram.com/p/DgDWGslx6zU/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/ https://outxout.com/venue/diablitoscantinapuertovallarta
 - **El Colibri Bar** (2/5) · Morelos 582 · Centro
   - When: From 8pm; closed Mondays and Tuesdays
   - Speakeasy-style cocktail bar a block off the Malecón, with a jungle-like open-air patio under a retractable roof. Cocktails made in house with Mexican spirits, and DJs some nights.
@@ -672,7 +677,7 @@
   - When: Show nights
   - A bar that hosts tribute concerts, stand-up comedy in English and Spanish, and cabaret.
   - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2557.html https://www.gayguidevallarta.com/info/N/listinfo_2558.html https://www.gayguidevallarta.com/info/N/listinfo_2559.html
-- **Producciones Noreste (Teatro Vallarta drag cabaret)** (4/5) · Teatro Vallarta · Centro
+- **Producciones Noreste (Teatro Vallarta drag cabaret)** (4/5, unverified) · Teatro Vallarta · Centro
   - When: Per show
   - A production company staging Spanish-language drag cabaret shows at Teatro Vallarta.
   - Sources: https://www.gayguidevallarta.com/info/N/listinfo_2839.html
@@ -3255,7 +3260,7 @@
 - **Centro Cultural Vallartense** (3/5, unverified) · Aquiles Serdan 437 (Isla Rio Cuale #33) · Zona Romántica
   - Local cultural forum on the Rio Cuale island, more than three decades old, now being restored by volunteer artists. Gay friendly.
   - Sources: https://www.gayguidevallarta.com//info/Z/listinfo_3007.html
-- **Los Mangos Library Cultural Center** (3/5) · Av. Francisco Villa 1001 · Pitillal & east
+- **Los Mangos Library Cultural Center** (3/5, unverified) · Av. Francisco Villa 1001 · Pitillal & east
   - When: Friday art and craft market
   - Library opened in 1996 that runs classes and a Friday art and craft market. Gay friendly.
   - Own pages: http://www.bibliotecalosmangos.com/
