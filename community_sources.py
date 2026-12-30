@@ -15,6 +15,7 @@ are sorted, never obeyed, and the sorting can only leave events out.
 """
 from __future__ import annotations
 
+import collections
 import datetime as dt
 import json
 import os
@@ -173,8 +174,10 @@ def consider(url, words="", channel="hand", today=None, get=None, draw=None, ask
 
     # in this city? an address, the page, or the person who sent it has to say so
     page = CR.clean(" ".join([best["name"], words] + [e["venue"] + " " + e["address"] + " " + e["city"] + " " + e["about"][:200] for e in rows[:60]]))
-    place = LOCAL.place(best["name"], *[e["venue"] for e in rows[:10]])
-    here = bool(place) or bool(re.search(city["here"], page, re.I))
+    # whose calendar is it: the place it is named for, or the one place nearly all of it happens at. A ticket seller is neither.
+    room, n = collections.Counter(e["venue"] for e in rows).most_common(1)[0]
+    place = LOCAL.place(best["name"]) or (LOCAL.place(room) if room and n >= 0.8 * len(rows) else None)
+    here = bool(place) or any(LOCAL.place(e["venue"]) for e in rows[:20] if e["venue"]) or bool(re.search(city["here"], page, re.I))
     if not here:
         p = (get or CR.fetch)(best["final"] if best["final"].startswith("http") else best["url"])
         here = p.status == 200 and bool(re.search(city["here"], CR.clean(p.text), re.I))
@@ -198,7 +201,7 @@ def consider(url, words="", channel="hand", today=None, get=None, draw=None, ask
     # everything goes up only when a place we know is ours, or the page's own words, back up the sorting
     ours = bool(place and place.get("ours")) or got["who"] == "ours" and bool(OURS.search(best["name"] + " " + page))
     row = {"name": CR.clean(best["name"], 80), "url": best["url"], "kind": best["kind"], "ours": "all" if ours else "friendly",
-           "why": got["why"] or (place or {}).get("why", ""), "venue": (place or {}).get("name") or got["place"], "address": (place or {}).get("address", ""),
+           "why": got["why"] or (place or {}).get("why", ""), "venue": (place or {}).get("name") or (got["place"] if n >= 0.8 * len(rows) else ""), "address": (place or {}).get("address", ""),
            "neighborhood": (place or {}).get("neighborhood", ""), "added": today.isoformat(), "from": channel, "status": "active",
            "last_ok": today.isoformat(), "events_found": len(rows), "fails": 0,
            "out": sorted(got["drop"]), "in": [] if ours else sorted(got["ours"] - got["drop"])}
@@ -333,6 +336,7 @@ def selftest() -> int:
         "https://messy.example/events": "<title>Queer weekend Springfield</title>" + "".join(card % t for t in (("White Party", 8), ("Grand Hotel", 9), ("Buy a pass", 10), ("Foam Party", 11))),
         "https://scam.example/events": ld % ("Gay getaway", events(("Free breakfast", 8, "A 90-minute presentation", "Hotel", "Springfield"), ("Free lunch", 9, "", "Hotel", "Springfield"))),
         "https://single.example/e/prom": ld % ("Queer Prom", events(("Queer Prom", 20, "", "Hall", "Springfield"))),
+        "https://tickets.example/events": ld % ("Tickets Springfield", events(("Drag Bingo", 8, "", "The Corner", "Springfield"), ("Jazz trio", 9, "", "Hall", "Springfield"), ("Blues", 10, "", "Grand", "Springfield"))),
         "https://plain.example/": "<title>Cafe Springfield</title><p>Open daily</p>"}
 
     def get(u, timeout=25):
@@ -360,6 +364,10 @@ def selftest() -> int:
             ok.append(("a gay bar's calendar: everything goes up but the dog tag", a["result"] == "source" and a["count"] == 2 and a["source"]["ours"] == "all"))
             b = go("https://theater.example/events")
             ok.append(("a regular theater: the drag show and the all-welcome night, not the ballet", b["result"] == "source" and b["titles"] == ["Drag Queen Christmas", "Community sing"]))
+            LOCAL.place = lambda *names: next(({"name": "The Corner", "address": "1 Main", "neighborhood": "", "why": "gay bar", "ours": True} for x in names if x == "The Corner"), None)
+            t = go("https://tickets.example/events")
+            ok.append(("a ticket seller isn't the bar it sells for: only its LGBTQ+ rows go up, each with its own venue", t["result"] == "source" and t["source"]["ours"] == "friendly" and t["source"]["venue"] == "" and t["count"] == 1))
+            LOCAL.place = lambda *names: None
             ok.append(("the same calendar sent twice is known", go("http://www.queerbar.example/events/")["result"] == "known"))
             ok.append(("a calendar the weekly run reads already is known", go("https://bigguide.example/x")["result"] == "known"))
             ok.append(("a venue we keep off the site stays off", go("https://kept-off.example/events")["result"] == "refused"))
@@ -378,7 +386,7 @@ def selftest() -> int:
             ok.append(("what waits is on the private list and not in the public file", len(held) == 3 and "scam" not in open(FILE, encoding="utf-8").read()))
             web["https://queerbar.example/events"] = ld % ("The Corner, a gay bar", events(("Karaoke", 15, "", "The Corner", "Springfield"), ("Leather swap", 16, "", "The Corner", "Springfield")))
             rows, rep = refresh(today=day, get=get, ask=ask)
-            ok.append(("next week the new events come in with nobody sending anything", {"Karaoke", "Leather swap", "Drag Queen Christmas", "Community sing", "Queer Prom"} == {r["title"] for r in rows}))
+            ok.append(("next week the new events come in with nobody sending anything", {"Karaoke", "Leather swap", "Drag Queen Christmas", "Community sing", "Queer Prom", "Drag Bingo"} == {r["title"] for r in rows}))
             ok.append(("each row says whose calendar it is", all(re.match("own calendar: |sent to us, ", r["basis"]) for r in rows)))
             del web["https://queerbar.example/events"]
             for _ in range(3):

@@ -96,8 +96,15 @@ def live(titles, seconds=240):
         time.sleep(15)
 
 
+def coming():
+    """Every title on the months to come."""
+    with open(os.path.join(LATE, "data", "ahead.json"), encoding="utf-8") as f:
+        return {r["title"] for m in json.load(f)["months"] for r in m["weekly"] + m["oneoff"]}
+
+
 def publish(week, tips, names):
-    """Put the new calendars' events on the running week. (ok, titles added, what happened)"""
+    """Put the new calendars' events on the running week and the months to come. (ok, new titles, what happened)"""
+    was = coming()
     rc, out, err = step(["community_local.py", "--lane", week], week, tips, 900)
     if rc:
         return False, [], "reading the calendars again failed: " + (err or out)[-200:]
@@ -107,6 +114,7 @@ def publish(week, tips, names):
     added = [re.sub(r"\s+$", "", m.group(1)) for m in re.finditer(r"^\s*\d+\s+\d\d-\d\d \S*(?: [AP]M)?\s+(.{1,58}?)\s*\|", out, re.M)]
     print(out.splitlines()[-1] if out else "")
     step(["ahead.py"], week, tips, 900)
+    added += sorted(coming() - was)
     rc, out, err = step(["tools/republish.py", "--week", week], week, tips, 900)
     if rc:
         return False, added, "a check failed: " + out[-300:]
@@ -176,7 +184,7 @@ def main():
     if ok and added:
         there = live(added)
         print("on pvgays.com now: %s" % ("; ".join(there) or "NOT SEEN YET"))
-    print("submissions: %s %s, %d events added to this week, %s" % ("published" if ok else "NOT PUBLISHED", ", ".join(took), len(added), what))
+    print("submissions: %s %s, %d titles the site didn't have, %s" % ("published" if ok else "NOT PUBLISHED", ", ".join(took), len(added), what))
     return 0 if ok else 1
 
 
