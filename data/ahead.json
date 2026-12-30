@@ -255,6 +255,23 @@
      "wd": 1,
      "time": "17:00",
      "time_label": "5pm",
+     "title": "Ada Vox: Music Speaks",
+     "venue": "Coco Cabaret by The Palm",
+     "url": "https://www.ticketspv.com/e/coco-ada-vox-music-speaks",
+     "source": "ticketspv.com",
+     "dates": [
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 1,
+     "time": "17:00",
+     "time_label": "5pm",
      "title": "Freddie: A Legendary Tribute Starring Roy Cruz",
      "venue": "The Palm Cabaret & Bar",
      "url": "https://thepalmcabaret.com/event/freddie-a-legendary-tribute-starring-roy-cruz-17/",
@@ -479,6 +496,23 @@
      "venue": "Coco Cabaret",
      "url": "https://coco-cabaret.com/event/boys-on-fire-villains-16/",
      "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 2,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Boys on Fire: Villains (Season 6)",
+     "venue": "Coco Cabaret by The Palm",
+     "url": "https://www.ticketspv.com/e/coco-boys-on-fire",
+     "source": "ticketspv.com",
      "dates": [
       "2027-01-06",
       "2027-01-13",
@@ -808,6 +842,23 @@
      "wd": 5,
      "time": "19:00",
      "time_label": "7pm",
+     "title": "Boys on Fire: Villains (Season 6)",
+     "venue": "Coco Cabaret by The Palm",
+     "url": "https://www.ticketspv.com/e/coco-boys-on-fire",
+     "source": "ticketspv.com",
+     "dates": [
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+     ],
+     "of": 5,
+     "also": []
+    },
+    {
+     "wd": 5,
+     "time": "19:00",
+     "time_label": "7pm",
      "title": "Diva! – 3 Times a Broad!",
      "venue": "The Palm Cabaret & Bar",
      "url": "https://thepalmcabaret.com/event/diva-3-times-a-broad/",
@@ -1068,17 +1119,18 @@
     },
     {
      "date": "2027-01-01",
-     "time": "17:00",
-     "time_label": "5pm",
-     "title": "New Year’s Day Dinner Buffet at Frida",
-     "venue": "Bar Frida & Restaurante",
-     "url": "https://www.gayguidevallarta.com/calendar/event/11576",
-     "source": "gayguidevallarta.com",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Ariana Grande – Tribute Starring Patriz",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/ariana-grande-tribute-starring-patriz-8/",
+     "source": "thepalmcabaret.com",
      "dates": [
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-12"
      ],
      "times": [
-      "5pm"
+      "9pm"
      ]
     },
     {
@@ -1196,21 +1248,6 @@
     },
     {
      "date": "2027-01-03",
-     "time": "19:30",
-     "time_label": "7:30pm",
-     "title": "Amy Armstrong & Fernando Gonzalez",
-     "venue": "Nacho Daddy's Stage",
-     "url": "https://www.gayguidevallarta.com/calendar/event/11578",
-     "source": "gayguidevallarta.com",
-     "dates": [
-      "2027-01-03"
-     ],
-     "times": [
-      "7:30pm"
-     ]
-    },
-    {
-     "date": "2027-01-03",
      "time": "21:00",
      "time_label": "9pm",
      "title": "Madonna – Tribute Starring Waleska",
@@ -1259,6 +1296,23 @@
      ],
      "times": [
       "7pm"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Céline Dion Tribute Starring Mariana Vigueras",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/celine-dion-tribute-starring-mariana-vigueras-10/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-05",
+      "2027-01-15",
+      "2027-01-29"
+     ],
+     "times": [
+      "5pm"
      ]
     },
     {
@@ -1602,21 +1656,6 @@
      ]
     },
     {
-     "date": "2027-01-12",
-     "time": "21:00",
-     "time_label": "9pm",
-     "title": "Ariana Grande – Tribute Starring Patriz",
-     "venue": "The Palm Cabaret & Bar",
-     "url": "https://thepalmcabaret.com/event/ariana-grande-tribute-starring-patriz-3/",
-     "source": "thepalmcabaret.com",
-     "dates": [
-      "2027-01-12"
-     ],
-     "times": [
-      "9pm"
-     ]
-    },
-    {
      "date": "2027-01-13",
      "time": "17:30",
      "time_label": "5:30pm",
@@ -1695,22 +1734,6 @@
      "date": "2027-01-15",
      "time": "17:00",
      "time_label": "5pm",
-     "title": "Céline Dion Tribute Starring Mariana Vigueras",
-     "venue": "The Palm Cabaret & Bar",
-     "url": "https://thepalmcabaret.com/event/celine-dion-tribute-starring-mariana-vigueras-3/",
-     "source": "thepalmcabaret.com",
-     "dates": [
-      "2027-01-15",
-      "2027-01-29"
-     ],
-     "times": [
-      "5pm"
-     ]
-    },
-    {
-     "date": "2027-01-15",
-     "time": "17:00",
-     "time_label": "5pm",
      "title": "Empress & The Crown Jewels",
      "venue": "Nacho Daddy's Stage",
      "url": "https://www.gayguidevallarta.com/calendar/event/11393",
@@ -1767,6 +1790,22 @@
      ],
      "times": [
       "5pm"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Brian Justin Crum – The Beautiful Damned",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/brian-justin-crum-the-beautiful-damned-4/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-18",
+      "2027-01-25"
+     ],
+     "times": [
+      "7pm"
      ]
     },
     {
@@ -2144,6 +2183,26 @@
      ]
     },
     {
+     "date": "2027-01-26",
+     "time": "23:00",
+     "time_label": "11pm",
+     "title": "Industry BearFest 2027",
+     "venue": "Industry Night Club",
+     "url": "https://www.ticketspv.com/e/industry-bearfest-2027",
+     "source": "ticketspv.com",
+     "dates": [
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-01-31"
+     ],
+     "times": [
+      "11pm"
+     ]
+    },
+    {
      "date": "2027-01-27",
      "time": "12:00",
      "time_label": "12pm",
@@ -2448,7 +2507,7 @@
      ]
     }
    ],
-   "n_rows": 356
+   "n_rows": 405
   },
   {
    "ym": "2027-02",
@@ -2524,6 +2583,23 @@
      "title": "Gipsy Tramps and Thieves",
      "venue": "Coco Cabaret",
      "url": "https://coco-cabaret.com/event/gipsy-tramps-and-thieves-30/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-02-01",
+      "2027-02-08",
+      "2027-02-15",
+      "2027-02-22"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 0,
+     "time": "19:00",
+     "time_label": "7pm",
+     "title": "Brian Justin Crum – The Beautiful Damned",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/brian-justin-crum-the-beautiful-damned-6/",
      "source": "coco-cabaret.com",
      "dates": [
       "2027-02-01",
@@ -3331,6 +3407,21 @@
     },
     {
      "date": "2027-02-02",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Ada Vox: Music Speaks",
+     "venue": "Coco Cabaret by The Palm",
+     "url": "https://www.ticketspv.com/e/coco-ada-vox-music-speaks",
+     "source": "ticketspv.com",
+     "dates": [
+      "2027-02-02"
+     ],
+     "times": [
+      "5pm"
+     ]
+    },
+    {
+     "date": "2027-02-02",
      "time": "18:00",
      "time_label": "6pm",
      "title": "Gay+ Mixer at El Soñador",
@@ -3419,6 +3510,23 @@
      ],
      "times": [
       "5:30pm"
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Boys on Fire: Villains (Season 6)",
+     "venue": "Coco Cabaret by The Palm",
+     "url": "https://www.ticketspv.com/e/coco-boys-on-fire",
+     "source": "ticketspv.com",
+     "dates": [
+      "2027-02-03",
+      "2027-02-06"
+     ],
+     "times": [
+      "7pm",
+      "9pm"
      ]
     },
     {
@@ -4217,7 +4325,7 @@
      ]
     }
    ],
-   "n_rows": 270
+   "n_rows": 281
   },
   {
    "ym": "2027-03",
@@ -5768,21 +5876,6 @@
     },
     {
      "date": "2027-04-25",
-     "time": "16:00",
-     "time_label": "4pm",
-     "title": "The Red Sky Ramblers",
-     "venue": "Nacho Daddy's Stage",
-     "url": "https://www.gayguidevallarta.com/calendar/event/11430",
-     "source": "gayguidevallarta.com",
-     "dates": [
-      "2027-04-25"
-     ],
-     "times": [
-      "4pm"
-     ]
-    },
-    {
-     "date": "2027-04-25",
      "time": "19:00",
      "time_label": "7pm",
      "title": "Kevin Anthony & amp; the Roxand Band",
@@ -5843,7 +5936,7 @@
      ]
     }
    ],
-   "n_rows": 54
+   "n_rows": 53
   }
  ]
 }
