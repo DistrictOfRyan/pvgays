@@ -545,12 +545,26 @@ def _other_lane_venues(week_days):
         try:
             for e in json.load(open(p, encoding="utf-8")).get("events", []):
                 if e.get("date") in by_day and e.get("venue"):
-                    by_day[e["date"]].append(e["venue"])
+                    by_day[e["date"]].append((e["venue"], e.get("title", "") + " " + (e.get("description") or "")[:200]))
         except Exception:
             continue
     return by_day
 
 
+def own_calendar_has(venue, text, listed):
+    """Is this item already on the venue's own calendar that day? Until 2026-12-30 any row at the venue was enough, "Happy
+    Hour" included, so CC Slaughter's New Year's party, Amy Armstrong's early show at Nacho Daddy and two pool parties never
+    reached the site. Now the item itself has to be there: half of its own words, holiday words counted only when nothing
+    else is left."""
+    own = _toks(re.sub(r"\([^)]*\)", " ", text)) - _toks(venue)
+    a = (own - HOLIDAY_WORDS) or own
+    for v, t in listed:
+        if matches(venue, v) and a and len(a & _toks(t)) / len(a) >= 0.5:
+            return True
+    return False
+
+
+HOLIDAY_WORDS = set("new year years eve nye day party 2026 2027 christmas happy hour live music cover minimum spend free".split())
 _TIMED = re.compile(r"^(?P<what>.*?\S)\s+(?:at\s+)?(?P<h>\d{1,2})(?::(?P<m>\d{2}))?\s*(?P<ap>am|pm)?$", re.I)
 
 
@@ -568,6 +582,9 @@ def _timed_parts(text, row_time):
         numbered = m and re.search(r"\b(vol|volume|part|round|season|no|top|ep|episode|chapter)\.?$|#$", m.group("what"), re.I)
         if m and not is_range and not numbered and 1 <= int(m.group("h")) <= 12:
             h, mi, ap = int(m.group("h")), int(m.group("m") or 0), (m.group("ap") or "pm").lower()
+            evening = (start_time(row_time) or "") >= "17:00"
+            if h == 12 and not m.group("ap") and evening:
+                ap = "am"   # "10PM: Drag Show 10, Go-Go's at 12" is midnight; it stood on the site as noon (2026-12-30)
             hh = h + 12 if ap == "pm" and h != 12 else (0 if ap == "am" and h == 12 else h)
             lab = f"{h}{':%02d' % mi if mi else ''}{ap.upper()}"
             timed.append((m.group("what").strip(), lab, "%02d:%02d" % (hh, mi)))
@@ -582,6 +599,10 @@ def _timed_parts(text, row_time):
 
 def _title(venue, text):
     t = re.sub(r"^happy hour(\s*\+\s*|[,.]\s*)", "", text.strip(), flags=re.I).strip()
+    # "Bingo Bitch, Karaoke + Retro DJ Night (Happy Hour 6-9)": the bar's hours aren't the event's name, and with them in the
+    # title happy.py threw the night out as a happy hour with no special (2026-12-30). They stay in the description.
+    t = re.sub(r"\s*\((?:all day )?happy hour[^)]*\)", "", t, flags=re.I).strip() or t
+    t = t.rstrip(".") if not re.search(r"\b(?:[A-Z]\.){2,}$|\.\.\.$", t) else t
     # "The Bourbon Affair, then Arbeda Quartet at 10" splits in two; the second act's title drops the connective
     t = re.sub(r"^(?:and\s+)?(?:then|followed by|after that)\s+", "", t, flags=re.I).strip()
     t = t[:1].upper() + t[1:] if t[:1].islower() and not re.match(r"[a-z]+[A-Z]", t) else t
@@ -598,7 +619,7 @@ def _md(iso):
 def lane(target_week, write=True):
     """Build data/week_raw/burly.json for the target week. Uses his guide for that week when
     it has been transcribed; otherwise only the rows his last two guides both list.
-    Rows at a venue whose own calendar we already read that day are left to that calendar.
+    A row the venue's own calendar already has that day is left to that calendar (own_calendar_has).
     Something he lists at the same venue on 5+ days of the week is an every-night fixture,
     not an agenda item, and goes to the every-day block instead."""
     t0 = dt.date.fromisoformat(target_week)
@@ -642,7 +663,7 @@ def lane(target_week, write=True):
                 if any(matches(v, cv) for cv in closed.get(dt.date.fromisoformat(d).weekday(), ())):
                     skipped["his CLOSED row names the venue that day"] += 1
                     continue
-                if any(matches(v, ov) for ov in others[d]):
+                if own_calendar_has(v, txt, others[d]):
                     skipped["venue has its own calendar"] += 1
                     continue
                 if any(any(matches(v, ev) for ev in x["venues"]) and _sim_both(txt, x["what"]) >= 0.6 for x in every):

@@ -70,6 +70,9 @@ def main():
     # otherwise only what his last two lists both show. Runs after the scrapers so it can leave
     # a venue to its own calendar.
     results["burly"] = run("burly", [os.path.join("scrapers", "burly.py"), "lane", "--week", START])
+    # Teatro Vallarta and 60-odd venues' and party makers' public Facebook event pages, no login (2026-12-30). A Facebook that
+    # answers less than usual fails this step, and the build goes on with what it had.
+    results["town"] = run("town", [os.path.join("scrapers", "town.py"), "--week", START], timeout=600)
     # Venues whose own website posts a weekly schedule (the Eagle first). Light, so it runs every build.
     results["venue_sites"] = run("venue_sites", [os.path.join("scrapers", "venue_sites.py"), "--week", START])
     # Months at a glance: what the venues' own calendars already have one to four months out (cached 3 days)

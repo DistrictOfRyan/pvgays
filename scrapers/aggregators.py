@@ -31,6 +31,7 @@ MASTER = os.path.join(ROOT, "data", "pv_master.json")
 
 sys.path.insert(0, ROOT)
 import week as WEEK  # noqa: E402
+import acts  # noqa: E402
 WIN_START, WIN_END = WEEK.window()[0], WEEK.window()[-1]
 OA_AFTER = (WIN_START - dt.timedelta(days=75)).isoformat() + "T00:00:00"
 WINDOW = [WIN_START + dt.timedelta(days=i) for i in range(7)]
@@ -42,6 +43,17 @@ _lock = threading.Lock()
 SOURCES_TRIED = []
 _cache = {}
 SHARED = {}
+ACTS = MAG = None   # the gay stages' acts and Out & About PV's articles, set in main()
+
+
+def for_us(title, text, venue, days, tags="", url="", source=""):
+    """Why this event belongs in the guide, or None. What stays out is kept for a person to read (2026-12-30: the city
+    theatre's concert hosted by The Palm's Sutton Lee Seymour was thrown out without a trace)."""
+    days = [d.isoformat() if hasattr(d, "isoformat") else d for d in days]
+    why = queer_basis(title, text, venue, tags) or acts.basis(ACTS, MAG, title, "%s %s" % (text or "", tags or ""), days)
+    if not why:
+        SHARED.setdefault("dropped", []).append((source, min(days) if days else "", title, venue, url))
+    return why
 
 
 # ----------------------------------------------------------------------------- http
@@ -599,9 +611,8 @@ def scrape_eventbrite():
         tags = " ".join(t.get("display_name", "") for t in r.get("tags", []) if t.get("prefix") == "OrganizerTag")
         title, summ = r.get("name", ""), r.get("summary") or ""
         venue = pv.get("name", "")
-        basis = queer_basis(title, summ, venue, tags)
+        basis = for_us(title, summ, venue, [r["start_date"]] if r.get("start_date") else [], tags, r.get("url", ""), "eventbrite")
         if not basis:
-            SHARED.setdefault("dropped", []).append(("eventbrite", r.get("start_date"), title, venue))
             continue
         cand.append((r, basis, tags, qname))
 
@@ -685,10 +696,10 @@ def scrape_allevents():
         log_try(u, "inline events_data JS array + JSON-LD", "%d events_data items, %d JSON-LD events" % (n, nj))
 
     def mkrow(title, d, st_t, en_t, venue, street, price, url, desc, tags, ids):
-        basis = queer_basis(title, desc, venue, tags)
-        if not basis and in_window(d):
-            SHARED.setdefault("dropped", []).append(("allevents", d.isoformat() if hasattr(d, "isoformat") else d, title, venue))
-        if not basis or not in_window(d):
+        if not in_window(d):
+            return None
+        basis = for_us(title, desc, venue, [d], tags, url, "allevents")
+        if not basis:
             return None
         vm = V.match(venue)
         return row(title, d, st_t, en_t, venue, street, vm["neighborhood"] if vm else "", price, url,
@@ -809,9 +820,9 @@ def scrape_visitpv():
             continue
         if b < WIN_START or a > WIN_END:
             continue
-        basis = queer_basis(title, text, "")
+        basis = for_us(title, text, "", expand_dates(a, b), "", href, "visitpuertovallarta")
         if not basis:
-            log_try(href, "HTML detail", "in window but no queer signal in its own text, dropped: %s" % title)
+            log_try(href, "HTML detail", "in window but nothing says it is for our readers, set aside: %s" % title)
             continue
         for d in expand_dates(a, b):
             rows.append(row(title, d, None, None, "", "", "", "", href, "visitpuertovallarta.com", text, hint(title, text), basis))
@@ -863,7 +874,7 @@ def pat_date(m):
 
 def scrape_outabout():
     rows = []
-    posts = oa_posts()
+    posts = SHARED.get("oa") or oa_posts()
     cands = []
     for p in posts:
         c = p["content"]["rendered"]
@@ -956,6 +967,8 @@ def scrape_outabout():
                                 "announced by Out & About PV, an LGBTQ+ magazine"))
                 got = True
         if not got:
+            SHARED.setdefault("review", []).append({"source": "outandaboutpv.com", "title": title, "url": link,
+                                                    "days": sorted({pat_date(m).isoformat() for m in DATE_PAT.finditer(text) if pat_date(m)})})
             log_try(link, "candidate post mentions a window date, not an event announcement",
                     "skipped (%s): %s" % (", ".join(h[0] for h in hits[:3]), title[:70]))
     return rows
@@ -1069,9 +1082,8 @@ def scrape_showmepv():
         if not occ:
             continue
         # drop "past date" copies (an ended event page repeats its single past date)
-        basis = queer_basis(title, desc, venue)
+        basis = for_us(title, desc, venue, sorted(d for d, _ in occ), "", url, "showmepv")
         if not basis:
-            SHARED.setdefault("dropped", []).append(("showmepv", sorted(occ)[0][0].isoformat(), title, venue))
             continue
         # colonia from the "Location" block, e.g. "Olas Altas 508, Emiliano Zapata, Puerto Vallarta"
         vm = V.match(venue)
@@ -1197,8 +1209,10 @@ def merge_rows(rows):
 
 # ----------------------------------------------------------------------------- main
 def main():
-    global V
-    V = Venues()
+    global V, ACTS, MAG
+    V, ACTS = Venues(), acts.Acts()
+    SHARED["oa"] = oa_posts()
+    MAG = acts.Magazine(SHARED["oa"], WIN_START)
     t0 = time.time()
     per = {}
     allrows = []
@@ -1222,7 +1236,10 @@ def main():
     for r in merged:
         by_day[r["date"]] += 1
     out = {"lane": "aggregators", "run_at": dt.datetime.now(dt.timezone(dt.timedelta(hours=-6))).isoformat(timespec="seconds"),
-           "events": merged, "sources_tried": SOURCES_TRIED}
+           "events": merged, "sources_tried": SOURCES_TRIED,
+           # what the filter kept out, and the magazine's articles that name a day of this week: acts.py --review reads both
+           "dropped": [dict(zip(("source", "date", "title", "venue", "url"), d)) for d in sorted(set(SHARED.get("dropped", [])), key=str)],
+           "review": SHARED.get("review", [])}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
@@ -1231,7 +1248,7 @@ def main():
     print("per source (before dedupe):", per)
     print("seconds: %.0f" % (time.time() - t0))
     if os.environ.get("AGG_DEBUG"):
-        for src, d, ti, ve in sorted(set(SHARED.get("dropped", []))):
+        for src, d, ti, ve, _ in sorted(set(SHARED.get("dropped", [])), key=str):
             print("  DROPPED %-10s %s | %s | %s" % (src, d, ti[:60], ve[:30]))
 
 

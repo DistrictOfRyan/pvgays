@@ -18,6 +18,9 @@ import re
 import unicodedata
 
 BASE = os.path.dirname(os.path.abspath(__file__))
+# tools/add_late.py merges a few fresh lanes on their own to find what a running week lacks, so both ends can be moved
+RAW = os.environ.get("PV_RAW_DIR") or os.path.join(BASE, "data", "week_raw")
+MERGED = os.environ.get("PV_MERGED_OUT") or os.path.join(BASE, "data", "week_events.json")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import week as WK  # noqa: E402
 import blocklist as BL  # noqa: E402  data/blocklist.json (2026-12-23: Spartacus)
@@ -586,7 +589,7 @@ def main():
     idx = master_index()
     eidx = event_index()
     lanes = {}
-    for p in sorted(glob.glob(os.path.join(BASE, "data", "week_raw", "*.json"))):
+    for p in sorted(glob.glob(os.path.join(RAW, "*.json"))):
         d = json.load(open(p, encoding="utf-8"))
         lanes[d.get("lane") or os.path.basename(p)[:-5]] = d["events"]
     drops = collections.Counter()
@@ -643,7 +646,7 @@ def main():
                 drops[f"{lane}: online only, not in Puerto Vallarta (no queer basis)"] += 1
                 continue
             if lane != "ggv" and vs < 3 and not qt and "gay guide" not in (e.get("queer_basis") or "").lower() \
-                    and not re.search(r"gaypv|gay guide|outandabout|out & about|out x out|outxout", (e.get("queer_basis") or "") + e.get("source", ""), re.I):
+                    and not re.search(r"gaypv|gay guide|outandabout|out & about|out x out|outxout|gay stage act|own facebook page", (e.get("queer_basis") or "") + e.get("source", ""), re.I):
                 drops[f"{lane}: no queer basis"] += 1
                 continue
             if not (e.get("venue") or "").strip():
@@ -681,7 +684,12 @@ def main():
                 if QUEER_WORD.match(w):
                     continue  # "LGBT+ Luxury Sunset Cruise" listed with itself as the venue is still queer by name
                 own_title = re.sub(rf"\b{re.escape(w)}\w*", "", own_title, flags=re.I)
-            if is_drag(e.get("title", "") + " " + e.get("description", ""), m):
+            act = re.search(r"gay stage act: (.+?), who also plays (.+?), is in it", e.get("queer_basis") or "")
+            own_page = re.search(r"own Facebook page: (.+?) \((.+?)\)$", e.get("queer_basis") or "")
+            if act and e.get("category_hint") == "music" and not DRAG_TEXT.search(e.get("title", "")):
+                # a concert a drag star hosts is a concert (2026-12-30: "Music of the Night" with Sutton Lee Seymour)
+                cat, score, why = "music", 4, f"{act.group(1)} is in it, who also plays {act.group(2)}."
+            elif is_drag(e.get("title", "") + " " + e.get("description", ""), m):
                 score, why = 5, "A drag show. Drag gets five seahorses wherever it plays."
                 cat = cat if cat in ("women", "trans", "bear", "charity", "games") else "drag"
             elif cat == "drag":
@@ -703,6 +711,10 @@ def main():
                                   if what else f"Rated by where it happens: {m['name']}, a {vs} in our directory.")
             elif m:
                 score, why = vs, f"The venue hosts a queer night in the directory: {m['name']}."
+            elif own_page:
+                score, why = max(vs, 4), f"On the Facebook page of {own_page.group(1)}, a {own_page.group(2)}."
+            elif act:
+                score, why = 4, f"{act.group(1)} is in it, who also plays {act.group(2)}."
             elif e.get("source", "").endswith(("gayguidevallarta.com", "gaypv.com", "outandaboutpv.com")):
                 score, why = 2, "Listed on a gay guide's calendar; nothing in the listing itself is queer."
             else:
@@ -741,6 +753,9 @@ def main():
                 "projected": e.get("venue_site_mode") == "projected" or e.get("burly_mode") == "projected",
                 "_t0": st, "_title0": tidy_title(seo_trim(e["title"].split(" | ")[0])),
             })
+    def generic(r):  # the title is just the venue's own name ("The Palm Cabaret", "Coco Cabaret Puerto Vallarta")
+        tt = tokens(r["title"])
+        return bool(tt) and tt <= (tokens(r["venue"]) | {"puerto", "vallarta", "pv", "shows", "show", "nightly", "daily", "live"})
     # cross-source dedupe
     rows.sort(key=lambda r: (r["date"], vkey(r["venue"]), r["start_time"] or "99"))
     merged = []
@@ -749,7 +764,10 @@ def main():
         for q in merged[-40:]:
             if q["date"] != r["date"]:
                 continue
-            same_v = vkey(q["venue"]) == vkey(r["venue"]) or (len(vkey(r["venue"])) >= 5 and (vkey(r["venue"]) in vkey(q["venue"]) or vkey(q["venue"]) in vkey(r["venue"])))
+            # An empty key ("Puerto Vallarta" as the venue) sits inside every other one, so a citywide New Year's row used to
+            # swallow CC Slaughter's party (2026-12-30). Only a real name can match part of another.
+            kq, kr = vkey(q["venue"]), vkey(r["venue"])
+            same_v = kq == kr or (min(len(kq), len(kr)) >= 5 and (kr in kq or kq in kr))
             a, b = stem(tokens(q["title"])), stem(tokens(r["title"]))
             sim = len(a & b) / max(1, min(len(a), len(b))) if a and b else 0
             near = q["start_time"] and r["start_time"] and abs(
@@ -776,8 +794,12 @@ def main():
                     hit[f] = r[f]
             if not hit["time_label"] and r["time_label"]:
                 hit["time_label"] = r["time_label"]
-            if GEN_KIND.match(hit["title"]) and not GEN_KIND.match(r["title"]):
-                hit["title"] = r["title"]  # the show's own name beats "Drag Shows at <venue>"
+            if GEN_KIND.match(hit["title"]) and not GEN_KIND.match(r["title"]) or generic(hit) and not generic(r):
+                # the show's own name beats "Drag Shows at <venue>" and beats the venue's profile page. A profile page used to
+                # keep its title, and the pair was then dropped as "just a profile page" (2026-12-30: CC Slaughter's New
+                # Year's party and Onyx's Sunday bingo were lost that way)
+                hit["title"], hit["_title0"], hit["category"] = r["title"], r["_title0"], r["category"]
+                hit["start_time"], hit["time_label"], hit["_t0"] = r["start_time"] or hit["start_time"], r["time_label"] or hit["time_label"], r["_t0"] or hit["_t0"]
             if len(r["description"]) > len(hit["description"]):
                 hit["description"] = r["description"]
             if r["score"] > hit["score"]:  # the higher score keeps its own reason, or the tooltip explains a number it didn't give
@@ -793,9 +815,6 @@ def main():
                 hit["url"] = r["url"]
         else:
             merged.append(r)
-    def generic(r):  # the title is just the venue's own name ("The Palm Cabaret", "Coco Cabaret Puerto Vallarta")
-        tt = tokens(r["title"])
-        return bool(tt) and tt <= (tokens(r["venue"]) | {"puerto", "vallarta", "pv", "shows", "show", "nightly", "daily", "live"})
     specific = {(vkey(r["venue"]), r["date"]) for r in merged if not generic(r)}
     before = len(merged)
     merged = [r for r in merged if not (generic(r) and (vkey(r["venue"]), r["date"]) in specific)]
@@ -1067,12 +1086,12 @@ def main():
     merged = BL.keep(merged)                       # blocked venues never reach the week (data/blocklist.json)
     if n_before != len(merged):
         print("blocklist dropped", n_before - len(merged), "event(s)")
-    json.dump(merged, open(os.path.join(BASE, "data", "week_events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(merged, open(MERGED, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     promo = sum(v for k, v in drops.items() if "promo" in k or "non-queer" in k or "no queer basis" in k)
     json.dump({"raw": sum(len(v) for v in lanes.values()), "kept": len(merged), "promo_or_not_queer": promo,
                "merged_duplicates": sum(v for k, v in drops.items() if k.startswith("merged duplicate")),
                "hh_incomplete": sum(v for k, v in drops.items() if k.startswith("happy hour:")),  # both kinds, so the card adds up "lanes": {k: len(v) for k, v in lanes.items()},
-               "drops": dict(drops)}, open(os.path.join(BASE, "data", "week_stats.json"), "w", encoding="utf-8"), indent=1)
+               "drops": dict(drops)}, open(os.path.join(BASE, "data", "week_stats.json") if "PV_MERGED_OUT" not in os.environ else os.devnull, "w", encoding="utf-8"), indent=1)
 
     print(f"raw {sum(len(v) for v in lanes.values())} from lanes {[(k, len(v)) for k, v in lanes.items()]}")
     print(f"KEPT {len(merged)} events")

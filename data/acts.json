@@ -1,0 +1,270 @@
+{
+ "about": "Acts who play Puerto Vallarta's gay stages, with the page that puts them on one. A show of theirs at any other venue belongs in the guide. Names only: never the star a tribute is about. python acts.py --suggest lists stage titles that name none of these.",
+ "acts": [
+  {
+   "name": "Sutton Lee Seymour",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Branden & James",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "CelloVoci",
+   "at": "Teatro Vallarta with drag host Sutton Lee Seymour",
+   "url": "https://outandaboutpv.com/cellovocis-music-of-the-night-returns-to-teatro-vallarta/"
+  },
+  {
+   "name": "Levi Kreis",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Miss Conception",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Shangela",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Sherry Vine",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Tynomi Banks",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Varla Jean Merman",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Zoe Lewis",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Kim Kuzma",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Meghan Murphy",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Sol Rose",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Maru Prado",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Mariana Vigueras",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Nick Rogers",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Roy Cruz",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Mau Jiménez",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Diana Villamonte",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Tromba Vetusta",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Patriz",
+   "at": "The Palm Cabaret",
+   "url": "https://thepalmcabaret.com/"
+  },
+  {
+   "name": "Ada Vox",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Hedda Lettuce",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Tina Burner",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Jackie Cox",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Jan Sport",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Mama Tits",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Brian Justin Crum",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "KEiiNO",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Steven Retchless",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Joi Carter",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Eva Jimenez",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Tonny Kenneth",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Jordon Carnegie",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Delilah Beaucoup",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Gloria Fiona",
+   "at": "Coco Cabaret",
+   "url": "https://coco-cabaret.com/"
+  },
+  {
+   "name": "Mark Hartman",
+   "at": "Act2PV",
+   "url": "https://act2pv.com/shows/"
+  },
+  {
+   "name": "David Maiocco",
+   "at": "Act2PV",
+   "url": "https://act2pv.com/shows/"
+  },
+  {
+   "name": "Alexis Macias",
+   "at": "Act2PV",
+   "url": "https://act2pv.com/shows/"
+  },
+  {
+   "name": "Bobbi Goddard",
+   "at": "Act2PV",
+   "url": "https://act2pv.com/shows/"
+  },
+  {
+   "name": "Vancie Vega",
+   "at": "Act2PV",
+   "url": "https://act2pv.com/shows/"
+  },
+  {
+   "name": "Dan Ferretti",
+   "at": "Act2PV",
+   "url": "https://act2pv.com/shows/"
+  },
+  {
+   "name": "Gabriela Heart",
+   "at": "Act2PV",
+   "url": "https://act2pv.com/shows/"
+  },
+  {
+   "name": "Adam Vox",
+   "at": "La Catrina Cantina",
+   "url": "https://www.gayguidevallarta.com/calendar/"
+  },
+  {
+   "name": "CoCo Montrese",
+   "at": "La Catrina Cantina",
+   "url": "https://www.gayguidevallarta.com/calendar/"
+  },
+  {
+   "name": "Nacho Granados",
+   "at": "La Catrina Cantina",
+   "url": "https://www.gayguidevallarta.com/calendar/"
+  },
+  {
+   "name": "Amy Armstrong",
+   "at": "Nacho Daddy",
+   "url": "https://www.gayguidevallarta.com/calendar/"
+  },
+  {
+   "name": "Gouda Gabor",
+   "at": "Nacho Daddy",
+   "url": "https://www.gayguidevallarta.com/calendar/"
+  },
+  {
+   "name": "Jason Mathis",
+   "at": "Black Mirror",
+   "url": "https://www.gayguidevallarta.com/calendar/"
+  },
+  {
+   "name": "Brenda Gavino",
+   "at": "Black Mirror",
+   "url": "https://www.gayguidevallarta.com/calendar/"
+  },
+  {
+   "name": "Mia Starr",
+   "at": "CC Slaughter's",
+   "url": "https://www.instagram.com/p/DhROQsnEddX/"
+  },
+  {
+   "name": "Cattriona",
+   "at": "CC Slaughter's",
+   "url": "https://www.instagram.com/p/DhRJcrJESHl/"
+  },
+  {
+   "name": "Tella Novela",
+   "at": "Playroom PV",
+   "url": "https://playroompv.com/"
+  }
+ ]
+}
