@@ -4278,6 +4278,31 @@
   "id": "2026-12-30-18-00-vallarta-gay-community-center-support-group-for-parents-with-lgbtq-childr"
  },
  {
+  "title": "Tarot Happy Hour with Aquata Dujour",
+  "date": "2026-12-30",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "The Red Door Bar PV",
+  "address": "Hamburgo 156-C",
+  "neighborhood": "Versalles & inland",
+  "price": "Readings $200 MXN",
+  "url": "https://www.facebook.com/events/1764385081329550",
+  "sources": [
+   "https://www.facebook.com/events/1764385081329550"
+  ],
+  "lanes": [
+   "town"
+  ],
+  "description": "Aquata Dujour reads your cards from her own very not-safe-for-work tarot deck, 6 to 8pm. She's a drag queen, so expect commentary.",
+  "category": "bar",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-18-00-the-red-door-bar-pv-tarot-happy-hour-with-aquata-dujour"
+ },
+ {
   "title": "Jason Mathis - J Notes",
   "date": "2026-12-30",
   "start_time": "18:00",
@@ -4851,6 +4876,32 @@
   "note": "Winners get prizes",
   "pick": false,
   "id": "2026-12-30-20-00-playroom-pv-gaymer-night-card-games-winners-get-prizes"
+ },
+ {
+  "title": "Comedy Drag Karaoke with Angie Star",
+  "date": "2026-12-30",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "The Banana Factory",
+  "address": "Lazaro Cardenas 341",
+  "neighborhood": "Zona Romántica",
+  "price": "Free",
+  "url": "https://www.instagram.com/p/DhlPk60oOXY/",
+  "sources": [
+   "https://www.instagram.com/p/DhlPk60oOXY/",
+   "https://www.facebook.com/BananaFactoryPV"
+  ],
+  "lanes": [
+   "town"
+  ],
+  "description": "No cover and Angie Star on the mic. Sing something, or just watch everyone else try. Every Wednesday.",
+  "category": "drag",
+  "score": 5,
+  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-21-00-the-banana-factory-comedy-drag-karaoke-with-angie-star"
  },
  {
   "title": "Fetish Sling Night",
@@ -6278,6 +6329,31 @@
   "id": "2026-12-31-18-00-el-sonador-happy-hour"
  },
  {
+  "title": "New Year's Eve at El Jardín de la Versalles",
+  "date": "2026-12-31",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "El Jardín de la Versalles",
+  "address": "Yugoslavia 204",
+  "neighborhood": "Versalles & inland",
+  "price": "",
+  "url": "https://www.instagram.com/p/Dhi58y1j8y0/",
+  "sources": [
+   "https://www.instagram.com/p/Dhi58y1j8y0/"
+  ],
+  "lanes": [
+   "town"
+  ],
+  "description": "Mau Lemus plays from 8pm, with a free toast and fireworks at midnight. Pizza, cocktails and craft beer off the menu all night.",
+  "category": "party",
+  "score": 3,
+  "score_reason": "A general place, not a gay venue. It hosts drag bingo every Sunday.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-18-00-el-jardin-de-la-versalles-new-year-eve-at-el-jardin-de-la-versalles"
+ },
+ {
   "title": "New Year's Eve on the Malecón",
   "date": "2026-12-31",
   "start_time": "18:00",
@@ -6753,6 +6829,33 @@
   "id": "2026-12-31-20-00-the-tryst-puerto-vallarta-countess-cabaret-luann-de-lesseps"
  },
  {
+  "title": "Mantamar's New Year's Eve: Go All In",
+  "date": "2026-12-31",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Mantamar Beach Club",
+  "address": "Malecón 169",
+  "neighborhood": "Zona Romántica",
+  "price": "from about $126 USD with fees",
+  "url": "https://www.instagram.com/reel/DhYb6M-TC-J/",
+  "sources": [
+   "https://www.instagram.com/reel/DhYb6M-TC-J/",
+   "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723",
+   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "The main event of the beach club's New Year's festival, 8pm to 3am, with DJs Hoolio Kmacho, Luis Vazquez, Diego Alvarez, Manuel Coby and Jetfire.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
+ },
+ {
   "title": "New Year's Eve 2027",
   "date": "2026-12-31",
   "start_time": "20:00",
@@ -7005,33 +7108,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-20-00-xalli-club-new-year-s-eve-4-courses-dj-fireworks-south-hotel-zone-322-303"
- },
- {
-  "title": "Mantamar's New Year's Eve: Go All In",
-  "date": "2026-12-31",
-  "start_time": "20:00",
-  "time_label": "8pm",
-  "venue": "Mantamar Beach Club",
-  "address": "Malecón 169",
-  "neighborhood": "Zona Romántica",
-  "price": "from about $126 USD with fees",
-  "url": "https://www.instagram.com/reel/DhYb6M-TC-J/",
-  "sources": [
-   "https://www.instagram.com/reel/DhYb6M-TC-J/",
-   "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723",
-   "https://gaypv.com/event-calendar/new-years/mantamar-new-years-festival-puerto-vallarta/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "The main event of the beach club's New Year's festival, 8pm to 3am, with DJs Hoolio Kmacho, Luis Vazquez, Diego Alvarez, Manuel Coby and Jetfire.",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Mantamar Beach Club (adults-only gay beach club hosting circuit and bear events).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
  },
  {
   "title": "New Year's Eve countdown with Tia Gloria",
@@ -7346,6 +7422,36 @@
   "id": "2026-12-31-22-00-social-club-pv-the-arbeda-quartet"
  },
  {
+  "title": "La Muxe Drag Show (Happy Hour 6-8)",
+  "date": "2026-12-31",
+  "start_time": "22:30",
+  "time_label": "10:30pm",
+  "venue": "Bolita Vaqueros Bar",
+  "address": "",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
+  "sources": [
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Bolita Vaqueros Bar, 10:30pm: La Muxe Drag Show (Happy Hour 6-8). From Burly Bottom Designs' gay guide for this week.",
+  "category": "trans",
+  "score": 5,
+  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
+  "service": false,
+  "projected": false,
+  "hh": {
+   "window": "6 to 8pm",
+   "window_es": "6 a 8pm",
+   "deal": "MX$60 margaritas; 2x1 house vodka; MX$30 beer"
+  },
+  "pick": false,
+  "id": "2026-12-31-22-30-bolita-vaqueros-bar-la-muxe-drag-show-happy-hour-6-8"
+ },
+ {
   "title": "New Year's fireworks party at Casa Cupula",
   "date": "2026-12-31",
   "start_time": "22:30",
@@ -7375,36 +7481,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-22-30-pool-club-pv-new-years-fireworks-party-2027-casa-cupula-and-pool-club-fie"
- },
- {
-  "title": "La Muxe Drag Show (Happy Hour 6-8)",
-  "date": "2026-12-31",
-  "start_time": "22:30",
-  "time_label": "10:30pm",
-  "venue": "Bolita Vaqueros Bar",
-  "address": "",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
-  "sources": [
-   "https://www.instagram.com/reel/Dhdncz5tCM8/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "Bolita Vaqueros Bar, 10:30pm: La Muxe Drag Show (Happy Hour 6-8). From Burly Bottom Designs' gay guide for this week.",
-  "category": "trans",
-  "score": 5,
-  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
-  "service": false,
-  "projected": false,
-  "hh": {
-   "window": "6 to 8pm",
-   "window_es": "6 a 8pm",
-   "deal": "MX$60 margaritas; 2x1 house vodka; MX$30 beer"
-  },
-  "pick": false,
-  "id": "2026-12-31-22-30-bolita-vaqueros-bar-la-muxe-drag-show-happy-hour-6-8"
  },
  {
   "title": "Gogos Show",
@@ -7562,6 +7638,32 @@
   "id": "2026-12-31-ocean-friendly-tours-banderas-bay-wildlife-and-birdwatching-tour"
  },
  {
+  "title": "Dark Room / Cruising",
+  "date": "2026-12-31",
+  "start_time": null,
+  "time_label": "",
+  "venue": "Boys PV",
+  "address": "",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
+  "sources": [
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Boys PV, tonight: Dark Room / Cruising. From Burly Bottom Designs' gay guide for this week.",
+  "category": "bar",
+  "score": 2,
+  "score_reason": "General listing with a queer angle in its text.",
+  "service": false,
+  "projected": false,
+  "time_note": "Time not posted on its listing",
+  "pick": false,
+  "id": "2026-12-31-boys-pv-dark-room-cruising"
+ },
+ {
   "title": "New Year's Eve",
   "date": "2026-12-31",
   "start_time": null,
@@ -7587,32 +7689,6 @@
   "time_note": "Time not posted on its listing",
   "pick": false,
   "id": "2026-12-31-mangos-beach-club-new-year-s-eve-1-889-steak-dinner-sparkling-wine-12-grapes-dj"
- },
- {
-  "title": "Dark Room / Cruising",
-  "date": "2026-12-31",
-  "start_time": null,
-  "time_label": "",
-  "venue": "Boys PV",
-  "address": "",
-  "neighborhood": "",
-  "price": "",
-  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
-  "sources": [
-   "https://www.instagram.com/reel/Dhdncz5tCM8/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "Boys PV, tonight: Dark Room / Cruising. From Burly Bottom Designs' gay guide for this week.",
-  "category": "bar",
-  "score": 2,
-  "score_reason": "General listing with a queer angle in its text.",
-  "service": false,
-  "projected": false,
-  "time_note": "Time not posted on its listing",
-  "pick": false,
-  "id": "2026-12-31-boys-pv-dark-room-cruising"
  },
  {
   "title": "New Year's Eve",
@@ -7857,6 +7933,31 @@
   "id": "2027-01-01-11-00-the-banana-factory-happy-hour"
  },
  {
+  "title": "Free Wiener Fridays",
+  "date": "2027-01-01",
+  "start_time": "12:00",
+  "time_label": "Noon",
+  "venue": "Cheeky Pool Club",
+  "address": "Venustiano Carranza 527",
+  "neighborhood": "Zona Romántica",
+  "price": "Free",
+  "url": "https://cheekypv.com/cheeky-events/free-wiener-fridays/",
+  "sources": [
+   "https://cheekypv.com/cheeky-events/free-wiener-fridays/"
+  ],
+  "lanes": [
+   "venues"
+  ],
+  "description": "Free Wiener Fridays are here, guapo. Every Friday, 12–4pm — the wieners are on us. No cover · $300 pesos minimum spend ($400 pesos Friday–Sunday) · clothing optional, good vibes mandatory.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Cheeky Pool Club (clothing-optional gay pool club).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-01-11-00-cheeky-pool-club-free-wiener-fridays"
+ },
+ {
   "title": "Pink the Party at Mantamar",
   "date": "2027-01-01",
   "start_time": "12:00",
@@ -7882,31 +7983,6 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-01-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta"
- },
- {
-  "title": "Free Wiener Fridays",
-  "date": "2027-01-01",
-  "start_time": "12:00",
-  "time_label": "Noon",
-  "venue": "Cheeky Pool Club",
-  "address": "Venustiano Carranza 527",
-  "neighborhood": "Zona Romántica",
-  "price": "Free",
-  "url": "https://cheekypv.com/cheeky-events/free-wiener-fridays/",
-  "sources": [
-   "https://cheekypv.com/cheeky-events/free-wiener-fridays/"
-  ],
-  "lanes": [
-   "venues"
-  ],
-  "description": "Free Wiener Fridays are here, guapo. Every Friday, 12–4pm — the wieners are on us. No cover · $300 pesos minimum spend ($400 pesos Friday–Sunday) · clothing optional, good vibes mandatory.",
-  "category": "pool",
-  "score": 5,
-  "score_reason": "Rated by where it happens: Cheeky Pool Club (clothing-optional gay pool club).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-01-11-00-cheeky-pool-club-free-wiener-fridays"
  },
  {
   "title": "Happy Hour",
@@ -9293,6 +9369,31 @@
   "id": "2027-01-02-13-00-cheeky-pool-club-bearadise-monthly-pool-party"
  },
  {
+  "title": "Saturday Bingo",
+  "date": "2027-01-02",
+  "start_time": "13:00",
+  "time_label": "1pm",
+  "venue": "The Banana Factory",
+  "address": "Lazaro Cardenas 341",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.facebook.com/BananaFactoryPV",
+  "sources": [
+   "https://www.facebook.com/BananaFactoryPV"
+  ],
+  "lanes": [
+   "town"
+  ],
+  "description": "Afternoon bingo at the gay bar on Lázaro Cárdenas, from 1pm.",
+  "category": "games",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-02-13-00-the-banana-factory-saturday-bingo"
+ },
+ {
   "title": "Beach Party & Live DJ at Sí Señor Beach",
   "date": "2027-01-02",
   "start_time": "13:00",
@@ -10088,6 +10189,31 @@
   "note": "2x1 Wings, 3x2 Beer 8-9",
   "pick": false,
   "id": "2027-01-02-20-00-santos-and-pecadores-super-show-2x1-wings-3x2-beer-8-9"
+ },
+ {
+  "title": "DJ Voidlove: Liquid Frequencies",
+  "date": "2027-01-02",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "Elixir Mixology Bar",
+  "address": "Basilio Badillo 419",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.facebook.com/events/2323442711780321",
+  "sources": [
+   "https://www.facebook.com/events/2323442711780321"
+  ],
+  "lanes": [
+   "town"
+  ],
+  "description": "DJ Voidlove plays the lesbian-owned cocktail bar from 9pm.",
+  "category": "women",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Elixir Mixology Bar (lesbian-owned bar and safe space for queer women, open to all).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-02-21-00-elixir-mixology-bar-dj-voidlove-liquid-frequencies"
  },
  {
   "title": "Drag Karaoke with Velocity Metropolis",
@@ -11130,29 +11256,30 @@
   "id": "2027-01-03-16-30-playroom-pv-dungeons-and-dragons-w-keith"
  },
  {
-  "title": "Bingo Domingo Drag Bingo",
+  "title": "Bingo Domingo Drag Bingo with Wendy Warhol",
   "date": "2027-01-03",
   "start_time": "17:00",
   "time_label": "5pm",
-  "venue": "Jardin Cafe Lounge",
-  "address": "Lazaro Cardenas 326",
-  "neighborhood": "Zona Romántica",
+  "venue": "El Jardín de la Versalles",
+  "address": "Yugoslavia 204",
+  "neighborhood": "Versalles & inland",
   "price": "",
-  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
+  "url": "https://www.facebook.com/events/2016016995757681",
   "sources": [
+   "https://www.facebook.com/events/2016016995757681",
    "https://www.instagram.com/reel/Dhdncz5tCM8/"
   ],
   "lanes": [
    "burly"
   ],
-  "description": "Drag bingo on a Sunday afternoon, from 5 PM.",
+  "description": "Wendy Warhol calls drag bingo in the garden, 5 to 7pm. Wood-fired pizza and cocktails are a few steps away.",
   "category": "drag",
   "score": 5,
   "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
   "service": false,
   "projected": false,
   "pick": false,
-  "id": "2027-01-03-17-00-jardin-cafe-lounge-bingo-domingo-drag-bingo"
+  "id": "2027-01-03-17-00-el-jardin-de-la-versalles-bingo-domingo-drag-bingo-with-wendy-warhol"
  },
  {
   "title": "Bruce Springsteen Tribute Starring Mau Jiménez",
@@ -11497,6 +11624,31 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-03-19-00-awaysis-smart-ass-trivia-with-aj"
+ },
+ {
+  "title": "Sunday Garden Trivia",
+  "date": "2027-01-03",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "El Jardín de la Versalles",
+  "address": "Yugoslavia 204",
+  "neighborhood": "Versalles & inland",
+  "price": "",
+  "url": "https://www.facebook.com/events/1581121567057828",
+  "sources": [
+   "https://www.facebook.com/events/1581121567057828"
+  ],
+  "lanes": [
+   "town"
+  ],
+  "description": "Trivia in the garden right after the drag bingo, from 7pm.",
+  "category": "games",
+  "score": 3,
+  "score_reason": "A general place, not a gay venue. It hosts drag bingo every Sunday.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-03-19-00-el-jardin-de-la-versalles-sunday-garden-trivia"
  },
  {
   "title": "Sundays Fundays After Party",
