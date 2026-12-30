@@ -678,7 +678,7 @@ def main():
                        "waits at the bottom until it has one."),
         "HIST_KICKER": ("From Los Balcones in 1982 to the community center taking over a disco space that opened in "
                         "1995, plus the bars that closed along the way and the groups and nights that went quiet."),
-        "FOOTER": "Updated every week. Every listing links to the public page it came from, so check there before you go.",
+        "FOOTER": "Updated every week. Every listing links to the public page it came from, so check there before you go. Got an event, or spotted a mistake? <a href=\"mailto:events@pvgays.com\">events@pvgays.com</a>",
     }
 
 
