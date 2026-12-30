@@ -43,6 +43,21 @@ def already(url):
 
 
 _V = None
+# words a place's name gains or loses from one site to the next. Any other word left over makes it another place: "The Corner Coffee
+# House" is not The Corner Bar, and taking it for one would put its whole calendar up as a gay bar's.
+_PLAIN = set("the la el los las bar bars club clubs night nightclub pv puerto vallarta mexico mx cantina cabaret disco lounge rooftop beach pool main stage room and y de".split())
+
+
+def _same(name, m):
+    """True when the name says that place and nothing else, with "by The Palm" or "at Casa Cupula" allowed beside it."""
+    from aggregators import norm
+    known = set(norm(m["name"]).split())
+    for piece in re.split(r"\s+(?:by|at|en|@|\+|x)\s+|\s*[,(|/\u2013\u2014]\s*|\s+-\s+", name, flags=re.I):
+        words = " %s " % norm(piece)
+        for al, nm in ((a[0], a[1]) for a in _V.aliases):
+            if nm == m["name"] and " %s " % al in words and not set(words.split()) - set(al.split()) - known - _PLAIN:
+                return True
+    return False
 
 
 def place(*names):
@@ -51,11 +66,11 @@ def place(*names):
     if _V is None:
         from aggregators import Venues
         _V = Venues()
-    m = _V.match(*[n for n in names if n])
+    m = next((x for n in names if n for x in [_V.match(n)] if x and _same(n, x)), None)
     if not m:
         return None
     return {"name": m["name"], "neighborhood": m["neighborhood"], "address": m["address"], "why": m["reason"],
-            "ours": m["level"] >= 4 and not re.search(r"friendly|hosts|hosting|welcom", m["reason"], re.I)}
+            "ours": m["level"] >= 4 and not re.search(r"friendly|hosts|hosting|welcom|open to every", m["reason"], re.I)}
 
 
 def refuse(name, url):
@@ -85,8 +100,22 @@ def lane(rows, days):
     return out
 
 
+def selftest():
+    name = lambda n: (place(n) or {}).get("name")
+    ok = [("a ticket site's spelling is still our venue", name("Coco Cabaret by The Palm") == "Coco Cabaret" and name("Main Stage at Act2PV") == "Act2PV"),
+          ("a shop with a bar's word in its name is not the bar", name("The Corner Coffee House") is None and name("Red Door Realty") is None and name("The Corner Bar") == "The Corner Bar"),
+          ("open to everyone is not the same as ours", place("La Catrina Cantina")["ours"] is False and place("Industry Night Club")["ours"] is True),
+          ("a calendar the weekly run reads is known", already("https://www.coco-cabaret.com/events/") == "Coco Cabaret" and already("https://ticketspv.com/") == "")]
+    for n, g in ok:
+        print("ok  " if g else "FAIL", n)
+    print("community_local: %d of %d right" % (sum(bool(g) for _, g in ok), len(ok)))
+    return 0 if all(g for _, g in ok) else 1
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if "--selftest" in sys.argv:
+        return selftest()
     import datetime as dt
     import community_sources as CS
     start = dt.date.fromisoformat(sys.argv[sys.argv.index("--lane") + 1])

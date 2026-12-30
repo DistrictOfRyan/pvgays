@@ -826,7 +826,7 @@
       if (m.oneoff.length) {
         h += `<h3 class="ah-h">${t("Booked for set nights", "Con fecha fija")}</h3><ul class="ah-runs">` + m.oneoff.map((o) =>
           `<li class="ah-run"><span class="d">${dayList(o.dates)}</span><span><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(splitTitle(o.title, o.venue)[0])}</a>` +
-          `<span class="vn2">${esc(o.venue)}${o.times.length ? " · " + esc(o.times.join(", ")) : ""}</span></span></li>`).join("") + `</ul>`;
+          `<span class="vn2">${esc(o.venue)}${o.times.length > 1 && o.at ? o.at.map(([tm, ds]) => " · " + esc(tm) + ": " + dayList(ds)).join("") : o.times.length ? " · " + esc(o.times[0]) : ""}</span></span></li>`).join("") + `</ul>`;
       }
       h += `<p class="ah-src">${t(`From the venues' own calendars (The Palm Cabaret, Coco Cabaret) and GayGuide Vallarta's, read ${fmtShort(parseISO(CONFIG.ahead.built))}. Shows can still change, so check the venue's page before you book.`,
         `De los calendarios de los propios lugares (The Palm Cabaret, Coco Cabaret) y el de GayGuide Vallarta, leídos el ${fmtShort(parseISO(CONFIG.ahead.built))}. Los shows pueden cambiar, así que revisa la página del lugar antes de reservar.`)}</p>`;

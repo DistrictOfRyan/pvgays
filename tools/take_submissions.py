@@ -10,6 +10,7 @@ or a flyer) stays "pending_review" for the weekly review. Each link's answer is 
 email_intake.py answers the sender from it.
 """
 import datetime as dt
+import glob
 import json
 import os
 import re
@@ -23,7 +24,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [HERE, os.path.join(HERE, "tools")]
 LATE = os.environ.get("PV_LATE_DIR") or re.sub(r"[\\/]+$", "", HERE) + "-late"
 # git-ignored files a build or a check reads; the private ones stay on this computer, in a folder git never sees
-KEEP = ("data/source_ld.json", "data/ahead_cache.json", "data/ig_handle_checks.json", "social/make_social.py", "social/private_names.txt")
+KEEP = ("data/source_ld.json", "data/ahead_cache.json", "data/ig_handle_checks.json", "social/private_names.txt", "social/*.py")
 UP = ("source", "one")
 PY = sys.executable
 
@@ -61,15 +62,15 @@ def fresh_copy():
         git("worktree", "add", "-q", "--detach", LATE, "origin/main", cwd=HERE)
     git("checkout", "-q", "--force", "--detach", "origin/main")
     git("clean", "-fdq", "--", "docs", "data", "cards")          # untracked files only; the ignored ones (caches) stay
-    for f in KEEP:
-        a, b = os.path.join(HERE, f), os.path.join(LATE, f)
+    for a in [p for f in KEEP for p in glob.glob(os.path.join(HERE, *f.split("/")))]:
+        b = os.path.join(LATE, os.path.relpath(a, HERE))
         if os.path.exists(a) and (not os.path.exists(b) or os.path.getmtime(a) > os.path.getmtime(b)):
             os.makedirs(os.path.dirname(b), exist_ok=True)
             shutil.copy2(a, b)
 
 
 def step(args, week, tips, timeout=600):
-    env = dict(os.environ, PYTHONIOENCODING="utf-8", PV_WEEK_START=week, PV_TIPS=tips, PV_NO_REFRESH="1")
+    env = dict(os.environ, PYTHONIOENCODING="utf-8", PV_WEEK_START=week, PV_TIPS=tips, PV_NO_REFRESH="1", PV_AHEAD_MAX_AGE="0.5")
     r = subprocess.run([PY] + args, cwd=LATE, env=env, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout)
     return r.returncode, r.stdout.strip(), r.stderr.strip()
 

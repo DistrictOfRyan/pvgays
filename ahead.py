@@ -48,7 +48,10 @@ GGV_DROP = re.compile(r"gift certificate|high season hours|deals?\b|rapid test|a
 MONTHS = 4
 
 
-def get(u, cache, max_age_days=3):
+MAX_AGE = float(os.environ.get("PV_AHEAD_MAX_AGE") or 3)      # days a page read before still counts
+
+
+def get(u, cache, max_age_days=MAX_AGE):
     c = cache.get(u)
     if c and time.time() - c["t"] < max_age_days * 86400:
         return c["s"], c["b"]
@@ -157,6 +160,55 @@ def posted(start, end):
     return out
 
 
+def where(venue, _seen={}):
+    """One name for one place: "Coco Cabaret by The Palm" on a ticket site is our "Coco Cabaret"."""
+    if venue not in _seen:
+        import community_local
+        m = community_local.place(venue)
+        _seen[venue] = m["name"] if m else venue
+    return _seen[venue]
+
+
+def only_new(sent, rows):
+    """The sent calendars' dates nobody else has. Same place, same day and the same hour or the same first word is the same show, whatever
+    the ticket site calls it: on 2026-12-30 it brought "Boys on Fire: Villains (Season 6)" beside Coco's own "Boys on Fire: Villains"."""
+    have = defaultdict(set)
+    for r in rows:
+        k = (r["date"], norm(where(r["venue"])))
+        have[k] |= {r["time"], norm(r["title"]).split(" ")[0]} - {""}
+    out = []
+    for r in sent:
+        if not {r["time"], norm(r["title"]).split(" ")[0]} & have[(r["date"], norm(where(r["venue"])))]:
+            out.append(dict(r, venue=where(r["venue"])))
+    return out
+
+
+SMALL = set("the a an and of at in on by with live show s la el en de y new pv puerto vallarta".split())
+
+
+def one_show(rows):
+    """One stage, one hour, one show: (rows, clashes). The venue's own calendar outranks the guide's, and the same show under two titles
+    is one row. Two different shows on one calendar stay, and are printed for the weekly review."""
+    own, by = {h for h, _ in TRIBE}, defaultdict(list)
+    for r in rows:
+        by[(r["date"], norm(where(r["venue"])), r["time"])].append(r)
+    out, clash = [], []
+    for k, rs in by.items():
+        if k[2] and len(rs) > 1:
+            if any(r["source"] in own for r in rs):
+                rs = [r for r in rs if r["source"] != "gayguidevallarta.com"]
+            kept = []
+            for r in rs:
+                w = set(norm(r["title"]).split()) - SMALL - set(k[1].split())
+                if not any(w and x and len(w & x) >= 0.6 * min(len(w), len(x)) for x, _ in kept):
+                    kept.append((w, r))
+            rs = [r for _, r in kept]
+            if len(rs) > 1:
+                clash.append("%s %s %s: %s" % (k[0], k[2], rs[0]["venue"], " / ".join(r["title"] for r in rs)))
+        out += rs
+    return out, clash
+
+
 def sent_in(start, end):
     """Later dates on the calendars people sent us: community_local.py leaves them beside the week's own rows."""
     p = os.path.join(HERE, "data", "week_raw", "community.json")
@@ -187,14 +239,15 @@ def main():
     got = posted(start, end)
     print("venue_posts.json", len(got), file=sys.stderr)
     rows += got
-    got = sent_in(start, end)
-    print("sent calendars", len(got), file=sys.stderr)
-    rows += got
     g = ggv_days(days, cache)
     print("gayguidevallarta.com", len(g), file=sys.stderr)
     # the venue's own calendar wins over the guide's copy of the same show
     own = {(r["date"], norm(r["venue"])[:8], norm(r["title"]).split(" ")[0]) for r in rows}
     rows += [r for r in g if (r["date"], norm(r["venue"])[:8], norm(r["title"]).split(" ")[0]) not in own]
+    got = sent_in(start, end)
+    new = only_new(got, rows)
+    print("sent calendars", len(got), "of them new", len(new), file=sys.stderr)
+    rows += new
     # The agenda's cleanup applies here too, and the city is never a venue: fill the place from this week's agenda
     # when it has the same show, otherwise drop the row (round-6 review, 2026-12-11: "Movie Picnic" at "Puerto Vallarta",
     # "Chili Cook-Off" at "Chili Cook-Off", "Farmer´s", "Steven Retchless - Zona Romántica", "Amy Amstrong").
@@ -214,7 +267,8 @@ def main():
             continue
         clean.append(dict(r, title=t, venue=v))
     print("ahead: %d rows kept of %d after cleanup" % (len(clean), len(rows)), file=sys.stderr)
-    rows = clean
+    rows, clash = one_show(clean)
+    print("ahead: %d repeats dropped; %d hours with two shows%s" % (len(clean) - len(rows), len(clash), "".join("\n   " + c for c in clash)), file=sys.stderr)
     json.dump(cache, open(CACHE, "w", encoding="utf-8"))
 
     master = json.load(open(os.path.join(HERE, "data", "pv_master.json"), encoding="utf-8"))
@@ -256,8 +310,12 @@ def main():
         oneoff = []
         for rs in runs.values():
             rs.sort(key=lambda o: (o["date"], o["time"] or "99"))
-            times = sorted({o["time_label"] for o in rs if o["time_label"]})
-            oneoff.append({**rs[0], "dates": sorted({o["date"] for o in rs}), "times": times})
+            at = defaultdict(set)          # which nights at which hour: a reader can't act on "5pm, 7pm"
+            for o in rs:
+                if o["time_label"]:
+                    at[(o["time"], o["time_label"])].add(o["date"])
+            oneoff.append({**rs[0], "dates": sorted({o["date"] for o in rs}), "times": [lab for _, lab in sorted(at)],
+                           "at": [[lab, sorted(ds)] for (_, lab), ds in sorted(at.items())]})
         oneoff.sort(key=lambda o: (o["date"], o["time"] or "99", o["title"]))
         bigm = sorted(({"id": r["id"], "name": r["name"], "date_start": r["date_start"], "date_end": r.get("date_end") or r["date_start"],
                         "url": (r.get("sources") or [""])[0]}
@@ -270,5 +328,25 @@ def main():
     return out
 
 
+def selftest():
+    row = lambda d, t, title, v: {"date": d, "time": t, "title": title, "venue": v}
+    have = [row("2027-01-06", "21:00", "Boys on Fire: Villains", "Coco Cabaret"), row("2027-01-07", "17:00", "Ada Vox", "Coco Cabaret")]
+    sent = [row("2027-01-06", "21:00", "Boys on Fire: Villains (Season 6)", "Coco Cabaret by The Palm"), row("2027-01-07", "17:30", "Ada Vox: Music Speaks", "Coco Cabaret by The Palm"),
+            row("2027-01-07", "21:00", "Shangela", "Coco Cabaret by The Palm"), row("2027-01-06", "21:00", "Bear Night", "The Corner Nobody Knows")]
+    got = only_new(sent, have)
+    ok = [("a show the venue lists itself doesn't come in twice under a ticket site's name", [r["title"] for r in got] == ["Shangela", "Bear Night"]),
+          ("a place we know keeps our name for it", got[0]["venue"] == "Coco Cabaret" and got[1]["venue"] == "The Corner Nobody Knows")]
+    src = lambda r, s: dict(r, source=s)
+    kept, clash = one_show([src(row("2027-01-05", "19:00", "Michael Jackson Tribute", "Coco Cabaret"), "coco-cabaret.com"), src(row("2027-01-05", "19:00", "Branden & James", "Coco Cabaret"), "gayguidevallarta.com"),
+                            src(row("2027-01-01", "17:00", "New Year's Day - Dinner Buffet", "Bar Frida"), "gayguidevallarta.com"), src(row("2027-01-01", "17:00", "New Year\u2019s Day Dinner Buffet at Frida", "Bar Frida"), "gayguidevallarta.com"),
+                            src(row("2027-01-07", "20:00", "Brenda Gavi\u00f1o", "Nacho Daddy's Stage"), "gayguidevallarta.com"), src(row("2027-01-07", "20:00", "American Songbirds", "Nacho Daddy's Stage"), "gayguidevallarta.com")])
+    ok += [("a venue's own calendar outranks the guide for the same hour", "Branden & James" not in [r["title"] for r in kept]),
+           ("one show under two titles is one line", sum("Buffet" in r["title"] for r in kept) == 1),
+           ("two different shows at one hour both stay and are reported", len(clash) == 1 and "American Songbirds" in clash[0])]
+    for n, g in ok:
+        print("ok  " if g else "FAIL", n)
+    return 0 if all(g for _, g in ok) else 1
+
+
 if __name__ == "__main__":
-    main()
+    sys.exit(selftest() if "--selftest" in sys.argv else main() and 0)
