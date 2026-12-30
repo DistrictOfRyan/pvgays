@@ -3766,6 +3766,31 @@
   "id": "2026-12-30-15-00-bar-frida-and-restaurante-frida-s-tequila-happy-hour-specials"
  },
  {
+  "title": "Gloria Fiona and IVM, live rock",
+  "date": "2026-12-30",
+  "start_time": "15:00",
+  "time_label": "3pm",
+  "venue": "Captain Don's",
+  "address": "San Salvador 506",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://showmepv.com/events/gloria-fiona-and-ivm-live-music",
+  "sources": [
+   "https://showmepv.com/events/gloria-fiona-and-ivm-live-music"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "Gloria Fiona and her band IVM play rock on a Wednesday afternoon.",
+  "category": "music",
+  "score": 4,
+  "score_reason": "Gloria Fiona is in it, who also plays Coco Cabaret.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-15-00-captain-don-s-gloria-fiona-and-ivm-live-music"
+ },
+ {
   "title": "Happy Hour",
   "date": "2026-12-30",
   "start_time": "15:00",
@@ -3794,6 +3819,31 @@
   },
   "pick": false,
   "id": "2026-12-30-15-00-trovasi-cafe-happy-hour"
+ },
+ {
+  "title": "Velvet Storm",
+  "date": "2026-12-30",
+  "start_time": "15:00",
+  "time_label": "3pm",
+  "venue": "Awaysis",
+  "address": "Aquiles Serdán 625",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/p/Dhk6_SiKRfN/",
+  "sources": [
+   "https://www.instagram.com/p/Dhk6_SiKRfN/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Classic rock, pop and a little disco from 3 PM. The Availables take over at 7.",
+  "category": "music",
+  "score": 3,
+  "score_reason": "Live music at a bar that calls itself the bar for everyone.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-15-00-awaysis-velvet-storm"
  },
  {
   "title": "Clase de Español con Angel Davish",
@@ -4144,6 +4194,31 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-30-18-00-blue-chairs-hot-gogos"
+ },
+ {
+  "title": "Sunset Social Mixers",
+  "date": "2026-12-30",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Casa Cupula",
+  "address": "Callejón de la Igualdad 133",
+  "neighborhood": "Amapas & Conchas Chinas",
+  "price": "",
+  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
+  "sources": [
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "An early-evening mixer at the pool club, from 6 PM.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Casa Cupula Hotel (gay-owned resort).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-18-00-casa-cupula-sunset-social-mixers"
  },
  {
   "title": "Tcg LGBTQ+ Meet Up",
@@ -4515,6 +4590,31 @@
   "id": "2026-12-30-19-00-eagle-puerto-vallarta-yoga-gentle-flow-and-restore-with-steve"
  },
  {
+  "title": "The Availables",
+  "date": "2026-12-30",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Awaysis",
+  "address": "Aquiles Serdán 625",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/p/Dhk6_SiKRfN/",
+  "sources": [
+   "https://www.instagram.com/p/Dhk6_SiKRfN/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Three hours of songs you can dance and sing along to.",
+  "category": "music",
+  "score": 3,
+  "score_reason": "Live music at a bar that calls itself the bar for everyone.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-19-00-awaysis-the-availables"
+ },
+ {
   "title": "Live Music",
   "date": "2026-12-30",
   "start_time": "19:00",
@@ -4699,6 +4799,31 @@
   "id": "2026-12-30-20-00-santos-and-pecadores-back-in-time-2x1-wings-3x2-beer-8-9"
  },
  {
+  "title": "CelloVoci: Music of the Night",
+  "date": "2026-12-30",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Teatro Vallarta",
+  "address": "Uruguay 184",
+  "neighborhood": "Centro",
+  "price": "from $781 MXN",
+  "url": "https://www.teatrovallarta.com/musica/music-of-the-night-29",
+  "sources": [
+   "https://www.teatrovallarta.com/musica/music-of-the-night-29"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Classical-pop trio CelloVoci (Branden & James and Effie Passero) with a live orchestra of local players under Mark Hartman. Drag star Sutton Lee Seymour is the guest host.",
+  "category": "music",
+  "score": 4,
+  "score_reason": "A concert hosted by a drag star. The trio's show here last December was on a gay guide's calendar.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-20-00-teatro-vallarta-cellovoci-music-of-the-night"
+ },
+ {
   "title": "Drawing Class",
   "date": "2026-12-30",
   "start_time": "20:00",
@@ -4777,6 +4902,34 @@
   "id": "2026-12-30-21-00-eagle-puerto-vallarta-fetish-sling-night"
  },
  {
+  "title": "New Year's Week at STUDS: Underwear Night",
+  "date": "2026-12-30",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "STUDS Bear & Leather Bar",
+  "address": "Basilio Badillo 283",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
+  "sources": [
+   "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
+   "https://gaypv.com/event-calendar/clothing-optional/wednesday-underwear-night-at-studs/?gde=2026-12-29",
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "Underwear Night at the bear and leather bar, with a dark room. Night three of STUDS' New Year's Week.",
+  "category": "bear",
+  "score": 5,
+  "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-30-21-00-studs-bear-and-leather-bar-studs-new-years-week-puerto-vallarta"
+ },
+ {
   "title": "Queens Of The Night",
   "date": "2026-12-30",
   "start_time": "21:00",
@@ -4804,32 +4957,6 @@
   "id": "2026-12-30-21-00-la-noche-drag-shows-at-la-noche-puerto-vallarta"
  },
  {
-  "title": "STUDS New Year’s Week Puerto Vallarta",
-  "date": "2026-12-30",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "STUDS Bear & Leather Bar",
-  "address": "Basilio Badillo 283",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
-  "sources": [
-   "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "7 days, 7 nights, one celebration. STUDS New Year's Week brings bears, leather lovers, and kinksters together in Puerto Vallarta for the ultimate bear-community NYE.",
-  "category": "bear",
-  "score": 5,
-  "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-30-21-00-studs-bear-and-leather-bar-studs-new-years-week-puerto-vallarta"
- },
- {
   "title": "Shangela in Star Struck",
   "date": "2026-12-30",
   "start_time": "21:00",
@@ -4853,32 +4980,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-30-21-00-the-palm-cabaret-and-bar-shangela-in-star-struck"
- },
- {
-  "title": "Wednesday Underwear Night At Studs",
-  "date": "2026-12-30",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "STUDS Bear & Leather Bar",
-  "address": "Basilio Badillo 283",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/clothing-optional/wednesday-underwear-night-at-studs/?gde=2026-12-29",
-  "sources": [
-   "https://gaypv.com/event-calendar/clothing-optional/wednesday-underwear-night-at-studs/?gde=2026-12-29"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "STUDS Bear Bar's weekly Wednesday Underwear Night in Puerto Vallarta's Zona Romántica — three floors of music, 9 PM to 3 AM.",
-  "category": "bear",
-  "score": 5,
-  "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-30-20-00-studs-bear-and-leather-bar-wednesday-underwear-night-at-studs"
  },
  {
   "title": "Boys on Fire: Villains",
@@ -4983,6 +5084,31 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-30-21-00-la-catrina-cantina-open-mic-hosted-by-gloria-fiona"
+ },
+ {
+  "title": "Sanctuary Sings: Karaoke with Nick Rogers",
+  "date": "2026-12-30",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "Sanctuary PV",
+  "address": "Venustiano Carranza 239A (above Monzon Brewing Co.)",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.facebook.com/events/1853338569218483/",
+  "sources": [
+   "https://www.facebook.com/events/1853338569218483/"
+  ],
+  "lanes": [
+   "town"
+  ],
+  "description": "Nick Rogers hosts karaoke after the bar's lotería.",
+  "category": "games",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-21-00-sanctuary-pv-sanctuary-sings-karaoke-with-nick-rogers"
  },
  {
   "title": "Dueling Pianos! With David Maiocco and Alexis Macias",
@@ -5167,31 +5293,6 @@
   "id": "2026-12-30-ocean-friendly-tours-banderas-bay-wildlife-and-birdwatching-tour"
  },
  {
-  "title": "CelloVoci: Music of the Night",
-  "date": "2026-12-30",
-  "start_time": "20:00",
-  "time_label": "8pm",
-  "venue": "Teatro Vallarta",
-  "address": "Uruguay 184",
-  "neighborhood": "Centro",
-  "price": "from $781 MXN",
-  "url": "https://www.teatrovallarta.com/musica/music-of-the-night-29",
-  "sources": [
-   "https://www.teatrovallarta.com/musica/music-of-the-night-29"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Classical-pop trio CelloVoci (Branden & James and Effie Passero) with a live orchestra of local players under Mark Hartman. Drag star Sutton Lee Seymour is the guest host.",
-  "category": "music",
-  "score": 4,
-  "score_reason": "A concert hosted by a drag star. The trio's show here last December was on a gay guide's calendar.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-30-20-00-teatro-vallarta-cellovoci-music-of-the-night"
- },
- {
   "title": "The Girls From Paco's Ranch",
   "date": "2026-12-31",
   "start_time": "00:00",
@@ -5246,22 +5347,23 @@
   "id": "2026-12-31-12-00-the-grill-by-banana-factory-open-late-kitchen-daily-till-2-am"
  },
  {
-  "title": "Uncut XL: New Years Afters with Joshua Ruiz & Cindel",
+  "title": "UNCUT XL with Joshua Ruiz and Cindel",
   "date": "2026-12-31",
   "start_time": "04:00",
   "time_label": "4am",
   "venue": "Papi PV",
-  "address": "",
-  "neighborhood": "Zona Romántica",
+  "address": "Amaria The Experience, Carmino Vallejo 1038",
+  "neighborhood": "",
   "price": "",
-  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
+  "url": "https://www.facebook.com/events/937121519390885/",
   "sources": [
+   "https://www.facebook.com/events/937121519390885/",
    "https://www.instagram.com/reel/Dhdncz5tCM8/"
   ],
   "lanes": [
    "burly"
   ],
-  "description": "Papi PV, 4am: UNCUT XL: New Years Afters with Joshua Ruiz & Cindel. From Burly Bottom Designs' gay guide for this week.",
+  "description": "Papi PV's after-party, 4 to 8 AM on Thursday, out in the open at Amaria The Experience, 15 minutes from the Zona Romántica.",
   "category": "other",
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
@@ -5269,31 +5371,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-04-00-papi-pv-uncut-xl-new-years-afters-with-joshua-ruiz-and-cindel"
- },
- {
-  "title": "Papi PV New Year’s After-Parties Puerto Vallarta",
-  "date": "2026-12-31",
-  "start_time": "04:00",
-  "time_label": "4am",
-  "venue": "Carmino Vallejo 1038 Paso Ancho, Puerto Vallarta",
-  "address": "Carmino Vallejo 1038 Paso Ancho, Puerto Vallarta",
-  "neighborhood": "",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/puerto-vallarta-after-parties/papi-pv-new-years/?gde=2026-12-31",
-  "sources": [
-   "https://gaypv.com/event-calendar/puerto-vallarta-after-parties/papi-pv-new-years/?gde=2026-12-31"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "Annual recurring After Party during New Year's week by Papi PV",
-  "category": "party",
-  "score": 2,
-  "score_reason": "Listed on a gay guide's calendar; nothing in the listing itself is queer.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-04-00-carmino-vallejo-1038-paso-ancho-puerto-vallarta-papi-pv-new-years-after-p"
  },
  {
   "title": "Free Rapid Tests",
@@ -5395,6 +5472,35 @@
   "men_only": true,
   "pick": false,
   "id": "2026-12-31-11-00-jet-s-naked-beach-tour-jet-s-public-naked-beach-tour-men-only"
+ },
+ {
+  "title": "White Diamonds pool party",
+  "date": "2026-12-31",
+  "start_time": "11:00",
+  "time_label": "11am",
+  "venue": "Cheeky Pool Club",
+  "address": "Venustiano Carranza 527",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.showpass.com/new-years-in-paradise-celebration-week-pool-party-festival-20262027/",
+  "sources": [
+   "https://www.showpass.com/new-years-in-paradise-celebration-week-pool-party-festival-20262027/",
+   "https://www.instagram.com/reel/Dhdncz5tCM8/",
+   "https://www.instagram.com/reel/Dgvzw8RNjem/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Day two of the New Year's in Paradise pool party festival: white and silver, men only, clothing optional, 11 AM to 6 PM. Tickets on the organizer's page.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Cheeky Pool Club (clothing-optional gay pool club).",
+  "service": false,
+  "projected": false,
+  "note": "No cover, MX$300 minimum spend",
+  "pick": false,
+  "id": "2026-12-31-11-00-cheeky-pool-club-white-diamonds-nye-day-white-and-silver-pool-party-no-co",
+  "men_only": true
  },
  {
   "title": "Beard Group",
@@ -5552,31 +5658,6 @@
   "id": "2026-12-31-12-00-the-swedes-bar-and-bistro-happy-hour"
  },
  {
-  "title": "Go-Go's",
-  "date": "2026-12-31",
-  "start_time": "12:00",
-  "time_label": "Noon",
-  "venue": "CC Slaughters",
-  "address": "",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
-  "sources": [
-   "https://www.instagram.com/reel/Dhdncz5tCM8/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "CC Slaughters, 12pm: Go-Go's. From Burly Bottom Designs' gay guide for this week.",
-  "category": "party",
-  "score": 2,
-  "score_reason": "General listing with a queer angle in its text.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-12-00-cc-slaughters-go-go-s"
- },
- {
   "title": "Live Music",
   "date": "2026-12-31",
   "start_time": "12:00",
@@ -5686,6 +5767,35 @@
   "note": "2x1",
   "pick": false,
   "id": "2026-12-31-14-00-mr-flamingo-2x1-happy-hour"
+ },
+ {
+  "title": "New Year's Eve Dinner at Awaysis",
+  "date": "2026-12-31",
+  "start_time": "14:30",
+  "time_label": "2:30pm",
+  "venue": "Awaysis",
+  "address": "Aquiles Serdán 625",
+  "neighborhood": "Zona Romántica",
+  "price": "$1,150 MXN, reservations only",
+  "url": "https://allevents.in/puerto-vallarta/new-years-eve-dinner-at-awaysis/200031249679738",
+  "sources": [
+   "https://allevents.in/puerto-vallarta/new-years-eve-dinner-at-awaysis/200031249679738",
+   "https://www.instagram.com/reel/Dgvzw8RNjem/",
+   "https://www.facebook.com/events/3161082440918202/"
+  ],
+  "lanes": [
+   "aggregators",
+   "burly",
+   "town"
+  ],
+  "description": "Four courses with grilled jumbo shrimp, 12 oz prime rib and a glass of champagne. Seatings from 2:30 to 7:30 PM. Reserve at 322 450 2811.",
+  "category": "food",
+  "score": 3,
+  "score_reason": "Rated by where it happens: Awaysis Bar & Restaurant (hosts PV's Women's Pride Party; on Burly Bottom Designs' weekly gay nightlife list).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-14-30-awaysis-new-year-s-eve-dinner-at-awaysis"
  },
  {
   "title": "Happy Hour Studs",
@@ -5808,7 +5918,7 @@
   "id": "2026-12-31-15-00-trovasi-cafe-happy-hour"
  },
  {
-  "title": "Purple Guns",
+  "title": "Kim Archer, then Mau",
   "date": "2026-12-31",
   "start_time": "15:00",
   "time_label": "3pm",
@@ -5816,14 +5926,14 @@
   "address": "",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://www.instagram.com/reel/DgyP9FjKE_8/",
+  "url": "https://www.instagram.com/p/DhGa4v3xIyd/",
   "sources": [
-   "https://www.instagram.com/reel/DgyP9FjKE_8/"
+   "https://www.instagram.com/p/DhGa4v3xIyd/"
   ],
   "lanes": [
    "venue_sites"
   ],
-  "description": "Purple Guns play Awaysis' Thursday afternoon party; Awaysis calls itself the bar for everyone.",
+  "description": "Kim Archer plays 3 to 5 PM and Mau 6 to 8 PM on New Year's Eve.",
   "category": "music",
   "score": 3,
   "score_reason": "Rated by where it happens: Awaysis Bar & Restaurant (hosts PV's Women's Pride Party; on Burly Bottom Designs' weekly gay nightlife list).",
@@ -6191,12 +6301,39 @@
   "id": "2026-12-31-18-00-el-sonador-happy-hour"
  },
  {
-  "title": "New Years Eve 2027 Banquet at Casa Cupula| NYE Dinner PV",
+  "title": "New Year's Eve on the Malecón",
+  "date": "2026-12-31",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "Malecon",
+  "address": "",
+  "neighborhood": "Centro",
+  "price": "Free",
+  "url": "https://outandaboutpv.com/puerto-vallarta-to-ring-in-2027-with-live-music-drone-show-and-fireworks/",
+  "sources": [
+   "https://outandaboutpv.com/puerto-vallarta-to-ring-in-2027-with-live-music-drone-show-and-fireworks/",
+   "https://www.instagram.com/reel/Dgvzw8RNjem/",
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "The city's free party by the lighthouse: live bands from 6 PM, mariachi at 10:30, then a drone show and fireworks over the bay at midnight. Go early, it gets very crowded.",
+  "category": "music",
+  "score": 2,
+  "score_reason": "General listing with a queer angle in its text.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-malecon-countdown-and-fireworks-on-the-boardwalk-free"
+ },
+ {
+  "title": "New Year's Eve banquet at Casa Cupula",
   "date": "2026-12-31",
   "start_time": "18:30",
   "time_label": "6:30pm",
-  "venue": "Pool Club PV",
-  "address": "Amapas",
+  "venue": "Casa Cupula",
+  "address": "Callejón de la Igualdad 133",
   "neighborhood": "Amapas & Conchas Chinas",
   "price": "Sold out",
   "url": "https://www.eventbrite.com/e/new-years-eve-2027-banquet-at-casa-cupula-nye-dinner-pv-tickets-1996319152324",
@@ -6204,9 +6341,7 @@
    "https://www.eventbrite.com/e/new-years-eve-2027-banquet-at-casa-cupula-nye-dinner-pv-tickets-1996319152324",
    "https://gaypv.com/event-calendar/restaurantsdining-1/new-years-eve-pool-club-pv/?gde=2026-12-31",
    "https://www.gayguidevallarta.com/calendar/event/11292",
-   "https://poolclubpv.com/events/new-years-eve-2027-banquet-nye/",
-   "https://www.instagram.com/reel/Dhb4xzcyj28/",
-   "https://cheekypv.com/cheeky-events/new-years-eve-at-cheeky-lounge/"
+   "https://poolclubpv.com/events/new-years-eve-2027-banquet-nye/"
   ],
   "lanes": [
    "aggregators",
@@ -6284,6 +6419,31 @@
   "id": "2026-12-31-19-00-the-palm-cabaret-and-bar-miss-conception-scream-kween"
  },
  {
+  "title": "New Year's Eve party at Playroom",
+  "date": "2026-12-31",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Playroom PV",
+  "address": "Venustiano Carranza 370",
+  "neighborhood": "Zona Romántica",
+  "price": "Regular cover, $50 of it back in drinks",
+  "url": "https://www.instagram.com/reel/DhgW-BvhntV/",
+  "sources": [
+   "https://www.instagram.com/reel/DhgW-BvhntV/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "House drinks start at $70 pesos at 7 PM and go up $10 every hour. At 11:45 the party moves to the beach at Basilio Badillo for a toast and the fireworks.",
+  "category": "party",
+  "score": 5,
+  "score_reason": "A New Year's party at a gay bar.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-19-00-playroom-pv-new-year-s-eve-party-at-playroom"
+ },
+ {
   "title": "8-Ball Pool Tournament",
   "date": "2026-12-31",
   "start_time": "19:00",
@@ -6309,14 +6469,14 @@
   "id": "2026-12-31-19-00-el-sonador-8-ball-pool-tournament"
  },
  {
-  "title": "New Years",
+  "title": "New Year's Eve at La Catrina",
   "date": "2026-12-31",
   "start_time": "19:00",
   "time_label": "7pm",
   "venue": "La Catrina Cantina",
   "address": "Lázaro Cárdenas 315B",
   "neighborhood": "Zona Romántica",
-  "price": "",
+  "price": "$2,000 MXN",
   "url": "https://showmepv.com/events/new-years-at-la-catrina-cantina",
   "sources": [
    "https://showmepv.com/events/new-years-at-la-catrina-cantina"
@@ -6324,7 +6484,7 @@
   "lanes": [
    "aggregators"
   ],
-  "description": "✨New Years at La Catrina Cantina! 🤩😍 •7-9 pm All you can eat buffet. •Open Bar All Night & Champagne toast.",
+  "description": "Buffet from 7 to 9 PM, open bar all night, and Luis Villanueva, Roberto Roy, Diana Villamonte, Tonny Kenneth and Armando Chakám on stage. The toast is at 11, then a parade to the beach.",
   "category": "food",
   "score": 4,
   "score_reason": "Rated by where it happens: La Catrina Cantina (LGBT+ owned venue open to everyone).",
@@ -6332,6 +6492,31 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-19-00-la-catrina-cantina-new-years-at-la-catrina-cantina"
+ },
+ {
+  "title": "New Year's Eve party at Jardin",
+  "date": "2026-12-31",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Jardin Cafe Lounge",
+  "address": "Lazaro Cardenas 326",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
+  "sources": [
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "A New Year's Eve party at the cafe lounge from 7 PM.",
+  "category": "party",
+  "score": 4,
+  "score_reason": "Rated by where it happens: Jardin Cafe Lounge (owned by a married same-sex couple, per Out & About PV).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-19-00-jardin-cafe-lounge-new-year-s-eve-party"
  },
  {
   "title": "Trans Support Group",
@@ -6358,6 +6543,32 @@
   "note": "Grupo de Apoyo para Personas Trans",
   "pick": false,
   "id": "2026-12-31-19-00-vallarta-gay-community-center-trans-support-group-grupo-de-apoyo-para-per"
+ },
+ {
+  "title": "Amy Armstrong's Pre New Year's Eve Show",
+  "date": "2026-12-31",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Nacho Daddy",
+  "address": "Basilio Badillo 287",
+  "neighborhood": "Zona Romántica",
+  "price": "from $700 MXN",
+  "url": "https://showmepv.com/events/amy-armstrongs-new-years-eve-special",
+  "sources": [
+   "https://showmepv.com/events/amy-armstrongs-new-years-eve-special",
+   "https://www.eventbrite.com/e/pre-new-years-eve-show-with-amy-armstrong-tickets-2006676321897"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "Amy Armstrong starts the countdown early: showtime is 7 PM, so there's time to be somewhere else by midnight.",
+  "category": "music",
+  "score": 3,
+  "score_reason": "Rated by where it happens: Nacho Daddy (gay-guide listed; runs events with the gay scene).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-19-00-nacho-daddy-amy-armstrongs-pre-new-years-eve-show"
  },
  {
   "title": "New Year's Eve Party",
@@ -6513,32 +6724,6 @@
   "id": "2026-12-31-19-30-jardin-hotel-puerto-de-luna-movie-picnic"
  },
  {
-  "title": "Countdown and fireworks on the boardwalk. Free",
-  "date": "2026-12-31",
-  "start_time": "19:30",
-  "time_label": "7:30pm",
-  "venue": "Malecon",
-  "address": "",
-  "neighborhood": "Centro",
-  "price": "",
-  "url": "https://www.instagram.com/reel/Dgvzw8RNjem/",
-  "sources": [
-   "https://www.instagram.com/reel/Dgvzw8RNjem/",
-   "https://www.instagram.com/reel/Dhdncz5tCM8/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "Malecon Street Party, 7:30pm-1am: Live music, dancing, midnight countdown and bay-wide fireworks. Free. Very crowded, arrive early. From Burly Bottom Designs' gay guide for this week.",
-  "category": "music",
-  "score": 2,
-  "score_reason": "General listing with a queer angle in its text.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-malecon-countdown-and-fireworks-on-the-boardwalk-free"
- },
- {
   "title": "2027 New Year's Eve",
   "date": "2026-12-31",
   "start_time": "20:00",
@@ -6589,6 +6774,58 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-20-00-blue-chairs-big-drag-show"
+ },
+ {
+  "title": "Champagne Dream",
+  "date": "2026-12-31",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "La Chachalaca Bar",
+  "address": "Francisca Rodriguez 136",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/",
+  "sources": [
+   "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/",
+   "https://www.facebook.com/events/1145439078095398/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "The gay bar by the Los Muertos pier hosts its New Year's Eve party from 8 PM.",
+  "category": "party",
+  "score": 5,
+  "score_reason": "A New Year's party at a gay bar.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-20-00-la-chachalaca-bar-champagne-dream"
+ },
+ {
+  "title": "Countess Cabaret: Luann de Lesseps",
+  "date": "2026-12-31",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "The Tryst Puerto Vallarta",
+  "address": "138 Púlpito",
+  "neighborhood": "Zona Romántica",
+  "price": "$3,300 MXN with dinner",
+  "url": "https://outandaboutpv.com/tryst-puerto-vallarta-plans-thanksgiving-christmas-and-new-years-eve-events/",
+  "sources": [
+   "https://outandaboutpv.com/tryst-puerto-vallarta-plans-thanksgiving-christmas-and-new-years-eve-events/",
+   "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Dinner and a show with Countess Luann in The Courtyard. She hosts the rooftop party upstairs from 9 PM, on its own ticket.",
+  "category": "cabaret",
+  "score": 5,
+  "score_reason": "A Real Housewives star's dinner show at a gay hotel.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-20-00-the-tryst-puerto-vallarta-countess-cabaret-luann-de-lesseps"
  },
  {
   "title": "Flogging Demonstration with Leather Dave",
@@ -6897,6 +7134,83 @@
   "id": "2026-12-31-21-00-eagle-puerto-vallarta-leather-night"
  },
  {
+  "title": "New Year's Eve countdown with Tia Gloria",
+  "date": "2026-12-31",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "STUDS Bear & Leather Bar",
+  "address": "Basilio Badillo 283",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/",
+  "sources": [
+   "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/",
+   "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "Doors at 9 PM. Tia Gloria hosts from 10:30 PM to 12:30 AM, with a free lemon drop shot at midnight.",
+  "category": "bear",
+  "score": 5,
+  "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2026-12-31-21-00-studs-bear-and-leather-bar-studs-new-years-week-puerto-vallarta"
+ },
+ {
+  "title": "New Year's Eve dinner and drag at The Top",
+  "date": "2026-12-31",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "The Top Sky Bar PV",
+  "address": "380 Amapas",
+  "neighborhood": "Amapas & Conchas Chinas",
+  "price": "about $204-$354 USD with fees",
+  "url": "https://www.eventbrite.com/e/new-years-eve-2027-dinner-at-the-top-tickets-2006628060546",
+  "sources": [
+   "https://www.eventbrite.com/e/new-years-eve-2027-dinner-at-the-top-tickets-2006628060546"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "Four courses on the Almar roof with Ariel The Top, The Top Queens and the Starboy Dancers, 9 PM to 1 AM. Drinks are extra.",
+  "category": "drag",
+  "score": 5,
+  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-21-00-the-top-sky-bar-pv-new-years-eve-2027-dinner-at-the-top"
+ },
+ {
+  "title": "New Year's Eve: two DJs, two floors",
+  "date": "2026-12-31",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "El Soñador",
+  "address": "Ignacio L. Vallarta 229",
+  "neighborhood": "Zona Romántica",
+  "price": "Free",
+  "url": "https://showmepv.com/events/new-years-eve-two-djs-two-floors-ring-in-2027",
+  "sources": [
+   "https://showmepv.com/events/new-years-eve-two-djs-two-floors-ring-in-2027"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "STRK and Morlune play house from 9 PM to 3 AM, with two floors to choose from. No cover.",
+  "category": "party",
+  "score": 5,
+  "score_reason": "A New Year's party at a gay bar.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-17-00-el-sonador-new-year-s-eve-two-djs-two-floors-ring-in-2027"
+ },
+ {
   "title": "New Year’s Eve with Levi Kreis",
   "date": "2026-12-31",
   "start_time": "21:00",
@@ -6953,32 +7267,6 @@
   "id": "2026-12-31-21-00-la-noche-drag-shows-at-la-noche-puerto-vallarta"
  },
  {
-  "title": "STUDS New Year’s Week Puerto Vallarta",
-  "date": "2026-12-31",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "STUDS Bear & Leather Bar",
-  "address": "Basilio Badillo 283",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
-  "sources": [
-   "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "7 days, 7 nights, one celebration. STUDS New Year's Week brings bears, leather lovers, and kinksters together in Puerto Vallarta for the ultimate bear-community NYE.",
-  "category": "bear",
-  "score": 5,
-  "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2026-12-31-21-00-studs-bear-and-leather-bar-studs-new-years-week-puerto-vallarta"
- },
- {
   "title": "Happy New Year 2027",
   "date": "2026-12-31",
   "start_time": "21:00",
@@ -7030,39 +7318,14 @@
   "id": "2026-12-31-21-00-eagle-puerto-vallarta-new-year-s-eve-countdown-party"
  },
  {
-  "title": "New Years Eve 2027 Dinner",
-  "date": "2026-12-31",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "The Top Sky Bar PV",
-  "address": "380 Amapas",
-  "neighborhood": "Amapas & Conchas Chinas",
-  "price": "about $204-$354 USD with fees",
-  "url": "https://www.eventbrite.com/e/new-years-eve-2027-dinner-at-the-top-tickets-2006628060546",
-  "sources": [
-   "https://www.eventbrite.com/e/new-years-eve-2027-dinner-at-the-top-tickets-2006628060546"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "One Night. One Celebration. Endless Glamour. The Top Sky Bar - Almar Resort Multi-day event, 2026-12-31 to 2027-01-01.",
-  "category": "food",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-21-00-the-top-sky-bar-pv-new-years-eve-2027-dinner-at-the-top"
- },
- {
-  "title": "New Years Eve at The Tryst Puerto Vallarta with Countess Luann",
+  "title": "New Year's Eve on the Tryst rooftop",
   "date": "2026-12-31",
   "start_time": "21:00",
   "time_label": "9pm",
   "venue": "The Tryst Puerto Vallarta",
   "address": "138 Púlpito",
   "neighborhood": "Zona Romántica",
-  "price": "about $109 USD with fees",
+  "price": "$100 USD, with $25 to spend on food and drinks",
   "url": "https://www.eventbrite.com/e/new-years-eve-at-the-tryst-puerto-vallarta-with-countess-luann-tickets-2004456685906",
   "sources": [
    "https://www.eventbrite.com/e/new-years-eve-at-the-tryst-puerto-vallarta-with-countess-luann-tickets-2004456685906"
@@ -7070,7 +7333,7 @@
   "lanes": [
    "aggregators"
   ],
-  "description": "Ring in the New Year at The Tryst Rooftop! Join us for a night of celebration and reflection with DJ Mascfish and the iconic Countess Luann. Multi-day event, 2026-12-31 to 2027-01-01.",
+  "description": "Countess Luann hosts on the roof, nine floors up. DJ Mascfish, go-go dancers, fireworks and a champagne toast at midnight.",
   "category": "holiday",
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
@@ -7078,32 +7341,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-21-00-the-tryst-puerto-vallarta-new-years-eve-at-the-tryst-puerto-vallarta-with"
- },
- {
-  "title": "Nightly local talent show",
-  "date": "2026-12-31",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "La Chachalaca Bar",
-  "address": "Francisca Rodriguez 136",
-  "neighborhood": "Zona Romántica",
-  "price": "Free",
-  "url": "https://www.instagram.com/p/Dg5m7c4u87e/",
-  "sources": [
-   "https://www.instagram.com/p/Dg5m7c4u87e/",
-   "https://www.instagram.com/p/Dhde_wkO7lB/"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Chachalaca puts local artists on its stage every night at 9pm with no cover; this post features Chacha Queen Barbiana. Social hour runs 5 to 9pm.",
-  "category": "cabaret",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-21-00-la-chachalaca-bar-nightly-local-talent-show"
  },
  {
   "title": "New Year's Eve reception",
@@ -7157,12 +7394,38 @@
   "id": "2026-12-31-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
  },
  {
-  "title": "New Year’s Fireworks Party 2027 - Casa Cupula & Pool Club Fiesta año nuevo",
+  "title": "New Year's Eve at CC Slaughter's",
   "date": "2026-12-31",
   "start_time": "22:00",
   "time_label": "10pm",
-  "venue": "Pool Club PV",
-  "address": "Amapas",
+  "venue": "CC Slaughter's",
+  "address": "Lazaro Cardenas 254",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/p/DhRFU-ckTue/",
+  "sources": [
+   "https://www.instagram.com/p/DhRFU-ckTue/",
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Guest DJ Brian Medina plays back to back with resident Jzuart, with go-go dancers all night. The drag show is at 10 PM.",
+  "category": "party",
+  "score": 5,
+  "score_reason": "A New Year's party at a gay bar.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-22-00-cc-slaughter-s-new-year-s-eve-at-cc-slaughter-s"
+ },
+ {
+  "title": "New Year's fireworks party at Casa Cupula",
+  "date": "2026-12-31",
+  "start_time": "22:00",
+  "time_label": "10pm",
+  "venue": "Casa Cupula",
+  "address": "Callejón de la Igualdad 133",
   "neighborhood": "Amapas & Conchas Chinas",
   "price": "about $39 USD with fees",
   "url": "https://www.eventbrite.com/e/new-years-fireworks-party-2027-casa-cupula-pool-club-fiesta-ano-nuevo-tickets-1996319146306",
@@ -7186,34 +7449,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-22-30-pool-club-pv-new-years-fireworks-party-2027-casa-cupula-and-pool-club-fie"
- },
- {
-  "title": "Live DJ: On Rotation",
-  "date": "2026-12-31",
-  "start_time": "22:00",
-  "time_label": "10pm",
-  "venue": "El Soñador",
-  "address": "Ignacio L. Vallarta 229",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://showmepv.com/events/live-dj-on-rotation-morlune",
-  "sources": [
-   "https://showmepv.com/events/live-dj-on-rotation-morlune",
-   "https://www.gayguidevallarta.com/calendar/event/11253"
-  ],
-  "lanes": [
-   "aggregators",
-   "ggv"
-  ],
-  "description": "Things heat up on the weekend at El Soñador! From Thursday to Sunday, starting at 10:00 PM, join us for our DJ Nights—the perfect party to enjoy great drinks, dance to the best beats, and experience an unforgettable night with friends, right in the heart of…",
-  "category": "party",
-  "score": 4,
-  "score_reason": "Rated by where it happens: El Sonador Bar (gay-owned since May 2026, welcoming).",
-  "service": false,
-  "projected": false,
-  "note": "STRK and Morlune",
-  "pick": false,
-  "id": "2026-12-31-22-00-el-sonador-live-dj-on-rotation-strk-and-morlune"
  },
  {
   "title": "The Arbeda Quartet",
@@ -7323,6 +7558,33 @@
   "id": "2026-12-31-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val"
  },
  {
+  "title": "Kiss 2026 Goodbye",
+  "date": "2026-12-31",
+  "start_time": "",
+  "time_label": "",
+  "venue": "Cheeky Lounge",
+  "address": "Lázaro Cárdenas 311C",
+  "neighborhood": "Zona Romántica",
+  "price": "Free",
+  "url": "https://www.instagram.com/reel/Dhb4xzcyj28/",
+  "sources": [
+   "https://www.instagram.com/reel/Dhb4xzcyj28/",
+   "https://www.instagram.com/reel/DhO6hZjhxm4/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Free champagne toast at midnight, the ball drop on the big screen and no cover. The bar is open from noon to 2 AM.",
+  "category": "party",
+  "score": 5,
+  "score_reason": "A New Year's party at a gay bar.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "time_note": "All evening, until 2 AM",
+  "id": "2026-12-31-cheeky-lounge-kiss-2026-goodbye"
+ },
+ {
   "title": "Mantamar New Year's Festival: main event",
   "date": "2026-12-31",
   "start_time": null,
@@ -7347,6 +7609,58 @@
   "pick": false,
   "id": "2026-12-31-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta",
   "time_note": "Main event night; hours not posted"
+ },
+ {
+  "title": "New Year's Eve at Apaches",
+  "date": "2026-12-31",
+  "start_time": "",
+  "time_label": "",
+  "venue": "Apaches",
+  "address": "Olas Altas 439",
+  "neighborhood": "Zona Romántica",
+  "price": "Free",
+  "url": "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/",
+  "sources": [
+   "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "No cover, with the street party right outside. Cosmopolitans $80 pesos, three tequila shots $100.",
+  "category": "bar",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "time_note": "Time not posted",
+  "id": "2026-12-31-apaches-new-year-s-eve-at-apaches"
+ },
+ {
+  "title": "New Year's Eve street party on Olas Altas",
+  "date": "2026-12-31",
+  "start_time": "",
+  "time_label": "",
+  "venue": "Ándale Restaurant & Bar",
+  "address": "Olas Altas 425",
+  "neighborhood": "Zona Romántica",
+  "price": "Free",
+  "url": "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/",
+  "sources": [
+   "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Ándale plans to close Olas Altas to traffic for a free street party: a DJ, music through the night and a lighted disco ball. No tickets, no guest list.",
+  "category": "party",
+  "score": 4,
+  "score_reason": "The Zona Romántica's own New Year's street party, in Out & About PV's New Year's guide.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "time_note": "The start time and the road closure hours haven't been announced",
+  "id": "2026-12-31-andale-restaurant-and-bar-new-year-s-eve-street-party-on-olas-altas"
  },
  {
   "title": "Banderas Bay Wildlife & Birdwatching Tour",
@@ -7560,6 +7874,32 @@
   "id": "2027-01-01-12-00-the-grill-by-banana-factory-open-late-kitchen-daily-till-2-am"
  },
  {
+  "title": "Industry's New Year's after-party",
+  "date": "2027-01-01",
+  "start_time": "03:00",
+  "time_label": "3am",
+  "venue": "Industry Night Club PV",
+  "address": "",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
+  "sources": [
+   "https://www.instagram.com/reel/Dhdncz5tCM8/",
+   "https://www.instagram.com/reel/Dgvzw8RNjem/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "From 3 to 7:30 AM, once the New Year's Eve party ends. It needs its own ticket.",
+  "category": "party",
+  "score": 5,
+  "score_reason": "A New Year's party at a gay club.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-01-03-00-industry-night-club-pv-new-year-s-after-party-separate-ticket"
+ },
+ {
   "title": "Free Rapid Tests",
   "date": "2027-01-01",
   "start_time": "10:00",
@@ -7583,6 +7923,34 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-01-10-00-vallarta-gay-community-center-free-rapid-tests"
+ },
+ {
+  "title": "Liquid Gold: two pool clubs, one ticket",
+  "date": "2027-01-01",
+  "start_time": "11:00",
+  "time_label": "11am",
+  "venue": "Cheeky Pool Club",
+  "address": "Venustiano Carranza 527",
+  "neighborhood": "Zona Romántica",
+  "price": "$650 MXN, $400 for Mexican residents who qualify",
+  "url": "https://www.showpass.com/new-years-in-paradise-celebration-week-pool-party-festival-20262027/",
+  "sources": [
+   "https://www.showpass.com/new-years-in-paradise-celebration-week-pool-party-festival-20262027/",
+   "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/",
+   "https://www.instagram.com/reel/Dgvzw8RNjem/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "A New Year's Day pool party at Cheeky from 11 AM to 6 PM and at Casa Cupula from 3 to 8 PM. One ticket gets you into both. Men only, clothing optional.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Cheeky Pool Club (clothing-optional gay pool club).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-01-11-00-cheeky-pool-club-liquid-gold-golden-pool-party-flamboyant-ventures",
+  "men_only": true
  },
  {
   "title": "Mantamar New Year's Festival",
@@ -7923,6 +8291,32 @@
   "id": "2027-01-01-17-00-coco-cabaret-garth-the-ultimate-concert-experience"
  },
  {
+  "title": "New Year's Day dinner buffet",
+  "date": "2027-01-01",
+  "start_time": "17:00",
+  "time_label": "5pm",
+  "venue": "Bar Frida & Restaurante",
+  "address": "Francisco I. Madero 418",
+  "neighborhood": "Zona Romántica",
+  "price": "$595 MXN",
+  "url": "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/",
+  "sources": [
+   "https://outandaboutpv.com/where-to-ring-in-2027-in-puerto-vallarta-shows-dinners-and-parties/",
+   "https://www.gayguidevallarta.com/calendar/event/11514"
+  ],
+  "lanes": [
+   "ggv"
+  ],
+  "description": "All you can eat, with turkey, glazed ham and the trimmings. Seatings at 5, 7 and 9 PM. Reserve on WhatsApp: 322 194 1795.",
+  "category": "food",
+  "score": 4,
+  "score_reason": "Rated by where it happens: Bar Frida (long-running LGBTQ cantina).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-01-17-00-bar-frida-and-restaurante-new-year-s-day-dinner-buffet"
+ },
+ {
   "title": "Rooftop Pickleball: Jockstrap Pickleball",
   "date": "2027-01-01",
   "start_time": "17:00",
@@ -8076,31 +8470,6 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-01-19-00-the-palm-cabaret-and-bar-freddie-mercury-a-legendary-tribute-starring-roy"
- },
- {
-  "title": "TCG: Magic the Gathering, Pokemon, Lorcana, YuGiOh",
-  "date": "2027-01-01",
-  "start_time": "19:00",
-  "time_label": "7pm",
-  "venue": "Playroom PV",
-  "address": "",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
-  "sources": [
-   "https://www.instagram.com/reel/Dhdncz5tCM8/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "Playroom - Gamer Cafe & Bar, 7pm: TCG: Magic the Gathering, Pokemon, Lorcana, YuGiOh. From Burly Bottom Designs' gay guide for this week.",
-  "category": "games",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-01-19-00-playroom-pv-tcg-magic-the-gathering-pokemon-lorcana-yugioh"
  },
  {
   "title": "Tonny Kenneth: Reimagined",
@@ -8370,7 +8739,7 @@
   "id": "2027-01-01-21-00-eagle-puerto-vallarta-jockstrap-night"
  },
  {
-  "title": "STUDS New Year’s Week Puerto Vallarta",
+  "title": "New Year's Week at STUDS: Jockstrap Night",
   "date": "2027-01-01",
   "start_time": "21:00",
   "time_label": "9pm",
@@ -8380,12 +8749,14 @@
   "price": "",
   "url": "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
   "sources": [
-   "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28"
+   "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
+   "https://www.instagram.com/reel/Dhdncz5tCM8/",
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
   ],
   "lanes": [
    "aggregators"
   ],
-  "description": "7 days, 7 nights, one celebration. STUDS New Year's Week brings bears, leather lovers, and kinksters together in Puerto Vallarta for the ultimate bear-community NYE.",
+  "description": "Show a jock for a free drink. There's a dark room too. Night five of STUDS' New Year's Week.",
   "category": "bear",
   "score": 5,
   "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
@@ -8475,31 +8846,6 @@
   "id": "2027-01-01-21-00-la-catrina-cantina-losanna-diaz"
  },
  {
-  "title": "New Year's Day - Dinner Buffet",
-  "date": "2027-01-01",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "Bar Frida & Restaurante",
-  "address": "Francisco I. Madero 418",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11514",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11514"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Start 2027 on a delicious note this Friday, January 1st, at the New Year’s buffet dinner at Frida Bar & Restaurant! Seatings are available at 5:00, 7:00, and 9:00 p.m. for $595 pesos.",
-  "category": "food",
-  "score": 4,
-  "score_reason": "Rated by where it happens: Bar Frida (long-running LGBTQ cantina).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-01-17-00-bar-frida-and-restaurante-new-year-s-day-dinner-buffet"
- },
- {
   "title": "Nightly local talent show",
   "date": "2027-01-01",
   "start_time": "21:00",
@@ -8550,6 +8896,32 @@
   "id": "2027-01-01-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
  },
  {
+  "title": "DJ Yaver Clash",
+  "date": "2027-01-01",
+  "start_time": "22:00",
+  "time_label": "10pm",
+  "venue": "El Soñador",
+  "address": "Calle Ignacio Luis Vallarta 229",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
+  "sources": [
+   "https://www.instagram.com/reel/Dhdncz5tCM8/",
+   "https://www.gayguidevallarta.com/calendar/event/11253"
+  ],
+  "lanes": [
+   "ggv"
+  ],
+  "description": "Things heat up on the weekend at El Soñador! From Thursday to Sunday, starting at 10:00 PM, join us for our DJ Nights—the perfect party to enjoy great drinks, dance to the best beats, and experience an unforgettable night with friends, right in the heart of…",
+  "category": "party",
+  "score": 4,
+  "score_reason": "Rated by where it happens: El Sonador Bar (gay-owned since May 2026, welcoming).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-01-22-00-el-sonador-live-dj-nights-at-el-sonador"
+ },
+ {
   "title": "Live Burlesque with Joi Carter",
   "date": "2027-01-01",
   "start_time": "22:00",
@@ -8573,31 +8945,6 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-01-22-00-social-club-pv-live-burlesque-with-joi-carter"
- },
- {
-  "title": "Live DJ Nights",
-  "date": "2027-01-01",
-  "start_time": "22:00",
-  "time_label": "10pm",
-  "venue": "El Soñador",
-  "address": "Calle Ignacio Luis Vallarta 229",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11253",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11253"
-  ],
-  "lanes": [
-   "ggv"
-  ],
-  "description": "Things heat up on the weekend at El Soñador! From Thursday to Sunday, starting at 10:00 PM, join us for our DJ Nights—the perfect party to enjoy great drinks, dance to the best beats, and experience an unforgettable night with friends, right in the heart of…",
-  "category": "party",
-  "score": 4,
-  "score_reason": "Rated by where it happens: El Sonador Bar (gay-owned since May 2026, welcoming).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2027-01-01-22-00-el-sonador-live-dj-nights-at-el-sonador"
  },
  {
   "title": "Stela Rosas: Latin Rhythms",
@@ -8674,32 +9021,6 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-01-23-00-la-catrina-cantina-diselo-a-la-drag"
- },
- {
-  "title": "NYE after-party. Venue and time to be announced",
-  "date": "2027-01-01",
-  "start_time": null,
-  "time_label": "",
-  "venue": "Papi PV",
-  "address": "",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.instagram.com/reel/Dgvzw8RNjem/",
-  "sources": [
-   "https://www.instagram.com/reel/Dgvzw8RNjem/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "Papi PV, call ahead: NYE after-party. Venue and time to be announced. From Burly Bottom Designs' gay guide for this week.",
-  "category": "other",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "time_note": "Time not posted on its listing",
-  "pick": false,
-  "id": "2027-01-01-papi-pv-nye-after-party-venue-and-time-to-be-announced"
  },
  {
   "title": "Dark Room / Cruising",
@@ -8805,6 +9126,31 @@
   "note": "Daily till 2 AM",
   "pick": false,
   "id": "2027-01-02-12-00-the-grill-by-banana-factory-open-late-kitchen-daily-till-2-am"
+ },
+ {
+  "title": "THICC with Murff",
+  "date": "2027-01-02",
+  "start_time": "04:00",
+  "time_label": "4am",
+  "venue": "Papi PV",
+  "address": "Amaria The Experience, Carmino Vallejo 1038",
+  "neighborhood": "",
+  "price": "",
+  "url": "https://www.facebook.com/events/2388760048536532/",
+  "sources": [
+   "https://www.facebook.com/events/2388760048536532/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Papi PV's second New Year's after-party: DJ Murff by the pool, 4 to 8 AM on Saturday. Papi PV Ubers leave Lázaro Cárdenas Park from 3:30 AM.",
+  "category": "party",
+  "score": 5,
+  "score_reason": "A gay after-hours party.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-02-04-00-papi-pv-thicc-with-murff"
  },
  {
   "title": "Olas Altas Farmers Market",
@@ -9174,6 +9520,32 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-02-14-00-diablitos-cantina-puerco-fest"
+ },
+ {
+  "title": "Forbidden Fruit & Feather",
+  "date": "2027-01-02",
+  "start_time": "15:00",
+  "time_label": "3pm",
+  "venue": "Casa Cupula",
+  "address": "Callejón de la Igualdad 133",
+  "neighborhood": "Amapas & Conchas Chinas",
+  "price": "",
+  "url": "https://www.showpass.com/new-years-in-paradise-celebration-week-pool-party-festival-20262027/",
+  "sources": [
+   "https://www.showpass.com/new-years-in-paradise-celebration-week-pool-party-festival-20262027/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "The finale of the New Year's in Paradise pool party festival, on top of the club's NKD Pool Party. 3 to 8 PM, men only, clothing optional.",
+  "category": "pool",
+  "score": 5,
+  "score_reason": "A men-only pool party.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "men_only": true,
+  "id": "2027-01-02-15-00-casa-cupula-forbidden-fruit-and-feather"
  },
  {
   "title": "N K D Pool Party",
@@ -9866,6 +10238,31 @@
   "id": "2027-01-02-20-00-santos-and-pecadores-super-show-2x1-wings-3x2-beer-8-9"
  },
  {
+  "title": "Drag Karaoke with Velocity Metropolis",
+  "date": "2027-01-02",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "Bar Frida & Restaurante",
+  "address": "Francisco I. Madero 418",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
+  "sources": [
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Velocity Metropolis hosts drag karaoke from 9 to 11 PM.",
+  "category": "drag",
+  "score": 5,
+  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-02-21-00-bar-frida-y-restaurante-drag-karaoke-with-velocity-metropolis"
+ },
+ {
   "title": "Drag Shows at La Noche Puerto Vallarta",
   "date": "2027-01-02",
   "start_time": "21:00",
@@ -9920,6 +10317,34 @@
   "id": "2027-01-02-21-00-coco-cabaret-mama-tits-and-the-underwires-sweet-release"
  },
  {
+  "title": "New Year's Week at STUDS: Blackout Night",
+  "date": "2027-01-02",
+  "start_time": "21:00",
+  "time_label": "9pm",
+  "venue": "STUDS Bear & Leather Bar",
+  "address": "Basilio Badillo 283",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
+  "sources": [
+   "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
+   "https://www.instagram.com/reel/Dhdncz5tCM8/",
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "A blackout party with a dark room. Night six of STUDS' New Year's Week.",
+  "category": "bear",
+  "score": 5,
+  "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2027-01-02-21-00-studs-bear-and-leather-bar-studs-new-years-week-puerto-vallarta"
+ },
+ {
   "title": "Red Room Disco Night",
   "date": "2027-01-02",
   "start_time": "21:00",
@@ -9944,32 +10369,6 @@
   "men_only": true,
   "pick": false,
   "id": "2027-01-02-21-00-eagle-puerto-vallarta-red-room-disco-night"
- },
- {
-  "title": "STUDS New Year’s Week Puerto Vallarta",
-  "date": "2027-01-02",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "STUDS Bear & Leather Bar",
-  "address": "Basilio Badillo 283",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
-  "sources": [
-   "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "7 days, 7 nights, one celebration. STUDS New Year's Week brings bears, leather lovers, and kinksters together in Puerto Vallarta for the ultimate bear-community NYE.",
-  "category": "bear",
-  "score": 5,
-  "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2027-01-02-21-00-studs-bear-and-leather-bar-studs-new-years-week-puerto-vallarta"
  },
  {
   "title": "Gaga: A Confession Starring Maru Prado",
@@ -10074,7 +10473,7 @@
   "id": "2027-01-02-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
  },
  {
-  "title": "Live DJ Nights",
+  "title": "DJ Oscar Rubio",
   "date": "2027-01-02",
   "start_time": "22:00",
   "time_label": "10pm",
@@ -10082,8 +10481,9 @@
   "address": "Calle Ignacio Luis Vallarta 229",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11253",
+  "url": "https://showmepv.com/events/live-dj-on-rotation-oscar-rubio",
   "sources": [
+   "https://showmepv.com/events/live-dj-on-rotation-oscar-rubio",
    "https://www.gayguidevallarta.com/calendar/event/11253"
   ],
   "lanes": [
@@ -10876,6 +11276,31 @@
   "id": "2027-01-03-16-30-playroom-pv-dungeons-and-dragons-w-keith"
  },
  {
+  "title": "Bingo Domingo Drag Bingo",
+  "date": "2027-01-03",
+  "start_time": "17:00",
+  "time_label": "5pm",
+  "venue": "Jardin Cafe Lounge",
+  "address": "Lazaro Cardenas 326",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
+  "sources": [
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Drag bingo on a Sunday afternoon, from 5 PM.",
+  "category": "drag",
+  "score": 5,
+  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-03-17-00-jardin-cafe-lounge-bingo-domingo-drag-bingo"
+ },
+ {
   "title": "Bruce Springsteen Tribute Starring Mau Jiménez",
   "date": "2027-01-03",
   "start_time": "17:00",
@@ -11118,6 +11543,31 @@
   "id": "2027-01-03-19-00-coco-cabaret-tina-burner-for-the-gays-an-honorable-discharge"
  },
  {
+  "title": "Bingo Bitch, Karaoke + Retro DJ Night",
+  "date": "2027-01-03",
+  "start_time": "19:00",
+  "time_label": "7pm",
+  "venue": "Onyx",
+  "address": "",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.instagram.com/reel/Dhdncz5tCM8/",
+  "sources": [
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "burly"
+  ],
+  "description": "Bingo first, then karaoke and a retro DJ.",
+  "category": "games",
+  "score": 4,
+  "score_reason": "Rated by where it happens: ONYX PV (gay guide listing).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-03-19-00-onyx-bingo-bitch-karaoke-retro-dj-night"
+ },
+ {
   "title": "Moonwalk",
   "date": "2027-01-03",
   "start_time": "19:00",
@@ -11220,6 +11670,31 @@
   "id": "2027-01-03-19-30-la-catrina-cantina-sundays-fundays-after-party"
  },
  {
+  "title": "Back Together Again! Amy Armstrong and Fernando Gonzalez",
+  "date": "2027-01-03",
+  "start_time": "19:30",
+  "time_label": "7:30pm",
+  "venue": "Nacho Daddy",
+  "address": "287 Basilio Badillo",
+  "neighborhood": "Zona Romántica",
+  "price": "$757 MXN",
+  "url": "https://www.eventbrite.com/e/back-together-again-amy-armstrong-fernando-gonzalez-tickets-2006674295837",
+  "sources": [
+   "https://www.eventbrite.com/e/back-together-again-amy-armstrong-fernando-gonzalez-tickets-2006674295837"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "The two singers reunite for three shows at Nacho Daddy.",
+  "category": "music",
+  "score": 3,
+  "score_reason": "Rated by where it happens: Nacho Daddy (gay-guide listed; runs events with the gay scene).",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2027-01-03-19-30-nacho-daddy-back-together-again-amy-armstrong-and-fernando-gonzalez"
+ },
+ {
   "title": "Big Drag Show",
   "date": "2027-01-03",
   "start_time": "20:00",
@@ -11245,32 +11720,6 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-03-20-00-blue-chairs-big-drag-show"
- },
- {
-  "title": "Daddy's Night",
-  "date": "2027-01-03",
-  "start_time": "20:00",
-  "time_label": "8pm",
-  "venue": "STUDS Bear & Leather Bar",
-  "address": "Basilio Badillo 283",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://studsbarpv.com.mx/",
-  "sources": [
-   "https://studsbarpv.com.mx/"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "STUDS's Sunday theme night for daddies and the men who like them, at the men-only bear and leather bar on Basilio Badillo. Happy hour runs 3 to 8pm before it.",
-  "category": "bear",
-  "score": 5,
-  "score_reason": "The event itself is queer by its own title.",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2027-01-03-20-00-studs-bear-and-leather-bar-daddy-s-night"
  },
  {
   "title": "Karaoke Sundays with Fernandrag",
@@ -11324,6 +11773,34 @@
   "id": "2027-01-03-20-00-eagle-puerto-vallarta-movie-night-on-the-rooftop"
  },
  {
+  "title": "New Year's Week at STUDS: Daddy's Night",
+  "date": "2027-01-03",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "STUDS Bear & Leather Bar",
+  "address": "Basilio Badillo 283",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
+  "sources": [
+   "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
+   "https://studsbarpv.com.mx/",
+   "https://www.instagram.com/reel/Dhdncz5tCM8/"
+  ],
+  "lanes": [
+   "aggregators"
+  ],
+  "description": "STUDS's Sunday theme night for daddies and the men who like them, at the men-only bear and leather bar on Basilio Badillo. Happy hour runs 3 to 8pm before it.",
+  "category": "bear",
+  "score": 5,
+  "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
+  "service": false,
+  "projected": false,
+  "men_only": true,
+  "pick": false,
+  "id": "2027-01-03-21-00-studs-bear-and-leather-bar-studs-new-years-week-puerto-vallarta"
+ },
+ {
   "title": "Drag Shows at La Noche Puerto Vallarta",
   "date": "2027-01-03",
   "start_time": "21:00",
@@ -11347,32 +11824,6 @@
   "projected": false,
   "pick": false,
   "id": "2027-01-03-21-00-la-noche-drag-shows-at-la-noche-puerto-vallarta"
- },
- {
-  "title": "STUDS New Year’s Week Puerto Vallarta",
-  "date": "2027-01-03",
-  "start_time": "21:00",
-  "time_label": "9pm",
-  "venue": "STUDS Bear & Leather Bar",
-  "address": "Basilio Badillo 283",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28",
-  "sources": [
-   "https://gaypv.com/event-calendar/bear-and-leather/studs-new-years-week-puerto-vallarta/?gde=2026-12-28"
-  ],
-  "lanes": [
-   "aggregators"
-  ],
-  "description": "7 days, 7 nights, one celebration. STUDS New Year's Week brings bears, leather lovers, and kinksters together in Puerto Vallarta for the ultimate bear-community NYE.",
-  "category": "bear",
-  "score": 5,
-  "score_reason": "Rated by where it happens: STUDS Bear & Leather Bar (bear and leather bar).",
-  "service": false,
-  "projected": false,
-  "men_only": true,
-  "pick": false,
-  "id": "2027-01-03-21-00-studs-bear-and-leather-bar-studs-new-years-week-puerto-vallarta"
  },
  {
   "title": "Tynomi Banks: She Works Hard for The Money",
@@ -11479,7 +11930,7 @@
   "id": "2027-01-03-21-45-la-noche-go-go-boys-at-la-noche-puerto-vallarta"
  },
  {
-  "title": "Live DJ Nights",
+  "title": "DJ Cardov",
   "date": "2027-01-03",
   "start_time": "22:00",
   "time_label": "10pm",
@@ -11487,8 +11938,9 @@
   "address": "Calle Ignacio Luis Vallarta 229",
   "neighborhood": "Zona Romántica",
   "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11253",
+  "url": "https://showmepv.com/events/live-dj-on-rotation-cardov",
   "sources": [
+   "https://showmepv.com/events/live-dj-on-rotation-cardov",
    "https://www.gayguidevallarta.com/calendar/event/11253"
   ],
   "lanes": [
