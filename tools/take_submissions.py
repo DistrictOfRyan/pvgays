@@ -22,7 +22,8 @@ import urllib.request
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [HERE, os.path.join(HERE, "tools")]
 LATE = os.environ.get("PV_LATE_DIR") or re.sub(r"[\\/]+$", "", HERE) + "-late"
-KEEP = ("data/source_ld.json", "data/ahead_cache.json", "data/ig_handle_checks.json")      # git-ignored files a build reads
+# git-ignored files a build or a check reads; the private ones stay on this computer, in a folder git never sees
+KEEP = ("data/source_ld.json", "data/ahead_cache.json", "data/ig_handle_checks.json", "social/make_social.py", "social/private_names.txt")
 UP = ("source", "one")
 PY = sys.executable
 
@@ -63,6 +64,7 @@ def fresh_copy():
     for f in KEEP:
         a, b = os.path.join(HERE, f), os.path.join(LATE, f)
         if os.path.exists(a) and (not os.path.exists(b) or os.path.getmtime(a) > os.path.getmtime(b)):
+            os.makedirs(os.path.dirname(b), exist_ok=True)
             shutil.copy2(a, b)
 
 
@@ -143,8 +145,11 @@ def main():
     fresh_copy()
     took = []
     for t in work:
-        if t["status"] == "accepted":
-            took += [a["name"] for a in t.get("links", []) if a["result"] in UP]
+        if t["status"] == "accepted":              # passed last time but couldn't go up: the copy is new, so it goes in again
+            for a in t.get("links", []):
+                if a["result"] in UP:
+                    step(["community_sources.py", "--add", a["url"], "--channel", "email", "--json"], week, tips_dir, 240)
+                    took.append(a["name"])
             continue
         t["links"] = []
         for u in links_of(t):

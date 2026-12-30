@@ -27,7 +27,8 @@ from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
+if HERE not in sys.path:
+    sys.path.append(HERE)          # last, so a file here never hides a library's name
 import calendar_reader as CR  # noqa: E402
 import community_local as LOCAL  # noqa: E402  the city's own part: its places, what it reads already, its model, its files
 
