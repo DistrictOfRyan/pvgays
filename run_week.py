@@ -102,6 +102,8 @@ def main():
         return 3
     if not os.path.exists(os.path.join(HERE, "data", "picks", START + ".json")):
         results["picks"] = run("picks", ["picks.py", "--draft"])
+    # who goes, the cost and when to show up on the regular nights: every source read again, and what it no longer says is taken off
+    results["regular_nights"] = run("regular_nights", [os.path.join("tools", "check_regular_nights.py"), "--mark"])
     results["check_picks"] = run("check_picks", ["picks.py", "--check", "--start", START])  # no weekly show leads over a special
     results["site"] = run("site", ["build_site.py"])
     results["cards"] = run("cards", ["build_cards.py"])

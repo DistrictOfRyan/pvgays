@@ -58,6 +58,10 @@ def problems(posts, today, guide_of):
             if r.get("kind") != "today":  # a festival day has no cover, and its caption writes itself
                 out += [f"{rid}: no cover line ('sub') in {lang}" for lang in ("en", "es") if not (r.get("sub") or {}).get(lang, "").strip()]
                 out += [f"{rid}: {p}" for p in (ED.caption_problems(r, guide) if guide else [])]
+            if (r.get("guide") == "own") != (r.get("kind") in ("week", "town")):
+                out.append(f"{rid}: only the kinds week and town bring their own facts (guide 'own')")
+            if r.get("kind") == "town":
+                out += [f"{rid}: {p}" for p in ED.town_problems(r)]
             if guide is None:
                 out.append(f"{rid}: ready, but its guide {r.get('guide')!r} does not exist")
             elif r.get("kind") == "today" and day:
@@ -166,6 +170,10 @@ def selftest():
     words = {"en": "The first party is January 22 at 1pm.\nAre you coming?\n\nDay by day: pvgays.com/guides/bears",
              "es": "La primera fiesta es el 22 de enero.\n¿Vienes?\n\nDía por día: pvgays.com/es/guias/osos"}
     wed = dict(ready, id="w", date="2027-01-20", kind="days", sub={"en": "S", "es": "S"}, caption=words)
+    own, said = {"en": "pvgays.com/guides/bears", "es": "pvgays.com/es/guias/osos"}, {"url": "https://a.example/", "words": "We open", "read": "2027-01-01", "own": True}
+    two = lambda s: {"en": s, "es": s}
+    town = dict(wed, id="t", kind="town", guide="own", time="10:00", link=own, label=two("New in town"), sources=[said],
+                cards=[{"title": two("A bar"), "items": [{"head": two("Where"), "text": two("Here")}]}])
     planned = {"id": "p", "date": "2027-02-10", "time": "09:00", "kind": "town", "status": "planned", "title": {"en": "P", "es": "P"},
                "write_by": "2027-02-01", "needs": "the program"}
     cases = [("two rows at one date and time", [ready, dict(ready, id="b")], "same date and time"),
@@ -186,15 +194,20 @@ def selftest():
              ("caption opens with no event", [dict(wed, caption=dict(words, en=words["en"].replace("January 22 at 1pm", "soon")))], "must name one real event"),
              ("caption opens with no question", [dict(wed, caption=dict(words, en=words["en"].replace("?", ".")))], "one short question"),
              ("caption opens with a list", [dict(wed, caption=dict(words, es="- 22 de enero.\n¿Vienes?\n\npvgays.com/es/guias/osos"))], "opens with a list"),
-             ("caption with no link", [dict(wed, caption=dict(words, es=words["es"].replace("osos", "")))], "no link to the guide"),
+             ("caption with no link", [dict(wed, caption=dict(words, es=words["es"].replace("osos", "")))], "no link to its page"),
+             ("town news with no source", [dict(town, sources=[])], "own page, or two different outlets"),
+             ("town news on one outlet's word", [dict(town, sources=[dict(said, own=False)])], "own page, or two different outlets"),
+             ("town news with a source that has no words", [dict(town, sources=[dict(said, words="")])], "without its address, its words"),
+             ("town news with no cards", [dict(town, cards=[])], "no fact cards"),
+             ("a festival post with its own facts", [dict(wed, guide="own", link=own)], "only the kinds week and town"),
              ("seven hashtags", [dict(wed, guide="seven")], "more than 6 hashtags"),
              ("no hashtags", [dict(wed, guide="none")], "no hashtags"),
              ("the DJ's name cut short", [dict(ready, title={"en": "Jose Spinnin", "es": "A"})], "Jose Spinnin Cortes everywhere"),
              ("the DJ's name with an accent", [dict(ready, title={"en": "José Spinnin Cortes", "es": "A"})], "Jose Spinnin Cortes everywhere")]
-    of = lambda n: guide if n in ("g", "seven", "none") else None
+    of = lambda n: guide if n in ("g", "seven", "none") else {"changes": []} if n == "own" else None
     ED.TAGS.update(g="#one #two", seven="#1 #2 #3 #4 #5 #6 #7")
     failed = 0
-    clean = problems([ready, wed, planned], today, of)
+    clean = problems([ready, wed, planned, town, dict(town, id="u", time="11:00", sources=[dict(said, own=False), dict(said, own=False, url="https://b.example/")])], today, of)
     print(f"{'ok  ' if not clean else 'FAIL'} good rows pass {clean or ''}")
     failed += bool(clean)
     for name, posts, want in cases:

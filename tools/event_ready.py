@@ -45,7 +45,7 @@ def reach(now):
 def with_meta(row, now, log):
     """Every post of this row is posted, or held by Meta with its time already past."""
     at = dt.datetime.fromisoformat(f"{row['date']}T{row['time']}")
-    for group in (("en", "es") if row["kind"] == "days" else ("all",)):
+    for group in (("en", "es") if row["kind"] in ED.TWO_POSTS else ("all",)):
         for channel in ("facebook", "instagram"):
             rec = log.get(f"{row['id']}:{group}:{channel}")
             if not rec or (rec.get("held") and not rec.get("url") and at > now):

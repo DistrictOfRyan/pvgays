@@ -3,6 +3,10 @@ row (data/guides/<guide>.json), only shortened, and reads as it will on the day 
 (the guide's "changes", see guides.on_day). The cover line ("sub") and the Wednesday captions are written by hand in the plan, and
 the chrome ("day 5 of 10", "Also today") is written here.
 
+Two kinds have no guide ("guide": "own"). "week" is the post pinned to the top of the profile, the regular nights drawn by
+every_week_deck.py. "town" is a post about one thing in town, mostly the Wednesday news (an opening, a closing, a move, a first or a
+last): its cards and its sources are in the row itself, each source with the address, the day it was read and its own words.
+
     python event_deck.py 2027-01-28-bear-today --out FOLDER    one post
     python event_deck.py --ahead 14 [--today 2026-12-30]       every ready row in that window, into docs/cards/events/<id>/
 
@@ -24,7 +28,8 @@ sys.path.insert(0, HERE)
 import guides as GD  # noqa: E402
 
 PLAN = os.path.join(HERE, "data", "big_events_plan.json")
-KINDS = ("today", "days", "choose", "who", "news")
+KINDS = ("today", "days", "choose", "who", "news", "week", "town")
+TWO_POSTS = ("days", "week")  # ten English cards, then ten Spanish ones 5 minutes later; every other kind is one post
 PV = dt.timezone(dt.timedelta(hours=-6))  # no daylight saving
 SITE = "pvgays.com/"
 
@@ -36,7 +41,8 @@ SHORT = {"en": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "es": ["Lun", 
 # the places the guide names in its day lists, as each language spells them
 VENUES = ["Blue Chairs beach", "playa de Blue Chairs", "Blue Chairs", "Hotel Delfin", "Hotel Delfín", "CC Slaughters", "Casa Cúpula", "Cheeky"]
 TAGS = {"bear-week-2027": "#PuertoVallarta #GayPV #BearWeekVallarta #SemanaDelOso #VallartaGay",
-        "pride-2027": "#PuertoVallarta #GayPV #VallartaPride #VallartaGay #OrgulloLGBT"}
+        "pride-2027": "#PuertoVallarta #GayPV #VallartaPride #VallartaGay #OrgulloLGBT",
+        "own": "#PuertoVallarta #GayPV #VallartaGay #GayPuertoVallarta"}
 MOST_TAGS = 6
 # the flags across the top: the bear flag's seven stripes with a paw print, the rainbow's six with the weekly slides' star
 FLAGS = {"bear-week-2027": ("paw", ("#7b4a1f", "#dc6a0b", "#fbc83a", "#f1d8a8", "#ffffff", "#8a8790", "#16131b")),
@@ -51,11 +57,18 @@ class Fit(Exception):
 
 def rows():
     with open(PLAN, encoding="utf-8") as f:
-        return json.load(f)["posts"]
+        posts = json.load(f)["posts"]
+    for r in posts:
+        if r.get("kind") == "week":  # its facts are read again by every Sunday's build, so it goes by that day and is drawn again after it
+            with open(os.path.join(HERE, "data", "regular_nights.json"), encoding="utf-8") as f:
+                r["checked"] = json.load(f)["checked"]
+    return posts
 
 
 def load_guide(gid, day=None):
-    """The guide, or with a day, the guide as it reads on that day."""
+    """The guide, or with a day, the guide as it reads on that day. "own" = the row brings its own facts, so nothing is due to change."""
+    if gid == "own":
+        return {"changes": []}
     with open(os.path.join(HERE, "data", "guides", gid + ".json"), encoding="utf-8") as f:
         g = json.load(f)
     return GD.on_day(g, day) if day else g
@@ -220,6 +233,11 @@ def guide_url(guide, lang):
     return SITE + ("guides/" if lang == "en" else "es/guias/") + guide[lang]["slug"]
 
 
+def link_of(row, guide, lang):
+    """The address a row's caption must carry: its own, or its guide's."""
+    return (row.get("link") or {}).get(lang) or guide_url(guide, lang)
+
+
 # ------------------------------------------------------------------ the cards
 
 def tie(s):
@@ -274,7 +292,7 @@ def cover(row, guide, lang):
 
 def spanish_at(row, english):
     """What the English cover says about the Spanish cards. A day-by-day post goes up as two posts, so its Spanish is the next one."""
-    return "Español en el siguiente post" if row["kind"] == "days" else f"Español en la lámina {english + 1}"
+    return "Español en el siguiente post" if row["kind"] in TWO_POSTS else f"Español en la lámina {english + 1}"
 
 
 def address(guide, lang, eyebrow, head, items=()):
@@ -428,7 +446,36 @@ def cards_news(row, guide, lang, day):
             address(guide, lang, eyebrow, L(lang, "Which nights to book", "Qué noches apartar"), callout(guide, lang))]
 
 
-BUILDERS = {"today": cards_today, "days": cards_days, "choose": cards_choose, "who": cards_who, "news": cards_news}
+def cards_town(row, guide, lang, day):
+    """One thing in town: the cover, a card or two of facts from the row, and where to send the next piece of news."""
+    label, url = row["label"][lang], f'<p class="url">{esc(link_of(row, guide, lang))}</p>'
+    out = [card(f"PV Gays · {label}", row["title"][lang], date=(row.get("when") or {}).get(lang, ""), kind="cover", foot=L(lang, "Swipe", "Desliza"),
+                html_extra=row["sub"][lang])]
+    for c in row["cards"]:
+        items = [li(x["left"][lang], x["head"][lang], (x.get("sub") or {}).get(lang, "")) if x.get("left") else block(x["head"][lang], x["text"][lang])
+                 for x in c["items"]]
+        out.append(card(label, c["title"][lang], items, foot=url))
+    tell = [block(L(lang, "Something opening, closing or moving?", "¿Algo abre, cierra o se muda?"),
+                  L(lang, "Tell us and we'll check it: events@pvgays.com", "Cuéntanos y lo revisamos: events@pvgays.com"))]
+    return out + [card(label, L(lang, "Heard some news?", "¿Supiste algo?"), tell, kind="address", html_extra=link_of(row, guide, lang))]
+
+
+def town_problems(row):
+    """What a town-news row still lacks. Anything printed must stand on the people it is about, or on two outlets that don't quote
+    each other, and each source keeps its own words."""
+    out, src = [], row.get("sources") or []
+    if not (row.get("label") or {}).get("en") or not (row.get("label") or {}).get("es"):
+        out.append("no label in both languages (New in town, Closing, Last chance)")
+    if not row.get("cards"):
+        out.append("no fact cards")
+    if any(not str(s.get(k) or "").strip() for s in src for k in ("url", "words", "read")):
+        out.append("a source without its address, its words or the day it was read")
+    if not any(s.get("own") for s in src) and len({re.sub(r"^https?://(www\.)?|/.*$", "", s.get("url") or "") for s in src}) < 2:
+        out.append("needs the venue's or organizer's own page, or two different outlets")
+    return out
+
+
+BUILDERS = {"today": cards_today, "days": cards_days, "choose": cards_choose, "who": cards_who, "news": cards_news, "town": cards_town}
 
 
 # ------------------------------------------------------------------ captions
@@ -461,8 +508,8 @@ def caption_problems(row, guide):
             out.append(f"the {lang} caption's second line must be one short question, with a blank line after it")
         if re.search(r"(?m)^\s*(?:[-*•]|\d+[.)])\s", "\n".join(lines[:4])):
             out.append(f"the {lang} caption opens with a list")
-        if guide_url(guide, lang) not in text:
-            out.append(f"the {lang} caption has no link to the guide")
+        if link_of(row, guide, lang) not in text:
+            out.append(f"the {lang} caption has no link to its page")
         if "#" in text:
             out.append(f"the {lang} caption has its own hashtags; they go in TAGS")
     tags = TAGS.get(row["guide"], "").count("#")
@@ -660,12 +707,18 @@ def draw_lang(row, guide, lang, out, work):
     import build_cards as BC
     from playwright.sync_api import sync_playwright
     day = dt.date.fromisoformat(row["date"])
+    if row["kind"] == "week":
+        import every_week_deck
+        done, bad = every_week_deck.build(lang, out, day)
+        if bad:
+            raise Fit(f"{row['id']} {lang}: {bad[:3]}")
+        return done
     cards = BUILDERS[row["kind"]](row, guide, lang, day)
     most = 10 if row["kind"] == "days" else 5
     frame = open(os.path.join(HERE, "cards_template.html"), encoding="utf-8").read().replace("</head>", CSS + "</head>")
     if lang == "es":
         frame = frame.replace('<html lang="en">', '<html lang="es" class="es">')
-    string = flags(row["guide"])
+    string = BC.papel(0, day) if row["guide"] == "own" else flags(row["guide"])
     src = os.path.join(work, f"deck-{lang}.html")
     os.makedirs(out, exist_ok=True)
     with sync_playwright() as p:

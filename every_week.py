@@ -8,7 +8,7 @@ What is on almost every night is told once, at the top. After that each weekday 
 runs get their own list, because they end. The first version printed the same go-go show under all seven days (2026-12-30).
 
     python every_week.py --selftest
-    python every_week.py --deck FOLDER     draw the pinned-post deck (both languages) from the built pages
+    python every_week.py --deck FOLDER [2027-01-05]     draw the pinned-post deck (both languages) from the built pages, as of that day
 """
 import json
 import os
@@ -200,5 +200,5 @@ if __name__ == "__main__":
         sys.exit(selftest())
     if "--deck" in sys.argv:
         import every_week_deck
-        sys.exit(every_week_deck.draw(sys.argv[sys.argv.index("--deck") + 1]))
+        sys.exit(every_week_deck.draw(*sys.argv[sys.argv.index("--deck") + 1:][:2]))
     print(__doc__)

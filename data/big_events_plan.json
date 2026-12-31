@@ -2,6 +2,34 @@
  "about": "Posts about the big weeks of the year. They take the Wednesday town-news slot, and run daily only while a festival is on. A row posts only when its status is ready, 'approved' holds the owner's yes, and 'checked' is recent enough: it is the day the guide's sources were last read again for that row (within 7 days of the post, 3 for a festival day's, and after any date in the guide's 'changes' that has passed by then). After a new check, draw the post again. 'sub' is the line under the cover's title and 'caption' is written by hand; a festival day's caption writes itself. tools/big_events.py --check reads this file.",
  "posts": [
   {
+   "id": "2027-01-05-every-week",
+   "date": "2027-01-05",
+   "time": "09:00",
+   "event": "every-week",
+   "kind": "week",
+   "guide": "own",
+   "link": {
+    "en": "pvgays.com/every-week",
+    "es": "pvgays.com/es/cada-semana"
+   },
+   "title": {
+    "en": "Which night is for what",
+    "es": "Qué noche es para qué"
+   },
+   "sub": {
+    "en": "The regular nights in gay Vallarta, day by day. Save this one.",
+    "es": "Las noches fijas del Vallarta gay, día por día. Guarda este post."
+   },
+   "caption": {
+    "en": "Stripped Down Bingo is every Tuesday at 8:30pm at STUDS, with no cover.\nWhich night is yours?\n\nThese are the regular nights in gay Vallarta, day by day: who goes, what it costs and when to show up. Save it for the next time somebody asks what's on tonight.\n\nWhat's new or only on for one night goes in our Monday post.\n\nEvery night, with maps and how to get home: pvgays.com/every-week",
+    "es": "Stripped Down Bingo es todos los martes a las 8:30pm en STUDS y no cobra cover.\n¿Cuál es tu noche?\n\nEstas son las noches fijas del Vallarta gay, día por día: quién va, cuánto cuesta y a qué hora llegar. Guárdalo para la próxima vez que alguien pregunte qué hay hoy.\n\nLo nuevo y lo que solo pasa una noche va en nuestro post de los lunes.\n\nTodas las noches, con mapas y cómo volver: pvgays.com/es/cada-semana"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "The pinned guide from the plan of 2026-12-30. Drawn again after every Sunday's re-read of the nights (data/regular_nights.json)."
+  },
+  {
    "id": "2027-01-06-bear-which",
    "date": "2027-01-06",
    "time": "09:00",
