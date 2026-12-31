@@ -623,6 +623,14 @@ def main():
     for p in sorted(glob.glob(os.path.join(RAW, "*.json"))):
         d = json.load(open(p, encoding="utf-8"))
         lanes[d.get("lane") or os.path.basename(p)[:-5]] = d["events"]
+    if MERGED == os.path.join(BASE, "data", "week_events.json"):
+        # A whole week is written only from that week's own calendars. On 2026-12-30 the live folder already held January's while December's week
+        # was still running: one merge there would have written this week's page over with the few rows left inside its dates.
+        for lane in ("ggv", "venues", "aggregators"):
+            days = sorted({e.get("date") or "" for e in lanes.get(lane, [])} - {""})
+            if not set(days) & set(WEEK):
+                raise SystemExit("merge stopped, nothing written: data/week_raw/%s.json holds %s, not the week of %s. Read it again first: scrapers/%s.py" % (
+                    lane, days[0] + " to " + days[-1] if days else "no nights", WEEK[0], lane))
     drops = collections.Counter()
     rows = []
     for lane, evs in lanes.items():
