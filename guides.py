@@ -14,6 +14,7 @@ import json
 import os
 import re
 
+import share_cards as SC  # the picture a shared link shows
 import site_nav as SN  # the one menu
 import sys
 
@@ -179,7 +180,7 @@ def head(lang, title, desc, url, alt_en, alt_es, jsonld, og_type="article"):
             f'<meta property="og:type" content="{og_type}"><meta property="og:site_name" content="PV Gays">'
             f'<meta property="og:locale" content="{L[lang]["locale"]}"><meta property="og:title" content="{esc(title)}">'
             f'<meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">'
-            f'<meta property="og:image" content="{SITE}og.png"><meta name="twitter:card" content="summary_large_image">'
+            f'<meta property="og:image" content="{SC.url(SITE, lang, title)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">'
             + "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
             + '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
             '<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">'
@@ -249,7 +250,7 @@ def guide_page(g, lang):
     url, alt_en, alt_es = url_of(g, lang), url_of(g, "en"), url_of(g, "es")
     art = {"@context": "https://schema.org", "@type": "Article", "headline": G["title"], "description": G["desc"],
            "inLanguage": lang, "datePublished": g["published"], "dateModified": g["updated"], "url": url,
-           "mainEntityOfPage": url, "image": SITE + "og.png",
+           "mainEntityOfPage": url, "image": SC.url(SITE, lang, G["title"]),
            "author": {"@type": "Organization", "name": "PV Gays", "url": SITE},
            "publisher": {"@type": "Organization", "name": "PV Gays", "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "apple-touch-icon.png"}},
            "about": {"@type": "Place", "name": "Puerto Vallarta, Jalisco, Mexico"}}

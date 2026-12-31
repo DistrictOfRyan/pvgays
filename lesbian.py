@@ -29,6 +29,7 @@ import sys
 import unicodedata
 from datetime import date, timedelta
 
+import share_cards as SC  # the picture a shared link shows
 import site_nav as SN  # the one menu
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -611,7 +612,7 @@ def page(lang, week, W, master, dates, tr, papel, site_url, checked, monday):
             f'<meta property="og:type" content="website"><meta property="og:site_name" content="PV Gays">'
             f'<meta property="og:locale" content="{L["locale"]}"><meta property="og:title" content="{esc(L["title"])}">'
             f'<meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">'
-            f'<meta property="og:image" content="{site_url}og.png"><meta name="twitter:card" content="summary_large_image">'
+            f'<meta property="og:image" content="{SC.url(site_url, lang, L["title"])}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">'
             f'<script type="application/ld+json">{jsonld}</script>'
             '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
             '<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">'
