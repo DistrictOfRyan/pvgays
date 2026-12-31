@@ -5702,19 +5702,20 @@
   "venue": "Awaysis",
   "address": "Aquiles Serdán 625",
   "neighborhood": "Zona Romántica",
-  "price": "$1,150 MXN, reservations only",
+  "price": "Reservations closed",
   "url": "https://allevents.in/puerto-vallarta/new-years-eve-dinner-at-awaysis/200031249679738",
   "sources": [
    "https://allevents.in/puerto-vallarta/new-years-eve-dinner-at-awaysis/200031249679738",
    "https://www.instagram.com/reel/Dgvzw8RNjem/",
-   "https://www.facebook.com/events/3161082440918202/"
+   "https://www.facebook.com/events/3161082440918202/",
+   "https://www.instagram.com/p/DhngSxXKCn6/"
   ],
   "lanes": [
    "aggregators",
    "burly",
    "town"
   ],
-  "description": "Four courses with grilled jumbo shrimp, 12 oz prime rib and a glass of champagne. Seatings from 2:30 to 7:30 PM. Reserve at 322 450 2811.",
+  "description": "Four courses with grilled jumbo shrimp, 12 oz prime rib and a glass of champagne. The dinner takes no more reservations; the bar is open to everyone, with live music, until it closes at 9 PM.",
   "category": "food",
   "score": 3,
   "score_reason": "Rated by where it happens: Awaysis Bar & Restaurant (hosts PV's Women's Pride Party; on Burly Bottom Designs' weekly gay nightlife list).",
@@ -5854,12 +5855,13 @@
   "price": "",
   "url": "https://www.instagram.com/p/DhGa4v3xIyd/",
   "sources": [
-   "https://www.instagram.com/p/DhGa4v3xIyd/"
+   "https://www.instagram.com/p/DhGa4v3xIyd/",
+   "https://www.instagram.com/p/DhngSxXKCn6/"
   ],
   "lanes": [
    "venue_sites"
   ],
-  "description": "Kim Archer plays 3 to 5 PM and Mau 6 to 8 PM on New Year's Eve.",
+  "description": "Kim Archer plays 3 to 5 PM and Mau 6 to 8 PM on New Year's Eve. The bar closes at 9 PM so its team can go out and celebrate too.",
   "category": "music",
   "score": 3,
   "score_reason": "Rated by where it happens: Awaysis Bar & Restaurant (hosts PV's Women's Pride Party; on Burly Bottom Designs' weekly gay nightlife list).",
@@ -7072,7 +7074,7 @@
   "venue": "The Top Sky Bar PV",
   "address": "380 Amapas",
   "neighborhood": "Amapas & Conchas Chinas",
-  "price": "Sold out",
+  "price": "$195 USD per person, tip included",
   "url": "https://www.eventbrite.com/e/new-years-eve-2027-dinner-at-the-top-tickets-2006628060546",
   "sources": [
    "https://www.eventbrite.com/e/new-years-eve-2027-dinner-at-the-top-tickets-2006628060546"
@@ -7182,12 +7184,13 @@
   "price": "Free",
   "url": "https://www.gayguidevallarta.com/calendar/event/11545",
   "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11545"
+   "https://www.gayguidevallarta.com/calendar/event/11545",
+   "https://www.instagram.com/p/Dhnh_FhlHDa/"
   ],
   "lanes": [
    "ggv"
   ],
-  "description": "No cover, plenty of glitz, and midnight served in a glass: Angie Star kicks off the countdown to 2027.",
+  "description": "No cover and a free champagne toast at midnight. The party starts at 9 PM and Angie Star's show is at 11 PM.",
   "category": "other",
   "score": 4,
   "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
@@ -7440,7 +7443,7 @@
   "venue": "Casa Cupula",
   "address": "Callejón de la Igualdad 133",
   "neighborhood": "Amapas & Conchas Chinas",
-  "price": "about $39 USD with fees",
+  "price": "Sold out",
   "url": "https://www.eventbrite.com/e/new-years-fireworks-party-2027-casa-cupula-pool-club-fiesta-ano-nuevo-tickets-1996319146306",
   "sources": [
    "https://www.eventbrite.com/e/new-years-fireworks-party-2027-casa-cupula-pool-club-fiesta-ano-nuevo-tickets-1996319146306",
@@ -7526,7 +7529,8 @@
   "url": "https://www.instagram.com/reel/Dhb4xzcyj28/",
   "sources": [
    "https://www.instagram.com/reel/Dhb4xzcyj28/",
-   "https://www.instagram.com/reel/DhO6hZjhxm4/"
+   "https://www.instagram.com/reel/DhO6hZjhxm4/",
+   "https://www.instagram.com/p/DhmR_L-A7I2/"
   ],
   "lanes": [
    "venue_sites"
@@ -7540,6 +7544,31 @@
   "pick": false,
   "time_note": "All evening, until 2 AM",
   "id": "2026-12-31-cheeky-lounge-kiss-2026-goodbye"
+ },
+ {
+  "title": "Midnight at Onyx: Welcome 2027",
+  "date": "2026-12-31",
+  "start_time": "17:00",
+  "time_label": "5pm",
+  "venue": "Onyx",
+  "address": "Lázaro Cárdenas 522",
+  "neighborhood": "Zona Romántica",
+  "price": "Free",
+  "url": "https://www.instagram.com/p/Dhnlk1ehfWx/",
+  "sources": [
+   "https://www.instagram.com/p/Dhnlk1ehfWx/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Music, drinks and no cover on the last night of the year. Onyx opens at 5 PM.",
+  "category": "party",
+  "score": 5,
+  "score_reason": "A New Year's party at a gay bar.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-31-17-00-onyx-midnight-at-onyx-welcome-2027"
  },
  {
   "title": "New Year's Eve at Apaches",
