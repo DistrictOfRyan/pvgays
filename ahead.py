@@ -1,4 +1,4 @@
-"""Months at a glance: what is already on the calendar one to four months out (2026-12-11).
+"""Months at a glance: what is already on the calendar from the day after the guide's week to four months out (2026-12-11).
 
 The owner, for a friend arriving in mid-January: "are there things that are CONSISTENT unchanging on the calendar? That
 maybe could be put into like FUTURE MONTHS AT A GLANCE ... for long range planning ... something he can peek at that's
@@ -72,10 +72,11 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
-def months_ahead(today):
-    """The next MONTHS calendar months after the one the guide's week sits in."""
-    y, m = today.year, today.month
-    out = []
+def months_ahead(wk):
+    """What is left of the month the guide's week sits in, then the next MONTHS. Until 2026-12-31 the week's own month was left out, so
+    from January 4 this page and the women's page would have had nothing between January 11 and 31, Bear Week included."""
+    y, m, after = wk[0].year, wk[0].month, wk[-1] + timedelta(1)
+    out = [(y, m)] if (after.year, after.month) == (y, m) else []
     for _ in range(MONTHS):
         m += 1
         if m > 12:
@@ -90,6 +91,26 @@ def t24(label):
         return ""
     h = int(m.group(1)) % 12 + (12 if m.group(3).lower() == "p" else 0)
     return "%02d:%s" % (h, m.group(2) or "00")
+
+
+def later(m, after):
+    """One month of data/ahead.json without the days before `after` (ISO). A weekly show keeps how many of the month's dates it has ("listed" of "of")."""
+    out = dict(m, big=[b for b in m["big"] if (b.get("date_end") or b["date_start"]) >= after], weekly=[], oneoff=[])
+    for w in m["weekly"]:
+        ds = [d for d in w["dates"] if d >= after]
+        if ds:
+            out["weekly"].append(dict(w, dates=ds, listed=w.get("listed") or len(w["dates"]), also=[d for d in w.get("also") or [] if d >= after]))
+    for o in m["oneoff"]:
+        ds = [d for d in o["dates"] if d >= after]
+        if ds:
+            at = [[lab, [d for d in x if d >= after]] for lab, x in o["at"]]
+            at = [[lab, x] for lab, x in at if x]
+            out["oneoff"].append(dict(o, date=ds[0], dates=ds, at=at, times=[lab for lab, _ in at], **({"time_label": at[0][0]} if at else {})))
+    out["oneoff"].sort(key=lambda o: (o["date"], o["time"] or "99", o["title"]))
+    out.pop("from", None)
+    if after[:7] == m["ym"] and after[8:] > "07":
+        out["from"] = after   # "Rest of January"
+    return out
 
 
 def nice(t):
@@ -250,8 +271,9 @@ NOT_QUEER = re.compile(r"\bcharro\b|\bcharreria\b", re.I)  # a city rodeo champi
 
 def main():
     cache = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {}
-    wk0 = WK.window()[0]
-    months = months_ahead(wk0)
+    wk = WK.window()
+    after = (wk[-1] + timedelta(1)).isoformat()
+    months = months_ahead(wk)   # each month is read whole, so "every week" is judged on all of it, then cut to what is still to come
     start = date(months[0][0], months[0][1], 1)
     end = date(months[-1][0], months[-1][1], calendar.monthrange(*months[-1])[1])
     days = [start + timedelta(i) for i in range((end - start).days + 1)]
@@ -349,20 +371,34 @@ def main():
                         "url": (r.get("sources") or [""])[0]}
                        for r in big if r["date_start"] <= last.isoformat() and (r.get("date_end") or r["date_start"]) >= first.isoformat()),
                       key=lambda b: b["date_start"])
-        out["months"].append({"ym": "%d-%02d" % (y, m), "big": bigm, "weekly": weekly, "oneoff": oneoff,
-                              "n_rows": len(mrows)})
-        print("%d-%02d: %d rows, %d weekly, %d one-off, %d big" % (y, m, len(mrows), len(weekly), len(oneoff), len(bigm)), file=sys.stderr)
+        got = later({"ym": "%d-%02d" % (y, m), "big": bigm, "weekly": weekly, "oneoff": oneoff, "n_rows": sum(r["date"] >= after for r in mrows)}, after)
+        out["months"].append(got)
+        print("%s: %d rows, %d weekly, %d one-off, %d big%s" % (got["ym"], got["n_rows"], len(got["weekly"]), len(got["oneoff"]), len(got["big"]),
+                                                               ", from " + got["from"] if got.get("from") else ""), file=sys.stderr)
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return out
 
 
 def selftest():
+    wk = lambda d: [date.fromisoformat(d) + timedelta(i) for i in range(7)]
+    jan = {"ym": "2027-01", "big": [{"name": "Bear Week", "date_start": "2027-01-25", "date_end": "2027-01-31"}, {"name": "Kings", "date_start": "2027-01-06", "date_end": "2027-01-06"}],
+           "weekly": [{"title": "Madonna", "wd": 6, "dates": ["2027-01-03", "2027-01-10", "2027-01-17", "2027-01-24"], "of": 5}],
+           "oneoff": [{"title": "Tina", "date": "2027-01-05", "time": "19:00", "time_label": "7pm", "dates": ["2027-01-05", "2027-01-12"], "times": ["5pm", "7pm"],
+                       "at": [["5pm", ["2027-01-12"]], ["7pm", ["2027-01-05"]]]},
+                      {"title": "Gone", "date": "2027-01-08", "time": "19:00", "time_label": "7pm", "dates": ["2027-01-08"], "times": ["7pm"], "at": [["7pm", ["2027-01-08"]]]}]}
+    cut = later(jan, "2027-01-11")
     row = lambda d, t, title, v: {"date": d, "time": t, "title": title, "venue": v}
     have = [row("2027-01-06", "21:00", "Boys on Fire: Villains", "Coco Cabaret"), row("2027-01-07", "17:00", "Ada Vox", "Coco Cabaret")]
     sent = [row("2027-01-06", "21:00", "Boys on Fire: Villains (Season 6)", "Coco Cabaret by The Palm"), row("2027-01-07", "17:30", "Ada Vox: Music Speaks", "Coco Cabaret by The Palm"),
             row("2027-01-07", "21:00", "Shangela", "Coco Cabaret by The Palm"), row("2027-01-06", "21:00", "Bear Night", "The Corner Nobody Knows")]
     got = only_new(sent, have)
-    ok = [("a show the venue lists itself doesn't come in twice under a ticket site's name", [r["title"] for r in got] == ["Shangela", "Bear Night"]),
+    ok = [("the week of January 4 keeps the rest of January", months_ahead(wk("2027-01-04"))[0] == (2027, 1) and months_ahead(wk("2027-01-04"))[-1] == (2027, 5)),
+          ("a week that ends its month starts with the next one", months_ahead(wk("2027-01-25"))[0] == (2027, 2) and months_ahead(wk("2026-12-28"))[0] == (2027, 1)),
+          ("days up to the week's Sunday are gone, a weekly show keeps its count", cut["weekly"][0]["dates"] == ["2027-01-17", "2027-01-24"] and cut["weekly"][0]["listed"] == 4),
+          ("a one-off keeps only the nights and hours still to come", [(o["title"], o["dates"], o["times"], o["time_label"]) for o in cut["oneoff"]] == [("Tina", ["2027-01-12"], ["5pm"], "5pm")]),
+          ("a big date that is over is gone and the month says from when", [b["name"] for b in cut["big"]] == ["Bear Week"] and cut["from"] == "2027-01-11" and "from" not in later(jan, "2027-01-04")),
+          ("cutting twice changes nothing", later(cut, "2027-01-11") == cut),
+          ("a show the venue lists itself doesn't come in twice under a ticket site's name", [r["title"] for r in got] == ["Shangela", "Bear Night"]),
           ("a place we know keeps our name for it", got[0]["venue"] == "Coco Cabaret" and got[1]["venue"] == "The Corner Nobody Knows")]
     src = lambda r, s: dict(r, source=s)
     kept, clash = one_show([src(row("2027-01-05", "19:00", "Michael Jackson Tribute", "Coco Cabaret"), "coco-cabaret.com"), src(row("2027-01-05", "19:00", "Branden & James", "Coco Cabaret"), "gayguidevallarta.com"),

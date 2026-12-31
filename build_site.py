@@ -61,12 +61,15 @@ def ahead_kicker(A, es=False):
     m = A["months"][0]
     mo = int(m["ym"][5:7])
     big = sorted({b["name"] for b in m["big"]})
+    rest = bool(m.get("from"))   # what is left of this month
     if es:
         name = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"][mo - 1]
-        return (f"¿Planeas venir más adelante en la temporada? Para {name} ya hay {len(m['weekly'])} shows que se repiten cada semana "
+        ask = f"¿Vienes más adelante este mes? Para lo que queda de {name}" if rest else f"¿Planeas venir más adelante en la temporada? Para {name}"
+        return (f"{ask} ya hay {len(m['weekly'])} shows que se repiten cada semana "
                 f"y {len(m['oneoff'])} con fecha fija en los calendarios de los lugares" + (f", más {len(big)} fechas grandes como {big_name(m, True)}" if big else "")
                 + ". Elige un mes.")
-    return (f"Coming later in the season? {WK.MONTHS[mo - 1]} already has {len(m['weekly'])} shows running every week and "
+    ask = f"Coming later this month? The rest of {WK.MONTHS[mo - 1]}" if rest else f"Coming later in the season? {WK.MONTHS[mo - 1]}"
+    return (f"{ask} already has {len(m['weekly'])} shows running every week and "
             f"{len(m['oneoff'])} more booked for set nights on the venues' own calendars" + (f", plus {len(big)} big dates like {big_name(m)}" if big else "")
             + ". Pick a month.")
 
@@ -595,14 +598,15 @@ def main():
     PULLED = pulled_on()
     TODAY_TXT = "%s %d, %d" % (WK.MONTHS[TODAY.month - 1], TODAY.day, TODAY.year)
 
-    # Months at a glance (ahead.py): only months after this week's, only if read in the last 8 days
+    # Months at a glance (ahead.py): from the day after this week, only if read in the last 8 days
     AHEAD = {}
     ap = os.path.join(BASE, "data", "ahead.json")
     if os.path.exists(ap):
         A = json.load(open(ap, encoding="utf-8"))
-        wk_ym = WK.window()[0].isoformat()[:7]
+        import ahead as AH
+        after = (WK.window()[-1] + datetime.timedelta(days=1)).isoformat()
         fresh = (TODAY - datetime.date.fromisoformat(A["built"])).days <= 8
-        months = [m for m in A["months"] if m["ym"] > wk_ym and (m["weekly"] or m["oneoff"] or m["big"])]
+        months = [m for m in (AH.later(m, after) for m in A["months"] if m["ym"] >= after[:7]) if m["weekly"] or m["oneoff"] or m["big"]]
         for m in months:  # the months ahead get the same one-name-per-show pass as the week
             for r in m["big"] + m["weekly"] + m["oneoff"]:
                 for f in ("title", "name", "venue"):

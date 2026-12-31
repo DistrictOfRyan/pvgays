@@ -12,41 +12,6 @@
    "ym": "2027-01",
    "big": [
     {
-     "id": "studs-new-year-s-week-festival",
-     "name": "STUDS New Year's Week festival",
-     "date_start": "2026-12-26",
-     "date_end": "2027-01-01",
-     "url": "https://studsbarpv.com.mx/new-years"
-    },
-    {
-     "id": "industry-new-year-s-edition-2026",
-     "name": "Industry New Year's Edition 2026",
-     "date_start": "2026-12-28",
-     "date_end": "2027-01-03",
-     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
-    },
-    {
-     "id": "papi-pv-afterhours-nye-weekend-2026",
-     "name": "PAPI PV Afterhours NYE Weekend 2026",
-     "date_start": "2026-12-28",
-     "date_end": "2027-01-02",
-     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
-    },
-    {
-     "id": "mantamar-new-year-s-eve-circuit-event-2026",
-     "name": "Mantamar New Year's Eve Circuit Event 2026",
-     "date_start": "2026-12-29",
-     "date_end": "2027-01-03",
-     "url": "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723"
-    },
-    {
-     "id": "matrix-pool-and-beach-party-2027",
-     "name": "Matrix Pool and Beach Party 2027",
-     "date_start": "2027-01-02",
-     "date_end": "2027-01-02",
-     "url": "https://www.gaytravel4u.com/gay-puerto-vallarta-events/"
-    },
-    {
      "id": "bearadise-international-bear-fetish-festival-2027",
      "name": "Bearadise / International Bear Fetish Festival 2027",
      "date_start": "2027-01-22",
@@ -147,7 +112,8 @@
       "2027-01-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 0,
@@ -164,7 +130,8 @@
       "2027-01-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 0,
@@ -181,7 +148,8 @@
       "2027-01-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 0,
@@ -198,7 +166,8 @@
       "2027-01-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 0,
@@ -215,7 +184,8 @@
       "2027-01-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -232,7 +202,8 @@
       "2027-01-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -249,7 +220,8 @@
       "2027-01-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -266,7 +238,8 @@
       "2027-01-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -283,7 +256,8 @@
       "2027-01-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -299,7 +273,8 @@
       "2027-01-19"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 3
     },
     {
      "wd": 1,
@@ -316,7 +291,8 @@
       "2027-01-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -333,7 +309,8 @@
       "2027-01-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -350,7 +327,8 @@
       "2027-01-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -367,7 +345,8 @@
       "2027-01-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -384,7 +363,8 @@
       "2027-01-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -401,7 +381,8 @@
       "2027-01-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -418,7 +399,8 @@
       "2027-01-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -435,7 +417,8 @@
       "2027-01-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -452,7 +435,8 @@
       "2027-01-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -469,7 +453,8 @@
       "2027-01-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -486,7 +471,8 @@
       "2027-01-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -503,7 +489,8 @@
       "2027-01-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -520,7 +507,8 @@
       "2027-01-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -537,7 +525,8 @@
       "2027-01-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -554,7 +543,8 @@
       "2027-01-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -571,7 +561,8 @@
       "2027-01-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -588,7 +579,8 @@
       "2027-01-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -605,7 +597,8 @@
       "2027-01-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -622,7 +615,8 @@
       "2027-01-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -633,14 +627,14 @@
      "url": "https://www.gayguidevallarta.com/calendar/event/11441",
      "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-01",
       "2027-01-08",
       "2027-01-15",
       "2027-01-22",
       "2027-01-29"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 4,
@@ -651,14 +645,14 @@
      "url": "https://coco-cabaret.com/event/airotic-soiree-17/",
      "source": "coco-cabaret.com",
      "dates": [
-      "2027-01-01",
       "2027-01-08",
       "2027-01-15",
       "2027-01-22",
       "2027-01-29"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 4,
@@ -669,13 +663,13 @@
      "url": "https://thepalmcabaret.com/event/freddie-a-legendary-tribute-starring-roy-cruz-16/",
      "source": "thepalmcabaret.com",
      "dates": [
-      "2027-01-01",
       "2027-01-08",
       "2027-01-15",
       "2027-01-22"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -686,14 +680,14 @@
      "url": "https://www.gayguidevallarta.com/calendar/event/11409",
      "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-01",
       "2027-01-08",
       "2027-01-15",
       "2027-01-22",
       "2027-01-29"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 4,
@@ -704,14 +698,14 @@
      "url": "https://coco-cabaret.com/event/cocos-in-control-the-janet-jackson-experience-18/",
      "source": "coco-cabaret.com",
      "dates": [
-      "2027-01-01",
       "2027-01-08",
       "2027-01-15",
       "2027-01-22",
       "2027-01-29"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 4,
@@ -722,14 +716,14 @@
      "url": "https://thepalmcabaret.com/event/sutton-lee-seymour-sasshole-12/",
      "source": "thepalmcabaret.com",
      "dates": [
-      "2027-01-01",
       "2027-01-08",
       "2027-01-15",
       "2027-01-22",
       "2027-01-29"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 5,
@@ -740,14 +734,14 @@
      "url": "https://www.gayguidevallarta.com/calendar/event/8154",
      "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-02",
       "2027-01-09",
       "2027-01-16",
       "2027-01-23",
       "2027-01-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 5,
@@ -758,14 +752,14 @@
      "url": "https://www.gayguidevallarta.com/calendar/event/8423",
      "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-02",
       "2027-01-09",
       "2027-01-16",
       "2027-01-23",
       "2027-01-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 5,
@@ -776,14 +770,14 @@
      "url": "https://www.gayguidevallarta.com/calendar/event/11348",
      "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-02",
       "2027-01-09",
       "2027-01-16",
       "2027-01-23",
       "2027-01-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 5,
@@ -794,14 +788,14 @@
      "url": "https://www.gayguidevallarta.com/calendar/event/11249",
      "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-02",
       "2027-01-09",
       "2027-01-16",
       "2027-01-23",
       "2027-01-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 5,
@@ -812,14 +806,14 @@
      "url": "https://coco-cabaret.com/event/boys-on-fire-villains-15/",
      "source": "coco-cabaret.com",
      "dates": [
-      "2027-01-02",
       "2027-01-09",
       "2027-01-16",
       "2027-01-23",
       "2027-01-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 5,
@@ -830,14 +824,14 @@
      "url": "https://thepalmcabaret.com/event/diva-3-times-a-broad/",
      "source": "thepalmcabaret.com",
      "dates": [
-      "2027-01-02",
       "2027-01-09",
       "2027-01-16",
       "2027-01-23",
       "2027-01-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 5,
@@ -848,14 +842,14 @@
      "url": "https://www.gayguidevallarta.com/calendar/event/11493",
      "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-02",
       "2027-01-09",
       "2027-01-16",
       "2027-01-23",
       "2027-01-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 5,
@@ -866,14 +860,14 @@
      "url": "https://www.gayguidevallarta.com/calendar/event/11409",
      "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-02",
       "2027-01-09",
       "2027-01-16",
       "2027-01-23",
       "2027-01-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 5,
@@ -884,14 +878,14 @@
      "url": "https://thepalmcabaret.com/event/gaga-a-confession-starring-maru-prado-16/",
      "source": "thepalmcabaret.com",
      "dates": [
-      "2027-01-02",
       "2027-01-09",
       "2027-01-16",
       "2027-01-23",
       "2027-01-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 5,
@@ -902,7 +896,6 @@
      "url": "https://coco-cabaret.com/event/mama-tits-sweet-release-10/",
      "source": "coco-cabaret.com",
      "dates": [
-      "2027-01-02",
       "2027-01-09",
       "2027-01-16",
       "2027-01-23",
@@ -911,7 +904,8 @@
      "of": 5,
      "also": [
       "2027-01-04"
-     ]
+     ],
+     "listed": 5
     },
     {
      "wd": 6,
@@ -922,14 +916,14 @@
      "url": "https://www.gayguidevallarta.com/calendar/event/9042",
      "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-03",
       "2027-01-10",
       "2027-01-17",
       "2027-01-24",
       "2027-01-31"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 6,
@@ -940,14 +934,14 @@
      "url": "https://www.gayguidevallarta.com/calendar/event/11318",
      "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-03",
       "2027-01-10",
       "2027-01-17",
       "2027-01-24",
       "2027-01-31"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 6,
@@ -958,14 +952,14 @@
      "url": "https://coco-cabaret.com/event/tina-burner-for-the-gays-an-honorable-discharge-3/",
      "source": "coco-cabaret.com",
      "dates": [
-      "2027-01-03",
       "2027-01-10",
       "2027-01-17",
       "2027-01-24",
       "2027-01-31"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 6,
@@ -982,7 +976,8 @@
       "2027-01-31"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 6,
@@ -993,14 +988,14 @@
      "url": "https://www.gayguidevallarta.com/calendar/event/11409",
      "source": "gayguidevallarta.com",
      "dates": [
-      "2027-01-03",
       "2027-01-10",
       "2027-01-17",
       "2027-01-24",
       "2027-01-31"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 6,
@@ -1011,413 +1006,21 @@
      "url": "https://thepalmcabaret.com/event/tynomi-banks-she-works-hard-for-the-money-8/",
      "source": "thepalmcabaret.com",
      "dates": [
-      "2027-01-03",
       "2027-01-10",
       "2027-01-17",
       "2027-01-24",
       "2027-01-31"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     }
    ],
    "oneoff": [
     {
-     "date": "2027-01-01",
-     "time": "00:00",
-     "time_label": "12am",
-     "title": "Cattriona, winner of La Más Draga",
-     "venue": "CC Slaughter's",
-     "url": "https://www.instagram.com/p/DhRJcrJESHl/",
-     "source": "instagram.com",
-     "dates": [
-      "2027-01-01"
-     ],
-     "times": [
-      "12am"
-     ],
-     "at": [
-      [
-       "12am",
-       [
-        "2027-01-01"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "time": "10:00",
-     "time_label": "10am",
-     "title": "A Home for the Holidays — Holiday Hours",
-     "venue": "Flowers To Go",
-     "url": "https://www.gayguidevallarta.com/calendar/event/11568",
-     "source": "gayguidevallarta.com",
-     "dates": [
-      "2027-01-01"
-     ],
-     "times": [
-      "10am"
-     ],
-     "at": [
-      [
-       "10am",
-       [
-        "2027-01-01"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "time": "17:00",
-     "time_label": "5pm",
-     "title": "Garth: The Ultimate Concert Experience",
-     "venue": "Coco Cabaret",
-     "url": "https://coco-cabaret.com/event/garth-the-ultimate-concert-experience-5/",
-     "source": "coco-cabaret.com",
-     "dates": [
-      "2027-01-01",
-      "2027-01-15"
-     ],
-     "times": [
-      "5pm"
-     ],
-     "at": [
-      [
-       "5pm",
-       [
-        "2027-01-01",
-        "2027-01-15"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "time": "17:00",
-     "time_label": "5pm",
-     "title": "New Year's Day - Dinner Buffet",
-     "venue": "Bar Frida & Restaurante",
-     "url": "https://www.gayguidevallarta.com/calendar/event/11514",
-     "source": "gayguidevallarta.com",
-     "dates": [
-      "2027-01-01"
-     ],
-     "times": [
-      "5pm"
-     ],
-     "at": [
-      [
-       "5pm",
-       [
-        "2027-01-01"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-02",
-     "time": "00:00",
-     "time_label": "12am",
-     "title": "First Saturday of 2027 drag show with Mia Starr",
-     "venue": "CC Slaughter's",
-     "url": "https://www.instagram.com/p/DhROQsnEddX/",
-     "source": "instagram.com",
-     "dates": [
-      "2027-01-02"
-     ],
-     "times": [
-      "12am"
-     ],
-     "at": [
-      [
-       "12am",
-       [
-        "2027-01-02"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-02",
-     "time": "17:00",
-     "time_label": "5pm",
-     "title": "A Piece Of My Heart: A Janis Joplin Concert",
-     "venue": "Coco Cabaret",
-     "url": "https://coco-cabaret.com/event/a-piece-of-my-heart-a-janis-joplin-concert-3/",
-     "source": "coco-cabaret.com",
-     "dates": [
-      "2027-01-02",
-      "2027-01-16"
-     ],
-     "times": [
-      "5pm"
-     ],
-     "at": [
-      [
-       "5pm",
-       [
-        "2027-01-02",
-        "2027-01-16"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-02",
-     "time": "17:00",
-     "time_label": "5pm",
-     "title": "Circoncierto by Tromba Vetusta",
-     "venue": "The Palm Cabaret & Bar",
-     "url": "https://thepalmcabaret.com/event/circoncierto-by-tromba-vetusta-8/",
-     "source": "thepalmcabaret.com",
-     "dates": [
-      "2027-01-02",
-      "2027-01-16",
-      "2027-01-23"
-     ],
-     "times": [
-      "5pm"
-     ],
-     "at": [
-      [
-       "5pm",
-       [
-        "2027-01-02",
-        "2027-01-16",
-        "2027-01-23"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-02",
-     "time": "18:00",
-     "time_label": "6pm",
-     "title": "2027 Dream Big, Shine Bright, Love Always",
-     "venue": "Black Mirror",
-     "url": "https://blackmirrorpv.com/event?e=2027-dream-big-shine-bright-love-always-2027-01-02",
-     "source": "blackmirrorpv.com",
-     "dates": [
-      "2027-01-02"
-     ],
-     "times": [
-      "6pm"
-     ],
-     "at": [
-      [
-       "6pm",
-       [
-        "2027-01-02"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-03",
-     "time": "16:00",
-     "time_label": "4pm",
-     "title": "Music in the Park with Luis Villanova",
-     "venue": "Isla Cuale",
-     "url": "https://vallartagardenclub.com/mitp",
-     "source": "vallartagardenclub.com",
-     "dates": [
-      "2027-01-03"
-     ],
-     "times": [
-      "4pm"
-     ],
-     "at": [
-      [
-       "4pm",
-       [
-        "2027-01-03"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-03",
-     "time": "17:00",
-     "time_label": "5pm",
-     "title": "Bruce Springsteen Tribute Starring Mau Jiménez",
-     "venue": "The Palm Cabaret & Bar",
-     "url": "https://thepalmcabaret.com/event/bruce-springsteen-tribute-starring-mau-jimenez-9/",
-     "source": "thepalmcabaret.com",
-     "dates": [
-      "2027-01-03",
-      "2027-01-17",
-      "2027-01-31"
-     ],
-     "times": [
-      "5pm"
-     ],
-     "at": [
-      [
-       "5pm",
-       [
-        "2027-01-03",
-        "2027-01-17",
-        "2027-01-31"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-03",
-     "time": "17:00",
-     "time_label": "5pm",
-     "title": "Don’t Cry For Me Argentina",
-     "venue": "Coco Cabaret",
-     "url": "https://coco-cabaret.com/event/dont-cry-for-me-argentina-3/",
-     "source": "coco-cabaret.com",
-     "dates": [
-      "2027-01-03"
-     ],
-     "times": [
-      "5pm"
-     ],
-     "at": [
-      [
-       "5pm",
-       [
-        "2027-01-03"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-03",
-     "time": "17:00",
-     "time_label": "5pm",
-     "title": "FADO",
-     "venue": "Nacho Daddy's Stage",
-     "url": "https://www.gayguidevallarta.com/calendar/event/11492",
-     "source": "gayguidevallarta.com",
-     "dates": [
-      "2027-01-03"
-     ],
-     "times": [
-      "5pm"
-     ],
-     "at": [
-      [
-       "5pm",
-       [
-        "2027-01-03"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-03",
-     "time": "18:00",
-     "time_label": "6pm",
-     "title": "Love in the New Year!",
-     "venue": "Black Mirror",
-     "url": "https://blackmirrorpv.com/event?e=love-in-the-new-year-2027-01-03",
-     "source": "blackmirrorpv.com",
-     "dates": [
-      "2027-01-03"
-     ],
-     "times": [
-      "6pm"
-     ],
-     "at": [
-      [
-       "6pm",
-       [
-        "2027-01-03"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-03",
-     "time": "19:00",
-     "time_label": "7pm",
-     "title": "The Rat Pack Show",
-     "venue": "The Palm Cabaret & Bar",
-     "url": "https://thepalmcabaret.com/event/the-rat-pack-show-25/",
-     "source": "thepalmcabaret.com",
-     "dates": [
-      "2027-01-03",
-      "2027-01-21",
-      "2027-01-28"
-     ],
-     "times": [
-      "5pm",
-      "7pm"
-     ],
-     "at": [
-      [
-       "5pm",
-       [
-        "2027-01-21",
-        "2027-01-28"
-       ]
-      ],
-      [
-       "7pm",
-       [
-        "2027-01-03"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-03",
-     "time": "19:30",
-     "time_label": "7:30pm",
-     "title": "Amy Armstrong & Fernando Gonzalez",
-     "venue": "Nacho Daddy's Stage",
-     "url": "https://www.gayguidevallarta.com/calendar/event/11578",
-     "source": "gayguidevallarta.com",
-     "dates": [
-      "2027-01-03"
-     ],
-     "times": [
-      "7:30pm"
-     ],
-     "at": [
-      [
-       "7:30pm",
-       [
-        "2027-01-03"
-       ]
-      ]
-     ]
-    },
-    {
-     "date": "2027-01-03",
-     "time": "21:00",
-     "time_label": "9pm",
-     "title": "Madonna – Tribute Starring Waleska",
-     "venue": "Coco Cabaret",
-     "url": "https://coco-cabaret.com/event/madonna-tribute-starring-waleska-9/",
-     "source": "coco-cabaret.com",
-     "dates": [
-      "2027-01-03",
-      "2027-01-17"
-     ],
-     "times": [
-      "9pm"
-     ],
-     "at": [
-      [
-       "9pm",
-       [
-        "2027-01-03",
-        "2027-01-17"
-       ]
-      ]
-     ]
-    },
-    {
      "date": "2027-01-04",
      "time": "19:00",
-     "time_label": "7pm",
+     "time_label": "5pm",
      "title": "Levi Kreis: From the Smokies to the Tonys",
      "venue": "The Palm Cabaret & Bar",
      "url": "https://thepalmcabaret.com/event/levi-kreis-from-the-smokies-to-the-tonys/",
@@ -2314,6 +1917,29 @@
     },
     {
      "date": "2027-01-15",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Garth: The Ultimate Concert Experience",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/garth-the-ultimate-concert-experience-5/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-15"
+     ],
+     "times": [
+      "5pm"
+     ],
+     "at": [
+      [
+       "5pm",
+       [
+        "2027-01-15"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-15",
      "time": "18:00",
      "time_label": "6pm",
      "title": "Brenda Gavino - A Voice & Piano Spell",
@@ -2358,6 +1984,54 @@
        [
         "2027-01-15",
         "2027-01-29"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "A Piece Of My Heart: A Janis Joplin Concert",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/a-piece-of-my-heart-a-janis-joplin-concert-3/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-16"
+     ],
+     "times": [
+      "5pm"
+     ],
+     "at": [
+      [
+       "5pm",
+       [
+        "2027-01-16"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Circoncierto by Tromba Vetusta",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/circoncierto-by-tromba-vetusta-8/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-16",
+      "2027-01-23"
+     ],
+     "times": [
+      "5pm"
+     ],
+     "at": [
+      [
+       "5pm",
+       [
+        "2027-01-16",
+        "2027-01-23"
        ]
       ]
      ]
@@ -2410,6 +2084,31 @@
     },
     {
      "date": "2027-01-17",
+     "time": "17:00",
+     "time_label": "5pm",
+     "title": "Bruce Springsteen Tribute Starring Mau Jiménez",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/bruce-springsteen-tribute-starring-mau-jimenez-9/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-17",
+      "2027-01-31"
+     ],
+     "times": [
+      "5pm"
+     ],
+     "at": [
+      [
+       "5pm",
+       [
+        "2027-01-17",
+        "2027-01-31"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-17",
      "time": "20:00",
      "time_label": "8pm",
      "title": "Silk & Strings: Alison Lo & Dashs Robles",
@@ -2429,6 +2128,29 @@
        [
         "2027-01-17",
         "2027-01-31"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "Madonna – Tribute Starring Waleska",
+     "venue": "Coco Cabaret",
+     "url": "https://coco-cabaret.com/event/madonna-tribute-starring-waleska-9/",
+     "source": "coco-cabaret.com",
+     "dates": [
+      "2027-01-17"
+     ],
+     "times": [
+      "9pm"
+     ],
+     "at": [
+      [
+       "9pm",
+       [
+        "2027-01-17"
        ]
       ]
      ]
@@ -2521,6 +2243,31 @@
        "5pm",
        [
         "2027-01-21"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "time": "19:00",
+     "time_label": "5pm",
+     "title": "The Rat Pack Show",
+     "venue": "The Palm Cabaret & Bar",
+     "url": "https://thepalmcabaret.com/event/the-rat-pack-show-25/",
+     "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "times": [
+      "5pm"
+     ],
+     "at": [
+      [
+       "5pm",
+       [
+        "2027-01-21",
+        "2027-01-28"
        ]
       ]
      ]
@@ -2997,7 +2744,7 @@
     {
      "date": "2027-01-26",
      "time": "21:00",
-     "time_label": "9pm",
+     "time_label": "7pm",
      "title": "Meghan Murphy – Glam! Bam! Thank you Ma’am!",
      "venue": "The Palm Cabaret & Bar",
      "url": "https://thepalmcabaret.com/event/meghan-murphy-glam-bam-thank-you-maam/",
@@ -3619,7 +3366,7 @@
      ]
     }
    ],
-   "n_rows": 385
+   "n_rows": 348
   },
   {
    "ym": "2027-02",
@@ -3669,7 +3416,8 @@
       "2027-02-22"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 0,
@@ -3686,7 +3434,8 @@
       "2027-02-22"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 0,
@@ -3703,7 +3452,8 @@
       "2027-02-22"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 0,
@@ -3720,7 +3470,8 @@
       "2027-02-22"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 0,
@@ -3737,7 +3488,8 @@
       "2027-02-22"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 0,
@@ -3754,7 +3506,8 @@
       "2027-02-22"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -3771,7 +3524,8 @@
       "2027-02-23"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -3788,7 +3542,8 @@
       "2027-02-23"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -3805,7 +3560,8 @@
       "2027-02-23"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -3822,7 +3578,8 @@
       "2027-02-23"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -3838,7 +3595,8 @@
       "2027-02-23"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 3
     },
     {
      "wd": 1,
@@ -3855,7 +3613,8 @@
       "2027-02-23"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -3872,7 +3631,8 @@
       "2027-02-23"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -3889,7 +3649,8 @@
       "2027-02-23"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -3906,7 +3667,8 @@
       "2027-02-24"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -3923,7 +3685,8 @@
       "2027-02-24"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -3940,7 +3703,8 @@
       "2027-02-24"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -3956,7 +3720,8 @@
       "2027-02-17"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 3
     },
     {
      "wd": 2,
@@ -3973,7 +3738,8 @@
       "2027-02-24"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -3990,7 +3756,8 @@
       "2027-02-24"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -4007,7 +3774,8 @@
       "2027-02-24"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 2,
@@ -4024,7 +3792,8 @@
       "2027-02-24"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -4041,7 +3810,8 @@
       "2027-02-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -4057,7 +3827,8 @@
       "2027-02-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 3
     },
     {
      "wd": 3,
@@ -4074,7 +3845,8 @@
       "2027-02-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -4091,7 +3863,8 @@
       "2027-02-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -4108,7 +3881,8 @@
       "2027-02-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -4125,7 +3899,8 @@
       "2027-02-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -4142,7 +3917,8 @@
       "2027-02-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -4159,7 +3935,8 @@
       "2027-02-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -4176,7 +3953,8 @@
       "2027-02-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -4193,7 +3971,8 @@
       "2027-02-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -4210,7 +3989,8 @@
       "2027-02-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -4227,7 +4007,8 @@
       "2027-02-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -4244,7 +4025,8 @@
       "2027-02-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -4261,7 +4043,8 @@
       "2027-02-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -4278,7 +4061,8 @@
       "2027-02-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -4295,7 +4079,8 @@
       "2027-02-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -4312,7 +4097,8 @@
       "2027-02-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -4328,7 +4114,8 @@
       "2027-02-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 3
     },
     {
      "wd": 5,
@@ -4345,7 +4132,8 @@
       "2027-02-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -4362,7 +4150,8 @@
       "2027-02-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -4379,7 +4168,8 @@
       "2027-02-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -4396,7 +4186,8 @@
       "2027-02-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -4413,7 +4204,8 @@
       "2027-02-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 6,
@@ -4430,7 +4222,8 @@
       "2027-02-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 6,
@@ -4447,7 +4240,8 @@
       "2027-02-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 6,
@@ -4464,7 +4258,8 @@
       "2027-02-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 6,
@@ -4481,7 +4276,8 @@
       "2027-02-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 6,
@@ -4498,7 +4294,8 @@
       "2027-02-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 6,
@@ -4515,7 +4312,8 @@
       "2027-02-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     }
    ],
    "oneoff": [
@@ -5234,6 +5032,29 @@
      ]
     },
     {
+     "date": "2027-02-10",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "Miss Paco's Ranch XL 2027: first night",
+     "venue": "Paco's Ranch",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11525",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-10"
+     ],
+     "times": [
+      "10pm"
+     ],
+     "at": [
+      [
+       "10pm",
+       [
+        "2027-02-10"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-02-11",
      "time": "17:30",
      "time_label": "5:30pm",
@@ -5666,6 +5487,29 @@
      ]
     },
     {
+     "date": "2027-02-17",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "Miss Paco's Ranch XL 2027: second night",
+     "venue": "Paco's Ranch",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11525",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-17"
+     ],
+     "times": [
+      "10pm"
+     ],
+     "at": [
+      [
+       "10pm",
+       [
+        "2027-02-17"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-02-18",
      "time": "17:00",
      "time_label": "5pm",
@@ -5988,6 +5832,29 @@
      ]
     },
     {
+     "date": "2027-02-24",
+     "time": "22:00",
+     "time_label": "10pm",
+     "title": "Miss Paco's Ranch XL 2027: grand finale",
+     "venue": "Paco's Ranch",
+     "url": "https://www.gayguidevallarta.com/calendar/event/11525",
+     "source": "gayguidevallarta.com",
+     "dates": [
+      "2027-02-24"
+     ],
+     "times": [
+      "10pm"
+     ],
+     "at": [
+      [
+       "10pm",
+       [
+        "2027-02-24"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-02-25",
      "time": "19:30",
      "time_label": "7:30pm",
@@ -6151,7 +6018,7 @@
      ]
     }
    ],
-   "n_rows": 296
+   "n_rows": 299
   },
   {
    "ym": "2027-03",
@@ -6202,7 +6069,8 @@
       "2027-03-29"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 0,
@@ -6220,7 +6088,8 @@
       "2027-03-29"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 0,
@@ -6238,7 +6107,8 @@
       "2027-03-29"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 0,
@@ -6259,7 +6129,8 @@
      "also": [
       "2027-03-01",
       "2027-03-08"
-     ]
+     ],
+     "listed": 5
     },
     {
      "wd": 1,
@@ -6277,7 +6148,8 @@
       "2027-03-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 1,
@@ -6295,7 +6167,8 @@
       "2027-03-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 1,
@@ -6313,7 +6186,8 @@
       "2027-03-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 1,
@@ -6331,7 +6205,8 @@
       "2027-03-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 1,
@@ -6348,7 +6223,8 @@
       "2027-03-23"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 1,
@@ -6366,7 +6242,8 @@
       "2027-03-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 2,
@@ -6384,7 +6261,8 @@
       "2027-03-31"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 2,
@@ -6402,7 +6280,8 @@
       "2027-03-31"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 2,
@@ -6420,7 +6299,8 @@
       "2027-03-31"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 2,
@@ -6438,7 +6318,8 @@
       "2027-03-31"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 3,
@@ -6455,7 +6336,8 @@
       "2027-03-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -6475,7 +6357,8 @@
      "also": [
       "2027-03-01",
       "2027-03-08"
-     ]
+     ],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -6492,7 +6375,8 @@
       "2027-03-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -6509,7 +6393,8 @@
       "2027-03-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -6526,7 +6411,8 @@
       "2027-03-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -6542,7 +6428,8 @@
       "2027-03-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 3
     },
     {
      "wd": 4,
@@ -6559,7 +6446,8 @@
       "2027-03-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -6576,7 +6464,8 @@
       "2027-03-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -6593,7 +6482,8 @@
       "2027-03-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 4,
@@ -6610,7 +6500,8 @@
       "2027-03-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -6627,7 +6518,8 @@
       "2027-03-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -6644,7 +6536,8 @@
       "2027-03-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -6661,7 +6554,8 @@
       "2027-03-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -6678,7 +6572,8 @@
       "2027-03-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -6694,7 +6589,8 @@
       "2027-03-20"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 3
     },
     {
      "wd": 5,
@@ -6711,7 +6607,8 @@
       "2027-03-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -6728,7 +6625,8 @@
       "2027-03-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -6745,7 +6643,8 @@
       "2027-03-27"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 6,
@@ -6762,7 +6661,8 @@
       "2027-03-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 6,
@@ -6779,7 +6679,8 @@
       "2027-03-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 6,
@@ -6796,7 +6697,8 @@
       "2027-03-28"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     }
    ],
    "oneoff": [
@@ -7970,7 +7872,8 @@
       "2027-04-26"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 3,
@@ -7988,7 +7891,8 @@
       "2027-04-29"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 4,
@@ -8006,7 +7910,8 @@
       "2027-04-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 4,
@@ -8024,7 +7929,8 @@
       "2027-04-30"
      ],
      "of": 5,
-     "also": []
+     "also": [],
+     "listed": 5
     },
     {
      "wd": 5,
@@ -8041,7 +7947,8 @@
       "2027-04-24"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -8058,7 +7965,8 @@
       "2027-04-24"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 5,
@@ -8075,7 +7983,8 @@
       "2027-04-24"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     },
     {
      "wd": 6,
@@ -8092,7 +8001,8 @@
       "2027-04-25"
      ],
      "of": 4,
-     "also": []
+     "also": [],
+     "listed": 4
     }
    ],
    "oneoff": [

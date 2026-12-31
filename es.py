@@ -103,6 +103,7 @@ def problems(src, out, keep=()):
     """Why a translation can't be used, or [] when it can. A keep name written as-is in the source must survive; a keep
     name the source doesn't contain must not appear (the model likes to add the venue's name to a bare "Day Pass 9-5")."""
     bad = []
+    flat = lambda s: _fold(re.sub(r"\s*[—–]\s*", ", ", s))   # run() writes a comma for a long dash, in names too
     if not out or not out.strip():
         return ["empty"]
     if sorted(_DIG.findall(src)) != sorted(_DIG.findall(out)):
@@ -110,7 +111,7 @@ def problems(src, out, keep=()):
     for k in keep:
         if not k:
             continue
-        if k in src and _fold(k) not in _fold(out):
+        if k in src and flat(k) not in flat(out):
             bad.append("name lost: " + k)
         elif _fold(k) not in _fold(src) and len(k) > 3 and k in out:  # exact case: "maíz azul" in prose is not the name "Maiz Azul"
             bad.append("name added: " + k)
@@ -220,6 +221,7 @@ class Translator:
         todo = [(s, self.keep[s]) for s in sorted(self.keep)]
         self.keep = {}
         if not todo:
+            self._save()   # so the list of strings left in English is this run's, not the last one's
             return 0
         key, base = _creds("WORKER_API_KEY"), _creds("WORKER_BASE_URL") or "https://api.deepseek.com"
         model = _creds("WORKER_MODEL") or "deepseek-chat"
@@ -512,6 +514,8 @@ def gloss_es(t, mid=False):
 
 TITLE_ES = {
     "Drag Race season 19 premiere with Tella Novela": "Estreno de Drag Race, temporada 19, con Tella Novela",
+    "Miss Paco's Ranch XL 2027: first night": "Miss Paco's Ranch XL 2027: primera noche", "Miss Paco's Ranch XL 2027: second night": "Miss Paco's Ranch XL 2027: segunda noche",
+    "Miss Paco's Ranch XL 2027: grand finale": "Miss Paco's Ranch XL 2027: gran final",
     "Yoga": "Clase de yoga", "Happy Hour": "Happy hour", "Four Hours of Happy": "Cuatro horas felices",
     "Rhythm on the Rocks Line Dance": "Baile en línea: Rhythm on the Rocks",
     "Monday Musical Mash-Up": "Monday Musical Mash-Up", "Monday Musical Mash-Up: Piano Bar & Open Mic": "Monday Musical Mash-Up: piano bar y micrófono abierto",

@@ -796,7 +796,7 @@
   };
   calHeads();
 
-  /* ---------- months at a glance: what the venues have already booked, one to four months out ---------- */
+  /* ---------- months at a glance: what the venues have already booked, from the day after this week to four months out ---------- */
   const AH = (CONFIG.ahead || {}).months || [];
   if (AH.length) {
     const ahMonth = (m) => { const [y, mo] = m.ym.split("-").map(Number); return { y, mo }; };
@@ -807,7 +807,7 @@
     const range = (a, b) => (a === b ? fmtShort(parseISO(a)) : `${fmtShort(parseISO(a))} ${t("to", "al")} ${fmtShort(parseISO(b))}`);
     const ahTab = (k) => {
       const m = AH[k], { mo, y } = ahMonth(m);
-      return `<button class="ah-tab" role="tab" type="button" data-k="${k}" aria-selected="${k === 0}"><b>${cap(MONTHS[mo - 1])}</b>` +
+      return `<button class="ah-tab" role="tab" type="button" data-k="${k}" aria-selected="${k === 0}"><b>${m.from ? t(`Rest of ${cap(MONTHS[mo - 1])}`, `Lo que queda de ${MONTHS[mo - 1]}`) : cap(MONTHS[mo - 1])}</b>` +
         `<span>${m.weekly.length} ${t("weekly", "semanales")} · ${m.oneoff.length} ${t("set nights", "con fecha")}${m.big.length ? ` · ${m.big.length} ${t("big dates", "fechas grandes")}` : ""}</span></button>`;
     };
     const ahBody = (k) => {
@@ -824,7 +824,7 @@
           DOW.map((dn, wd) => {
             const items = m.weekly.filter((w) => w.wd === wd);
             return `<div class="ah-day"><h4>${dn}</h4>` + (items.length ? items.map((w) =>
-              `<a class="ah-wk-i" href="${esc(w.url)}" target="_blank" rel="noopener" title="${esc(t(`Listed ${w.dates.length} of ${w.of} ${dn}s`, `En ${w.dates.length} de ${w.of} ${dn.toLowerCase()}`))}"><span class="tm">${esc(w.time_label)}</span><b>${esc(splitTitle(w.title, w.venue)[0])}</b><span class="vn2">${esc(w.venue)}</span></a>`).join("")
+              `<a class="ah-wk-i" href="${esc(w.url)}" target="_blank" rel="noopener" title="${esc(t(`Listed ${w.listed} of ${w.of} ${dn}s`, `En ${w.listed} de ${w.of} ${dn.toLowerCase()}`))}"><span class="tm">${esc(w.time_label)}</span><b>${esc(splitTitle(w.title, w.venue)[0])}</b><span class="vn2">${esc(w.venue)}</span></a>`).join("")
               : `<p class="ah-note">${t("Nothing weekly listed yet.", "Nada semanal todavía.")}</p>`) + `</div>`;
           }).join("") + `</div>`;
       }
