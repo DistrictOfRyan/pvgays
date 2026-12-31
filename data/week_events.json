@@ -5346,7 +5346,8 @@
   "service": true,
   "projected": false,
   "pick": false,
-  "id": "2026-12-31-10-00-vallarta-gay-community-center-free-rapid-tests"
+  "id": "2026-12-31-10-00-vallarta-gay-community-center-free-rapid-tests",
+  "note": "New Year's hours not posted. Message first: WhatsApp 322 128 6793"
  },
  {
   "title": "Nutritional Consulting",
@@ -5371,7 +5372,8 @@
   "service": true,
   "projected": false,
   "pick": false,
-  "id": "2026-12-31-10-00-vallarta-gay-community-center-nutritional-consulting"
+  "id": "2026-12-31-10-00-vallarta-gay-community-center-nutritional-consulting",
+  "note": "New Year's hours not posted. Message first: WhatsApp 322 128 6793"
  },
  {
   "title": "Psychological Support",
@@ -5396,7 +5398,8 @@
   "service": true,
   "projected": false,
   "pick": false,
-  "id": "2026-12-31-10-00-vallarta-gay-community-center-psychological-support"
+  "id": "2026-12-31-10-00-vallarta-gay-community-center-psychological-support",
+  "note": "New Year's hours not posted. Message first: WhatsApp 322 128 6793"
  },
  {
   "title": "Jet's Public Naked Beach Tour",
@@ -5476,7 +5479,8 @@
   "service": false,
   "projected": false,
   "pick": false,
-  "id": "2026-12-31-11-00-vallarta-gay-community-center-beard-group"
+  "id": "2026-12-31-11-00-vallarta-gay-community-center-beard-group",
+  "note": "New Year's hours not posted. Message first: WhatsApp 322 128 6793"
  },
  {
   "title": "Naughty Press Party",
@@ -5632,31 +5636,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-12-00-botanical-gardens-pv-live-music"
- },
- {
-  "title": "Open bar until",
-  "date": "2026-12-31",
-  "start_time": "13:00",
-  "time_label": "1pm",
-  "venue": "Las Carmelitas",
-  "address": "",
-  "neighborhood": "Centro",
-  "price": "",
-  "url": "https://www.instagram.com/reel/Dgvzw8RNjem/",
-  "sources": [
-   "https://www.instagram.com/reel/Dgvzw8RNjem/"
-  ],
-  "lanes": [
-   "burly"
-  ],
-  "description": "Las Carmelitas, 1pm: Open bar until. From Burly Bottom Designs' gay guide for this week.",
-  "category": "other",
-  "score": 2,
-  "score_reason": "Rated by where it happens: Las Carmelitas (on Burly Bottom Designs' holiday list for his mostly gay readers).",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-13-00-las-carmelitas-open-bar-until"
  },
  {
   "title": "Happy Hour",
@@ -6219,7 +6198,8 @@
   "service": false,
   "projected": false,
   "pick": false,
-  "id": "2026-12-31-18-00-vallarta-gay-community-center-ball-room-community-practices"
+  "id": "2026-12-31-18-00-vallarta-gay-community-center-ball-room-community-practices",
+  "note": "New Year's hours not posted. Message first: WhatsApp 322 128 6793"
  },
  {
   "title": "Happy Hour",
@@ -6495,7 +6475,8 @@
   "service": false,
   "projected": false,
   "pick": false,
-  "id": "2026-12-31-19-00-el-sonador-8-ball-pool-tournament"
+  "id": "2026-12-31-19-00-el-sonador-8-ball-pool-tournament",
+  "note": "Weekly night, not confirmed for New Year's Eve"
  },
  {
   "title": "New Year's Eve at La Catrina",
@@ -6569,7 +6550,7 @@
   "score_reason": "A service (testing, counseling, legal help, a donation drive) at a queer place, not a night out.",
   "service": true,
   "projected": false,
-  "note": "Grupo de Apoyo para Personas Trans",
+  "note": "Grupo de Apoyo para Personas Trans; New Year's hours not posted. Message first: WhatsApp 322 128 6793",
   "pick": false,
   "id": "2026-12-31-19-00-vallarta-gay-community-center-trans-support-group-grupo-de-apoyo-para-per"
  },
@@ -6625,29 +6606,29 @@
   "id": "2026-12-31-19-00-si-senor-beach-new-year-s-eve-party"
  },
  {
-  "title": "Live Music",
+  "title": "New Year's Eve dinner at River Cafe",
   "date": "2026-12-31",
-  "start_time": "19:00",
-  "time_label": "7pm",
+  "start_time": "17:00",
+  "time_label": "5pm",
   "venue": "River Cafe",
   "address": "Isla Rio Cuale #4",
   "neighborhood": "Centro",
   "price": "",
-  "url": "https://www.gayguidevallarta.com/calendar/event/8294",
+  "url": "https://www.instagram.com/p/DhRJFESIGLB/",
   "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/8294"
+   "https://www.instagram.com/p/DhRJFESIGLB/"
   ],
   "lanes": [
    "ggv"
   ],
-  "description": "Excellent music, atmosphere, food and drink. Everything for you to spend a beautiful evening!",
+  "description": "An à la carte dinner from 5 PM, with live music from 8 PM to midnight, a party kit and the 12 grapes. Reservations: 322 223 0788.",
   "category": "music",
   "score": 2,
   "score_reason": "Rated by where it happens: River Cafe (listed on gayguidevallarta.com restaurants list).",
   "service": false,
   "projected": false,
   "pick": false,
-  "id": "2026-12-31-19-00-river-cafe-live-music"
+  "id": "2026-12-31-17-00-river-cafe-new-year-s-eve-dinner-at-river-cafe"
  },
  {
   "title": "New Year's Eve dinner",
@@ -6724,33 +6705,6 @@
   "projected": false,
   "pick": false,
   "id": "2026-12-31-20-00-la-noche-2027-new-year-s-eve"
- },
- {
-  "title": "Big Drag Show",
-  "date": "2026-12-31",
-  "start_time": "20:00",
-  "time_label": "8pm",
-  "venue": "Blue Chairs",
-  "address": "Calle Malecon # 4",
-  "neighborhood": "Zona Romántica",
-  "price": "Free",
-  "url": "https://www.gayguidevallarta.com/calendar/event/11409",
-  "sources": [
-   "https://www.gayguidevallarta.com/calendar/event/11409",
-   "https://www.bluechairs.com/entertainment/"
-  ],
-  "lanes": [
-   "ggv",
-   "venues"
-  ],
-  "description": "Experience the magic and energy of the grand drag show at the 8th-floor rooftop bar of Blue Chairs Resort! Join us Thursday through Monday at 8:00 PM—admission is free—and enjoy a night full of glamour by the sea.",
-  "category": "drag",
-  "score": 5,
-  "score_reason": "A drag show. Drag gets five seahorses wherever it plays.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-31-20-00-blue-chairs-big-drag-show"
  },
  {
   "title": "Champagne Dream",
@@ -6880,7 +6834,8 @@
   "projected": false,
   "men_only": true,
   "pick": false,
-  "id": "2026-12-31-20-00-studs-bear-and-leather-bar-thursday-fetish-night-at-studs"
+  "id": "2026-12-31-20-00-studs-bear-and-leather-bar-thursday-fetish-night-at-studs",
+  "note": "The New Year's countdown starts at 9"
  },
  {
   "title": "New Year's Eve party. No cover",
@@ -7147,14 +7102,15 @@
   "address": "Ignacio L. Vallarta 229",
   "neighborhood": "Zona Romántica",
   "price": "Free",
-  "url": "https://showmepv.com/events/new-years-eve-two-djs-two-floors-ring-in-2027",
+  "url": "https://www.instagram.com/p/DhbPTBtTWli/",
   "sources": [
+   "https://www.instagram.com/p/DhbPTBtTWli/",
    "https://showmepv.com/events/new-years-eve-two-djs-two-floors-ring-in-2027"
   ],
   "lanes": [
    "aggregators"
   ],
-  "description": "STRK and Morlune play house from 9 PM to 3 AM, with two floors to choose from. No cover.",
+  "description": "STRK and Morlune play house from 9 PM, with two floors to choose from. No cover. The bar opens at 5 PM and closes at 4 AM.",
   "category": "party",
   "score": 5,
   "score_reason": "A New Year's party at a gay bar.",
@@ -7900,7 +7856,8 @@
   "service": true,
   "projected": false,
   "pick": false,
-  "id": "2027-01-01-10-00-vallarta-gay-community-center-free-rapid-tests"
+  "id": "2027-01-01-10-00-vallarta-gay-community-center-free-rapid-tests",
+  "note": "New Year's hours not posted. Message first: WhatsApp 322 128 6793"
  },
  {
   "title": "Liquid Gold: two pool clubs, one ticket",
