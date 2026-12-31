@@ -3,6 +3,7 @@
   python check_sticky.py            every check
   python check_sticky.py day        the page shows the visitor's own day, not the build day
   python check_sticky.py tonight|save|share|calendar|spanish
+  python check_sticky.py lists      the drag and tonight pages open with what is special and drop what is over
 
 Opens docs/ from a local server in a phone-sized Chromium with the clock set to a given Vallarta time. Exit 1 on any miss.
 """
@@ -229,7 +230,49 @@ def t_spanish(b, base):
     v.ctx.close()
 
 
-TESTS = {"day": t_day, "tonight": t_tonight, "save": t_save, "share": t_share, "calendar": t_calendar, "spanish": t_spanish}
+def t_lists(b, base):
+    """The drag page opens with the week's specials, once per show, and neither page keeps a night that is over (2026-12-31: Raja's opening
+    looked like every other night, and at 11:30 on a Sunday night the list still began with the morning's brunches)."""
+    def left(e, grace):   # the minute of its own night a row goes, as in topics.py till()
+        m = re.match(r"(\d\d):(\d\d)$", e.get("start_time") or "")
+        return 9999 if not m else max(e.get("till") or 0, int(m[1]) * 60 + int(m[2]) + (1440 if int(m[1]) < 6 else 0) + grace)
+    SEEN = """() => ({top: [...document.querySelectorAll('section.first li')].filter(x => x.offsetParent).length, tonight: (() => {
+        const s = [...document.querySelectorAll('section[data-d]')].find(x => x.offsetParent);
+        return s ? [s.dataset.d, [...s.querySelectorAll('li.ev')].filter(x => !x.hidden).length] : ['', 0]; })(), wide: document.documentElement.scrollWidth - innerWidth})"""
+    for lang, drag, night in (("en", "/drag-shows/", "/tonight/"), ("es", "/es/shows-drag/", "/es/esta-noche/")):
+        d = page_data(lang)
+        rows = [e for e in d["WEEK"] if not e.get("service")]
+        shows = [e for e in rows if e["category"] in ("drag", "cabaret")]
+        hot = [e for e in shows if e.get("tier") == 2 and e.get("why") and not re.search(r"(?i)sold out|agotad", e.get("price") or "")]
+        mon = dt.date.fromisoformat(d["CONFIG"]["week_start"])
+        ctx = b.new_context(viewport={"width": 390, "height": 844}, timezone_id="America/New_York")
+        ctx.route(re.compile(r"^https?://(?!127\.0\.0\.1)"), lambda r: r.abort())
+        errors = []
+        for off, clock in ((0, "12:00"), (2, "18:30"), (4, "23:30"), (5, "01:30"), (6, "23:30")):
+            day = mon + dt.timedelta(off)
+            iso, m = (day.isoformat(), int(clock[:2]) * 60 + int(clock[3:])) if clock >= "05:00" else ((day - dt.timedelta(1)).isoformat(), 1440 + int(clock[:2]) * 60 + int(clock[3:]))
+            still = lambda e, g: e["date"] > iso or (e["date"] == iso and left(e, g) >= m)
+            top = len({(e["title"].lower(), e["venue"].lower()) for e in hot if still(e, 45)})
+            for path, these in ((drag, shows), (night, None)):
+                p = ctx.new_page()
+                p.on("pageerror", lambda e: errors.append(str(e)[:200]))
+                p.clock.set_fixed_time(dt.datetime.fromisoformat("%sT%s:00-06:00" % (day, clock)))
+                p.goto(base + path, wait_until="domcontentloaded")
+                got = p.evaluate(SEEN)
+                if these is not None:
+                    ok(got["top"] == top, "%s %s %s the block on top names %d special shows (%d)" % (path, day, clock, top, got["top"]))
+                    want = sum(e["date"] == iso and still(e, 180) for e in these)
+                    ok(got["tonight"][1] == want if want else got["tonight"][0] != iso, "%s %s %s tonight lists the %d shows not over (%s)" % (path, day, clock, want, got["tonight"]))
+                else:
+                    over = p.evaluate("([n, m]) => [...document.querySelectorAll('li.ev[data-till]')].filter(x => x.offsetParent && (x.dataset.d < n || (x.dataset.d === n && +x.dataset.till < m))).length", [iso, m])
+                    ok(over == 0, "%s %s %s nothing over is still listed (%d)" % (path, day, clock, over))
+                ok(got["wide"] <= 0, "%s nothing runs off the side of a phone (%d)" % (path, got["wide"]))
+                p.close()
+        ok(not errors, "%s no script errors %s" % (lang, errors[:2]))
+        ctx.close()
+
+
+TESTS = {"lists": t_lists, "day": t_day, "tonight": t_tonight, "save": t_save, "share": t_share, "calendar": t_calendar, "spanish": t_spanish}
 
 if __name__ == "__main__":
     pick = [a for a in sys.argv[1:] if a in TESTS] or list(TESTS)

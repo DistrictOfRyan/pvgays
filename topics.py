@@ -49,12 +49,12 @@ W = {
                men="Men only", men_most="Men only most hours", map="Map", site="Website", insta="Instagram", on="This week", src="Source",
                back="Come back for tomorrow", cal="Put our picks in your phone's calendar", ig="Follow @pvgayslife", wa="Send this page to the group chat",
                home="See the whole week", faq="Questions people ask", more="More of gay Puerto Vallarta", lesbian="Lesbian PV",
-               built="Listings for {w}, {y}. Updated every Sunday.", nights="{n} on"),
+               built="Listings for {w}, {y}. Updated every Sunday.", nights="{n} on", special="Special this week"),
     "es": dict(week="del {a} al {b}", tonight="Esta noche", pick="Nuestra elección", happy="Happy hours y noches de bar", shows="Shows", out="Para salir",
                men="Solo hombres", men_most="Solo hombres casi todo el día", map="Mapa", site="Sitio web", insta="Instagram", on="Esta semana", src="Fuente",
                back="Vuelve mañana", cal="Pon nuestras elecciones en el calendario de tu cel", ig="Sigue a @pvgayslife", wa="Manda esta página al grupo",
                home="Ver toda la semana", faq="Preguntas frecuentes", more="Más del Puerto Vallarta gay", lesbian="Vallarta lésbico",
-               built="Eventos {w} de {y}. Se actualiza cada domingo.", nights="{n} eventos"),
+               built="Eventos {w} de {y}. Se actualiza cada domingo.", nights="{n} eventos", special="Lo especial de la semana"),
 }
 CSS = G.CSS + """
 main{max-width:860px;margin:0 auto;padding:12px var(--gut) 56px}
@@ -68,7 +68,8 @@ main p.k{max-width:62ch;margin:0 0 14px}main p.k a{color:var(--cream);text-decor
 .ev.pick{background:var(--surface);border:1px solid var(--line-2);border-radius:14px;padding:16px 18px;margin:10px 0}
 .tag{display:inline-block;font:600 12px/1 var(--sans);color:var(--cream);background:var(--line-2);border-radius:999px;padding:6px 10px;margin:0 6px 6px 0}
 .pick .tag{background:var(--pink);color:#fff}
-.why{display:block;font:700 11px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#ffc36b;margin-bottom:4px}
+.why{display:block;font:700 11px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#ffc36b;margin-bottom:4px}.why.w0{color:var(--muted)}
+.first .t span{display:block}.first .why span:not([hidden])~span{display:none}.on i{font-style:normal;color:#ffc36b}
 .ev .f{display:block;font:500 15px/1.5 var(--sans);color:var(--ink)}
 details.hh{margin:14px 0 0;border:1px solid var(--line);border-radius:14px;padding:4px 18px}details.hh summary{cursor:pointer;color:var(--cream);font-weight:600;padding:12px 0}
 .places{display:grid;gap:0}.place{padding:18px 0;border-bottom:1px solid var(--line)}
@@ -89,7 +90,13 @@ main h2{margin-top:26px}main h2 .d{display:block;font-size:.62em;margin-top:6px}
 # a month leaves with its last one (2026-12-31: on January 2 the page still opened with December)
 JS = """(function(){var n=new Date(Date.now()-396e5).toISOString().slice(0,10),s=[].slice.call(document.querySelectorAll('[data-d]'));
 if(s.some(function(x){return x.dataset.d===n}))s.forEach(function(x){if(x.dataset.d<n)x.hidden=true;if(x.dataset.d===n&&x.tagName==='SECTION'){var h=x.querySelector('h2');if(h)h.innerHTML='<span class="n"></span> <span class="d">'+h.innerHTML+'</span>',h.firstChild.textContent=document.body.dataset.tonight}});
-[].forEach.call(document.querySelectorAll('.on'),function(p){var v=[].filter.call(p.querySelectorAll('span'),function(x){return !x.hidden});v.slice(3).forEach(function(x){x.hidden=true});if(!v.length)p.hidden=true});
+var m=(Date.now()-216e5-Date.parse(n+'T00:00:00Z'))/6e4,all=function(q,f){[].forEach.call(document.querySelectorAll(q),f)},live='li:not([hidden])';
+all('[data-till]',function(x){if(x.dataset.d===n&&+x.dataset.till<m)x.hidden=true});
+all('section.first li',function(x){if(!x.querySelector('.t span:not([hidden])'))x.hidden=true});
+all('details.hh',function(x){var k=x.querySelectorAll(live).length,y=x.querySelector('summary');if(y)y.textContent=y.textContent.replace(/\\(\\d+\\)/,'('+k+')');if(!k)x.hidden=true});
+all('h3.g',function(x){var u=x.nextElementSibling;if(u&&u.tagName==='UL'&&!u.querySelector(live))x.hidden=true});
+all('section.first,section[data-d]',function(x){if(x.querySelector('li')&&!x.querySelector(live))x.hidden=true});
+[].forEach.call(document.querySelectorAll('.on'),function(p){var v=[].filter.call(p.querySelectorAll('span'),function(x){return !x.hidden}),h=function(y){return v.filter(function(x){return !!x.dataset.hot===y})},k=h(true).concat(h(false)).slice(0,3);v.forEach(function(x){if(k.indexOf(x)<0)x.hidden=true});if(!v.length)p.hidden=true});
 [].forEach.call(document.querySelectorAll('ul.rows'),function(u){var a=[].slice.call(u.querySelectorAll('li[data-until]'));if(!a.length)return;a.forEach(function(x){if(x.dataset.until<n)x.hidden=true});
 if(a.length===u.children.length&&a.every(function(x){return x.hidden})&&u.parentNode.tagName==='SECTION')u.parentNode.hidden=true})})();"""
 
@@ -106,6 +113,21 @@ def read_home(lang):
 def clean(s):
     s = re.sub(r"(?<=[!?])\s*[\u2014\u2013]\s*", ": ", str(s or ""))
     return re.sub(r"\s*[\u2014\u2013]\s*(?=\D)", ", ", s).replace("\u2013", "-").strip()
+
+
+def till(e, grace):
+    """data-d and data-till for the page's script: the minute of its own night a row leaves today's list. A party goes when it ends, anything
+    without a posted end `grace` minutes after it began (at 11:30 on a Sunday night the drag page still opened with the brunches, 2026-12-31)."""
+    m = re.match(r"(\d\d):(\d\d)$", e.get("start_time") or "")
+    if not m:
+        return f' data-d="{e["date"]}"'
+    s = int(m[1]) * 60 + int(m[2]) + (1440 if int(m[1]) < 6 else 0)
+    return f' data-d="{e["date"]}" data-till="{max(e.get("till") or 0, s + grace)}"'
+
+
+def hot(e):
+    """A night the block on top names: it doesn't run every week, and there is still a seat to be had."""
+    return e.get("tier") == 2 and bool(e.get("why")) and not re.search(r"(?i)sold out|agotad", e.get("price") or "")
 
 
 def late(t):
@@ -159,15 +181,33 @@ class Page:
         venue = f'<a href="{esc(maps(e["venue"], e.get("address")))}" target="_blank" rel="noopener">{esc(e["venue"])}</a>' if e.get("venue") else ""
         area = f' · {esc(clean(e["_area"]))}' if e.get("_area") else ""
         price = f' · {esc(clean(e["price"]))}' if e.get("price") and len(e["price"]) < 40 else ""
-        return (f'<li class="ev{" pick" if pick else ""}"><span class="t">{esc(CLOCK_WORDS.get(e.get("time_label"), self.tr(e.get("time_label"))) if self.lang == "es" else self.tr(e.get("time_label")))}</span><div>'
+        return (f'<li class="ev{" pick" if pick else ""}"{till(e, 180)}><span class="t">{esc(CLOCK_WORDS.get(e.get("time_label"), self.tr(e.get("time_label"))) if self.lang == "es" else self.tr(e.get("time_label")))}</span><div>'
                 + (f'<span class="tag">{self.L["pick"]}</span>' if pick else "")
-                + (f'<span class="why">{esc(e["why"])}</span>' if e.get("why") else "")
+                + (f'<span class="why w{e.get("tier", 1)}">{esc(e["why"])}</span>' if e.get("why") else "")
                 + f'<b><a href="{esc(url)}" target="_blank" rel="noopener">{esc(title)}</a>'
                 + (f' <span class="tag" title="{esc(pr["proj_t"])}">{esc(pr["proj"])}</span>' if e.get("projected") else "")
                 + f'</b><span class="v">{venue}{area}{price}</span>' + (f"<p>{esc(line)}</p>" if line else "") + "</div></li>")
 
     def ul(self, rows):
         return f'<ul class="rows">{"".join(rows)}</ul>' if rows else ""
+
+    def specials(self, rows):
+        """(the block on top, how many shows it names): what doesn't run every week, once per show with all its dates. On the page of January 4,
+        10 of 84 drag and cabaret nights were openings or one-offs and looked like the other 74 (2026-12-31)."""
+        runs = OrderedDict()
+        for e in rows:
+            if hot(e):
+                runs.setdefault((clean(e["title"]).lower(), self.norm(e["venue"])), []).append(e)
+        out = []
+        for es_ in runs.values():
+            e, dow = es_[0], lambda x: DAYS[self.lang][date.fromisoformat(x["date"]).weekday()][:3]
+            url = (e.get("sources") or [e.get("url") or ""])[0]
+            price = f' · {esc(clean(e["price"]))}' if e.get("price") and len(e["price"]) < 40 else ""
+            why = "".join(f'<span{till(x, 45)}>{esc(x["why"])}</span>' for x in es_)
+            out.append('<li class="ev"><span class="t">' + "".join(f'<span{till(x, 45)}>{esc(dow(x))} {esc(self.clock(x))}</span>' for x in es_)
+                       + f'</span><div><span class="why w2">{why}</span><b><a href="{esc(url)}" target="_blank" rel="noopener">{esc(clean(e["title"]))}</a></b>'
+                       f'<span class="v">{esc(e["venue"])}{price}</span></div></li>')
+        return (f'<section class="first" id="special"><h2>{self.L["special"]}</h2>{self.ul(out)}</section>' if out else ""), len(out)
 
     def daysec(self, d, inner, n):
         return f'<section data-d="{d}" id="d{d[8:]}"><h2>{esc(day_label(d, self.lang))}</h2>{inner}</section>' if n else ""
@@ -187,7 +227,8 @@ class Page:
             if cut(e.get("venue")) != k or (e["category"] == "bar" and HH.IS_HH.search(t)) or (e["date"], t.lower()) in seen:
                 continue
             seen.add((e["date"], t.lower()))
-            out.append(f'<span data-d="{e["date"]}">{esc(DAYS[self.lang][date.fromisoformat(e["date"]).weekday()][:3])} <b>{esc(t)}</b></span>')
+            out.append(f'<span{till(e, 180)}{" data-hot=1" if hot(e) else ""}>{esc(DAYS[self.lang][date.fromisoformat(e["date"]).weekday()][:3])} <b>{esc(t)}</b>'
+                       + (f' <i>{esc(e["why"])}</i>' if hot(e) else "") + "</span>")
         return f'<p class="on">{self.L["on"]}: {" ".join(out)}</p>' if out else ""  # JS leaves the next three nights
 
     def place(self, r, on=True, name=None, kind=None):
@@ -307,7 +348,7 @@ class Page:
         shows = sorted((e for e in self.week if not e.get("service")), key=lambda e: (e["date"], late(e.get("start_time"))))
         dr = [e for e in shows if e["category"] == "drag"]
         cab = [e for e in shows if e["category"] == "cabaret"]
-        body = ""
+        body, ns = self.specials([e for e in shows if e["category"] in ("drag", "cabaret")])
         for d in self.days:
             a, b = [e for e in dr if e["date"] == d], [e for e in cab if e["date"] == d]
             body += self.daysec(d, self.ul([self.row(e) for e in a]) + (f'<h3 class="g">{"Cabaret and tributes" if en else "Cabaret y tributos"}</h3>' + self.ul([self.row(e) for e in b]) if b else ""), len(a) + len(b))
@@ -329,13 +370,15 @@ class Page:
             return dict(title="Drag shows in Puerto Vallarta this week",
                         desc=f"Every drag show in Puerto Vallarta, {self.weekword}: {len(dr)} drag shows and {len(cab)} cabaret nights, with times, venues and links.",
                         h1="Drag shows", em="in Puerto Vallarta", eyebrow="This week, night by night",
-                        lede=f"{len(dr)} drag shows and {len(cab)} cabaret and tribute nights, {self.weekword}. {day_label(bd, 'en')} has the most drag, with {bn}.", body=body,
+                        lede=f"{len(dr)} drag shows and {len(cab)} cabaret and tribute nights, {self.weekword}. " + (f"Openings, last nights and one-offs come first: {ns} this week." if ns
+                             else f"{day_label(bd, 'en')} has the most drag, with {bn}."), body=body,
                         faq=[("Where is there drag every night?", (f"This week, {listed(every, 'and')} {'has' if len(every) == 1 else 'have'} drag all seven nights." if every else "No single venue has drag all seven nights this week.") + f" Nights with drag this week: {', '.join(many)}."),
                              ("Do I need a ticket?", "For the theaters, usually yes, and each show links to its own page. Bar shows mostly run on drinks. Bring small bills for tips either way.")], ld=self.ld_events(dr, url))
         return dict(title="Shows drag en Puerto Vallarta esta semana",
                     desc=f"Todos los shows drag en Puerto Vallarta {self.weekword}: {len(dr)} shows drag y {len(cab)} noches de cabaret, con hora, lugar y enlace.",
                     h1="Shows drag", em="en Puerto Vallarta", eyebrow="Esta semana, noche por noche",
-                    lede=f"{len(dr)} shows drag y {len(cab)} noches de cabaret y tributos {self.weekword}. El día con más drag es el {day_label(bd, 'es').lower()}, con {bn}.", body=body,
+                    lede=f"{len(dr)} shows drag y {len(cab)} noches de cabaret y tributos {self.weekword}. " + (f"Primero van los estrenos, las últimas noches y lo de una sola vez: {ns} esta semana." if ns
+                         else f"El día con más drag es el {day_label(bd, 'es').lower()}, con {bn}."), body=body,
                     faq=[("¿Dónde hay drag todas las noches?", (f"Esta semana, {listed(every, 'y')} {'tiene' if len(every) == 1 else 'tienen'} drag las siete noches." if every else "Ningún lugar tiene drag las siete noches esta semana.") + f" Noches con drag esta semana: {', '.join(many)}."),
                          ("¿Hay que comprar boleto?", "En los teatros casi siempre, y cada show enlaza a su propia página. En los bares normalmente basta con consumir. En los dos casos, lleva billetes chicos para la propina.")], ld=self.ld_events(dr, url))
 
@@ -679,6 +722,14 @@ def check():
             for w in block:
                 if w in h.lower():
                     say(f"blocked venue {w}")
+            if key == "drag":
+                want = {(clean(e["title"]).lower(), e["date"]) for e in read_home(lang)["WEEK"] if e["category"] in ("drag", "cabaret") and not e.get("service") and hot(e)}
+                box = h[h.find('id="special"'):].split("</section>")[0] if 'id="special"' in h else ""
+                got = {(G.html.unescape(b).lower(), d) for li in re.findall(r"<li.*?</li>", box, re.S) for b in re.findall(r"<b><a[^>]*>(.*?)</a></b>", li) for d in re.findall(r'<span data-d="([\d-]+)"[^>]*>[^<]*', li.split("</span><div>")[0])}
+                if got != want:
+                    say(f"the block on top names {len(got)} nights, the week has {len(want)} specials: {sorted(got ^ want)[:3]}")
+                if box and h.find('id="special"') > h.find('<section data-d='):
+                    say("a day comes before what is special this week")
             if key == "bars" and re.search(r"<h3>[^<]*catrina", h, re.I):
                 say("La Catrina Cantina is not a gay bar")
             for u in set(re.findall(r'href="(/[^"#]*)', h)):
