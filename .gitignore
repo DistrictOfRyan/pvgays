@@ -21,3 +21,5 @@ data/ahead_cache.json
 # the listing pages' own Event JSON-LD that event_ld.py reads for the schema (re-read every 7 days)
 data/source_ld.json
 data/runs.json.tried
+# the full text of each show's own page, read by own_page.py for the lines (re-read every 7 days, never published)
+data/own_pages.json

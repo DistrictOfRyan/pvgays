@@ -72,9 +72,30 @@ def first_sentence(text, limit=105):
     if not t:
         return ""
     s = re.split(r"(?<=[.!?])\s+", t)[0]
-    if len(s) > limit:
-        s = s[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "."
+    if len(s) > limit:  # end where a phrase does ("... at The Palm Cabaret & Bar, an intimate." and "... starting this." were printed)
+        cut = s[:limit].rsplit(" ", 1)[0]
+        ends = [m.start() for m in re.finditer(r"[,;:]\s|\s(?:with|and|for|from|as|to|starting|where|that|who)\s", cut) if m.start() >= 40]
+        s = (cut[:ends[-1]] if ends else cut).rstrip(",;: ") + "."
     return s
+
+
+CARD = 112  # two lines under a title on a card
+
+
+def pitch(e, limit=CARD):
+    """The checked sentence for this event (lines.py), or the listing's own first one when there is none that fits."""
+    line = e.get("line") or ""
+    return line if 0 < len(line) <= limit else first_sentence(e.get("description")) or e["title"] + "."
+
+
+def sentences(events):
+    """Write, or reuse, the sentence for every event the draft shows, from its own page, in both languages (2026-12-30: the
+    draft for January 4 cut each listing's advert at 105 characters, and nobody would go out for those)."""
+    import es as ES
+    import lines as LN
+    import own_page as OP
+    print("picks:", OP.attach(events), "|", LN.attach(events), file=sys.stderr)
+    ES.remember({e["line"]: e["line_es"] for e in events if e.get("line") and e.get("line_es")})
 
 
 def rank(e, nights=None):
@@ -256,13 +277,14 @@ def hook(e, J, title=None):
 
 
 def block_for(events, J, start):
-    """The specials block as the draft writes it. "short" stays empty unless the listing's first sentence fits whole: a
-    person writes it from the event's own page before the picks are final."""
+    """The specials block as the draft writes it. "short" comes from data/hand_lines.json, else it stays empty unless the
+    listing's first sentence fits whole: a person writes it from the event's own page before the picks are final."""
+    import lines as LN
     items = []
     for e, _ in specials({"week_start": start}, events, J):
-        line = first_sentence(e.get("description"), 10 ** 6)
+        line, h = first_sentence(e.get("description"), 10 ** 6), LN.by_hand(e) or {}
         items.append({"id": e["id"], "title": e["title"].strip(" .:-"), "venue": VENUES.get(e["venue"], e["venue"]),
-                      "short": line if 20 <= len(line) <= SHORT else "", "short_es": ""})
+                      "short": h.get("short") or (line if 20 <= len(line) <= SHORT else ""), "short_es": h.get("short_es") or ""})
     top = next((e for e in events if items and e["id"] == items[0]["id"]), None)
     return dict(hook(top, J, items[0]["title"]) if top else {"hook": [], "hook_es": ""}, items=items)
 
@@ -374,7 +396,7 @@ def check(start=None, today=None):
 
 
 def draft(start=None, events=None):
-    start = start or WEEK.week_start().isoformat()
+    start, write = start or WEEK.week_start().isoformat(), events is None  # a rehearsal with made-up events writes no sentences
     events = SP.events_now() if events is None else events
     J, had, past = SP.Judge(events), past_tops(start), past_picks(start)
     events = [e for e in events if start <= e["date"] <= WEEK.window(start)[-1].isoformat()]
@@ -405,12 +427,14 @@ def draft(start=None, events=None):
             used.add(norm_title(e["title"]))
             if len(chosen) == 3:
                 break
-        days[d.isoformat()] = [{"id": e["id"], "title": e["title"], "venue": None,
-                                "pitch": first_sentence(e.get("description")) or e["title"] + ".",
-                                "top": i == 0, "rarity": ": ".join(J.judge(e))} for i, e in enumerate(chosen)]  # best first
+        days[d.isoformat()] = chosen
     best = max((e for e in events if not NEVER.search(e["title"]) and not blocked(e)), key=lambda e: (R(e), e["date"] >= start), default=None)
+    if write:
+        sentences(list({e["id"]: e for e in sum(days.values(), []) + [best] if e}.values()))
+    days = {d: [{"id": e["id"], "title": e["title"], "venue": None, "pitch": pitch(e), "top": i == 0, "rarity": ": ".join(J.judge(e))}
+                for i, e in enumerate(rows)] for d, rows in days.items()}  # best first
     out = {"week_start": start, "status": "draft",
-           "eotw": {"id": best["id"], "title": best["title"], "pitch": first_sentence(best.get("description"), 200),
+           "eotw": {"id": best["id"], "title": best["title"], "pitch": pitch(best, 200),
                     "why": "", "rarity": ": ".join(J.judge(best))} if best else None,
            "specials": block_for(events, J, start),
            "days": days}

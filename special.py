@@ -179,11 +179,28 @@ class Judge:
         self.season = act2() if season is None else season
         self.checks = checks if checks is not None else (json.load(open(CHECKS, encoding="utf-8")) if os.path.exists(CHECKS) else [])
         self.bars = bar_venues() if bars is None else bars
+        self.events = events
         self.memo = {}
 
     def dates(self, e):
         k = key(e["title"], e["venue"])
         return sorted({d for kk, d in self.rows.get(k[1], []) if same(k, kk)} | {e["date"]})
+
+    def under_one_name(self, e, ds):
+        """The venue's regular nights a "festival" is made of, when every day of it is one of them at the same hour. Pool Club's
+        "Kings Fun Wknd" (January 7 to 10, 2027) was its Thursday, Friday, Saturday and Sunday parties sold together, and it made
+        the week's five; the owner's complaint is exactly that ("the same events that are happening every night at those bars")."""
+        minute = lambda x: int(x["start_time"][:2]) * 60 + int(x["start_time"][3:5]) if x.get("start_time") else None
+        me, place, found = key(e["title"], e["venue"]), key("", e["venue"])[1], []
+        for d in ds:
+            days = [x for x in self.events if x["date"] == d and key("", x["venue"])[1] == place]
+            mine = next((x for x in days if same(key(x["title"], x["venue"]), me)), None)
+            o = next((x for x in days if mine and x is not mine and not same(key(x["title"], x["venue"]), me) and minute(x) is not None and minute(mine) is not None
+                      and abs(minute(x) - minute(mine)) <= 30 and (x.get("regular") or self.judge(x)[0].startswith("weekly"))), None)
+            if not o:
+                return []
+            found.append(o["title"])
+        return found
 
     def judge(self, e):
         """(kind, why) for one event."""
@@ -221,6 +238,9 @@ class Judge:
         if REPEATS.search(says) and not FESTIVAL.search(e["title"]):
             return weekly, "its own listing says %r" % REPEATS.search(says).group(0)
         if len(weeks) <= 2 and len(ds) >= 2 and MANY_DAYS.search(e["title"]) and (dt.date.fromisoformat(ds[-1]) - dt.date.fromisoformat(ds[0])).days < 12:
+            made_of = self.under_one_name(e, ds)
+            if made_of:
+                return weekly, "the venue's regular nights under one name: %s" % ", ".join(made_of)
             return "limited", "a festival, %d days from %s to %s" % (len(ds), ds[0], ds[-1])
         if len(weeks) == 1:
             if len(ds) >= 5:
@@ -295,7 +315,7 @@ class Judge:
         if len(set(wd)) >= 5:
             return "Every night" if lang == "en" else "Todas las noches"
         n = dt.date.fromisoformat(e["date"]).weekday()
-        if wd.count(n) < 2:
+        if wd.count(n) < 2 and not e.get("regular"):  # "regular": the venue's own schedule has it on this weekday every week
             return ""
         return "Every " + DAYS[n].capitalize() if lang == "en" else "Todos los " + ["lunes", "martes", "mi\u00e9rcoles", "jueves", "viernes", "s\u00e1bados", "domingos"][n]
 
@@ -365,12 +385,21 @@ def selftest():
         bad.append(("a drink deal could lead, or a drag brunch could not", True, False))
     if [j.tag(E[11]), j.tag(E[11], "es"), j.tag(E[10]), j.tag(E[16])] != ["Last date on sale", "\u00daltima fecha a la venta", "", "Once a month"]:
         bad.append(("tags", [j.tag(E[11]), j.tag(E[10]), j.tag(E[16])], "Last date on sale, nothing, Once a month"))
+    pool = lambda t, d, h, r=False: dict(ev(t, "Pool Club @ Casa Cupula", d, "party"), start_time=h, regular=r)
+    kings = [pool("Kings Fun Wknd", "2027-01-0%d" % d, "15:00") for d in (7, 8, 9)]
+    sold = Judge(kings + [pool("Thrifty Thursday", "2027-01-07", "15:00", True), pool("Temptation", "2027-01-08", "15:00", True), pool("NKD", "2027-01-09", "15:00", True)],
+                 runs=R, seen=[], ahead=[], season=[], checks=[], bars=set())
+    real = Judge(kings + [pool("Thrifty Thursday", "2027-01-07", "15:00", True), pool("NKD", "2027-01-09", "11:00", True)], runs=R, seen=[], ahead=[], season=[], checks=[], bars=set())
+    if [sold.judge(kings[0])[0], real.judge(kings[0])[0]] != ["weekly", "limited"]:
+        bad.append(("regular nights under one name", [sold.judge(kings[0]), real.judge(kings[0])], "weekly, then limited"))
+    if [sold.label(pool("NKD", "2027-01-09", "15:00", True)), sold.label(pool("Foam Party", "2027-01-09", "15:00"))] != ["Every Saturday", ""]:
+        bad.append(("a night from the venue's own schedule names its weekday", sold.label(pool("NKD", "2027-01-09", "15:00", True)), "Every Saturday"))
     got2 = [(j.judge(e)[0], j.headline(e), j.tag(e)) for e in fest[6:]]
     want2 = [("limited", True, "7 days only"), ("weekly", True, ""), ("unproven", False, ""), ("limited", True, "New place this week"), ("unproven", False, ""), ("special", True, "One night only")]
     bad += [(e["title"], g, w) for e, g, w in zip(fest[6:], got2, want2) if g != w]
     for b in bad:
         print("WRONG", b)
-    n = len(want) + len(want2) + 4
+    n = len(want) + len(want2) + 6
     print("special selftest: %d of %d right" % (n - len(bad), n))
     return 1 if bad else 0
 

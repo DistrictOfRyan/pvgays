@@ -331,8 +331,11 @@ def main():
             e["kind"] = "annual_event"
     data = [e for e in data if e.get("status") != "merged"]  # a merged record lives on inside the one it was folded into
     week = BL.keep(json.loads(rd("data", "week_events.json")))
+    import own_page as OP  # the whole text of each show's own page: what the lines are written from and checked against
     import lines as LN  # one line per event, what it is and why you'd go (lines.py)
-    lines_report = LN.attach(week, log=lambda m: print(m, file=sys.stderr))
+    lines_report = OP.attach(week) + "; " + LN.attach(week, log=lambda m: print(m, file=sys.stderr))
+    for e in week:  # that text is the venue's, read to write from, never published
+        e.pop("own_page", None)
     import images as IM
     lines_report += "; " + IM.attach(week, log=lambda m: print(m, file=sys.stderr))
     PLACE_KINDS = {"venue", "business", "organization", "org", "experience"}

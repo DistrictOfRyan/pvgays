@@ -284,6 +284,13 @@ class Translator:
         json.dump(self.failed, open(FAILED, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def remember(pairs):
+    """Spanish written together with its English (lines.py) is kept as written, not translated a second time."""
+    c = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {}
+    c.update({en.strip(): es.strip() for en, es in pairs.items() if en and es})
+    json.dump(dict(sorted(c.items())), open(CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+
+
 def md(d):
     """14 de diciembre"""
     return "%d de %s" % (d.day, MONTHS[d.month - 1])
