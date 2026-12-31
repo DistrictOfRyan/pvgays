@@ -5,7 +5,8 @@
 
 A row is looked at when it is ready, holds the owner's yes, posts within N days (2; 3 on Fridays and Saturdays, so Sunday to
 Tuesday are covered) and has not already gone to Meta. It needs work when its facts must be read again (event_deck.stale, judged
-on the row's date), its images were not drawn from that check, or the images on pvgays.com are missing or not the ones here.
+on the row's date), its images were not drawn from that check, a regular night on the pinned guide changed since it was drawn, or
+the images on pvgays.com are missing or not the ones here.
 
 On Sundays from 11:00am and Mondays before 00:30am there is never anything to do: Sunday's build waits on the branch next-week,
 and a push to main then would stop the site from switching to the new week at 11:10pm.
@@ -62,7 +63,12 @@ def fetch(url):
         return e.code, b""
 
 
-def not_drawn(row, folder):
+def nights_now():
+    import every_week_deck
+    return every_week_deck.made_from()
+
+
+def not_drawn(row, folder, nights=nights_now):
     """(why the images here are not the row's, or "", [file names])."""
     d = os.path.join(folder, row["id"])
     try:
@@ -76,6 +82,8 @@ def not_drawn(row, folder):
         return "the images belong to another row or date", []
     if meta.get("checked") != row.get("checked"):
         return f"drawn from the check of {meta.get('checked')}, and 'checked' is {row.get('checked')} now", []
+    if row.get("kind") == "week" and meta.get("from") != nights():
+        return "a regular night changed since it was drawn", []
     names = [n for c in meta.get("cards", []) for n in (c["file"], c["file"][:-4] + ".jpg")]
     gone = [n for n in names if not os.path.exists(os.path.join(d, n))]
     if gone or not names:
@@ -95,7 +103,7 @@ def not_public(row, names, folder, get):
     return f"{bad[0]}" + (f" (and {len(bad) - 1} more)" if len(bad) > 1 else "") if bad else ""
 
 
-def work(rows, now, days, folder, guide_of, get, log):
+def work(rows, now, days, folder, guide_of, get, log, nights=nights_now):
     """([lines], broken) for the rows that need work."""
     lines, broken = [], []
     today = now.date()
@@ -110,7 +118,7 @@ def work(rows, now, days, folder, guide_of, get, log):
             facts = ED.stale(row, guide_of(row.get("guide") or ""), when)
             if str(row.get("checked") or "") > str(today):
                 facts.append(f"'checked' says {row['checked']}, which hasn't come yet")
-            drawn, names = not_drawn(row, folder)
+            drawn, names = not_drawn(row, folder, nights)
             if facts:
                 lines.append(f"{rid}: read the facts again: {'; '.join(facts)}" + (f" | images: {drawn}" if drawn else ""))
             elif drawn:
@@ -124,7 +132,7 @@ def work(rows, now, days, folder, guide_of, get, log):
     return lines, broken
 
 
-def run(now, days, rows, folder=FOLDER, guide_of=ED.load_guide, get=fetch, log=None):
+def run(now, days, rows, folder=FOLDER, guide_of=ED.load_guide, get=fetch, log=None, nights=nights_now):
     if quiet(now):
         print("NO WORK: Sunday from 11am to Monday 00:30, the new week is waiting to go up and nothing is pushed")
         return NOTHING
@@ -134,7 +142,7 @@ def run(now, days, rows, folder=FOLDER, guide_of=ED.load_guide, get=fetch, log=N
             with open(LOG, encoding="utf-8") as f:
                 log = json.load(f)
     days = reach(now) if days is None else days
-    lines, broken = work(rows, now, days, folder, guide_of, get, log)
+    lines, broken = work(rows, now, days, folder, guide_of, get, log, nights)
     for line in lines + broken:
         print(line)
     if lines:
@@ -160,7 +168,7 @@ def selftest():
     def draw(r, checked=None):
         d = os.path.join(tmp, r["id"])
         os.makedirs(d, exist_ok=True)
-        meta = {"id": r["id"], "date": r["date"], "checked": checked or r["checked"], "cards": [{"file": "en-01.png"}]}
+        meta = {"id": r["id"], "date": r["date"], "checked": checked or r["checked"], "from": "these nights", "cards": [{"file": "en-01.png"}]}
         for name, text in (("cards.json", json.dumps(meta)), ("caption.txt", "x"), ("en-01.png", "p"), ("en-01.jpg", "j")):
             with open(os.path.join(d, name), "w", encoding="utf-8") as f:
                 f.write(text)
@@ -173,10 +181,10 @@ def selftest():
     def offline(url):
         raise OSError("no network")
 
-    def ask(r, now=sat, get=web, days=None, log=None, g=guide):
+    def ask(r, now=sat, get=web, days=None, log=None, g=guide, nights="these nights"):
         out = io.StringIO()
         with contextlib.redirect_stdout(out):
-            rc = run(now, days, [r], tmp, lambda name: g, get, log or {})
+            rc = run(now, days, [r], tmp, lambda name: g, get, log or {}, lambda: nights)
         return rc, out.getvalue().strip()
 
     def case(name, got, rc, want=""):
@@ -192,6 +200,12 @@ def selftest():
     case("a check date that hasn't come", ask(row(checked="2027-01-25")), WORK, "hasn't come yet")
     case("not drawn", ask(row("new")), WORK, "draw it: not drawn yet")
     case("drawn from another check", ask(draw(row("old"), "2027-01-10")), WORK, "drawn from the check of 2027-01-10")
+    pinned = draw(row("pinned", kind="week"))
+    case("the pinned guide, no night changed: nothing to do", ask(pinned), NOTHING, "NO WORK")
+    case("a night on the pinned guide changed after it was drawn", ask(pinned, nights="other nights"), WORK, "draw it: a regular night changed")
+    held = {f"pinned:{g}:{c}": {"held": "2027-01-25T08:30:00"} for g in ("en", "es") for c in ("facebook", "instagram")}
+    case("the same when Meta already holds it", ask(pinned, nights="other nights", log=held), WORK, "draw it: a regular night changed")
+    case("another kind of post never asks for the nights", ask(good, nights=None), NOTHING, "NO WORK")
     case("images missing on the site", ask(good, get=lambda u: (404, b"")), WORK, "is not on pvgays.com (HTTP 404)")
     case("images on the site differ", ask(good, get=lambda u: (200, b"other")), WORK, "is not the file here")
     case("the site can't be reached: broken", ask(good, get=offline), BROKEN, "could not be checked")

@@ -6,6 +6,7 @@ date ("until" in data/regular_nights.json) is left to the page, and the flags ar
     event_deck.py draws it through build() for the row of kind "week" in data/big_events_plan.json
 """
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -165,6 +166,19 @@ def build(lang, out, day=None):
     shutil.rmtree(os.path.dirname(src), ignore_errors=True)
     print(f"deck {lang}: {len(cards)} cards, {len(most)} nightly and {sum(map(len, own.values()))} day nights, {len(bad)} cards with layout problems {bad[:3]}")
     return done, bad
+
+
+def made_from():
+    """A short print of what the slides say about the nights. It changes when a night, its hour, its price or who goes does. event_deck.py
+    keeps it with the drawing, and tools/event_ready.py asks for a new drawing when it no longer fits. Writes nothing."""
+    if HERE not in sys.path:
+        sys.path.insert(0, HERE)
+    import every_week as EW
+    import topics as TP
+    en = TP.read_home("en")
+    most, own, _, n, need = TP.Page("en", en, en, lambda s: s or "").weekly_rows(keep=False)
+    said = [[d, e["title"], e["venue"], e["time_label"], e["days"], e["who"], e["cost"]] for d, v in [("most", most), *sorted(own.items())] for e in v]
+    return hashlib.sha1(json.dumps([said, n, need, sorted(map(list, EW.facts("es").values()))], ensure_ascii=False).encode("utf-8")).hexdigest()[:12]
 
 
 def draw(out, day=""):

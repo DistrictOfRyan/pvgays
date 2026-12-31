@@ -821,8 +821,12 @@ def draw(row, out):
         raise Fit(f"the first card does not say that the Spanish starts at slide {at}")
     with open(os.path.join(out, "caption.txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write(text + "\n")
+    known = {"id": row["id"], "kind": row["kind"], "date": row["date"], "checked": row.get("checked")}
+    if row["kind"] == "week":
+        import every_week_deck
+        known["from"] = every_week_deck.made_from()
     with open(os.path.join(out, "cards.json"), "w", encoding="utf-8", newline="\n") as f:
-        json.dump({"id": row["id"], "kind": row["kind"], "date": row["date"], "checked": row.get("checked"), "cards": cards}, f, ensure_ascii=False, indent=1)
+        json.dump(dict(known, cards=cards), f, ensure_ascii=False, indent=1)
     print(f"{row['id']}: {len(cards)} cards ({', '.join(c['file'][:-4] + ' x' + c['scale'] for c in cards)}), "
           f"caption {len(text)} characters -> {out}")
     return 0

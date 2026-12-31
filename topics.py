@@ -526,10 +526,11 @@ class Page:
         first = re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡])", text)[0]
         return first if len(first) <= 170 else ""
 
-    def weekly_rows(self):
-        """(almost every night, {weekday: its own nights}, theatre runs still on after this week, weeks looked at, weeks needed)."""
+    def weekly_rows(self, keep=True):
+        """(almost every night, {weekday: its own nights}, theatre runs still on after this week, weeks looked at, weeks needed).
+        keep=False leaves the history file as it is."""
         raw = json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8"))
-        hist, home, R, says = EW.record(self.start, raw), {e["id"]: e for e in self.week}, RN.Runs(), EW.facts(self.lang)
+        hist, home, R, says = (EW.record if keep else EW.with_week)(self.start, raw), {e["id"]: e for e in self.week}, RN.Runs(), EW.facts(self.lang)
         got, n, need = EW.nights(hist, self.start, raw)
         most, own = EW.split([e for e in got if e["id"] in home], hist, self.start, lambda e: bool(R.dates(e["title"], e["venue"], e["date"])))
 

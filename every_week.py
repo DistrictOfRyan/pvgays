@@ -38,14 +38,19 @@ def rows_of(events):
     return sorted({(date.fromisoformat(e["date"]).weekday(), e["venue"], e["title"]) for e in BL.keep(events) if usable(e)})
 
 
-def record(week, events, path=HISTORY):
-    """Write this week's listings into the history (replacing the same week), oldest weeks dropped. Returns the history."""
+def with_week(week, events, path=HISTORY):
+    """The history with this week's listings in it (replacing the same week), oldest weeks dropped. Writes nothing."""
     try:
         h = json.load(open(path, encoding="utf-8"))
     except (OSError, ValueError):
         h = {}
     h[week] = [list(r) for r in rows_of(events)]
-    h = {k: h[k] for k in sorted(h)[-KEEP:]}
+    return {k: h[k] for k in sorted(h)[-KEEP:]}
+
+
+def record(week, events, path=HISTORY):
+    """Write this week's listings into the history (see with_week). Returns the history."""
+    h = with_week(week, events, path)
     text = "{\n" + ",\n".join(f'{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}' for k, v in h.items()) + "\n}\n"
     if not os.path.exists(path) or open(path, encoding="utf-8").read() != text:
         tmp = path + ".tmp"
