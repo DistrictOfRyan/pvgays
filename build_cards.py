@@ -47,7 +47,7 @@ TITLES = {}  # the Spanish titles the site uses, filled in build() (2026-12-31: 
 
 def ttl(t):
     """A title in this set's language. A proper name stays as it is; a description reads as on the site."""
-    return ESL.title_es(t, TITLES) if ES and t else t
+    return WK.plain_title(ESL.title_es(t, TITLES) if ES else t) if t else t
 
 
 S = {  # the card chrome, by hand in both languages

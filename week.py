@@ -98,6 +98,13 @@ if __name__ == "__main__":
 MONTH_ABBR = [m[:3] for m in MONTHS]
 
 
+def plain_title(s):
+    """A title in the site's own punctuation: a venue's "Varla Jean Merman \u2013 TELE-NO-VARLA" reads "Varla Jean Merman: TELE-NO-VARLA" (2026-12-31)."""
+    s = re.sub(r"(?<=[!?])\s*[\u2013\u2014]\s*|(?<=[!?])\s+-\s+", " ", s or "")
+    s = s if ":" in s else re.sub(r"(?<!\d)\s+[-\u2013\u2014]\s+", ": ", s, count=1)
+    return re.sub(r"(?<!\d)\s+[-\u2013]\s+|\s*\u2014\s*", ", ", s).replace("\u2013", "-")
+
+
 def night_key(t):
     """Order inside one day. A midnight or 2am start is the end of that night, not the morning, as on the site (app.js sortKey)."""
     return "99" if not t else ("3" if t < "06:00" else "1") + t

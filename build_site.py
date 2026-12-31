@@ -110,6 +110,14 @@ def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92, col
             f'<defs><path id="{prefix}b" d="{body}"/>{mask}</defs><path class="pp-string" d="{string}"/>{"".join(flags)}</svg>')
 
 
+def undash(x, keys=("title", "name", "t")):
+    """week.plain_title() on every title the page shows (23 dashes stood on the home page, 2026-12-31). The week's own data keeps the venue's
+    spelling: the translations go by it."""
+    if isinstance(x, dict):
+        return {k: WK.plain_title(v) if k in keys and isinstance(v, str) else undash(v, keys) for k, v in x.items()}
+    return [undash(v, keys) for v in x] if isinstance(x, list) else x
+
+
 def main():
     data = BL.keep(json.loads(rd("data", "pv_master.json")))
     data = [e for e in data if (e.get("until") or "9999") >= datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-6))).date().isoformat()]  # "until" = its last day
@@ -874,10 +882,10 @@ def main():
         for k, v in cp.items():
             html = html.replace(f"%%{k}%%", v)
         html = (html.replace("%%SKYLINE%%", svg)
-                    .replace("%%DATA%%", js(money(data_)))
-                    .replace("%%WEEK%%", js(money(week_, {"price"})))  # app.js labels agenda price tags itself
+                    .replace("%%DATA%%", js(undash(money(data_))))
+                    .replace("%%WEEK%%", js(undash(money(week_, {"price"}))))  # app.js labels agenda price tags itself
                     .replace("%%SOURCES%%", js(sources))
-                    .replace("%%CONFIG%%", js(money(config_, {"price"})))
+                    .replace("%%CONFIG%%", js(undash(money(config_, {"price"}))))
                     .replace("%%APP_JS%%", rd("app.js")))
         left = re.findall(r"%%[A-Z_]+%%", html)
         if left:
