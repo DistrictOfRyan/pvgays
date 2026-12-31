@@ -199,6 +199,212 @@
    "why": "The first town-news post from the plan of 2026-12-30. Wednesday the 6th is Bear Week's."
   },
   {
+   "id": "2027-01-12-community-center",
+   "date": "2027-01-12",
+   "time": "09:00",
+   "event": "town-news",
+   "kind": "town",
+   "guide": "own",
+   "link": {
+    "en": "pvgays.com/every-week",
+    "es": "pvgays.com/es/cada-semana"
+   },
+   "label": {
+    "en": "New in town",
+    "es": "Nuevo en la ciudad"
+   },
+   "title": {
+    "en": "The gay community center nearly doubled",
+    "es": "El centro comunitario gay casi se duplicó"
+   },
+   "sub": {
+    "en": "And your group can ask to use the new rooms.",
+    "es": "Y tu grupo puede pedir las salas nuevas."
+   },
+   "cards": [
+    {
+     "title": {
+      "en": "More room for all of us",
+      "es": "Ahora hay más espacio"
+     },
+     "items": [
+      {
+       "left": {
+        "en": "Where",
+        "es": "Dónde"
+       },
+       "head": {
+        "en": "Morelos 101, Local 7, Centro",
+        "es": "Morelos 101, Local 7, Centro"
+       },
+       "text": {
+        "en": "It took over the old Antropology nightclub next door.",
+        "es": "Se extendió al local de al lado, el antiguo club Antropology."
+       }
+      },
+      {
+       "left": {
+        "en": "When",
+        "es": "Cuándo"
+       },
+       "head": {
+        "en": "Weekdays, 10am to 8pm",
+        "es": "Lunes a viernes, 10am a 8pm"
+       },
+       "text": {
+        "en": "Saturdays, 10am to 4pm.",
+        "es": "Sábados, de 10am a 4pm."
+       }
+      },
+      {
+       "left": {
+        "en": "How much",
+        "es": "Cuánto"
+       },
+       "head": {
+        "en": "The classes are free",
+        "es": "Las clases son gratis"
+       },
+       "text": {
+        "en": "Drawing on Tuesdays at 6:30pm, beginners' English on Wednesdays at 5pm, Spanish on Saturdays at noon.",
+        "es": "Dibujo los martes a las 6:30pm, inglés para principiantes los miércoles a las 5pm, español los sábados a mediodía."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "Does your group need a room?",
+      "es": "¿Tu grupo necesita una sala?"
+     },
+     "items": [
+      {
+       "left": {
+        "en": "What",
+        "es": "Qué"
+       },
+       "head": {
+        "en": "Meeting rooms and a conference room",
+        "es": "Salas de reuniones y de conferencias"
+       },
+       "text": {
+        "en": "Plus a private counseling room and a small kitchen.",
+        "es": "Además, una sala privada para consejería y una cocina pequeña."
+       }
+      },
+      {
+       "left": {
+        "en": "Who",
+        "es": "Quién"
+       },
+       "head": {
+        "en": "Local groups, for a donation",
+        "es": "Grupos locales, a cambio de un donativo"
+       },
+       "text": {
+        "en": "For meetings, workshops and training sessions.",
+        "es": "Para reuniones, talleres y capacitaciones."
+       }
+      },
+      {
+       "left": {
+        "en": "Ask first",
+        "es": "Pregunta"
+       },
+       "head": {
+        "en": "How much, and how to book",
+        "es": "Cuánto, y cómo reservar"
+       },
+       "text": {
+        "en": "We haven't seen either one published. Ask them at vallartagaycc.org.",
+        "es": "No lo hemos visto publicado. Pregúntales en vallartagaycc.org."
+       }
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.instagram.com/p/DhB8C3-iNpd/",
+     "words": "This new space allows us to reach more people",
+     "read": "2026-12-28",
+     "own": true,
+     "ig": "vallartagaycc"
+    },
+    {
+     "url": "https://vallartagaycc.org/contact",
+     "words": "Morelos #101 Local 7 Centro, Puerto Vallarta",
+     "read": "2026-12-30",
+     "own": true
+    },
+    {
+     "url": "https://vallartagaycc.org/contact",
+     "words": "Monday - Friday 10:00am - 8:00pm",
+     "read": "2026-12-30",
+     "own": true
+    },
+    {
+     "url": "https://outandaboutpv.com/vallarta-gay-community-center-expands-to-serve-a-growing-community/",
+     "words": "nearly doubling its footprint",
+     "read": "2026-12-30"
+    },
+    {
+     "url": "https://outandaboutpv.com/vallarta-gay-community-center-expands-to-serve-a-growing-community/",
+     "words": "In exchange for a donation, organizations that may not have permanent facilities of their own will be able to use the center’s spaces",
+     "read": "2026-12-30"
+    },
+    {
+     "url": "https://www.gayguidevallarta.com/calendar/event/10445",
+     "words": "6:30 pm Every Tuesday",
+     "read": "2026-12-30"
+    },
+    {
+     "url": "https://www.instagram.com/p/Dg-uVXZR_-f/",
+     "words": "free beginner drawing classes",
+     "read": "2026-12-28",
+     "own": true,
+     "ig": "vallartagaycc"
+    },
+    {
+     "url": "https://www.gayguidevallarta.com/calendar/event/10623",
+     "words": "5:00 pm Every Wednesday",
+     "read": "2026-12-30"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhBOGGhRk01/",
+     "words": "Todos los miércoles",
+     "read": "2026-12-28",
+     "own": true,
+     "ig": "vallartagaycc"
+    },
+    {
+     "url": "https://www.instagram.com/p/DhWIagJx_dQ/",
+     "words": "every Saturday at 12:00 PM for our Spanish class",
+     "read": "2026-12-30",
+     "own": true,
+     "ig": "vallartagaycc"
+    },
+    {
+     "url": "https://showmepv.com/events/spanish-conversation-class",
+     "words": "No charge!",
+     "read": "2026-12-30"
+    },
+    {
+     "url": "https://outandaboutpv.com/vallarta-gay-community-center-to-expand-into-former-antropology-nightclub-space/",
+     "words": "previously occupied by the gay male strip club venue Antropology Nightclub at Morelos 101",
+     "read": "2026-12-30"
+    }
+   ],
+   "caption": {
+    "en": "The gay community center at Morelos 101 has nearly doubled in size.\nWhat would your group use a room for?\n\nIt took over the old Antropology nightclub next door, and now it has meeting rooms, a conference room and a private counseling room. The center says local groups can use them in exchange for a donation. We haven't seen an amount or a way to book published, so ask them at vallartagaycc.org.\n\nThe classes are free: drawing on Tuesdays at 6:30pm, beginners' English on Wednesdays at 5pm and Spanish on Saturdays at noon.\n\nEvery regular night in town: pvgays.com/every-week",
+    "es": "El centro comunitario gay de Morelos 101 creció casi al doble.\n¿Para qué usaría una sala tu grupo?\n\nSe extendió al antiguo club Antropology, que estaba al lado, y ahora tiene salas de reuniones, una de conferencias y una privada para consejería. El centro dice que los grupos locales pueden usarlas a cambio de un donativo. No hemos visto publicado cuánto ni cómo reservar, así que pregúntales en vallartagaycc.org.\n\nLas clases son gratis: dibujo los martes a las 6:30pm, inglés para principiantes los miércoles a las 5pm y español los sábados a mediodía.\n\nTodas las noches fijas: pvgays.com/es/cada-semana"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "Town news for the week of January 11. Wednesday the 13th is Bear Week's, so it goes on Tuesday."
+  },
+  {
    "id": "2027-01-13-bear-djs",
    "date": "2027-01-13",
    "time": "09:00",
