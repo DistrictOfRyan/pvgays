@@ -12,6 +12,7 @@ from __future__ import annotations
 import glob
 import hashlib
 import html
+import json
 import os
 import re
 import sys
@@ -20,6 +21,7 @@ import unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(HERE, "docs")
 FOLDER = os.path.join(DOCS, "share")
+PLAIN = os.path.join(HERE, "data", "share_plain.json")
 LOOK = "1"  # change it and every card is drawn again
 PARTY = {"bear-week-2027": ("bear-week", "semana-del-oso"), "pride-2027": ("pride",)}  # these two fly their own flags
 SAY = {"en": "Your queer guide to Vallarta", "es": "Tu guía queer de Vallarta"}
@@ -66,11 +68,8 @@ h1{position:absolute;left:62px;top:188px;width:790px;font:400 116px/1.12 Anton,s
             f'<div class="k">{html.escape(SAY[lang])}</div><h1>{html.escape(title)}</h1><div class="u">pvgays.com</div></div><script>{fit}</script></body></html>')
 
 
-def build():
-    want = named()
-    os.makedirs(FOLDER, exist_ok=True)
-    have = set(os.listdir(FOLDER))
-    todo = {k: v for k, v in want.items() if k not in have}
+def draw(todo):
+    """Draw each card. Anything that goes wrong is raised; build() then gives those pages the general picture."""
     if todo:
         import event_deck as ED
         from playwright.sync_api import sync_playwright
@@ -90,10 +89,32 @@ def build():
                     raise RuntimeError(f"the title does not fit its share picture: {title}")
                 g.screenshot(path=os.path.join(FOLDER, k), type="jpeg", quality=82)
             b.close()
+
+
+def build():
+    """A picture must never stop the week's build: a card that can't be drawn is the general picture under the card's name, and the
+    next build tries it again (data/share_plain.json holds which)."""
+    want = named()
+    os.makedirs(FOLDER, exist_ok=True)
+    have = set(os.listdir(FOLDER))
+    again = set(json.load(open(PLAIN, encoding="utf-8"))) if os.path.exists(PLAIN) else set()
+    todo = {k: v for k, v in want.items() if k not in have - again}
+    try:
+        draw(todo)
+        again = set()
+    except Exception as e:
+        again = {k for k in todo if k in again or not os.path.exists(os.path.join(FOLDER, k))}
+        print(f"share cards: {len(again)} not drawn, the general picture stands in until the next build ({str(e).splitlines()[0][:120]})")
+        from PIL import Image
+        for k in again:
+            Image.open(os.path.join(DOCS, "og.png")).convert("RGB").save(os.path.join(FOLDER, k), quality=82)
+    if again or os.path.exists(PLAIN):
+        with open(PLAIN, "w", encoding="utf-8") as f:
+            json.dump(sorted(again), f)
     gone = have - set(want)
     for k in gone:  # cards this file drew for a title that changed
         os.remove(os.path.join(FOLDER, k))
-    print(f"share cards: {len(want)} pages, {len(todo)} drawn, {len(gone)} old ones gone")
+    print(f"share cards: {len(want)} pages, {len(todo) - len(again)} drawn, {len(gone)} old ones gone")
     return check()
 
 

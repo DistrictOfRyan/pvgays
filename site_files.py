@@ -88,8 +88,7 @@ def main():
     print("card thumbnails:", card_thumbs())
     asyncio.run(og_image(len(week), len(hosts)))
     import share_cards
-    if share_cards.build():
-        sys.exit("a page names a share picture that is not there")
+    share_cards.build()  # never stops the week's build; tools/republish.py has the check
     print("site files ->", DOCS, "| url", URL)
 
 
