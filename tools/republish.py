@@ -55,7 +55,7 @@ def rebuild(week, guides=False):
         jobs = [("%s_%s" % (lang or "en", m), ["check_cards.py", m], lang) for m in ("files", "data", "fit", "copy") for lang in ("", "es")]
         jobs += [("picks", ["picks.py", "--check", "--start", week], ""), ("site_check", ["check_v2.py", "week"], ""), ("topics", ["topics.py", "--check"], ""), ("submit", ["submit.py", "--check"], ""),
                  ("season", [os.path.join("tools", "check_season.py")], ""), ("anonymous", [os.path.join("tools", "check_anonymous.py")], ""), ("posts", [os.path.join("tools", "check_posts.py")], ""),
-                 ("sources", ["community_sources.py", "--check"], "")]
+                 ("sources", ["community_sources.py", "--check"], ""), ("menu", ["site_nav.py", "--check"], "")]
         if guides:
             jobs.append(("guides", ["guides.py", "--check"], ""))
         out += list(box.map(lambda j: go(j[0], j[1], log, j[2]), jobs))

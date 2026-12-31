@@ -18,6 +18,7 @@ import blocklist as BL  # noqa: E402  data/blocklist.json, the last guard before
 import picks as PK  # noqa: E402
 import areas as AR  # noqa: E402
 import es as ES  # noqa: E402
+import site_nav as SN  # noqa: E402  the one menu
 SECTIONS = ["Bars & clubs", "Shows, cabaret & live music", "Beaches & pool parties", "Stays & day passes", "On the water",
             "Outdoors & active", "Arts & culture", "Food & brunch", "Wellness", "Women, trans & nonbinary",
             "Community, health & groups", "Charity & fundraisers", "Pride, festivals & big weekends", "Shops & makers"]
@@ -884,7 +885,7 @@ def main():
             raise SystemExit("em dash in page copy")
         return html
 
-    copy.update(SITE_ROOT=URL, LOCALE="en_US", ALT=ES.alternates(URL), LANGSW=ES.switch(False))
+    copy.update(SITE_ROOT=URL, LOCALE="en_US", ALT=ES.alternates(URL), LANGSW=ES.switch(False), TOPNAV=SN.links("en", "week"), JUMP=SN.jump("en", SN.HOME["en"]), NAVCSS=SN.CSS)
     config["lang"] = "en"
     html = page(rd("template.html"), copy, data, [{k: v for k, v in e.items() if k not in ("line_es", "why_es")} for e in week], config)
     open(os.path.join(SITE, "index.html"), "w", encoding="utf-8").write(html)

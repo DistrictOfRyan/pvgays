@@ -24,6 +24,7 @@ import guides as G
 import happy as HH
 import lesbian as LZ
 import runs as RN
+import site_nav as SN  # the one menu
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(HERE, "docs")
@@ -56,7 +57,6 @@ W = {
                built="Eventos {w} de {y}. Se actualiza cada domingo.", nights="{n} eventos"),
 }
 CSS = G.CSS + """
-.topnav a[aria-current="page"]{color:var(--cream);border-bottom:2px solid var(--pink)}
 .doors{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.doors a{font:600 14px/1 var(--sans);color:var(--cream);text-decoration:none;border:1px solid var(--line-2);border-radius:999px;padding:13px 16px;background:var(--surface)}
 .doors a:hover{border-color:var(--pink)}.doors a[aria-current="page"]{background:var(--pink);border-color:var(--pink);color:#fff}
 main{max-width:860px;margin:0 auto;padding:12px var(--gut) 56px}
@@ -580,8 +580,6 @@ class Page:
         T = TOPICS[key]
         url, alt_en, alt_es = SITE + T[lang], SITE + T["en"], SITE + T["es"]
         cur = ' aria-current="page"'
-        nav = "".join(f'<a href="/{t[lang]}"{cur if k == key else ""}>{t["door_" + lang]}</a>' for k, t in TOPICS.items())
-        les = "/lesbian/" if lang == "en" else "/es/lesbianas/"
         home = "/" if lang == "en" else "/es/"
         ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": p["title"], "url": url, "inLanguage": lang, "description": p["desc"], "dateModified": self.cfg["today"],
                "isPartOf": {"@type": "WebSite", "name": "PV Gays", "url": SITE}, "about": {"@type": "Place", "name": "Puerto Vallarta, Jalisco, Mexico"},
@@ -596,10 +594,10 @@ class Page:
         css_head = G.head(lang, p["title"], p["desc"], url, alt_en, alt_es, ld, "website")
         css_head = css_head.replace("../" * G.L[lang]["root_rel"], "/").replace(f"<style>{G.CSS}</style>", f"<style>{CSS}</style>")
         return (css_head + f'<body data-tonight="{L["tonight"]}"><header class="topbar"><div class="wrap"><a class="brand" href="{home}">PV <span class="g">GAYS</span></a>'
-                f'<nav class="topnav" aria-label="{L["more"]}">{nav}<a href="{les}">{L["lesbian"]}</a></nav><nav class="lang" aria-label="Language"><a href="/{T["en"]}" hreflang="en" lang="en"{cur if lang == "en" else ""}>EN</a>'
+                f'{SN.links(lang, SN.TOPIC[key])}<nav class="lang" aria-label="Language"><a href="/{T["en"]}" hreflang="en" lang="en"{cur if lang == "en" else ""}>EN</a>'
                 f'<a href="/{T["es"]}" hreflang="es" lang="es"{cur if lang == "es" else ""}>ES</a></nav></div></header>'
                 f'<section class="hero"><div class="wrap"><p class="eyebrow">{esc(p["eyebrow"])}</p><h1>{esc(p["h1"])} <em>{esc(p["em"])}</em></h1><p class="lede">{esc(p["lede"])}</p>'
-                f'<nav class="doors" aria-label="{L["more"]}">{nav}<a href="{les}">{L["lesbian"]}</a></nav><p class="meta">{esc(L["built"].format(w=self.weekword, y=self.end[:4]))}</p></div></section>'
+                f'<p class="meta">{esc(L["built"].format(w=self.weekword, y=self.end[:4]))}</p></div></section>'
                 f'<main>{p["body"]}<section><h2>{L["faq"]}</h2><div class="faq">{faq}</div></section>{again}</main>{G.footer(lang).replace("../" * G.L[lang]["root_rel"], "/")}<script>{JS}{HIDE}</script></body></html>')
 
 

@@ -15,6 +15,7 @@ from urllib.parse import quote
 
 import guides as G
 import topics as TP
+import site_nav as SN  # the one menu
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ADDRESS = "events@pvgays.com"
@@ -96,14 +97,13 @@ def page(lang):
     url, alt = TP.SITE + PATHS[lang], {k: TP.SITE + p for k, p in PATHS.items()}
     home, cur = "/" if lang == "en" else "/es/", ' aria-current="page"'
     mail = "mailto:%s?subject=%s&amp;body=%s" % (ADDRESS, quote(t["subject"]), quote(t["body"]))
-    nav = "".join(f'<a href="/{x[lang]}">{x["door_" + lang]}</a>' for x in TP.TOPICS.values())
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": t["title"], "url": url, "inLanguage": lang, "description": t["desc"], "isPartOf": {"@type": "WebSite", "name": "PV Gays", "url": TP.SITE}},
           {"@context": "https://schema.org", "@type": "Organization", "name": "PV Gays", "url": TP.SITE, "contactPoint": {"@type": "ContactPoint", "contactType": "event submissions", "email": ADDRESS, "availableLanguage": ["en", "es"]}}]
     head = G.head(lang, t["title"], t["desc"], url, alt["en"], alt["es"], ld, "website").replace("../" * G.L[lang]["root_rel"], "/").replace(f"<style>{G.CSS}</style>", f"<style>{CSS}</style>")
     ways = "".join(f"<li><b>{esc(a)}</b> {esc(b)}</li>" for a, b in t["items"])
     have = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(n)}</a></li>' for n, u in rows)
     para = lambda ps: "".join(f"<p>{esc(p)}</p>" for p in ps)  # noqa: E731
-    return (head + f'<body><header class="topbar"><div class="wrap"><a class="brand" href="{home}">PV <span class="g">GAYS</span></a><nav class="topnav" aria-label="{TP.W[lang]["more"]}">{nav}</nav>'
+    return (head + f'<body><header class="topbar"><div class="wrap"><a class="brand" href="{home}">PV <span class="g">GAYS</span></a>{SN.links(lang, "submit")}'
             f'<nav class="lang" aria-label="Language"><a href="/{PATHS["en"]}" hreflang="en" lang="en"{cur if lang == "en" else ""}>EN</a><a href="/{PATHS["es"]}" hreflang="es" lang="es"{cur if lang == "es" else ""}>ES</a></nav></div></header>'
             f'<section class="hero"><div class="wrap"><p class="eyebrow">{esc(t["eyebrow"])}</p><h1>{esc(t["h1"])} <em>{esc(t["em"])}</em></h1><p class="lede">{esc(t["lede"])}</p></div></section>'
             f'<main><div class="mail"><a class="ad" href="{mail}">{ADDRESS}</a><a class="go" href="{mail}">{esc(t["write"])}</a></div>'

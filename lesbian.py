@@ -17,6 +17,8 @@ import os
 import re
 from datetime import date
 
+import site_nav as SN  # the one menu
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data", "women_pv.json")
 
@@ -38,7 +40,7 @@ U = {
               "the nights, bars, stays and groups made for queer women, what's on this week, and the doors that will "
               "turn you away."),
         stat_week="women's events this week", stat_run="places, nights and groups for women", stat_men="men-only places to skip",
-        nav=[("week", "This week"), ("spots", "Spots"), ("season", "Season"), ("groups", "Groups"), ("menonly", "Men-only")],
+        nav=[("week", "This week"), ("spots", "Bars, nights and stays"), ("season", "Coming up"), ("groups", "Groups"), ("welcome", "Mixed places"), ("menonly", "Men-only places")],
         back="The full week", s_week="This week", s_week_k="Every women's night on this week's calendars, plus what's on at the lesbian-owned bar, {dates}.",
         s_week_none="No women's events on the calendars we read this week. The spots below run all season.",
         s_spots="Made for women", s_spots_k="Run by queer women, or built around a regular women's night.",
@@ -65,7 +67,7 @@ U = {
               "mapa: las noches, bares, hospedajes y grupos hechos para mujeres queer, lo que hay esta semana y las "
               "puertas que no te van a abrir."),
         stat_week="eventos para mujeres esta semana", stat_run="lugares, noches y grupos para mujeres", stat_men="lugares solo para hombres",
-        nav=[("week", "Esta semana"), ("spots", "Lugares"), ("season", "Temporada"), ("groups", "Grupos"), ("menonly", "Solo hombres")],
+        nav=[("week", "Esta semana"), ("spots", "Bares, noches y hospedaje"), ("season", "Lo que viene"), ("groups", "Grupos"), ("welcome", "Lugares mixtos"), ("menonly", "Solo hombres")],
         back="La semana completa", s_week="Esta semana", s_week_k="Cada noche de mujeres en los calendarios de esta semana, más lo que hay en el bar de lesbianas, {dates}.",
         s_week_none="Esta semana no hay eventos para mujeres en los calendarios que leemos. Los lugares de abajo abren toda la temporada.",
         s_spots="Hechos para mujeres", s_spots_k="De mujeres queer, o con una noche fija para mujeres.",
@@ -185,7 +187,7 @@ def men_row(x, L, tr):
 
 CSS = """
 :root{--night:#0b0a0f;--surface:#15131b;--surface-2:#1b1823;--line:#25212d;--line-2:#363140;--cream:#f6efe4;--ink:#d9d2c7;
---muted:#a29aa9;--pink:#FF2D6F;--sun:#FF9A56;--orchid:#D162A4;--display:"Anton","Arial Narrow",Impact,sans-serif;
+--muted:#a29aa9;--pink:#FF2D6F;--sun:#FF9A56;--orchid:#D162A4;--here:#FF9A56;--display:"Anton","Arial Narrow",Impact,sans-serif;
 --serif:"Cormorant Garamond","Iowan Old Style",Georgia,serif;--sans:"Hanken Grotesk","Segoe UI",system-ui,sans-serif;--max:1120px;--gut:28px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--night);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -193,11 +195,7 @@ a{color:inherit;text-decoration:none}
 a:focus-visible{outline:2px solid var(--sun);outline-offset:3px;border-radius:6px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
 .topbar{position:sticky;top:0;z-index:50;background:rgba(11,10,15,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.topbar .wrap{display:flex;align-items:center;gap:28px;height:60px}
 .brand{font:400 22px/1 var(--display);color:var(--cream);white-space:nowrap}.brand .g{color:var(--pink)}
-.topnav{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;flex:1}.topnav::-webkit-scrollbar{display:none}
-.topnav a{font:600 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap;padding:8px 0;border-bottom:2px solid transparent}
-.topnav a:hover{color:var(--cream);border-color:var(--sun)}
 .lang{display:flex;gap:2px;border:1px solid var(--line-2);border-radius:999px;padding:3px;flex:none}
 .lang a{font:700 11px/1 var(--sans);letter-spacing:.14em;color:var(--muted);padding:6px 9px;border-radius:999px}
 .lang a[aria-current="page"]{background:var(--sun);color:#1a0f08}
@@ -252,7 +250,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font:500 14px/1.6 va
 footer a{color:var(--cream);text-decoration:underline;text-underline-offset:3px}
 .back{display:inline-flex;gap:8px;align-items:center;margin-top:30px;font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cream);border:1px solid var(--line-2);border-radius:999px;padding:12px 16px}
 .back:hover{border-color:var(--sun)}
-@media (max-width:700px){:root{--gut:18px}.topnav{gap:16px;min-width:0}.lang{margin-left:auto}.stats{grid-template-columns:1fr}.stats a{display:flex;align-items:baseline;gap:14px}.stats b{font-size:44px}
+@media (max-width:700px){:root{--gut:18px}.stats{grid-template-columns:1fr}.stats a{display:flex;align-items:baseline;gap:14px}.stats b{font-size:44px}
 .ev,.ev.has-th{grid-template-columns:1fr;gap:8px}.ev .th{order:-1}.ev .th img{width:100%;height:150px}.ev .when{display:flex;gap:10px;align-items:baseline}.ev .when span{display:inline}.papel-top{height:84px}}
 """
 
@@ -292,20 +290,19 @@ def page(lang, week, W, master, dates, tr, papel, site_url, checked):
                          "hasPart": [ld_event(e, url, site_url) for e in rows]}, ensure_ascii=False)
     sec = lambda sid, h, k, body: (f'<section id="{sid}"><div class="wrap"><div class="sh"><h2>{h}</h2></div>'
                                    f'<p class="kick">{k}</p>{body}</div></section>') if body else ""
-    nav = "".join(f'<a href="#{a}">{b}</a>' for a, b in L["nav"])
     langsw = (f'<nav class="lang" aria-label="Language"><a href="{"./" if lang == "en" else L["other"]}" hreflang="en" lang="en"'
               f'{" aria-current=\"page\"" if lang == "en" else ""}>EN</a><a href="{"./" if lang == "es" else L["other"]}" hreflang="es" '
               f'lang="es"{" aria-current=\"page\"" if lang == "es" else ""}>ES</a></nav>')
     body = (
         f'<header class="topbar"><div class="wrap"><a class="brand" href="{L["root"]}">PV <span class="g">GAYS</span></a>'
-        f'<nav class="topnav" aria-label="Sections">{nav}</nav>{langsw}</div></header>'
+        f'{SN.links(lang, "women")}{langsw}</div></header>'
         f'<div class="papel-top" aria-hidden="true">{papel}</div>'
         f'<section class="hero" style="border-top:0"><div class="wrap"><p class="eyebrow">{L["eyebrow"]}</p>'
         f'<h1>{L["h1a"]}<br><em>{L["h1b"]}</em></h1><p class="lede">{L["lede"]}</p>'
         f'<div class="stats"><a href="#week"><b>{c["n_week"]}</b><span>{L["stat_week"]}</span></a>'
         f'<a href="#spots"><b>{c["n_spots"]}</b><span>{L["stat_run"]}</span></a>'
         f'<a href="#menonly"><b>{c["n_men"]}</b><span>{L["stat_men"]}</span></a></div>'
-        + (f'<p class="insight">{esc(ins)}</p>' if ins else "") + "</div></section>"
+        + (f'<p class="insight">{esc(ins)}</p>' if ins else "") + "%%JUMP%%</div></section>"
         + sec("week", L["s_week"], L["s_week_k"].format(dates=dates),
               f'<ul class="events">{"".join(event_row(e, L, tr) for e in rows)}</ul>' if rows else f'<p class="none">{L["s_week_none"]}</p>')
         + sec("spots", L["s_spots"], L["s_spots_k"], (f'<div class="grid">{"".join(card(x, L, tr) for x in active("spots"))}</div>' if active("spots") else ""))
@@ -315,6 +312,7 @@ def page(lang, week, W, master, dates, tr, papel, site_url, checked):
         + sec("menonly", L["s_men"], L["s_men_k"], (f'<ul class="men">{"".join(men_row(x, L, tr) for x in W.get("men_only", []))}</ul>'
                                                     f'<p class="checked">{L["checked"].format(d=checked)}</p>' if W.get("men_only") else ""))
         + f'<footer><div class="wrap">{L["foot"]} <a href="{L["root"] + ("" if lang == "en" else "es/")}">{L["back"]}</a></div></footer>')
+    body = body.replace("%%JUMP%%", SN.jump(lang, [(a, b) for a, b in L["nav"] if f'<section id="{a}">' in body]))
     desc = L["desc"].format(dates=dates, **c)
     return (f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8">' + GA4 +
             f'<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">'
@@ -329,7 +327,7 @@ def page(lang, week, W, master, dates, tr, papel, site_url, checked):
             f'<script type="application/ld+json">{jsonld}</script>'
             '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
             '<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">'
-            f"<style>{CSS}</style></head><body>{body}</body></html>")
+            f"<style>{CSS}</style><style>{SN.CSS}</style></head><body>{body}</body></html>")
 
 
 def build(week, master, site_url, papel_fn, log=print):

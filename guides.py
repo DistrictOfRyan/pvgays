@@ -13,6 +13,8 @@ import html
 import json
 import os
 import re
+
+import site_nav as SN  # the one menu
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -53,9 +55,6 @@ a:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:6
 .topbar{position:sticky;top:0;z-index:50;background:rgba(11,10,15,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .topbar .wrap{display:flex;align-items:center;gap:24px;height:60px}
 .brand{font:400 22px/1 var(--display);color:var(--cream);white-space:nowrap;text-decoration:none}.brand .g{color:var(--pink)}
-.topnav{display:flex;gap:22px;flex:1;overflow-x:auto;scrollbar-width:none}.topnav::-webkit-scrollbar{display:none}
-.topnav a{font:600 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap;padding:8px 0;text-decoration:none}
-.topnav a:hover{color:var(--cream)}
 .lang{display:flex;gap:2px;border:1px solid var(--line-2);border-radius:999px;padding:3px;flex:none}
 .lang a{font:700 11px/1 var(--sans);letter-spacing:.14em;color:var(--muted);padding:6px 9px;border-radius:999px;text-decoration:none}
 .lang a[aria-current="page"]{background:var(--pink);color:#fff}
@@ -89,7 +88,7 @@ article ul{margin:0 0 18px 0;padding-left:20px}article li{margin:0 0 8px}
 .card:hover{border-color:var(--pink)}.card b{display:block;font:400 26px/1.05 var(--display);color:var(--cream);text-transform:uppercase;margin-bottom:10px}
 .card span{font:500 15px/1.5 var(--sans);color:var(--ink)}.card small{display:block;margin-top:12px;color:var(--muted);font-size:13px}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--muted)}footer a{color:var(--cream)}
-@media (max-width:640px){:root{--gut:18px}.tbl td:first-child{white-space:normal}.topnav{display:none}}
+@media (max-width:640px){:root{--gut:18px}.tbl td:first-child{white-space:normal}}
 """
 
 LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+|/[^)\s]*)\)")
@@ -184,16 +183,14 @@ def head(lang, title, desc, url, alt_en, alt_es, jsonld, og_type="article"):
             + "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
             + '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
             '<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">'
-            f"<style>{CSS}</style></head>")
+            f"<style>{CSS}</style><style>{SN.CSS}</style></head>")
 
 
 def topbar(lang, here_en, here_es):
     root = "../" * L[lang]["root_rel"]
-    nav = (f'<a href="{root}{L[lang]["home"]}">{L[lang]["back"]}</a>'
-           f'<a href="{root}{L[lang]["base"]}">{L[lang]["all"]}</a>')
     cur = ' aria-current="page"'
     return (f'<header class="topbar"><div class="wrap"><a class="brand" href="{root}{L[lang]["home"]}">PV <span class="g">GAYS</span></a>'
-            f'<nav class="topnav" aria-label="Guides">{nav}</nav>'
+            f'{SN.links(lang, "guides")}'
             f'<nav class="lang" aria-label="Language"><a href="{root}{here_en}" hreflang="en" lang="en"{cur if lang == "en" else ""}>EN</a>'
             f'<a href="{root}{here_es}" hreflang="es" lang="es"{cur if lang == "es" else ""}>ES</a></nav></div></header>')
 
