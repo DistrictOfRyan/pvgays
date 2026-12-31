@@ -158,6 +158,26 @@ def bar_venues():
     return {key("", r["name"])[1] for r in m if r.get("kind") in ("venue", "business") and r.get("category") == "Bars & clubs"}
 
 
+# What sort of evening it is (2026-12-31, the owner: "it looks like we're still just posting bar events").
+THEATER = re.compile(r"act2|palm cabaret|coco cabaret|tryst|teatro|vidanta|black mirror|incanto", re.I)
+NOT_A_BAR_NIGHT = re.compile(r"dungeons|\bdnd\b|board games?|juegos de mesa|pickleball|movie|cine\b|film|chess|ajedrez|garden club|whale|ballena|market|mercado|art ?walk", re.I)
+POOLSIDE = re.compile(r"pool|beach|mantamar|mangos|la palapa|alberca|playa", re.I)
+
+
+def outing(e) -> str:
+    """bar: a bar or club night. party: DJs by a pool or on a beach. show: cabaret, concert, theater. out: everything else."""
+    c, t = e["category"], f"{e['title']} {e['venue']}"
+    if NOT_A_BAR_NIGHT.search(e["title"]) or c in ("classes", "fitness", "tour", "food", "community", "charity", "trans") or "jet's" in t.lower():
+        return "out"
+    if c == "pool" or c in ("party", "bear", "holiday") and POOLSIDE.search(t):
+        return "party"
+    if c == "cabaret" or c in ("drag", "arts", "music") and THEATER.search(e["venue"]):
+        return "show"
+    if c == "arts" or c == "music" and re.search(r"isla cuale|botanical|malecon|centro|parque|plaza", e["venue"], re.I):
+        return "out"
+    return "show" if c == "music" and not re.search(r"\bdj\b", t, re.I) else "bar"
+
+
 class Judge:
     def __init__(self, events, seen=None, ahead=None, season=None, checks=None, bars=None, runs=None):
         import runs as RUNS
