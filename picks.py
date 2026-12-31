@@ -265,6 +265,18 @@ def specials(p, events, J, first=None):
     return [(e, {"id": e["id"]}) for e in choose(candidates(events, J, start, first), J, past_specials(start))]
 
 
+def next_up(five, events, J, start, n=30):
+    """The specials after the five, best first: the home page's list takes them in as the five pass (2026-12-30: on Saturday at
+    noon it had one row left, and that night's one-night show wasn't it)."""
+    out = [e for e, _ in five]
+    for e in candidates(events, J, start):
+        if len(out) >= len(five) + n:
+            break
+        if not any(SP.same(SP.key(e["title"], e["venue"]), SP.key(o["title"], o["venue"])) for o in out) and sum(venue_of(o) == venue_of(e) for o in out) < PER_VENUE + 1:
+            out.append(e)
+    return out[len(five):]
+
+
 def short_name(title):
     return re.split(r"\s*(?::|\||\u2013|-|,| starring | with )\s*", title)[0].strip()
 

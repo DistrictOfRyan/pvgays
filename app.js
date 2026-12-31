@@ -466,8 +466,12 @@
   const clock = (label) => ({ midnight: t("midnight", "12 noche"), noon: t("noon", "mediodía") })[String(label || "").toLowerCase()] || label || "";
   function specials() {
     const box = $("#specials"); if (!box) return;
-    const rows = (CONFIG.specials || []).map((x) => ({ x, e: wById[x.id] })).filter((r) => r.e && r.e.date >= T_NOW)
-      .sort((a, b) => a.e.date.localeCompare(b.e.date) || sortKey(a.e.start_time).localeCompare(sortKey(b.e.start_time)));
+    // the five, best first; when one has begun (45 minutes ago, as below) the next best steps in, so Saturday isn't left with one row
+    // a show at midnight or 1 ends that day's night; a party at 3 or 4 starts that morning
+    const cut = PVT().getTime() - 45 * 6e4;
+    const at = (e) => { const m = startMin(e); return parseISO(e.date).getTime() + (m == null ? 1439 : m >= 1560 ? m - 1440 : m) * 6e4; };
+    const rows = [...(CONFIG.specials || []), ...(CONFIG.specials_next || []).map((id) => ({ id }))].map((x) => ({ x, e: wById[x.id] }))
+      .filter((r) => r.e && at(r.e) >= cut).slice(0, 5).sort((a, b) => at(a.e) - at(b.e));
     if (!rows.length) { box.innerHTML = ""; box.style.minHeight = 0; return; }
     box.innerHTML = `<div class="tn ff"><div class="tn-h"><b>${t("Special this week", "Lo especial de la semana")}</b></div><ul class="el sp">${rows.map(({ x, e }) => {
       const d = parseISO(e.date), name = ES ? nameOf(e) : x.t || nameOf(e);
