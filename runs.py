@@ -203,6 +203,14 @@ class Runs:
             self.by.setdefault(v, []).append((SP.fold(s["title"]), SP.key(s["title"], s["venue"]), s["dates"]))
             self.end[v] = max(self.end.get(v, ""), s["dates"][-1])
 
+    def elsewhere(self, title: str, venue: str) -> list:
+        """The same show's dates on another stage we read. 2026-12-31: Beyond the Sea played The Palm on December 28 and opens at
+        Act2PV on January 9, so to a local that Saturday is no opening. One title must hold every word of the other: two shows by
+        one singer are two shows."""
+        k = self.SP.key(title, venue)
+        return sorted({d for v, rows in self.by.items() if v != k[1] for _, kk, ds in rows for d in ds
+                       if min(len(k[0]), len(kk[0])) >= 2 and (k[0] <= kk[0] or kk[0] <= k[0])})
+
     def covers(self, venue: str) -> bool:
         return self.SP.key("", venue)[1] in self.by
 
@@ -258,7 +266,9 @@ class Runs:
             kind = "closing soon"
         else:
             kind = "running"
-        return dict(out, kind=kind)
+        other = self.elsewhere(title, venue)
+        moved = other and {"one night": True, "opening night": other[0] < ds[0], "opening week": other[0] < ds[0], "last night": other[-1] > ds[-1]}.get(kind)
+        return dict(out, kind=kind, **({"moved": True} if moved else {}))
 
 
 # The tag printed on a card: what a person who lives here can't see next week. Regular shows get no tag at all.
@@ -275,6 +285,9 @@ def tag(m: dict | None, lang="en") -> str:
         return f"{m['n']} nights only" if en else f"Solo {m['n']} noches"
     if m["kind"] in ("last week", "closing soon"):
         return f"Closes {MON_EN[d.month - 1]} {d.day}" if en else f"Termina el {d.day} de {MON_ES[d.month - 1]}"
+    if m.get("moved"):
+        return {"one night": ("One night here", "Aqu\u00ed, solo una noche"), "opening night": ("First night here", "Primera noche aqu\u00ed"),
+                "opening week": ("First week here", "Primera semana aqu\u00ed"), "last night": ("Last date here", "\u00daltima fecha aqu\u00ed")}[m["kind"]][0 if en else 1]
     return {"one night": ("One night only", "Solo una noche"), "opening night": ("Opening night", "Noche de estreno"),
             "opening week": ("Opening week", "Semana de estreno"), "last night": ("Last date on sale", "\u00daltima fecha a la venta"),
             "once a month": ("Once a month", "Una vez al mes")}.get(m["kind"], ("", ""))[0 if en else 1]
@@ -320,9 +333,18 @@ def selftest() -> int:
     if (tag(m), tag(m, "es"), tag(R.moment("Humans: Bodies Within", "Coco Cabaret", "2026-12-30"), "es"), tag(R.moment("Humans: Bodies Within", "Coco Cabaret", "2026-12-09"))) != \
             ("Closes Jan 11", "Termina el 11 de ene", "\u00daltima fecha a la venta", ""):
         bad.append(("tags", tag(m), tag(m, "es"), ""))
+    # Beyond the Sea moved house; two shows by one band did not.
+    two = Runs({"shows": [{"venue": "The Palm Cabaret and Bar", "title": "Sol Rose in Beyond the Sea\u2026 and Beyond!", "dates": ["2026-12-28"]},
+                          {"venue": "Act2PV", "title": "BEYOND THE SEA AND BEYOND", "dates": wk("2027-01-09", 4)},
+                          {"venue": "The Palm Cabaret and Bar", "title": "Circoncierto by Tromba Vetusta", "dates": wk("2026-11-14", 13)},
+                          {"venue": "Coco Cabaret", "title": "ODA by Tromba Vetusta", "dates": wk("2026-12-10", 8)}]})
+    got = [tag(two.moment(t, v, d), l) for t, v, d, l in (("Beyond The Sea..and Beyond", "Act2PV", "2027-01-09", "en"), ("Beyond The Sea..and Beyond", "Act2PV", "2027-01-09", "es"),
+                                                          ("Sol Rose in Beyond the Sea", "The Palm Cabaret and Bar", "2026-12-28", "en"), ("ODA by Tromba Vetusta", "Coco Cabaret", "2026-12-10", "en"))]
+    if got != ["First night here", "Primera noche aqu\u00ed", "One night here", "Opening night"]:
+        bad.append(("moved house", got, "", ""))
     for b in bad:
         print("WRONG", b)
-    print(f"runs selftest: {len(cases) + len(offs) + 3 - len(bad)} of {len(cases) + len(offs) + 3} right")
+    print(f"runs selftest: {len(cases) + len(offs) + 4 - len(bad)} of {len(cases) + len(offs) + 4} right")
     return 1 if bad else 0
 
 

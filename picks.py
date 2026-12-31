@@ -284,7 +284,7 @@ def short_name(title):
 def hook(e, J, title=None):
     """The first frame and the cover: the best one by name, what is happening to it, and the day."""
     title, tag, d = title or e["title"], J.tag(e), WEEK.dt.date.fromisoformat(e["date"]).weekday()
-    verb = {"Opening night": "opens", "Last date on sale": "last date"}.get(tag, "only")
+    verb = {"Opening night": "opens", "First night here": "opens", "Last date on sale": "last date", "Last date here": "last date"}.get(tag, "only")
     return {"hook": [short_name(title), verb, DAY_EN[d]], "hook_es": "%s: %s, %s" % (J.tag(e, "es"), title, DAY_ES[d])}
 
 
@@ -303,7 +303,7 @@ def block_for(events, J, start):
 
 # What a hook may say about an item besides its own name: only what its label and its day already say.
 HOOK_WORDS = {"Opening night": "opens opening night", "Opening week": "opens opening week", "Last date on sale": "last date",
-              "One night only": "one night only", "Once a month": "once a month only"}
+              "One night only": "one night only", "Once a month": "once a month only", "First night here": "opens first night here"}
 HOOK_SMALL = set("the a an at in is on of and with s only".split())
 
 
