@@ -43,8 +43,8 @@ def stands(words, page):
 def instagram(handles):
     """{address: caption, or bio for the profile's own address} for the last hundred posts of each account."""
     import burly as B
-    if not os.environ.get("TULSAGAYS_PAGE_ACCESS_TOKEN") or not os.environ.get("IG_LOOKUP_ACCOUNT_ID"):
-        print("  Instagram not read: no token in the environment")
+    if not all(B.creds()):
+        print("  Instagram not read: no key (social/set_page_token.py makes one)")
         return {}
     out = {}
 

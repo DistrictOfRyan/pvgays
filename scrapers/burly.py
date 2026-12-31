@@ -20,9 +20,9 @@ build agent reading each slide and writing data/burly/<monday>.txt in the format
 existing files use. Nothing here invents a row: a week without a transcription simply
 adds nothing.
 
-Credentials come from the environment only: TULSAGAYS_PAGE_ACCESS_TOKEN (a page token
-that can call business_discovery) and IG_LOOKUP_ACCOUNT_ID (the Instagram business
-account that makes the call).
+Credentials: this page's own key from the git-ignored .env (social/set_page_token.py writes it), looked for in this
+folder and in the main one a worktree belongs to. Without that file the environment is used: TULSAGAYS_PAGE_ACCESS_TOKEN (a
+page token that can call business_discovery) and IG_LOOKUP_ACCOUNT_ID (the Instagram business account that makes the call).
 """
 import datetime as dt
 import glob
@@ -240,11 +240,43 @@ def _note_usage(headers):
         pass
 
 
+_CREDS = []
+
+
+def own_key(root=ROOT):
+    """The page's own key from the .env of this folder, or of the main folder this one is a worktree of. "" when there is none."""
+    main = [os.path.dirname(open(os.path.join(root, ".git"), encoding="utf-8").read().split("gitdir:", 1)[1].strip().split("/worktrees/")[0])
+            ] if os.path.isfile(os.path.join(root, ".git")) else []
+    for folder in [root] + main:
+        p = os.path.join(folder, ".env")
+        if os.path.exists(p):
+            m = re.search(r"(?m)^PVGAYS_PAGE_ACCESS_TOKEN=[\"']?([^\s\"']+)", open(p, encoding="utf-8").read())
+            if m:
+                return m.group(1)
+    return ""
+
+
+def creds():
+    """(key, Instagram account that asks). The file comes before the environment: it holds the newest key, while a program that has been
+    open for days still carries the one it started with (2026-12-31: a dead key in the environment, the new one in the file)."""
+    if not _CREDS:
+        tok, ig = own_key(), ""
+        if tok:
+            try:
+                u = "https://graph.facebook.com/v21.0/me?fields=instagram_business_account&access_token=" + tok
+                ig = json.loads(urllib.request.urlopen(u, timeout=30).read())["instagram_business_account"]["id"]
+            except Exception as ex:  # noqa: BLE001
+                print("  the page's own key does not answer (%s), trying the environment" % type(ex).__name__)
+                tok = ""
+        _CREDS.append((tok, ig) if tok else (os.environ.get("TULSAGAYS_PAGE_ACCESS_TOKEN", ""), os.environ.get("IG_LOOKUP_ACCOUNT_ID", "")))
+    return _CREDS[0]
+
+
 def graph(fields, ident=None):
-    tok = os.environ.get("TULSAGAYS_PAGE_ACCESS_TOKEN", "")
-    ig = ident or os.environ.get("IG_LOOKUP_ACCOUNT_ID", "")
+    tok, ig = creds()
+    ig = ident or ig
     if not tok or not ig:
-        raise SystemExit("set TULSAGAYS_PAGE_ACCESS_TOKEN and IG_LOOKUP_ACCOUNT_ID")
+        raise SystemExit("no Instagram key: run social/set_page_token.py, or set TULSAGAYS_PAGE_ACCESS_TOKEN and IG_LOOKUP_ACCOUNT_ID")
     # Meta throttles on whichever meter fills first. Calls that read several accounts at once (field aliases) fill
     # total_time long before call_count: on 2026-12-16 a run stopped at call_count 33% with total_time at 100%.
     used = max(int(APP_USAGE.get(k) or 0) for k in ("call_count", "total_time", "total_cputime"))
