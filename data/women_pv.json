@@ -1,136 +1,611 @@
 {
- "checked": "2026-12-11",
- "note": "Every entry re-opened on 2026-12-11 and its quote found on the page (scratchpad lz_verify.py). Left out because no 2026 source confirmed them: Her Thursday at Elixir, OCULTO, Whiskey Kitchen girls' night, ONO, Diana's Tours, Pink & Proud, Girls Just Wanna Have Fun 2026. Left off the men-only list because no page says so: Acqua Spa, Bearadise, Flamboyant Ventures, Vaqueros, Piñata PV. Apaches has been gay-owned since 2016 (Out x Out), so it is not called lesbian-owned.",
- "spots": [
+ "checked": "2026-12-30",
+ "note": "Read again at every source on 2026-12-30. Elixir is no longer listed as lesbian-owned: Out & About PV, Sept 14, 2026, says Terry McMahan and Rob Pearson took over in July, and its own Instagram now says 'Where the boys go. Where everyone belongs.' Left out because no 2026 page confirms them: Her Thursday at Elixir, OCULTO, ONO, Diana's Tours, L.O.C.A., Girls Just Wanna Have Fun. Left out of women on stage because no page says who the performer is: Waleska (Madonna), Maru Prado (Gaga), Mariana Vigueras (Celine Dion), the Janis Joplin concert, Bobbi Goddard, Vancie Vega. A performer's private life is never stated here beyond what she told a magazine herself.",
+ "weekly": [
   {
-   "name": "Noche de Lenchas",
-   "kind": "night",
-   "women_focus": "women_night",
-   "status": "active",
-   "when": "Last Friday of every month. In December it is the posada on Friday, Dec 18 at Pez Luna.",
-   "where": "La Terraza 122, Versalles",
-   "what": "Monthly lesbian party with local talent, DJs and drag. It welcomes lesbian women, trans men and nonbinary people and draws 40 to 50 a night.",
-   "sources": [
-    {
-     "url": "https://outandaboutpv.com/photos-noche-de-lenchas-lesbian-fiesta-celebrates-pride-edition/",
-     "date": "2026-06-27",
-     "quote": "The gathering welcomes lesbian women, trans men and non-binary individuals the last Friday of each month and typically draws 40 to 50 people."
-    },
-    {
-     "url": "https://outandaboutpv.com/noche-de-lenchas-celebrates-its-first-anniversary-by-honoring-women-w",
-     "date": "2026-09-06",
-     "quote": "Its regular events take place on the last Friday of every month at La Terraza 122, in the Versalles neighborhood"
-    },
-    {
-     "url": "https://www.gayguidevallarta.com/calendar/event/10319",
-     "date": "2026-12",
-     "quote": "a special edition replacing the usual monthly gathering"
-    }
-   ]
-  },
-  {
-   "name": "Elixir Mixology Bar",
-   "kind": "venue",
-   "women_focus": "lesbian_owned",
-   "status": "active",
-   "aliases": [
-    "Elixir"
-   ],
-   "when": "",
-   "where": "Basilio Badillo 419, Zona Romántica",
-   "what": "Craft cocktail bar on Basilio Badillo, built for queer women and for everyone else.",
-   "sources": [
-    {
-     "url": "https://outxout.com/venue/elixirmixologybarpuertovallarta",
-     "date": "2026",
-     "quote": "Lesbian-owned craft cocktail bar on Basilio Badillo, built for queer women and everyone else."
-    }
-   ]
-  },
-  {
-   "name": "Women's Wednesday at Opal Bar PV",
-   "kind": "night",
-   "women_focus": "women_night",
-   "status": "active",
-   "when": "Wednesdays from 5pm, 2-for-1 until 9",
-   "where": "Opal Bar PV, Zona Romántica",
-   "what": "A weekly women's night with 2-for-1 drinks. In November, a women's weekend took over Opal for a Saturday it called a safe space for women of all identities.",
+   "name": "PV Lesbian Social Club",
+   "wd": 3,
+   "start": "17:30",
+   "time": "5:30 to 8pm",
+   "time_es": "5:30 a 8pm",
+   "venue": "Signature Lounge",
+   "address": "Púlpito 180",
+   "for": "women",
+   "burly": "lesbian social club",
+   "match": "lesbian social club",
+   "what": "A weekly happy hour for queer women, and the easiest first night out if you came to town alone. The lounge pours selected drinks at half price until 8.",
+   "what_es": "La hora feliz semanal de las mujeres queer, y la salida más fácil si llegaste sola a la ciudad. El lounge tiene bebidas seleccionadas a mitad de precio hasta las 8.",
    "sources": [
     {
      "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
      "date": "2026-12",
-     "quote": "Women's Wednesday BOGO until 9 & BurritoX Ladies Special (Burly Bottom Designs' weekly gay guide, weeks of Dec 2 and Dec 9)"
+     "quote": "5:30-8PM, Signature Lounge at Pinnacle: PV Lesbian Social Club"
     },
     {
-     "url": "https://casaterzapv.com/en/soulyalma",
-     "date": "2026-11",
-     "quote": "A safe space for women of all identities."
+     "url": "https://pinnacleresortspv.com/bars/",
+     "date": "2026-12",
+     "quote": "SIGNATURE LOUNGE 4PM - 8PM"
     }
    ]
   },
   {
-   "name": "Casa Terza",
-   "kind": "stay",
-   "women_focus": "women_stay",
-   "status": "active",
-   "when": "Year-round",
-   "where": "Puerto Vallarta",
-   "what": "Boutique hotel that celebrates lesbian, queer and trans travelers and women, and runs women's events, including a weekend with a night at Opal Bar.",
+   "name": "Girls' Night at Whiskey Kitchen",
+   "name_es": "Girls' Night en Whiskey Kitchen",
+   "wd": 3,
+   "start": "20:00",
+   "time": "8pm",
+   "time_es": "8pm",
+   "venue": "Whiskey Kitchen",
+   "address": "Insurgentes 108",
+   "for": "women",
+   "ahead": "acoustic duo",
+   "match": "acoustic duo",
+   "what": "Jordan & Dashs play soft rock, from Stevie Nicks to Sinatra, and the first drink is on the house.",
+   "what_es": "Jordan & Dashs tocan rock suave, de Stevie Nicks a Sinatra, y el primer trago va por la casa.",
    "sources": [
     {
-     "url": "https://casaterzapv.com/en",
-     "date": "2026",
-     "quote": "Celebrating Lesbian, Queer, and Trans Folks, Women, Black, Indigenous, and POC travelers"
+     "url": "https://www.gayguidevallarta.com/calendar/event/11521",
+     "date": "2026-12",
+     "quote": "during Thursday Girls' Night at Sunshine & Whiskey Kitchen, complete with a complimentary welcome drink"
     }
    ]
   },
   {
-   "name": "Casa Tranquila Bucerías",
-   "kind": "stay",
-   "women_focus": "lesbian_owned",
-   "status": "active",
-   "when": "Year-round",
-   "where": "Bucerías, Nayarit",
-   "what": "Lesbian-owned guesthouse with six self-catering studios and one-bedrooms, plus a used bookstore and a café. Your hosts are Joann and Patricia.",
+   "name": "The Thursday Pour with Kim Archer",
+   "name_es": "The Thursday Pour con Kim Archer",
+   "wd": 3,
+   "start": "21:00",
+   "time": "9 to 11pm",
+   "time_es": "9 a 11pm",
+   "venue": "Opal Bar PV",
+   "address": "Ignacio L. Vallarta 230",
+   "from": "2027-01-07",
+   "price": "No cover",
+   "price_es": "Sin cover",
+   "for": "stage",
+   "ahead": "thursday pour",
+   "match": "thursday pour",
+   "what": "Kim Archer's late set with guitarist Dashs Robles, in the lounge across from Paco's Ranch.",
+   "what_es": "El set nocturno de Kim Archer con el guitarrista Dashs Robles, en el lounge frente a Paco's Ranch.",
    "sources": [
     {
-     "url": "https://www.gaymexicomap.com/en/bucerias/casa-tranquila-bucerias/",
-     "date": "2026-03",
-     "quote": "Lesbian owned guesthouse with 6 self catering studio and 1 bedroom units and a used bookstore and café onsite. Your hosts are Joann and Patricia."
+     "url": "https://www.kimarcherband.com/shows",
+     "date": "2026-12",
+     "quote": "The Thursday Pour at Opal Bar PV with Kim Archer & Dashs Robles"
+    }
+   ]
+  },
+  {
+   "name": "Women's Wednesday at Opal Bar",
+   "name_es": "Women's Wednesday en Opal Bar",
+   "wd": 2,
+   "start": "17:00",
+   "time": "From 5pm",
+   "time_es": "Desde las 5pm",
+   "venue": "Opal Bar PV",
+   "address": "Ignacio L. Vallarta 230",
+   "for": "women",
+   "burly": "women'?s wednesday",
+   "match": "women'?s wednesday",
+   "what": "Women's night at the cocktail lounge, two-for-one until 9.",
+   "what_es": "Noche de mujeres en el lounge de cocteles, con 2x1 hasta las 9.",
+   "sources": [
+    {
+     "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+     "date": "2026-12",
+     "quote": "5PM, Opal Bar PV: Women's Wednesday BOGO until 9 & BurritoX Ladies Special"
     }
    ]
   }
  ],
- "groups": [
+ "callout": {
+  "needs": [
+   "PV Lesbian Social Club",
+   "Girls' Night at Whiskey Kitchen",
+   "The Thursday Pour with Kim Archer"
+  ],
+  "title": "Pick Thursday",
+  "title_es": "El jueves es el bueno",
+  "text": "One free night in town? Make it a Thursday. The PV Lesbian Social Club meets at 5:30 at Signature Lounge, Girls' Night starts at 8 at Whiskey Kitchen, and Kim Archer plays Opal Bar at 9{since}.",
+  "text_es": "¿Solo tienes una noche libre? Que sea jueves. El PV Lesbian Social Club se reúne a las 5:30 en Signature Lounge, la Girls' Night empieza a las 8 en Whiskey Kitchen y Kim Archer toca en Opal Bar a las 9{since}."
+ },
+ "monthly": [
   {
-   "name": "PV Lesbian Social Club",
-   "kind": "group",
-   "women_focus": "women_group",
-   "status": "active",
-   "when": "Thursdays, 5:30 to 8pm",
-   "where": "Signature Lounge at Pinnacle",
-   "what": "A weekly happy hour for queer women, and the easiest first night out if you came to town alone.",
+   "name": "Noche de Lenchas",
+   "nth": -1,
+   "dow": 4,
+   "start": "20:00",
+   "time": "8pm",
+   "time_es": "8pm",
+   "venue": "La Terraza 122",
+   "address": "Rafael Osuna 122-D, Versalles",
+   "for": "women",
+   "price": "MX$80, or MX$140 for two",
+   "price_es": "MX$80, o MX$140 por dos",
+   "when": "Last Friday of the month",
+   "when_es": "Último viernes del mes",
+   "skip": [],
+   "what": "The town's own lesbian party, in Spanish, with local singers and drag. Lesbian and sapphic women, trans and nonbinary people. Tickets by WhatsApp: 322 127 3358.",
+   "what_es": "La fiesta de lenchas de la ciudad, en español, con cantantes locales y drag. Para lesbianas, sáficas y personas trans y no binarias. Boletos por WhatsApp: 322 127 3358.",
    "sources": [
     {
-     "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+     "url": "https://outandaboutpv.com/noche-de-lenchas-celebrates-its-first-anniversary-by-honoring-women-who-strengthen-puerto-vallartas-diverse-community/",
+     "date": "2026-09",
+     "quote": "Its regular events take place on the last Friday of every month at La Terraza 122, in the Versalles neighborhood"
+    },
+    {
+     "url": "https://outandaboutpv.com/photos-noche-de-lenchas-lesbian-fiesta-celebrates-pride-edition/",
+     "date": "2026-06",
+     "quote": "There is normally an 80-peso cover fee per person or a 140-peso fee for two people."
+    },
+    {
+     "url": "https://www.gayguidevallarta.com/calendar/event/10319",
      "date": "2026-12",
-     "quote": "Signature Lounge at Pinnacle, 5:30-8pm: PV Lesbian Social Club (Burly Bottom Designs' weekly gay guide, weeks of Dec 3 and Dec 10)"
+     "quote": "Reserve your tickets via WhatsApp at 322-127-3358"
+    }
+   ]
+  }
+ ],
+ "performers": [
+  {
+   "name": "Kim Archer",
+   "rx": "kim archer",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/leading-lesbians-kim-archer-and-adriana-batista/",
+     "date": "2026-05",
+     "quote": "From the soulful voice and ancestral journey of performer Kim Archer"
     }
    ]
   },
   {
-   "name": "Sapphire Social P.V.",
-   "kind": "group",
-   "women_focus": "women_group",
-   "status": "active",
-   "when": "Pop-up socials, no fixed night",
-   "where": "Around town; the first was at Langostinos",
-   "what": "Social group for lesbians, trans and queer people and allies. It started this fall with a happy hour mixer on Sept 30.",
+   "name": "Gloria Fiona",
+   "rx": "gloria fiona",
    "sources": [
     {
-     "url": "https://stayhappening.com/e/sapphire-social-pv-langostino%E2%80%99s-E2ISYV80F5I",
-     "date": "2026-09",
-     "quote": "Sapphire Social is a welcoming space for lesbians, trans, queer, and allies to come together, be themselves, and build new connections."
+     "url": "https://outandaboutpv.com/leading-lesbians-the-voices-we-follow-eva-jimenez-gloria-fiona/",
+     "date": "2026-02",
+     "quote": "we spotlight two extraordinary voices"
+    }
+   ]
+  },
+  {
+   "name": "Eva Jiménez",
+   "rx": "eva jim[eé]nez",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/leading-lesbians-the-voices-we-follow-eva-jimenez-gloria-fiona/",
+     "date": "2026-02",
+     "quote": "we spotlight two extraordinary voices"
+    }
+   ]
+  },
+  {
+   "name": "Alison Lo",
+   "rx": "alison lo\\b",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/leading-lesbians-celebrating-influential-figures-in-our-community/",
+     "date": "2025-06",
+     "quote": "Alison Lo, a performer working at various venues"
+    }
+   ]
+  },
+  {
+   "name": "Amy Armstrong",
+   "rx": "amy ar?m?strong",
+   "sources": [
+    {
+     "url": "https://www.gayguidevallarta.com/calendar/event/11493",
+     "date": "2026-12",
+     "quote": "a three-time consecutive winner of the \"PV Female Entertainer of the Year\" award"
+    }
+   ]
+  },
+  {
+   "name": "Diana Villamonte",
+   "rx": "diana villamonte|tribute to whitney",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/the-palm-cabaret-and-bar-opens-24th-season-on-sunday-oct-1-2023/",
+     "date": "2023-10",
+     "quote": "with Diana Villamonte in her show"
+    }
+   ]
+  },
+  {
+   "name": "Joi Carter",
+   "rx": "joi carter",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/adios-casa-karma-hello-mystic-circle/",
+     "date": "2025",
+     "quote": "Joi Carter flowed around the room, flirting, singing her heart out"
+    }
+   ]
+  },
+  {
+   "name": "Patriz",
+   "rx": "\\bpatriz|\\bpartiz",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/patriz-brings-a-personal-touch-to-the-streisand-effect-at-the-palm/",
+     "date": "2026",
+     "quote": "Patriz shared a little about her childhood"
+    }
+   ]
+  },
+  {
+   "name": "Losanna Díaz",
+   "rx": "losanna",
+   "sources": [
+    {
+     "url": "https://showmepv.com/events/losanna-diaz",
+     "date": "2026-12",
+     "quote": "earning her place at the Kwc National Competition"
+    }
+   ]
+  },
+  {
+   "name": "Gabriela Heart",
+   "rx": "gabriela heart|motown & beyond",
+   "sources": [
+    {
+     "url": "https://act2pv.com/shows/motownandbeyond/",
+     "date": "2026-12",
+     "quote": "showing off her powerhouse vocals"
+    }
+   ]
+  },
+  {
+   "name": "Brenda Gaviño",
+   "rx": "brenda gavi[nñ]o",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/soprano-brenda-gavino-one-night-only-at-act2pv/",
+     "date": "2023",
+     "quote": "where she has captured the hearts of audiences"
+    }
+   ]
+  },
+  {
+   "name": "Kim Kuzma",
+   "rx": "kim kuzma",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/kim-kuzma-finds-home-legacy-on-vallarta-stages/",
+     "date": "2026-04",
+     "quote": "Kim Kuzma was recognized for her contributions"
+    }
+   ]
+  },
+  {
+   "name": "Zoë Lewis",
+   "rx": "zo[eë] with a z|zo[eë] lewis",
+   "sources": [
+    {
+     "url": "https://act2pv.com/shows/zoewithaz/",
+     "date": "2026-12",
+     "quote": "She even spins plates!"
+    }
+   ]
+  },
+  {
+   "name": "Meghan Murphy",
+   "rx": "meghan murphy",
+   "sources": [
+    {
+     "url": "https://www.eventbrite.com/e/meghan-murphy-glam-bam-thank-you-maam-tickets-2006925082948",
+     "date": "2026-12",
+     "quote": "Powerhouse songstress and Vallarta favorite"
+    }
+   ]
+  },
+  {
+   "name": "Cate Elizabeth",
+   "rx": "divine!.*bette|cate elizabeth(?!.*open mic)",
+   "sources": [
+    {
+     "url": "https://act2pv.com/shows/divinebette/",
+     "date": "2026-12",
+     "quote": "Starring Cate Elizabeth and featuring The Dazzling Harlettes"
+    }
+   ]
+  },
+  {
+   "name": "Luann de Lesseps",
+   "rx": "luann",
+   "sources": [
+    {
+     "url": "https://www.eventbrite.com/e/new-years-eve-at-the-tryst-puerto-vallarta-with-countess-luann-tickets-2004456685906",
+     "date": "2026-12",
+     "quote": "hosted by the iconic Countess Luann"
+    }
+   ]
+  }
+ ],
+ "headliners": [
+  {
+   "name": "Kim Archer",
+   "rx": "kim archer|thursday pour",
+   "what": "Soul, blues and rock on guitar, at least twice a week this winter. She posts every date on her own calendar.",
+   "what_es": "Soul, blues y rock con guitarra, al menos dos veces por semana este invierno. Publica cada fecha en su propio calendario.",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/leading-lesbians-kim-archer-and-adriana-batista/",
+     "date": "2026-05",
+     "quote": "From the soulful voice and ancestral journey of performer Kim Archer"
+    }
+   ]
+  },
+  {
+   "name": "Gloria Fiona",
+   "rx": "gloria fiona",
+   "what": "Born in Rome, 11 years in Mexico. She sings Adele at Coco Cabaret and Italian songs with a live band at The Palm.",
+   "what_es": "Nació en Roma y lleva 11 años en México. Canta Adele en Coco Cabaret y canciones italianas con banda en vivo en The Palm.",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/leading-lesbians-the-voices-we-follow-eva-jimenez-gloria-fiona/",
+     "date": "2026-02",
+     "quote": "we spotlight two extraordinary voices"
+    }
+   ]
+  },
+  {
+   "name": "Eva Jiménez",
+   "rx": "eva jim[eé]nez",
+   "what": "Her P!nk tribute came out of a vocal injury that kept her off the stage. It's back every other Thursday at Coco Cabaret.",
+   "what_es": "Su tributo a P!nk nació de una lesión de voz que la bajó del escenario. Volvió, un jueves sí y otro no, a Coco Cabaret.",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/leading-lesbians-the-voices-we-follow-eva-jimenez-gloria-fiona/",
+     "date": "2026-02",
+     "quote": "we spotlight two extraordinary voices"
+    }
+   ]
+  },
+  {
+   "name": "Alison Lo",
+   "rx": "alison lo\\b",
+   "what": "Born in Los Angeles, with family roots in Hong Kong. She sings with guitarist Dashs Robles at Elixir.",
+   "what_es": "Nació en Los Ángeles, con raíces familiares en Hong Kong. Canta con el guitarrista Dashs Robles en Elixir.",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/leading-lesbians-celebrating-influential-figures-in-our-community/",
+     "date": "2025-06",
+     "quote": "Alison was born in Los Angeles, California"
+    }
+   ]
+  }
+ ],
+ "shows": [
+  {
+   "rx": "acoustic duo",
+   "title": "Girls' Night with Jordan & Dashs",
+   "title_es": "Girls' Night con Jordan & Dashs"
+  },
+  {
+   "rx": "her night out",
+   "title": "Her Night Out",
+   "for": "women",
+   "price": "No cover",
+   "price_es": "Sin cover",
+   "what": "A night for queer women to meet, with cocktails and music. Come with friends, or come to make some.",
+   "what_es": "Una noche para que las mujeres queer se conozcan, con cocteles y música. Ven con amigas, o ven a hacerlas.",
+   "quote": "a welcoming space where queer women can meet, mingle, and be themselves. Whether you’re coming with friends or hoping to make new ones"
+  },
+  {
+   "rx": "pink.*jim[eé]nez",
+   "title": "P!nk tribute with Eva Jiménez",
+   "title_es": "Tributo a P!nk con Eva Jiménez"
+  },
+  {
+   "rx": "tina.*villamonte",
+   "title": "Tina Turner tribute with Diana Villamonte",
+   "title_es": "Tributo a Tina Turner con Diana Villamonte"
+  },
+  {
+   "rx": "tribute to whitney",
+   "title": "Whitney Houston tribute with Diana Villamonte",
+   "title_es": "Tributo a Whitney Houston con Diana Villamonte"
+  },
+  {
+   "rx": "that.?s amore",
+   "title": "That's Amore with Gloria Fiona",
+   "title_es": "That's Amore con Gloria Fiona",
+   "what": "Italian songs with a live band.",
+   "what_es": "Canciones italianas con banda en vivo."
+  },
+  {
+   "rx": "adele.*fiona",
+   "title": "Adele tribute with Gloria Fiona",
+   "title_es": "Tributo a Adele con Gloria Fiona"
+  },
+  {
+   "rx": "gloria fiona live",
+   "title": "Gloria Fiona at Black Mirror",
+   "title_es": "Gloria Fiona en Black Mirror",
+   "price": "MX$400"
+  },
+  {
+   "rx": "purple.*joi",
+   "title": "The Music of Prince with Joi Carter",
+   "title_es": "La música de Prince con Joi Carter"
+  },
+  {
+   "rx": "soul after dark.*joi",
+   "title": "Soul After Dark with Joi Carter",
+   "title_es": "Soul After Dark con Joi Carter"
+  },
+  {
+   "rx": "ariana.*patriz",
+   "title": "Ariana Grande tribute with Patriz",
+   "title_es": "Tributo a Ariana Grande con Patriz"
+  },
+  {
+   "rx": "streisand.*pa",
+   "title": "The Streisand Effect with Patriz",
+   "title_es": "The Streisand Effect con Patriz"
+  },
+  {
+   "rx": "mystic women",
+   "title": "Mystic Women with Gabriela Heart",
+   "title_es": "Mystic Women con Gabriela Heart",
+   "price": "MX$400",
+   "what": "Songs by the women of soul, jazz, pop and blues.",
+   "what_es": "Canciones de las mujeres del soul, el jazz, el pop y el blues."
+  },
+  {
+   "rx": "brenda gavi[nñ]o.*spell",
+   "title": "Brenda Gaviño, voice and piano",
+   "title_es": "Brenda Gaviño, voz y piano"
+  },
+  {
+   "rx": "brenda gavi[nñ]o.*cancionero",
+   "title": "Cancionero Mexicano with Brenda Gaviño",
+   "title_es": "Cancionero Mexicano con Brenda Gaviño"
+  },
+  {
+   "rx": "silk.*strings",
+   "title": "Silk & Strings: Alison Lo and Dashs Robles",
+   "title_es": "Silk & Strings: Alison Lo y Dashs Robles"
+  },
+  {
+   "rx": "wine.*cheese.*archer",
+   "title": "Wine & Cheese Wednesday with Kim Archer",
+   "title_es": "Miércoles de vino y queso con Kim Archer",
+   "price": "MX$199"
+  },
+  {
+   "rx": "kim archer.*reignit",
+   "title": "Kim Archer: Reigniting Your Favorites",
+   "price": "MX$400"
+  },
+  {
+   "rx": "neat sundays",
+   "title": "Neat Sundays with Kim Archer",
+   "title_es": "Neat Sundays con Kim Archer"
+  },
+  {
+   "rx": "thursdays at the cave",
+   "title": "Kim Archer's Thursday afternoon set",
+   "title_es": "Kim Archer los jueves por la tarde",
+   "venue": "The Cave, Bucerías",
+   "what": "Two hours of music up the bay, 2 to 4.",
+   "what_es": "Dos horas de música al norte de la bahía, de 2 a 4."
+  },
+  {
+   "rx": "soul divas",
+   "title": "Soul Divas with Diana Villamonte",
+   "title_es": "Soul Divas con Diana Villamonte"
+  },
+  {
+   "rx": "music in the park.*archer",
+   "title": "Music in the Park with Kim Archer",
+   "title_es": "Música en el parque con Kim Archer",
+   "price": "Free",
+   "price_es": "Gratis"
+  },
+  {
+   "rx": "amy armstrong (?:and|&) fernando|back together again",
+   "title": "Amy Armstrong & Fernando González: Back Together Again"
+  },
+  {
+   "rx": "amy ar?m?strong.*legends",
+   "title": "Amy Armstrong: Legends of Rock",
+   "what": "Rock with Mimi Al Ramirez on guitar and Eugenia Prieto on violin.",
+   "what_es": "Rock con Mimi Al Ramirez en la guitarra y Eugenia Prieto en el violín."
+  },
+  {
+   "rx": "amy ar?m?strong.*heaven|heaven, hell",
+   "title": "Amy Armstrong: Heaven, Hell & Back Again",
+   "what": "Songs and laughs, with Mark Hartman on piano.",
+   "what_es": "Canciones y risas, con Mark Hartman al piano."
+  },
+  {
+   "rx": "kim kuzma",
+   "title": "Kim Kuzma: Best of Acústico"
+  },
+  {
+   "rx": "motown & beyond",
+   "title": "Motown & Beyond with Gabriela Heart",
+   "title_es": "Motown & Beyond con Gabriela Heart",
+   "time": "5pm",
+   "what": "Motown, disco and R&B, early enough for dinner after.",
+   "what_es": "Motown, disco y R&B, y te da tiempo de cenar después."
+  },
+  {
+   "rx": "divine!",
+   "title": "DIVINE!, the Bette Midler show with Cate Elizabeth",
+   "title_es": "DIVINE!, el show de Bette Midler con Cate Elizabeth",
+   "time": "8pm",
+   "what": "A Bette concert with the Dazzling Harlettes at her side.",
+   "what_es": "Un concierto de Bette con las Dazzling Harlettes a su lado."
+  },
+  {
+   "rx": "zo[eë] with a z",
+   "title": "Zoë with a Z, songs and stories with Zoë Lewis",
+   "title_es": "Zoë with a Z, canciones e historias con Zoë Lewis",
+   "what": "Her own songs, travel stories and a bit of plate spinning.",
+   "what_es": "Sus propias canciones, historias de viaje y hasta platos girando.",
+   "time": "5pm",
+   "time_on": {
+    "2027-03-09": "7:30pm"
+   }
+  },
+  {
+   "rx": "meghan murphy",
+   "title": "Meghan Murphy: Glam! Bam! Thank You Ma'am!",
+   "what": "Two shows only.",
+   "what_es": "Solo dos funciones."
+  }
+ ],
+ "coming": [
+  {
+   "title": "An Evening of Stars, hosted by Amy Armstrong",
+   "title_es": "An Evening of Stars, con Amy Armstrong de anfitriona",
+   "dates": [
+    "2027-01-12"
+   ],
+   "time": "6pm",
+   "venue": "Casa Karma",
+   "price": "MX$800",
+   "for": "stage",
+   "what": "A benefit concert for Casa Esperanza, the women's shelter. Doors at 5:30.",
+   "what_es": "Concierto a beneficio de Casa Esperanza, el refugio para mujeres. Puertas a las 5:30.",
+   "sources": [
+    {
+     "url": "https://pveverything.com/events-main/an-evening-of-stars/",
+     "date": "2026-12",
+     "quote": "Proceeds of this event will go to the Casa Esperanza Womans Shelter."
+    }
+   ]
+  },
+  {
+   "title": "One Mic, No Apology",
+   "dates": [
+    "2027-02-26",
+    "2027-02-27",
+    "2027-02-28",
+    "2027-03-05",
+    "2027-03-06",
+    "2027-03-07",
+    "2027-03-12",
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "time": "",
+   "venue": "Art VallARTa, Pilitas 213",
+   "price": "MX$500 to MX$1,500",
+   "price_es": "MX$500 a MX$1,500",
+   "for": "stage",
+   "what": "Four women, songs and stand-up, in English and Spanish. It raises money for Casa Esperanza, the women's shelter.",
+   "what_es": "Cuatro mujeres, canciones y stand-up, en inglés y español. Recauda fondos para Casa Esperanza, el refugio para mujeres.",
+   "sources": [
+    {
+     "url": "https://boletopolis.com/es/evento/42234",
+     "date": "2026-12",
+     "quote": "In English and Spanish, these women turn up the volume on a question that hits close to home"
     }
    ]
   }
@@ -143,15 +618,19 @@
    "status": "active",
    "date_start": "2027-05-22",
    "when": "May 22 to 24, 2027",
-   "where": "Puerto Vallarta, during Pride",
-   "what": "Three days of parties, international DJs, sunsets and beach for LGBTQ+ women, by Ladies Touch Events & Travel.",
+   "where": "Puerto Vallarta, right before Pride (May 24 to 30)",
+   "what": "Three days of parties, DJs, sunsets and beach for LGBTQ+ women, by Ladies Touch Events & Travel.",
    "sources": [
     {
      "url": "https://www.gayguidevallarta.com/calendar/event/11054/",
      "date": "2026",
      "quote": "Vallarta Lesbian Pride Weekend 2027 by Ladies Touch Events & Travel brings together LGBTQ+ women from around the world to celebrate with epic parties, international DJs, sunset vibes, music, the beach, and a vibrant community from May 22-24, 2027."
     }
-   ]
+   ],
+   "date_end": "2027-05-24",
+   "where_es": "Puerto Vallarta, justo antes del Pride (24 al 30 de mayo)",
+   "when_es": "22 al 24 de mayo de 2027",
+   "what_es": "Tres días de fiestas, DJs, atardeceres y playa para mujeres LGBTQ+, de Ladies Touch Events & Travel."
   },
   {
    "name": "Olivia at Hard Rock Hotel Vallarta",
@@ -168,23 +647,258 @@
      "date": "2026",
      "quote": "2027 Hard Rock Hotel Vallarta Oct 24, 2027 - Oct 31, 2027 OCEANFRONT ALL-INCLUSIVE REMODELED HALLOWEEN HIJINX!"
     }
+   ],
+   "date_end": "2027-10-31",
+   "when_es": "24 al 31 de octubre de 2027",
+   "what_es": "La semana de Olivia para mujeres LGBTQ+, frente al mar y todo incluido, en pleno Halloween."
+  }
+ ],
+ "spots": [
+  {
+   "name": "Casa Terza",
+   "kind": "stay",
+   "women_focus": "women_run",
+   "status": "active",
+   "when": "",
+   "where": "Calle Jacarandas 583, Alta Vista",
+   "what": "Nine adults-only studios with three pools, managed and part-owned by Terry and Kari, a married couple who say they built it for every letter but the G. They also put on women's weekends; the last was November 27 to 29.",
+   "what_es": "Nueve estudios solo para adultos con tres albercas. Lo manejan y son copropietarias Terry y Kari, un matrimonio que dice que lo hizo para todas las letras menos la G. También organizan fines de semana para mujeres; el último fue del 27 al 29 de noviembre.",
+   "past_ok": true,
+   "sources": [
+    {
+     "url": "https://casaterzapv.com/en",
+     "date": "2026-12",
+     "quote": "Casa Terza is managed and part-owned by Terry and Kari - a queer, Black-white interracial married couple"
+    }
+   ]
+  },
+  {
+   "name": "Casa Tranquila Bucerías",
+   "kind": "stay",
+   "women_focus": "lesbian_owned",
+   "status": "active",
+   "when": "",
+   "where": "José María Morelos 7-A, Bucerías",
+   "what": "A lesbian-owned guesthouse up the bay with six kitchen studios and one-bedrooms, a used bookstore and a café. Your hosts are Joann and Patricia.",
+   "sources": [
+    {
+     "url": "https://www.gaymexicomap.com/en/bucerias/casa-tranquila-bucerias/",
+     "date": "2026-03",
+     "quote": "Lesbian owned guesthouse with 6 self catering studio and 1 bedroom units and a used bookstore and café onsite. Your hosts are Joann and Patricia."
+    }
+   ],
+   "what_es": "Una casa de huéspedes de dueñas lesbianas, al norte de la bahía, con seis estudios y departamentos con cocina, librería de usados y café. Te reciben Joann y Patricia."
+  },
+  {
+   "name": "Mr. Flamingo",
+   "kind": "venue",
+   "women_focus": "welcomes_women",
+   "status": "active",
+   "when": "",
+   "where": "Lázaro Cárdenas 247",
+   "what": "An open-air tiki bar at the corner of Ignacio L. Vallarta. GayPV calls it the gay bar most popular with women.",
+   "what_es": "Un tiki bar al aire libre en la esquina con Ignacio L. Vallarta. GayPV dice que es el bar gay más popular entre las mujeres.",
+   "sources": [
+    {
+     "url": "https://gaypv.com/puerto-vallarta-gay-bars/",
+     "date": "2026-12",
+     "quote": "Mr. Flamingo is the most popular with women of all kinds"
+    }
+   ]
+  },
+  {
+   "name": "Elixir Mixology Bar",
+   "kind": "venue",
+   "women_focus": "welcomes_women",
+   "status": "active",
+   "aliases": [
+    "Elixir"
+   ],
+   "when": "",
+   "where": "Basilio Badillo 419",
+   "what": "Two women opened it in 2021 and it became a lesbian favorite. New owners took over in July 2026 and kept the name. Women sing here on select Fridays and Sundays at 8.",
+   "what_es": "Lo abrieron dos mujeres en 2021 y se volvió favorito de las lesbianas. Desde julio de 2026 tiene nuevos dueños, que conservaron el nombre. Algunos viernes y domingos cantan mujeres a las 8.",
+   "past_ok": true,
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/elixir-mixology-bar-gets-new-owners-new-look/",
+     "date": "2026-09",
+     "quote": "They took over ownership of Elixir in July."
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "PV Lesbian Social Club",
+   "kind": "group",
+   "women_focus": "women_group",
+   "status": "active",
+   "when": "Thursdays, 5:30 to 8pm",
+   "where": "Signature Lounge, Púlpito 180",
+   "what": "A Facebook group whose organizers host the weekly happy hour. Look it up by name to join.",
+   "sources": [
+    {
+     "url": "https://www.instagram.com/reel/DgnqqsANDbm/",
+     "date": "2026-12",
+     "quote": "Signature Lounge at Pinnacle, 5:30-8pm: PV Lesbian Social Club (Burly Bottom Designs' weekly gay guide, weeks of Dec 3 and Dec 10)"
+    }
+   ],
+   "when_es": "Jueves, 5:30 a 8pm",
+   "what_es": "Un grupo de Facebook cuyas organizadoras arman la hora feliz de cada semana. Búscalo por su nombre para unirte."
+  },
+  {
+   "name": "Sapphire Social P.V.",
+   "kind": "group",
+   "women_focus": "women_group",
+   "status": "active",
+   "when": "Pop-up socials, no fixed night",
+   "where": "Around town",
+   "what": "A social group for lesbians, trans and queer people and allies. It started on September 30 and has moved around since, to Opal Bar in December.",
+   "sources": [
+    {
+     "url": "https://stayhappening.com/e/sapphire-social-pv-langostino%E2%80%99s-E2ISYV80F5I",
+     "date": "2026-09",
+     "quote": "Sapphire Social is a welcoming space for lesbians, trans, queer, and allies to come together, be themselves, and build new connections."
+    }
+   ],
+   "when_es": "Encuentros sin noche fija",
+   "where_es": "Por la ciudad",
+   "past_ok": true,
+   "what_es": "Un grupo social para lesbianas, personas trans y queer y aliades. Empezó el 30 de septiembre y desde entonces cambia de lugar; en diciembre fue en Opal Bar."
+  },
+  {
+   "name": "Vallarta Queer",
+   "kind": "group",
+   "women_focus": "queer_group",
+   "status": "active",
+   "when": "Brunches and events",
+   "when_es": "Brunches y eventos",
+   "where": "Around town, in Spanish and English",
+   "where_es": "Por la ciudad, en español e inglés",
+   "what": "Writer Adriana Batista started it in 2022 for people who'd rather meet outside a nightclub. She also co-founded Noche de Lenchas.",
+   "what_es": "La escritora Adriana Batista lo empezó en 2022 para quienes prefieren conocerse fuera del antro. También es cofundadora de Noche de Lenchas.",
+   "past_ok": true,
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/leading-lesbians-kim-archer-and-adriana-batista/",
+     "date": "2026-05",
+     "quote": "Batista founded Vallarta Queer in 2022"
+    }
+   ]
+  },
+  {
+   "name": "Trans support group",
+   "name_es": "Grupo de apoyo trans",
+   "kind": "group",
+   "women_focus": "queer_group",
+   "status": "active",
+   "when": "Ask the center for the day",
+   "when_es": "Pregunta el día en el centro",
+   "where": "Vallarta Gay+ Community Center, Morelos 101",
+   "what": "A support group in Spanish for trans people, led by Adriana Batista at the community center.",
+   "what_es": "Un grupo de apoyo en español para personas trans, a cargo de Adriana Batista en el centro comunitario.",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/leading-lesbians-kim-archer-and-adriana-batista/",
+     "date": "2026-05",
+     "quote": "facilitator for a trans support group at the Vallarta Gay+ Community Center"
+    }
    ]
   }
  ],
  "welcoming": [
   {
-   "name": "Apaches Martini Bar",
+   "name": "Tamale's Tours",
+   "kind": "boat",
+   "women_focus": "welcomes_women",
+   "status": "active",
+   "when": "10am to 5pm, to the end of May",
+   "when_es": "10am a 5pm, hasta finales de mayo",
+   "where": "Los Muertos Pier",
+   "where_es": "Muelle de Los Muertos",
+   "what": "A gay cruise that says who it's for: \"everybody and every body.\" A 75-foot yacht, open bar, breakfast and lunch, MX$3,500.",
+   "what_es": "Un crucero gay que dice para quién es: \"todos y todos los cuerpos\". Yate de 75 pies, barra libre, desayuno y comida, MX$3,500.",
+   "sources": [
+    {
+     "url": "https://www.tamalestours.com",
+     "date": "2026-12",
+     "quote": "A cruise for everybody, and every body."
+    }
+   ]
+  },
+  {
+   "name": "Mantamar Beach Club",
    "kind": "venue",
    "women_focus": "welcomes_women",
    "status": "active",
-   "when": "Daily, sidewalk patio",
-   "where": "Olas Altas",
-   "what": "On Olas Altas since 1997. It started as a lesbian-owned martini bar and has been gay-owned since 2016.",
+   "when": "18 and up",
+   "when_es": "Mayores de 18",
+   "where": "Malecón 169, Los Muertos Beach",
+   "where_es": "Malecón 169, playa Los Muertos",
+   "what": "The crowd is mostly gay men, but the club answers the question on its own site: \"Can women enter? Yes.\"",
+   "what_es": "El público es sobre todo de hombres gay, pero el club lo aclara en su propio sitio: las mujeres sí pueden entrar.",
    "sources": [
     {
-     "url": "https://outxout.com/venue/apachesmartinibarpuertovallarta",
-     "date": "2026",
-     "quote": "It started as a lesbian-owned martini and cocktail bar under founder Mary Ann Rattray and has been gay-owned since 2016"
+     "url": "https://mantamarvallarta.com/en/blog/mantamar-beach-club-puerto-vallarta-atmosphere-and-everything-you-need-to-know-stay-at-almar-resort",
+     "date": "2026-12",
+     "quote": "Can women enter? Yes."
+    }
+   ]
+  },
+  {
+   "name": "Pool Club at Casa Cúpula",
+   "name_es": "Pool Club en Casa Cúpula",
+   "kind": "venue",
+   "women_focus": "welcomes_women",
+   "status": "active",
+   "when": "Fridays are men only",
+   "when_es": "Los viernes son solo para hombres",
+   "where": "Callejón de la Igualdad 129",
+   "what": "Clothing-optional, and Saturday's party (3 to 8pm, MX$650) says everybody over 18 is welcome.",
+   "what_es": "Ropa opcional, y la fiesta del sábado (3 a 8pm, MX$650) dice que cualquier persona mayor de 18 es bienvenida.",
+   "sources": [
+    {
+     "url": "https://www.eventbrite.com/e/n-k-d-pool-party-saturdays-3-8-pm-pool-club-pv-casa-cupula-tickets-656868891537",
+     "date": "2026-12",
+     "quote": "EVERYBODY OVER 18 IS WELCOME"
+    }
+   ]
+  },
+  {
+   "name": "Sanctuary PV",
+   "kind": "venue",
+   "women_focus": "welcomes_women",
+   "status": "active",
+   "when": "Karaoke, shows and brunch",
+   "when_es": "Karaoke, shows y brunch",
+   "where": "Venustiano Carranza 239A, upstairs",
+   "where_es": "Venustiano Carranza 239A, planta alta",
+   "what": "Co-owner Tammy McCray's invitation is to \"freaks, weirdos, misfits and dreamers.\"",
+   "what_es": "La invitación de Tammy McCray, una de sus dueños, es para \"freaks, raros, inadaptados y soñadores\".",
+   "sources": [
+    {
+     "url": "https://outandaboutpv.com/sanctuary-pv-offers-a-welcoming-space-for-community-cocktails-and-live-entertainment/",
+     "date": "2026-07",
+     "quote": "We have an open invitation to freaks, weirdos, misfits and dreamers"
+    }
+   ]
+  },
+  {
+   "name": "Eagle's rooftop",
+   "name_es": "La azotea del Eagle",
+   "kind": "venue",
+   "women_focus": "welcomes_women",
+   "status": "active",
+   "when": "",
+   "where": "Camichín 221",
+   "what": "Downstairs is leather and jockstraps. The rooftop has a bar and four pickleball courts, and its site calls it \"a women- and pet-friendly space.\"",
+   "what_es": "Abajo es cuero y jockstraps. La azotea tiene bar y cuatro canchas de pickleball, y su sitio la describe como un espacio amigable con las mujeres y las mascotas.",
+   "sources": [
+    {
+     "url": "https://eaglepuertovallarta.com/en",
+     "date": "2026-12",
+     "quote": "Our rooftop, a women- and pet-friendly space"
     }
    ]
   },
@@ -193,52 +907,40 @@
    "kind": "venue",
    "women_focus": "welcomes_women",
    "status": "active",
-   "when": "Live music and games",
-   "where": "Zona Romántica",
-   "what": "Calls itself the bar for everyone, with live music and games.",
+   "when": "Closed Mondays",
+   "where": "Aquiles Serdán 625",
+   "what": "Calls itself the bar for everyone. Live music, bingo and trivia, with a kitchen from 2 to 10pm.",
    "sources": [
     {
      "url": "https://awaysis.mx/",
      "date": "2026-12",
      "quote": "Live music, games and fun at #TheBarForEveryone"
     }
-   ]
+   ],
+   "when_es": "Cierra los lunes",
+   "what_es": "Se presenta como el bar para todos. Música en vivo, bingo y trivia, con cocina de 2 a 10pm."
   },
   {
-   "name": "NKD Saturday at Casa Cúpula",
-   "kind": "event",
+   "name": "Apaches Martini Bar",
+   "kind": "venue",
    "women_focus": "welcomes_women",
    "status": "active",
-   "when": "Saturdays",
-   "where": "Casa Cúpula",
-   "what": "A clothing-optional pool party, 18 and up, listed as open to everybody.",
+   "when": "Daily, sidewalk patio",
+   "where": "Olas Altas 439",
+   "what": "Martinis on the sidewalk since 1997. Mary Ann Rattray opened it as a lesbian-owned bar; it's been gay-owned since 2016.",
    "sources": [
     {
-     "url": "https://gaypv.com/events/nkd-saturday-pool-party/",
-     "date": "2026-12",
-     "quote": "Open, clothing-optional pool party - everybody welcome"
+     "url": "https://outxout.com/venue/apachesmartinibarpuertovallarta",
+     "date": "2026",
+     "quote": "It started as a lesbian-owned martini and cocktail bar under founder Mary Ann Rattray and has been gay-owned since 2016"
     }
-   ]
+   ],
+   "when_es": "Todos los días, terraza en la banqueta",
+   "what_es": "Martinis en la banqueta desde 1997. Mary Ann Rattray lo abrió como bar de lesbianas; desde 2016 es de dueños gay.",
+   "past_ok": true
   }
  ],
  "men_only": [
-  {
-   "name": "Eagle Puerto Vallarta",
-   "category": "bar",
-   "what": "Leather and bear bar with daytime coffee, breakfast and showers. Its homepage calls the bar a men-only space, and its rooftop, with four pickleball courts and a bar, a women- and pet-friendly space.",
-   "sources": [
-    {
-     "url": "https://eaglepuertovallarta.com/en/schedule",
-     "date": "2026-12-11",
-     "quote": "In addition to our full bar, we offer coffee, breakfast options, Wi-Fi, air conditioning and showers, in a men-only space."
-    },
-    {
-     "url": "https://eaglepuertovallarta.com/",
-     "date": "2026-12-12",
-     "quote": "Our rooftop, a women- and pet-friendly space, is 7,000 square feet, with 4 pickleball courts"
-    }
-   ]
-  },
   {
    "name": "BOYS PV Cruising Bar",
    "category": "bar",
@@ -338,14 +1040,15 @@
   {
    "name": "Club Jets",
    "category": "club",
-   "what": "Cruise club with themed nights. GayPV calls it men-only; the launch story described a queer dance club, so ask at the door.",
+   "what": "Cruise club with themed nights. It opened as a queer dance club and went all male in November 2025.",
    "sources": [
     {
-     "url": "https://gaypv.com/puerto-vallarta-gay-bars/",
-     "date": "2026-12",
-     "quote": "A men-only cruise club with themed nights and dark corners."
+     "url": "https://outandaboutpv.com/club-jets-bringing-its-beach-brand-indoors-goes-all-male/",
+     "date": "2025-11",
+     "quote": "Club Jets Bringing Its Beach Brand Indoors, Goes All Male"
     }
-   ]
+   ],
+   "past_ok": true
   },
   {
    "name": "Club 69",

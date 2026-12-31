@@ -426,9 +426,9 @@
   "kind": "venue",
   "neighborhood": "Zona Romantica",
   "address": "Camichín 221",
-  "when": "Mon to Sat 9am to 2am, Sun 9am to midnight. Weekly: Mon Daddy's House, Tue Underwear Night, Wed Fetish Sling Night, Thu Leather Night, Fri Jockstrap Night, Sat theme party, Sun Sunday Funday; rooftop pickleball, morning yoga and a drawing class through the week",
+  "when": "Mon to Sat 7pm to 2am, Sun 4pm to 2am. Weekly: Mon Daddy's House, Tue Underwear Night, Wed Fetish Sling Night, Thu Leather Night, Fri Jockstrap Night, Sat theme party, Sun Sunday Funday; rooftop pickleball, yoga Mon, Wed and Fri at 7pm, and a drawing class on Wednesdays",
   "price": "Mon to Wed no cover; Thu to Sat 100 MXN with a drink; Sun 100 MXN",
-  "description": "Leather and fetish bar and men's social club on Camichín, with a rooftop pickleball court, morning yoga and a themed night every night of the week. Its own site posts the week's schedule.",
+  "description": "Leather and fetish bar on Camichín, with a women-friendly rooftop: a bar and four pickleball courts. A themed night every night of the week, yoga three evenings, and its own site posts the week's schedule.",
   "queer_level": 5,
   "queer_level_reason": "Leather bar",
   "obscure": false,
@@ -453,7 +453,8 @@
   "section": "Bars & clubs",
   "score": 5,
   "score_reason": "Leather bar",
-  "area": "Zona Romantica"
+  "area": "Zona Romantica",
+  "last_verified": "2026-12-30"
  },
  {
   "name": "Garbo Piano Bar",
@@ -6861,30 +6862,31 @@
  },
  {
   "name": "Elixir Mixology Bar",
-  "category": "Women, trans & nonbinary",
-  "subcategory": "Lesbian-owned bar",
+  "category": "Bars & clubs",
+  "subcategory": "Cocktail bar",
   "kind": "venue",
   "neighborhood": "Zona Romantica",
   "address": "Basilio Badillo 419",
-  "when": "Open daily 6pm to late (its Instagram bio); live music and DJ nights posted on Instagram",
-  "price": "Cash only; happy hour drinks listed at 30 to 60 pesos on level one",
-  "description": "Cocktail bar co-owned by Laura Jaimes and Elena Esquer Zolezzi, described as a safe space for women and especially welcoming to lesbians. Owners say it is open to everyone. Offers mixology classes by reservation.",
+  "when": "Live music and DJ nights, most from 8 to 10pm; dates on its own calendar",
+  "price": "",
+  "description": "Cocktail bar with soft amber light and live music several nights a week. Laura Jaimes and Elena Esquer Zolezzi opened it in January 2021; Terry McMahan and Rob Pearson took over in July 2026 and kept the name. Its site also lists a mixology lab.",
   "queer_level": 5,
-  "queer_level_reason": "Lesbian-owned bar and safe space for queer women, open to all",
+  "queer_level_reason": "Gay-owned and proudly inclusive, in its own words",
   "obscure": false,
   "status": "active",
-  "last_seen": "2026-01",
-  "website": "",
+  "last_seen": "2026-12-30",
+  "website": "https://www.elixirmixologybarpv.com/",
   "instagram": "https://www.instagram.com/elixirmixologybarpv/",
-  "facebook": "https://www.facebook.com/elixirmixologybarpv",
+  "facebook": "https://www.facebook.com/profile.php?id=61592047461042",
   "sources": [
+   "https://outandaboutpv.com/elixir-mixology-bar-gets-new-owners-new-look/",
+   "https://www.instagram.com/p/DhlEwe3skLZ/",
+   "https://www.elixirmixologybarpv.com/event-list",
    "https://www.instagram.com/p/Dgvvm9MM4h0/",
    "https://outandaboutpv.com/elixir-mixology-bar-provides-a-safe-and-fun-space-for-women/",
-   "https://outxout.com/venue/elixirmixologybarpuertovallarta",
    "https://outandaboutpv.com/directory/elixir-mixology-bar/",
    "https://lasvegaspride.org/?p=54261",
-   "https://www.gayguidevallarta.com/nightlife",
-   "https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/"
+   "https://www.gayguidevallarta.com/nightlife"
   ],
   "lane": "inclusive",
   "lanes": [
@@ -6892,11 +6894,12 @@
    "nightlife"
   ],
   "id": "elixir-mixology-bar",
-  "orig_category": "Women & sapphic",
-  "section": "Women, trans & nonbinary",
+  "orig_category": "Bars & clubs",
+  "section": "Bars & clubs",
   "score": 5,
-  "score_reason": "Lesbian-owned bar and safe space for queer women, open to all",
-  "area": "Zona Romantica"
+  "score_reason": "Gay-owned and proudly inclusive, in its own words",
+  "area": "Zona Romantica",
+  "last_verified": "2026-12-30"
  },
  {
   "name": "Gender identity change support at Municipal Civil Registry",
@@ -6942,7 +6945,7 @@
   "price": "",
   "description": "Thursday night at Elixir with music, drinks and guest DJs from Puerto Vallarta and elsewhere in Mexico. Only a 2022 source describes it as recurring; current status not confirmed.",
   "queer_level": 5,
-  "queer_level_reason": "Women-focused night at a lesbian-owned bar",
+  "queer_level_reason": "A women's night described in 2022",
   "obscure": false,
   "status": "dormant",
   "last_seen": "2022-04",
@@ -6960,11 +6963,11 @@
   "orig_category": "Women & sapphic",
   "section": "Women, trans & nonbinary",
   "score": 5,
-  "score_reason": "Women-focused night at a lesbian-owned bar",
+  "score_reason": "A women's night described in 2022",
   "days": [
    3
   ],
-  "unv_reason": "Only a 2022 article describes the Thursday night; the bar had Pride 2024 events but no recent Her Thursday listing.",
+  "unv_reason": "Only a 2022 article describes the Thursday night, and the bar changed owners in July 2026.",
   "last_heard": "2022",
   "area": "Zona Romantica"
  },
@@ -7223,7 +7226,7 @@
   "address": "Signature Lounge, Pulpito 180 (inside the Pinnacle 180 lobby)",
   "when": "Weekly happy hour Thursdays 5:30 to 8pm at Signature Lounge, Pulpito 180",
   "price": "Free",
-  "description": "A Facebook group for queer women whose organizers host a weekly happy hour at Signature Lounge, Thursdays 5:30 to 8pm. Elixir Mixology, the lesbian-owned bar, is the other easy first stop.",
+  "description": "A Facebook group for queer women whose organizers host a weekly happy hour at Signature Lounge, Thursdays 5:30 to 8pm. The lounge pours selected drinks at half price until 8.",
   "queer_level": 5,
   "queer_level_reason": "Lesbian social group.",
   "obscure": true,
@@ -7236,7 +7239,8 @@
    "https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/",
    "https://www.instagram.com/reel/DgVViy2N-oH/",
    "https://www.instagram.com/reel/DgnqqsANDbm/",
-   "https://www.gayout.com/usa-canada/mexico/puerto-vallarta/bars/signature-lounge-301"
+   "https://www.gayout.com/usa-canada/mexico/puerto-vallarta/bars/signature-lounge-301",
+   "https://pinnacleresortspv.com/bars/"
   ],
   "lane": "obscure",
   "lanes": [

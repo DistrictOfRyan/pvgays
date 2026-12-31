@@ -94,7 +94,7 @@ def lane(rows, days):
     from community_sources import by_day
     out = []
     for e in by_day(rows, set(days)):
-        out.append({"title": e["title"], "date": e["date"], "start_time": e["start_time"], "end_time": e["end_time"], "time_label": None, "venue": e["venue"], "address": e["address"],
+        out.append({"title": e["title"].replace(" | ", ": "), "date": e["date"], "start_time": e["start_time"], "end_time": e["end_time"], "time_label": None, "venue": e["venue"], "address": e["address"],
                     "neighborhood": e["neighborhood"], "price": e["price"] or None, "url": e["url"], "source": e["source"], "description": e["description"], "category_hint": "",
                     "queer_basis": e["basis"], "recurring_label": "", "multi_day": bool(e.get("last_day")), "site_schedule": True})
     return out

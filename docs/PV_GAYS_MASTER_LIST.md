@@ -1,6 +1,6 @@
 # PV Gays master list (943 entries, built 2026-12-30)
 
-## Bars & clubs (120)
+## Bars & clubs (121)
 
 - **Anónimo Video Bar** (5/5, deep cut) · Rodolfo Gómez 157 · Zona Romántica
   - When: Hours last posted: 4pm-2am
@@ -56,8 +56,8 @@
   - Small pop bar with daily drag shows and classic movie poster decor. Hosted a Las Más Divas de Vallarta show Aug 31, 2026.
   - Sources: https://gaypv.com/puerto-vallarta-gay-bars/ https://outxout.com/venues/puerto-vallarta-mx/drag
 - **Eagle Puerto Vallarta** (5/5) · Camichín 221 · Zona Romántica
-  - When: Mon to Sat 9am to 2am, Sun 9am to midnight. Weekly: Mon Daddy's House, Tue Underwear Night, Wed Fetish Sling Night, Thu Leather Night, Fri Jockstrap Night, Sat theme party, Sun Sunday Funday; rooftop pickleball, morning yoga and a drawing class through the week
-  - Leather and fetish bar and men's social club on Camichín, with a rooftop pickleball court, morning yoga and a themed night every night of the week. Its own site posts the week's schedule.
+  - When: Mon to Sat 7pm to 2am, Sun 4pm to 2am. Weekly: Mon Daddy's House, Tue Underwear Night, Wed Fetish Sling Night, Thu Leather Night, Fri Jockstrap Night, Sat theme party, Sun Sunday Funday; rooftop pickleball, yoga Mon, Wed and Fri at 7pm, and a drawing class on Wednesdays
+  - Leather and fetish bar on Camichín, with a women-friendly rooftop: a bar and four pickleball courts. A themed night every night of the week, yoga three evenings, and its own site posts the week's schedule.
   - Own pages: https://eaglepuertovallarta.com
   - Sources: https://eaglepuertovallarta.com https://eaglepuertovallarta.com/en/schedule https://www.gayguidevallarta.com//info/News/listinfo_3665.html https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
 - **Garbo Piano Bar** (5/5) · Púlpito 142 · Zona Romántica
@@ -270,6 +270,11 @@
   - When: Weekly, on posters from May 2022
   - A San Francisco-area travel writer saw posters for a weekly drag and disco night, followed by Country Redneck Night at Garden Selinas. The same piece repeats secondhand talk of a lesbian bar in San Pancho, without naming it. Instinct Magazine says Sayulita has no official gay bar.
   - Sources: https://www.sgn.org/315764 https://instinctmagazine.com/sayulita-san-pancho-beach-riviera-nayarit/
+- **Elixir Mixology Bar** (5/5) · Basilio Badillo 419 · Zona Romántica
+  - When: Live music and DJ nights, most from 8 to 10pm; dates on its own calendar
+  - Cocktail bar with soft amber light and live music several nights a week. Laura Jaimes and Elena Esquer Zolezzi opened it in January 2021; Terry McMahan and Rob Pearson took over in July 2026 and kept the name. Its site also lists a mixology lab.
+  - Own pages: https://www.elixirmixologybarpv.com/ https://www.instagram.com/elixirmixologybarpv/
+  - Sources: https://outandaboutpv.com/elixir-mixology-bar-gets-new-owners-new-look/ https://www.instagram.com/p/DhlEwe3skLZ/ https://www.elixirmixologybarpv.com/event-list https://www.instagram.com/p/Dgvvm9MM4h0/ https://outandaboutpv.com/elixir-mixology-bar-provides-a-safe-and-fun-space-for-women/ https://outandaboutpv.com/directory/elixir-mixology-bar/ https://lasvegaspride.org/?p=54261 https://www.gayguidevallarta.com/nightlife
 - **Bolita Vaqueros Bar** (5/5) · Lázaro Cárdenas 227 · Zona Romántica
   - When: Daily 5pm to 2am; happy hour 6 to 8pm
   - Cowboy-themed LGBTQ+ bar that grew out of a street food stand called Bolita. Happy hour brings MX$60 margaritas, 2x1 house vodka and MX$30 beer, and there are karaoke nights.
@@ -2904,7 +2909,7 @@
   - A Yelapa retreat focused on yoga, meditation and holistic healing, with geometric pod rooms.
   - Sources: https://mexiconewsdaily.com/north-central-pacific-coast/a-guide-to-yelapa-jalisco-mexicos-hidden-boho-beach-escape/
 
-## Women, trans & nonbinary (28)
+## Women, trans & nonbinary (27)
 
 - **Ballroom Community Practice (VGCC)** (5/5) · Vallarta Gay+ Community Center, Morelos 101 · Centro
   - When: Weekly, evenings 6:30 to 8pm
@@ -2925,11 +2930,6 @@
 - **Conversatrans** (5/5, unverified) · La Gata Foro Bar · Centro
   - Panel on trans life in Puerto Vallarta moderated by Yess Cortes with speakers Darieen Shortie, Arizze Aguilar, Alex Dominguez and Joshua de Venus.
   - Sources: https://outandaboutpv.com/embracing-diversity-conversatrans-unveils-trans-empowerment-in-puerto-vallarta/
-- **Elixir Mixology Bar** (5/5) · Basilio Badillo 419 · Zona Romántica
-  - When: Open daily 6pm to late (its Instagram bio); live music and DJ nights posted on Instagram
-  - Cocktail bar co-owned by Laura Jaimes and Elena Esquer Zolezzi, described as a safe space for women and especially welcoming to lesbians. Owners say it is open to everyone. Offers mixology classes by reservation.
-  - Own pages: https://www.instagram.com/elixirmixologybarpv/
-  - Sources: https://www.instagram.com/p/Dgvvm9MM4h0/ https://outandaboutpv.com/elixir-mixology-bar-provides-a-safe-and-fun-space-for-women/ https://outxout.com/venue/elixirmixologybarpuertovallarta https://outandaboutpv.com/directory/elixir-mixology-bar/ https://lasvegaspride.org/?p=54261 https://www.gayguidevallarta.com/nightlife https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/
 - **Gender identity change support at Municipal Civil Registry** (5/5, unverified) · Puerto Vallarta Civil Registry
   - When: Announced Feb 2025
   - Agreement between the municipal Civil Registry and MOVii giving trans people guidance and legal advice to change gender on birth certificates, plus staff training on diversity. Signed by Civil Registry officer Luis Manuel Aleman Moreno and MOVii representative Victor Espindola.
@@ -2969,8 +2969,8 @@
   - Sources: https://happygaytravel.com/lesbian_resorts.html https://happygaytravel.com/North_America_Gay_Tours_Cruises.html
 - **PV Lesbian Social Club** (5/5, deep cut) · Signature Lounge, Púlpito 180 (inside the Pinnacle 180 lobby) · Zona Romántica
   - When: Weekly happy hour Thursdays 5:30 to 8pm at Signature Lounge, Púlpito 180
-  - A Facebook group for queer women whose organizers host a weekly happy hour at Signature Lounge, Thursdays 5:30 to 8pm. Elixir Mixology, the lesbian-owned bar, is the other easy first stop.
-  - Sources: https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/ https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/ https://www.gayout.com/usa-canada/mexico/puerto-vallarta/bars/signature-lounge-301
+  - A Facebook group for queer women whose organizers host a weekly happy hour at Signature Lounge, Thursdays 5:30 to 8pm. The lounge pours selected drinks at half price until 8.
+  - Sources: https://pinktickettravel.com/2025/05/14/how-to-find-the-lesbians-in-puerto-vallarta/ https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/ https://www.gayout.com/usa-canada/mexico/puerto-vallarta/bars/signature-lounge-301 https://pinnacleresortspv.com/bars/
 - **Pink & Proud Puerto Vallarta** (5/5, moved) · Bay-wide & online
   - When: First women's party 2014 at El Arrayan
   - Women-only party and pride program founded in 2014 by Carmen Porras, Claudia Victoria, Estrella Velasco and Adriana Garcia. Planning passed to Ladies Touch and Madison the Promoter in 2022; the Pink & Proud name appears in 2022 Elixir events but not in 2026 coverage.

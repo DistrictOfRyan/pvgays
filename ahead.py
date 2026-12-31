@@ -118,6 +118,31 @@ def tribe(host, venue, start, end, cache):
     return rows
 
 
+# Lounges whose own site carries its calendar as event data. On 2026-12-30 Black Mirror's free night for queer women on
+# January 10 was on its own page and in no guide, and nothing here read past the coming week.
+FEEDS = [("https://blackmirrorpv.com/events", "Black Mirror")]
+FOR_WOMEN = re.compile(r"queer women|\blesbians?\b|\bsapphic|mujeres (?:queer|diversas|lesbianas)|\bs[aá]fic[ao]s?\b|\blenchas?\b", re.I)
+
+
+def feeds(start, end, cache):
+    import calendar_reader as CR
+    out = []
+    for url, venue in FEEDS:
+        c = cache.get("feed " + url)
+        if not c or time.time() - c["t"] >= MAX_AGE * 86400:
+            try:
+                got = CR.read(url, tz=CR.TZ, days=150)["events"]
+            except Exception as ex:
+                got = []
+                print("feed not read:", url, type(ex).__name__, str(ex)[:80], file=sys.stderr)
+            if got:
+                c = cache["feed " + url] = {"t": time.time(), "rows": [
+                    {"date": e["start"].date().isoformat(), "time": "" if e["all_day"] else e["start"].strftime("%H:%M"), "title": e["title"], "venue": venue,
+                     "url": e["url"], "source": CR.host(url), "w": bool(FOR_WOMEN.search(e["title"] + " " + (e["about"] or "")))} for e in got]}
+        out += [r for r in (c or {}).get("rows", []) if start.isoformat() <= r["date"] <= end.isoformat()]
+    return out
+
+
 def ggv_days(days, cache):
     import ggv
     def one(d):
@@ -236,6 +261,9 @@ def main():
         got = tribe(host, venue, start, end, cache)
         print(host, len(got), file=sys.stderr)
         rows += got
+    got = feeds(start, end, cache)
+    print("venues' own feeds", len(got), "of them for women", sum(1 for r in got if r["w"]), file=sys.stderr)
+    rows += got
     got = posted(start, end)
     print("venue_posts.json", len(got), file=sys.stderr)
     rows += got
@@ -291,11 +319,11 @@ def main():
             if len(dates) >= 3 and len(dates) >= n_wd[wd] - 1:
                 r0 = rs[0]
                 weekly.append({"wd": wd, "time": tm, "time_label": nice(tm), "title": r0["title"], "venue": r0["venue"],
-                               "url": r0["url"], "source": r0["source"], "dates": dates, "of": n_wd[wd]})
+                               "url": r0["url"], "source": r0["source"], "dates": dates, "of": n_wd[wd], **({"w": True} if any(r.get("w") for r in rs) else {})})
             else:
                 for r in rs:
                     oneoff.append({"date": r["date"], "time": r["time"], "time_label": nice(r["time"]), "title": r["title"],
-                                   "venue": r["venue"], "url": r["url"], "source": r["source"]})
+                                   "venue": r["venue"], "url": r["url"], "source": r["source"], **({"w": True} if r.get("w") else {})})
         # a title that is weekly on some nights is not also a one-off on the others
         wk_titles = {(norm(w["title"]), norm(w["venue"])) for w in weekly}
         extra = [o for o in oneoff if (norm(o["title"]), norm(o["venue"])) in wk_titles]

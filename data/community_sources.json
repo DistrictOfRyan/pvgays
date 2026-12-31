@@ -21,7 +21,7 @@
    "from": "email",
    "status": "active",
    "last_ok": "2026-12-30",
-   "events_found": 154,
+   "events_found": 147,
    "fails": 0,
    "out": [],
    "in": [
@@ -63,6 +63,59 @@
     "thestreisandeffectstarringpatriz",
     "tinathetributestarringdianavillamonte",
     "tributetoadelestarringgloriafiona"
+   ]
+  },
+  {
+   "name": "Elixir Mixology Bar",
+   "url": "https://www.elixirmixologybarpv.com/event-list",
+   "kind": "wix",
+   "ours": "all",
+   "why": "Cocktail bar with live music that welcomes all of the LGBTQ+ community; its own event list",
+   "venue": "Elixir Mixology Bar",
+   "address": "Basilio Badillo 419",
+   "neighborhood": "Zona Romántica",
+   "added": "2026-12-30",
+   "from": "hand",
+   "status": "active",
+   "last_ok": "2026-12-30",
+   "events_found": 28,
+   "fails": 0,
+   "out": [],
+   "in": [],
+   "seen": [
+    "cosmosisanintimateeveningwithtrombavetusta",
+    "cosmosistrombavetusta",
+    "popnoirstevenretchless",
+    "silkstringsalisonlodashsrobles",
+    "soulafterdarkjoicarter",
+    "soulafterdarkwillwalker",
+    "spanishboleromiguel",
+    "velvetstringsdashsrobles"
+   ]
+  },
+  {
+   "name": "Kim Archer",
+   "url": "https://www.kimarcherband.com/shows",
+   "kind": "event pages",
+   "ours": "all",
+   "why": "Her own show calendar. Out & About PV wrote about her in its Leading Lesbians series, May 8, 2026",
+   "venue": "",
+   "address": "",
+   "neighborhood": "",
+   "added": "2026-12-30",
+   "from": "hand",
+   "status": "active",
+   "last_ok": "2026-12-30",
+   "events_found": 20,
+   "fails": 0,
+   "out": [],
+   "in": [],
+   "seen": [
+    "kimarcherreignitingyourfavorites",
+    "musicintheparkwithkimarcher",
+    "thethursdaypouratopalbarpvwithkimarcherdashsrobles",
+    "thursdaysatthecavewithkimarcherbucerias",
+    "winecheesewednesdaywithkimarcher"
    ]
   }
  ],

@@ -4685,9 +4685,9 @@
    "venue_sites"
   ],
   "description": "Costa Rican duo Alejandra Matus and Dabit Azofeifa mix tango, bolero, swing and folk with theater. Reservations encouraged by WhatsApp 322 267 0148.",
-  "category": "women",
+  "category": "music",
   "score": 5,
-  "score_reason": "Rated by where it happens: Elixir Mixology Bar (lesbian-owned bar and safe space for queer women, open to all).",
+  "score_reason": "Rated by where it happens: Elixir Mixology Bar (gay-owned and proudly inclusive, in its own words).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -10233,10 +10233,10 @@
   "lanes": [
    "town"
   ],
-  "description": "DJ Voidlove plays the lesbian-owned cocktail bar from 9pm.",
-  "category": "women",
+  "description": "DJ Voidlove plays the cocktail bar from 9pm.",
+  "category": "music",
   "score": 5,
-  "score_reason": "Rated by where it happens: Elixir Mixology Bar (lesbian-owned bar and safe space for queer women, open to all).",
+  "score_reason": "Rated by where it happens: Elixir Mixology Bar (gay-owned and proudly inclusive, in its own words).",
   "service": false,
   "projected": false,
   "pick": false,
@@ -11858,6 +11858,32 @@
   "men_only": true,
   "pick": false,
   "id": "2027-01-03-21-00-studs-bear-and-leather-bar-studs-new-years-week-puerto-vallarta"
+ },
+ {
+  "title": "Velvet Strings: Dashs Robles",
+  "date": "2027-01-03",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Elixir Mixology Bar",
+  "address": "Basilio Badillo 419, Zona Romántica, Emiliano Zapata, 48380 Puerto Vallarta, Jal., Mexico",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.elixirmixologybarpv.com/event-details/velvet-strings-dashs-robles-2027-01-03-20-00",
+  "sources": [
+   "https://www.elixirmixologybarpv.com/event-details/velvet-strings-dashs-robles-2027-01-03-20-00"
+  ],
+  "lanes": [
+   "community"
+  ],
+  "description": "Dashs Robles plays Spanish guitar from 8 to 10pm.",
+  "category": "music",
+  "score": 5,
+  "score_reason": "Rated by where it happens: Elixir Mixology Bar (gay-owned and proudly inclusive, in its own words).",
+  "service": false,
+  "projected": false,
+  "regular": false,
+  "pick": false,
+  "id": "2027-01-03-20-00-elixir-mixology-bar-velvet-strings-dashs-robles"
  },
  {
   "title": "Drag Shows at La Noche Puerto Vallarta",

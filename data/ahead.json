@@ -490,6 +490,23 @@
     },
     {
      "wd": 3,
+     "time": "14:00",
+     "time_label": "2pm",
+     "title": "Thursdays at The Cave with Kim Archer - Bucerias",
+     "venue": "The Cave",
+     "url": "https://kimarchermusic.com/event/6822770/793061683/thursdays-at-the-cave-with-kim-archer-bucerias",
+     "source": "kimarcherband.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
      "time": "17:00",
      "time_label": "5pm",
      "title": "ODA by Tromba Vetusta",
@@ -581,6 +598,23 @@
      "venue": "The Palm Cabaret & Bar",
      "url": "https://thepalmcabaret.com/event/cecille-you-ask-she-delivers-8/",
      "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "The Thursday Pour at Opal Bar PV with Kim Archer & Dashs Robles",
+     "venue": "Opal Bar PV",
+     "url": "https://kimarchermusic.com/event/6850070/794394483/the-thursday-pour-at-opal-bar-pv-with-kim-archer-dashs-robles",
+     "source": "kimarcherband.com",
      "dates": [
       "2027-01-07",
       "2027-01-14",
@@ -1158,6 +1192,52 @@
      ]
     },
     {
+     "date": "2027-01-02",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "2027 Dream Big, Shine Bright, Love Always",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=2027-dream-big-shine-bright-love-always-2027-01-02",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-01-02"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-01-02"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "Music in the Park with Luis Villanova",
+     "venue": "Isla Cuale",
+     "url": "https://vallartagardenclub.com/mitp",
+     "source": "vallartagardenclub.com",
+     "dates": [
+      "2027-01-03"
+     ],
+     "times": [
+      "4pm"
+     ],
+     "at": [
+      [
+       "4pm",
+       [
+        "2027-01-03"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-01-03",
      "time": "17:00",
      "time_label": "5pm",
@@ -1224,6 +1304,29 @@
      "at": [
       [
        "5pm",
+       [
+        "2027-01-03"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Love in the New Year!",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=love-in-the-new-year-2027-01-03",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-01-03"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
        [
         "2027-01-03"
        ]
@@ -1452,8 +1555,8 @@
      "time_label": "6pm",
      "title": "Gabriela Heart - Mystic Women",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1654639017741605/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=gabriela-heart-mystic-women-2027-01-07",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-01-07",
       "2027-01-21"
@@ -1513,6 +1616,31 @@
        "8pm",
        [
         "2027-01-07"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Pop Noir: Steven Retchless",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/pop-noir-steven-retchless-2027-01-07-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-01-07",
+      "2027-01-21"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-01-07",
+        "2027-01-21"
        ]
       ]
      ]
@@ -1617,6 +1745,31 @@
     },
     {
      "date": "2027-01-08",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Nick Rogers - Intimate Inspirations",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=nick-rogers-intimate-inspirations-2027-01-08",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-01-08",
+      "2027-01-22"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-01-08",
+        "2027-01-22"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-08",
      "time": "19:30",
      "time_label": "7:30pm",
      "title": "Madera Strings - An Infiltered Musical Journey",
@@ -1634,6 +1787,31 @@
        "7:30pm",
        [
         "2027-01-08"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Soul After Dark: Will Walker",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/soul-after-dark-will-walker-2027-01-08-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-01-08",
+      "2027-01-22"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-01-08",
+        "2027-01-22"
        ]
       ]
      ]
@@ -1684,8 +1862,8 @@
      "time_label": "6pm",
      "title": "Romance - David Garcia Live!",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1828526068181180/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=romance-david-garcia-live-2027-01-09",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-01-09"
      ],
@@ -1811,8 +1989,9 @@
      "time_label": "6pm",
      "title": "Her Night Out",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1136024262621522/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=her-night-out-2027-01-10",
+     "source": "blackmirrorpv.com",
+     "w": true,
      "dates": [
       "2027-01-10"
      ],
@@ -1845,6 +2024,29 @@
      "at": [
       [
        "7pm",
+       [
+        "2027-01-10"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Spanish Bolero: Miguel",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/spanish-bolero-miguel-2027-01-10-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-01-10"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
        [
         "2027-01-10"
        ]
@@ -1944,13 +2146,38 @@
      ]
     },
     {
+     "date": "2027-01-13",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Jason Mathis - J Notes",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=jason-mathis-j-notes-2027-01-13",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-01-13",
+      "2027-01-27"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-01-13",
+        "2027-01-27"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-01-14",
      "time": "18:00",
      "time_label": "6pm",
      "title": "Con Alma y Pasion - Alej Alejandro",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1170459369287856/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=con-alma-y-pasion-alej-alejandro-2027-01-14",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-01-14"
      ],
@@ -2091,8 +2318,8 @@
      "time_label": "6pm",
      "title": "Brenda Gavino - A Voice & Piano Spell",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/2407137600022365/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=brenda-gavino-live-at-black-mirror-2027-01-15",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-01-15",
       "2027-01-29"
@@ -2111,13 +2338,38 @@
      ]
     },
     {
+     "date": "2027-01-15",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Soul After Dark: Joi Carter",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/soul-after-dark-joi-carter-2027-01-15-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-01-15",
+      "2027-01-29"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-01-15",
+        "2027-01-29"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-01-16",
      "time": "18:00",
      "time_label": "6pm",
      "title": "Angeloo Live at Black Mirror",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1696368145529567/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=angeloo-live-at-black-mirror-2027-01-16",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-01-16"
      ],
@@ -2157,6 +2409,31 @@
      ]
     },
     {
+     "date": "2027-01-17",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Silk & Strings: Alison Lo & Dashs Robles",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/silk-strings-alison-lo-dashs-robles-2027-01-17-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-01-17",
+      "2027-01-31"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-01-17",
+        "2027-01-31"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-01-19",
      "time": "18:00",
      "time_label": "6pm",
@@ -2180,13 +2457,36 @@
      ]
     },
     {
+     "date": "2027-01-19",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Cosmosis: Tromba Vetusta",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/cosmosis-tromba-vetusta-2027-01-19-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-01-19"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-01-19"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-01-20",
      "time": "18:00",
      "time_label": "6pm",
-     "title": "Visions of Love",
+     "title": "Visions of Love - Miana Melendez",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1660194735648525/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=visions-of-love-miana-melendez-2027-02-20",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-01-20"
      ],
@@ -2300,8 +2600,8 @@
      "time_label": "6pm",
      "title": "Kim Archer - Reignite Your Favorite Songs",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1057014640682688/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=kim-archer-reignite-your-favorite-songs-2027-01-23",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-01-23"
      ],
@@ -2481,8 +2781,8 @@
      "time_label": "6pm",
      "title": "Gloria Fiona Live at Black Mirror",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1048338167698129/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=gloria-fiona-live-at-black-mirror-2027-01-24",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-01-24"
      ],
@@ -2492,6 +2792,29 @@
      "at": [
       [
        "6pm",
+       [
+        "2027-01-24"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Velvet Strings: Dashs Robles",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/velvet-strings-dashs-robles-2027-01-24-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-01-24"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
        [
         "2027-01-24"
        ]
@@ -2633,6 +2956,29 @@
      "venue": "Cheeky Pool Club",
      "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
      "source": "outandaboutpv.com",
+     "dates": [
+      "2027-01-26"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-01-26"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Tangolero - Tromba Vetusta",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=tangolero-tromba-vetusta-2027-01-26",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-01-26"
      ],
@@ -3205,6 +3551,29 @@
     },
     {
      "date": "2027-01-31",
+     "time": "16:00",
+     "time_label": "4pm",
+     "title": "Music in the Park with Kim Archer",
+     "venue": "Isla Cuale",
+     "url": "https://www.facebook.com/events/943406072041275",
+     "source": "facebook.com",
+     "dates": [
+      "2027-01-31"
+     ],
+     "times": [
+      "4pm"
+     ],
+     "at": [
+      [
+       "4pm",
+       [
+        "2027-01-31"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-01-31",
      "time": "17:00",
      "time_label": "5pm",
      "title": "Shine On: An Evening with Pink Floyd",
@@ -3250,7 +3619,7 @@
      ]
     }
    ],
-   "n_rows": 357
+   "n_rows": 385
   },
   {
    "ym": "2027-02",
@@ -3659,6 +4028,23 @@
     },
     {
      "wd": 3,
+     "time": "14:00",
+     "time_label": "2pm",
+     "title": "Thursdays at The Cave with Kim Archer - Bucerias",
+     "venue": "The Cave",
+     "url": "https://kimarchermusic.com/event/6822770/793061687/thursdays-at-the-cave-with-kim-archer-bucerias",
+     "source": "kimarcherband.com",
+     "dates": [
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
      "time": "17:00",
      "time_label": "5pm",
      "title": "Branden & James – The Beatles & Coldplay: Reimagined",
@@ -3749,6 +4135,23 @@
      "venue": "The Palm Cabaret & Bar",
      "url": "https://thepalmcabaret.com/event/cecille-you-ask-she-delivers-12/",
      "source": "thepalmcabaret.com",
+     "dates": [
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25"
+     ],
+     "of": 4,
+     "also": []
+    },
+    {
+     "wd": 3,
+     "time": "21:00",
+     "time_label": "9pm",
+     "title": "The Thursday Pour at Opal Bar PV with Kim Archer & Dashs Robles",
+     "venue": "Opal Bar PV",
+     "url": "https://kimarchermusic.com/event/6850070/794394487/the-thursday-pour-at-opal-bar-pv-with-kim-archer-dashs-robles",
+     "source": "kimarcherband.com",
      "dates": [
       "2027-02-04",
       "2027-02-11",
@@ -4310,10 +4713,11 @@
      "time_label": "6pm",
      "title": "Gabriela Heart - Mystic Women",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1654639017741605/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=gabriela-heart-mystic-women-2027-02-04",
+     "source": "blackmirrorpv.com",
      "dates": [
-      "2027-02-04"
+      "2027-02-04",
+      "2027-02-18"
      ],
      "times": [
       "6pm"
@@ -4322,7 +4726,8 @@
       [
        "6pm",
        [
-        "2027-02-04"
+        "2027-02-04",
+        "2027-02-18"
        ]
       ]
      ]
@@ -4346,6 +4751,31 @@
        "8pm",
        [
         "2027-02-04"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Pop Noir: Steven Retchless",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/pop-noir-steven-retchless-2027-02-04-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-02-04",
+      "2027-02-18"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-02-04",
+        "2027-02-18"
        ]
       ]
      ]
@@ -4450,6 +4880,31 @@
     },
     {
      "date": "2027-02-05",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Nick Rogers - Intimate Inspirations",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=nick-rogers-intimate-inspirations-2027-02-05",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-02-05",
+      "2027-02-19"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-02-05",
+        "2027-02-19"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-02-05",
      "time": "19:30",
      "time_label": "7:30pm",
      "title": "Madera Strings - An Infiltered Musical Journey",
@@ -4469,6 +4924,31 @@
        [
         "2027-02-05",
         "2027-02-25"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Soul After Dark: Will Walker",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/soul-after-dark-will-walker-2027-02-05-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-02-05",
+      "2027-02-19"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-02-05",
+        "2027-02-19"
        ]
       ]
      ]
@@ -4633,6 +5113,29 @@
      ]
     },
     {
+     "date": "2027-02-07",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Spanish Bolero: Miguel",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/spanish-bolero-miguel-2027-02-07-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-02-07"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-02-07"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-02-08",
      "time": "21:00",
      "time_label": "9pm",
@@ -4706,6 +5209,31 @@
      ]
     },
     {
+     "date": "2027-02-10",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Jason Mathis - J Notes",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=jason-mathis-j-notes-2027-02-10",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-02-10",
+      "2027-02-24"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-02-10",
+        "2027-02-24"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-02-11",
      "time": "17:30",
      "time_label": "5:30pm",
@@ -4734,8 +5262,8 @@
      "time_label": "6pm",
      "title": "Con Alma y Pasion - Alej Alejandro",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1170459369287856/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=con-alma-y-pasion-alej-alejandro-2027-02-11",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-02-11"
      ],
@@ -4855,10 +5383,11 @@
      "time_label": "6pm",
      "title": "Brenda Gavino - A Voice & Piano Spell",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/2407137600022365/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=brenda-gavino-live-at-black-mirror-2027-02-12",
+     "source": "blackmirrorpv.com",
      "dates": [
-      "2027-02-12"
+      "2027-02-12",
+      "2027-02-26"
      ],
      "times": [
       "6pm"
@@ -4867,7 +5396,33 @@
       [
        "6pm",
        [
-        "2027-02-12"
+        "2027-02-12",
+        "2027-02-26"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Soul After Dark: Joi Carter",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/soul-after-dark-joi-carter-2027-02-12-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-02-12",
+      "2027-02-26"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-02-12",
+        "2027-02-26"
        ]
       ]
      ]
@@ -4903,8 +5458,8 @@
      "time_label": "6pm",
      "title": "Romance - David Garcia Live!",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1828526068181180/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=romance-david-garcia-live-2027-02-13",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-02-13"
      ],
@@ -4993,6 +5548,31 @@
     },
     {
      "date": "2027-02-14",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Silk & Strings: Alison Lo & Dashs Robles",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/silk-strings-alison-lo-dashs-robles-2027-02-14-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-02-14",
+      "2027-02-28"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-02-14",
+        "2027-02-28"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-02-14",
      "time": "21:00",
      "time_label": "9pm",
      "title": "Madonna – Tribute Starring Waleska",
@@ -5040,13 +5620,36 @@
      ]
     },
     {
+     "date": "2027-02-16",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Cosmosis: Tromba Vetusta",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/cosmosis-tromba-vetusta-2027-02-16-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-02-16"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-02-16"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-02-17",
      "time": "18:00",
      "time_label": "6pm",
-     "title": "Visions of Love",
+     "title": "Visions of Love - Miana Melendez",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1660194735648525/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=visions-of-love-miana-melendez-2027-02-17",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-02-17"
      ],
@@ -5183,8 +5786,8 @@
      "time_label": "6pm",
      "title": "Angeloo Live at Black Mirror",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1696368145529567/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=angeloo-live-at-black-mirror-2027-02-20",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-02-20"
      ],
@@ -5270,6 +5873,29 @@
      ]
     },
     {
+     "date": "2027-02-21",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Velvet Strings: Dashs Robles",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/velvet-strings-dashs-robles-2027-02-21-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-02-21"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-02-21"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-02-23",
      "time": "18:00",
      "time_label": "6pm",
@@ -5277,6 +5903,29 @@
      "venue": "Kathleen Carrillo Galleries",
      "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
      "source": "outandaboutpv.com",
+     "dates": [
+      "2027-02-23"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-02-23"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Tangolero - Tromba Vetusta",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=tangolero-tromba-vetusta-2027-02-23",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-02-23"
      ],
@@ -5415,8 +6064,8 @@
      "time_label": "6pm",
      "title": "Kim Archer - Reignite Your Favorite Songs",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1057014640682688/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=kim-archer-reignite-your-favorite-songs-2027-02-27",
+     "source": "blackmirrorpv.com",
      "dates": [
       "2027-02-27"
      ],
@@ -5502,7 +6151,7 @@
      ]
     }
    ],
-   "n_rows": 270
+   "n_rows": 296
   },
   {
    "ym": "2027-03",
@@ -6232,6 +6881,29 @@
      "date": "2027-03-04",
      "time": "18:00",
      "time_label": "6pm",
+     "title": "Gabriela Heart - Mystic Women",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=gabriela-heart-mystic-women-2027-03-04",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-03-04"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-03-04"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-03-04",
+     "time": "18:00",
+     "time_label": "6pm",
      "title": "Gay+ Mixer at Sanctuary PV",
      "venue": "Sanctuary PV",
      "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
@@ -6345,6 +7017,29 @@
        [
         "2027-03-05",
         "2027-03-19"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-03-05",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Nick Rogers - Intimate Inspirations",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=nick-rogers-intimate-inspirations-2027-03-05",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-03-05"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-03-05"
        ]
       ]
      ]
@@ -6484,6 +7179,29 @@
      ]
     },
     {
+     "date": "2027-03-07",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Spanish Bolero: Miguel",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/spanish-bolero-miguel-2027-03-07-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-03-07"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-03-07"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-03-09",
      "time": "18:00",
      "time_label": "6pm",
@@ -6527,6 +7245,52 @@
        [
         "2027-03-09",
         "2027-03-23"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-03-10",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Jason Mathis - J Notes",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=jason-mathis-j-notes-2027-03-10",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-03-10"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-03-10"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-03-11",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Con Alma y Pasion - Alej Alejandro",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=con-alma-y-pasion-alej-alejandro-2027-03-11",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-03-11"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-03-11"
        ]
       ]
      ]
@@ -6603,6 +7367,29 @@
      ]
     },
     {
+     "date": "2027-03-12",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Brenda Gavino - A Voice & Piano Spell",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=brenda-gavino-live-at-black-mirror-2027-03-12",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-03-12"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-03-12"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-03-13",
      "time": "17:00",
      "time_label": "5pm",
@@ -6623,6 +7410,29 @@
        [
         "2027-03-13",
         "2027-03-27"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-03-13",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Romance - David Garcia Live!",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=romance-david-garcia-live-2027-03-13",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-03-13"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-03-13"
        ]
       ]
      ]
@@ -6681,8 +7491,9 @@
      "time_label": "6pm",
      "title": "Her Night Out",
      "venue": "Black Mirror",
-     "url": "https://www.facebook.com/events/1136024262621522/",
-     "source": "facebook.com",
+     "url": "https://blackmirrorpv.com/event?e=her-night-out-2027-03-14",
+     "source": "blackmirrorpv.com",
+     "w": true,
      "dates": [
       "2027-03-14"
      ],
@@ -6788,6 +7599,52 @@
        "6pm",
        [
         "2027-03-16"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-03-16",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Cosmosis: Tromba Vetusta",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/cosmosis-tromba-vetusta-2027-03-16-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-03-16"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-03-16"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-03-17",
+     "time": "18:00",
+     "time_label": "6pm",
+     "title": "Visions of Love - Miana Melendez",
+     "venue": "Black Mirror",
+     "url": "https://blackmirrorpv.com/event?e=visions-of-love-miana-melendez-2027-03-17",
+     "source": "blackmirrorpv.com",
+     "dates": [
+      "2027-03-17"
+     ],
+     "times": [
+      "6pm"
+     ],
+     "at": [
+      [
+       "6pm",
+       [
+        "2027-03-17"
        ]
       ]
      ]
@@ -6924,6 +7781,29 @@
      "at": [
       [
        "7pm",
+       [
+        "2027-03-21"
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2027-03-21",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Velvet Strings: Dashs Robles",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/velvet-strings-dashs-robles-2027-03-21-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-03-21"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
        [
         "2027-03-21"
        ]
@@ -7069,7 +7949,7 @@
      ]
     }
    ],
-   "n_rows": 207
+   "n_rows": 217
   },
   {
    "ym": "2027-04",
@@ -7436,6 +8316,29 @@
      ]
     },
     {
+     "date": "2027-04-20",
+     "time": "20:00",
+     "time_label": "8pm",
+     "title": "Cosmosis: Tromba Vetusta",
+     "venue": "Elixir Mixology Bar",
+     "url": "https://www.elixirmixologybarpv.com/event-details/cosmosis-tromba-vetusta-2027-04-20-20-00",
+     "source": "elixirmixologybarpv.com",
+     "dates": [
+      "2027-04-20"
+     ],
+     "times": [
+      "8pm"
+     ],
+     "at": [
+      [
+       "8pm",
+       [
+        "2027-04-20"
+       ]
+      ]
+     ]
+    },
+    {
      "date": "2027-04-22",
      "time": "19:30",
      "time_label": "7:30pm",
@@ -7576,7 +8479,7 @@
      ]
     }
    ],
-   "n_rows": 54
+   "n_rows": 55
   }
  ]
 }
