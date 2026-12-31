@@ -65,13 +65,11 @@ def ahead_kicker(A, es=False):
     if es:
         name = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"][mo - 1]
         ask = f"¿Vienes más adelante este mes? Para lo que queda de {name}" if rest else f"¿Planeas venir más adelante en la temporada? Para {name}"
-        return (f"{ask} ya hay {len(m['weekly'])} shows que se repiten cada semana "
-                f"y {len(m['oneoff'])} con fecha fija en los calendarios de los lugares" + (f", más {len(big)} fechas grandes como {big_name(m, True)}" if big else "")
-                + ". Elige un mes.")
+        return (f"{ask} ya hay " + (f"{len(big)} fechas grandes como {big_name(m, True)}, " if big else "")
+                + f"{len(m['oneoff'])} shows con fecha fija y {len(m['weekly'])} que se repiten cada semana, según los calendarios de los lugares y de GayGuide Vallarta. Elige un mes.")
     ask = f"Coming later this month? The rest of {WK.MONTHS[mo - 1]}" if rest else f"Coming later in the season? {WK.MONTHS[mo - 1]}"
-    return (f"{ask} already has {len(m['weekly'])} shows running every week and "
-            f"{len(m['oneoff'])} more booked for set nights on the venues' own calendars" + (f", plus {len(big)} big dates like {big_name(m)}" if big else "")
-            + ". Pick a month.")
+    return (f"{ask} already has " + (f"{len(big)} big dates like {big_name(m)}, " if big else "")
+            + f"{len(m['oneoff'])} shows booked for set nights and {len(m['weekly'])} that run every week, from the venues' own calendars and GayGuide Vallarta's. Pick a month.")
 
 
 def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92, colors=("var(--pink)", "var(--cream)"), year=""):

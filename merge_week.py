@@ -12,6 +12,7 @@ import collections
 import glob
 import json
 import sys
+import zlib
 import os
 import datetime as dt
 import re
@@ -1129,13 +1130,14 @@ def main():
     seen = collections.Counter(r["id"] for r in merged)
     for r in merged:
         if seen[r["id"]] > 1:
-            r["id"] += "-" + str(abs(hash(r["url"])) % 997)
+            r["id"] += "-" + str(zlib.crc32(r["url"].encode()) % 997)   # the same on every run: hash() isn't, and a saved event is kept by its id
     merged.sort(key=lambda r: (r["date"], r["start_time"] or "99", -r["score"], r["title"]))
     # What we learned after the listing was written (sold out, moved, cancelled), so a rebuild cannot undo it (2026-12-24).
     npath = os.path.join(BASE, "data", "event_notes.json")
     for n in (json.load(open(npath, encoding="utf-8")) if os.path.exists(npath) else []):
         if n.get("drop"):  # canceled: the listing sites can keep showing it for weeks (2026-12-28, Sherry Vine)
-            merged = [r for r in merged if not (n["date"] in (r["date"], WK.calendar_day(r)) and n["url"] in [r["url"], *r["sources"]])]
+            # with a "title" only that row goes: one Instagram guide feeds dozens of rows (2026-12-31)
+            merged = [r for r in merged if not (n["date"] in (r["date"], WK.calendar_day(r)) and n["url"] in [r["url"], *r["sources"]] and n.get("title", "") in r["title"])]
             continue
         for r in merged:
             # "title" is part of its name, for a venue whose whole calendar is one address (Playroom, 2026-12-30)

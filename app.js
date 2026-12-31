@@ -808,7 +808,7 @@
     const ahTab = (k) => {
       const m = AH[k], { mo, y } = ahMonth(m);
       return `<button class="ah-tab" role="tab" type="button" data-k="${k}" aria-selected="${k === 0}"><b>${m.from ? t(`Rest of ${cap(MONTHS[mo - 1])}`, `Lo que queda de ${MONTHS[mo - 1]}`) : cap(MONTHS[mo - 1])}</b>` +
-        `<span>${m.weekly.length} ${t("weekly", "semanales")} · ${m.oneoff.length} ${t("set nights", "con fecha")}${m.big.length ? ` · ${m.big.length} ${t("big dates", "fechas grandes")}` : ""}</span></button>`;
+        `<span>${m.big.length ? `${m.big.length} ${t("big dates", "fechas grandes")} · ` : ""}${m.oneoff.length} ${t("set nights", "con fecha")} · ${m.weekly.length} ${t("weekly", "semanales")}</span></button>`;
     };
     const ahBody = (k) => {
       const m = AH[k], { mo, y } = ahMonth(m), mname = cap(MONTHS[mo - 1]);
@@ -816,6 +816,12 @@
       if (m.big.length) {
         h += `<h3 class="ah-h">${t("Big dates", "Fechas grandes")}</h3><div class="ah-big">` + m.big.map((b) =>
           `<a class="ah-big-i" href="${esc(b.url)}" target="_blank" rel="noopener"><span class="d">${range(b.date_start, b.date_end)}</span><b>${esc(b.name)}</b></a>`).join("") + `</div>`;
+      }
+      // what happens on set nights comes before what runs every week, here as everywhere on the site (2026-12-31)
+      if (m.oneoff.length) {
+        h += `<h3 class="ah-h">${t("Booked for set nights", "Con fecha fija")}</h3><ul class="ah-runs">` + m.oneoff.map((o) =>
+          `<li class="ah-run"><span class="d">${dayList(o.dates)}</span><span><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(splitTitle(o.title, o.venue)[0])}</a>` +
+          `<span class="vn2">${esc(o.venue)}${o.times.length > 1 && o.at ? o.at.map(([tm, ds]) => " · " + esc(tm) + ": " + dayList(ds)).join("") : o.times.length ? " · " + esc(o.times[0]) : ""}</span></span></li>`).join("") + `</ul>`;
       }
       if (m.weekly.length) {
         h += `<h3 class="ah-h">${t(`Every week in ${mname}`, `Cada semana de ${MONTHS[mo - 1]}`)}</h3>` +
@@ -827,11 +833,6 @@
               `<a class="ah-wk-i" href="${esc(w.url)}" target="_blank" rel="noopener" title="${esc(t(`Listed ${w.listed} of ${w.of} ${dn}s`, `En ${w.listed} de ${w.of} ${dn.toLowerCase()}`))}"><span class="tm">${esc(w.time_label)}</span><b>${esc(splitTitle(w.title, w.venue)[0])}</b><span class="vn2">${esc(w.venue)}</span></a>`).join("")
               : `<p class="ah-note">${t("Nothing weekly listed yet.", "Nada semanal todavía.")}</p>`) + `</div>`;
           }).join("") + `</div>`;
-      }
-      if (m.oneoff.length) {
-        h += `<h3 class="ah-h">${t("Booked for set nights", "Con fecha fija")}</h3><ul class="ah-runs">` + m.oneoff.map((o) =>
-          `<li class="ah-run"><span class="d">${dayList(o.dates)}</span><span><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(splitTitle(o.title, o.venue)[0])}</a>` +
-          `<span class="vn2">${esc(o.venue)}${o.times.length > 1 && o.at ? o.at.map(([tm, ds]) => " · " + esc(tm) + ": " + dayList(ds)).join("") : o.times.length ? " · " + esc(o.times[0]) : ""}</span></span></li>`).join("") + `</ul>`;
       }
       h += `<p class="ah-src">${t(`From the venues' own calendars (The Palm Cabaret, Coco Cabaret) and GayGuide Vallarta's, read ${fmtShort(parseISO(CONFIG.ahead.built))}. Shows can still change, so check the venue's page before you book.`,
         `De los calendarios de los propios lugares (The Palm Cabaret, Coco Cabaret) y el de GayGuide Vallarta, leídos el ${fmtShort(parseISO(CONFIG.ahead.built))}. Los shows pueden cambiar, así que revisa la página del lugar antes de reservar.`)}</p>`;
