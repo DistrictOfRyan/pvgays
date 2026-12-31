@@ -11,6 +11,7 @@
   const nightOf = () => new Date(PVT().getTime() - 5 * 36e5).toISOString().slice(0, 10);
   CONFIG.today = nightOf();
   document.querySelectorAll("[data-until]").forEach((e) => { if (e.dataset.until < CONFIG.today) e.remove(); }); // a big week that is over
+  for (let i = DATA.length; i--;) if (DATA[i].until && DATA[i].until < CONFIG.today) DATA.splice(i, 1); // and a directory row past its last day
   if ($("#bigweeks") && !$("#bigweeks li")) $("#bigweeks").remove();
   const EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   const DOW = ES ? ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]

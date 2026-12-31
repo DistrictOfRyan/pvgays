@@ -570,6 +570,7 @@ cabaret theater theatre lounge club bar resort hotel""".split())
 # are one show when they sit at the same venue and the same minute and the named one is the same kind of thing.
 GEN_KIND = re.compile(r"^(?:nightly |daily |weekly )?(drag shows?|go-?go boys?|karaoke|live music) at ", re.I)
 HHT = re.compile(r"happy\s*hour", re.I)
+HH_ASIDE = re.compile(r"\w{3,}.*[,(+&/|]\s*(?:with\s+|then\s+)?happy\s*hour", re.I)  # "Bingo Bitch, Happy Hour 3-7" is the bingo
 
 
 def one_place(a, b):
@@ -580,8 +581,10 @@ def one_place(a, b):
 
 def same_kind(q, r):
     """A happy hour and a party at the same bar at the same hour are two things (2026-12-11: Paco's Ranch's posada on
-    Dec 14 was folded into its daily 10pm happy hour row because both started at 10pm)."""
-    return bool(HHT.search(q["title"])) == bool(HHT.search(r["title"]))
+    Dec 14 was folded into its daily 10pm happy hour row because both started at 10pm). One only mentioned after the event's
+    name is still the event (2026-12-31: Bar Frida's bingo carried the link of its happy hour)."""
+    hh = lambda e: bool(HHT.search(e["title"])) and not HH_ASIDE.search(e["title"])
+    return hh(q) == hh(r)
 KIND_WORDS = {"drag": r"drag|queen|diva|show|girls|cabaret", "go": r"go-?go|boys|dancer", "kar": r"karaoke", "liv": r"music|band|live|sing"}
 
 

@@ -8,8 +8,11 @@
   python tools/check_directory.py links                every website/instagram/facebook field is a URL of the right site
                                                        (2026-12-11: notes sat in Facebook fields and showed as broken links,
                                                        and '@handle' values never showed at all)
+  python tools/check_directory.py over                 no live entry only names dates that have passed (2026-12-31: a December 30 concert, a
+                                                       November resort week and an exhibition that ended in June were still listed).
+                                                       Give it "until": its last day, or take the old date out of "when"
 """
-import json, os, re, sys, urllib.request, concurrent.futures as cf
+import datetime as dt, json, os, re, sys, urllib.request, concurrent.futures as cf
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, ROOT)
@@ -35,9 +38,30 @@ def loads(u):
         return u, False
 
 
+DAY = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (\d{1,2})(?:\s*(?:-|to|and|&)\s*(?:[A-Z][a-z]+ )?(\d{1,2}))?,? (20\d\d)")
+# a past date that says when something began, was announced or was last read is no expired event
+FINE = re.compile(r"(?i)\b(since|like its|open(?:ed|s)?|first|last (?:held|run)|each|every|annual|edition|began|post(?:ed)?|as of|named|installed|went live|listed|debut|from|revived|instagram|"
+                  r"set to start|(?:satur|sun|mon|tues|wednes|thurs|fri)days|closed|ran)\b")
+
+
+def over(m, today=None):
+    """The live entries whose "when" only names days that have passed."""
+    today, out = today or dt.date.today(), []
+    for e in live(m):
+        days = [dt.date(int(y), "jan feb mar apr may jun jul aug sep oct nov dec".split().index(mo.lower()) + 1, int(b or a)) for mo, a, b, y in DAY.findall(e.get("when") or "")]
+        if days and max(days) < today and not e.get("until") and not FINE.search(e["when"]):
+            out.append(e)
+    return out
+
+
 def main():
     cmd = sys.argv[1]
     m = master()
+    if cmd == "over":
+        bad = over(m)
+        for e in bad:
+            print("  %-60s %s" % (e["name"][:60], e["when"][:110]))
+        print("live entries whose dates have all passed:", len(bad)); return not bad
     if cmd == "live-count":
         n = len(live(m)); need = int(sys.argv[2])
         print("live entries:", n, "need", need); return n >= need

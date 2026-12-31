@@ -120,6 +120,7 @@ def main():
     results["check_site"] = run("check_site", ["check_v2.py", "week"])
     results["check_topics"] = run("check_topics", ["topics.py", "--check"], timeout=300)  # tonight, bars, drag, beach, 2027, hotels in both languages (2026-12-24)
     results["check_submit"] = run("check_submit", ["submit.py", "--check"])  # how venues send us their calendar (2026-12-30)
+    results["check_lost"] = run("check_lost", ["lost_page.py", "--check"])  # an old link leads to this week, not to an error page (2026-12-31)
     results["check_menu"] = run("check_menu", ["site_nav.py", "--check"])  # one menu, the same words on every page (2026-12-30)
     results["check_women"] = run("check_women", ["lesbian.py", "--check"])  # the women's page: its sections, sources and dates (2026-12-30)
     results["check_sticky"] = run("check_sticky", ["check_sticky.py"], timeout=600)  # tonight, saving, sharing, calendar feed (2026-12-23)

@@ -124,6 +124,16 @@ if mode == "live":
                 continue
             out[t.strftime("%H:%M")] = m.group(0).split('"')[3]
         return out
+    def on_feed(sources, e, words):
+        """A venue whose page only frames its public calendar: the page's text never names the night, the calendar does (Playroom, 2026-12-31)."""
+        import calendar_reader as CR
+        from scrapers.venue_sites import PLAYROOM_ICS
+        for u in sources:
+            if "playroompv.com" in u:
+                for x in CR.read(PLAYROOM_ICS)["events"]:
+                    if x["start"].strftime("%Y-%m-%d %H:%M") == f"{e['date']} {e['start_time']}" and sum(w in fold(x["title"]) for w in words) >= min(2, len(words)):
+                        return PLAYROOM_ICS
+        return ""
     fails, report = [], []
     for c in DAYS:
         for pid in c["events"]:
@@ -170,6 +180,8 @@ if mode == "live":
                     near = [t[max(0, m.start() - 20):m.end() + 90] for p in date_pats for m in re.finditer(p, t)]
                     if any(sum(w in x for w in words) >= 2 for x in near):
                         got = (u, "date (the page's own agenda)"); break
+            if not got and words and on_feed(e["sources"], e, words):
+                got = (on_feed(e["sources"], e, words), "date (the venue's own calendar)")
             if conflict:  # hidden data disagrees; only the page's visible date AND time can overrule it
                 h12, mm = int(e["start_time"][:2]) % 12 or 12, e["start_time"][3:]
                 ap = "p ?m" if int(e["start_time"][:2]) >= 12 else "a ?m"

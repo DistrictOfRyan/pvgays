@@ -117,6 +117,12 @@ def rank(e, nights=None):
     return r
 
 
+def can_open(e):
+    """A page we can read back. A night known only from a picture on Instagram can't be confirmed on Sunday, and then the pick is swapped by hand
+    ("Money Ball Drag Karaoke" in the rehearsal of January 4, 2027)."""
+    return any(not re.search(r"instagram\.com|facebook\.com/(?!events/)", u) for u in e["sources"])
+
+
 SOLD_OUT = re.compile(r"(?i)\b(sold[ -]?out|agotad[oa]s?)\b")
 
 
@@ -425,7 +431,7 @@ def draft(start=None, events=None):
     news = lambda e: J.order(e) >= SP.ORDER["unproven"]
     filler = lambda e: (e["category"] in FILL and e["score"] >= 4 and not e.get("service") and not e.get("projected") and not SP.DEAL.search(e["title"])
                         and not GENERIC.match(e["title"]))
-    turn = lambda e: (news(e), R(e) if news(e) else 0, not every_night(e, J), -shown(e, past), J.order(e), rank(e, nights))
+    turn = lambda e: (news(e), R(e) if news(e) else 0, news(e) or can_open(e), not every_night(e, J), -shown(e, past), J.order(e), rank(e, nights))
     days, used = {}, set()
     for d in WEEK.window(start):
         day = sorted([e for e in events if e["date"] == d.isoformat() and (news(e) or filler(e))], key=turn, reverse=True)

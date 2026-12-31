@@ -112,6 +112,7 @@ def papel_svg(prefix, W=1600, H=150, period=400, droop=22, base=10, step=92, col
 
 def main():
     data = BL.keep(json.loads(rd("data", "pv_master.json")))
+    data = [e for e in data if (e.get("until") or "9999") >= datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-6))).date().isoformat()]  # "until" = its last day
     sources = json.loads(rd("data", "pv_sources.json"))
     if isinstance(sources, dict):
         sources = sources.get("sources") or sources.get("sources_found") or []
@@ -940,6 +941,8 @@ def main():
     lz_report += "; " + TP.build()
     import submit as SU  # how venues send us their calendar, and which ones we read
     lz_report += "; " + SU.build()
+    import lost_page as LP  # what an address that isn't there shows
+    lz_report += "; " + LP.build()
     print(f"index.html {len(html)//1024} KB; es/index.html {len(es_html)//1024} KB ({es_report}); {lines_report}; {lz_report}; {len(data)} entries; "
           f"{len(live)} live; bars {bars}; week {len(week)} events from {len(whosts)} hosts")
 
