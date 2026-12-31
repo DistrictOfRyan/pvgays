@@ -31,7 +31,7 @@ CSS = """<style>.week{list-style:none;flex:1;display:flex;flex-direction:column;
 .info li{grid-template-columns:1fr;row-gap:6px}.info h3{font-size:30px;color:var(--pink)}.info p{font:500 27px/1.36 var(--sans);color:var(--ink)}
 .deck footer{margin-top:0;font:600 28px/1.2 var(--sans);color:var(--cream)}
 .week .where,.week .tip{text-wrap:balance}.week .fact{white-space:nowrap}.week .dot.brk{display:block;height:0;visibility:hidden}
-.plain .deck header{margin-top:108px}
+.plain .deck header{margin-top:102px;row-gap:19px}.deck header .eyebrow{font-size:27px;letter-spacing:.14em}.plain .deck .dow.acc{margin-top:20px}
 .cover .which{margin-top:34px;font:400 214px/1.02 var(--display);text-transform:uppercase;color:var(--cream)}
 .cover .which span{color:var(--pink)}.cover .which.es{font-size:188px;line-height:1.16}
 .cover .eyebrow{font-size:26px;letter-spacing:.2em;margin-top:150px}
