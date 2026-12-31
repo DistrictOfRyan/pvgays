@@ -32,13 +32,13 @@ SITE = G.SITE
 esc = G.esc
 
 TOPICS = OrderedDict([
-    ("tonight", dict(en="tonight/", es="es/esta-noche/", door_en="Tonight", door_es="Esta noche")),
-    ("bars", dict(en="gay-bars/", es="es/bares-gay/", door_en="Gay bars", door_es="Bares gay")),
-    ("drag", dict(en="drag-shows/", es="es/shows-drag/", door_en="Drag shows", door_es="Shows drag")),
-    ("beach", dict(en="gay-beach/", es="es/playa-gay/", door_en="Gay beach", door_es="Playa gay")),
-    ("dates", dict(en="gay-events-2027/", es="es/eventos-gay-2027/", door_en="2027 dates", door_es="Fechas 2027")),
-    ("hotels", dict(en="gay-hotels/", es="es/hoteles-gay/", door_en="Gay hotels", door_es="Hoteles gay")),
-    ("weekly", dict(en="every-week/", es="es/cada-semana/", door_en="Every week", door_es="Cada semana")),
+    ("tonight", dict(en="tonight/", es="es/esta-noche/")),
+    ("bars", dict(en="gay-bars/", es="es/bares-gay/")),
+    ("drag", dict(en="drag-shows/", es="es/shows-drag/")),
+    ("beach", dict(en="gay-beach/", es="es/playa-gay/")),
+    ("dates", dict(en="gay-events-2027/", es="es/eventos-gay-2027/")),
+    ("hotels", dict(en="gay-hotels/", es="es/hoteles-gay/")),
+    ("weekly", dict(en="every-week/", es="es/cada-semana/")),
 ])
 DAYS = {"en": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
         "es": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]}
@@ -57,8 +57,6 @@ W = {
                built="Eventos {w} de {y}. Se actualiza cada domingo.", nights="{n} eventos"),
 }
 CSS = G.CSS + """
-.doors{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.doors a{font:600 14px/1 var(--sans);color:var(--cream);text-decoration:none;border:1px solid var(--line-2);border-radius:999px;padding:13px 16px;background:var(--surface)}
-.doors a:hover{border-color:var(--pink)}.doors a[aria-current="page"]{background:var(--pink);border-color:var(--pink);color:#fff}
 main{max-width:860px;margin:0 auto;padding:12px var(--gut) 56px}
 main h2{font:400 clamp(30px,4.6vw,44px)/1.02 var(--display);color:var(--cream);text-transform:uppercase;margin:46px 0 6px}
 main h2 .d{color:var(--muted)}main h3.g{font:700 13px/1.3 var(--sans);color:var(--muted);margin:22px 0 6px}
@@ -84,7 +82,7 @@ details.hh{margin:14px 0 0;border:1px solid var(--line);border-radius:14px;paddi
 .lang{margin-left:auto}
 /* on a phone the answer starts on the first screen: a short header and one swipeable row of links */
 @media (max-width:640px){.ev{grid-template-columns:74px 1fr;gap:4px 12px}.ev.pick{padding:14px}.hero{padding:26px 0 18px}.eyebrow{display:none}h1{font-size:clamp(36px,11.2vw,46px);line-height:.95;max-width:none}
-.lede{font-size:19px;margin-top:12px}.meta{margin-top:12px}.doors{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:16px calc(-1*var(--gut)) 0;padding:0 var(--gut)}.doors::-webkit-scrollbar{display:none}.doors a{flex:none}
+.lede{font-size:19px;margin-top:12px}.meta{margin-top:12px}
 main h2{margin-top:26px}main h2 .d{display:block;font-size:.62em;margin-top:6px}}
 """
 # a night runs to 5am, the same rule app.js uses for the home page
@@ -614,12 +612,6 @@ def notice(page, lang):
     return "".join(f'<div class="callout" role="note" data-until="{n["until"]}"><p><b>{esc(n[lang]["h"])}</b></p><p>{esc(n[lang]["p"])}</p><p><a href="{esc(n["url"])}" target="_blank" rel="noopener">{esc(n[lang]["a"])}</a></p></div>' for n in ns)
 
 
-def doors(lang):
-    """The row of links under the home page's hero, relative to that language's home."""
-    pre = "" if lang == "en" else "../"
-    return ('<nav class="topicdoors" aria-label="' + W[lang]["more"] + '">' + "".join(f'<a href="{pre}{t[lang]}">{t["door_" + lang]}</a>' for t in TOPICS.values()) + "</nav>")
-
-
 def pages():
     """(en_url, es_url, priority) for the sitemap."""
     return [(SITE + t["en"], SITE + t["es"], "0.9") for t in TOPICS.values()]
@@ -692,9 +684,8 @@ def check():
                     say(f"dead link {u}")
             for j in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
                 json.loads(j)
-            root = "" if lang == "en" else "../"
             home = open(os.path.join(DOCS, *(["es"] if lang == "es" else []), "index.html"), encoding="utf-8").read()
-            if f'href="{root}{t[lang]}"' not in home:
+            if f'href="/{t[lang]}"' not in home:   # the menu's link (the second row that repeated it is gone, 2026-12-30)
                 say("not linked from the home page")
     print("topics check:", f"OK, {2 * len(TOPICS)} pages" if not bad else f"{len(bad)} problems")
     for b in bad:

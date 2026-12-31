@@ -691,7 +691,6 @@ def main():
         "AHEAD_KICKER": (ahead_kicker(AHEAD) if AHEAD else ""),
         "GUIDES": __import__("guides").strip("en"),
         "BIGWEEKS": __import__("guides").big_weeks("en", WK.week_start().isoformat()),
-        "DOORS": __import__("topics").doors("en"),
         "CAL_KICKER": ("Big weekends and annual events with confirmed dates, in order. Anything without a posted date "
                        "waits at the bottom until it has one."),
         "HIST_KICKER": ("From Los Balcones in 1982 to the community center taking over a disco space that opened in "

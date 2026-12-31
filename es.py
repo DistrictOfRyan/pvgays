@@ -723,7 +723,6 @@ def build_page(c):
         "AHEAD_KICKER": (c["ahead_kicker"](c["config"]["ahead"], es=True) if c["config"].get("ahead") else ""),
         "GUIDES": __import__("guides").strip("es"),
         "BIGWEEKS": __import__("guides").big_weeks("es", __import__("week").week_start().isoformat()),
-        "DOORS": __import__("topics").doors("es"),
         "CAL_KICKER": ("Los fines de semana grandes y los eventos anuales con fecha confirmada, en orden. Lo que todavía no tiene "
                        "fecha publicada espera al final hasta que la tenga."),
         "HIST_KICKER": ("De Los Balcones en 1982 al centro comunitario que se queda con un espacio de antro que abrió en 1995, más "
