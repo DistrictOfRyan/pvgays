@@ -68,8 +68,8 @@ BANNED = re.compile(r"\b(vibes?|vibrant|unforgettable|don'?t miss|must[- ]see|el
 BANNED_ES = re.compile(r"\b(experiencia|vibra|inolvidable|imperdible|no te lo pierdas|único|única|mágic[oa]|"
                        r"sumérgete|joya)\b", re.I)
 RESEARCH = re.compile(r"\b(check (with|their|the|its|instagram|facebook)|confirm (with|first)|no (start )?time (posted|listed)|"
-                      r"no cover mentioned|just show up|listings? (say|show)|one listing|per (the )?organizers)\b", re.I)
-RESEARCH_ES = re.compile(r"\b(confirma con|checa|revisa su|pregunta en el bar|sin hora publicada|sin cover mencionado)\b", re.I)
+                      r"no cover mentioned|just show up|listings? (say|show)|one listing|per (the )?organizers|schedule confirmed)\b", re.I)
+RESEARCH_ES = re.compile(r"\b(confirma con|horario confirmado|checa|revisa su|pregunta en el bar|sin hora publicada|sin cover mencionado)\b", re.I)
 DASH = re.compile(r"[—–]")
 DIG = re.compile(r"\d+")
 # a deal written the Mexican way ("2x1", "3x2") is the same fact as "BOGO" or "two-for-one" in English, so its digits

@@ -252,5 +252,14 @@
   "date": "2027-01-10",
   "why": "Not a party of its own: its page lists Pool Club's regular week under one name (Thrifty Thursday, Temptation, NKD, the Sunday drag brunch and T-dance), and each of those has its own row. Read 2026-12-30.",
   "drop": true
+ },
+ {
+  "url": "https://www.playroompv.com/actividades",
+  "date": "2027-01-08",
+  "title": "Inicio de temporada XIX",
+  "set": {
+   "price": "$100 MXN ahead, $150 at the door"
+  },
+  "why": "Playroom's own calendar: $100 in advance, $150 at the door, $50 of it toward food or drinks. Read 2026-12-30."
  }
 ]

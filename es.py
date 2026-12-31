@@ -518,6 +518,7 @@ def gloss_es(t, mid=False):
 
 
 TITLE_ES = {
+    "Drag Race season 19 premiere with Tella Novela": "Estreno de Drag Race, temporada 19, con Tella Novela",
     "Yoga": "Clase de yoga", "Happy Hour": "Happy hour", "Four Hours of Happy": "Cuatro horas felices",
     "Rhythm on the Rocks Line Dance": "Baile en línea: Rhythm on the Rocks",
     "Monday Musical Mash-Up": "Monday Musical Mash-Up", "Monday Musical Mash-Up: Piano Bar & Open Mic": "Monday Musical Mash-Up: piano bar y micrófono abierto",

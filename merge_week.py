@@ -1118,7 +1118,8 @@ def main():
             merged = [r for r in merged if not (r["date"] == n["date"] and n["url"] in [r["url"], *r["sources"]])]
             continue
         for r in merged:
-            if r["url"] == n["url"] and r["date"] == n["date"]:
+            # "title" is part of its name, for a venue whose whole calendar is one address (Playroom, 2026-12-30)
+            if r["url"] == n["url"] and r["date"] == n["date"] and n.get("title", "") in r["title"]:
                 r.update(n["set"])
     import runs as RUNS                            # a show its own theatre isn't staging that night, whatever another site says (2026-12-30)
     R = RUNS.Runs()

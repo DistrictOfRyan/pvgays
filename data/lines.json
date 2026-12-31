@@ -44,6 +44,12 @@
 "es": "Bobbi Goddard y su banda, The Others, con country navideño por $757 MXN. Temporada de lentejuela.",
 "src": "202ee23891"
 },
+"a dolly parton tribute|act2pv|17:00": {
+"en": "Vancie Vega's Dolly got a rave from Heidi Parton herself. Back by popular demand, live vocals and all.",
+"es": "La Dolly de Vancie Vega recibió el elogio de la propia Heidi Parton. De regreso por demanda popular, con voz en vivo.",
+"src": "175604befb",
+"own": 1
+},
 "a piece of my heart a janis joplin concert|coco cabaret|17:00": {
 "en": "Monti The Artist and a live band do Janis Joplin, from Piece of My Heart to Mercedes Benz.",
 "es": "Monti The Artist y una banda en vivo hacen a Janis Joplin, de Piece of My Heart a Mercedes Benz.",
@@ -62,9 +68,10 @@
 "own": 1
 },
 "abba golden|the palm cabaret and bar|17:00": {
-"en": "Abba classics and a room ready to sing along, 757 pesos for a trip to the golden age of pop.",
-"es": "Clásicos de Abba y un público listo para cantar, 757 pesos por un viaje a la época dorada del pop.",
-"src": "508bd4611a"
+"en": "Gina Ibarra and Ale Matus do it with 100% live vocals, directed by Daniel Celis. Glitter and harmonies, no lip-sync.",
+"es": "Gina Ibarra y Ale Matus lo hacen con 100% voces en vivo, dirigidas por Daniel Celis. Brillos y armonías, sin lip-sync.",
+"src": "5180c92dd5",
+"own": 1
 },
 "absolutely divine the legendary live era of bette midler|coco cabaret|": {
 "en": "A tribute to Bette Midler's legendary live era, staged at Coco Cabaret.",
@@ -77,9 +84,9 @@
 "src": "41e03dd320"
 },
 "ada vox music speaks|coco cabaret|17:00": {
-"en": "Ada Vox, Top 10 on American Idol and runner-up on Queen of the Universe, sings ballads and pop hits live.",
-"es": "Ada Vox, Top 10 de American Idol y subcampeona de Queen of the Universe, canta en vivo baladas y pop.",
-"src": "42bf7e3ec5",
+"en": "The Voice of Drag, Top 10 on American Idol and runner-up on Queen of the Universe, sings it all live.",
+"es": "La Voz del Drag, Top 10 en American Idol y finalista en Queen of the Universe, canta todo en vivo.",
+"src": "45918f9293",
 "own": 1
 },
 "adam vox|la catrina cantina|19:30": {
@@ -93,15 +100,15 @@
 "src": "e5a97fc2c1"
 },
 "airotic soiree|coco cabaret|19:00": {
-"en": "Aerial acrobatics, burlesque choreography and water-infused staging. Cirque, but make it sultry.",
-"es": "Acrobacias aéreas, coreografía burlesque y escenario con agua. Circo, pero en versión sensual.",
-"src": "692ba616da",
+"en": "Acrobats fly, burlesque sizzles and the staging gets water-infused. Athletic and very sexy.",
+"es": "Acróbatas en el aire, burlesque ardiente y escenario con agua. Atlético y muy sensual.",
+"src": "f0a35ff197",
 "own": 1
 },
 "airotic soiree|coco cabaret|21:00": {
-"en": "World-class acrobats fly over water-infused staging in a burlesque cirque show. Not your average cabaret night.",
-"es": "Acróbatas de talla mundial vuelan sobre un escenario con agua en un show de circo burlesque. Nada de cabaret común.",
-"src": "7b12064dd1",
+"en": "Aerial acrobatics, burlesque and water on the stage. Athletic, sensual, and not a show for the shy.",
+"es": "Acrobacias aéreas, burlesque y agua en el escenario. Atlético, sensual y no es para tímidos.",
+"src": "de387e9621",
 "own": 1
 },
 "alexis macias 70 s 80 s|garbo piano bar|": {
@@ -123,6 +130,12 @@
 "en": "Amy Armstrong and Mark Hartman on piano, every Saturday: music, laughs and real onstage chemistry.",
 "es": "Amy Armstrong y Mark Hartman al piano cada sábado: música, risas y química de verdad en el escenario.",
 "src": "284297d747"
+},
+"amy armstrong legends of rock|nacho daddy|19:30": {
+"en": "Amy Armstrong brings guitar and violin on stage for a brand new rock show. Big vocals, soaring strings, plenty of sass.",
+"es": "Amy Armstrong sube guitarra y violín para un show de rock nuevo. Voces grandes, cuerdas que vuelan y mucho descaro.",
+"src": "4f961de1e5",
+"own": 1
 },
 "amy armstrong s pre new year s eve show|nacho daddy|19:00": {
 "en": "Amy Armstrong's voice at 7pm, so you can still make midnight somewhere else. Or head home. No judgment.",
@@ -146,9 +159,10 @@
 "src": "ba9da65cec"
 },
 "angeloo musical prodigy|la catrina cantina|20:00": {
-"en": "Angeloo, winner of La Voz Zapopan 2025, sings at La Catrina Cantina at 8. A kid with pipes.",
-"es": "Angeloo, ganador de La Voz Zapopan 2025, canta en La Catrina Cantina a las 8. Un niño con voz.",
-"src": "26daa537f3"
+"en": "Angeloo, winner of La Voz Zapopan 2025, sings live. A young boy with a voice that makes the cantina go quiet.",
+"es": "Angeloo, ganador de La Voz Zapopan 2025, canta en vivo. Un niño con una voz que calla la cantina.",
+"src": "2242861bb3",
+"own": 1
 },
 "annie lennox concert experience starring delilah beaucoup|coco cabaret|17:00": {
 "en": "Delilah Beaucoup channels Annie Lennox and Eurythmics live, $757 MXN.",
@@ -206,6 +220,12 @@
 "es": "Amy Armstrong y Fernando Gonzalez se reúnen para tres shows, $757 MXN. Dos voces, un escenario, sin pretextos.",
 "src": "9acd51bbe1"
 },
+"back together again amy armstrong fernando gonzalez|nacho daddy|17:00": {
+"en": "Amy Armstrong and Fernando Gonzalez are back on stage together for three shows only. Chemistry you can't fake.",
+"es": "Amy Armstrong y Fernando Gonzalez vuelven a compartir escenario por solo tres funciones. Química de verdad.",
+"src": "8be4ec4a50",
+"own": 1
+},
 "bahia jazz trio|social club pv|21:00": {
 "en": "Bahia Jazz Trio at Social Club PV, 9pm. Jazz and a cocktail, no dress code drama.",
 "es": "Bahia Jazz Trio en Social Club PV, 9pm. Jazz y un trago, sin drama de vestimenta.",
@@ -256,6 +276,12 @@
 "es": "Beer Bust de 2 a 5 y el Dark Room abierto todo ese rato. Ve midiendo el ritmo, campeón.",
 "src": "66e57ff6bd"
 },
+"beyond the sea and beyond|act2pv|19:30": {
+"en": "Sol Rose, of Cafe Bohemio fame, tackles Bobby Darin's Mack the Knife and Splish Splash with a live band. Back by demand.",
+"es": "Sol Rose, del Cafe Bohemio, ataca a Bobby Darin con Mack the Knife y Splish Splash y banda en vivo. De regreso por demanda.",
+"src": "39f181bc8e",
+"own": 1
+},
 "big a drink night|the banana factory|21:00": {
 "en": "40 oz cocktails at The Banana Factory from 9pm. Size matters, and Tuesday knows it.",
 "es": "Cocteles de 40 oz en The Banana Factory desde las 9pm. El tamaño importa, y el martes lo sabe.",
@@ -270,6 +296,12 @@
 "en": "The Cupula Dolls run the show while the reimagined buffet takes a supporting role. One mimosa included.",
 "es": "Las Cupula Dolls llevan el show mientras el buffet renovado hace de telonero. Un mimosa incluido.",
 "src": "55628fda3a",
+"own": 1
+},
+"big gay drag brunch at pool club pv|pool club casa cupula|11:00": {
+"en": "The Cupula Dolls host a full-scale brunch, buffet and one mimosa included. New pool deck this season.",
+"es": "Las Cupula Dolls guían un brunch a lo grande, con buffet y una mimosa incluida. Nueva terraza esta temporada.",
+"src": "7c3165b9d0",
 "own": 1
 },
 "bingo bitch karaoke retro dj night|onyx|19:00": {
@@ -328,15 +360,15 @@
 "src": "43c1690f3c"
 },
 "boys on fire villains|coco cabaret|19:00": {
-"en": "Season 6 goes wicked: famous villains brought to life by dancers, directed and choreographed by Sebastian Coronel.",
-"es": "La temporada 6 se pone perversa: villanos famosos cobran vida, dirigidos y coreografiados por Sebastian Coronel.",
-"src": "71ff7beb01",
+"en": "Season 6 goes wicked: iconic villains brought to life by dancers, directed and choreographed by Sebastian Coronel.",
+"es": "La temporada 6 se pone perversa: villanos icónicos cobran vida, dirigidos y coreografiados por Sebastian Coronel.",
+"src": "51c81cab5a",
 "own": 1
 },
 "boys on fire villains|coco cabaret|21:00": {
-"en": "Season 6 of the male burlesque cabaret goes wicked: iconic villains, athletic choreography, Sebastian Coronel directing.",
-"es": "La temporada 6 del cabaret burlesco masculino se pone perversa: villanos icónicos, coreografía atlética y Sebastian Coronel dirigiendo.",
-"src": "7ec9b72cf9",
+"en": "Season 6 of the male burlesque cabaret goes wicked: iconic villains brought to life by dancers directed by Sebastian Coronel.",
+"es": "La temporada 6 del cabaret burlesco masculino se pone perversa: villanos icónicos cobran vida bajo la dirección de Sebastian Coronel.",
+"src": "c862161f4c",
 "own": 1
 },
 "branden james the beatles coldplay reimagined|coco cabaret|19:00": {
@@ -348,6 +380,12 @@
 "en": "Brenda Gaviño sings with piano at this small music lounge for $400 MXN. A voice and a piano, no filler.",
 "es": "Brenda Gaviño canta con piano en este pequeño lounge por $400 MXN. Voz y piano, sin relleno.",
 "src": "cb651e8a1e"
+},
+"brenda gavino cancionera mexicana|nacho daddy|20:00": {
+"en": "Brenda Gaviño and a live band walk you through Mexico's treasured songs at Nacho Daddy.",
+"es": "Brenda Gaviño y una banda en vivo te pasean por las canciones queridas de México en Nacho Daddy.",
+"src": "f235ce9ba5",
+"own": 1
 },
 "broadway american idol and star trek stars headline christmas wishes fundraiser|villa tita casitas|18:00": {
 "en": "Broadway, Idol and Star Trek names at 6pm for a children's charity, $2,000 MXN a head.",
@@ -366,9 +404,10 @@
 "src": "b7f7aabce4"
 },
 "carlos santana the gipsy kings a tribute|act2pv|17:00": {
-"en": "Santana and Gipsy Kings riffs by Giorgio Rafael Morales, with a live band behind him.",
-"es": "Riffs de Santana y Gipsy Kings por Giorgio Rafael Morales, con banda en vivo detrás.",
-"src": "b05f850ccf"
+"en": "Giorgio Morales, one of Los Bambinos, plays Santana riffs then flamenco Gipsy Kings with a live band.",
+"es": "Giorgio Morales, de Los Bambinos, toca riffs de Santana y luego flamenco de Gipsy Kings con banda en vivo.",
+"src": "cae5712f93",
+"own": 1
 },
 "cartas drinks specials 50|playroom pv|18:00": {
 "en": "House cocktails at $80 to $110, then a beach toast and fireworks at 11:45pm on Basilio Badillo. Budget-friendly countdown.",
@@ -381,9 +420,10 @@
 "src": "05d3e2f373"
 },
 "cecille you ask she delivers|the palm cabaret and bar|21:00": {
-"en": "Cecille takes your requests at 9pm, Starboys Dancers in tow, for $757 MXN.",
-"es": "Cecille toma tus peticiones a las 9pm, con los Starboys Dancers, por $757 MXN.",
-"src": "f129d41174"
+"en": "Fresh off sold-out Beyoncé tributes, Cecille lets the audience shape the show, backed by the Starboys Dancers.",
+"es": "Tras sus tributos a Beyoncé agotados, Cecille deja que el público arme el show, con los Starboys Dancers.",
+"src": "97b67cea2c",
+"own": 1
 },
 "celebrate christmas|si senor beach|17:00": {
 "en": "Three courses by the sea on the 24th and 25th, $949 MXN per person, sand under the table.",
@@ -623,9 +663,9 @@
 "src": "5e09a18577"
 },
 "coco s in control the janet jackson experience|coco cabaret|21:00": {
-"en": "Coco Montrese takes on Janet Jackson with remixes and choreography that dare you to sit down.",
-"es": "Coco Montrese se transforma en Janet Jackson con remixes y coreografía que no te dejan sentar.",
-"src": "95deff1cd2",
+"en": "Coco Montrese of Drag Race calls Janet her biggest inspiration, and proves it with new choreography and daring remixes.",
+"es": "Coco Montrese, de Drag Race, dice que Janet es su mayor inspiración, y lo prueba con coreografía nueva y remixes atrevidos.",
+"src": "55c61339f3",
 "own": 1
 },
 "colina spay neuter clinic charity bingo|nacho daddy|16:00": {
@@ -634,9 +674,10 @@
 "src": "3b687de68c"
 },
 "come blow your horn open mic|nacho daddy|19:30": {
-"en": "Gouda Gabor's open mic returns to Nacho Daddy at 7:30, and it's free to watch.",
-"es": "El open mic de Gouda Gabor vuelve a Nacho Daddy a las 7:30, y verlo es gratis.",
-"src": "fa54f0aff3"
+"en": "Gouda Gabor hosts a brand new season of open mic where you sing, play or just watch the stars come out. No cover.",
+"es": "Gouda Gabor abre temporada nueva de micrófono abierto: cantas, tocas o nomás ves salir a las estrellas. Sin cover.",
+"src": "89eddaef98",
+"own": 1
 },
 "comedy drag karaoke with angie star|the banana factory|21:00": {
 "en": "No cover and Angie Star on the mic at 9pm. Sing something, or sit back and watch everyone else try.",
@@ -684,9 +725,10 @@
 "src": "61ce7b3197"
 },
 "country line dancing|la catrina cantina|17:00": {
-"en": "Depris teaches country line dancing at 5pm, boots optional but strongly encouraged.",
-"es": "Depris da clase de country line dancing a las 5pm: las botas son opcionales, pero muy recomendadas.",
-"src": "55fa381a77"
+"en": "Depris teaches line dancing at 5pm, no cover, and yes, beginners count too. Boots, laughs, and a little dust.",
+"es": "Depris te enseña line dancing a las 5pm, sin cover, y sí, principiantes también cuentan. Botas, risas y algo de polvo.",
+"src": "4f745c33de",
+"own": 1
 },
 "cowboy fantasy night|the banana factory|21:00": {
 "en": "Cowboy style at 9pm, with karaoke, drag and go-go dancers already in the house.",
@@ -779,9 +821,10 @@
 "src": "5588ab1c43"
 },
 "diana villamonte|la catrina cantina|21:00": {
-"en": "Open mic hosted by Diana Villamonte at 9pm. Grab the mic or cheer on whoever does.",
-"es": "Open mic con Diana Villamonte a las 9pm. Agarra el micrófono o apoya a quien se anime.",
-"src": "3f9e1ed2ed"
+"en": "Diana Villamonte hosts open mic every Tuesday, no cover. Sometimes you don't need to say it, you just need to sing it.",
+"es": "Diana Villamonte lleva el micrófono abierto cada martes, sin cover. A veces no hace falta decirlo, nomás cantarlo.",
+"src": "3080331665",
+"own": 1
 },
 "dirty bitches nightly drag show|blue chairs|20:00": {
 "en": "Free nightly drag and comedy on the rooftop stage at Blue Chairs.",
@@ -794,15 +837,15 @@
 "src": "f76340484f"
 },
 "diselo a la drag|la catrina cantina|23:00": {
-"en": "La Chuya, Cachito, Fifi and Roberto Roy air the dirty laundry to Juan Gabriel hits. Shots $50 MXN.",
-"es": "La Chuya, Cachito, Fifi y Roberto Roy sacan los trapitos al sol con Juan Gabriel. Shots a $50 MXN.",
-"src": "994f4fe2ef",
+"en": "La Chuya, Cachito, Fifi and Roberto Roy air the dirty laundry over Juan Gabriel hits. Free.",
+"es": "La Chuya, Cachito, Fifi y Roberto Roy sacan los trapitos al sol con éxitos de Juan Gabriel. Gratis.",
+"src": "6d89c068fc",
 "own": 1
 },
 "diva 3 times a broad|the palm cabaret and bar|19:00": {
-"en": "Delta Miles, Qya Cristál and Roxy Pops take their three-part harmonies around the world in year four.",
-"es": "Delta Miles, Qya Cristál y Roxy Pops llevan sus armonías a tres voces por el mundo en su cuarto año.",
-"src": "d6b6bc34c3",
+"en": "Three broads, three-part harmonies and a global hunt for a man, now in season four.",
+"es": "Tres broads, armonías a tres voces y una búsqueda mundial de hombre, ya en su cuarta temporada.",
+"src": "f499c6e4be",
 "own": 1
 },
 "diva s posada|divas bar|20:00": {
@@ -919,9 +962,9 @@
 "src": "10ae791b5f"
 },
 "dueling pianos with david maiocco and alexis macias|act2pv|21:15": {
-"en": "Two pianos, no cover, and your pesos buy the song you want to hear. David Maiocco and Alexis Macias take requests.",
-"es": "Dos pianos, sin cover, y tus pesos compran la canción que quieres oír. David Maiocco y Alexis Macias aceptan peticiones.",
-"src": "0f80b4f911",
+"en": "Two pianos, zero cover, and your pesos buy the song. David Maiocco and Alexis Macias take requests all night.",
+"es": "Dos pianos, sin cover, y tus pesos compran la canción. David Maiocco y Alexis Macias toman pedidos toda la noche.",
+"src": "d74853b194",
 "own": 1
 },
 "dungeons dragons play a game get a drink|playroom gamer cafe bar|16:30": {
@@ -964,6 +1007,12 @@
 "es": "Juegos de mesa y cocteles a las 9pm: un martes que por fin hace honor a su nombre.",
 "src": "ead1dea927"
 },
+"evenings with bea arthur|la catrina cantina|17:00": {
+"en": "Dinner, drinks and songs served with a generous side of sarcasm, straight from the Golden Girls playbook.",
+"es": "Cena, tragos y canciones con una buena ración de sarcasmo, directo del manual de las Golden Girls.",
+"src": "8251d4d4d5",
+"own": 1
+},
 "every saturday|olas atlas|09:00": {
 "en": "Saturdays from 9am to 2pm at Olas Atlas. Block out the morning.",
 "es": "Sábados de 9am a 2pm en Olas Atlas. Aparta la mañana.",
@@ -1000,9 +1049,9 @@
 "src": "f7a52acafb"
 },
 "fleetwood mac the eagles tribute show|the palm cabaret and bar|17:00": {
-"en": "Mónaco and Gina Ibarra tackle Stevie Nicks, Henley and Frey in one night. Two rock catalogs, one stage.",
-"es": "Mónaco y Gina Ibarra se echan a Stevie Nicks, Henley y Frey en una noche. Dos catálogos de rock, un escenario.",
-"src": "3b2d2f0d1c",
+"en": "Mónaco and Gina Ibarra take on Stevie Nicks, Don Henley and both catalogs in one night. Hotel California included.",
+"es": "Mónaco y Gina Ibarra se echan a Stevie Nicks, Don Henley y los dos catálogos en una noche. Hotel California incluida.",
+"src": "20e09e4f6a",
 "own": 1
 },
 "flogging demonstration with leather dave|eagle puerto vallarta|20:00": {
@@ -1016,9 +1065,10 @@
 "src": "90981dc17a"
 },
 "forever in blue jeans neil diamond the tribute|coco cabaret|17:00": {
-"en": "Neil Diamond's legacy gets the tribute treatment at Coco Cabaret, 5pm.",
-"es": "El legado de Neil Diamond tiene su tributo en Coco Cabaret, 5pm.",
-"src": "7f40ea1712"
+"en": "Brad Mallett fronts a full live band for Neil Diamond's songbook, so sing along without shame.",
+"es": "Brad Mallett con banda en vivo repasa a Neil Diamond: canta sin pena, nadie te va a juzgar.",
+"src": "410dfc29d9",
+"own": 1
 },
 "four fantastic tenors|la catrina cantina|17:00": {
 "en": "Four tenors, one stage, 5pm. Powerful voices and timeless songs, no filler.",
@@ -1041,15 +1091,15 @@
 "src": "1962ea7f33"
 },
 "freddie a legendary tribute starring roy cruz|the palm cabaret and bar|17:00": {
-"en": "Roy Cruz sings Queen 100% live, no lip-sync, and Tripadvisor says he becomes Freddie Mercury.",
-"es": "Roy Cruz canta a Queen 100% en vivo, sin playback, y según Tripadvisor se convierte en Freddie Mercury.",
-"src": "0cb585aadc",
+"en": "Roy Cruz does Freddie with 100% live vocals, and Tripadvisor says he becomes Mercury, not just imitates him.",
+"es": "Roy Cruz hace a Freddie con 100% voz en vivo, y según Tripadvisor no lo imita: se convierte en Mercury.",
+"src": "aed0b1ec66",
 "own": 1
 },
 "freddie mercury a legendary tribute starring roy cruz|the palm cabaret and bar|19:00": {
-"en": "Roy Cruz sings Queen 100% live, Bohemian Rhapsody included. Tripadvisor calls him more than an impersonator.",
-"es": "Roy Cruz canta a Queen 100% en vivo, Bohemian Rhapsody incluida. En Tripadvisor dicen que es más que un imitador.",
-"src": "6b2d43029f",
+"en": "Roy Cruz sings Freddie 100% live, no lip-sync, and Tripadvisor reviewers say he becomes Mercury.",
+"es": "Roy Cruz canta a Freddie 100% en vivo, sin playback, y en Tripadvisor dicen que se convierte en Mercury.",
+"src": "63b1dd6627",
 "own": 1
 },
 "free drawing class|vallarta gay community center|18:30": {
@@ -1102,16 +1152,22 @@
 "es": "Tequila Sunrise a precio especial y shots de tequila de 4 a 7pm. Olas Altas arranca el fin de semana temprano.",
 "src": "2776065dba"
 },
+"gabriela heart mystic women|black mirror|18:00": {
+"en": "Gabriela Heart sings the women who shaped soul, jazz, pop and R&B, from love songs to heartbreak.",
+"es": "Gabriela Heart canta a las mujeres que marcaron el soul, jazz, pop y R&B, del amor al desamor.",
+"src": "57d3d5a515",
+"own": 1
+},
 "gaga a confession starring maru prado|the palm cabaret and bar|21:00": {
-"en": "Maru Prado returns with a full live band and dancers, doing Gaga's hits from Bad Romance to Shallow.",
-"es": "Maru Prado regresa con banda en vivo y bailarines para repasar los hits de Gaga, de Bad Romance a Shallow.",
-"src": "4087c48245",
+"en": "Maru Prado returns with a full live band and dancers for a reimagined Gaga tribute.",
+"es": "Maru Prado vuelve con banda en vivo y bailarines para un tributo a Gaga reinventado.",
+"src": "de005277f9",
 "own": 1
 },
 "gala de los ballets rusos de diaghilev|act2pv|18:00": {
-"en": "Four works, including Grand Pas de Quatre and Les Sylphides, honoring Diaghilev's Ballets Russes.",
-"es": "Cuatro obras, entre ellas Grand Pas de Quatre y Les Sylphides, en honor a los Ballets Russes de Diaghilev.",
-"src": "070ccd5bf8",
+"en": "Four works in one gala, from Grand Pas de Quatre to Les Sylphides, plus a nod to Nijinsky.",
+"es": "Cuatro obras en una gala, del Grand Pas de Quatre a Les Sylphides, con un guiño a Nijinsky.",
+"src": "478e540cf4",
 "own": 1
 },
 "game nights|vallarta gay community center|16:00": {
@@ -1150,6 +1206,12 @@
 "en": "Gay+ Mixer at 6 with free appetizers, raffles and drinks from 80 pesos.",
 "es": "Gay+ Mixer a las 6 con botanas gratis, rifas y bebidas desde 80 pesos.",
 "src": "c7b38c6f85"
+},
+"gay mixer at lalo s karaoke bar|lalo s bar|18:00": {
+"en": "First mixer of 2027 and everyone's welcome: locals, snowbirds, new arrivals. Free, with karaoke if the conversation runs dry.",
+"es": "Primer mixer de 2027 y todos caben: locales, visitantes y recién llegados. Gratis, con karaoke por si se acaba la plática.",
+"src": "638a022c76",
+"own": 1
 },
 "gay mixer at the connie|the connie|17:00": {
 "en": "First look at The Connie, the new private club in Amapas, with drinks and a pool.",
@@ -1195,6 +1257,18 @@
 "en": "Board games and specialty cocktails at 8pm: flirting over a dice roll is a valid strategy.",
 "es": "Juegos de mesa y cocteles de especialidad a las 8pm: coquetear entre dados es estrategia válida.",
 "src": "5025c61eff"
+},
+"get the scoop with gouda gabor mark hartman|nacho daddy|19:30": {
+"en": "Gouda Gabor and Mark Hartman dish the town's hot topics, musical mayhem and guest stars, now in season 8.",
+"es": "Gouda Gabor y Mark Hartman sueltan los temas calientes, caos musical e invitados, ya en su temporada 8.",
+"src": "754e281ea3",
+"own": 1
+},
+"gloria fiona and ivm live music|captain don s|15:00": {
+"en": "Gloria returns with the IVM band for live rock, and sangria runs $70 pesos during happy hour.",
+"es": "Gloria regresa con la banda IVM para rock en vivo, y la sangría cuesta $70 pesos en happy hour.",
+"src": "4edfa83975",
+"own": 1
 },
 "gloria fiona and ivm live rock|captain don s|15:00": {
 "en": "Gloria Fiona returns with IVM for a Wednesday rock afternoon. Sangria at $70 and a free beer with the tacos sweeten it.",
@@ -1312,16 +1386,28 @@
 "es": "Amy Armstrong con Mark Hartman al piano, sábados a las 7:30. Canta, ríe y repite.",
 "src": "867c144d26"
 },
+"heaven hell and back|nacho daddy|19:30": {
+"en": "Amy Armstrong and Mark Hartman on piano: big voice, big laughs, a little hell-raising.",
+"es": "Amy Armstrong y Mark Hartman al piano: vozarrón, carcajadas y un poquito de diablura.",
+"src": "23ba02e56f",
+"own": 1
+},
 "hedda lettuce in hedda s here|coco cabaret|19:00": {
-"en": "NYC's Queen of Green does 100% live vocals and unfiltered stand-up, with audience banter she clearly enjoys.",
-"es": "La Reina del Verde de NYC canta 100% en vivo y hace stand-up sin filtro, con un ida y vuelta con el público que disfruta.",
-"src": "785020254d",
+"en": "NYC legend Hedda Lettuce brings 100% live singing and unfiltered stand-up to her solo show.",
+"es": "La leyenda de NYC Hedda Lettuce trae 100% canto en vivo y stand-up sin filtro a su show.",
+"src": "bd7a0e0d54",
 "own": 1
 },
 "hedda lettuces world famous bingo|la catrina cantina|16:00": {
 "en": "Hedda Lettuce's bingo returns for a fourth season with unlimited games and savage reads.",
 "es": "El bingo de Hedda Lettuce vuelve por cuarta temporada con juegos ilimitados y lecturas salvajes.",
-"src": "93578ce9c2",
+"src": "0087531669",
+"own": 1
+},
+"her night out|black mirror|18:00": {
+"en": "A free night for queer women to meet and mingle over cocktails in a welcoming lounge.",
+"es": "Noche gratis para que las mujeres queer se conozcan y convivan con cócteles en un espacio acogedor.",
+"src": "74b7735c0c",
 "own": 1
 },
 "ho ho hoe making spirits wet festival|cheeky pool club|11:00": {
@@ -1366,9 +1452,10 @@
 "src": "1b5b0549e7"
 },
 "james taylor jim croce storytellers|the palm cabaret and bar|17:00": {
-"en": "Jeremy Dylan and Bob Beck play Taylor and Croce acoustic at 5pm, $757 MXN.",
-"es": "Jeremy Dylan y Bob Beck tocan a Taylor y Croce en acústico a las 5pm, $757 MXN.",
-"src": "f6791b9d8c"
+"en": "Jermey Dylan and Bob Beck play Fire and Rain, Operator and Time in a Bottle on acoustic guitars.",
+"es": "Jermey Dylan y Bob Beck tocan Fire and Rain, Operator y Time in a Bottle en guitarras acústicas.",
+"src": "67b9224cb0",
+"own": 1
 },
 "jason mathis j notes|black mirror|18:00": {
 "en": "Jason Mathis brings soulful vocals and feel-good favorites to an intimate lounge. RSVP required, so plan ahead.",
@@ -1526,6 +1613,12 @@
 "es": "Las Mambas en vivo a las 3pm. Sábado resuelto.",
 "src": "af141e1bef"
 },
+"late night pv starring bobbi goddard|act2pv|21:00": {
+"en": "Bobbi Goddard hosts a live, unscripted talk show with guests, games and David Maiocco on piano.",
+"es": "Bobbi Goddard conduce un talk show en vivo y sin guion con invitados, juegos y David Maiocco al piano.",
+"src": "35895caa4a",
+"own": 1
+},
 "latin music|garbo piano bar|22:00": {
 "en": "Latin Music at Garbo Piano Bar, 10pm. A piano bar since 2002 switching to Latin rhythms.",
 "es": "Música Latina en Garbo Piano Bar, 10pm. Un piano bar desde 2002 que se pasa a los ritmos latinos.",
@@ -1576,6 +1669,18 @@
 "es": "Hedda Lettuce trae villancicos picantes, comedia fresca y canto en vivo.",
 "src": "0dff769d45"
 },
+"levi kreis from the smokies to the tonys|the palm cabaret and bar|17:00": {
+"en": "Tony winner Levi Kreis traces East Tennessee to Million Dollar Quartet, with piano and backstage stories.",
+"es": "El ganador del Tony Levi Kreis va de Tennessee a Million Dollar Quartet, con piano y anécdotas tras bambalinas.",
+"src": "7650ae9317",
+"own": 1
+},
+"levi kreis from the smokies to the tonys|the palm cabaret and bar|19:00": {
+"en": "Tony winner Levi Kreis tells how a kid from East Tennessee got to Broadway, with piano and powerhouse vocals.",
+"es": "Levi Kreis, ganador del Tony, cuenta cómo un chico de East Tennessee llegó a Broadway, con piano y voz potente.",
+"src": "d1def67dfc",
+"own": 1
+},
 "levi kreis home for the holidays|coco cabaret|17:00": {
 "en": "Tony Award winner Levi Kreis plays piano and sings holiday classics up close at Coco Cabaret.",
 "es": "El ganador del Tony Levi Kreis canta y toca el piano en vivo con clásicos navideños en Coco Cabaret.",
@@ -1608,8 +1713,8 @@
 "src": "503aaa51f5"
 },
 "lip sync show off|la catrina cantina|20:30": {
-"en": "No lyrics on screen, just your talent, attitude and showmanship.",
-"es": "Sin letra en pantalla: puro talento, actitud y showmanship.",
+"en": "No lyrics on screen, just you and the song. Shy people, this is your excuse to be a star.",
+"es": "Sin letras en pantalla, solo tú y la canción. Tímidos, aquí tienen su permiso para brillar.",
 "src": "5238c89762"
 },
 "liquid gold two pool clubs one ticket|cheeky pool club|11:00": {
@@ -1668,9 +1773,9 @@
 "src": "cbba7da702"
 },
 "losanna diaz|la catrina cantina|21:00": {
-"en": "The Kwc Puerto Vallarta champion brings the voice that won it, every Friday, no cover.",
-"es": "La campeona de Kwc Puerto Vallarta trae la voz que la hizo ganar, cada viernes, sin cover.",
-"src": "5c53de1ce0",
+"en": "Losanna Díaz won Kwc Puerto Vallarta and is heading to nationals. Live Fridays, no cover.",
+"es": "Losanna Díaz ganó Kwc Puerto Vallarta y va al nacional. Viernes en vivo, sin cover.",
+"src": "f2bf577653",
 "own": 1
 },
 "losanna|social club pv|22:00": {
@@ -1710,10 +1815,16 @@
 "src": "4f3a0b1e0c",
 "own": 1
 },
+"mama tits sweet release|coco cabaret|21:00": {
+"en": "Mama Tits brings The Underwires and Diego Guerrero for jazz, blues, sing-along anthems and filthy one-liners.",
+"es": "Mama Tits trae a The Underwires y Diego Guerrero con jazz, blues, himnos para cantar y one-liners sucios.",
+"src": "1655875431",
+"own": 1
+},
 "mama tits the underwires sweet release|coco cabaret|21:00": {
-"en": "Thirty years in drag and Mama Tits has never been this naughty, with a live band and stories for brunch tomorrow.",
-"es": "Treinta años en drag y Mama Tits nunca había sido tan traviesa, con banda en vivo y cuentos para el brunch de mañana.",
-"src": "111380b732",
+"en": "Filthy stories between rock covers with a live band: a quarterback, a hands-on dentist and a Groupon trip gone wrong.",
+"es": "Historias sucias entre covers de rock con banda en vivo: un quarterback, un dentista de manos largas y un viaje de Groupon fallido.",
+"src": "8ee13231d3",
 "own": 1
 },
 "mantamar new year s festival main event|mantamar beach club|": {
@@ -1787,9 +1898,9 @@
 "src": "7aa90f7c56"
 },
 "michael jackson tribute|coco cabaret|19:00": {
-"en": "Armando Belmonte leads a full stage of live singers and dancers through the King of Pop's hits.",
-"es": "Armando Belmonte encabeza un escenario de cantantes en vivo y bailarines con los éxitos del Rey del Pop.",
-"src": "109beb5f2d",
+"en": "Armando Belmonte does the moonwalk while Yomi Ascasio, Tonny Kenneth and Alexis Macias sing live. Thriller with real voices.",
+"es": "Armando Belmonte hace el moonwalk mientras Yomi Ascasio, Tonny Kenneth y Alexis Macias cantan en vivo. Thriller con voces de verdad.",
+"src": "9bb320d149",
 "own": 1
 },
 "michele lorusso art exhibition|la piazzetta|18:00": {
@@ -1803,15 +1914,15 @@
 "src": "5623521f32"
 },
 "miss conception scream kweeen|the palm cabaret and bar|21:00": {
-"en": "Miss Conception sings 100% live and quick-changes into horror villains. Ten years as PV's top seller, now with new material.",
-"es": "Miss Conception canta 100% en vivo y se transforma en villanos del terror. Diez años como la más vendida de PV, ahora con material nuevo.",
-"src": "c97d5495e1",
+"en": "Ten years as PV's top-selling show, and now she quick-changes into horror villains live from Provincetown.",
+"es": "Diez años como el show más vendido de PV, y ahora se transforma en villanos de terror en segundos, directo de Provincetown.",
+"src": "fbc9d4ce6a",
 "own": 1
 },
 "miss conception scream kween|the palm cabaret and bar|19:00": {
-"en": "Ten years as PV's top-selling show, and she's back from Provincetown with 100% live vocals.",
-"es": "Diez años como el show más vendido de PV, y vuelve de Provincetown con voz 100% en vivo.",
-"src": "9b57d7a6a1",
+"en": "Ten straight years as PV's top seller, now a horror parody with live vocals and costume changes in seconds.",
+"es": "Diez años seguidos como el más vendido de PV, ahora parodia de terror con voz en vivo y cambios de vestuario en segundos.",
+"src": "fb87b4598a",
 "own": 1
 },
 "miss conception scream kween|the palm cabaret and bar|21:00": {
@@ -1840,9 +1951,9 @@
 "src": "50f04ea538"
 },
 "monday musical mashup piano bar open mic|act2pv|19:30": {
-"en": "David Maiocco and Cate Elizabeth host a free piano bar and open mic. Grab the mic or just sing from your seat.",
-"es": "David Maiocco y Cate Elizabeth llevan el piano bar y micrófono abierto, gratis. Toma el micrófono o canta desde tu asiento.",
-"src": "b47eeea7db",
+"en": "David Maiocco and Cate Elizabeth lead a free piano bar with open mic, requests and sing-alongs.",
+"es": "David Maiocco y Cate Elizabeth llevan un piano bar gratis con micrófono abierto, peticiones y coros.",
+"src": "53e6ea39ec",
 "own": 1
 },
 "monday musical mashup piano bar open mic|act2pv|21:00": {
@@ -1856,9 +1967,10 @@
 "src": "60eedde55b"
 },
 "motown beyond featuring gabriela heart|act2pv|17:00": {
-"en": "Gabriela Heart brings Motown to the Act2PV stage at 5, and the classics still make you move.",
-"es": "Gabriela Heart lleva el Motown al escenario de Act2PV a las 5, y los clásicos todavía te hacen bailar.",
-"src": "48d6586541"
+"en": "Gabriela Heart brings Motown hits with two dancers and plenty of sass, from Supremes to Jackson 5.",
+"es": "Gabriela Heart trae éxitos de Motown con dos bailarines y mucha actitud, de las Supremes a los Jackson 5.",
+"src": "5750bd5990",
+"own": 1
 },
 "motown magic|luna lounge|20:00": {
 "en": "Motown's greatest hits from $1,100 MXN, with Patriz and Jason Mathis-Price. You will sing along, resistance is futile.",
@@ -1916,10 +2028,16 @@
 "src": "0b94afe2f2",
 "own": 1
 },
+"n k d pool party|pool club casa cupula|15:00": {
+"en": "Clothing optional, with go-go dancers, heated pool, jacuzzi and ocean views, hosted by Lalo Gil.",
+"es": "Clothing optional, con go-go dancers, alberca caliente, jacuzzi y vista al mar, con Lalo Gil de anfitrión.",
+"src": "64f690b6b6",
+"own": 1
+},
 "nacho granados on demand|la catrina cantina|20:00": {
-"en": "Nacho takes requests in English and Spanish, so pick your song and your cocktail.",
-"es": "Nacho canta lo que le pidas en inglés y español: elige canción y cóctel.",
-"src": "bdb38768a5",
+"en": "Nacho Granados takes requests in English and Spanish while you work on a cocktail. No cover.",
+"es": "Nacho Granados canta lo que pidas en inglés y español mientras te tomas un coctel. Sin cover.",
+"src": "ab5d461dc6",
 "own": 1
 },
 "naughty or nice christmas party|el sonador|20:00": {
@@ -2183,10 +2301,16 @@
 "es": "Hamburguesas, pizzas y billar de mediodía a 8, con la NFL puesta. Futbol americano con diversión de verdad.",
 "src": "0218667e6c"
 },
+"nick rogers intimate inspirations|black mirror|18:00": {
+"en": "Nick Rogers sings the songs of your own soundtrack, in a small lounge built for voices.",
+"es": "Nick Rogers canta las canciones de tu propia banda sonora, en un lounge hecho para voces.",
+"src": "9fdec62739",
+"own": 1
+},
 "nightcap piano bar with mark hartman|act2pv|21:00": {
-"en": "Mark Hartman at the keys, and Vallarta's stars drop in after their own shows to sing along. No reservations.",
-"es": "Mark Hartman al piano y las estrellas de Vallarta caen después de sus shows a cantar. Sin reservaciones.",
-"src": "04154a9cab",
+"en": "Mark Hartman at the keys, free, and stars from other shows drop in to sing. Standing room only, no rules.",
+"es": "Mark Hartman al piano, gratis, y estrellas de otros shows caen a cantar. Solo de pie, sin reglas.",
+"src": "7560d70859",
 "own": 1
 },
 "nightly local talent show|la chachalaca bar|21:00": {
@@ -2220,9 +2344,10 @@
 "src": "3fc2be7beb"
 },
 "oda by tromba vetusta|coco cabaret|17:00": {
-"en": "Tromba Vetusta's avant-garde ODA at Coco Cabaret, 5pm, $865 MXN.",
-"es": "ODA, lo avant-garde de Tromba Vetusta en Coco Cabaret, 5pm, $865 MXN.",
-"src": "bcfab9dd94"
+"en": "Tromba Vetusta weaves live original music, physical theatre and avant-garde costume into one poetic piece.",
+"es": "Tromba Vetusta teje música original en vivo, teatro físico y vestuario vanguardista en una pieza poética.",
+"src": "860afd7eb4",
+"own": 1
 },
 "olas altas farmers market|olas altas|09:00": {
 "en": "Saturday morning farmers market in Zona Romántica, 9am. High season only.",
@@ -2245,15 +2370,16 @@
 "src": "8aec579ed7"
 },
 "open mic hosted by gloria fiona|la catrina cantina|21:00": {
-"en": "Open Mic Wednesdays hosted by Gloria Fiona, no cover. Shower stars, this is your moment.",
-"es": "Miércoles de Open Mic con Gloria Fiona, sin cover. Estrellas de regadera, este es su momento.",
-"src": "aeb75a85eb",
+"en": "Gloria Fiona hands you the mic every Wednesday, no cover. Shower stars, your moment has arrived.",
+"es": "Gloria Fiona te pasa el micrófono cada miércoles, sin cover. Estrellas de regadera, llegó su momento.",
+"src": "bf93bbfc7e",
 "own": 1
 },
 "open stage with adam vox|la catrina cantina|21:30": {
-"en": "Adam Vox hands over the mic at 9:30pm. Sing, dance or surprise the room, it's open stage.",
-"es": "Adam Vox suelta el micrófono a las 9:30pm. Canta, baila o sorprende al público, es open stage.",
-"src": "1ff9b145e3"
+"en": "Adam Vox hosts an open stage for singers, dancers and the shameless. Not just singers, he says.",
+"es": "Adam Vox abre el escenario para cantantes, bailarines y sinvergüenzas. No es solo para cantar, dice.",
+"src": "83f23a532a",
+"own": 1
 },
 "opening|garbo piano bar|21:00": {
 "en": "Opening night at the piano bar that has been serving jazz, Broadway and cabaret since 2002.",
@@ -2317,9 +2443,10 @@
 "src": "11d8d58d15"
 },
 "pink tribute starring eva jimenez|coco cabaret|21:00": {
-"en": "Eva Jimenez brings the Pink catalog live at 9pm for $757 MXN. So what, you're going.",
-"es": "Eva Jimenez trae el repertorio de Pink en vivo a las 9pm por $757 MXN. ¿Y qué? Vas.",
-"src": "eb5afa4754"
+"en": "Eva Jiménez returns with her P!NK tribute after a successful run last season, produced by LOVA.",
+"es": "Eva Jiménez regresa con su tributo a P!NK tras una temporada exitosa, producido por LOVA.",
+"src": "c2834245d6",
+"own": 1
 },
 "pizza anime dubbing night 8|playroom gamer cafe bar|18:00": {
 "en": "Pizza and anime at Playroom, 6pm.",
@@ -2330,6 +2457,12 @@
 "en": "Pizza and anime at 6pm. Carbs and cartoons, the perfect pairing.",
 "es": "Pizza y anime a las 6pm. Carbohidratos y caricaturas, la pareja perfecta.",
 "src": "cfda0de74a"
+},
+"players karaoke|players bar|19:00": {
+"en": "A new sound system, a gay-owned bar and a mic that's yours every Friday from January 8th.",
+"es": "Sonido nuevo, bar gay-owned y un micrófono que es tuyo cada viernes desde el 8 de enero.",
+"src": "c86d20dd3f",
+"own": 1
 },
 "pour que no|the red door|18:00": {
 "en": "Free drag and cocktails with Aquata Dujour from 6pm. Weekend starts here, wallet stays happy.",
@@ -2417,6 +2550,12 @@
 "es": "Los primeros artistas de Puerto Vallarta en este centro de arte bilingüe sin fines de lucro.",
 "src": "5e00a57a15"
 },
+"raja|coco cabaret|19:00": {
+"en": "RuPaul's Drag Race Season 3 winner and All Stars 7 royalty, up close in an intimate room. Sharp humor, storytelling, glamour.",
+"es": "Ganadora de RuPaul's Drag Race temporada 3 y realeza de All Stars 7, en un foro íntimo. Humor filoso, historias y glamour.",
+"src": "062d4d722b",
+"own": 1
+},
 "red room at industry|industry night club pv|23:00": {
 "en": "Saturday of Industry's New Year's festival, with DJs Alex Acosta and Diego Alvarez from 11pm.",
 "es": "El sábado del festival de Año Nuevo de Industry, con Alex Acosta y Diego Alvarez desde las 11pm.",
@@ -2448,9 +2587,16 @@
 "src": "b4d7eac993"
 },
 "rhythm on the rocks line dance|vallarta gay community center|18:00": {
-"en": "Line dancing at 6pm: learn new steps, build confidence, get moving.",
-"es": "Line dance a las 6pm: aprende pasos nuevos, gana confianza, muévete.",
-"src": "4adf461830"
+"en": "No partner needed for line dancing, just yourself and a willingness to learn the steps.",
+"es": "Para el line dance no necesitas pareja, solo tú y ganas de aprender los pasos.",
+"src": "d351e1f832",
+"own": 1
+},
+"rock at the opera starring tonny kenneth|coco cabaret|17:00": {
+"en": "Tonny Kenneth and a live band fuse opera scales with rock riffs, under Edgar Bernache's musical direction.",
+"es": "Tonny Kenneth y una banda en vivo fusionan escalas de ópera con riffs de rock, bajo la dirección de Edgar Bernache.",
+"src": "1e343ecc3e",
+"own": 1
 },
 "rocking party with velvet storm 3 bingo bitch 7|awaysis|14:00": {
 "en": "Velvet Storm 3 and Bingo Bitch 7 rock Awaysis, 2 to 5pm, with happy hour in the mix.",
@@ -2466,6 +2612,12 @@
 "en": "Velvet Storm rocks the house from 3pm. Show up and let it shake you.",
 "es": "Velvet Storm sacude la casa desde las 3pm. Llega y deja que te mueva.",
 "src": "95f77f639c"
+},
+"romance david garcia live|black mirror|18:00": {
+"en": "David Garcia sings the boleros and ballads every Mexican grew up loving, live at Black Mirror.",
+"es": "David Garcia canta en vivo los boleros y baladas con los que crecimos todos los mexicanos.",
+"src": "02f5f60d18",
+"own": 1
 },
 "rooftop happy hour|blue chairs|15:00": {
 "en": "Drinks with a view every day, then stay put for the go-go dancers and drag shows.",
@@ -2503,9 +2655,9 @@
 "src": "96c8561f08"
 },
 "rouge cabaret|coco cabaret|17:00": {
-"en": "Parisian cabaret by FEBO Entertainment: feathers, crystals, live vocals and Felipe Borrego directing the drama.",
-"es": "Cabaret parisino por FEBO Entertainment: plumas, cristales, voces en vivo y Felipe Borrego dirigiendo el drama.",
-"src": "d4a788fa05",
+"en": "Feathers, crystals and original costumes in a Felipe Borrego production that brings Parisian cabaret close.",
+"es": "Plumas, cristales y vestuario original en una producción de Felipe Borrego que trae el cabaret parisino de cerca.",
+"src": "e1e07ee883",
 "own": 1
 },
 "sabadrink promos en litros|playroom pv|20:00": {
@@ -2519,9 +2671,9 @@
 "src": "f9053d280b"
 },
 "salsa night trio de tres|la catrina cantina|22:00": {
-"en": "Nacho Granados, Alfredo Mendoza and Nohelia Palomares mix salsa, merengue, cumbia and reggaeton, no cover.",
-"es": "Nacho Granados, Alfredo Mendoza y Nohelia Palomares mezclan salsa, merengue, cumbia y reggaeton, sin cover.",
-"src": "4c689bb8d7",
+"en": "Nacho Granados, Alfredo Mendoza and Nohelia Palomares with salsa, merengue and cumbia, no cover. You will move.",
+"es": "Nacho Granados, Alfredo Mendoza y Nohelia Palomares con salsa, merengue y cumbia, sin cover. Te vas a mover.",
+"src": "777774ece7",
 "own": 1
 },
 "salsa night|la catrina cantina|20:00": {
@@ -2643,9 +2795,9 @@
 "own": 1
 },
 "soul divas starring diana villamonte|la catrina cantina|18:00": {
-"en": "Diana Villamonte, one of Vallarta's most celebrated voices, sings the soul divas every Sunday. No cover.",
-"es": "Diana Villamonte, una de las voces más celebradas de Vallarta, canta a las divas del soul cada domingo. Sin cover.",
-"src": "93f1c7d248",
+"en": "Diana Villamonte takes on the great soul divas, and there's no cover to hear her do it.",
+"es": "Diana Villamonte interpreta a las grandes divas del soul, y no hay cover para escucharla.",
+"src": "e5e4de2d14",
 "own": 1
 },
 "soul line dancing|la cantina margarita|17:00": {
@@ -2654,9 +2806,9 @@
 "src": "24032895d3"
 },
 "soulful mixer|la catrina cantina|17:00": {
-"en": "A Soulful Mixer blending soul, R&B and funk. Melodies and vocals that get you moving and give you chills.",
-"es": "Soulful Mixer mezcla soul, R&B y funk. Melodías y voces que te mueven y te erizan la piel.",
-"src": "3680643b3b",
+"en": "Soul, R&B and funk from a live band that wants your hips moving.",
+"es": "Soul, R&B y funk de una banda en vivo que quiere tus caderas en movimiento.",
+"src": "530ff5af67",
 "own": 1
 },
 "spanish connections|la catrina cantina|17:00": {
@@ -2670,9 +2822,9 @@
 "src": "ec90af54f6"
 },
 "spanish conversation class|vallarta gay community center|12:00": {
-"en": "An intermediate conversation class with certified teacher Aram Ortiz, free and open to all.",
-"es": "Clase de conversación intermedia con el maestro certificado Aram Ortiz, gratis y para todos.",
-"src": "cfb9d013fc",
+"en": "Intermediate Spanish conversation with certified teacher Aram Ortiz, no charge. Finally learn what the waiter's been saying.",
+"es": "Conversación en español intermedio con el maestro certificado Aram Ortiz, sin costo. Por fin entenderás al mesero.",
+"src": "ec318e9be5",
 "own": 1
 },
 "spanish for beginners|vallarta gay community center|16:00": {
@@ -2696,9 +2848,16 @@
 "src": "6c3d0432bb"
 },
 "starman david bowie tribute starring jordon carnegie|coco cabaret|17:00": {
-"en": "Jordon Carnegie channels Ziggy Stardust at 5pm, $757 MXN. Glam rock on a cabaret stage, glitter presumably included.",
-"es": "Jordon Carnegie se vuelve Ziggy Stardust a las 5pm, $757 MXN. Glam rock en escenario de cabaret, con brillo incluido.",
-"src": "3301e565ca"
+"en": "Jordon Carnegie channels Ziggy with a live rock band, from Space Oddity to Under Pressure. Bow down to the Starman.",
+"es": "Jordon Carnegie se convierte en Ziggy con banda de rock en vivo, de Space Oddity a Under Pressure. Arrodíllate ante el Starman.",
+"src": "ee1bc4bf20",
+"own": 1
+},
+"stayin alive|act2pv|19:30": {
+"en": "Canadian Idol finalist Paul Fracassi and his five-octave range take on the Bee Gees falsetto. Five octaves!",
+"es": "Paul Fracassi, finalista de Canadian Idol, y sus cinco octavas se miden al falsete de los Bee Gees.",
+"src": "954bdc5684",
+"own": 1
 },
 "stela rosas latin rhythms|la catrina cantina|22:00": {
 "en": "Stela Rosas brings salsa, cumbia and more at 10pm, no cover. Latin rhythms and everyone's invited to dance.",
@@ -2791,21 +2950,27 @@
 "src": "84eb0408bf",
 "own": 1
 },
+"sunday t dance pool party|pool club casa cupula|15:00": {
+"en": "No cover for clothing optional, vintage pop from guest DJs, go-go dancers, heated pool and jacuzzi.",
+"es": "Sin cover: clothing optional, pop vintage de DJs invitados, go-go dancers, alberca caliente y jacuzzi.",
+"src": "04e6e1a744",
+"own": 1
+},
 "sunday worship|christ church by the sea|10:00": {
 "en": "An English-language Anglican service under the palapa, coffee hour after. Free, and everyone's on the guest list.",
 "es": "Servicio anglicano en inglés bajo la palapa, con café al terminar. Gratis, y todos están en la lista.",
 "src": "673c3e9880"
 },
 "sundays fundays after party|la catrina cantina|19:30": {
-"en": "Armando Chakám, Freddy Otello and Luis Villanueva close the weekend, then the mic opens at 9pm with no cover.",
-"es": "Armando Chakám, Freddy Otello y Luis Villanueva cierran el domingo, y a las 9pm se abre el micrófono sin cover.",
-"src": "81aa1e3954",
+"en": "Three artists, three styles, then the Open Mic at 9pm so you can be the star. No cover.",
+"es": "Tres artistas, tres estilos, y luego el Open Mic a las 9pm para que tú seas la estrella. Sin cover.",
+"src": "cd95f581ea",
 "own": 1
 },
 "sundays fundays|la catrina cantina|16:30": {
-"en": "Guest artists, strippers and drag every Sunday, with the house Taco Burger and AC to escape the heat. No cover.",
-"es": "Artistas invitados, strippers y drag cada domingo, con la Taco Burger de la casa y aire para escapar del calor. Sin cover.",
-"src": "6b8e70a8ee",
+"en": "Guest artists, strippers and drag in the AC, plus the house Taco Burger. No cover, early enough to beat the heat.",
+"es": "Artistas invitados, strippers y drag con aire acondicionado, más la Taco Burger de la casa. Sin cover.",
+"src": "878b2ccd68",
 "own": 1
 },
 "sunset social at casa cupula gay infinity pool area mixers evening|casa cupula|18:00": {
@@ -2855,15 +3020,15 @@
 "own": 1
 },
 "sutton lee seymour sasshole|the palm cabaret and bar|19:00": {
-"en": "Sutton Lee Seymour, voted PV's Favorite Show of 2025, brings a brand-new hour of camp and musical parodies.",
-"es": "Sutton Lee Seymour, elegida el Show Favorito de PV 2025, trae una hora nueva de camp y parodias musicales.",
-"src": "676b4fce3a",
+"en": "Named Favorite Show of the Season 2025, and Provincetown Magazine calls her a master of camp. All-new hour.",
+"es": "Elegida Show Favorito de la Temporada 2025 y llamada maestra del camp por Provincetown Magazine. Hora completamente nueva.",
+"src": "ba53ce0de3",
 "own": 1
 },
 "sutton lee seymour sasshole|the palm cabaret and bar|21:00": {
-"en": "Winner of Favorite Show of the Season 2025, back with a brand-new hour of camp.",
-"es": "Ganadora a Mejor Show de la Temporada 2025, de vuelta con una hora nueva de camp.",
-"src": "a5b63c4ebf",
+"en": "Winner of Favorite Show of the Season 2025, Sutton Lee Seymour returns with an all-new hour of camp and parodies.",
+"es": "Ganadora del Favorite Show of the Season 2025, Sutton Lee Seymour vuelve con una hora nueva de camp y parodias.",
+"src": "465c01a33c",
 "own": 1
 },
 "sylvie and the zippers live|awaysis|19:00": {
@@ -2917,6 +3082,12 @@
 "src": "329d546485",
 "own": 1
 },
+"temptation pool party|pool club casa cupula|15:00": {
+"en": "Men only, 18 and up, with resident DJs, Alan Cabrera hosting and a few surprises in the Secret Garden.",
+"es": "Solo hombres, 18 años en adelante, con DJs residentes, Alan Cabrera de anfitrión y sorpresas en el Secret Garden.",
+"src": "9bf7cb3103",
+"own": 1
+},
 "texas embassy blues band happy hour 4 6|nacho daddy|20:30|4 to 6pm": {
 "en": "Blues at 8:30, and happy hour 4 to 6 with MX$25 Corona or Pacífico and MX$40 house margaritas.",
 "es": "Blues a las 8:30, y happy hour de 4 a 6 con Corona o Pacífico a MX$25 y margaritas de la casa a MX$40.",
@@ -2926,6 +3097,12 @@
 "en": "Texas Embassy Blues Band upstairs at 8:30pm. Tex-Mex and blues to start the weekend.",
 "es": "Texas Embassy Blues Band arriba a las 8:30pm. Tex-Mex y blues para arrancar el fin.",
 "src": "ff0b000a97"
+},
+"thats amore starring gloria fiona live band|the palm cabaret and bar|17:00": {
+"en": "Gloria Fiona and a live band go full Italian drama: big vocals, cinematic flair, zero restraint.",
+"es": "Gloria Fiona con banda en vivo se va al drama italiano: vozarrón, cine y cero moderación.",
+"src": "5fbe2a7af3",
+"own": 1
 },
 "the acoustic duo jordan dashs|whiskey kitchen|20:00": {
 "en": "Acoustic duo Jordan & Dashs run from Stevie Nicks to Sinatra, with a free welcome drink for Girls' Night.",
@@ -2948,15 +3125,15 @@
 "src": "47f8ac7b59"
 },
 "the beatles now and then|act2pv|17:00": {
-"en": "Los Bambinos, the brothers with 20 years together, take on the Fab Four's catalog.",
-"es": "Los Bambinos, los hermanos con 20 años juntos, interpretan el catálogo de los Fab Four.",
-"src": "fcc2d122ee",
+"en": "Los Bambinos, the brothers with 20-plus years together, take on the Fab Four with their harmonies.",
+"es": "Los Bambinos, los hermanos con más de 20 años juntos, le entran a los Fab Four con sus armonías.",
+"src": "3a486bcf75",
 "own": 1
 },
 "the best of broadway|act2pv|17:30": {
-"en": "Five performers, 35 plus Broadway musicals, 649 pesos for a very full evening of show tunes.",
-"es": "Cinco artistas, más de 35 musicales de Broadway, 649 pesos por una noche bien llena de canciones.",
-"src": "688a46337d"
+"en": "Five singers, more than 35 Broadway musicals, one stage. Do the math and get dressed.",
+"es": "Cinco cantantes y más de 35 musicales de Broadway en un solo escenario. Haz cuentas y vístete.",
+"src": "5b5051a626"
 },
 "the bourbon affair then arbeda quartet at 10|social club pv|19:00": {
 "en": "Bourbon at 7, then the Arbeda Quartet takes the room at 10.",
@@ -3001,9 +3178,10 @@
 "own": 1
 },
 "the red bingo with wendy warhol|the red door bar pv|18:00": {
-"en": "Wendy Warhol calls the bingo in Versalles at 6pm, with prizes and happy hour from 5 to 8pm.",
-"es": "Wendy Warhol canta el bingo en Versalles a las 6pm, con premios y happy hour de 5 a 8pm.",
-"src": "55b29c2a0d"
+"en": "Wendy Warhol calls the bingo and happy hour runs 5 to 8, so the cards and cocktails line up.",
+"es": "Wendy Warhol canta el bingo y la happy hour va de 5 a 8, así que las cartas y los cocktails se alinean.",
+"src": "6c9c93a725",
+"own": 1
 },
 "the red bingo with wendy warhol|the red door|18:00": {
 "en": "Wendy Warhol calls the bingo, happy hour runs 5 to 8pm.",
@@ -3032,9 +3210,9 @@
 "src": "f7b9045217"
 },
 "the vampire steven retchless|coco cabaret|19:00": {
-"en": "AGT finalist and pole champion Steven Retchless plays a 200-year-old vampire who reveals the secret to immortality.",
-"es": "Steven Retchless, finalista de AGT y campeón de pole, es un vampiro de 200 años que revela el secreto de la inmortalidad.",
-"src": "f1c0103460",
+"en": "Steven Retchless, America's Got Talent finalist and pole champion, plays a 200-year-old vampire with secrets.",
+"es": "Steven Retchless, finalista de America's Got Talent y campeón de pole, hace de vampiro de 200 años con secretos.",
+"src": "34108d4b6f",
 "own": 1
 },
 "then arbeda quartet|social club pv|22:00": {
@@ -3051,6 +3229,12 @@
 "en": "DJ Murff spins by the pool from 4 to 8 AM, and Ubers leave Lázaro Cárdenas Park at 3:30. Pace yourself.",
 "es": "DJ Murff toca junto a la alberca de 4 a 8 AM, y los Ubers salen del Parque Lázaro Cárdenas a las 3:30. Mide tu ritmo.",
 "src": "f8abbf5d67"
+},
+"thrifty thursday at pool club pv at casa cupula|pool club casa cupula|15:00": {
+"en": "Clothing-optional heated pool and jacuzzi, go-go dancers, ocean views, and free entry all day. Over 18 only.",
+"es": "Alberca climatizada y jacuzzi sin ropa, go-go dancers, vista al mar y entrada gratis todo el día. Solo mayores de 18.",
+"src": "9b5ad584ea",
+"own": 1
 },
 "thrifty thursday at pool club pv|casa cupula|15:00": {
 "en": "Thrifty Thursday means free access to the clothing-optional pool party, with DJs, go-go dancers and ocean views.",
@@ -3069,9 +3253,9 @@
 "src": "05aadb352e"
 },
 "tina burner for the gays an honorable discharge|coco cabaret|19:00": {
-"en": "RuPaul's Drag Race All Stars and National Miss Comedy Queen Tina Burner enlists for a one-woman tour of duty.",
-"es": "Tina Burner, de RuPaul's Drag Race All Stars y National Miss Comedy Queen, se enlistó para su tour en solitario.",
-"src": "50d71331bc",
+"en": "RuPaul's Drag Race All Stars and National Miss Comedy Queen Tina Burner brings live parodies and costume reveals.",
+"es": "Tina Burner, de RuPaul's Drag Race All Stars y National Miss Comedy Queen, trae parodias en vivo y vestuarios.",
+"src": "9e56c72a17",
 "own": 1
 },
 "tina the tribute starring diana villamonte|the palm cabaret and bar|19:00": {
@@ -3079,10 +3263,16 @@
 "es": "Diana Villamonte encarna a la Reina del Rock 'n' Roll a las 7pm, $757 MXN.",
 "src": "681cf1bfbb"
 },
+"tina the tribute starring diana villamonte|the palm cabaret and bar|21:00": {
+"en": "Diana Villamonte belts Tina with 100% live vocals, backed by the Stargirls Dancers. Proud Mary included.",
+"es": "Diana Villamonte canta a Tina con 100% voz en vivo, respaldada por las Stargirls Dancers. Proud Mary incluida.",
+"src": "b0b43a29f1",
+"own": 1
+},
 "tonny kenneth reimagined|la catrina cantina|19:00": {
-"en": "Costume changes, big visuals and a Rock to Pop setlist, all with no cover.",
-"es": "Cambios de vestuario, visuales y un repertorio de rock a pop, sin cover.",
-"src": "b6f7308edb",
+"en": "Tonny Kenneth brings costume changes, visuals and Rock, Disco and Pop. No cover.",
+"es": "Tonny Kenneth trae cambios de vestuario, visuales y Rock, Disco y Pop. Sin cover.",
+"src": "ea4453f97e",
 "own": 1
 },
 "tonny kenneth soul pop classics|garbo piano bar|21:30": {
@@ -3141,9 +3331,9 @@
 "src": "56becc4bd8"
 },
 "tynomi banks she works hard for the money|the palm cabaret and bar|21:00": {
-"en": "Canada's Drag Race star Tynomi Banks returns with new numbers, backed by her dancers The Velvet Boys.",
-"es": "Tynomi Banks, de Canada's Drag Race, vuelve con show nuevo y sus bailarines The Velvet Boys.",
-"src": "b9c80d5d32",
+"en": "Canada's Drag Race star Tynomi Banks returns with The Velvet Boys and a brand-new production.",
+"es": "Tynomi Banks, de Canada's Drag Race, regresa con The Velvet Boys y un show totalmente nuevo.",
+"src": "9632cb0c56",
 "own": 1
 },
 "uncut xl new years afters with joshua ruiz cindel|papi pv|04:00": {
@@ -3191,6 +3381,12 @@
 "es": "Noche de vaqueros de 7pm a 2am, Dark Room abierto todo el tiempo. Las botas se sugieren solas.",
 "src": "2572abe565"
 },
+"varla jean merman tele no varla|the palm cabaret and bar|19:00": {
+"en": "Varla Jean Merman screens her actual TV disasters, parodies and all, with her golden doodle Jasper stealing the show.",
+"es": "Varla Jean Merman exhibe sus desastres televisivos reales, parodias incluidas, con su golden doodle Jasper robándose el show.",
+"src": "73d9fb5c6c",
+"own": 1
+},
 "velvet storm|awaysis|15:00": {
 "en": "Classic rock, pop and a little disco from 3 PM, then The Availables take over at 7. Pace yourself.",
 "es": "Rock clásico, pop y un poco de disco desde las 3 PM, y a las 7 llegan The Availables. Ve con calma.",
@@ -3205,6 +3401,12 @@
 "en": "Paul Fracassi takes on Frankie Valli and The Four Seasons. Four seasons of hits, one voice.",
 "es": "Paul Fracassi interpreta a Frankie Valli y The Four Seasons. Cuatro estaciones de éxitos, una voz.",
 "src": "51ab42ea48"
+},
+"walk like a man|act2pv|17:00": {
+"en": "Canadian Idol finalist Paul Fracassi hits those falsetto highs on Sherry and Can't Take My Eyes Off of You. Valli lives.",
+"es": "Paul Fracassi, finalista de Canadian Idol, alcanza esos falsetes en Sherry y Can't Take My Eyes Off of You. Valli vive.",
+"src": "4d46522ba8",
+"own": 1
 },
 "watch party wednesday christmas vacation|cheeky lounge|19:00": {
 "en": "Christmas Vacation on the screen at Cheeky Lounge, 7pm, with free popcorn and cocktails on the side.",
@@ -3262,9 +3464,9 @@
 "src": "158b6cdf5c"
 },
 "yoga class|vallarta gay community center|10:00": {
-"en": "A free Saturday morning to breathe, stretch and reconnect, donations welcome.",
-"es": "Un sábado en la mañana para respirar, estirar y reconectar, gratis y con donación voluntaria.",
-"src": "c568538373",
+"en": "A free Saturday yoga class at the community center, with voluntary donations welcome. A space to relax, move and breathe.",
+"es": "Clase de yoga gratis los sábados en el centro comunitario, con donaciones voluntarias. Un espacio para relajar, moverte y respirar.",
+"src": "0979fa1327",
 "own": 1
 },
 "yoga for beginners with christopher|eagle puerto vallarta|12:00": {
