@@ -55,17 +55,17 @@
   },
   {
    "en": {
-    "h": "In town",
-    "p": "inDrive was authorized to operate in Puerto Vallarta in April 2026."
+    "h": "Night bus",
+    "p": "The T02 runs every night from 11pm to 5am between Centro and Ixtapa, along Francisco Medina Ascencio, for 20 pesos. One comes about every 11 minutes."
    },
    "es": {
-    "h": "En la ciudad",
-    "p": "inDrive recibió autorización para operar en Puerto Vallarta en abril de 2026."
+    "h": "Camión nocturno",
+    "p": "La T02 circula todas las noches de 11pm a 5am entre el Centro e Ixtapa, por Francisco Medina Ascencio, y cuesta 20 pesos. Pasa más o menos cada 11 minutos."
    },
    "sources": [
     [
-     "banderasnews.com",
-     "https://banderasnews.com/?p=42497"
+     "siteur.gob.mx",
+     "https://www.siteur.gob.mx/index.php/noticias/item/arrancan-tres-rutas-de-transporte-nocturno-para-guadalajara-y-puerto-vallarta"
     ]
    ]
   },

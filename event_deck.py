@@ -446,18 +446,26 @@ def cards_news(row, guide, lang, day):
             address(guide, lang, eyebrow, L(lang, "Which nights to book", "Qué noches apartar"), callout(guide, lang))]
 
 
+# drawings a news cover can ask for by name ("art" in its row)
+ART = {"night bus": ("""<svg viewBox="0 0 950 330" aria-hidden="true">
+<defs>
+<linearGradient id="beam" x1="0" x2="1">
+<stop offset="0" stop-color="#f6efe4" stop-opacity=".55"/><stop offset="1" stop-color="#f6efe4" stop-opacity="0"/></linearGradient><clipPath id="glass"><rect x="92" y="68" width="104" height="74" rx="9"/><rect x="204" y="68" width="104" height="74" rx="9"/><rect x="316" y="68" width="70" height="74" rx="9"/><rect x="476" y="68" width="104" height="74" rx="9"/><rect x="588" y="68" width="104" height="74" rx="9"/></clipPath></defs><path d="M808,204 L950,168 V292 L808,232 Z" fill="url(#beam)"/><rect x="150" y="14" width="420" height="22" rx="9" fill="#a3164a"/><path d="M52,58 a26,26 0 0 1 26,-26 H756 a46,46 0 0 1 44,34 l18,74 v96 a18,18 0 0 1 -18,18 H70 a18,18 0 0 1 -18,-18 Z" fill="#FF2D6F"/><path d="M52,204 H818 v14 H52 Z" fill="#f6efe4" opacity=".92"/><rect x="92" y="68" width="104" height="74" rx="9" fill="#ffd9a0"/><rect x="204" y="68" width="104" height="74" rx="9" fill="#ffd9a0"/><rect x="316" y="68" width="70" height="74" rx="9" fill="#ffd9a0"/><rect x="476" y="68" width="104" height="74" rx="9" fill="#ffd9a0"/><rect x="588" y="68" width="104" height="74" rx="9" fill="#ffd9a0"/><g clip-path="url(#glass)" opacity=".86"><g transform="translate(118 0)"><path d="M-17,142 v-20 a17,15 0 0 1 34,0 v20 Z" fill="#0b0a0f"/><circle cx="0" cy="92" r="12.5" fill="#0b0a0f"/></g><g transform="translate(166 4)"><path d="M-17,142 v-20 a17,15 0 0 1 34,0 v20 Z" fill="#0b0a0f"/><circle cx="0" cy="92" r="12.5" fill="#0b0a0f"/></g><g transform="translate(232 -3)"><path d="M-17,142 v-20 a17,15 0 0 1 34,0 v20 Z" fill="#0b0a0f"/><circle cx="0" cy="92" r="12.5" fill="#0b0a0f"/></g><g transform="translate(504 2)"><path d="M-17,142 v-20 a17,15 0 0 1 34,0 v20 Z" fill="#0b0a0f"/><circle cx="0" cy="92" r="12.5" fill="#0b0a0f"/></g><g transform="translate(618 -2)"><path d="M-17,142 v-20 a17,15 0 0 1 34,0 v20 Z" fill="#0b0a0f"/><circle cx="0" cy="92" r="12.5" fill="#0b0a0f"/></g><g transform="translate(662 3)"><path d="M-17,142 v-20 a17,15 0 0 1 34,0 v20 Z" fill="#0b0a0f"/><circle cx="0" cy="92" r="12.5" fill="#0b0a0f"/></g></g><g fill="#0b0a0f"><rect x="398" y="62" width="66" height="180" rx="8"/></g><g fill="#ffd9a0" opacity=".9"><rect x="404" y="69" width="24" height="150" rx="5"/><rect x="434" y="69" width="24" height="150" rx="5"/></g><path d="M708,68 h40 a26,26 0 0 1 25,19 l14,55 h-79 Z" fill="#ffe9c7"/><path d="M738,142 v-14 a17,15 0 0 1 34,0 v14 Z" fill="#0b0a0f" opacity=".86"/><circle cx="755" cy="102" r="12.5" fill="#0b0a0f" opacity=".86"/><rect x="586" y="36" width="184" height="29" rx="6" fill="#0b0a0f"/><text x="679" y="58" text-anchor="middle" font-family="Hanken Grotesk" font-weight="800" font-size="22" letter-spacing="1.5" fill="#ffb13d">T02 IXTAPA</text><circle cx="803" cy="190" r="0" fill="none"/><rect x="796" y="176" width="22" height="18" rx="7" fill="#fff6e2"/><rect x="52" y="172" width="9" height="26" rx="4" fill="#7d0f36"/><path d="M124,254 a52,52 0 0 1 104,0 Z" fill="#0b0a0f"/><circle cx="176" cy="256" r="39" fill="#1d1a24" stroke="#f6efe4" stroke-width="5"/><circle cx="176" cy="256" r="13" fill="#f6efe4"/><path d="M612,254 a52,52 0 0 1 104,0 Z" fill="#0b0a0f"/><circle cx="664" cy="256" r="39" fill="#1d1a24" stroke="#f6efe4" stroke-width="5"/><circle cx="664" cy="256" r="13" fill="#f6efe4"/><path d="M0,299 H950" stroke="#f6efe4" stroke-width="3" opacity=".8"/><path d="M20,318 H930" stroke="#f6efe4" stroke-width="3" stroke-dasharray="54 38" opacity=".35"/></svg>""")}
+
+
 def cards_town(row, guide, lang, day):
     """One thing in town: the cover, a card or two of facts from the row, and where to send the next piece of news."""
     label, url = row["label"][lang], f'<p class="url">{esc(link_of(row, guide, lang))}</p>'
     out = [card(f"PV Gays · {label}", row["title"][lang], date=(row.get("when") or {}).get(lang, ""), kind="cover", foot=L(lang, "Swipe", "Desliza"),
                 html_extra=row["sub"][lang])]
+    out[0]["art"] = ART[row["art"]] if row.get("art") else ""
     for c in row["cards"]:
-        items = [li(x["left"][lang], x["head"][lang], (x.get("sub") or {}).get(lang, "")) if x.get("left") else block(x["head"][lang], x["text"][lang])
+        items = [li(x["left"][lang], x["head"][lang], (x.get("text") or {}).get(lang, "")) if x.get("left") else block(x["head"][lang], x["text"][lang])
                  for x in c["items"]]
-        out.append(card(label, c["title"][lang], items, foot=url))
+        out.append(card(label, c["title"][lang], items, foot=url, kind="town"))
     tell = [block(L(lang, "Something opening, closing or moving?", "¿Algo abre, cierra o se muda?"),
                   L(lang, "Tell us and we'll check it: events@pvgays.com", "Cuéntanos y lo revisamos: events@pvgays.com"))]
-    return out + [card(label, L(lang, "Heard some news?", "¿Supiste algo?"), tell, kind="address", html_extra=link_of(row, guide, lang))]
+    return out + [card(label, L(lang, "Heard some news?", "¿Supiste algo?"), tell, kind="address", cls="big", html_extra=link_of(row, guide, lang))]
 
 
 def town_problems(row):
@@ -468,6 +476,11 @@ def town_problems(row):
         out.append("no label in both languages (New in town, Closing, Last chance)")
     if not row.get("cards"):
         out.append("no fact cards")
+    for x in (i for c in row.get("cards") or [] for i in c["items"]):
+        if set(x) - {"left", "head", "text"} or any(not (v.get("en") and v.get("es")) for v in x.values()):
+            out.append(f"a fact the cards would drop, or one missing a language: {(x.get('head') or {}).get('en')}")
+    if row.get("art") and row["art"] not in ART:
+        out.append(f"no drawing called {row['art']}")
     if any(not str(s.get(k) or "").strip() for s in src for k in ("url", "words", "read")):
         out.append("a source without its address, its words or the day it was read")
     if not any(s.get("own") for s in src) and len({re.sub(r"^https?://(www\.)?|/.*$", "", s.get("url") or "") for s in src}) < 2:
@@ -600,6 +613,15 @@ html.es .ed.cover h2.t{line-height:1.18}
 .ed footer .es{font:600 24px/1.3 var(--sans);letter-spacing:.01em;text-transform:none;color:var(--ink);margin-top:20px}
 .ed.day footer .es{margin-top:8px;font-size:22px}
 .ed.cover .sky{height:300px;opacity:.55}
+.ed.cover .art{margin:34px auto 0;width:100%}
+.ed.cover .art svg{display:block;width:100%;height:auto}
+.ed.town .body{justify-content:center;padding:20px 0 10px}
+.ed.town .list li{display:block;padding:calc(30px*var(--k)) 0}
+.ed.town .list li i,.ed.town .list li i.word{display:block;text-align:left;font-size:calc(52px*var(--k));line-height:1.1}
+.ed.town .list h3{margin-top:calc(8px*var(--k));font-size:calc(56px*var(--k));line-height:1.12}
+.ed.town .list .where{margin-top:calc(10px*var(--k));font-size:calc(37px*var(--k));line-height:1.32}
+.ed.address .list.big h3{font-size:calc(58px*var(--k))}
+.ed.address .list.big p{margin-top:14px;font-size:calc(38px*var(--k))}
 .ed.address{text-align:center}
 .ed.address .body{justify-content:center}
 .ed.address .link{margin-top:44px;font:700 36px/1.35 var(--sans);color:var(--cream);border:2px solid var(--pink);border-radius:22px;padding:30px 34px;background:var(--night);overflow-wrap:anywhere}
@@ -635,7 +657,7 @@ OVER = """c => { const k = c.getBoundingClientRect(), bad = [];
   if (l && l.getBoundingClientRect().bottom > f.getBoundingClientRect().top - 44) bad.push('crowded: ' + f.textContent.slice(0, 40));
   return bad; }""" % FLAGS_END
 
-SCALES = {"day": [1.3, 1.22, 1.14, 1.06, 1.0, .93, .87, .82], "cover": [1.0, .92, .84, .76, .68], "list": [1.18, 1.1, 1.03, .96, .9, .84, .8, .74],
+SCALES = {"town": [1.12, 1.06, 1.0, .94, .88, .82, .76, .7], "day": [1.3, 1.22, 1.14, 1.06, 1.0, .93, .87, .82], "cover": [1.0, .92, .84, .76, .68], "list": [1.18, 1.1, 1.03, .96, .9, .84, .8, .74],
           "names": [1.1, 1.0, .92, .84], "address": [1.0, .92, .84, .76, .7]}
 
 
@@ -687,7 +709,7 @@ def render_card(BC, i, c, string, note=""):
     foot = c["foot"]
     if c["kind"] == "cover":
         lines = "".join(f"<span>{esc(x)}</span>" for x in re.split(r"(?<=[.?!]) ", c["extra"]))  # each sentence starts its own line
-        body, foot = f'<p class="lede">{lines}</p>', esc(foot)
+        body, foot = f'<p class="lede">{lines}</p>' + (f'<div class="art">{c["art"]}</div>' if c.get("art") else ""), esc(foot)
     elif c["kind"] == "names":
         body = c["extra"]
     elif c["kind"] == "address":

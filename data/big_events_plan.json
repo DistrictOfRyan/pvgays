@@ -54,6 +54,151 @@
    "why": "Seven organizers and no shared pass. Bearadise prices go up after January 10."
   },
   {
+   "id": "2027-01-07-night-bus",
+   "date": "2027-01-07",
+   "time": "09:00",
+   "event": "town-news",
+   "kind": "town",
+   "guide": "own",
+   "link": {
+    "en": "pvgays.com/every-week",
+    "es": "pvgays.com/es/cada-semana"
+   },
+   "label": {
+    "en": "New in town",
+    "es": "Nuevo en la ciudad"
+   },
+   "title": {
+    "en": "There's a bus home at 3am",
+    "es": "Hay camión a las 3am"
+   },
+   "sub": {
+    "en": "Centro to Ixtapa, all night, for 20 pesos.",
+    "es": "Del Centro a Ixtapa, toda la noche, por 20 pesos."
+   },
+   "art": "night bus",
+   "cards": [
+    {
+     "title": {
+      "en": "The night bus",
+      "es": "El camión nocturno"
+     },
+     "items": [
+      {
+       "left": {
+        "en": "When",
+        "es": "Cuándo"
+       },
+       "head": {
+        "en": "Every night, 11pm to 5am",
+        "es": "Todas las noches, de 11pm a 5am"
+       },
+       "text": {
+        "en": "One comes about every 11 minutes.",
+        "es": "Pasa más o menos cada 11 minutos."
+       }
+      },
+      {
+       "left": {
+        "en": "Where",
+        "es": "Dónde"
+       },
+       "head": {
+        "en": "Centro to Ixtapa",
+        "es": "Del Centro a Ixtapa"
+       },
+       "text": {
+        "en": "Along Francisco Medina Ascencio, the road past the Hotel Zone, Galerías and Marina Vallarta.",
+        "es": "Por Francisco Medina Ascencio, que pasa por la Zona Hotelera, Galerías y Marina Vallarta."
+       }
+      },
+      {
+       "left": {
+        "en": "How much",
+        "es": "Cuánto"
+       },
+       "head": {
+        "en": "20 pesos",
+        "es": "20 pesos"
+       },
+       "text": {
+        "en": "It's the T02 at night, and there's a guard on board.",
+        "es": "Es la T02 en su horario nocturno, con guardia a bordo."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "en": "Before you count on it",
+      "es": "Antes de confiarte"
+     },
+     "items": [
+      {
+       "left": {
+        "en": "Stops",
+        "es": "Paradas"
+       },
+       "head": {
+        "en": "They haven't published them",
+        "es": "No las han publicado"
+       },
+       "text": {
+        "en": "The notice only says Centro, which is across the river from the Zona Romántica bars. Ask the driver.",
+        "es": "El aviso solo dice Centro, que queda al otro lado del río de los bares de la Zona Romántica. Pregúntale al chofer."
+       }
+      },
+      {
+       "left": {
+        "en": "Who runs it",
+        "es": "Quién la opera"
+       },
+       "head": {
+        "en": "SITEUR, the state's transit agency",
+        "es": "SITEUR, el transporte del estado"
+       },
+       "text": {
+        "en": "It started on December 11. Some papers say 10pm; the agency's own notice says 11.",
+        "es": "Empezó el 11 de diciembre. Algunos medios dicen 10pm; el aviso oficial dice 11."
+       }
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.siteur.gob.mx/index.php/noticias/item/arrancan-tres-rutas-de-transporte-nocturno-para-guadalajara-y-puerto-vallarta",
+     "words": "con un horario de 23:00 a 5:00 horas, los siete días de la semana",
+     "read": "2026-12-30",
+     "own": true
+    },
+    {
+     "url": "https://www.siteur.gob.mx/index.php/noticias/item/arrancan-tres-rutas-de-transporte-nocturno-para-guadalajara-y-puerto-vallarta",
+     "words": "frecuencias de paso de 11 minutos, con una tarifa de 20 pesos",
+     "read": "2026-12-30",
+     "own": true
+    },
+    {
+     "url": "https://www.vallartadaily.com/puerto-vallarta-launches-overnight-bus-service-tonight/",
+     "words": "The fare between Ixtapa and Centro is 20 pesos per trip",
+     "read": "2026-12-30"
+    },
+    {
+     "url": "https://tribunadelabahia.com.mx/buho-nocturno-puerto-vallarta-ruta-horarios-costo/",
+     "words": "no se ha detallado la ubicación de todas las paradas oficiales",
+     "read": "2026-12-30"
+    }
+   ],
+   "caption": {
+    "en": "There's a bus home at 3am now: 20 pesos, Centro to Ixtapa, every night until 5.\nWould you take it home from the bars?\n\nThe T02 runs from 11pm to 5am along Francisco Medina Ascencio, past the Hotel Zone, Galerías and Marina Vallarta. The state's transit agency started it on December 11 and says one comes about every 11 minutes, with a guard on board. It hasn't published the stops, so ask the driver, and remember that Centro is across the river from the Zona Romántica bars.\n\nEvery regular night, and how to get home from it: pvgays.com/every-week",
+    "es": "Ya hay camión a las 3 de la mañana: 20 pesos, del Centro a Ixtapa, todas las noches hasta las 5.\n¿Lo tomarías para volver de los bares?\n\nLa T02 circula de 11pm a 5am por Francisco Medina Ascencio, y pasa por la Zona Hotelera, Galerías y Marina Vallarta. SITEUR, el transporte del estado, la puso en marcha el 11 de diciembre y dice que pasa más o menos cada 11 minutos, con guardia a bordo. No ha publicado las paradas, así que pregúntale al chofer, y recuerda que el Centro queda al otro lado del río de los bares de la Zona Romántica.\n\nTodas las noches fijas y cómo volver: pvgays.com/es/cada-semana"
+   },
+   "status": "ready",
+   "checked": "2026-12-30",
+   "approved": "",
+   "why": "The first town-news post from the plan of 2026-12-30. Wednesday the 6th is Bear Week's."
+  },
+  {
    "id": "2027-01-13-bear-djs",
    "date": "2027-01-13",
    "time": "09:00",
