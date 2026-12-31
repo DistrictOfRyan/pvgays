@@ -39,7 +39,7 @@ def lost(monday):
         have = collections.defaultdict(set)
         for e in json.load(open(out, encoding="utf-8")):
             have[e["date"]] |= set(e["sources"]) | {e["url"]}
-    return len(want), ["%s  %s at %s" % (e["date"], e["title"], e["venue"]) for e in want if e["url"] not in have[e["date"]]]
+    return len(want), ["%s  %s at %s" % (e["date"], e["title"], e["venue"]) for e in want if e["url"] not in have[WK.night_of(e["date"], e.get("start_time"))]]   # a 4 AM party is filed under the night it ends
 
 
 def main():

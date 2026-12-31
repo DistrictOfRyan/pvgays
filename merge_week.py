@@ -236,7 +236,9 @@ def text_time(desc):
         return f"{_h24(h, ap):02d}:{mi or '00'}"
     if ranges:
         return None
-    ones = {(int(m.group(1)), m.group(2) or "00", m.group(3).lower()) for m in _ONE.finditer(d) if 1 <= int(m.group(1)) <= 12}
+    # "our kitchen stays open until 2:00 a.m." names a closing hour: The Banana Factory's kitchen stood on every day at 2am (2026-12-31)
+    ones = {(int(m.group(1)), m.group(2) or "00", m.group(3).lower()) for m in _ONE.finditer(d) if 1 <= int(m.group(1)) <= 12
+            and not re.search(r"(?i)\b(?:until|till?|hasta|closes?|cierra)\s*(?:at|las?|a las)?\s*$", d[:m.start()])}
     if len(ones) == 1:
         h, mi, ap = ones.pop()
         return f"{_h24(h, ap):02d}:{mi}"
@@ -632,8 +634,13 @@ def main():
             if (e.get("url"), (e.get("title") or "").lower()) in stretched:
                 drops[f"{lane}: date span stretched into nightly rows"] += 1
                 continue
+            if lane != "ggv" and WK.night_of(e.get("date"), e.get("start_time")) != e.get("date"):   # GGV files every late show under its night
+                e = dict(e, date=WK.night_of(e["date"], e["start_time"]))
             if e.get("date") not in WEEK:
                 drops[f"{lane}: outside week"] += 1
+                continue
+            if re.match(r"(?i)(?:open late|late[- ]night)\s+kitchen\b|kitchen (?:is )?open\b", (e.get("title") or "").strip()):
+                drops[f"{lane}: a kitchen's hours, not an event"] += 1
                 continue
             if not (e.get("title") and e.get("url", "").startswith("http")):
                 drops[f"{lane}: no title or url"] += 1
@@ -1118,11 +1125,11 @@ def main():
     npath = os.path.join(BASE, "data", "event_notes.json")
     for n in (json.load(open(npath, encoding="utf-8")) if os.path.exists(npath) else []):
         if n.get("drop"):  # canceled: the listing sites can keep showing it for weeks (2026-12-28, Sherry Vine)
-            merged = [r for r in merged if not (r["date"] == n["date"] and n["url"] in [r["url"], *r["sources"]])]
+            merged = [r for r in merged if not (n["date"] in (r["date"], WK.calendar_day(r)) and n["url"] in [r["url"], *r["sources"]])]
             continue
         for r in merged:
             # "title" is part of its name, for a venue whose whole calendar is one address (Playroom, 2026-12-30)
-            if r["url"] == n["url"] and r["date"] == n["date"] and n.get("title", "") in r["title"]:
+            if r["url"] == n["url"] and n["date"] in (r["date"], WK.calendar_day(r)) and n.get("title", "") in r["title"]:
                 r.update(n["set"])
     import runs as RUNS                            # a show its own theatre isn't staging that night, whatever another site says (2026-12-30)
     R = RUNS.Runs()

@@ -20,6 +20,7 @@ from playwright.sync_api import sync_playwright
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import calendar_feed as CF  # noqa: E402
+import week as WK  # noqa: E402
 
 DOCS = os.path.join(HERE, "docs")
 PAGES = {"en": "/", "es": "/es/"}
@@ -96,11 +97,11 @@ def t_tonight(b, base):
         v = Visitor(b, base)
         for i in range(7):
             d = (ws + dt.timedelta(days=i)).isoformat()
-            for hh in ("11:00", "19:30", "22:15"):
-                p = v.open(d + "T" + hh, path)
+            for hh in ("11:00", "19:30", "22:15", "24:30", "26:15"):   # the last two are the small hours of the next morning, still this night
+                p = v.open((ws + dt.timedelta(days=i + int(hh[:2]) // 24)).isoformat() + "T%02d" % (int(hh[:2]) % 24) + hh[2:], path)
                 ids = p.evaluate("() => [...document.querySelectorAll('#tonight [data-sv]')].map(x => x.dataset.sv)")
                 now = int(hh[:2]) * 60 + int(hh[3:])
-                late = [x for x in ids if by[x]["date"] == d and int(by[x]["start_time"][:2]) >= 6 and int(by[x]["start_time"][:2]) * 60 + int(by[x]["start_time"][3:]) < now - 45]
+                late = [x for x in ids if by[x]["date"] == d and (by[x].get("till") or WK.start_min(by[x]["start_time"]) + 45) < now]
                 ok(len(ids) >= 1 and not late and all(by[x]["date"] >= d for x in ids), "%s %s %s: %d things still to come, none already over" % (lang, d, hh, len(ids)))
                 if hh == "11:00":
                     # the week's specials come first since 2026-12-30, so the first screen must show one of them AND where tonight starts

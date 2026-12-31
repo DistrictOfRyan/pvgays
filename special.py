@@ -260,7 +260,7 @@ class Judge:
         """The row a person wrote after reading the organizer's page, or None. A row with no venue covers a night that moves."""
         v = key("", e["venue"])[1]
         return next((c for c in self.checks if (not c["venue"] or key("", c["venue"])[1] == v) and fold(c["title"]) in fold(e["title"])
-                     and c.get("date") in (None, e["date"])), None)
+                     and c.get("date") in (None, e["date"], WEEK.calendar_day(e))), None)
 
     def headline(self, e):
         """Could this lead a day at all?"""

@@ -440,6 +440,7 @@
   const track = (n, p) => { try { if (typeof gtag === "function") gtag("event", n, p || {}); } catch (e) { /* blocked */ } };
   const nowMin = () => { const d = PVT(), m = d.getUTCHours() * 60 + d.getUTCMinutes(); return m < 300 ? m + 1440 : m; }; // minutes into tonight
   const startMin = (e) => { const m = /^(\d\d):(\d\d)$/.exec(e.start_time || ""); return m ? +m[1] * 60 + +m[2] + (+m[1] < 6 ? 1440 : 0) : null; };
+  const tillMin = (e) => { const m = startMin(e); return m == null ? null : e.till || m + 45; }; // week.py stays(): a show is worth walking to for 45 minutes, a party until it ends
   const nameOf = (e) => NAME[e.id] ? smallWords(dropVenue(NAME[e.id], e.venue)) : splitTitle(e.title, e.venue)[0];
   const linkOf = (e) => e.url || e.sources[0];
   const dayName = (iso) => { const d = parseISO(iso); return ES ? `${dowOf(d).toLowerCase()} ${d.getUTCDate()} de ${MONTHS[d.getUTCMonth()]}` : `${dowOf(d)}, ${fmtShort(d)}`; };
@@ -467,15 +468,13 @@
   const clock = (label) => ({ midnight: t("midnight", "12 noche"), noon: t("noon", "mediodía") })[String(label || "").toLowerCase()] || label || "";
   function specials() {
     const box = $("#specials"); if (!box) return;
-    // the five, best first; when one has begun (45 minutes ago, as below) the next best steps in, so Saturday isn't left with one row
-    // a show at midnight or 1 ends that day's night; a party at 3 or 4 starts that morning
-    const cut = PVT().getTime() - 45 * 6e4;
-    const at = (e) => { const m = startMin(e); return parseISO(e.date).getTime() + (m == null ? 1439 : m >= 1560 ? m - 1440 : m) * 6e4; };
+    // the five, best first; when it is too late for one (tillMin, as below) the next best steps in, so Saturday isn't left with one row
+    const cut = PVT().getTime(), at = (e, m = startMin(e)) => parseISO(e.date).getTime() + (m == null ? 1439 : m) * 6e4;
     const rows = [...(CONFIG.specials || []), ...(CONFIG.specials_next || []).map((id) => ({ id }))].map((x) => ({ x, e: wById[x.id] }))
-      .filter((r) => r.e && at(r.e) >= cut).slice(0, 5).sort((a, b) => at(a.e) - at(b.e));
+      .filter((r) => r.e && at(r.e, tillMin(r.e)) >= cut).slice(0, 5).sort((a, b) => at(a.e) - at(b.e));
     if (!rows.length) { box.innerHTML = ""; box.style.minHeight = 0; return; }
     box.innerHTML = `<div class="tn ff"><div class="tn-h"><b>${t("Special this week", "Lo especial de la semana")}</b></div><ul class="el sp">${rows.map(({ x, e }) => {
-      const d = parseISO(e.date), name = ES ? nameOf(e) : x.t || nameOf(e);
+      const d = addDays(parseISO(e.date), startMin(e) >= 1560 ? 1 : 0), name = ES ? nameOf(e) : x.t || nameOf(e); // 4 AM closes Friday night, and it is Saturday
       return `<li><div class="tm"><b>${esc(dowOf(d).slice(0, 3))}</b><small>${esc(clock(e.time_label))}</small></div><div><a class="tt" href="${esc(linkOf(e))}" target="_blank" rel="noopener">${esc(name)}</a>
         <span class="tv">${[e.why ? `<i>${esc(e.why)}</i>` : "", esc(x.v || e.venue)].filter(Boolean).join(" · ")}</span></div>${svBtn(e.id, name)}</li>`; }).join("")}</ul></div>`;
   }
@@ -485,10 +484,11 @@
     const box = $("#tonight"); if (!box) return;
     if (T_NOW > W6) { box.innerHTML = `<div class="tn"><p class="tn-m">${t("The new week goes up Sunday evening.", "La nueva semana se publica el domingo por la noche.")}</p></div>`; return; }
     const now = nowMin();
-    const pickList = (iso, from) => {
+    const pickList = (iso, at) => {
       const pk = Object.fromEntries(((CONFIG.day_picks || {})[iso] || []).map((p) => [p.id, p.top ? 2 : 1]));
-      const all = WEEK.filter((e) => e.date === iso && !e.service && startMin(e) != null && startMin(e) >= from && (!e.mid || saved[e.id]));
-      const w = (e) => (saved[e.id] ? 1000000 : 0) + e.w + (pk[e.id] || 0) * 200;  // e.w is picks.weight(): special, then one-off, then regular
+      const all = WEEK.filter((e) => e.date === iso && !e.service && startMin(e) != null && tillMin(e) >= at && (!e.mid || saved[e.id]));
+      // e.w is picks.weight(): special, then one-off, then regular. Among equals, what is starting now beats what began a while ago
+      const w = (e) => (saved[e.id] ? 1000000 : 0) + e.w + (pk[e.id] || 0) * 200 - (startMin(e) < at - 45 ? 50 : 0);
       const seen = new Set(), shows = new Set(), out = [];
       all.slice().sort((a, b) => w(b) - w(a) || startMin(a) - startMin(b)).forEach((e) => {
         const v = e.venue.toLowerCase();
@@ -496,7 +496,7 @@
       });
       return { rows: out.sort((a, b) => b.tier - a.tier || startMin(a) - startMin(b) || a.id.localeCompare(b.id)), n: WEEK.filter((e) => e.date === iso).length }; // same count as the day tab it opens
     };
-    let iso = T_NOW, got = T_NOW >= W0 ? pickList(T_NOW, now - 45) : { rows: [], n: 0 }, live = true; // a show that began 45 minutes ago is still worth walking to
+    let iso = T_NOW, got = T_NOW >= W0 ? pickList(T_NOW, now) : { rows: [], n: 0 }, live = true;
     if (!got.rows.length) { live = false; iso = T_NOW < W0 ? W0 : addDays(parseISO(T_NOW), 1).toISOString().slice(0, 10); got = pickList(iso, 0); }
     if (!got.rows.length) { box.innerHTML = ""; box.style.minHeight = 0; return; }
     const tomorrow = addDays(parseISO(T_NOW), 1).toISOString().slice(0, 10);
@@ -504,7 +504,7 @@
     const when = (e) => {
       const bits = saved[e.id] ? [t("saved", "guardado")] : [];
       const m = live ? startMin(e) - now : 999;
-      if (m <= 0) bits.push(t("just started", "acaba de empezar")); else if (m <= 90) bits.push(t(`in ${m} min`, `en ${m} min`));
+      if (m < -45) bits.push(t("on now", "ahora mismo")); else if (m <= 0) bits.push(t("just started", "acaba de empezar")); else if (m <= 90) bits.push(t(`in ${m} min`, `en ${m} min`));
       return [esc(e.why || ""), bits.join(", ")].filter(Boolean).join(" · ");
     };
     box.innerHTML = `<div class="tn" data-day="${iso}"><div class="tn-h"><b>${head}</b><span>${esc(dayName(iso))}</span></div>

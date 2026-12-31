@@ -15,6 +15,7 @@ from datetime import date, timedelta
 import guides as G
 import site_nav as SN
 import topics as TP
+import week as WK
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "docs", "404.html")
@@ -30,20 +31,18 @@ CSS = TP.CSS + """
 .go{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}.go a{font:600 15px/1 var(--sans);color:var(--cream);text-decoration:none;border:1px solid var(--line-2);border-radius:999px;padding:15px 20px;background:var(--surface)}
 .go a:first-child{background:var(--pink);border-color:var(--pink);color:#17060c}
 """
-# the home page's rule (app.js, specials()): a show that began 45 minutes ago leaves, and the next special takes its place
+# the home page's rule (app.js, specials()): when it is too late for one (week.stays()), it leaves and the next special takes its place
 JS = """(function(){var es=/^\\/es(\\/|$)/.test(location.pathname),d=document;if(es){d.documentElement.lang='es';d.title=d.body.dataset.es}
 [].forEach.call(d.querySelectorAll('[data-lang]'),function(x){x.hidden=(x.dataset.lang==='es')!==es});
-var n=new Date(Date.now()-243e5).toISOString().slice(0,16);[].forEach.call(d.querySelectorAll('ul.rows'),function(u){var k=0;
-[].forEach.call(u.children,function(x){x.hidden=x.dataset.at<n||k>=%d;if(!x.hidden)k++});if(!k)u.parentNode.hidden=true;
+var n=new Date(Date.now()-216e5).toISOString().slice(0,16);[].forEach.call(d.querySelectorAll('ul.rows'),function(u){var k=0;
+[].forEach.call(u.children,function(x){x.hidden=x.dataset.out<n||k>=%d;if(!x.hidden)k++});if(!k)u.parentNode.hidden=true;
 [].slice.call(u.children).sort(function(a,b){return a.dataset.at<b.dataset.at?-1:1}).forEach(function(x){u.appendChild(x)})})})();""" % SHOWN
 
 
-def begins(e):
-    """Its start on the calendar: a show at midnight or 1 ends that day's night, a party at 3 or 4 starts that morning."""
-    m = re.match(r"^(\d\d):(\d\d)$", e.get("start_time") or "")
-    h, mi = (int(m[1]), int(m[2])) if m else (23, 59)
-    d = date.fromisoformat(e["date"]) + timedelta(days=1 if m and h < 2 else 0)
-    return f"{d.isoformat()}T{h:02d}:{mi:02d}"
+def moment(e, minute):
+    """A minute of its night, on the calendar: 1590 on Friday is Saturday 02:30."""
+    d = date.fromisoformat(e["date"]) + timedelta(days=minute // 1440)
+    return f"{d.isoformat()}T{minute % 1440 // 60:02d}:{minute % 60:02d}"
 
 
 def rows(lang):
@@ -56,7 +55,10 @@ def rows(lang):
         clock = TP.CLOCK_WORDS.get(e.get("time_label"), e.get("time_label")) if lang == "es" else e.get("time_label")
         url = (e.get("sources") or [e.get("url") or ""])[0]
         name = re.sub(r"\s+(?:at|en) %s$" % re.escape(e["venue"]), "", short.get(e["id"]) or TP.clean(e["title"]))   # the next line names the venue
-        out.append(f'<li class="ev" data-at="{begins(e)}"><span class="t">{esc(TP.day_label(e["date"], lang).split(",")[0].split(" ")[0])}<br>{esc(clock or "")}</span>'
+        a, z = WK.start_min(e.get("start_time")), WK.stays(e)
+        a, z = (1439, 1484) if a is None else (a, z)
+        day = moment(e, a)[:10] if a >= 1560 else e["date"]   # 4 AM closes Friday night, and it is Saturday
+        out.append(f'<li class="ev" data-at="{moment(e, a)}" data-out="{moment(e, z)}"><span class="t">{esc(TP.day_label(day, lang).split(",")[0].split(" ")[0])}<br>{esc(clock or "")}</span>'
                    f'<div><b><a href="{esc(url)}" target="_blank" rel="noopener">{esc(name)}</a></b><span class="v">{esc(e["venue"])}</span></div></li>')
     return out
 

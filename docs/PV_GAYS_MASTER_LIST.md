@@ -1975,7 +1975,7 @@
   - When: Breakfast to lunch
   - Healthy bowls, sandwiches and comfort food from a gay- and lesbian-owned cafe.
   - Sources: https://gayguidevallarta.com/restaurants
-- **The Grill by Banana Factory** (4/5) · Zona Romántica
+- **The Grill by Banana Factory** (4/5, unverified) · Zona Romántica
   - Gay-owned casual grill serving burgers, sandwiches, nachos and wings.
   - Sources: https://gayguidevallarta.com/restaurants
 - **The Porch Cafe** (4/5) · Zona Romántica

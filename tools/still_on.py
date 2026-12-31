@@ -66,7 +66,8 @@ def near(a, b, most=60):
 
 def started(e, now):
     """Today and already under way: nothing to put right."""
-    return e["date"] == now.date().isoformat() and bool(e.get("start_time")) and minutes(e["start_time"]) <= now.hour * 60 + now.minute
+    t = e.get("start_time") or ""   # midnight and 3 AM close the night: at 5:50 in the morning tonight's midnight show is still ahead (2026-12-31)
+    return e["date"] == now.date().isoformat() and bool(t) and minutes(t) + (1440 if t < "06:00" else 0) <= now.hour * 60 + now.minute
 
 
 def same_place(a, b):

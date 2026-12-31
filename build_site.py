@@ -412,6 +412,8 @@ def main():
         ev.update(w=PK.weight(r, judge), tier=judge.tier(r), show=shows[r["id"]])
         if PK.between(r, judge):
             ev["mid"] = 1  # the middle of a long run stays in the full list, off the short ones
+        if (WK.stays(r) or 0) > (WK.start_min(r.get("start_time")) or 0) + 45:
+            ev["till"] = WK.stays(r)  # a party, or a posted end: "Tonight" keeps it until then (app.js tillMin)
         if judge.label(r):
             ev.update(why=judge.label(r), why_es=judge.label(r, "es"))
     wstats = json.loads(rd("data", "week_stats.json"))
@@ -858,7 +860,9 @@ def main():
         if e.get("address"):
             addr = {"@type": "PostalAddress", "streetAddress": e["address"], **{k: v for k, v in addr.items() if k != "@type"}}
         o = {"@type": "Event", "name": nd(accent(NAMED.get(e["id"]) or e["title"])), "url": e["sources"][0],
-             "startDate": e["date"] + ("T" + e["start_time"] + ":00-06:00" if e.get("start_time") else ""),
+             # filed under its night on the page; a calendar wants the day it falls on, so midnight on Friday's list is Saturday 00:00
+             "startDate": ((datetime.date.fromisoformat(e["date"]) + datetime.timedelta(days=1)).isoformat() if (e.get("start_time") or "99") < "06:00" else e["date"])
+             + ("T" + e["start_time"] + ":00-06:00" if e.get("start_time") else ""),
              "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
              "location": {"@type": "Place", "name": nd(e["venue"]) or "Puerto Vallarta", "address": addr}}
         if e.get("description"):
