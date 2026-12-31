@@ -6,6 +6,7 @@ lanes you name, compares each row with the list that is live, and appends the on
 
   python tools/add_late.py --week 2026-12-28 --lanes town,burly,aggregators     show what the list lacks, numbered
   python tools/add_late.py --week 2026-12-28 --lanes town --add 1,4,7           add those rows (or --add all)
+  python tools/add_late.py --week 2026-12-28 --lanes posts                      the events read by hand (data/venue_posts.json)
   python tools/add_late.py --selftest
 
 A lane file counts only for the days of --week, and only from today on. Then: picks.py --check, build_site.py, the checks.
@@ -79,7 +80,12 @@ def fresh(lanes, days):
         os.makedirs(raw)
         n = 0
         for lane in lanes:
-            d = json.load(open(os.path.join(ROOT, "data", "week_raw", lane + ".json"), encoding="utf-8"))
+            if lane == "posts":  # no file to fetch: the rows are in the repo
+                sys.path.insert(0, os.path.join(ROOT, "scrapers"))
+                import venue_sites
+                d = {"lane": "venue_sites", "events": venue_sites.posted([dt.date.fromisoformat(x) for x in sorted(days)])}
+            else:
+                d = json.load(open(os.path.join(ROOT, "data", "week_raw", lane + ".json"), encoding="utf-8"))
             ev = [e for e in d["events"] if e.get("date") in days]
             n += len(ev)
             json.dump({"lane": d.get("lane", lane), "events": ev}, open(os.path.join(raw, lane + ".json"), "w", encoding="utf-8"), ensure_ascii=False)

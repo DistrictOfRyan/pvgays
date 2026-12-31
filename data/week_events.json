@@ -4482,32 +4482,6 @@
   "id": "2026-12-30-19-00-coco-cabaret-humans-bodies-within"
  },
  {
-  "title": "Lotería (Mexican Bingo)",
-  "date": "2026-12-30",
-  "start_time": "20:00",
-  "time_label": "8pm",
-  "venue": "Sanctuary PV",
-  "address": "Venustiano Carranza 239A",
-  "neighborhood": "Zona Romántica",
-  "price": "",
-  "url": "https://www.facebook.com/events/1932467704577828/",
-  "sources": [
-   "https://www.facebook.com/events/1932467704577828/",
-   "https://www.instagram.com/p/DgvOeSgoABT/"
-  ],
-  "lanes": [
-   "venue_sites"
-  ],
-  "description": "Mexican bingo with a cantor calling rhymes and riddles, tequila shots for the winners, then karaoke with Nick Rogers at 9pm.",
-  "category": "games",
-  "score": 4,
-  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
-  "service": false,
-  "projected": false,
-  "pick": false,
-  "id": "2026-12-30-20-00-sanctuary-pv-loteria-mexican-bingo"
- },
- {
   "title": "Movie Watch Party (Happy Hour 12-7)",
   "date": "2026-12-30",
   "start_time": "19:00",
@@ -4877,6 +4851,32 @@
   "note": "Winners get prizes",
   "pick": false,
   "id": "2026-12-30-20-00-playroom-pv-gaymer-night-card-games-winners-get-prizes"
+ },
+ {
+  "title": "Lotería (Mexican Bingo)",
+  "date": "2026-12-30",
+  "start_time": "20:00",
+  "time_label": "8pm",
+  "venue": "Sanctuary PV",
+  "address": "Venustiano Carranza 239A",
+  "neighborhood": "Zona Romántica",
+  "price": "",
+  "url": "https://www.facebook.com/events/1932467704577828/",
+  "sources": [
+   "https://www.facebook.com/events/1932467704577828/",
+   "https://www.instagram.com/p/DgvOeSgoABT/"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Mexican bingo with a cantor calling rhymes and riddles, tequila shots for the winners, then karaoke with Nick Rogers at 9pm.",
+  "category": "games",
+  "score": 4,
+  "score_reason": "A regular night at a gay venue. Five seahorses are kept for drag, parties, bear and women's nights and events that are queer by name.",
+  "service": false,
+  "projected": false,
+  "pick": false,
+  "id": "2026-12-30-20-00-sanctuary-pv-loteria-mexican-bingo"
  },
  {
   "title": "Comedy Drag Karaoke with Angie Star",
@@ -6328,6 +6328,32 @@
   },
   "pick": false,
   "id": "2026-12-31-18-00-el-sonador-happy-hour"
+ },
+ {
+  "title": "New Year's Eve Dinner",
+  "date": "2026-12-31",
+  "start_time": "18:00",
+  "time_label": "6pm",
+  "venue": "El Rey Bar & Supper Club",
+  "address": "Lisboa 162A",
+  "neighborhood": "Versalles & inland",
+  "price": "$995 MXN",
+  "url": "https://www.facebook.com/events/1219224030775505",
+  "sources": [
+   "https://www.facebook.com/events/1219224030775505"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "Four courses and a champagne toast in Versalles. Reservations: 322 115 2881.",
+  "category": "food",
+  "score": 3,
+  "score_reason": "Rated by where it happens: El Rey Bar & Supper Club (described by Out & About PV as welcoming the LGBTQ+ community; hosted its Gay+ Mixer on 2026-02-17).",
+  "service": false,
+  "projected": false,
+  "regular": false,
+  "pick": false,
+  "id": "2026-12-31-18-00-el-rey-bar-and-supper-club-new-year-s-eve-dinner-at-el-rey"
  },
  {
   "title": "New Year's Eve at El Jardín de la Versalles",
@@ -11205,6 +11231,32 @@
   "note": "2x1",
   "pick": false,
   "id": "2027-01-03-16-00-kevin-s-hideaway-2x1-margaritas-and-martinis"
+ },
+ {
+  "title": "Music in the Park with Luis Villanova",
+  "date": "2027-01-03",
+  "start_time": "16:00",
+  "time_label": "4pm",
+  "venue": "Isla Cuale",
+  "address": "Isla Río Cuale",
+  "neighborhood": "Centro",
+  "price": "Free",
+  "url": "https://vallartagardenclub.com/mitp",
+  "sources": [
+   "https://vallartagardenclub.com/mitp"
+  ],
+  "lanes": [
+   "venue_sites"
+  ],
+  "description": "The Garden Club's free Sunday concert, on the grass of the river island.",
+  "category": "music",
+  "score": 2,
+  "score_reason": "A town event where everyone is welcome, not an LGBTQ+ one.",
+  "service": false,
+  "projected": false,
+  "regular": false,
+  "pick": false,
+  "id": "2027-01-03-16-00-isla-cuale-music-in-the-park-with-luis-villanova"
  },
  {
   "title": "Sundays Fundays",

@@ -646,7 +646,13 @@ def main():
                 drops[f"{lane}: promo category {e['site_category']}"] += 1
                 continue
             text = " ".join([e.get("title", ""), e.get("description", ""), e.get("venue", "")])
-            if PROMO.search(e.get("title", "")) or (e.get("site_category") == "Special Event" and PROMO.search(text)):
+            # Somebody read this one on the host's own page and put it in data/venue_posts.json: the two word filters below are for
+            # listings nobody has looked at. On 2026-12-30 they would have dropped 23 such events in their own week, unseen, most of
+            # them at Black Mirror and one mixer because its room is called "Indian Kitchen & Catering".
+            by_hand = e.get("venue_site_mode") == "venue post"
+            if by_hand:
+                pass
+            elif PROMO.search(e.get("title", "")) or (e.get("site_category") == "Special Event" and PROMO.search(text)):
                 drops[f"{lane}: promo wording"] += 1
                 continue
             m = venue_match(e.get("venue", ""), idx)
@@ -667,7 +673,7 @@ def main():
                                  e.get("description", ""), re.I)) and not qt:
                 drops[f"{lane}: online only, not in Puerto Vallarta (no queer basis)"] += 1
                 continue
-            if lane != "ggv" and vs < 3 and not qt and "gay guide" not in (e.get("queer_basis") or "").lower() \
+            if lane != "ggv" and not by_hand and vs < 3 and not qt and "gay guide" not in (e.get("queer_basis") or "").lower() \
                     and not re.search(r"gaypv|gay guide|outandabout|out & about|out x out|outxout|gay stage act|own facebook page|^own calendar: |^sent to us, ", (e.get("queer_basis") or "") + e.get("source", ""), re.I):
                 drops[f"{lane}: no queer basis"] += 1
                 continue
@@ -744,6 +750,8 @@ def main():
                 score, why = max(vs, 3), f"Everyone is welcome, by the calendar of {sent_in.group(2)}."
             elif e.get("source", "").endswith(("gayguidevallarta.com", "gaypv.com", "outandaboutpv.com")):
                 score, why = 2, "Listed on a gay guide's calendar; nothing in the listing itself is queer."
+            elif by_hand and "not an LGBTQ" in (e.get("queer_basis") or ""):
+                score, why = 2, "A town event where everyone is welcome, not an LGBTQ+ one."
             else:
                 score, why = 2, "General listing with a queer angle in its text."
             # Who is on stage says more than the room (2026-12-30: Amy Armstrong's shows were a 3 because Nacho Daddy is, and

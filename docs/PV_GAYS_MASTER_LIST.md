@@ -370,9 +370,9 @@
 - **El Terrible (craft brewery)** (1/5, unverified) · Pitillal & east
   - A local craft brewery described as pretty good and located past Pitillal. Listed among Puerto Vallarta's breweries.
   - Sources: https://takemetopuertovallarta.com/breweries-in-puerto-vallarta
-- **El Rey Bar & Grill** (3/5) · Vienna 200, Colonia Versalles · Versalles & 5 de Diciembre
-  - When: Wed-Mon; weekdays 4-11 pm, Sat-Sun 3-11 pm, closed Tue
-  - A smokehouse bar in Versalles serving brisket, ribs and wings, with an agave-spirit focus (mezcal, raicilla). It has live music on Wednesdays and Saturdays and a Wednesday wine club.
+- **El Rey Bar & Supper Club** (3/5) · Lisboa 162A, Versalles · Versalles & 5 de Diciembre
+  - When: Supper club Wednesdays from 6 pm; ask for the other nights, 322 115 2881
+  - A Versalles bar known for its smokehouse cooking and agave spirits (mezcal, raicilla), now at Lisboa 162A, with a supper club on Wednesdays from 6pm.
   - Sources: https://outandaboutpv.com/el-rey-bar-grill-a-passion-for-smoke-in-the-heart-of-versalles/
 - **The Office** (1/5) · Col. Versalles, Puerto Vallarta 48310 · Versalles & 5 de Diciembre
   - When: Listed 4 pm-12 am (one day shown)

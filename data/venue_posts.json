@@ -2192,6 +2192,59 @@
    "posted": "2026-12-30",
    "quote": "Chili Cook-Off Feb 3 11am La Arenita",
    "basis": "A town benefit open to everyone, not an LGBTQ event"
+  },
+  {
+   "title": "Music in the Park with Luis Villanova",
+   "venue": "Isla Cuale",
+   "address": "Isla Río Cuale",
+   "neighborhood": "Centro",
+   "dates": [
+    "2027-01-03"
+   ],
+   "start_time": "16:00",
+   "end_time": "17:30",
+   "category_hint": "music",
+   "price": "Free",
+   "description": "The Garden Club's free Sunday concert, on the grass of the river island.",
+   "url": "https://vallartagardenclub.com/mitp",
+   "posted": "2026-12-30",
+   "quote": "Music in the Park: Luis Villanova. Isla Cuale. Jan 3, 2027 @ 4:00 pm - 5:30 pm",
+   "basis": "A free town concert where everyone is welcome, not an LGBTQ event"
+  },
+  {
+   "title": "Music in the Park with Kim Archer",
+   "venue": "Isla Cuale",
+   "address": "Isla Río Cuale",
+   "neighborhood": "Centro",
+   "dates": [
+    "2027-01-31"
+   ],
+   "start_time": "16:00",
+   "category_hint": "music",
+   "price": "Free",
+   "description": "The Garden Club's free Sunday concert on the river island. Bring a blanket, or rent a chair for $50 MXN.",
+   "url": "https://www.facebook.com/events/943406072041275",
+   "posted": "2026-12-30",
+   "quote": "Sunday, January 31 at 4 PM, Isla Cuale. Everyone's welcome",
+   "basis": "A free town concert where everyone is welcome, not an LGBTQ event"
+  },
+  {
+   "title": "New Year's Eve Dinner at El Rey",
+   "venue": "El Rey Bar & Supper Club",
+   "address": "Lisboa 162A",
+   "neighborhood": "Versalles",
+   "dates": [
+    "2026-12-31"
+   ],
+   "start_time": "18:00",
+   "end_time": "23:00",
+   "category_hint": "food-brunch",
+   "price": "$995 MXN",
+   "description": "Four courses and a champagne toast in Versalles. Reservations: 322 115 2881.",
+   "url": "https://www.facebook.com/events/1219224030775505",
+   "posted": "2026-12-30",
+   "quote": "New Year's Eve Dinner, Dec 31, 6 to 11 PM, $995 pesos",
+   "basis": "El Rey's own Facebook event; a bar the gay guides list as welcoming"
   }
  ]
 }

@@ -121,6 +121,7 @@ def main():
     results["check_sticky"] = run("check_sticky", ["check_sticky.py"], timeout=600)  # tonight, saving, sharing, calendar feed (2026-12-23)
     results["check_venue"] = run("check_venue", ["check_venue.py"], timeout=300)  # everything at one venue, by picker, name, search and link (2026-12-29)
     results["check_season"] = run("check_season", [os.path.join("tools", "check_season.py")])  # no holiday look or word outlives its holiday (2026-12-28)
+    results["check_posts"] = run("check_posts", [os.path.join("tools", "check_posts.py")])  # no event read by hand gets lost on its way to its own week (2026-12-30)
     results["check_anonymous"] = run("check_anonymous", [os.path.join("tools", "check_anonymous.py")])  # no public file names the owner (2026-12-24)
     picks = json.load(open(os.path.join(HERE, "data", "picks", START + ".json"), encoding="utf-8"))
     if picks.get("status") == "draft":

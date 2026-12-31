@@ -54,7 +54,7 @@ def rebuild(week, guides=False):
         out.append(go("files", ["site_files.py"], log))
         jobs = [("%s_%s" % (lang or "en", m), ["check_cards.py", m], lang) for m in ("files", "data", "fit", "copy") for lang in ("", "es")]
         jobs += [("picks", ["picks.py", "--check", "--start", week], ""), ("site_check", ["check_v2.py", "week"], ""), ("topics", ["topics.py", "--check"], ""), ("submit", ["submit.py", "--check"], ""),
-                 ("season", [os.path.join("tools", "check_season.py")], ""), ("anonymous", [os.path.join("tools", "check_anonymous.py")], ""),
+                 ("season", [os.path.join("tools", "check_season.py")], ""), ("anonymous", [os.path.join("tools", "check_anonymous.py")], ""), ("posts", [os.path.join("tools", "check_posts.py")], ""),
                  ("sources", ["community_sources.py", "--check"], "")]
         if guides:
             jobs.append(("guides", ["guides.py", "--check"], ""))

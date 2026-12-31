@@ -350,6 +350,31 @@ VENUES = [
 ]
 
 
+def posted(days):
+    """The events somebody read by hand on a venue's or organizer's own post (data/venue_posts.json; candidates come from
+    tools/ig_venue_watch.py and the weekly Facebook read), for these days. tools/add_late.py and tools/check_posts.py use it too."""
+    wd = {"mon": 0, "tue": 1, "wed": 2, "thu": 3, "fri": 4, "sat": 5, "sun": 6}
+    pfile = os.path.join(ROOT, "data", "venue_posts.json")
+    out = []
+    for r in (json.load(open(pfile, encoding="utf-8"))["rows"] if os.path.exists(pfile) else []):
+        on = {dt.date.fromisoformat(x) for x in r.get("dates", [])}
+        if r.get("weekly"):
+            until = dt.date.fromisoformat(r["until"]) if r.get("until") else days[-1]
+            on |= {d for d in days if d.weekday() in {wd[x] for x in r["weekly"].split(",")} and d <= until}
+        on -= {dt.date.fromisoformat(x) for x in r.get("except", [])}  # nights a special replaces the weekly show (The Top, Dec 24-25)
+        for d in sorted(on & set(days)):
+            st, et = r.get("start_time"), r.get("end_time")
+            out.append({
+                "title": r["title"], "date": d.isoformat(), "start_time": st, "end_time": et,
+                "time_label": (label(st) + ("-" + label(et) if et else "")) if st else "", "venue": r["venue"], "address": r.get("address", ""),
+                "neighborhood": r.get("neighborhood", ""), "price": r.get("price", ""), "url": r["url"],
+                "source": r["url"].split("/")[2], "description": r["description"],
+                "category_hint": r.get("category_hint", "other"), "queer_basis": r.get("basis") or "Announced on the venue's own Instagram (%s)" % r["posted"],
+                "recurring_from_schedule": bool(r.get("weekly")) and d not in {dt.date.fromisoformat(x) for x in r.get("dates", [])},
+                "site_schedule": True, "venue_site_mode": "venue post"})
+    return out
+
+
 def main():
     wk = sys.argv[sys.argv.index("--week") + 1] if "--week" in sys.argv else WEEK.window()[0].isoformat()
     start = dt.date.fromisoformat(wk)
@@ -407,28 +432,9 @@ def main():
         if exact:
             result += "; %d dated special event%s" % (len(exact), "" if len(exact) == 1 else "s")
         tried.append({"venue": v["venue"], "result": result})
-    # Hand-checked posts from venues' own Instagram (data/venue_posts.json; candidates come from tools/ig_venue_watch.py).
-    wd = {"mon": 0, "tue": 1, "wed": 2, "thu": 3, "fri": 4, "sat": 5, "sun": 6}
-    pfile = os.path.join(ROOT, "data", "venue_posts.json")
-    n_posts = 0
-    for r in (json.load(open(pfile, encoding="utf-8"))["rows"] if os.path.exists(pfile) else []):
-        on = {dt.date.fromisoformat(x) for x in r.get("dates", [])}
-        if r.get("weekly"):
-            until = dt.date.fromisoformat(r["until"]) if r.get("until") else days[-1]
-            on |= {d for d in days if d.weekday() in {wd[x] for x in r["weekly"].split(",")} and d <= until}
-        on -= {dt.date.fromisoformat(x) for x in r.get("except", [])}  # nights a special replaces the weekly show (The Top, Dec 24-25)
-        for d in sorted(on & set(days)):
-            st, et = r.get("start_time"), r.get("end_time")
-            events.append({
-                "title": r["title"], "date": d.isoformat(), "start_time": st, "end_time": et,
-                "time_label": (label(st) + ("-" + label(et) if et else "")) if st else "", "venue": r["venue"], "address": r.get("address", ""),
-                "neighborhood": r.get("neighborhood", ""), "price": r.get("price", ""), "url": r["url"],
-                "source": r["url"].split("/")[2], "description": r["description"],
-                "category_hint": r.get("category_hint", "other"), "queer_basis": r.get("basis") or "Announced on the venue's own Instagram (%s)" % r["posted"],
-                "recurring_from_schedule": bool(r.get("weekly")) and d not in {dt.date.fromisoformat(x) for x in r.get("dates", [])},
-                "site_schedule": True, "venue_site_mode": "venue post"})
-            n_posts += 1
-    tried.append({"venue": "venue posts (data/venue_posts.json)", "result": "%d rows in this week" % n_posts})
+    mine = posted(days)
+    events += mine
+    tried.append({"venue": "venue posts (data/venue_posts.json)", "result": "%d rows in this week" % len(mine)})
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump({"lane": "venue_sites", "week": wk, "run_at": dt.datetime.now().isoformat(timespec="seconds"),
                "events": events, "sources_tried": tried}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
