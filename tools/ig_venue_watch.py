@@ -228,6 +228,13 @@ def follow_sources():
             if not BL.blocked({"user": h, "name": v.get("name"), "website": v.get("website")})}
 
 
+def performers():
+    """handle -> name for the women on the women's page whose own account Meta answers for (data/women_pv.json, "instagram").
+    Added 2026-12-31: Joi Carter's Friday late set at Social Club and Kim Archer's New Year's Eve were announced on their own accounts."""
+    d = json.load(open(os.path.join(ROOT, "data", "women_pv.json"), encoding="utf-8"))
+    return {p["instagram"].lower(): p["name"] for p in d["performers"] if p.get("instagram")}
+
+
 def last_skipped(wk):
     """Handles the newest earlier run could not reach because of Meta's hourly limit."""
     d = os.path.join(ROOT, "data", "ig_watch")
@@ -268,7 +275,7 @@ def main():
     todo = watch_list()
     watched = watch_list(only_flagged=True)
     follows = 0
-    for h, name in follow_sources().items():
+    for h, name in {**performers(), **follow_sources()}.items():
         if h not in todo:
             todo[h] = name
             follows += 1

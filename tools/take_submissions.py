@@ -122,19 +122,25 @@ def publish(week, tips, names):
     print(out.splitlines()[-1] if out else "")
     step(["ahead.py"], week, tips, 900)
     added += sorted(coming() - was)
+    ok, what = put_up(week, "Events people sent us: %s" % ", ".join(names)[:120], tips)
+    return ok, added, what
+
+
+def put_up(week, message, tips=""):
+    """Rebuild the copy, run every check, push, and see the push land. (ok, what happened). tools/still_on.py uses it too."""
     rc, out, err = step(["tools/republish.py", "--week", week], week, tips, 900)
     if rc:
-        return False, added, "a check failed: " + out[-300:]
-    git("add", "-A", "docs", "data/community_sources.json", "data/week_events.json", "data/ahead.json", "data/i18n", "data/lines.json", "data/week_stats.json")
+        return False, "a check failed: " + out[-300:]
+    git("add", "-A", "docs", "data/community_sources.json", "data/week_events.json", "data/ahead.json", "data/i18n", "data/lines.json", "data/week_stats.json", "data/picks")
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=LATE).returncode == 0:
-        return True, added, "nothing changed"
-    git("commit", "-q", "-m", "Events people sent us: %s\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" % ", ".join(names)[:120])
+        return True, "nothing changed"
+    git("commit", "-q", "-m", message + "\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
     git("push", "-q", "origin", "HEAD:refs/heads/main")
     head = git("rev-parse", "HEAD")
     if not git("ls-remote", "origin", "refs/heads/main").startswith(head):
-        return False, added, "the push didn't land"
+        return False, "the push didn't land"
     git("merge", "-q", "--ff-only", "origin/main", cwd=HERE, ok=False)      # the working copy follows when it can
-    return True, added, "live at " + head[:7]
+    return True, "live at " + head[:7]
 
 
 def main():
