@@ -1,4 +1,4 @@
-# PV Gays master list (943 entries, built 2026-12-30)
+# PV Gays master list (943 entries, built 2026-12-31)
 
 ## Bars & clubs (121)
 
@@ -286,7 +286,7 @@
   - Sources: https://wanderlog.com/place/details/1400886/di-vino-dante https://banderasnews.com/?p=42941 https://www.instagram.com/reel/DgVViy2N-oH/ https://www.instagram.com/reel/DgnqqsANDbm/
 - **Diablitos Cantina** (5/5) · Francisco I. Madero 235 · Zona Romántica
   - When: Every night 6pm to 2am; Saturdays from 2pm, Sunday beer bust 2 to 5pm
-  - Mexican-owned bear cantina with its own devil. It opened in October 2023 and moved this fall to a new home at Madero 235. Saturday is the Mexican cowboy night, and the Sunday beer bust has no cover. It is a different bar from Diablos & Daddies.
+  - Mexican-owned bear cantina with its own devil. It opened in October 2023 and moved in the fall of 2026 to a new home at Madero 235. Saturday is the Mexican cowboy night, and the Sunday beer bust has no cover. It is a different bar from Diablos & Daddies.
   - Own pages: https://www.instagram.com/diablitoscantinapv
   - Sources: https://www.instagram.com/p/DeIAurgiS1j/ https://www.instagram.com/p/Dec7KzYCrzf/ https://www.instagram.com/p/DeKMNoRR6gg/ https://www.instagram.com/p/DeCbRumxoq-/ https://www.instagram.com/p/DgDWGslx6zU/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/diablitos-cantina-the-newest-gay-bar-in-puerto-vallarta/ https://outxout.com/venue/diablitoscantinapuertovallarta
 - **El Colibri Bar** (2/5) · Morelos 582 · Centro
@@ -3503,7 +3503,7 @@
   - Sources: https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723 https://www.gaytravel4u.com/event/mantamars-gay-new-years-eve-circuit-event/ https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://outandaboutpv.com/new-years-eve-2026-in-puerto-vallarta-complete-guide/
 - **New Year's Eve at Zona Romántica gay venues** (5/5) · Zona Romántica
   - When: Thursday, December 31, 2026. Confirmed so far: The Tryst's Countess Cabaret dinner-show with Luann de Lesseps (8pm) and her rooftop party (9pm).
-  - This December 31 the Zona Romántica has Hedda Lettuce at Coco Cabaret, Casa Cúpula's banquet and fireworks party, The Tryst's dinner show and rooftop party, and Industry until 4am, with fireworks over Los Muertos and the Malecón. Our New Year's Eve guide has the times and prices.
+  - December 31, 2026 in the Zona Romántica: Hedda Lettuce at Coco Cabaret, Casa Cúpula's banquet and fireworks party, The Tryst's dinner show and rooftop party, and Industry until 4am, with fireworks over Los Muertos and the Malecón. Our New Year's Eve guide has the times and prices.
   - Sources: https://outandaboutpv.com/tryst-puerto-vallarta-plans-thanksgiving-christmas-and-new-years-eve-events/ https://outandaboutpv.com/new-years-eve-2026-in-puerto-vallarta-complete-guide/
 - **Nuestro Orgullo PV** (5/5, dormant)
   - When: Held during Pride week, debuted May 2021

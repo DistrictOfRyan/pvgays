@@ -85,10 +85,13 @@ details.hh{margin:14px 0 0;border:1px solid var(--line);border-radius:14px;paddi
 .lede{font-size:19px;margin-top:12px}.meta{margin-top:12px}
 main h2{margin-top:26px}main h2 .d{display:block;font-size:.62em;margin-top:6px}}
 """
-# a night runs to 5am, the same rule app.js uses for the home page
+# a night runs to 5am, the same rule app.js uses for the home page. Last two lines: a dated event leaves the 2027 page when it is over, and
+# a month leaves with its last one (2026-12-31: on January 2 the page still opened with December)
 JS = """(function(){var n=new Date(Date.now()-396e5).toISOString().slice(0,10),s=[].slice.call(document.querySelectorAll('[data-d]'));
 if(s.some(function(x){return x.dataset.d===n}))s.forEach(function(x){if(x.dataset.d<n)x.hidden=true;if(x.dataset.d===n&&x.tagName==='SECTION'){var h=x.querySelector('h2');if(h)h.innerHTML='<span class="n"></span> <span class="d">'+h.innerHTML+'</span>',h.firstChild.textContent=document.body.dataset.tonight}});
-[].forEach.call(document.querySelectorAll('.on'),function(p){var v=[].filter.call(p.querySelectorAll('span'),function(x){return !x.hidden});v.slice(3).forEach(function(x){x.hidden=true});if(!v.length)p.hidden=true})})();"""
+[].forEach.call(document.querySelectorAll('.on'),function(p){var v=[].filter.call(p.querySelectorAll('span'),function(x){return !x.hidden});v.slice(3).forEach(function(x){x.hidden=true});if(!v.length)p.hidden=true});
+[].forEach.call(document.querySelectorAll('ul.rows'),function(u){var a=[].slice.call(u.querySelectorAll('li[data-until]'));if(!a.length)return;a.forEach(function(x){if(x.dataset.until<n)x.hidden=true});
+if(a.length===u.children.length&&a.every(function(x){return x.hidden})&&u.parentNode.tagName==='SECTION')u.parentNode.hidden=true})})();"""
 
 
 def read_home(lang):
@@ -376,7 +379,7 @@ class Page:
         w = clean(r.get("when"))
         if r.get("price") and len(r["price"]) <= 60 and re.search(r"\d|^free$|^gratis$", r["price"], re.I):
             w = f'{w.rstrip(".")} \u00b7 {clean(r["price"])}' if w else clean(r["price"])
-        return (f'<li class="ev" id="{esc(r["id"])}"><span class="t">{esc(span_label(r["date_start"], r.get("date_end"), self.lang))}</span><div><b><a href="{esc(url)}" target="_blank" rel="noopener">{esc(clean(r["name"]))}</a></b>'
+        return (f'<li class="ev" id="{esc(r["id"])}" data-until="{esc(r.get("date_end") or r["date_start"])}"><span class="t">{esc(span_label(r["date_start"], r.get("date_end"), self.lang))}</span><div><b><a href="{esc(url)}" target="_blank" rel="noopener">{esc(clean(r["name"]))}</a></b>'
                 + (f'<span class="v">{esc(w)}</span>' if w else "") + f'<p>{esc(clean(r["description"]))}</p></div></li>')
 
     def city_dates(self):
@@ -386,7 +389,7 @@ class Page:
             if r["end"] < self.start:
                 continue
             t = r[self.lang]
-            li += (f'<li class="ev"><span class="t">{esc(t.get("label") or span_label(r["start"], r["end"], self.lang))}</span><div><b><a href="{esc(r["source"])}" target="_blank" '
+            li += (f'<li class="ev" data-until="{esc(r["end"])}"><span class="t">{esc(t.get("label") or span_label(r["start"], r["end"], self.lang))}</span><div><b><a href="{esc(r["source"])}" target="_blank" '
                    f'rel="noopener">{esc(t["name"])}</a></b><p>{esc(t["text"])}</p></div></li>')
         if not li:
             return ""
@@ -427,7 +430,7 @@ class Page:
                         faq=[("When is Vallarta Pride 2027?", clean(pride["when"]) + (f" The [Pride guide]({pg}) has the plan so far." if pg else "")), ("When is Bear Week 2027?", f"{bw}, 2027, for BeefDip, the main event." + (f" The [Bear Week guide]({bg}) has the parties and passes." if bg else ""))], ld=ld)
         return dict(title="Eventos gay en Puerto Vallarta 2027: Pride, osos y fechas",
                     desc=f"{n27} eventos gay en Puerto Vallarta con fecha en 2027: Vallarta Pride, semana de osos, Año Nuevo, circuit y cruceros, mes por mes.",
-                    h1="Eventos gay", em="2027", eyebrow="El año que viene",
+                    h1="Eventos gay", em="2027", eyebrow="El año, mes por mes",
                     lede=f"{n27} eventos con fecha en 2027, mes por mes. Cuando dos fuentes no coinciden en la fecha, lo decimos.", body=body,
                     faq=[("¿Cuándo es Vallarta Pride 2027?", clean(pride["when"]) + (f" La [guía de Pride]({pg}) trae el plan hasta ahora." if pg else "")), ("¿Cuándo es la semana de osos 2027?", f"Del {bw} de 2027 es BeefDip, el evento principal." + (f" La [guía de la semana de osos]({bg}) trae las fiestas y los pases." if bg else ""))], ld=ld)
 

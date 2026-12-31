@@ -67,6 +67,12 @@ BANNED = re.compile(r"\b(vibes?|vibrant|unforgettable|don'?t miss|must[- ]see|el
                     r"embark|curated|seamless|bustling|indulge|treat yourself|gem|magic(al)?|unique)\b", re.I)
 BANNED_ES = re.compile(r"\b(experiencia|vibra|inolvidable|imperdible|no te lo pierdas|único|única|mágic[oa]|"
                        r"sumérgete|joya)\b", re.I)
+# A line is kept for months, so words that lean on the calendar go wrong by themselves: "opened this April", written in December,
+# means the April to come once it is January (2026-12-31).
+AGES = re.compile(r"\b(?:this|last|next) (?:january|february|march|april|may|june|july|august|september|october|november|december|spring|summer|fall|autumn|"
+                  r"winter|year|month|week|weekend)\b|\b(?:tomorrow|yesterday)\b", re.I)
+AGES_ES = re.compile(r"\b(?:este|esta|próxim[oa]) (?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|primavera|verano|otoño|"
+                     r"invierno|año|mes|semana|fin de semana)\b|\b(?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|año|mes) pasado\b|\bayer\b", re.I)
 RESEARCH = re.compile(r"\b(check (with|their|the|its|instagram|facebook)|confirm (with|first)|no (start )?time (posted|listed)|"
                       r"no cover mentioned|just show up|listings? (say|show)|one listing|per (the )?organizers|schedule confirmed)\b", re.I)
 RESEARCH_ES = re.compile(r"\b(confirma con|horario confirmado|checa|revisa su|pregunta en el bar|sin hora publicada|sin cover mencionado)\b", re.I)
@@ -124,6 +130,7 @@ Hard rules:
 1. Use ONLY facts in the item (title, venue, when, price, description, own_page, about_venue). Never invent a performer, a price, a
    drink special, a time, a theme, a dress code, a crowd, a view or a history the item doesn't state. Never add a number
    that isn't in the item. If the listing is thin, be witty about what the thing plainly is, not about details you lack.
+1b. The line is kept for months: never "this April", "last year", "next month", "this week", "tomorrow". Leave the date out.
 2. One sentence, sometimes two short ones. English 40 to 125 characters. Spanish 40 to 140 characters.
 3. No em dashes or en dashes. No hashtags, no emoji, no exclamation pile-ups (one "!" at most), no pet names
    (honey, darling, sugar), no "don't miss", "vibes", "experience", "unforgettable", "elevate", "immerse", "hidden gem",
@@ -247,6 +254,10 @@ def problems(e, en, es, src):
         bad.append(f"es research note: {RESEARCH_ES.search(es).group(0)}")
     if es and isinstance(es, str) and BANNED_ES.search(es):
         bad.append(f"es filler: {BANNED_ES.search(es).group(0)}")
+    if en and AGES.search(en):
+        bad.append(f"en goes stale: {AGES.search(en).group(0)}")
+    if es and isinstance(es, str) and AGES_ES.search(es):
+        bad.append(f"es goes stale: {AGES_ES.search(es).group(0)}")
     if en and es and isinstance(es, str) and nums(en) != nums(es):
         bad.append("en and es numbers differ")
     # an instruction the listing doesn't give is an invented fact ("Bring your paddle" for a pickleball night that never said so)
