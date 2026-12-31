@@ -42,6 +42,14 @@ DOW = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sund
 ES = LANG == "es"
 TR = ESL.Translator() if ES else None
 tr = TR.get if ES else (lambda s: s)
+TITLES = {}  # the Spanish titles the site uses, filled in build() (2026-12-31: "Drag Race season 19 premiere" sat on a Spanish slide)
+
+
+def ttl(t):
+    """A title in this set's language. A proper name stays as it is; a description reads as on the site."""
+    return ESL.title_es(t, TITLES) if ES and t else t
+
+
 S = {  # the card chrome, by hand in both languages
     "eyebrow": ("Your queer week in Puerto Vallarta", "Tu semana queer en Puerto Vallarta"),
     "lede": ("<b>{total}</b> events this week, from {hosts} calendars. Here are the three we'd pick each day.",
@@ -145,7 +153,7 @@ def five():
     for e, x in PK.specials(PFILE, list(BY_ID.values()), JUDGE):
         venue = x.get("venue") or PK.VENUES.get(e["venue"]) or VENUE_FIX.get(e["venue"], e["venue"])
         short = (x.get("short_es") if ES else x.get("short")) or ""
-        out.append((e, (x.get("title") or e["title"]).strip(" .:-"), venue, JUDGE.tag(e, LANG), short))
+        out.append((e, ttl((x.get("title") or e["title"]).strip(" .:-")), venue, JUDGE.tag(e, LANG), short))
     return out
 
 
@@ -204,7 +212,10 @@ def build():
                 TR.want(BY_ID[pid]["price"])
         TR.run()
         E["pitch"], E["where"] = tr(E.get("pitch")), tr(E.get("where"))
-    et = E.get("title") or eotw["title"]
+        TITLES.update(ESL.titles_es([(t_ or BY_ID[pid]["title"], v_ or BY_ID[pid]["venue"]) for rows in PICKS.values() for pid, t_, v_, _, _ in rows]
+                                    + [((x.get("title") or e["title"]).strip(" .:-"), e["venue"]) for e, x in PK.specials(PFILE, list(BY_ID.values()), JUDGE)]
+                                    + [(E.get("title") or eotw["title"], eotw["venue"])]))
+    et = ttl(E.get("title") or eotw["title"])
     eh = esc(et.split(": ", 1)[0]) + (": <em>%s</em>" % esc(et.split(": ", 1)[1]) if ": " in et else "")
     ed = date.fromisoformat(eotw["date"])
     ewhere = E.get("where") or ("%s · %s %d de %s · %s" % (VENUE_FIX.get(eotw["venue"], eotw["venue"]), ESL.DOW[ed.weekday()],
@@ -241,7 +252,7 @@ def build():
                      "why": [r[3] for r in best]})
     for i, d in enumerate(days):
         dt = date.fromisoformat(d)
-        rows = [(BY_ID[pid], t or BY_ID[pid]["title"], v, tr(p), top) for pid, t, v, p, top in PICKS[d]]
+        rows = [(BY_ID[pid], ttl(t or BY_ID[pid]["title"]), v, tr(p), top) for pid, t, v, p, top in PICKS[d]]
         rows.sort(key=lambda r: WK.night_key(r[0]["start_time"]))  # time order; the box goes wherever the pick falls
         more = sum(1 for e in WEEK if e["date"] == d) - len(rows)
         cards.append(f'''<section class="card day" id="c{i + 1}">{papel(i + 1, date.fromisoformat(d))}

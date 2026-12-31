@@ -421,7 +421,9 @@ Rules:
 - Translate the generic words around them, in natural Mexican Spanish: "Karaoke Night" -> "Noche de karaoke", "Happy Hour" -> "Hora feliz", "Yoga" -> "Clase de yoga", "Drag Brunch at Blue Chairs" -> "Brunch drag en Blue Chairs", "Underwear Night" -> "Noche de ropa interior", "Michael Jackson Tribute" -> "Tributo a Michael Jackson", "Pool Party" -> "Fiesta en la alberca", "Industry Night" -> "Noche de la industria", "Free Wiener Fridays" -> "Viernes de salchichas gratis", "NFL Sundays" -> "Domingos de NFL", "Trivia" -> "Trivia".
 - Keep every number exactly. Keep words like drag, show, brunch, DJ, daddies, bear, jockstrap, leather as they are; they are used in Mexican queer Spanish.
 - Sentence case: capitalize only the first word and proper names. No em dashes.
-- If the whole title is a proper name, return it unchanged."""
+- If the whole title is a proper name, return it unchanged.
+- A party or a show has a name people look up: keep it in English even when its words could be translated ("80s Bash", "Her Night Out", "The Best of Broadway", "Rock at the Opera"). Translate only words that describe an activity.
+- "Industry" is a nightclub in Vallarta, so "at Industry" is "en Industry", never "industria"."""
 
 
 def titles_es(rows):
@@ -532,6 +534,21 @@ TITLE_ES = {
     "Bachata & Salsa Dance Lessons": "Clases de bachata y salsa", "Board Game Club": "Club de juegos de mesa",
     "Movie Nights": "Noches de cine", "Toy Drive": "Colecta de juguetes", "Vallarta Botanical Gardens Hike": "Caminata en el Jardín Botánico de Vallarta",
     "Free Tequila Shot (purchase req.)": "Shot de tequila gratis (con consumo)", "El Tuito Walk": "Caminata en El Tuito",
+    # 2026-12-31: a party or show keeps the name on its poster, or nobody can look it up; "Industry" is the club, not an industry
+    **{t: t for t in ("80s Bash 2027", "Her Night Out", "Musical Martes", "The Best Of Broadway", "Evita Loca: Songs From My Box", "Cecille: You Ask, She Delivers",
+                      "Temptation Pool Party", "Naughty Press Party", "Kiss 2026 Goodbye", "Love in the New Year!", "Nick Rogers - Intimate Inspirations", "Hot Gogos",
+                      "Garth: The Ultimate Concert Experience", "Soulful Mixer", "Blackout Night", "Lip-Sync Show-Off", "Crazy Señoritas: Surviving 2026", "Rock at the Opera")},
+    "Rock at The Opera Starring Tonny Kenneth": "Rock at The Opera, con Tonny Kenneth", "Dueling Pianos! With David Maiocco and Alexis Macias": "Dueling Pianos! Con David Maiocco y Alexis Macias",
+    "Freddie: A Legendary Tribute Starring Roy Cruz": "Freddie: A Legendary Tribute, con Roy Cruz", "Gaga: A Confession Starring Maru Prado": "Gaga: A Confession, con Maru Prado",
+    "Purple: The Music of Prince Starring Joi Carter": "Purple: The Music of Prince, con Joi Carter", "The Red Bingo with Wendy Warhol": "The Red Bingo con Wendy Warhol",
+    "Ariana Grande - Tribute Starring Patriz": "Ariana Grande: tributo con Patriz", "Pink - Tribute Starring Eva Jimenez": "P!nk: tributo con Eva Jiménez",
+    "That\u2019s Amore - Starring Gloria Fiona & Live Band": "That\u2019s Amore, con Gloria Fiona y banda en vivo", "Soul Divas \u2013 Starring Diana Villamonte": "Soul Divas, con Diana Villamonte",
+    "Come Blow Your Horn - Open Mic": "Come Blow Your Horn, micrófono abierto", "Come Blow Your Horn \u2013 Open Mic!": "Come Blow Your Horn, micrófono abierto",
+    "Smart-Ass Trivia with AJ": "Smart-Ass Trivia con AJ", "Game On! With Christian! Wheel Of Fortune!": "Game On! con Christian: Wheel of Fortune",
+    "Industry New Year\u2019s Celebration Festival Puerto Vallarta": "Festival de Año Nuevo de Industry", "Beard Group": "Grupo de barbudos", "Big A$$ Drink Night": "Noche de tragos enormes",
+    "Movie Watch Party": "Tarde de películas", "Nightly local talent show": "Show de talento local, cada noche", "Bingo Domingo Drag Bingo with Wendy Warhol": "Bingo Domingo, bingo drag con Wendy Warhol",
+    "Salsa Night! Trio De Tres": "¡Noche de salsa! Trio De Tres", "Jet's Sunset & Bioluminescence Plankton Tour": "Tour de atardecer y plancton bioluminiscente de Jet's",
+    "Sunday T-dance Pool Party": "T-dance de domingo en la alberca", "Industry Staff Night": "Noche para quienes trabajan en bares y restaurantes",
 }
 
 
