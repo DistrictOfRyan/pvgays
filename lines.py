@@ -176,7 +176,8 @@ def _hand():
 
 def by_hand(e, rows=None):
     """The sentence a person wrote for this show after reading its own page (data/hand_lines.json), or None. "date" or "time" on
-    a row keeps it to that night; "facts" is what the page said, so the same checks can read it."""
+    a row keeps it to that night; "facts" is what the page said, so the same checks can read it; "name" is a shorter title for the
+    cards; "short" and "short_es" (62 characters) are what the week's five say."""
     mine = lambda x: key(dict(x, start_time="")).rstrip("|")
     return next((h for h in (_hand() if rows is None else rows) if mine(h) == mine(e) and h.get("date") in (None, e.get("date"))
                  and h.get("time") in (None, e.get("start_time"))), None)

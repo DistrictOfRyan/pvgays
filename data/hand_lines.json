@@ -118,7 +118,8 @@
   "es": "Gloria Fiona y banda en vivo: una hora de canciones italianas a todo pulmón. Tu rímel corre peligro.",
   "facts": "powerhouse vocals; live band; Italian songs; 1 hour",
   "page": "https://www.eventbrite.com/e/thats-amore-starring-gloria-fiona-live-band-tickets-2004965734484",
-  "checked": "2026-12-30"
+  "checked": "2026-12-30",
+  "name": "That’s Amore"
  },
  {
   "title": "Late Night PV starring Bobbi Goddard",
@@ -136,9 +137,13 @@
   "venue": "Playroom PV",
   "en": "Season 19 starts here: the episode at 9, then Just Dance with Tella Novela. MX$100 ahead, MX$150 at the door.",
   "es": "Aquí arranca la temporada 19: episodio a las 9 y luego Just Dance con Tella Novela. MX$100 antes, MX$150 en puerta.",
-  "facts": "temporada XIX, season 19; Episodio a las 9 PM; $100 in advance ($150 at the door), cover includes $50 toward food or drinks; then Just Dance hosted by Tella Novela",
+  "facts": "temporada XIX, season 19; Episodio a las 9 PM; $100 in advance ($150 at the door), cover includes $50 toward food or drinks; then Just Dance hosted by Tella Novela; MTV: season 19 premieres Friday, January 8, 2027",
   "page": "https://www.playroompv.com/actividades",
-  "checked": "2026-12-30"
+  "checked": "2026-12-30",
+  "name": "Drag Race season 19 premiere with Tella Novela",
+  "short": "The season 19 premiere, then Just Dance with Tella Novela",
+  "short_es": "Estreno de la temporada 19 y Just Dance con Tella Novela",
+  "date": "2027-01-08"
  },
  {
   "title": "Beyond The Sea..and Beyond",
@@ -149,7 +154,8 @@
   "short_es": "Sol Rose, de Cafe Bohemio, canta a Bobby Darin con banda",
   "facts": "Sol Rose, owner of one of Vallarta's favorite restaurants, Cafe Bohemio; live band; Mack the Knife",
   "page": "https://www.eventbrite.com.mx/e/beyond-the-seaand-beyond-tickets-2004510375493",
-  "checked": "2026-12-30"
+  "checked": "2026-12-30",
+  "name": "Beyond the Sea... and Beyond"
  },
  {
   "title": "Karaogeek con la Jochis band",
@@ -189,7 +195,8 @@
   "short_es": "Tonny Kenneth canta rock clásico con pulmón de ópera",
   "facts": "bridges classic rock anthems with grand opera vocal stylings; live band",
   "page": "https://www.eventbrite.com.mx/e/rock-at-the-opera-starring-tonny-kenneth-tickets-2005105593807",
-  "checked": "2026-12-30"
+  "checked": "2026-12-30",
+  "name": "Rock at the Opera"
  },
  {
   "title": "Back Together Again! Amy Armstrong & Fernando Gonzalez",
@@ -219,7 +226,8 @@
   "short_es": "Una noche: cantante, dos DJs y concurso de disfraces",
   "facts": "7pm with singer Tonny Kenneth, then nightclub takeover with DJ Randall and Bryan Do at 8pm; 80's costume contest; leg warmers, tease up your hair",
   "page": "https://www.eventbrite.com/e/80s-bash-2027-puerto-vallarta-edition-tickets-1998163251073",
-  "checked": "2026-12-30"
+  "checked": "2026-12-30",
+  "name": "80s Bash 2027"
  },
  {
   "title": "Evita Loca: Songs From My Box",

@@ -283,7 +283,7 @@ def block_for(events, J, start):
     items = []
     for e, _ in specials({"week_start": start}, events, J):
         line, h = first_sentence(e.get("description"), 10 ** 6), LN.by_hand(e) or {}
-        items.append({"id": e["id"], "title": e["title"].strip(" .:-"), "venue": VENUES.get(e["venue"], e["venue"]),
+        items.append({"id": e["id"], "title": h.get("name") or e["title"].strip(" .:-"), "venue": VENUES.get(e["venue"], e["venue"]),
                       "short": h.get("short") or (line if 20 <= len(line) <= SHORT else ""), "short_es": h.get("short_es") or ""})
     top = next((e for e in events if items and e["id"] == items[0]["id"]), None)
     return dict(hook(top, J, items[0]["title"]) if top else {"hook": [], "hook_es": ""}, items=items)
@@ -428,13 +428,17 @@ def draft(start=None, events=None):
             if len(chosen) == 3:
                 break
         days[d.isoformat()] = chosen
-    best = max((e for e in events if not NEVER.search(e["title"]) and not blocked(e)), key=lambda e: (R(e), e["date"] >= start), default=None)
+    # the event of the week is the first of the week's five (2026-12-30: the cover said Raja and the home page said a folk duo's last date)
+    lead = next((e for e, _ in specials({"week_start": start}, events, J)), None)
+    best = lead or max((e for e in events if not NEVER.search(e["title"]) and not blocked(e)), key=lambda e: (R(e), e["date"] >= start), default=None)
     if write:
         sentences(list({e["id"]: e for e in sum(days.values(), []) + [best] if e}.values()))
-    days = {d: [{"id": e["id"], "title": e["title"], "venue": None, "pitch": pitch(e), "top": i == 0, "rarity": ": ".join(J.judge(e))}
+    import lines as LN
+    name = lambda e: (LN.by_hand(e) or {}).get("name") or e["title"]  # a shorter name for a card, from data/hand_lines.json
+    days = {d: [{"id": e["id"], "title": name(e), "venue": None, "pitch": pitch(e), "top": i == 0, "rarity": ": ".join(J.judge(e))}
                 for i, e in enumerate(rows)] for d, rows in days.items()}  # best first
     out = {"week_start": start, "status": "draft",
-           "eotw": {"id": best["id"], "title": best["title"], "pitch": pitch(best, 200),
+           "eotw": {"id": best["id"], "title": name(best), "pitch": pitch(best, 200),
                     "why": "", "rarity": ": ".join(J.judge(best))} if best else None,
            "specials": block_for(events, J, start),
            "days": days}

@@ -323,5 +323,24 @@
   "kind": "special",
   "why": "one night: its own ticket page has Friday, January 8 only, the 2027 edition of a yearly 80s party",
   "evidence": "https://www.eventbrite.com/e/80s-bash-2027-puerto-vallarta-edition-tickets-1998163251073"
+ },
+ {
+  "title": "Drag Race",
+  "venue": "Playroom PV",
+  "date": "2027-01-08",
+  "kind": "headliner",
+  "why": "the season 19 premiere, the night it airs, on Playroom's own calendar with Tella Novela hosting; from January 15 it is a weekly party",
+  "tag": [
+   "Season premiere",
+   "Estreno de temporada"
+  ],
+  "evidence": "https://www.playroompv.com/actividades"
+ },
+ {
+  "title": "Drag Race",
+  "venue": "Playroom PV",
+  "kind": "weekly",
+  "why": "every Friday while the season airs, on Playroom's own calendar",
+  "evidence": "https://www.playroompv.com/actividades"
  }
 ]
