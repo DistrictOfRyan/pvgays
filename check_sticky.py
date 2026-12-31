@@ -102,7 +102,12 @@ def t_tonight(b, base):
                 ids = p.evaluate("() => [...document.querySelectorAll('#tonight [data-sv]')].map(x => x.dataset.sv)")
                 now = int(hh[:2]) * 60 + int(hh[3:])
                 late = [x for x in ids if by[x]["date"] == d and (by[x].get("till") or WK.start_min(by[x]["start_time"]) + 45) < now]
-                ok(len(ids) >= 1 and not late and all(by[x]["date"] >= d for x in ids), "%s %s %s: %d things still to come, none already over" % (lang, d, hh, len(ids)))
+                # after the week's last night there is no tomorrow on the page: at 2:15am the box may be empty, but only when nothing is on
+                # (the rehearsal of January 10 stopped the whole build here, 2026-12-31)
+                left = [e for e in by.values() if e["date"] == d and e.get("start_time") and not e.get("service") and not e.get("mid")
+                        and (e.get("till") or WK.start_min(e["start_time"]) + 45) >= now]
+                ok((len(ids) >= 1 or (i == 6 and not left)) and not late and all(by[x]["date"] >= d for x in ids),
+                   "%s %s %s: %d things still to come, none already over" % (lang, d, hh, len(ids)))
                 if hh == "11:00":
                     # the week's specials come first since 2026-12-30, so the first screen must show one of them AND where tonight starts
                     first, head = p.evaluate("() => ['#specials .el li,#tonight .el li', '#tonight .tn-h'].map(s => document.querySelector(s).getBoundingClientRect().bottom)")

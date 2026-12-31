@@ -122,6 +122,7 @@ def main():
     results["check_submit"] = run("check_submit", ["submit.py", "--check"])  # how venues send us their calendar (2026-12-30)
     results["check_lost"] = run("check_lost", ["lost_page.py", "--check"])  # an old link leads to this week, not to an error page (2026-12-31)
     results["check_nights"] = run("check_nights", ["week.py", "--selftest"])  # which night a 4 AM party belongs to, and until when a party is on (2026-12-31)
+    results["check_guide_lines"] = run("check_guide_lines", [os.path.join("scrapers", "burly.py"), "selftest"])  # "open bar until 1" is no event at 1pm (2026-12-31)
     results["check_menu"] = run("check_menu", ["site_nav.py", "--check"])  # one menu, the same words on every page (2026-12-30)
     results["check_women"] = run("check_women", ["lesbian.py", "--check"])  # the women's page: its sections, sources and dates (2026-12-30)
     results["check_sticky"] = run("check_sticky", ["check_sticky.py"], timeout=600)  # tonight, saving, sharing, calendar feed (2026-12-23)

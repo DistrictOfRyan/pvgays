@@ -106,6 +106,9 @@ DRAG_STARS = re.compile(r"\b(shangela|sutton lee seymour|miss conception|tynomi 
 SERVICE = re.compile(r"\b(rapid tests?|pruebas?|testing|vih|hiv|consult(?:ing|as?)|asesor[ií]a|legal|psycholog\w*|psicol\w*|"
                      r"nutri\w*|terap\w*|therap\w*|counsel\w*|clinic|cl[ií]nica|vacun\w*|vaccin\w*|support group|"
                      r"grupo de apoyo|shoe drive|food drive|donation drive|colecta|acopio|check-?ups?)\b", re.I)
+# "Applications for Miss Paco's Ranch XL 2027 are now open!", listed all day, every day: a call for contestants, not a night
+CALL = re.compile(r"(?i)\b(?:applications?|registrations?|entries|casting|auditions?|inscripci[o\u00f3]n(?:es)?|convocatoria|solicitudes)\b[^.!?]{0,80}\b(?:open|abiert[ao]s?)\b"
+                  r"|\b(?:apply now|now accepting applications|call for (?:contestants|entries|performers|vendors|artists))\b")
 NIGHT_OUT = re.compile(r"\b(bingo|party|show|fiesta|gala|brunch|dinner|cena|auction|subasta)\b", re.I)  # a fundraiser night is still a night out
 SIGNATURE = {"drag", "bear", "party", "pool", "women", "trans"}  # categories that keep a gay venue's five seahorses
 NOT_QUEER_EXCEPTION = re.compile(r"\btrans(port|fer|portation)\b", re.I)
@@ -642,6 +645,11 @@ def main():
             if re.match(r"(?i)(?:open late|late[- ]night)\s+kitchen\b|kitchen (?:is )?open\b", (e.get("title") or "").strip()):
                 drops[f"{lane}: a kitchen's hours, not an event"] += 1
                 continue
+            # with no hour of its own, such a call took over the club's nightly drag show: its name and words stood on every night of
+            # two weeks (2026-12-31). The contest's real nights have their own dates and hours, and those stay.
+            if not e.get("start_time") and CALL.search((e.get("title") or "") + ". " + (e.get("description") or "")[:200]):
+                drops[f"{lane}: a call for contestants, not an event"] += 1
+                continue
             if not (e.get("title") and e.get("url", "").startswith("http")):
                 drops[f"{lane}: no title or url"] += 1
                 continue
@@ -715,6 +723,8 @@ def main():
             if mt:  # the source's own text gives a different time than its listing; trust the text
                 h = int(mt.group(1)) % 12 + (12 if mt.group(3).lower() == "p" else 0)
                 st = f"{h:02d}:{mt.group(2)}"
+            if st == "00:05" and re.search(r"(?i)\bmidnight\b", e.get("description") or ""):
+                st = "00:00"  # GayPV writes 12:05am to keep a midnight show on its day; its text says midnight (2026-12-31)
             cat = category(e, text)
             # the venue's own name inside a title is not the event calling itself queer ("... at Daddy's" = Nacho Daddy)
             own_title = re.sub(r"\s+(?:at|@|en)\s+.+$", "", e.get("title", ""))

@@ -566,6 +566,8 @@ def own_calendar_has(venue, text, listed):
 
 HOLIDAY_WORDS = set("new year years eve nye day party 2026 2027 christmas happy hour live music cover minimum spend free".split())
 _TIMED = re.compile(r"^(?P<what>.*?\S)\s+(?:at\s+)?(?P<h>\d{1,2})(?::(?P<m>\d{2}))?\s*(?P<ap>am|pm)?$", re.I)
+_ENDS = re.compile(r"(?i)\s*\b(?:until|till|'?til|before|by|to|hasta|antes de)$")     # "Open bar until 1" closes at 1, nothing starts then
+_BEGINS = re.compile(r"(?i)\s*\b(?:from|after|starting|starts|desde|a partir de)$")  # "Dancing after 11" is the dancing, at 11
 
 
 def _timed_parts(text, row_time):
@@ -580,14 +582,15 @@ def _timed_parts(text, row_time):
         m = _TIMED.match(c)
         is_range = re.search(r"\d\s*[-\u2013]\s*\d{1,2}(?::\d{2})?\s*(am|pm)?$", c, re.I)
         numbered = m and re.search(r"\b(vol|volume|part|round|season|no|top|ep|episode|chapter)\.?$|#$", m.group("what"), re.I)
-        if m and not is_range and not numbered and 1 <= int(m.group("h")) <= 12:
+        closes = m and _ENDS.search(m.group("what"))  # stood on the site as an event of its own, "Open bar until" at 1pm (2026-12-31)
+        if m and not is_range and not numbered and not closes and 1 <= int(m.group("h")) <= 12:
             h, mi, ap = int(m.group("h")), int(m.group("m") or 0), (m.group("ap") or "pm").lower()
             evening = (start_time(row_time) or "") >= "17:00"
             if h == 12 and not m.group("ap") and evening:
                 ap = "am"   # "10PM: Drag Show 10, Go-Go's at 12" is midnight; it stood on the site as noon (2026-12-30)
             hh = h + 12 if ap == "pm" and h != 12 else (0 if ap == "am" and h == 12 else h)
             lab = f"{h}{':%02d' % mi if mi else ''}{ap.upper()}"
-            timed.append((m.group("what").strip(), lab, "%02d:%02d" % (hh, mi)))
+            timed.append((_BEGINS.sub("", m.group("what")).strip() or m.group("what").strip(), lab, "%02d:%02d" % (hh, mi)))
         else:
             untimed.append((c, sep))
     out = []
@@ -705,8 +708,25 @@ def lane(target_week, write=True):
     return events, mode, skipped
 
 
+def selftest():
+    """Lines he really wrote, and the events they are."""
+    want = [("New Year's Eve reception, $1,990. Open bar until 1. Hilltop bay views", "9PM-2AM", [("New Year's Eve reception, $1,990. Open bar until 1. Hilltop bay views", "21:00")]),
+            ("14th Anniversary Party. Men only. Free entry for all until 10PM", "8PM", [("14th Anniversary Party. Men only. Free entry for all until 10PM", "20:00")]),
+            ("Rocking Party with Velvet Storm 3, Bingo Bitch 7", "3PM", [("Rocking Party with Velvet Storm", "15:00"), ("Bingo Bitch", "19:00")]),
+            ("Smart-Ass Trivia with AJ at 7", "2-5PM", [("Smart-Ass Trivia with AJ", "19:00")]),
+            ("Drag Show 10, Go-Go's at 12", "10PM", [("Drag Show", "22:00"), ("Go-Go's", "00:00")]),
+            ("Dancing after 11", "8PM", [("Dancing", "23:00")])]
+    bad = [(w, got) for w, t, right in want for got in [[(x[0], x[2]) for x in _timed_parts(w, t)]] if got != right]
+    for w, got in bad:
+        print("WRONG", w, "->", got)
+    print("guide lines: %d, %s" % (len(want), "OK" if not bad else "%d WRONG" % len(bad)))
+    return 1 if bad else 0
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "coverage"
+    if cmd == "selftest":
+        sys.exit(selftest())
     if cmd == "parse":
         for r in parse(sys.argv[2]):
             print(r["kind"], r["dates"][0] if r["dates"] else "-", r["time"], "|",
