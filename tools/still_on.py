@@ -194,14 +194,18 @@ def own_words(r, raw, replaced):
 
 
 def without(picks, ids):
-    """The picks file without rows that are off; a day's next pick leads when its first is gone."""
-    for d, rows in picks.get("days", {}).items():
-        keep = [x for x in rows if x["id"] not in ids]
-        if len(keep) < len(rows) and keep and not any(x.get("top") for x in keep):
-            keep[0]["top"] = True
-        picks["days"][d] = keep
-    if picks.get("specials", {}).get("items"):
-        picks["specials"]["items"] = [x for x in picks["specials"]["items"] if x["id"] not in ids]
+    """The picks file without rows that are off, on both languages' sides; a day's next pick leads when its first is gone."""
+    for side in ("days", "days_es"):
+        for d, rows in (picks.get(side) or {}).items():
+            keep = [x for x in rows if x["id"] not in ids]
+            if len(keep) < len(rows) and keep and not any(x.get("top") for x in keep):
+                keep[0]["top"] = True
+            picks[side][d] = keep
+    for side in ("specials", "specials_es"):
+        if (picks.get(side) or {}).get("items"):
+            picks[side]["items"] = [x for x in picks[side]["items"] if x["id"] not in ids]
+    if (picks.get("eotw_es") or {}).get("id") in ids:
+        del picks["eotw_es"]   # the Spanish page then shows the one both languages share
     return picks
 
 
@@ -376,7 +380,8 @@ def selftest():
          row("New Year's Eve Party - Fiesta", "Amapas 114C, Zona Rom\u00e1ntica", "2026-12-31", "18:00", "https://allevents.in/x")] + [row("Mantamar New Year\u2019s Festival", "Mantamar Beach Club", d, "23:00", "https://gaypv.com/y") for d in ("2026-12-31", "2027-01-01")]
     add, more = find_new(F, [e for e in W if e["id"] not in {x["id"] for x, _ in off}], J(), "2026-12-30")
     party = own_words(add[0][0], [dict(date="2026-12-31", url=G + "11573", description="Fernanda & Carlos play from 8 to 10.")], add[0][1])
-    P = without({"days": {"2027-01-02": [{"id": "a", "top": True}, {"id": "b", "top": False}]}, "specials": {"items": [{"id": "a"}, {"id": "c"}]}}, {"a"})
+    P = without({"days": {"2027-01-02": [{"id": "a", "top": True}, {"id": "b", "top": False}]}, "specials": {"items": [{"id": "a"}, {"id": "c"}]},
+                 "days_es": {"2027-01-02": [{"id": "b", "top": True}, {"id": "a", "top": False}]}, "specials_es": {"items": [{"id": "a"}, {"id": "b"}]}, "eotw_es": {"id": "a"}}, {"a"})
     ok = [("the Eagle's old Saturday and the boat that doesn't run are off, the rest stays", names(off) == [("Jet's Public Naked Beach Tour", "2027-01-03"), ("Red Room Disco Night", "2027-01-02")] and not see),
           ("a calendar that can't be read proves nothing", find_off(W, {}, {}, "2026-12-30") == ([], [], [])),
           ("a day the calendar doesn't cover proves nothing", find_off(W, {"eaglepuertovallarta.com": (set(), [])}, {}, "2026-12-30") == ([], [], [])),
@@ -396,6 +401,7 @@ def selftest():
           ("free cancellation is not a cancellation", says("<title>Sunset cruise, free cancellation</title>", "2027-01-01") == "on"),
           ("a cancelled title", says("<title>CANCELLED: Bingo</title><h1>Bingo</h1>", "2027-01-01") == "off"),
           ("the day's next pick leads when the first is off", P["days"]["2027-01-02"] == [{"id": "b", "top": True}] and P["specials"]["items"] == [{"id": "c"}]),
+          ("a show that is off leaves the Spanish side too", P["days_es"]["2027-01-02"] == [{"id": "b", "top": True}] and P["specials_es"]["items"] == [{"id": "b"}] and "eotw_es" not in P),
           ("no push while next week waits to go up", quiet(dt.datetime(2027, 1, 3, 12)) and quiet(dt.datetime(2027, 1, 4, 0, 10)) and not quiet(dt.datetime(2027, 1, 3, 6)) and not quiet(dt.datetime(2027, 1, 4, 6)))]
     for n, g in ok:
         print("ok  " if g else "FAIL", n)
