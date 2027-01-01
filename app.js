@@ -460,8 +460,8 @@
   const find = (id) => (wById[id] ? pack(wById[id]) : saved[id]);
 
   const act = (kind, id, label, icon) => `<button type="button" class="ax" data-${kind}="${esc(id)}">${icon || ""}${label}</button>`;
-  const rowOf = (e, extra) => `<li>${timeBox(e.time_label)}<div><a class="tt" href="${esc(e.url || linkOf(e))}" target="_blank" rel="noopener">${esc(e.name || nameOf(e))}</a>
-    <span class="tv">${esc(e.venue)}${extra ? ` · <i>${extra}</i>` : ""}</span></div>${svBtn(e.id, e.name || nameOf(e))}</li>`;
+  const rowOf = (e, extra, why) => `<li>${timeBox(e.time_label)}<div><a class="tt" href="${esc(e.url || linkOf(e))}" target="_blank" rel="noopener">${esc(e.name || nameOf(e))}</a>
+    ${why ? `<span class="hk">${esc(why)}</span>` : ""}<span class="tv">${esc(e.venue)}${extra ? ` · <i>${extra}</i>` : ""}</span></div>${svBtn(e.id, e.name || nameOf(e))}</li>`;
 
   /* first thing on the page: what is on this week that isn't on every week, by day, each with why. The weekday leads each
      row, and a midnight show says so in words: "12:00 AM, Friday 1" reads as Thursday night (2026-12-30) */
@@ -481,16 +481,18 @@
         <span class="tv">${[e.why ? `<i>${esc(e.why)}</i>` : "", esc(x.v || e.venue)].filter(Boolean).join(" · ")}</span></div>${svBtn(e.id, name)}</li>`; }).join("")}</ul></div>`;
   }
 
-  /* then tonight: what you saved, then tonight's specials and our picks, then the queerest things still to start */
+  /* then tonight: what you saved, then the day's three while they are ahead, each with its reason to go (the slides and the stories show the
+     same three, 2027-01-01), then tonight's other specials, then the queerest things still to start */
   function tonight() {
     const box = $("#tonight"); if (!box) return;
     if (T_NOW > W6) { box.innerHTML = `<div class="tn"><p class="tn-m">${t("The new week goes up Sunday evening.", "La nueva semana se publica el domingo por la noche.")}</p></div>`; return; }
-    const now = nowMin();
+    const now = nowMin(), why = {};
     const pickList = (iso, at) => {
       const pk = Object.fromEntries(((CONFIG.day_picks || {})[iso] || []).map((p) => [p.id, p.top ? 2 : 1]));
-      const all = WEEK.filter((e) => e.date === iso && !e.service && startMin(e) != null && tillMin(e) >= at && (!e.mid || saved[e.id]));
+      ((CONFIG.day_picks || {})[iso] || []).forEach((p) => { why[p.id] = p.hook; });
+      const all = WEEK.filter((e) => e.date === iso && !e.service && startMin(e) != null && tillMin(e) >= at && (!e.mid || saved[e.id] || pk[e.id]));
       // e.w is picks.weight(): special, then one-off, then regular. Among equals, what is starting now beats what began a while ago
-      const w = (e) => (saved[e.id] ? 1000000 : 0) + e.w + (pk[e.id] || 0) * 200 - (startMin(e) < at - 45 ? 50 : 0);
+      const w = (e) => (saved[e.id] ? 1000000 : 0) + e.w + (pk[e.id] ? 100000 + pk[e.id] * 200 : 0) - (startMin(e) < at - 45 ? 50 : 0);
       const seen = new Set(), shows = new Set(), out = [];
       all.sort((a, b) => w(b) - w(a) || startMin(a) - startMin(b));
       // one bar night or party at most, what they saved aside; a second one only fills a box that has nothing else left tonight (2027-01-01)
@@ -512,7 +514,7 @@
       return [esc(e.why || ""), bits.join(", ")].filter(Boolean).join(" · ");
     };
     box.innerHTML = `<div class="tn" data-day="${iso}"><div class="tn-h"><b>${head}</b><span>${esc(dayName(iso))}</span></div>
-      <ul class="el">${got.rows.map((e) => rowOf(e, when(e))).join("")}</ul>
+      <ul class="el">${got.rows.map((e) => rowOf(e, when(e), why[e.id])).join("")}</ul>
       <a class="tn-a" href="#week" data-goday="${iso}">${t(`See all ${got.n} events`, `Ver los ${got.n} eventos`)}</a></div>`;
   }
 

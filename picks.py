@@ -199,8 +199,10 @@ def every_night(e, J):
 
 
 def weight(e, J, pick=0):
-    """The home page's order, worked out here so the page and the replay can't disagree. `pick` is 2 for a day's top pick."""
-    return (grade(e, J) * 10000 + pick * 200 + e["score"] * 10 + {"drag": 6, "women": 6, "party": 5, "bear": 5, "pool": 4, "music": 3}.get(e["category"], 0)
+    """The home page's order, worked out here so the page and the replay can't disagree. `pick` is 2 for a day's top pick, 1 for the other
+    two: they come before everything else, as on the slides and in the stories. Graded with the rest, a free dance class or the Art Walk
+    came after every bar, and the box showed two stages and a bar instead (2027-01-01)."""
+    return (grade(e, J) * 10000 + (100000 + pick * 200 if pick else 0) + e["score"] * 10 + {"drag": 6, "women": 6, "party": 5, "bear": 5, "pool": 4, "music": 3}.get(e["category"], 0)
             - (40 if e.get("projected") else 0) - (30 if GENERIC.match(e["title"]) else 0) - every_night(e, J))
 
 
@@ -235,7 +237,7 @@ def tonight(day, J, picks=None, from_min=0, n=3):
     pk = {x["id"]: 2 if x.get("top") else 1 for x in picks or []}
     ids = show_ids(day)
     minute = lambda e: int(e["start_time"][:2]) * 60 + int(e["start_time"][3:5]) + (1440 if e["start_time"][:2] < "05" else 0)
-    pool = [e for e in day if not e.get("service") and e.get("start_time") and minute(e) >= from_min and not between(e, J)]
+    pool = [e for e in day if not e.get("service") and e.get("start_time") and minute(e) >= from_min and (e["id"] in pk or not between(e, J))]
     out, venues, shows = [], set(), set()
     for full in (False, True):
         for e in sorted(pool, key=lambda e: (-weight(e, J, pk.get(e["id"], 0)), minute(e), e["id"])):
@@ -594,9 +596,11 @@ def selftest():
         days_a_week = lambda s, e: 1  # noqa: E731
     clubs = [ev(i, "DJ " + n, "Bar " + n, "2027-01-08", "party") for i, n in (("p", "One"), ("q", "Two"), ("r", "Three"))]
     shows = [ev("s", "Show A", "Act2PV", "2027-01-08"), ev("t", "Show B", "Coco Cabaret", "2027-01-08")]
-    box = lambda rows: sorted(e["id"] for e in tonight(rows, Clubs()))  # noqa: E731
+    box = lambda rows, three=None: sorted(e["id"] for e in tonight(rows, Clubs(), three))  # noqa: E731
+    dance = clubs + shows + [ev("c", "Line Dance", "Community Center", "2027-01-08", "community")]
+    ours = box(dance, [{"id": "q", "top": True}, {"id": "s"}, {"id": "c"}])
     could = lambda mine: [e["id"] for e in other_than_a_party(clubs + shows, mine, Clubs())]  # noqa: E731
-    tests = [("one party in the Tonight box", box(clubs + shows) == ["p", "s", "t"], box(clubs + shows)), ("a box with nothing else left fills up", box(clubs) == ["p", "q", "r"], box(clubs)),
+    tests = [("one party in the Tonight box", box(clubs + shows) == ["p", "s", "t"], box(clubs + shows)), ("the day's three come first in it, a weekly class too", ours == ["c", "q", "s"], ours), ("a box with nothing else left fills up", box(clubs) == ["p", "q", "r"], box(clubs)),
              ("a second party in the day's three is refused", could(clubs[:2] + shows[:1]) == ["t"] and not could(clubs[:1] + shows), could(clubs[:2] + shows[:1])),
              ("one bar night or party a day", [e["id"] for e in choose(two, calm)] == ["p", "r", "s"], [e["id"] for e in choose(two, calm)]), ("five", len(five) == 5, five), ("last date in", "f" in five, five), ("no weekly, no mover, no long run in between", not {"m", "w", "h"} & set(five), five),
              ("two a venue at most", max(at.count(v) for v in at) <= 2, at), ("venues spread", len(set(at)) >= 4, at),

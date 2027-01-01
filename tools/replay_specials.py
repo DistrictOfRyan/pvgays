@@ -2,9 +2,11 @@
 
   python tools/replay_specials.py [--dir <folder of saved <monday>.json weeks>]
 
-Each week's events come from --dir, else data/week_events.json, else the newest commit that held that week.
-Fails (exit 1) when a weekly night was shown while a special was free that day, or when a long run was shown
-outside its first and last week.
+It reads the last four weeks, the one being built included. Each week's events come from --dir, else data/week_events.json, else the
+newest commit that held that week. From January 4, 2027 a day's three are the ones in the picks file (written first, by an editor); before
+that, the ones the rule would pick. Fails (exit 1) when a weekly night was shown while a special was free that day, or when a long run was
+shown outside its first and last week. The day's one thing away from the bars and the stages may be a weekly one, as in picks.py --check: a
+market, a game night, a class (2027-01-01: this said otherwise, and the Sunday build is told to fix what it names).
 """
 import datetime as dt
 import json
@@ -17,8 +19,14 @@ sys.path.insert(0, HERE)
 import picks as PK  # noqa: E402
 import special as SP  # noqa: E402
 
-WEEKS = ["2026-12-14", "2026-12-21", "2026-12-28", "2027-01-04"]
+FIRST, EDITED = "2026-12-14", "2027-01-04"   # the oldest week with data that can be read back; the first week with edited days
 FILE = "data/week_events.json"
+
+
+def weeks(last, n=4):
+    """The last n Mondays up to the week in the file, oldest first."""
+    days = [(dt.date.fromisoformat(last) - dt.timedelta(days=7 * k)).isoformat() for k in range(n - 1, -1, -1)]
+    return [d for d in days if d >= FIRST]
 
 
 def of(week, rows):
@@ -55,6 +63,12 @@ def free(e, shown, specials, J, used=()):
             and not any(SP.same(SP.key(o["title"], o["venue"]), k) for k in used)]
 
 
+def away(three, top):
+    """[the day's one thing away from bars and stages], which may be a weekly one, unless it leads the day."""
+    out = [e for e in three if SP.outing(e) == "out"]
+    return out if len(out) == 1 and out[0]["id"] != top else []
+
+
 def in_the_middle(e, J, week):
     m = J.runs.moment(e["title"], e["venue"], e["date"])
     return bool(m and m["n"] > 3 and m["kind"] != "once a month" and week not in (SP.monday(m["first"]), SP.monday(m["last"])))
@@ -68,6 +82,8 @@ def replay(week, events):
         block = {}  # the block was written for another read of this week's calendar
     five = [e for e, _ in PK.specials(dict(block, week_start=week), events, J)]
     days = PK.draft(week, events)["days"]
+    if week >= EDITED:
+        days.update({d: rows for d, rows in (block.get("days") or {}).items() if rows and all(x["id"] in by for x in rows)})
     weekly, middle = [], []
 
     def line(e):
@@ -90,12 +106,14 @@ def replay(week, events):
         three = [by[x["id"]] for x in days[d]]
         used = [SP.key(by[x["id"]]["title"], by[x["id"]]["venue"]) for dd, rows in days.items() if dd != d for x in rows]
         box = PK.tonight(day, J, days[d])
+        other = away(three, next((x["id"] for x in days[d] if x.get("top")), three[0]["id"] if three else ""))
         print("  %s %s lead: %s" % (dt.date.fromisoformat(d).strftime("%a"), d[5:], line(three[0]) if three else "nothing"))
         for e in three[1:]:
             print("            also: %s" % line(e))
         print("         Tonight box: %s" % "; ".join("%s (%s)" % (e["title"][:32], J.label(e) or "-") for e in box))
         for where, rows, left in (("pick", three, free(None, three, specials, J, used) if three else []),
                                   ("Tonight box", box, free(None, box, [e for e in specials if e.get("start_time")], J))):
+            rows = [e for e in rows if e not in other and (rows is three or e not in three)]   # the box starts with the day's three, judged once
             weekly += ["%s %s: %s while %s was free" % (d, where, e["title"], left[0]["title"]) for e in rows if J.tier(e) == 0 and left]
             middles("%s %s" % (d, where), rows)
         ids = PK.show_ids(box)
@@ -107,6 +125,7 @@ def replay(week, events):
 def main():
     folder = sys.argv[sys.argv.index("--dir") + 1] if "--dir" in sys.argv else None
     weekly, middle, missing = [], [], []
+    WEEKS = weeks(SP.monday(min(e["date"] for e in SP.events_now())))
     for week in WEEKS:
         events, where = events_of(week, folder)
         if events is None:

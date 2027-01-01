@@ -113,6 +113,13 @@ def t_tonight(b, base):
                 bars = [x for x in ids if by[x].get("b") and by[x]["date"] == d]
                 rest = [e["title"] for e in left if not e.get("b") and e["venue"].lower() not in {by[x]["venue"].lower() for x in ids} and e["show"] not in {by[x]["show"] for x in ids}]
                 ok(len(bars) < 2 or not rest, "%s %s %s: %d bar nights or parties in the box%s" % (lang, d, hh, len(bars), ", and there was " + rest[0] if len(bars) > 1 and rest else ""))
+                # the day's three, while they are ahead, are in the box with the same words as on the slides and in the stories (2027-01-01)
+                three = {x["id"]: x.get("hook") or "" for x in pg["CONFIG"]["day_picks"].get(d, [])}
+                due = [x for x in three if x in by and by[x].get("start_time") and not by[x].get("service") and (by[x].get("till") or WK.start_min(by[x]["start_time"]) + 45) >= now]
+                said = p.evaluate("() => Object.fromEntries([...document.querySelectorAll('#tonight li')].map(l => [l.querySelector('[data-sv]').dataset.sv, (l.querySelector('.hk') || {}).textContent || '']))")
+                nights = [x for x in due if by[x].get("b")]   # a day from before the rule can have two: then one of them is enough
+                ok(all(said.get(x) == three[x] for x in due if x not in nights) and (not nights or any(said.get(x) == three[x] for x in nights)),
+                   "%s %s %s: the %d of the day's three still ahead are in the box, each with its headline" % (lang, d, hh, len(due)))
                 five = {x["id"] for x in pg["CONFIG"]["specials"]}
                 sp = p.evaluate("() => [...document.querySelectorAll('#specials [data-sv]')].map(x => x.dataset.sv)")
                 twice = [by[x]["title"] for x in sp if by[x].get("b") and x not in five and any(y != x and by[y].get("b") and by[y]["date"] == by[x]["date"] for y in sp)]
