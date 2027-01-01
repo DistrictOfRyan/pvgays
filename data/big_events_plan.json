@@ -403,6 +403,12 @@
    "status": "ready",
    "checked": "2026-12-30",
    "approved": "the owner, 2026-12-31: Yes, all four (Recommended)",
+   "invite": {
+    "accounts": [
+     "vallartagaycc"
+    ],
+    "approved": "the owner, 2027-01-01: Yes, invite them (Recommended)"
+   },
    "why": "Town news for the week of January 11. Wednesday the 13th is Bear Week's, so it goes on Tuesday."
   },
   {
