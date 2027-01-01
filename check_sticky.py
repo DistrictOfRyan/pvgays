@@ -250,7 +250,7 @@ def t_lists(b, base):
     looked like every other night, and at 11:30 on a Sunday night the list still began with the morning's brunches)."""
     def left(e, grace):   # the minute of its own night a row goes, as in topics.py till()
         m = re.match(r"(\d\d):(\d\d)$", e.get("start_time") or "")
-        return 9999 if not m else max(e.get("till") or 0, int(m[1]) * 60 + int(m[2]) + (1440 if int(m[1]) < 6 else 0) + grace)
+        return 9999 if not m else e["till"] if e.get("till") is not None else int(m[1]) * 60 + int(m[2]) + (1440 if int(m[1]) < 6 else 0) + grace
     SEEN = """() => ({top: [...document.querySelectorAll('section.first li')].filter(x => x.offsetParent).length, tonight: (() => {
         const s = [...document.querySelectorAll('section[data-d]')].find(x => x.offsetParent);
         return s ? [s.dataset.d, [...s.querySelectorAll('li.ev')].filter(x => !x.hidden).length] : ['', 0]; })(), wide: document.documentElement.scrollWidth - innerWidth})"""
@@ -276,11 +276,17 @@ def t_lists(b, base):
                 got = p.evaluate(SEEN)
                 if these is not None:
                     ok(got["top"] == top, "%s %s %s the block on top names %d special shows (%d)" % (path, day, clock, top, got["top"]))
-                    want = sum(e["date"] == iso and still(e, 180) for e in these)
+                    want = sum(e["date"] == iso and still(e, 45) for e in these)   # a show can be joined for 45 minutes (2027-01-01)
                     ok(got["tonight"][1] == want if want else got["tonight"][0] != iso, "%s %s %s tonight lists the %d shows not over (%s)" % (path, day, clock, want, got["tonight"]))
                 else:
                     over = p.evaluate("([n, m]) => [...document.querySelectorAll('li.ev[data-till]')].filter(x => x.offsetParent && (x.dataset.d < n || (x.dataset.d === n && +x.dataset.till < m))).length", [iso, m])
                     ok(over == 0, "%s %s %s nothing over is still listed (%d)" % (path, day, clock, over))
+                    late = [e["title"] for e in rows if e["date"] == iso and e["category"] in ("drag", "cabaret", "music", "arts") and not still(e, 45)]
+                    here = p.evaluate("() => [...document.querySelectorAll('li.ev')].filter(x => x.offsetParent && !x.closest('[hidden]')).map(x => x.closest('section').dataset.d + '|' + x.querySelector('b a').textContent)")
+                    ok(not [t for t in late if iso + "|" + t in here], "%s %s %s no show that began long ago (%s)" % (path, day, clock, [t for t in late if iso + "|" + t in here][:2]))
+                    want = {x["hook"] for x in d["CONFIG"]["day_picks"].get(iso, []) if x.get("hook")}
+                    said = p.evaluate("n => [...document.querySelectorAll('section[data-d=\"' + n + '\"] li.pick')].filter(x => x.offsetParent).map(x => (x.querySelector('.hk') || {}).textContent || '')", iso)
+                    ok(not want or all(x in want for x in said), "%s %s %s our picks say why to go (%d)" % (path, day, clock, len(said)))
                 ok(got["wide"] <= 0, "%s nothing runs off the side of a phone (%d)" % (path, got["wide"]))
                 p.close()
         ok(not errors, "%s no script errors %s" % (lang, errors[:2]))

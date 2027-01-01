@@ -64,7 +64,7 @@ main p.k{max-width:62ch;margin:0 0 14px}main p.k a{color:var(--cream);text-decor
 .rows{list-style:none}.ev{display:grid;grid-template-columns:92px 1fr;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
 .ev .t{font:600 14.5px/1.5 var(--sans);color:var(--pink)}.ev b{display:block;font:600 17px/1.35 var(--sans);color:var(--cream)}
 .ev b a{text-decoration:none}.ev b a:hover{text-decoration:underline;text-decoration-color:var(--pink)}
-.ev .v{display:block;font-size:14.5px;line-height:1.5;color:var(--muted)}.ev .v a{color:var(--muted);text-underline-offset:3px}.ev p{font-size:15.5px;line-height:1.5;margin-top:4px;max-width:60ch}
+.ev .v{display:block;font-size:14.5px;line-height:1.5;color:var(--muted)}.ev .v a{color:var(--muted);text-underline-offset:3px}.ev p{font-size:15.5px;line-height:1.5;margin-top:4px;max-width:60ch}.ev p.hk{font-weight:600;color:var(--cream);line-height:1.4}
 .ev.pick{background:var(--surface);border:1px solid var(--line-2);border-radius:14px;padding:16px 18px;margin:10px 0}
 .tag{display:inline-block;font:600 12px/1 var(--sans);color:var(--cream);background:var(--line-2);border-radius:999px;padding:6px 10px;margin:0 6px 6px 0}
 .pick .tag{background:var(--pink);color:#fff}
@@ -122,7 +122,13 @@ def till(e, grace):
     if not m:
         return f' data-d="{e["date"]}"'
     s = int(m[1]) * 60 + int(m[2]) + (1440 if int(m[1]) < 6 else 0)
-    return f' data-d="{e["date"]}" data-till="{max(e.get("till") or 0, s + grace)}"'
+    return f' data-d="{e["date"]}" data-till="{e["till"] if e.get("till") is not None else s + grace}"'
+
+
+def stay(e):
+    """How long after its start a row without a posted end is still worth the walk: a show 45 minutes, as on the home page, a bar three hours,
+    a game night or a class an hour and a half. At 8 PM the Tonight page still opened with a 6 PM concert (seen 2027-01-01)."""
+    return 45 if e["category"] in ("drag", "cabaret", "music", "arts") else 180 if e["category"] in ("bar", "food") else 90
 
 
 def hot(e):
@@ -181,12 +187,13 @@ class Page:
         venue = f'<a href="{esc(maps(e["venue"], e.get("address")))}" target="_blank" rel="noopener">{esc(e["venue"])}</a>' if e.get("venue") else ""
         area = f' · {esc(clean(e["_area"]))}' if e.get("_area") else ""
         price = f' · {esc(clean(e["price"]))}' if e.get("price") and len(e["price"]) < 40 else ""
-        return (f'<li class="ev{" pick" if pick else ""}"{till(e, 180)}><span class="t">{esc(CLOCK_WORDS.get(e.get("time_label"), self.tr(e.get("time_label"))) if self.lang == "es" else self.tr(e.get("time_label")))}</span><div>'
+        why = clean((pick or {}).get("hook"))   # the headline the slides and the stories have
+        return (f'<li class="ev{" pick" if pick else ""}"{till(e, stay(e))}><span class="t">{esc(CLOCK_WORDS.get(e.get("time_label"), self.tr(e.get("time_label"))) if self.lang == "es" else self.tr(e.get("time_label")))}</span><div>'
                 + (f'<span class="tag">{self.L["pick"]}</span>' if pick else "")
                 + (f'<span class="why w{e.get("tier", 1)}">{esc(e["why"])}</span>' if e.get("why") else "")
                 + f'<b><a href="{esc(url)}" target="_blank" rel="noopener">{esc(title)}</a>'
                 + (f' <span class="tag" title="{esc(pr["proj_t"])}">{esc(pr["proj"])}</span>' if e.get("projected") else "")
-                + f'</b><span class="v">{venue}{area}{price}</span>' + (f"<p>{esc(line)}</p>" if line else "") + "</div></li>")
+                + f'</b><span class="v">{venue}{area}{price}</span>' + (f'<p class="hk">{esc(why)}</p>' if why else "") + (f"<p>{esc(line)}</p>" if line else "") + "</div></li>")
 
     def ul(self, rows):
         return f'<ul class="rows">{"".join(rows)}</ul>' if rows else ""
@@ -646,7 +653,7 @@ class Page:
                 f'<main>{p["body"]}<section><h2>{L["faq"]}</h2><div class="faq">{faq}</div></section>{again}</main>{G.footer(lang).replace("../" * G.L[lang]["root_rel"], "/")}<script>{JS}{HIDE}</script></body></html>')
 
 
-CLOCK_WORDS = {"Midnight": "Medianoche", "Noon": "Mediodía"}
+CLOCK_WORDS = {"Midnight": "12 noche", "Noon": "Mediodía"}   # as on the home page; "Medianoche" ran into the label beside it on a phone
 HIDE = "document.querySelectorAll('[data-until]').forEach(function(e){if(new Date().toLocaleDateString('en-CA',{timeZone:'America/Mexico_City'})>e.dataset.until)e.remove()});"
 
 
