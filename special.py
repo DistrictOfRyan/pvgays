@@ -311,8 +311,12 @@ class Judge:
             return "limited", "%d dates: %s" % (len(ds), ", ".join(ds[:4]))
         days = [dt.date.fromisoformat(d) for d in ds]
         far = [(b - a).days for a, b in zip(days, days[1:])]
-        if far and min(far) >= 21:   # three or more weeks between any two dates: not a weekly night, whatever else it is (2026-12-31)
-            return ("special bar night" if bar else "limited"), "%s: %s" % ("once a month" if len(far) >= 2 and max(far) <= 42 else "weeks apart", ", ".join(ds[:4]))
+        me = dt.date.fromisoformat(e["date"])
+        was, comes = [d for d in days if d < me], [d for d in days if d > me]
+        # Brenda Gavino sings on December 3, January 7 and February 4, and passed for a weekly show because of two dates in April (2027-01-01)
+        alone = bool(was and comes) and (me - was[-1]).days >= 21 and (comes[0] - me).days >= 21
+        if far and (min(far) >= 21 or alone):   # three or more weeks between any two dates: not a weekly night, whatever else it is (2026-12-31)
+            return ("special bar night" if bar else "limited"), "%s: %s" % ("once a month" if len(far) >= 2 and 21 <= min(far) and max(far) <= 42 else "weeks apart", ", ".join(ds[:4]))
         return weekly, "in %d weeks of the calendars we read" % len(weeks)
 
     def checked(self, e):
@@ -523,9 +527,16 @@ def selftest():
              (["2027-01-10", "2027-03-14"], {"c": "music"}, "Again March 14"), (["2027-01-10", "2027-02-07", "2027-03-14"], {"c": "music"}, "Once a month"),
              (["2027-01-10", "2027-02-07", "2027-03-14"], {"c": "other", "lang": "es"}, "Una vez al mes")]
     bad += [(d, often(d, **o), w) for d, o, w in words if often(d, **o) != w]
+    # a month apart in winter is no weekly show, although two dates in April are two weeks apart (Brenda Gavino, 2027-01-01)
+    gaps = [(["2026-12-03", "2027-01-07", "2027-02-04", "2027-03-04", "2027-04-01", "2027-04-15"], 1, "limited"), (["2026-12-03", "2027-01-07", "2027-02-04", "2027-03-04", "2027-04-01", "2027-04-15"], 4, "weekly show"),
+            (["2026-12-10", "2026-12-17", "2027-01-07", "2027-01-21"], 2, "weekly show")]
+    for days, at, w in gaps:
+        rows = [ev("Some Show", "Somewhere", d, "music") for d in days]
+        got = Judge(rows, runs=none, seen=[], ahead=[], season=[], checks=[], bars=set()).judge(rows[at])[0]
+        bad += [(days[at], got, w)] if got != w else []
     for b in bad:
         print("WRONG", b)
-    n = len(want) + len(want2) + len(kinds) + len(words) + 7
+    n = len(want) + len(want2) + len(kinds) + len(words) + len(gaps) + 7
     print("special selftest: %d of %d right" % (n - len(bad), n))
     return 1 if bad else 0
 
