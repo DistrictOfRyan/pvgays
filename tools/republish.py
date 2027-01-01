@@ -53,7 +53,7 @@ def rebuild(week, guides=False):
                     shutil.copy2(os.path.join(HERE, *src, f), os.path.join(HERE, *dst))
         out.append(go("files", ["site_files.py"], log))
         jobs = [("%s_%s" % (lang or "en", m), ["check_cards.py", m], lang) for m in ("files", "data", "fit", "copy") for lang in ("", "es")]
-        jobs += [("picks", ["picks.py", "--check", "--start", week], ""), ("site_check", ["check_v2.py", "week"], ""), ("topics", ["topics.py", "--check"], ""), ("submit", ["submit.py", "--check"], ""),
+        jobs += [("picks", ["picks.py", "--check", "--start", week], ""), ("site_check", ["check_v2.py", "week"], ""), ("topics", ["topics.py", "--check"], ""), ("submit", ["submit.py", "--check"], ""), ("privacy", ["privacy.py", "--check"], ""),
                  ("season", [os.path.join("tools", "check_season.py")], ""), ("anonymous", [os.path.join("tools", "check_anonymous.py")], ""), ("posts", [os.path.join("tools", "check_posts.py")], ""),
                  ("sources", ["community_sources.py", "--check"], ""), ("menu", ["site_nav.py", "--check"], ""), ("women", ["lesbian.py", "--check"], ""), ("lost", ["lost_page.py", "--check"], ""), ("nights", ["week.py", "--selftest"], ""), ("guide_lines", ["scrapers/burly.py", "selftest"], ""), ("months", ["ahead.py", "--selftest"], ""), ("directory", ["tools/check_directory.py", "over"], ""), ("share", ["share_cards.py", "--check"], "")]
         if guides:

@@ -135,6 +135,7 @@ def main():
     os.environ.pop("PV_LANG")
     results["check_site"] = run("check_site", ["check_v2.py", "week"])
     results["check_topics"] = run("check_topics", ["topics.py", "--check"], timeout=300)  # tonight, bars, drag, beach, 2027, hotels in both languages (2026-12-24)
+    results["check_privacy"] = run("check_privacy", ["privacy.py", "--check"])  # Facebook reads this page for the posting app (2027-01-01)
     results["check_submit"] = run("check_submit", ["submit.py", "--check"])  # how venues send us their calendar (2026-12-30)
     results["check_lost"] = run("check_lost", ["lost_page.py", "--check"])  # an old link leads to this week, not to an error page (2026-12-31)
     results["check_nights"] = run("check_nights", ["week.py", "--selftest"])  # which night a 4 AM party belongs to, and until when a party is on (2026-12-31)

@@ -201,7 +201,8 @@ def footer(lang):
     return (f'<footer><div class="wrap">{L[lang]["foot"]} <a href="{root}{L[lang]["home"]}">{L[lang]["back"]}</a> · '
             f'<a href="{root}{L[lang]["base"]}">{L[lang]["all"]}</a> · '
             f'<a href="{root}{"every-week/" if lang == "en" else "es/cada-semana/"}">{"Every week" if lang == "en" else "Cada semana"}</a> · '
-            f'<a href="{root}{"submit/" if lang == "en" else "es/enviar/"}">{"Send us your events" if lang == "en" else "Mándanos tus eventos"}</a></div></footer>')
+            f'<a href="{root}{"submit/" if lang == "en" else "es/enviar/"}">{"Send us your events" if lang == "en" else "Mándanos tus eventos"}</a> · '
+            f'<a href="{root}{"privacy/" if lang == "en" else "es/privacidad/"}">{"Privacy" if lang == "en" else "Privacidad"}</a></div></footer>')
 
 
 def event_desc(blocks, url):

@@ -600,7 +600,7 @@ def page(lang, week, W, master, dates, tr, papel, site_url, checked, monday):
         + sec("menonly", L["s_men"], L["s_men_k"], (f'<p class="insight">{esc(L["insight"].format(**c))}</p><ul class="men">{"".join(men_row(x, L, tr) for x in W.get("men_only", []))}</ul>'
                                                     f'<p class="checked">{L["checked"].format(d=checked)}</p><p class="send">{L["send"].format(submit="/submit/" if lang == "en" else "/es/enviar/")}</p>'
                                                     if W.get("men_only") else ""))
-        + f'<footer><div class="wrap">{L["foot"]} <a href="{L["root"] + ("" if lang == "en" else "es/")}">{L["back"]}</a></div></footer><script>{JS}</script>')
+        + f'<footer><div class="wrap">{L["foot"]} <a href="{L["root"] + ("" if lang == "en" else "es/")}">{L["back"]}</a> · <a href="/{"privacy/" if lang == "en" else "es/privacidad/"}">{"Privacy" if lang == "en" else "Privacidad"}</a></div></footer><script>{JS}</script>')
     body = body.replace("%%JUMP%%", SN.jump(lang, [(a, b) for a, b in L["nav"] if f'<section id="{a}">' in body]))
     desc = L["desc"].format(**c)
     return (f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8">' + GA4 +

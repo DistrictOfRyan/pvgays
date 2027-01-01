@@ -758,7 +758,7 @@ def build_page(c):
                           + f"y {c['n_shows']} shows y noches fijas, antes de llegar siquiera a la agenda de hoy.")
                          if E else "Los happy hours fijos y los shows de cada noche en los bares."),
         "FOOTER": ("Se actualiza cada semana. Cada lugar y evento enlaza a la página pública de donde salió, así que revisa ahí "
-                   "antes de ir. ¿Tienes eventos? <a href=\"/es/enviar/\">Manda tu calendario una vez</a>. ¿Viste un error? <a href=\"mailto:events@pvgays.com\">events@pvgays.com</a>"),
+                   "antes de ir. ¿Tienes eventos? <a href=\"/es/enviar/\">Manda tu calendario una vez</a>. ¿Viste un error? <a href=\"mailto:events@pvgays.com\">events@pvgays.com</a> · <a href=\"/es/privacidad/\">Privacidad</a>"),
         "JSONLD": json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/"),
         "SITE_URL": url + "es/", "SITE_ROOT": url, "LOCALE": "es_MX", "LANGSW": switch(True),
         "TOPNAV": __import__("site_nav").links("es", "week"), "JUMP": __import__("site_nav").jump("es", __import__("site_nav").HOME["es"]), "NAVCSS": __import__("site_nav").CSS,

@@ -711,7 +711,7 @@ def main():
                        "waits at the bottom until it has one."),
         "HIST_KICKER": ("From Los Balcones in 1982 to the community center taking over a disco space that opened in "
                         "1995, plus the bars that closed along the way and the groups and nights that went quiet."),
-        "FOOTER": "Updated every week. Every listing links to the public page it came from, so check there before you go. Got an event? <a href=\"/submit/\">Send your calendar once</a>. Spotted a mistake? <a href=\"mailto:events@pvgays.com\">events@pvgays.com</a>",
+        "FOOTER": "Updated every week. Every listing links to the public page it came from, so check there before you go. Got an event? <a href=\"/submit/\">Send your calendar once</a>. Spotted a mistake? <a href=\"mailto:events@pvgays.com\">events@pvgays.com</a> · <a href=\"/privacy/\">Privacy</a>",
     }
 
 
@@ -957,6 +957,8 @@ def main():
     lz_report += "; " + TP.build()
     import submit as SU  # how venues send us their calendar, and which ones we read
     lz_report += "; " + SU.build()
+    import privacy as PR  # what we keep and how to have it deleted; Facebook reads it too
+    lz_report += "; " + PR.build()
     import lost_page as LP  # what an address that isn't there shows
     lz_report += "; " + LP.build()
     print(f"index.html {len(html)//1024} KB; es/index.html {len(es_html)//1024} KB ({es_report}); {lines_report}; {lz_report}; {len(data)} entries; "
