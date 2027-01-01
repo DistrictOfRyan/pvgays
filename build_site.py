@@ -413,8 +413,10 @@ def main():
         ev.update(w=PK.weight(r, judge), tier=judge.tier(r), show=shows[r["id"]])
         if PK.between(r, judge):
             ev["mid"] = 1  # the middle of a long run stays in the full list, off the short ones
-        if (WK.stays(r) or 0) > (WK.start_min(r.get("start_time")) or 0) + 45:
-            ev["till"] = WK.stays(r)  # a party, or a posted end: "Tonight" keeps it until then (app.js tillMin)
+        if PK.night(r):
+            ev["b"] = 1  # a bar night or a party: one of them at most on a short list (app.js, picks.tonight)
+        if WK.stays(r) is not None and WK.stays(r) != WK.start_min(r.get("start_time")) + 45:
+            ev["till"] = WK.stays(r)  # a party, or a posted end: "Tonight" keeps it until then; a boat, until it leaves (app.js tillMin)
         if judge.label(r):
             ev.update(why=judge.label(r), why_es=judge.label(r, "es"))
     wstats = json.loads(rd("data", "week_stats.json"))

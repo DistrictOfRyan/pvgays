@@ -217,18 +217,32 @@ def show_ids(events):
     return out
 
 
+def night(e):
+    """A bar or club night, or a party by a pool: one of them at most on any short list (the owner's yes, 2026-12-31)."""
+    return SP.outing(e) in ("bar", "party")
+
+
+def usable(e, J):
+    """Fit for one of a day's three: news, or a good regular night of the kind that makes a card."""
+    return J.order(e) >= SP.ORDER["unproven"] or bool(e["category"] in FILL and e["score"] >= 4 and not e.get("service") and not e.get("projected")
+                                                       and not SP.DEAL.search(e["title"]) and not GENERIC.match(e["title"]))
+
+
 def tonight(day, J, picks=None, from_min=0, n=3):
-    """What the home page's Tonight box shows for one day's events (app.js does the same from the numbers build_site writes)."""
+    """What the home page's Tonight box shows for one day's events (app.js does the same from the numbers build_site writes). One bar
+    night or party at most, like the day's three: on New Year's Day the box had three, with a free game night and five shows still to
+    come (2027-01-01). A second one only fills a box that has nothing else left."""
     pk = {x["id"]: 2 if x.get("top") else 1 for x in picks or []}
     ids = show_ids(day)
     minute = lambda e: int(e["start_time"][:2]) * 60 + int(e["start_time"][3:5]) + (1440 if e["start_time"][:2] < "05" else 0)
     pool = [e for e in day if not e.get("service") and e.get("start_time") and minute(e) >= from_min and not between(e, J)]
     out, venues, shows = [], set(), set()
-    for e in sorted(pool, key=lambda e: (-weight(e, J, pk.get(e["id"], 0)), minute(e), e["id"])):
-        if len(out) < n and e["venue"].lower() not in venues and ids[e["id"]] not in shows:
-            venues.add(e["venue"].lower())
-            shows.add(ids[e["id"]])
-            out.append(e)
+    for full in (False, True):
+        for e in sorted(pool, key=lambda e: (-weight(e, J, pk.get(e["id"], 0)), minute(e), e["id"])):
+            if len(out) < n and e["venue"].lower() not in venues and ids[e["id"]] not in shows and (full or not night(e) or not any(map(night, out))):
+                venues.add(e["venue"].lower())
+                shows.add(ids[e["id"]])
+                out.append(e)
     return sorted(out, key=lambda e: (-J.tier(e), minute(e), e["id"]))
 
 
@@ -385,6 +399,16 @@ def past_specials(start):
     return out
 
 
+def other_than_a_party(day, mine, J, used=()):
+    """What a day's second bar night or party could have been, from what draft() itself may pick: neither of the two, at another venue,
+    not shown on another day. Empty when one of the three at most is a bar night or a party."""
+    if sum(map(night, mine)) < 2:
+        return []
+    venues = {e["venue"].lower() for e in mine}
+    return [e for e in day if usable(e, J) and not night(e) and e["venue"].lower() not in venues and norm_title(e["title"]) not in used and not blocked(e)
+            and not between(e, J) and not NEVER.search(e["title"]) and rank(e) >= 0]
+
+
 def check(start=None, today=None):
     """Problems with this week's picks, from today on: something that repeats while something special was available."""
     start = start or WEEK.week_start().isoformat()
@@ -403,6 +427,11 @@ def check(start=None, today=None):
         special = [x for x in events.values() if x["date"] == d and J.order(x) >= once and not NEVER.search(x["title"]) and not blocked(x)
                    and not any(dd != d and SP.same(k, SP.key(x["title"], x["venue"])) for dd, k in turn)]
         out = [e for _, e in mine if SP.outing(e) == "out"]
+        if d >= "2027-01-01" and not any(x.get("mix_ok") for x, _ in mine):
+            could = other_than_a_party([e for e in events.values() if e["date"] == d], [e for _, e in mine], J,
+                                       {norm_title(events[x["id"]]["title"]) for dd, r in p["days"].items() if dd != d for x in r if x["id"] in events})
+            if could:
+                bad.append("%s has %d bar nights or parties, one at most, and there is %s" % (d, sum(night(e) for _, e in mine), "; ".join("%s at %s" % (o["title"], o["venue"]) for o in could[:3])))
         if start >= "2027-01-04" and mine and not out and not any(x.get("mix_ok") for x, _ in mine):
             could = elsewhere(d, events.values(), start, {norm_title(events[x["id"]]["title"]) for dd, r in p["days"].items() if dd != d for x in r if x["id"] in events})
             if could:
@@ -418,7 +447,8 @@ def check(start=None, today=None):
                 continue
             theirs = {SP.key("", o["venue"])[1] for _, o in mine if o is not e}
             above = lambda o: J.order(o) > J.order(e) or (regular and J.tier(o) == 2)
-            better = [o for o in special if above(o) and SP.key("", o["venue"])[1] not in theirs and o["id"] not in {q["id"] for q, _ in mine}]
+            full = any(night(o) for _, o in mine if o is not e)   # the day has its bar night or party: a second one is not "better" than a game night or a film
+            better = [o for o in special if above(o) and SP.key("", o["venue"])[1] not in theirs and o["id"] not in {q["id"] for q, _ in mine} and not (full and night(o))]
             if x.get("top"):  # the lead has to be the day's best, so a special in second place counts too
                 better += [o for _, o in mine if o is not e and J.order(o) > J.order(e) and J.order(o) >= good]
             if better:
@@ -490,12 +520,10 @@ def draft(start=None, events=None):
     # A day short of three is filled with that weekday's own nights, bingo and karaoke included, a different one each week.
     # What is on every night comes last (2026-12-30: a "Nightly local talent show" was a Monday pick).
     news = lambda e: J.order(e) >= SP.ORDER["unproven"]
-    filler = lambda e: (e["category"] in FILL and e["score"] >= 4 and not e.get("service") and not e.get("projected") and not SP.DEAL.search(e["title"])
-                        and not GENERIC.match(e["title"]))
     turn = lambda e: (news(e), R(e) if news(e) else 0, news(e) or can_open(e), not every_night(e, J), -shown(e, past), J.order(e), rank(e, nights))
     days, used = {}, set()
     for d in WEEK.window(start):
-        day = sorted([e for e in events if e["date"] == d.isoformat() and (news(e) or filler(e))], key=turn, reverse=True)
+        day = sorted([e for e in events if e["date"] == d.isoformat() and usable(e, J)], key=turn, reverse=True)
         chosen, venues, party = [], set(), lambda e: SP.outing(e) in ("bar", "party")
         for full in (False, True):   # one bar night or party a day at most (the owner's yes, 2026-12-31): a second one only fills a day that has nothing else
             for e in day:
@@ -559,7 +587,18 @@ def selftest():
     calm = type("J", (), {"judge": lambda s, e: ("special",), "order": lambda s, e: 9, "runs": type("R", (), {"moment": lambda s, *a: None})()})()
     two = [ev("p", "DJ Friday", "Bar One", "2027-01-08", "party"), ev("q", "80s Bash", "Sanctuary PV", "2027-01-08", "music"), ev("r", "Bravo", "Act2PV", "2027-01-08"),
            ev("s", "DJ Saturday", "Bar Two", "2027-01-09", "party")]
-    tests = [("one bar night or party a day", [e["id"] for e in choose(two, calm)] == ["p", "r", "s"], [e["id"] for e in choose(two, calm)]), ("five", len(five) == 5, five), ("last date in", "f" in five, five), ("no weekly, no mover, no long run in between", not {"m", "w", "h"} & set(five), five),
+    class Clubs:   # every bar night is special, every show a regular one: the day the box had three parties in it (2027-01-01)
+        runs = calm.runs
+        tier = lambda s, e: 2 if night(e) else 0  # noqa: E731
+        order = lambda s, e: 9 if night(e) else 0  # noqa: E731
+        days_a_week = lambda s, e: 1  # noqa: E731
+    clubs = [ev(i, "DJ " + n, "Bar " + n, "2027-01-08", "party") for i, n in (("p", "One"), ("q", "Two"), ("r", "Three"))]
+    shows = [ev("s", "Show A", "Act2PV", "2027-01-08"), ev("t", "Show B", "Coco Cabaret", "2027-01-08")]
+    box = lambda rows: sorted(e["id"] for e in tonight(rows, Clubs()))  # noqa: E731
+    could = lambda mine: [e["id"] for e in other_than_a_party(clubs + shows, mine, Clubs())]  # noqa: E731
+    tests = [("one party in the Tonight box", box(clubs + shows) == ["p", "s", "t"], box(clubs + shows)), ("a box with nothing else left fills up", box(clubs) == ["p", "q", "r"], box(clubs)),
+             ("a second party in the day's three is refused", could(clubs[:2] + shows[:1]) == ["t"] and not could(clubs[:1] + shows), could(clubs[:2] + shows[:1])),
+             ("one bar night or party a day", [e["id"] for e in choose(two, calm)] == ["p", "r", "s"], [e["id"] for e in choose(two, calm)]), ("five", len(five) == 5, five), ("last date in", "f" in five, five), ("no weekly, no mover, no long run in between", not {"m", "w", "h"} & set(five), five),
              ("two a venue at most", max(at.count(v) for v in at) <= 2, at), ("venues spread", len(set(at)) >= 4, at),
              ("labels", [J.label(by[i]) for i in ("a", "f", "w", "h", "m")] == ["Opening night", "Last date on sale", "Every Friday", "Every Friday", "New place this week"],
               [J.label(by[i]) for i in ("a", "f", "w", "h", "m")]),

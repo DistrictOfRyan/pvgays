@@ -117,77 +117,113 @@
     "id": "2027-01-01-00-00-cc-slaughter-s-cattriona-winner-of-la-mas-draga",
     "title": "Cattriona at CC Slaughter's",
     "venue": null,
-    "pitch": "The winner of La Más Draga season 6 headlines the midnight show, with the bar's own Delta Queens.",
+    "pitch": "Cattriona won season 6. She does the midnight show with the bar's Delta Queens, then DJ Brian Medina plays.",
     "top": true,
-    "rarity": "special bar night: one night, January 1"
+    "rarity": "special bar night: one night, January 1",
+    "hook": "Stay up late for a La Más Draga winner",
+    "hook_es": "Desvélate por la ganadora de La Más Draga",
+    "pitch_es": "Cattriona ganó la temporada 6. Da el show de medianoche con las Delta Queens y luego toca el DJ Brian Medina.",
+    "by": "hand"
    },
    {
-    "id": "2027-01-01-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta",
-    "title": "Pink the Party at Mantamar",
+    "id": "2027-01-01-16-30-la-catrina-cantina-game-on-with-christian-wheel-of-fortune",
+    "title": "Game On! With Christian! Wheel Of Fortune!",
     "venue": null,
-    "pitch": "New Year's Day by the pool, noon to 8pm: DJs Hoolio Kmacho, Joe Pacheco, Rashad Miraz and Leyva.",
+    "hook": "Your knack for guessing phrases finally pays",
+    "hook_es": "Tu maña para adivinar frases por fin paga",
+    "pitch": "Free game night from the PV LGBTQ+ Game Night Group: teams of up to four compete for a prize package.",
+    "pitch_es": "Juegos gratis con el PV LGBTQ+ Game Night Group: equipos de hasta cuatro compiten por un paquete de premios.",
     "top": false,
-    "rarity": "special: one day, January 1; each day of the club's festival is its own party"
+    "rarity": "unproven: not on our list in any other week, and no season calendar covers it",
+    "by": "hand"
    },
    {
-    "id": "2027-01-01-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val",
-    "title": "Black Party at Industry",
+    "id": "2027-01-01-09-00-whiskey-kitchen-hangover-heaven",
+    "title": "Hangover Heaven",
     "venue": null,
-    "pitch": "One night of the club's New Year's festival, with DJs Jesus Montanez and Luis Vazquez.",
+    "hook": "Mix your own cure for last night",
+    "hook_es": "La cura de anoche la mezclas tú",
+    "pitch": "Build a Bloody Mary, Caesar or mimosa, then soak it up with a MX$210 French Dip and wedges, until 2pm.",
+    "pitch_es": "Arma tu Bloody Mary, Caesar o mimosa y bájalo con un French Dip con papas gajo de MX$210, hasta las 2pm.",
     "top": false,
-    "rarity": "special bar night: one night, January 1"
+    "rarity": "special: in no other week on the venue calendars we read, 1 night",
+    "by": "hand"
    }
   ],
   "2027-01-02": [
    {
     "id": "2027-01-02-cc-slaughter-s-first-saturday-of-2027-drag-show-with-mia-starr",
-    "title": "Mia Starr at CC Slaughter's",
+    "title": "First Saturday of 2027 drag show with Mia Starr",
     "venue": null,
-    "pitch": "Mia Starr of Drag Race season 18 headlines at midnight, then DJ Pavblo Ibarra opens the dance floor.",
+    "hook": "A Drag Race queen, then you dance",
+    "hook_es": "Reina de Drag Race y luego a bailar",
+    "pitch": "Mia Starr from season 18 of RuPaul's Drag Race performs with local queens, then DJ Pavbloibarra takes the floor.",
+    "pitch_es": "Mia Starr, de la temporada 18 de RuPaul's Drag Race, con reinas locales; luego abre pista DJ Pavbloibarra.",
     "top": true,
-    "rarity": "special bar night: one night, January 2"
+    "rarity": "special: one night: the bar's own poster is dated January 2, 2027",
+    "by": "editor"
    },
    {
-    "id": "2027-01-02-13-00-cheeky-pool-club-bearadise-monthly-pool-party",
-    "title": "Bearadise Monthly Pool Party",
+    "id": "2027-01-02-18-00-black-mirror-2027-dream-big-shine-bright-love-always",
+    "title": "2027 Dream Big, Shine Bright, Love Always",
     "venue": null,
-    "pitch": "Men only and clothing optional at Cheeky Pool Club with a DJ and go-go bears.",
+    "hook": "Rather hear stories than shout over a DJ?",
+    "hook_es": "¿Más historias y menos gritos con DJ?",
+    "pitch": "Marie Michele Oaks shares songs and stories with special guests Roberto Roy and Bautis Gold, for $400 MXN.",
+    "pitch_es": "Marie Michele Oaks comparte canciones e historias con Roberto Roy y Bautis Gold como invitados, por $400 MXN.",
     "top": false,
-    "rarity": "limited: once a month"
+    "rarity": "unproven: not on our list in any other week, and no season calendar covers it",
+    "by": "editor"
    },
    {
-    "id": "2027-01-02-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val",
-    "title": "Red Room at Industry",
+    "id": "2027-01-02-19-30-jardin-hotel-puerto-de-luna-movie-picnic-the-wild-robot",
+    "title": "Movie Picnic: The Wild Robot",
     "venue": null,
-    "pitch": "Saturday of Industry's New Year's festival, with DJs Alex Acosta and Diego Alvarez.",
+    "hook": "Bring your own cushion and your own snacks",
+    "hook_es": "Llévate tu cojín y tu propia botana",
+    "pitch": "The Wild Robot, in Spanish, outdoors behind the Food Park for $70 MXN. Your own drinks are allowed too.",
+    "pitch_es": "Robot salvaje en español, al aire libre atrás del Food Park, por $70 MXN. También puedes llevar tus bebidas.",
     "top": false,
-    "rarity": "special bar night: one night, January 2"
+    "rarity": "weekly show: in 3 weeks of the calendars we read",
+    "by": "editor"
    }
   ],
   "2027-01-03": [
    {
     "id": "2027-01-03-19-00-coco-cabaret-tina-burner-for-the-gays-an-honorable-discharge",
-    "title": "Tina Burner: For The Gays",
+    "title": "Tina Burner - For The Gays: An Honorable Discharge",
     "venue": null,
-    "pitch": "Opening night: live parodies, costume changes and plenty of camp at Coco Cabaret.",
+    "hook": "Come for the parodies, count the costumes",
+    "hook_es": "Ven por las parodias, cuenta los vestuarios",
+    "pitch": "Opening night of a campy comedy and drag show with live parodies and costume changes, $757 MXN.",
+    "pitch_es": "Estreno de un show de comedia y drag muy camp, con parodias en vivo y cambios de vestuario, $757 MXN.",
     "top": true,
-    "rarity": "special: opening night, 1st of 13 dates"
+    "rarity": "special: opening night, date 1 of 13, 2027-01-03 to 2027-03-28 on the theatre's own calendar",
+    "by": "editor"
    },
    {
-    "id": "2027-01-03-17-00-act2pv-joni-leonard-and-neil-oh-canada",
-    "title": "Joni, Leonard and Neil: Oh Canada!",
+    "id": "2027-01-03-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta",
+    "title": "Chile pool party",
     "venue": null,
-    "pitch": "Canadian duo FreePlay turn Joni, Leonard and Neil into a cappella with live-looped harmonies.",
+    "hook": "Last chance to float through the festival",
+    "hook_es": "Última oportunidad de cerrar en la alberca",
+    "pitch": "The beach club's final festival party, with DJs Jair Sandoval, Jose Ruiz and Alex Ramos, from about $126 USD.",
+    "pitch_es": "La última fiesta del festival del club, con los DJs Jair Sandoval, Jose Ruiz y Alex Ramos, desde unos $126 USD.",
     "top": false,
-    "rarity": "limited: Act2PV: FEATURING FREEPLAY SUNDAYS DEC 27, JAN 3, JAN 10 5:00PM"
+    "rarity": "special: one day: the club's own poster is for January 3, and each day of its New Year's festival is a different party",
+    "by": "editor"
    },
    {
-    "id": "2027-01-03-23-00-industry-night-club-pv-industry-new-years-celebration-festival-puerto-val",
-    "title": "New Year's Closing Party at Industry",
+    "id": "2027-01-03-16-00-isla-cuale-music-in-the-park-with-luis-villanova",
+    "title": "Music in the Park with Luis Villanova",
     "venue": null,
-    "pitch": "The seventh and last night of the club's New Year's festival, with DJ Jose Rendon.",
+    "hook": "Free concert, and the grass is your seat",
+    "hook_es": "Concierto gratis y el pasto es tu butaca",
+    "pitch": "Luis Villanova plays The Garden Club's free Sunday concert, out on the river island.",
+    "pitch_es": "Luis Villanova toca en el concierto dominical gratuito de The Garden Club, en la isla del río.",
     "top": false,
-    "rarity": "special bar night: one night, January 3"
+    "rarity": "unproven: not on our list in any other week, and no season calendar covers it",
+    "by": "editor"
    }
   ]
  },

@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-28-17-00-the-palm-cabaret-and-bar-sol-rose-in-beyond-the-sea-an
  d-beyond@pvgays.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20261228T230000Z
 SUMMARY:Sol Rose en Beyond the Sea... and Beyond!
 LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
@@ -22,7 +22,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-19-00-la-catrina-cantina-lettuce-rejoice@pvgays.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20261229T010000Z
 SUMMARY:Lettuce Rejoice!
 LOCATION:La Catrina Cantina\, Lázaro Cárdenas 315B\, Puerto Vallarta
@@ -35,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-17-00-coco-cabaret-levi-kreis-home-for-the-holidays@pvgays.c
  om
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20261228T230000Z
 SUMMARY:Levi Kreis: Home for the Holidays
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -48,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-17-00-coco-cabaret-ada-vox-music-speaks@pvgays.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20261229T230000Z
 SUMMARY:Ada Vox: Music Speaks
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -61,7 +61,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-18-30-luna-lounge-crazy-senoritas-surviving-2026@pvgays.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20261230T003000Z
 SUMMARY:Crazy Senoritas: Surviving 2026
 LOCATION:Luna Lounge\, Av. México 27\, Centro\, Bucerías\, Puerto Vallart
@@ -75,7 +75,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-21-00-the-palm-cabaret-and-bar-ariana-grande-tribute-starrin
  g-patriz@pvgays.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20261230T030000Z
 SUMMARY:Ariana Grande: tributo protagonizado por Patriz
 LOCATION:The Palm Cabaret & Bar\, 508 Olas Altas\, Puerto Vallarta
@@ -88,7 +88,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-20-00-teatro-vallarta-cellovoci-music-of-the-night@pvgays.co
  m
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20261231T020000Z
 SUMMARY:Music of the Night
 LOCATION:Teatro Vallarta\, Uruguay 184\, Puerto Vallarta
@@ -102,7 +102,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-21-00-the-palm-cabaret-and-bar-shangela-in-star-struck@pvgay
  s.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20261231T030000Z
 SUMMARY:Shangela in Star Struck
 LOCATION:The Palm Cabaret & Bar\, Olas Altas 508\, Puerto Vallarta
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-19-00-coco-cabaret-humans-bodies-within@pvgays.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20261231T010000Z
 SUMMARY:Humans: Bodies Within
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -127,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-21-00-coco-cabaret-new-years-eve-with-levi-kreis@pvgays.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20270101T030000Z
 SUMMARY:Nochevieja con Levi Kreis
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
@@ -141,7 +141,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-21-00-the-tryst-puerto-vallarta-new-years-eve-at-the-tryst-p
  uerto-vallarta-with@pvgays.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20270101T030000Z
 SUMMARY:Nochevieja con Countess Luann
 LOCATION:The Tryst Puerto Vallarta\, 138 Púlpito\, Puerto Vallarta
@@ -153,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-20-00-la-noche-2027-new-year-s-eve@pvgays.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20270101T020000Z
 SUMMARY:Nochevieja en La Noche
 LOCATION:La Noche\, Lázaro Cárdenas 263\, Puerto Vallarta
@@ -166,118 +166,121 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-00-00-cc-slaughter-s-cattriona-winner-of-la-mas-draga@pvgays
  .com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20270102T060000Z
 SUMMARY:Cattriona en CC Slaughter's
 LOCATION:CC Slaughter's\, Lázaro Cárdenas 254\, Puerto Vallarta
-DESCRIPTION:Nuestro favorito del día. La ganadora de la temporada 6 de La 
- Más Draga encabeza el show de medianoche\, con las Delta Queens de la cas
- a.\nhttps://pvgays.com/es/?e=16jk6e9&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Nuestro favorito del día. Cattriona ganó la temporada 6. Da e
+ l show de medianoche con las Delta Queens y luego toca el DJ Brian Medina.
+ \nhttps://pvgays.com/es/?e=16jk6e9&utm_source=calendar&utm_medium=feed
 URL:https://pvgays.com/es/?e=16jk6e9&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-01-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto
- -vallarta@pvgays.com
-DTSTAMP:20261231T054015Z
-DTSTART:20270101T180000Z
-SUMMARY:Pink the Party en Mantamar
-LOCATION:Mantamar Beach Club\, Malecón 169\, Puerto Vallarta
-DESCRIPTION:Día de Año Nuevo en la alberca\, de mediodía a 8pm: DJs Hool
- io Kmacho\, Joe Pacheco\, Rashad Miraz y Leyva.\nhttps://pvgays.com/es/?e=
- fn3qz9&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=fn3qz9&utm_source=calendar&utm_medium=feed
+UID:2027-01-01-16-30-la-catrina-cantina-game-on-with-christian-wheel-of-for
+ tune@pvgays.com
+DTSTAMP:20270101T094720Z
+DTSTART:20270101T223000Z
+SUMMARY:Game On! con Christian: Wheel of Fortune
+LOCATION:La Catrina Cantina\, Lázaro Cárdenas 315B\, Puerto Vallarta
+DESCRIPTION:Juegos gratis con el PV LGBTQ+ Game Night Group: equipos de has
+ ta cuatro compiten por un paquete de premios.\nhttps://pvgays.com/es/?e=s9
+ urog&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=s9urog&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-01-23-00-industry-night-club-pv-industry-new-years-celebration-
- festival-puerto-val@pvgays.com
-DTSTAMP:20261231T054015Z
-DTSTART:20270102T050000Z
-SUMMARY:Fiesta Black en Industry
-LOCATION:Industry Night Club PV\, Lázaro Cárdenas 258\, Puerto Vallarta
-DESCRIPTION:Una noche del festival de Año Nuevo del club\, con los DJ Jesu
- s Montanez y Luis Vazquez.\nhttps://pvgays.com/es/?e=8f0v0q&utm_source=cal
- endar&utm_medium=feed
-URL:https://pvgays.com/es/?e=8f0v0q&utm_source=calendar&utm_medium=feed
+UID:2027-01-01-09-00-whiskey-kitchen-hangover-heaven@pvgays.com
+DTSTAMP:20270101T094720Z
+DTSTART:20270101T150000Z
+SUMMARY:Hangover Heaven
+LOCATION:Whiskey Kitchen\, 108 Calle Insurgentes (dentro de Joint Boutique 
+ H\, Puerto Vallarta
+DESCRIPTION:Arma tu Bloody Mary\, Caesar o mimosa y bájalo con un French D
+ ip con papas gajo de MX$210\, hasta las 2pm.\nhttps://pvgays.com/es/?e=py7
+ 1cg&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=py71cg&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-cc-slaughter-s-first-saturday-of-2027-drag-show-with-mia-sta
  rr@pvgays.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20270103T060000Z
-SUMMARY:Mia Starr en CC Slaughter's
+SUMMARY:Show drag del primer sábado de 2027 con Mia Starr
 LOCATION:CC Slaughter's\, Lázaro Cárdenas 254\, Puerto Vallarta
-DESCRIPTION:Nuestro favorito del día. Mia Starr\, de la temporada 18 de Dr
- ag Race\, encabeza a medianoche\; después DJ Pavblo Ibarra abre la pista.
- \nhttps://pvgays.com/es/?e=1n58sni&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Nuestro favorito del día. Mia Starr\, de la temporada 18 de Ru
+ Paul's Drag Race\, con reinas locales\; luego abre pista DJ Pavbloibarra.\
+ nhttps://pvgays.com/es/?e=1n58sni&utm_source=calendar&utm_medium=feed
 URL:https://pvgays.com/es/?e=1n58sni&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-02-13-00-cheeky-pool-club-bearadise-monthly-pool-party@pvgays.c
- om
-DTSTAMP:20261231T054015Z
-DTSTART:20270102T190000Z
-SUMMARY:Fiesta mensual en la alberca Bearadise
-LOCATION:Cheeky Pool Club\, Venustiano Carranza 527\, Puerto Vallarta
-DESCRIPTION:Solo hombres y ropa opcional en Cheeky Pool Club con DJ y osos 
- go-go.\nhttps://pvgays.com/es/?e=1dc3m8a&utm_source=calendar&utm_medium=fe
- ed
-URL:https://pvgays.com/es/?e=1dc3m8a&utm_source=calendar&utm_medium=feed
+UID:2027-01-02-18-00-black-mirror-2027-dream-big-shine-bright-love-always@p
+ vgays.com
+DTSTAMP:20270101T094720Z
+DTSTART:20270103T000000Z
+SUMMARY:2027 Dream Big\, Shine Bright\, Love Always
+LOCATION:Black Mirror\, Naranjo 129 (esquina con Aquiles Serdán)\, Puerto 
+ Vallarta
+DESCRIPTION:Marie Michele Oaks comparte canciones e historias con Roberto R
+ oy y Bautis Gold como invitados\, por MX$400.\nhttps://pvgays.com/es/?e=1k
+ 4g111&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=1k4g111&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-02-23-00-industry-night-club-pv-industry-new-years-celebration-
- festival-puerto-val@pvgays.com
-DTSTAMP:20261231T054015Z
-DTSTART:20270103T050000Z
-SUMMARY:Red Room en Industry
-LOCATION:Industry Night Club PV\, Lázaro Cárdenas 258\, Puerto Vallarta
-DESCRIPTION:Sábado del festival de Año Nuevo de Industry\, con los DJs Al
- ex Acosta y Diego Alvarez.\nhttps://pvgays.com/es/?e=1crrczt&utm_source=ca
- lendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=1crrczt&utm_source=calendar&utm_medium=feed
+UID:2027-01-02-19-30-jardin-hotel-puerto-de-luna-movie-picnic-the-wild-robo
+ t@pvgays.com
+DTSTAMP:20270101T094720Z
+DTSTART:20270103T013000Z
+SUMMARY:Movie Picnic: The Wild Robot
+LOCATION:Jardín Hotel Puerto de Luna\, Blvd. Francisco Medina Ascencio 245
+ 0\, Puerto Vallarta
+DESCRIPTION:Robot salvaje en español\, al aire libre atrás del Food Park\
+ , por MX$70. También puedes llevar tus bebidas.\nhttps://pvgays.com/es/?e
+ =1u9ttmh&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=1u9ttmh&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-19-00-coco-cabaret-tina-burner-for-the-gays-an-honorable-dis
  charge@pvgays.com
-DTSTAMP:20261231T054015Z
+DTSTAMP:20270101T094720Z
 DTSTART:20270104T010000Z
 SUMMARY:Tina Burner\, For The Gays: An Honorable Discharge
 LOCATION:Coco Cabaret\, Francisco I. Madero #289 Col. Emiliano Zapata\, Pue
  rto Vallarta
-DESCRIPTION:Nuestro favorito del día. Noche de estreno: parodias en vivo\,
-  cambios de vestuario y mucho humor camp en Coco Cabaret.\nhttps://pvgays.
- com/es/?e=1tfl1z3&utm_source=calendar&utm_medium=feed
+DESCRIPTION:Nuestro favorito del día. Estreno de un show de comedia y drag
+  muy camp\, con parodias en vivo y cambios de vestuario\, MX$757.\nhttps:/
+ /pvgays.com/es/?e=1tfl1z3&utm_source=calendar&utm_medium=feed
 URL:https://pvgays.com/es/?e=1tfl1z3&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-03-17-00-act2pv-joni-leonard-and-neil-oh-canada@pvgays.com
-DTSTAMP:20261231T054015Z
-DTSTART:20270103T230000Z
-SUMMARY:Joni\, Leonard and Neil: Oh Canada!
-LOCATION:Act2PV\, Basilio Badillo\, Puerto Vallarta
-DESCRIPTION:El dúo canadiense FreePlay convierte a Joni\, Leonard y Neil e
- n a cappella con armonías en vivo con loop.\nhttps://pvgays.com/es/?e=11d
- w0xq&utm_source=calendar&utm_medium=feed
-URL:https://pvgays.com/es/?e=11dw0xq&utm_source=calendar&utm_medium=feed
+UID:2027-01-03-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto
+ -vallarta@pvgays.com
+DTSTAMP:20270101T094720Z
+DTSTART:20270103T180000Z
+SUMMARY:Fiesta en la alberca Chile
+LOCATION:Mantamar Beach Club\, Malecón 169\, Puerto Vallarta
+DESCRIPTION:La última fiesta del festival del club\, con los DJs Jair Sand
+ oval\, Jose Ruiz y Alex Ramos\, desde unos US$126.\nhttps://pvgays.com/es/
+ ?e=1qvdp07&utm_source=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=1qvdp07&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-03-23-00-industry-night-club-pv-industry-new-years-celebration-
- festival-puerto-val@pvgays.com
-DTSTAMP:20261231T054015Z
-DTSTART:20270104T050000Z
-SUMMARY:Fiesta de cierre de Año Nuevo en Industry
-LOCATION:Industry Night Club PV\, Lázaro Cárdenas 258\, Puerto Vallarta
-DESCRIPTION:La séptima y última noche del festival de Año Nuevo del club
- \, con DJ Jose Rendon.\nhttps://pvgays.com/es/?e=1eh8yko&utm_source=calend
- ar&utm_medium=feed
-URL:https://pvgays.com/es/?e=1eh8yko&utm_source=calendar&utm_medium=feed
+UID:2027-01-03-16-00-isla-cuale-music-in-the-park-with-luis-villanova@pvgay
+ s.com
+DTSTAMP:20270101T094720Z
+DTSTART:20270103T220000Z
+SUMMARY:Música en el parque con Luis Villanova
+LOCATION:Isla Cuale\, Isla Río Cuale\, Puerto Vallarta
+DESCRIPTION:Luis Villanova toca en el concierto dominical gratuito de The G
+ arden Club\, en la isla del río.\nhttps://pvgays.com/es/?e=2hr57h&utm_sou
+ rce=calendar&utm_medium=feed
+URL:https://pvgays.com/es/?e=2hr57h&utm_source=calendar&utm_medium=feed
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

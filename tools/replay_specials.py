@@ -48,10 +48,10 @@ def events_of(week, folder=None):
 
 
 def free(e, shown, specials, J, used=()):
-    """A special that could have had this place: its venue and show aren't on the list already."""
-    ids = PK.show_ids(shown + specials)
+    """A special that could have had this place: its venue and show aren't on the list already, and it isn't a second bar night or party."""
+    ids, full = PK.show_ids(shown + specials), any(map(PK.night, shown))
     venues, shows = {PK.venue_of(o) for o in shown}, {ids[o["id"]] for o in shown}
-    return [o for o in specials if PK.venue_of(o) not in venues and ids[o["id"]] not in shows
+    return [o for o in specials if PK.venue_of(o) not in venues and ids[o["id"]] not in shows and not (full and PK.night(o))
             and not any(SP.same(SP.key(o["title"], o["venue"]), k) for k in used)]
 
 

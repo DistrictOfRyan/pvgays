@@ -109,6 +109,14 @@ def t_tonight(b, base):
                         and (e.get("till") or WK.start_min(e["start_time"]) + 45) >= now]
                 ok((len(ids) >= 1 or (i == 6 and not left)) and not late and all(by[x]["date"] >= d for x in ids),
                    "%s %s %s: %d things still to come, none already over" % (lang, d, hh, len(ids)))
+                # one bar night or party at most while anything else is left (2027-01-01: the box had three, with a free game night to come)
+                bars = [x for x in ids if by[x].get("b") and by[x]["date"] == d]
+                rest = [e["title"] for e in left if not e.get("b") and e["venue"].lower() not in {by[x]["venue"].lower() for x in ids} and e["show"] not in {by[x]["show"] for x in ids}]
+                ok(len(bars) < 2 or not rest, "%s %s %s: %d bar nights or parties in the box%s" % (lang, d, hh, len(bars), ", and there was " + rest[0] if len(bars) > 1 and rest else ""))
+                five = {x["id"] for x in pg["CONFIG"]["specials"]}
+                sp = p.evaluate("() => [...document.querySelectorAll('#specials [data-sv]')].map(x => x.dataset.sv)")
+                twice = [by[x]["title"] for x in sp if by[x].get("b") and x not in five and any(y != x and by[y].get("b") and by[y]["date"] == by[x]["date"] for y in sp)]
+                ok(not twice, "%s %s %s: no stand-in is a day's second party%s" % (lang, d, hh, ": " + "; ".join(twice) if twice else ""))
                 if hh == "11:00":
                     # the week's specials come first since 2026-12-30, so the first screen must show one of them AND where tonight starts
                     first, head = p.evaluate("() => ['#specials .el li,#tonight .el li', '#tonight .tn-h'].map(s => document.querySelector(s).getBoundingClientRect().bottom)")
@@ -272,7 +280,28 @@ def t_lists(b, base):
         ctx.close()
 
 
-TESTS = {"lists": t_lists, "day": t_day, "tonight": t_tonight, "save": t_save, "share": t_share, "calendar": t_calendar, "spanish": t_spanish}
+def t_guides(b, base):
+    """A big week that is over leaves the home page's "Big weeks ahead", and its guide says so first (2027-01-01: New Year's Eve did neither)."""
+    import guides as G
+    ctx = b.new_context(viewport={"width": 390, "height": 844}, timezone_id="America/Chicago")
+    home = {lang: page_data(lang)["CONFIG"]["week_start"] for lang in PAGES}
+    for g in G.load():
+        end = dt.date.fromisoformat(G.span(g)[1])
+        for lang, path in PAGES.items():
+            at = lambda day, hh, where: (p := ctx.new_page(), p.clock.set_fixed_time(dt.datetime.fromisoformat("%sT%s:00-06:00" % (day, hh))), p.goto(base + where, wait_until="domcontentloaded"))[0]  # noqa: E731
+            for day, hh, want in ((end, "23:00", False), (end + dt.timedelta(days=1), "03:00", False), (end + dt.timedelta(days=1), "10:00", True)):
+                p = at(day, hh, "/" + G.L[lang]["base"] + g[lang]["slug"] + "/")
+                ok(p.locator("#over").is_visible() == want, "%s %s %s %s: the guide %s that it is over" % (lang, g["id"], day, hh, "says" if want else "doesn't say"))
+                p.close()
+            if home[lang] <= end.isoformat() and (end - dt.date.fromisoformat(home[lang])).days < 6:
+                for day, hh, n in ((end, "23:00", 1), (end + dt.timedelta(days=1), "10:00", 0)):
+                    p = at(day, hh, path)
+                    ok(p.locator('#bigweeks a[href*="%s"]' % g[lang]["slug"]).count() == n, "%s %s %s %s: %s on the home page's big weeks" % (lang, g["id"], day, hh, "still" if n else "no longer"))
+                    p.close()
+    ctx.close()
+
+
+TESTS = {"guides": t_guides, "lists": t_lists, "day": t_day, "tonight": t_tonight, "save": t_save, "share": t_share, "calendar": t_calendar, "spanish": t_spanish}
 
 if __name__ == "__main__":
     pick = [a for a in sys.argv[1:] if a in TESTS] or list(TESTS)

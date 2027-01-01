@@ -245,6 +245,19 @@ def listing(ev):
     return x
 
 
+def over_note(g, lang):
+    """Hidden until the week is over, then the first thing under the title: people still arrive from Google after New Year's Eve, and what they
+    need is tonight's list and the next week to plan for (2027-01-01). The visitor's own clock decides, Vallarta time, a night ends at 5 AM."""
+    root, name = "../" * L[lang]["root_rel"], lambda x: f'{x[lang]["h1"]} {x[lang]["h1em"]}'
+    after = sorted((x for x in load() if span(x)[0] > span(g)[1]), key=span)
+    nxt = f'<a href="{root}{L[lang]["base"]}{after[0][lang]["slug"]}/">{esc(name(after[0]))}</a>' if after else ""
+    tonight = f'<a href="{root}{"tonight/" if lang == "en" else "es/esta-noche/"}">{"what&#x27;s on tonight" if lang == "en" else "qué hay esta noche"}</a>'
+    say = (f'<b>{esc(name(g))} is over.</b> See {tonight}' + (f', or plan ahead for {nxt}.' if nxt else ".") if lang == "en" else
+           f'<b>{esc(name(g))} ya pasó.</b> Mira {tonight}' + (f' o prepárate para {nxt}.' if nxt else "."))
+    return (f'<div class="wrap" id="over" data-end="{span(g)[1]}" hidden><div class="callout"><p>{say}</p></div></div>'
+            "<script>(function(){var o=document.getElementById('over');if(new Date(Date.now()-5*36e5).toLocaleDateString('en-CA',{timeZone:'America/Mexico_City'})>o.dataset.end)o.hidden=false})()</script>")
+
+
 def guide_page(g, lang):
     G = g[lang]
     url, alt_en, alt_es = url_of(g, lang), url_of(g, "en"), url_of(g, "es")
@@ -277,7 +290,7 @@ def guide_page(g, lang):
     body = (topbar(lang, L["en"]["base"] + g["en"]["slug"] + "/", L["es"]["base"] + g["es"]["slug"] + "/")
             + f'<section class="hero"><div class="wrap"><p class="eyebrow">{esc(G["eyebrow"])}</p>'
               f'<h1>{esc(G["h1"])} <em>{esc(G["h1em"])}</em></h1><p class="lede">{inline(G["lede"])}</p>'
-              f'<p class="meta">{meta}</p></div></section>'
+              f'<p class="meta">{meta}</p></div></section>' + over_note(g, lang)
             + "<article>" + "".join(block_html(b) if b["type"] != "faq" else f'<h2>{L[lang]["faq"]}</h2>' + block_html(b) for b in G["blocks"])
             + f'<div class="src"><h3>{L[lang]["sources"]}</h3><ol>{srcs}</ol></div></article>' + footer(lang))
     return head(lang, G["title"], G["desc"], url, alt_en, alt_es, ld) + f"<body>{body}</body></html>"
@@ -311,9 +324,12 @@ def strip(lang):
 
 
 def span(g):
-    """(first day, last day) of the week a guide is about."""
-    d = g.get("dates") or {}
-    return (d.get("start") or min(e["start"] for e in g["events"])[:10], d.get("end") or max(e.get("end") or e["start"] for e in g["events"])[:10])
+    """(first day, last day) of the week a guide is about. A party that goes on until 4 AM ends the night before, so New Year's Eve is no
+    "big week ahead" on New Year's Day (2027-01-01)."""
+    d, dt = g.get("dates") or {}, __import__("datetime")
+    last = max(e.get("end") or e["start"] for e in g["events"])
+    return (d.get("start") or min(e["start"] for e in g["events"])[:10],
+            d.get("end") or (dt.date.fromisoformat(last[:10]) - dt.timedelta(days="00:00" <= last[11:16] < "06:00")).isoformat())
 
 
 def big_weeks(lang, start):

@@ -1,4 +1,4 @@
-# PV Gays master list (940 entries, built 2026-12-31)
+# PV Gays master list (938 entries, built 2027-01-01)
 
 ## Bars & clubs (121)
 
@@ -507,7 +507,7 @@
   - Own pages: https://www.instagram.com/eltastingroom.mx/
   - Sources: https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/ https://www.yumpu.com/en/document/view/71301796/fall-2026-issue-of-out-about-pv-magazine
 
-## Shows, cabaret & live music (51)
+## Shows, cabaret & live music (50)
 
 - **ABBA: Golden at The Palm Cabaret & Bar** (5/5) · Zona Romántica
   - When: Mondays 5pm
@@ -633,11 +633,6 @@
   - When: Tuesdays 7pm (Dec 2026 run; Fridays 9pm too)
   - Drag cabaret.
   - Sources: https://www.gayguidevallarta.com/calendar/shows
-- **The Tryst holiday programming (Christmas dinner, New Year's Eve with Countess Luann)** (5/5) · Zona Romántica
-  - When: Christmas dinner Dec 25, 2026, 8pm, $2,200 MXN per person. New Year's Eve: Countess Cabaret dinner-show with Luann de Lesseps, 8pm, $3,300 MXN per person, presented by MISTR; then the rooftop party from 9pm with DJ Mascfish, go-go dancers, fireworks and a midnight champagne toast, USD 100 including a USD 25 food and drink credit
-  - The Tryst hotel in the Zona Romántica hosts Christmas dinner and two New Year's Eve parties led by "Real Housewives" star Countess Luann: a dinner-show in The Courtyard and a rooftop party nine floors up. Dinners book on OpenTable; the rooftop party sells on Eventbrite.
-  - Own pages: https://trysthotels.com
-  - Sources: https://outandaboutpv.com/tryst-puerto-vallarta-plans-thanksgiving-christmas-and-new-years-eve-events/
 - **The Tryst rooftop pool party and drag brunch** (5/5) · Zona Romántica
   - When: Sunday Rooftop Beats pool party from 1pm; drag brunch seatings 11am and 1pm
   - Gay-oriented boutique hotel with a rooftop pool, Sunday drag brunch and pool party with go-go dancers and bay views.
@@ -3379,7 +3374,7 @@
   - Own pages: https://pvpetparade.com/
   - Sources: https://pvpetparade.com/
 
-## Pride, festivals & big weekends (48)
+## Pride, festivals & big weekends (47)
 
 - **Bahía de Banderas Pride (San Vicente, Nayarit)** (5/5, deep cut) · Parade starts at the entrance of San Vicente · Nuevo Vallarta & Flamingos
   - When: Saturday Jun 6, 2026 (fifth edition), parade 4pm
@@ -3488,10 +3483,6 @@
   - When: December 29, 2026 to January 3, 2027. The New Year's Eve party is 8pm to 3am.
   - Pool parties at Mantamar Beach Club, noon to 8pm most days, with the main party on New Year's Eve. Almar Resort is the host hotel.
   - Sources: https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723 https://www.gaytravel4u.com/event/mantamars-gay-new-years-eve-circuit-event/ https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://outandaboutpv.com/new-years-eve-2026-in-puerto-vallarta-complete-guide/
-- **New Year's Eve at Zona Romántica gay venues** (5/5) · Zona Romántica
-  - When: Thursday, December 31, 2026. Confirmed so far: The Tryst's Countess Cabaret dinner-show with Luann de Lesseps (8pm) and her rooftop party (9pm).
-  - December 31, 2026 in the Zona Romántica: Hedda Lettuce at Coco Cabaret, Casa Cúpula's banquet and fireworks party, The Tryst's dinner show and rooftop party, and Industry until 4am, with fireworks over Los Muertos and the Malecón. Our New Year's Eve guide has the times and prices.
-  - Sources: https://outandaboutpv.com/tryst-puerto-vallarta-plans-thanksgiving-christmas-and-new-years-eve-events/ https://outandaboutpv.com/new-years-eve-2026-in-puerto-vallarta-complete-guide/
 - **Nuestro Orgullo PV** (5/5, dormant)
   - When: Held during Pride week, debuted May 2021
   - Community-run cultural festival alongside Vallarta Pride with conferences, camps and yoga, tied to SETAC at launch.
