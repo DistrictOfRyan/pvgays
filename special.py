@@ -188,6 +188,9 @@ def outing(e) -> str:
     return "show" if c == "music" and not re.search(r"\bdj\b", t, re.I) else "bar"
 
 
+NIGHTLY = re.compile(r"(?i)\bnightly\b(?! themes?)|\bevery (?:single )?night\b|\btodas las noches\b|\bcada noche\b")
+
+
 def says_every(text, n) -> bool:
     """The listing's own words have it on this weekday every week: "every Thursday", "every Saturday and Sunday", "todos los jueves"."""
     for m in re.finditer(r"(?i)\b(?:every|each|cada|todos los)\s+(?:single\s+)?((?:%s)(?:\s*(?:,|and|&|y)\s*(?:%s))*)" % (_DAY, _DAY), text or ""):
@@ -385,6 +388,11 @@ class Judge:
         n, es = me.weekday(), lang != "en"
         day = ["lunes", "martes", "mi\u00e9rcoles", "jueves", "viernes", "s\u00e1bados", "domingos"][n] if es else DAYS[n].capitalize()
         days = self.days_a_week(e)
+        # "Nightly Drag Shows" was on our list for three nights of the week and read "Again January 2" (2027-01-01). The title's word is enough;
+        # the text's needs three nights in a row, because "Nightly drag show with comedy" plays on Tuesdays and Wednesdays
+        in_a_row = any({a + dt.timedelta(days=k) for k in (1, 2)} <= set(ds) for a in ds)
+        if NIGHTLY.search(e["title"]) or NIGHTLY.search(e.get("description") or "") and in_a_row:
+            days = 7
         if days >= 5:   # the big drag show at Blue Chairs (Thursday to Monday) said "Every night"
             late = (e.get("start_time") or "20:00") >= "17:00" or (e.get("start_time") or "") < "05:00"
             if days == 7:
@@ -510,6 +518,8 @@ def selftest():
              (["2027-01-07"], {"desc": "Bingo for a local charity, every Thursday at 2", "t": "14:00"}, "Every Thursday"),
              (["2027-01-09", "2027-01-10"], {"desc": "Mimosas every Saturday and Sunday", "at": 1, "t": "09:00"}, "Every Sunday"),
              (["2027-01-09", "2027-01-16"], {"desc": "Cada s\u00e1bado, show en vivo", "lang": "es"}, "Todos los s\u00e1bados"),
+             (full[4:], {"desc": "Nightly drag shows at the club"}, "Every night"), (full[4:], {"desc": "Drag todas las noches", "lang": "es"}, "Todas las noches"),
+             (["2027-01-05", "2027-01-06", "2027-01-12"], {"desc": "Nightly drag show with comedy"}, "Every Tuesday"),
              (["2027-01-10", "2027-03-14"], {"c": "music"}, "Again March 14"), (["2027-01-10", "2027-02-07", "2027-03-14"], {"c": "music"}, "Once a month"),
              (["2027-01-10", "2027-02-07", "2027-03-14"], {"c": "other", "lang": "es"}, "Una vez al mes")]
     bad += [(d, often(d, **o), w) for d, o, w in words if often(d, **o) != w]
