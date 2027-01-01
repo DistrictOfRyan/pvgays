@@ -241,7 +241,7 @@ h2 em{font:italic 600 1.1em/1 var(--serif);text-transform:none;color:var(--pink)
 .dpick h4{font:700 20px/1.25 var(--sans);color:var(--cream)}
 .dpick h4 a:hover{color:var(--pink)}
 
-.dpick p{font-size:15px;line-height:1.58;color:var(--ink)}
+.dpick p{font-size:15px;line-height:1.58;color:var(--ink)}.dpick p.hk{font-weight:700;color:var(--cream);line-height:1.4}
 .dpick .bot{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);margin-top:auto;padding-top:var(--s3);border-top:1px solid var(--line)}
 
 /* the agenda */
@@ -578,6 +578,8 @@ footer p.fine{color:var(--faint);font-size:14px;margin-top:var(--s5);max-width:6
 @media (max-width:640px){
   .hero-inner{padding-top:80px}.hero .eyebrow{font-size:11px;letter-spacing:.22em}.hero .wordmark{font-size:76px;margin:6px 0 4px}.hero .tagline{font-size:20px}
   #specials,#tonight,#fromfriend{margin-top:14px}#specials+#tonight{margin-top:10px}#tonight:empty{min-height:318px}.tn{padding:14px 14px 12px 16px}#specials .tn{padding-bottom:6px}.el li{grid-template-columns:48px 1fr 44px;gap:10px;padding:6px 0}
+  /* one line for "why · where": three wrapped ones pushed the Spanish "Hoy" off the first screen of January 4 (rehearsal, 2026-12-31) */
+  .el.sp li{grid-template-columns:52px minmax(0,1fr) 44px}.sp .tv{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}:lang(es) .sp .tv{font-size:12.2px}
   .ev:has(.th) .rt > .sv{grid-column:3;grid-row:2;justify-self:center;width:54px;height:44px;margin:-6px 0 -8px}
   .fc{padding:16px 18px}.toast{gap:6px;padding:10px 12px}.toast:has(.ax)>span{flex:1 0 100%;text-align:center}.toast .ax{padding:0 14px}
 }

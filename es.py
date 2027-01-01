@@ -513,7 +513,7 @@ def gloss_es(t, mid=False):
 
 
 TITLE_ES = {
-    "Drag Race season 19 premiere with Tella Novela": "Estreno de Drag Race, temporada 19, con Tella Novela",
+    "Drag Race season 19 premiere with Tella Novela": "Drag Race, temporada 19, con Tella Novela",
     "Miss Paco's Ranch XL 2027: first night": "Miss Paco's Ranch XL 2027: primera noche", "Miss Paco's Ranch XL 2027: second night": "Miss Paco's Ranch XL 2027: segunda noche",
     "Miss Paco's Ranch XL 2027: grand finale": "Miss Paco's Ranch XL 2027: gran final",
     "Yoga": "Clase de yoga", "Happy Hour": "Happy hour", "Four Hours of Happy": "Cuatro horas felices",
@@ -585,7 +585,8 @@ def build_page(c):
         T.want(eo.get(f), [eo.get("name"), eo.get("where")])
     for rows in (config.get("day_picks") or {}).values():
         for p in rows:
-            T.want(p.get("pitch"), [p.get("title")])
+            if not p.get("pitch_es"):  # an edited day brings its own Spanish (picks.edited)
+                T.want(p.get("pitch"), [p.get("title")])
     for p in config.get("deep_picks") or []:
         T.want(p.get("why"))
     for p in config.get("new_picks") or []:
@@ -671,7 +672,9 @@ def build_page(c):
     for rows in (cf_.get("day_picks") or {}).values():
         for p in rows:
             if p.get("pitch"):
-                p["pitch"] = tr(p["pitch"])
+                p["pitch"] = p.pop("pitch_es", None) or tr(p["pitch"])
+            if p.get("hook_es"):
+                p["hook"] = p.pop("hook_es")
             # a pick named for its activity reads in Spanish too ("Toy Drive at Apaches" -> "Colecta de juguetes en Apaches")
             p["title"] = title_es(p.get("title"), TT)  # the same Spanish title as its row below
     for m in (cf_.get("ahead") or {}).get("months") or []:  # the months ahead, titles in Spanish where they describe

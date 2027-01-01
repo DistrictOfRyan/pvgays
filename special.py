@@ -55,6 +55,10 @@ _DAY = r"(?:mon|tues|wednes|thurs|fri|satur|sun)days?|lunes|martes|mi[e\u00e9]rc
 REPEATS = re.compile(r"(?i)\b(?:every|each|cada|todos los|todas las)\s+(?:single\s+)?(?:week|night|day|evening|d[i\u00ed]as?|noches?|%s)\b|\b(?:nightly|weekly|semanal|cada semana)\b|"
                      r"\b(?:mon|tues|wednes|thurs|fri|satur|sun)days\b" % _DAY)
 MONTHLY = re.compile(r"(?i)\b(?:monthly|once a month|mensual|(?:first|second|third|fourth|last) (?:mon|tues|wednes|thurs|fri|satur|sun)day of (?:the|every|each) month)\b")
+# "Starting on January 8th": the organizer's own words for a first night, where no theatre calendar shows one (2026-12-31).
+STARTS = re.compile(r"(?i)(?<!doors )\b(?:start(?:s|ing)?|begin(?:s|ning)?|premier(?:es?|ing)|debut(?:s|ing)?|opens?|opening|estreno|a partir|inicia|comienza)\b"
+                    r"(?:[\s:,|\u2013-]|\b(?:on|this|the|night|el|del|de|%s)\b)*\b" % _DAY +
+                    r"(?:(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b|(\d{1,2})\s+de\s+(ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)[a-z]*)")
 # A price or a plate is not a night out, whatever category a listing files it under ("$5 Wings", "Free Tequila Shot").
 DEAL = re.compile(r"(?i)^\W*(?:\$\d|free\b(?!.*\b(?:show|concert|party)\b)|\d ?x ?\d|\d-for-\d|happy hour)|\b(?:wings|tequila shots?|drink specials?|special treats|open bar)\s*$|^(?!.*\bdrag\b).*\b(?:brunch|dinner|banquet|lunch|breakfast)\b")
 RUN = {"one night": "special", "opening night": "special", "last night": "special", "opening week": "limited", "last week": "limited",
@@ -63,6 +67,8 @@ RUN = {"one night": "special", "opening night": "special", "last night": "specia
 ALIAS = [(re.compile(r"\bgo ?gos?\b"), "gogo"), (re.compile(r"\bd[i\u00ed]selo a la drag\b"), "tell it to the drag")]
 STOP = set("the a an at in of and with by to for on night nights show shows live de del la el los las y pv puerto vallarta gay "
            "starring star tribute world famous presents featuring".split())
+MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+DIAS = ["lunes", "martes", "mi\u00e9rcoles", "jueves", "viernes", "s\u00e1bado", "domingo"]
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 MON = {m[:3].lower(): i + 1 for i, m in enumerate(WEEK.MONTHS)}
 
@@ -160,22 +166,45 @@ def bar_venues():
 
 # What sort of evening it is (2026-12-31, the owner: "it looks like we're still just posting bar events").
 THEATER = re.compile(r"act2|palm cabaret|coco cabaret|tryst|teatro|vidanta|black mirror|incanto", re.I)
-NOT_A_BAR_NIGHT = re.compile(r"dungeons|\bdnd\b|board games?|juegos de mesa|pickleball|movie|cine\b|film|chess|ajedrez|garden club|whale|ballena|market|mercado|art ?walk", re.I)
+NOT_A_BAR_NIGHT = re.compile(r"dungeons|\bdnd\b|board ?games?|juegos de mesa|pickleball|movie|cine\b|film|chess|ajedrez|garden club|whale|ballena|market|mercado|art ?walk|gay\+? mixer|rosca", re.I)
+WOMEN_MEET = re.compile(r"(?:queer women|mujeres queer|lesbian\w*).{0,200}?(?:\bmeet|mingle|conoc)", re.I | re.S)   # a gathering, like the Gay+ mixer
+CABARETS = re.compile(r"act2|palm cabaret|coco cabaret|nacho daddy", re.I)   # ticketed shows whatever a listing files them under
 POOLSIDE = re.compile(r"pool|beach|mantamar|mangos|la palapa|alberca|playa", re.I)
 
 
 def outing(e) -> str:
     """bar: a bar or club night. party: DJs by a pool or on a beach. show: cabaret, concert, theater. out: everything else."""
     c, t = e["category"], f"{e['title']} {e['venue']}"
-    if NOT_A_BAR_NIGHT.search(e["title"]) or c in ("classes", "fitness", "tour", "food", "community", "charity", "trans") or "jet's" in t.lower():
+    if NOT_A_BAR_NIGHT.search(e["title"]) or WOMEN_MEET.search(e.get("description") or "") or c in ("classes", "fitness", "tour", "food", "community", "charity", "trans") or "jet's" in t.lower():
         return "out"
-    if c == "pool" or c in ("party", "bear", "holiday") and POOLSIDE.search(t):
+    if c == "pool" or re.search(r"pool party", e["title"], re.I) or c in ("party", "bear", "holiday") and POOLSIDE.search(t):
         return "party"
-    if c == "cabaret" or c in ("drag", "arts", "music") and THEATER.search(e["venue"]):
+    if c == "cabaret" or c in ("drag", "arts", "music") and THEATER.search(e["venue"]) or CABARETS.search(e["venue"]) and not re.search(r"\bdj\b", t, re.I):
         return "show"
+    if c in ("music", "drag", "holiday") and re.search(r"\b(bash|rave|dance party|after ?party)\b", e["title"], re.I):
+        return "party"   # a singer opens the 80s Bash, and then two DJs have it (2026-12-31)
     if c == "arts" or c == "music" and re.search(r"isla cuale|botanical|malecon|centro|parque|plaza", e["venue"], re.I):
         return "out"
     return "show" if c == "music" and not re.search(r"\bdj\b", t, re.I) else "bar"
+
+
+def says_every(text, n) -> bool:
+    """The listing's own words have it on this weekday every week: "every Thursday", "every Saturday and Sunday", "todos los jueves"."""
+    for m in re.finditer(r"(?i)\b(?:every|each|cada|todos los)\s+(?:single\s+)?((?:%s)(?:\s*(?:,|and|&|y)\s*(?:%s))*)" % (_DAY, _DAY), text or ""):
+        days = fold(m.group(1)).split()
+        if any(d.startswith((DAYS[n], fold(DIAS[n]))) for d in days):
+            return True
+    return False
+
+
+def starts(text, date) -> str:
+    """The listing's own words when they say that this date is the first one, or ""."""
+    me = dt.date.fromisoformat(date)
+    for m in STARTS.finditer(text or ""):
+        mon = (MON.get(m[1].lower()) if m[1] else next(i + 1 for i, x in enumerate(MESES) if x.startswith(m[4].lower())))
+        if (mon, int(m[2] or m[3])) == (me.month, me.day):
+            return m.group(0)
+    return ""
 
 
 class Judge:
@@ -253,6 +282,9 @@ class Judge:
         weeks = {monday(d) for d in ds}
         src = " ".join(e.get("sources") or [])
         says = "%s. %s" % (e["title"], e.get("description") or "")
+        first = starts(says, e["date"]) if len(ds) > 1 and ds[0] == e["date"] else ""
+        if first:
+            return once, "first night: its own listing says %r" % first
         if MONTHLY.search(says):
             return "special bar night" if bar else "limited", "its own listing says once a month"
         if REPEATS.search(says) and not FESTIVAL.search(e["title"]):
@@ -274,6 +306,10 @@ class Judge:
             return "unproven", "not on our list in any other week, and no season calendar covers it"
         if len(weeks) <= 3 and STAGE_SOURCES.search(src):
             return "limited", "%d dates: %s" % (len(ds), ", ".join(ds[:4]))
+        days = [dt.date.fromisoformat(d) for d in ds]
+        far = [(b - a).days for a, b in zip(days, days[1:])]
+        if far and min(far) >= 21:   # three or more weeks between any two dates: not a weekly night, whatever else it is (2026-12-31)
+            return ("special bar night" if bar else "limited"), "%s: %s" % ("once a month" if len(far) >= 2 and max(far) <= 42 else "weeks apart", ", ".join(ds[:4]))
         return weekly, "in %d weeks of the calendars we read" % len(weeks)
 
     def checked(self, e):
@@ -300,6 +336,8 @@ class Judge:
         c = self.checked(e)
         if c and c.get("tag"):
             return c["tag"][0 if lang == "en" else 1]
+        if why.startswith("first night"):
+            return "First night" if lang == "en" else "Primera noche"
         if "once a month" in why:
             return "Once a month" if lang == "en" else "Una vez al mes"
         if re.match(r"a festival, \d", why):
@@ -326,18 +364,46 @@ class Judge:
         if t == 2 or self.moves(e):
             return self.tag(e, lang)
         if t == 1:
-            return ""
-        return self.usual(e, lang) or ("Regular night" if lang == "en" else "Noche fija")
+            why = self.judge(e)[1]
+            return self.tag(e, lang) if why.startswith(("first night", "once a month")) else self.usual(e, lang) if why.startswith("weeks apart") else ""
+        late = (e.get("start_time") or "20:00") >= "17:00" or (e.get("start_time") or "") < "05:00"
+        return self.usual(e, lang) or (("Regular night" if late else "On most weeks") if lang == "en" else ("Noche fija" if late else "Casi cada semana"))
+
+    def days_a_week(self, e) -> int:
+        """On how many days of one and the same week it is on, in the fullest week we know."""
+        weeks = {}
+        for d in set(self.dates(e)) | set(self.runs.dates(e["title"], e["venue"], e["date"])):
+            weeks.setdefault(monday(d), set()).add(d)
+        return max(len(x) for x in weeks.values())
 
     def usual(self, e, lang="en"):
-        """For a night that repeats: "Every Friday" or "Every night", from the dates we have seen, or ""."""
-        wd = [dt.date.fromisoformat(d).weekday() for d in sorted(set(self.dates(e)) | set(self.runs.dates(e["title"], e["venue"], e["date"])))]
-        if len(set(wd)) >= 5:
-            return "Every night" if lang == "en" else "Todas las noches"
-        n = dt.date.fromisoformat(e["date"]).weekday()
-        if wd.count(n) < 2 and not e.get("regular"):  # "regular": the venue's own schedule has it on this weekday every week
+        """For a night that repeats: "Every Friday", "Every other Friday", "Every night" or "Again February 4", from the dates we know, or "".
+        Two Fridays on a calendar used to be enough for "Every Friday", so on 2026-12-31 eighteen shows of one week said it that play every
+        other week or once a month: the Tina tribute on January 5, 19 and February 2 was "Every Tuesday"."""
+        me = dt.date.fromisoformat(e["date"])
+        ds = sorted({dt.date.fromisoformat(d) for d in set(self.dates(e)) | set(self.runs.dates(e["title"], e["venue"], e["date"]))})
+        n, es = me.weekday(), lang != "en"
+        day = ["lunes", "martes", "mi\u00e9rcoles", "jueves", "viernes", "s\u00e1bados", "domingos"][n] if es else DAYS[n].capitalize()
+        days = self.days_a_week(e)
+        if days >= 5:   # the big drag show at Blue Chairs (Thursday to Monday) said "Every night"
+            late = (e.get("start_time") or "20:00") >= "17:00" or (e.get("start_time") or "") < "05:00"
+            if days == 7:
+                return ("Todas las noches" if late else "Todos los d\u00edas") if es else ("Every night" if late else "Every day")
+            return ("%s %s a la semana" % ({5: "Cinco", 6: "Seis"}[days], "noches" if late else "d\u00edas") if es
+                    else "%s %s a week" % ({5: "Five", 6: "Six"}[days], "nights" if late else "days"))
+        every = "Todos los " + day if es else "Every " + day
+        if e.get("regular") or says_every("%s. %s" % (e["title"], e.get("description") or ""), n):  # the venue's own schedule, or its own words
+            return every
+        near = [d for d in ds if d.weekday() == n and -42 <= (d - me).days <= 56]
+        gaps = [(b - a).days for a, b in zip(near, near[1:])]
+        if gaps and 2 * gaps.count(7) >= len(gaps):   # a calendar may miss a week; half of them a week apart is a weekly night
+            return every
+        if len(gaps) >= 2 and 2 * gaps.count(14) > len(gaps):
+            return "Cada dos " + day if es else "Every other " + day
+        after = next((d for d in ds if d > me), None)
+        if not after:
             return ""
-        return "Every " + DAYS[n].capitalize() if lang == "en" else "Todos los " + ["lunes", "martes", "mi\u00e9rcoles", "jueves", "viernes", "s\u00e1bados", "domingos"][n]
+        return "Otra vez el %d de %s" % (after.day, MESES[after.month - 1]) if es else "Again %s %d" % (WEEK.MONTHS[after.month - 1], after.day)
 
 
 def events_now():
@@ -417,9 +483,39 @@ def selftest():
     got2 = [(j.judge(e)[0], j.headline(e), j.tag(e)) for e in fest[6:]]
     want2 = [("limited", True, "7 days only"), ("weekly", True, ""), ("unproven", False, ""), ("limited", True, "New place this week"), ("unproven", False, ""), ("special", True, "One night only")]
     bad += [(e["title"], g, w) for e, g, w in zip(fest[6:], got2, want2) if g != w]
+    # which kind of outing each is: at most one bar night among a day's three only works when a theater isn't filed as a bar (2026-12-31)
+    kinds = [("Stayin Alive", "Act2PV", "party", "show"), ("Drama Queen", "Nacho Daddy", "arts", "show"), ("Sunday Pool Party", "The Tryst Rooftop Bar", "drag", "party"),
+             ("Boardgame Club Adrian", "Playroom PV", "games", "out"), ("Rhythm on the Rocks Line Dance", "Vallarta Gay + Community Center", "classes", "out"),
+             ("Bodies", "Coco Cabaret", "cabaret", "show"), ("Kings Fun Friday", "Pool Club", "party", "party"), ("DJ Night", "Act2PV", "party", "bar"),
+             ("Bear Happy Hour", "Mr. Flamingo", "bear", "bar"), ("Gay+ Mixer", "Lalo's Bar", "party", "out"), ("80s Bash 2027 Puerto Vallarta Edition", "Sanctuary PV", "music", "party"),
+             ("Jazz Under the Stars", "Sanctuary PV", "music", "show")]
+    bad += [(t, outing(ev(t, v, "2027-01-10", c)), w) for t, v, c, w in kinds if outing(ev(t, v, "2027-01-10", c)) != w]
+    her = ev("Her Night Out", "Black Mirror", "2027-01-10", "music", desc="Queer Women at Black Mirror. Cocktails and music in a welcoming space where queer women can meet, mingle, and be themselves.")
+    bad += [("Her Night Out", outing(her), "out")] if outing(her) != "out" else []
+    # how often it is on, in words a reader can hold us to (2026-12-31: eighteen shows a week said "Every Tuesday" and weren't)
+    none = RUNS.Runs({"shows": []})
+    def often(days, at=0, lang="en", **more):
+        rows = [dict(ev("Some Show", "Somewhere", d, more.get("c", "cabaret"), desc=more.get("desc", "")), start_time=more.get("t", "20:00"), regular=more.get("regular", False)) for d in days]
+        return Judge(rows, runs=none, seen=[], ahead=[], season=[], checks=[], bars=set()).label(rows[at], lang)
+    full = ["2027-01-%02d" % d for d in range(4, 11)]
+    words = [(["2027-01-05", "2027-01-19", "2027-02-02"], {}, "Every other Tuesday"), (["2027-01-09", "2027-01-23", "2027-02-06"], {"lang": "es"}, "Cada dos s\u00e1bados"),
+             (["2026-12-06", "2027-01-08", "2027-02-05", "2027-02-25", "2027-03-05"], {"at": 1}, "Again February 5"), (["2026-12-06", "2027-01-08", "2027-02-05", "2027-02-25"], {"at": 1, "lang": "es"}, "Otra vez el 5 de febrero"),
+             (["2027-01-08", "2027-01-15", "2027-01-22", "2027-02-05"], {}, "Every Friday"), (full, {}, "Every night"), (full, {"t": "11:00"}, "Every day"),
+             (full[:5], {}, "Five nights a week"), (full[:6], {"t": "10:00", "lang": "es"}, "Seis d\u00edas a la semana"),
+             (["2027-01-04", "2027-01-06", "2027-01-09", "2027-01-12", "2027-01-15"], {"regular": True}, "Every Monday"),
+             (["2027-01-08", "2027-01-22", "2027-02-05"], {"desc": "Evenings of sass! Starting on January 8th | 5:00 pm"}, "First night"),
+             (["2027-01-08", "2027-01-22", "2027-02-05"], {"desc": "Evenings of sass! Starting on January 8th | 5:00 pm", "at": 1}, "Every other Friday"),
+             (["2027-01-08", "2027-01-22", "2027-02-05"], {"desc": "Una noche con ella. A partir del 8 de enero", "lang": "es"}, "Primera noche"),
+             (["2027-01-08", "2027-01-22", "2027-02-05"], {"desc": "Doors open 8 pm, January 8 is sold out", "c": "music"}, "Every other Friday"),
+             (["2027-01-07"], {"desc": "Bingo for a local charity, every Thursday at 2", "t": "14:00"}, "Every Thursday"),
+             (["2027-01-09", "2027-01-10"], {"desc": "Mimosas every Saturday and Sunday", "at": 1, "t": "09:00"}, "Every Sunday"),
+             (["2027-01-09", "2027-01-16"], {"desc": "Cada s\u00e1bado, show en vivo", "lang": "es"}, "Todos los s\u00e1bados"),
+             (["2027-01-10", "2027-03-14"], {"c": "music"}, "Again March 14"), (["2027-01-10", "2027-02-07", "2027-03-14"], {"c": "music"}, "Once a month"),
+             (["2027-01-10", "2027-02-07", "2027-03-14"], {"c": "other", "lang": "es"}, "Una vez al mes")]
+    bad += [(d, often(d, **o), w) for d, o, w in words if often(d, **o) != w]
     for b in bad:
         print("WRONG", b)
-    n = len(want) + len(want2) + 6
+    n = len(want) + len(want2) + len(kinds) + len(words) + 7
     print("special selftest: %d of %d right" % (n - len(bad), n))
     return 1 if bad else 0
 
@@ -440,7 +536,27 @@ def main():
         for e in sorted((e for e in ev if e["date"] == d and j.headline(e) and not j.judge(e)[0].startswith("weekly")), key=lambda e: (-j.order(e), -e["score"])):
             k, why = j.judge(e)
             print("  %-17s %-8s %s | %s | %s" % (k, e["time_label"], e["title"][:70], e["venue"], why))
+    new = maybe_new(ev, j)
+    print("May open this week: on none of our lists before, with more dates ahead. Read each one's page; when it says so, add a row to"
+          " data/special_checks.json with the tag First night and that page as evidence:" if new else "No show turns up for the first time this week.")
+    for e, ds in new:
+        print("  %s %s | %s | then %s | %s" % (e["date"], e["title"][:70], e["venue"], ", ".join(ds[1:4]), " ".join((e.get("sources") or [])[:2])))
     return 0
+
+
+def maybe_new(ev, j) -> list:
+    """Shows that turn up for the first time this week and have more dates ahead, where no theatre calendar tells us. The owner wants a brand-new
+    show in its first weekend, and a lounge's new show was filed as "weekly" and never seen by anyone (2026-12-31: twelve in one week)."""
+    out, had = [], set()
+    for e in sorted(ev, key=lambda e: (e["date"], e.get("start_time") or "")):
+        ds, k = j.dates(e), (e["title"], e["venue"])
+        if k in had or len(ds) < 2 or ds[0] != e["date"] or e.get("regular") or e.get("service") or j.checked(e) or j.runs.moment(*k, e["date"]):
+            continue
+        if outing(e) == "show" or e["category"] in STAGE | {"food", "party"}:
+            had.add(k)
+            if (dt.date.fromisoformat(ds[-1]) - dt.date.fromisoformat(ds[0])).days >= 7:
+                out.append((e, ds))
+    return out
 
 
 if __name__ == "__main__":

@@ -32,6 +32,8 @@ if not PFILE:
 # (id, display title or None, venue line or None, pitch, top pick)
 PICKS = {d: [(p["id"], p.get("title"), p.get("venue"), p["pitch"], bool(p.get("top"))) for p in rows]
          for d, rows in PFILE["days"].items()}
+# the edited day's headline and its Spanish, by event (picks.edited)
+EDIT = {p["id"]: p for rows in PFILE["days"].values() for p in rows if p.get("hook")}
 
 # plain words that read as a ladder without a key, the same as the site (2026-12-11: "Bien queer" and "Abierto" needed one)
 TIERS = ([(5, "Totalmente gay"), (4, "Mayoría queer"), (3, "Amigable LGBT+"), (2, "Público mixto"), (1, "No es queer")]
@@ -134,7 +136,14 @@ def papel(seed, day=None):
 SKY = open(os.path.join(HERE, "docs", "skyline.svg"), encoding="utf-8").read().replace('class="pv-skyline"', 'class="sky"')
 
 
+def hook_of(e):
+    x = EDIT.get(e["id"]) or {}
+    return x.get("hook_es" if ES else "hook") or ""
+
+
 def ev_block(e, title, venue, pitch, top):
+    """With a headline the reason to go is the big type and the event's name stands under it (2026-12-31, the owner: "very dry and boring")."""
+    hook = hook_of(e)
     price = tr(e["price"] or "")
     m = WK.clock(e["time_label"])
     tl_html = f'<b>{m[0]}</b><small>{m[1].upper()}</small>' if m else esc(e["time_label"])
@@ -142,7 +151,7 @@ def ev_block(e, title, venue, pitch, top):
     why = JUDGE.label(e, LANG)
     return (f'<article class="ev{" top" if top else ""}" data-id="{esc(e["id"])}">'
             f'{"<span class=tag>%s</span>" % L("top") if top else ""}'
-            f'<div class="tm">{tl_html}</div><div class="bd">{f"<div class=\'why w{JUDGE.tier(e)}\'>{esc(why)}</div>" if why else ""}<h3>{esc(title)}</h3>'
+            f'<div class="tm">{tl_html}</div><div class="bd">{f"<div class=\'why w{JUDGE.tier(e)}\'>{esc(why)}</div>" if why else ""}<h3>{esc(hook or title)}</h3>{f"<div class=nm>{esc(title)}</div>" if hook else ""}'
             f'<div class="where">{esc(v)}{(" · " + esc(price)) if price else ""}</div>'
             f'<p>{esc(pitch)}</p><div class="meta">{horses(e["score"])}<span class="src">{esc(host(best_source(e)))}</span></div></div></article>')
 
@@ -208,7 +217,8 @@ def build():
         TR.want(E.get("where"), [VENUE_FIX.get(eotw["venue"], eotw["venue"]), "Pez Luna", "La Vena"])
         for rows in PICKS.values():
             for pid, t_, v_, p_, top_ in rows:
-                TR.want(p_, [t_ or BY_ID[pid]["title"]])
+                if not EDIT.get(pid):  # an edited day brings its own Spanish
+                    TR.want(p_, [t_ or BY_ID[pid]["title"]])
                 TR.want(BY_ID[pid]["price"])
         TR.run()
         E["pitch"], E["where"] = tr(E.get("pitch")), tr(E.get("where"))
@@ -252,7 +262,7 @@ def build():
                      "why": [r[3] for r in best]})
     for i, d in enumerate(days):
         dt = date.fromisoformat(d)
-        rows = [(BY_ID[pid], ttl(t or BY_ID[pid]["title"]), v, tr(p), top) for pid, t, v, p, top in PICKS[d]]
+        rows = [(BY_ID[pid], ttl(t or BY_ID[pid]["title"]), v, (EDIT.get(pid) or {}).get("pitch_es") or tr(p) if ES else p, top) for pid, t, v, p, top in PICKS[d]]
         rows.sort(key=lambda r: WK.night_key(r[0]["start_time"]))  # time order; the box goes wherever the pick falls
         more = sum(1 for e in WEEK if e["date"] == d) - len(rows)
         cards.append(f'''<section class="card day" id="c{i + 1}">{papel(i + 1, date.fromisoformat(d))}
@@ -265,7 +275,7 @@ def build():
         manifest.append({"card": DOW[dt.weekday()].lower(), "date": d, "more": more,
                          "events": [r[0]["id"] for r in rows], "top": [r[0]["id"] for r in rows if r[4]][0],
                          "why": [JUDGE.label(r[0], LANG) for r in rows],
-                         "copy": [{"id": r[0]["id"], "title": r[1], "pitch": r[3]} for r in rows]})
+                         "copy": [{"id": r[0]["id"], "title": r[1], "pitch": (hook_of(r[0]) + " " + r[3]).strip(), "hook": hook_of(r[0])} for r in rows]})
     stats = json.load(open(os.path.join(HERE, "data", "week_stats.json"), encoding="utf-8"))
     dup = stats["merged_duplicates"]  # merge_week counts both kinds of duplicate
     cards.append(f'''<section class="card close" id="c8">{papel(8)}

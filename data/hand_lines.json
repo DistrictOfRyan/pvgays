@@ -220,10 +220,10 @@
   "title": "80s Bash 2027 Puerto Vallarta Edition",
   "venue": "Sanctuary PV",
   "date": "2027-01-08",
-  "en": "One night at Sanctuary for leg warmers and big hair: Tonny Kenneth sings at 7, two DJs from 8, costume contest.",
-  "es": "Una noche en Sanctuary de calentadores y pelo cardado: Tonny Kenneth a las 7, dos DJs desde las 8 y concurso de disfraces.",
-  "short": "One night: a singer, two DJs and a costume contest",
-  "short_es": "Una noche: cantante, dos DJs y concurso de disfraces",
+  "en": "One night at Sanctuary for leg warmers and big hair: Tonny Kenneth sings at 7, DJ Randall from 8, costume contest.",
+  "es": "Una noche en Sanctuary de calentadores y pelo cardado: Tonny Kenneth a las 7, DJ Randall desde las 8 y concurso de disfraces.",
+  "short": "One night: a singer, DJ Randall and a costume contest",
+  "short_es": "Una noche: cantante, DJ Randall y concurso de disfraces",
   "facts": "7pm with singer Tonny Kenneth, then nightclub takeover with DJ Randall and Bryan Do at 8pm; 80's costume contest; leg warmers, tease up your hair",
   "page": "https://www.eventbrite.com/e/80s-bash-2027-puerto-vallarta-edition-tickets-1998163251073",
   "checked": "2026-12-30",
@@ -433,6 +433,46 @@
   "es": "Paseo en lancha al atardecer para ver brillar el plancton. Todas las edades, 25 personas máximo.",
   "facts": "Sunset & Bioluminescence Plankton Tour. Public group tour, 2-3 hours, max 25 people, all ages. Public tour, everyone welcome. Check in at La Chachalaca (Francisca Rodriguez 136) 30 minutes before departure. 33-foot panga. This one is not a naked tour.",
   "page": "https://fareharbor.com/embeds/book/jetsprivateboattours/items/737838/calendar/",
+  "checked": "2026-12-31"
+ },
+ {
+  "title": "Movie Picnic",
+  "venue": "Jardín Hotel Puerto de Luna",
+  "en": "A film in a hotel garden, picnic style, every Thursday from November to May. Pets are welcome too.",
+  "es": "Una película en el jardín de un hotel, estilo picnic, cada jueves de noviembre a mayo. Con mascotas y todo.",
+  "facts": "Every Thursday evening from November to May in the Jardín de Luna, the garden of the Hotel Puerto de Luna in the North Hotel Zone; commercial films and box-office hits at a picnic-style cinema, with your favorite people and even your pets; Movie Picnic's twelfth season, 2026-2027; general admission 50 MXN",
+  "page": "https://www.gayguidevallarta.com/calendar/event/9888",
+  "checked": "2026-12-31"
+ },
+ {
+  "title": "Tummy Tuesday – Partida de Rosca",
+  "venue": "Playroom PV",
+  "en": "Tummy Tuesday is a partida de rosca: cut the sweet bread of Three Kings' Day, and whoever gets the figurine owes tamales.",
+  "es": "El Tummy Tuesday se vuelve partida de rosca. A quien le salga el muñeco, le tocan los tamales de la Candelaria.",
+  "facts": "On Playroom's own events calendar: Tummy Tuesday, Partida de Rosca. A partida de rosca is the cutting of the rosca de Reyes, the sweet ring bread of Three Kings' Day, January 6. In Mexico whoever gets the figurine (el muñeco) in their slice hosts the tamales on February 2, Día de la Candelaria",
+  "page": "https://www.playroompv.com/actividades",
+  "checked": "2026-12-31"
+ },
+ {
+  "title": "Evenings with Bea Arthur",
+  "venue": "La Catrina Cantina",
+  "en": "Beatrix Eglantine Aurthurson serves Golden Girls sass: wicked humor, songs and stories over dinner, every other Friday.",
+  "es": "Beatrix Eglantine Aurthurson trae el humor de The Golden Girls: anécdotas, canciones y cena, cada dos viernes, en inglés.",
+  "short": "Golden Girls sass, songs and stories over dinner",
+  "short_es": "Humor de The Golden Girls, canciones y cena, en inglés",
+  "facts": "Evenings with Bea Arthur, dinner show. Starting January 8th, every other Friday, 5:00 PM. Cover $300 MXN. Dinner, drinks, songs and stories. Presented in English. Featuring Beatrix Eglantine Aurthurson.",
+  "page": "https://showmepv.com/events/evenings-with-bea-arthur-dinner-show",
+  "checked": "2026-12-31"
+ },
+ {
+  "title": "Meet The Artist Night",
+  "venue": "Galleria Dante",
+  "en": "Free, no reservation: talk to the artists at a gay-owned gallery, with wine and tapas upstairs at Di Vino Dante.",
+  "es": "Gratis y sin reservación: platica con los artistas en una galería de dueños gay, con vino y tapas arriba.",
+  "short": "Talk to the artists, with wine and tapas upstairs",
+  "short_es": "Platica con los artistas, con vino y tapas arriba",
+  "facts": "Every other Friday, October 30, 2026 to April 16, 2027, 6:00 to 9:00 PM. Free, no reservation required. Wander the gallery and talk with the artists whose work is on the walls. Some nights an artist paints live. Upstairs, Di Vino Dante opens for the evening with wine and tapas, overlooking the sculpture garden below. Galleria Dante is described as gay-owned.",
+  "page": "https://gaypv.com/event-calendar/arts-culture/meet-the-artist-night-at-galleria-dante/",
   "checked": "2026-12-31"
  }
 ]

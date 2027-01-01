@@ -28,6 +28,9 @@ Rules a picks file must meet (check_cards.py enforces them):
     venue that day (special.py decides which is which; the lead since 2026-12-25, all three since 2026-12-30: "I want to
     highlight special events first and foremost as primary events, and then just fill in the gaps with any repeating events").
     `python picks.py --check` enforces it. A person can overrule it with "weekly_ok": "<reason>" on the pick.
+  * one of the three is not a bar night, a pool party or a stage show, when the day has such a thing: a market, a film in a garden, a boat, a
+    class, a concert in the park (2026-12-31: "it looks like we're still just posting bar events"). It may be a weekly one. "mix_ok":
+    "<reason>" on any of the day's picks overrules it.
 """
 import json
 import os
@@ -132,6 +135,14 @@ def blocked(e):
     return BL.blocked(e) or bool(SOLD_OUT.search("%s %s %s" % (e["title"], e.get("price") or "", e.get("note") or "")))
 
 
+def elsewhere(day, events, start=None, skip=()):
+    """The day's things that are neither nightlife nor a stage show, the one we have shown least first."""
+    past = past_picks(start or WEEK.week_start().isoformat())
+    ok = [e for e in events if e["date"] == day and SP.outing(e) == "out" and e["score"] >= 2 and e.get("start_time") and e.get("venue") and can_open(e) and not e.get("service")
+          and not e.get("projected") and not e.get("hh") and e["category"] != "trans" and not NEVER.search(e["title"] + " " + (e.get("description") or "")) and not blocked(e) and norm_title(e["title"]) not in skip]
+    return sorted(ok, key=lambda e: (shown(e, past), -e["score"], e["start_time"]))
+
+
 def past_tops(start):
     """Titles that led a day or a week in the last four picks files: those have had their turn."""
     out = set()
@@ -184,7 +195,7 @@ def grade(e, J):
 def every_night(e, J):
     """A thin day is filled with that weekday's own nights first: what is on every night can wait (2026-12-30, "Nightly local
     talent show" was a Monday pick). Twenty points, two steps of the score."""
-    return 20 if J.usual(e) == "Every night" else 0
+    return 20 if J.days_a_week(e) >= 5 else 0
 
 
 def weight(e, J, pick=0):
@@ -241,18 +252,21 @@ def last_date(e, J):
 def choose(pool, J, had=()):
     """Five from the candidates: a place not used yet comes first when it has something limited or rarer, so five openings at
     three theaters never crowd out a festival (2026-12-30, the week of January 4). Then the rarer one, a day not used yet, and
-    two from one venue at most unless nothing else is left. A last date is always in when there is one."""
+    two from one venue at most unless nothing else is left. A last date is always in when there is one. One bar night or party a
+    day at most, as in the day's three (the owner's yes, 2026-12-31): the week never announces two for one day."""
     out = []
+    night = lambda e: SP.outing(e) in ("bar", "party")
+    second = lambda e: night(e) and any(night(o) and o["date"] == e["date"] for o in out)
     at = lambda e: sum(venue_of(o) == venue_of(e) for o in out)
     fresh = lambda e: not any(SP.same(SP.key(e["title"], e["venue"]), SP.key(o["title"], o["venue"])) for o in out)
     back = lambda e: J.judge(e)[0] == "special" or not any(SP.same(SP.key(e["title"], e["venue"]), h) for h in had)  # last week's five come back only for an opening or a last date
     while len(out) < MOST_SPECIALS:
-        left = [e for e in pool if fresh(e) and back(e)]
+        left = [e for e in pool if fresh(e) and back(e) and not second(e)]
         left = [e for e in left if at(e) < PER_VENUE] or left
         if not left:
             break
         out.append(min(left, key=lambda e: (at(e) > 0 or J.order(e) < SP.ORDER["limited"], -J.order(e), at(e) + any(o["date"] == e["date"] for o in out), pool.index(e))))
-    ends = [e for e in pool if last_date(e, J) and fresh(e)]
+    ends = [e for e in pool if last_date(e, J) and fresh(e) and not second(e)]
     if ends and len(out) == MOST_SPECIALS and not any(last_date(o, J) for o in out):
         e = ends[0]
         same = [o for o in out if venue_of(o) == venue_of(e)]
@@ -388,8 +402,13 @@ def check(start=None, today=None):
         mine = [(x, events[x["id"]]) for x in rows if x["id"] in events]
         special = [x for x in events.values() if x["date"] == d and J.order(x) >= once and not NEVER.search(x["title"]) and not blocked(x)
                    and not any(dd != d and SP.same(k, SP.key(x["title"], x["venue"])) for dd, k in turn)]
+        out = [e for _, e in mine if SP.outing(e) == "out"]
+        if start >= "2027-01-04" and mine and not out and not any(x.get("mix_ok") for x, _ in mine):
+            could = elsewhere(d, events.values(), start, {norm_title(events[x["id"]]["title"]) for dd, r in p["days"].items() if dd != d for x in r if x["id"] in events})
+            if could:
+                bad.append("%s is all bars and stages, and there is %s" % (d, "; ".join("%s at %s" % (o["title"], o["venue"]) for o in could[:3])))
         for x, e in mine:
-            if x.get("weekly_ok"):
+            if x.get("weekly_ok") or (len(out) == 1 and e is out[0] and not x.get("top")):   # the one thing away from the stages may be a weekly one
                 continue
             if between(e, J):
                 bad.append("%s picks %r in the middle of its run: a long run shows in its first and last week only" % (d, x["title"]))
@@ -411,6 +430,48 @@ def check(start=None, today=None):
     if e and not w.get("weekly_ok") and J.order(e) < good and any(J.order(x) >= good for x in events.values()):
         bad.append("event of the week %r is %s" % (w["title"], J.judge(e)[1]))
     return bad
+
+
+WEAK = re.compile(r"(?i)\b(vibes?|unforgettable|don'?t miss|must[- ]see|get ready|something for everyone|inolvidable|imperdible|no te lo pierdas)\b")
+
+
+def plan_for(day, events, J, root=HERE):
+    """The edited day (data/daily/<date>.json) as three picks with headlines, or [] when there is none, it was never checked, or one of
+    the three can't be shown any more: then the drafted three stay. An editor outside this repo writes it (2026-12-31, the owner: "it looks
+    like we're still just posting bar events. The posts ... are very dry and boring"): three different kinds of outing, one bar night at most,
+    each with a headline that says why to go, in both languages, every claim held against the event's own page by a second reader. The cards,
+    the site and the daily stories read the same file."""
+    try:
+        plan = json.load(open(os.path.join(root, "data", "daily", day + ".json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    rows = plan.get("picks") or []
+    ok = lambda x: (x.get("id") in events and events[x["id"]]["date"] == day and not blocked(events[x["id"]])  # noqa: E731
+                    and all(x.get(k) and not WEAK.search(x[k]) for k in ("hook", "line", "hook_es", "line_es")))
+    if not plan.get("checked") or plan.get("date") != day or len(rows) != 3 or len({x.get("id") for x in rows}) != 3 or not all(map(ok, rows)):
+        return []
+    return rows
+
+
+def edited(p, events=None, J=None, root=HERE):
+    """Puts the edited days into a picks file, and says which days kept the drafted three. What the week's cover announces leads its day."""
+    events = {e["id"]: e for e in (SP.events_now() if events is None else events)}
+    J = J or SP.Judge(list(events.values()))
+    five = [x["id"] for x in (p.get("specials") or {}).get("items") or []]
+    import lines as LN
+    kept = []
+    for d, old in p["days"].items():
+        rows = plan_for(d, events, J, root)
+        missing = [i for i in five if i in events and events[i]["date"] == d and i not in {x["id"] for x in rows}]
+        if not rows or missing or any(x.get("by") == "hand" for x in old):
+            kept.append((d, "edited by hand" if any(x.get("by") == "hand" for x in old) else "no good plan" if not rows else "the plan leaves out " + ", ".join(events[i]["title"] for i in missing)))
+            continue
+        # the cover's specials lead, then what is on once or for a few dates, then the rest in the editor's order: --check asks the same of a lead
+        news = lambda x: J.order(events[x["id"]]) >= SP.ORDER["limited"]  # noqa: E731
+        rows = sorted(rows, key=lambda x: (five.index(x["id"]) if x["id"] in five else 9, not news(x), not news(x) and J.tier(events[x["id"]]) == 0))
+        p["days"][d] = [{"id": x["id"], "title": (LN.by_hand(events[x["id"]]) or {}).get("name") or x.get("name") or events[x["id"]]["title"], "venue": None, "hook": x["hook"], "hook_es": x["hook_es"],
+                         "pitch": x["line"], "pitch_es": x["line_es"], "top": i == 0, "rarity": ": ".join(J.judge(events[x["id"]])), "by": "editor"} for i, x in enumerate(rows)]
+    return kept
 
 
 def draft(start=None, events=None):
@@ -435,16 +496,22 @@ def draft(start=None, events=None):
     days, used = {}, set()
     for d in WEEK.window(start):
         day = sorted([e for e in events if e["date"] == d.isoformat() and (news(e) or filler(e))], key=turn, reverse=True)
-        chosen, venues = [], set()
-        for e in day:
-            v = e["venue"].lower()
-            if v in venues or rank(e, nights) < 0 or norm_title(e["title"]) in used or blocked(e) or between(e, J):
-                continue
-            chosen.append(e)
-            venues.add(v)
-            used.add(norm_title(e["title"]))
-            if len(chosen) == 3:
-                break
+        chosen, venues, party = [], set(), lambda e: SP.outing(e) in ("bar", "party")
+        for full in (False, True):   # one bar night or party a day at most (the owner's yes, 2026-12-31): a second one only fills a day that has nothing else
+            for e in day:
+                v = e["venue"].lower()
+                if len(chosen) == 3 or v in venues or rank(e, nights) < 0 or norm_title(e["title"]) in used or blocked(e) or between(e, J):
+                    continue
+                if party(e) and any(party(x) for x in chosen) and not full:
+                    continue
+                chosen.append(e)
+                venues.add(v)
+                used.add(norm_title(e["title"]))
+        if chosen and not any(SP.outing(e) == "out" for e in chosen):   # the day's third pick goes to something that is not a bar or a stage
+            other = [e for e in elsewhere(d.isoformat(), events, start, used) if e["venue"].lower() not in venues]
+            if other:
+                chosen = chosen[:2] + other[:1]
+                used.add(norm_title(other[0]["title"]))
         days[d.isoformat()] = chosen
     # the event of the week is the first of the week's five (2026-12-30: the cover said Raja and the home page said a folk duo's last date)
     lead = next((e for e, _ in specials({"week_start": start}, events, J)), None)
@@ -489,7 +556,10 @@ def selftest():
     at = [venue_of(by[i]) for i in five]
     item = lambda i, **k: dict({"id": i, "title": by[i]["title"], "short": "A fact.", "short_es": "Un dato."}, **k)
     said = lambda items, **k: block_problems({"week_start": "2027-01-04", "status": "final", "specials": dict({"items": items}, **k)}, by, J)
-    tests = [("five", len(five) == 5, five), ("last date in", "f" in five, five), ("no weekly, no mover, no long run in between", not {"m", "w", "h"} & set(five), five),
+    calm = type("J", (), {"judge": lambda s, e: ("special",), "order": lambda s, e: 9, "runs": type("R", (), {"moment": lambda s, *a: None})()})()
+    two = [ev("p", "DJ Friday", "Bar One", "2027-01-08", "party"), ev("q", "80s Bash", "Sanctuary PV", "2027-01-08", "music"), ev("r", "Bravo", "Act2PV", "2027-01-08"),
+           ev("s", "DJ Saturday", "Bar Two", "2027-01-09", "party")]
+    tests = [("one bar night or party a day", [e["id"] for e in choose(two, calm)] == ["p", "r", "s"], [e["id"] for e in choose(two, calm)]), ("five", len(five) == 5, five), ("last date in", "f" in five, five), ("no weekly, no mover, no long run in between", not {"m", "w", "h"} & set(five), five),
              ("two a venue at most", max(at.count(v) for v in at) <= 2, at), ("venues spread", len(set(at)) >= 4, at),
              ("labels", [J.label(by[i]) for i in ("a", "f", "w", "h", "m")] == ["Opening night", "Last date on sale", "Every Friday", "Every Friday", "New place this week"],
               [J.label(by[i]) for i in ("a", "f", "w", "h", "m")]),
@@ -501,7 +571,7 @@ def selftest():
              ("a weekly night fails", any("'Weekly Bingo'" in x for x in said([item("a"), item("d"), item("w")])), said([item("a"), item("d"), item("w")])),
              ("three from one venue fail", any("one venue" in x for x in said([item("a"), item("b"), item("c"), item("d")])), ""),
              ("a made-up hook fails", any("the hook says" in x for x in said([item("a"), item("d"), item("e")], hook=["Legend", "returns", "Friday"])), ""),
-             ("a weekly night before an every-night one", weight(by["w"], J) > weight(by["n"], J) and J.usual(by["n"]) == "Every night", (weight(by["w"], J), weight(by["n"], J), J.usual(by["n"]))),
+             ("a weekly night before an every-night one", weight(by["w"], J) > weight(by["n"], J) and J.days_a_week(by["n"]) >= 5, (weight(by["w"], J), weight(by["n"], J), J.usual(by["n"]))),
              ("a draft is not held to it", not block_problems({"week_start": "2027-01-04", "status": "draft", "specials": {"items": [item("a", short="")]}}, by, J), "")]
     for name, ok, got in tests:
         if not ok:
@@ -521,6 +591,16 @@ if __name__ == "__main__":
             print("WEEKLY LEAD", x)
         print("picks check %s: %d problems" % (WEEK.week_start(), len(problems)))
         sys.exit(1 if problems else 0)
+    if "--edited" in sys.argv:  # after the editor has written data/daily/<date>.json for the week
+        p = load()
+        if not p:
+            raise SystemExit("no picks file for %s: --draft first" % WEEK.week_start())
+        if p.get("status") == "final" and "--force" not in sys.argv:
+            raise SystemExit("the picks are final; pass --force to put the edited days in anyway")
+        kept = edited(p)
+        json.dump(p, open(path(), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("edited days: %d of %d%s" % (len(p["days"]) - len(kept), len(p["days"]), "".join("; %s: %s" % k for k in kept)))
+        sys.exit(0)
     if "--draft" in sys.argv:
         os.makedirs(DIR, exist_ok=True)
         p = path()

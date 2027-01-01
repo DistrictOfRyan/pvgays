@@ -472,6 +472,9 @@ def men_only_places():
     return _MO
 
 
+FOR_QUEER_WOMEN = re.compile(r"queer women|mujeres queer|lesbian (?:night|mixer|party|social)|noche (?:de )?l[eé]sbic|sapphic|women[- ]loving[- ]women", re.I)
+
+
 def queer_text(s):
     s2 = NOT_QUEER_EXCEPTION.sub("", s or "")
     return bool(QUEER.search(s2))
@@ -761,6 +764,9 @@ def main():
                     score, why = 2, "General listing with a queer angle in its text."
             elif queer_text(own_title):
                 score, why = max(vs, 5), "The event itself is queer by its own title."
+            elif FOR_QUEER_WOMEN.search(e.get("description", "")):
+                # "Her Night Out" at a mixed lounge was a two of five, though its own listing says who it's for (2026-12-31)
+                cat, score, why = "women", 5, "Its own listing says it's a night for queer women."
             elif em and em["score"] >= (m["score"] if m else 0):
                 score, why = em["score"], f"Matches a researched event in the directory: {em['name']}."
             elif m and m["how"] == "place":
@@ -878,7 +884,8 @@ def main():
                 hit["description"] = r["description"]
             if r["score"] > hit["score"]:  # the higher score keeps its own reason, or the tooltip explains a number it didn't give
                 hit["score"], hit["score_reason"] = r["score"], r["score_reason"]
-            if hit.get("category") in ("arts", "other") and r.get("category") not in ("arts", "other", None):
+            if hit.get("category") in ("arts", "other") and r.get("category") not in ("arts", "other", None) or hit.get("category") == "food" and r.get("category") in ("drag", "cabaret"):
+                # a dinner show is a show: "Evenings with Bea Arthur" was filed under food, so its first night could not lead anything (2026-12-31)
                 hit["category"] = r["category"]  # the drag listing says what the named show is
             hit["service"] = bool(hit.get("service") or r.get("service"))
             hit["regular"] = bool(hit.get("regular") or r.get("regular"))

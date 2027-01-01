@@ -69,6 +69,21 @@ def refresh_runs():
               os.path.join(LOG, "runs.log"))
 
 
+def edit_days():
+    """Which three lead each day, each with a headline that says why to go, in both languages (2026-12-31, the owner: "it looks like we're
+    still just posting bar events. The posts ... are very dry and boring"). The editor lives outside this repo and writes
+    data/daily/<date>.json, which the daily stories read too. Without it, or when it can't finish a day, the drafted three stay. Once a
+    person has called the picks final nothing here touches them."""
+    ed, p = os.path.join(HERE, "social", "editor.py"), os.path.join(HERE, "data", "picks", START + ".json")
+    if not os.path.exists(ed) or not os.path.exists(p) or json.load(open(p, encoding="utf-8")).get("status") == "final":
+        return {}
+    try:
+        run("editor", [ed, START], timeout=2400)
+    except subprocess.TimeoutExpired:
+        print("!!! THE EDITOR RAN OUT OF TIME: the days it did not reach keep the drafted three. See", os.path.join(LOG, "editor.log"))
+    return {"edited": run("edited", ["picks.py", "--edited"])}
+
+
 def main():
     print(f"PV Gays week {START} ({WK.label()})")
     results = {}
@@ -102,6 +117,7 @@ def main():
         return 3
     if not os.path.exists(os.path.join(HERE, "data", "picks", START + ".json")):
         results["picks"] = run("picks", ["picks.py", "--draft"])
+    results.update(edit_days())
     # who goes, the cost and when to show up on the regular nights: every source read again, and what it no longer says is taken off
     results["regular_nights"] = run("regular_nights", [os.path.join("tools", "check_regular_nights.py"), "--mark"])
     results["check_picks"] = run("check_picks", ["picks.py", "--check", "--start", START])  # no weekly show leads over a special

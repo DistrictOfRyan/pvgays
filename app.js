@@ -292,7 +292,7 @@
         return `<article class="dpick${p.top ? " top" : ""}">${p.top ? `<span class="tag">${t("Top pick", "El favorito")}</span>` : ""}
           <div class="hd">${timeBox(e.time_label)}<span class="n">${String(k + 1).padStart(2, "0")}</span></div>
           ${e.why ? `<div class="why w${e.tier}">${esc(e.why)}</div>` : ""}<h4><a href="${esc(link)}" target="_blank" rel="noopener">${titled(p.title || splitTitle(e.title, e.venue)[0])}</a>${e.men_only ? ` <span class="mo">${t("Men only", "Solo hombres")}</span>` : ""}</h4>
-          ${where ? `<div class="vn">${esc(where)}</div>` : ""}<p>${esc(p.pitch || brief(e.description, 200))}</p>
+          ${where ? `<div class="vn">${esc(where)}</div>` : ""}${p.hook ? `<p class="hk">${esc(p.hook)}</p>` : ""}<p>${esc(p.pitch || brief(e.description, 200))}</p>
           <div class="bot">${seahorses(e.score, e.score_reason)}${srcLinks([link], 1)}</div>
           <div class="axs">${svBtn(e.id, p.title || e.title)}<button type="button" class="ax" data-cal="${esc(e.id)}">${t("Calendar", "Calendario")}</button><button type="button" class="ax" data-sh="${esc(e.id)}">${t("Send to a friend", "Mandar a alguien")}</button></div></article>`;
       }).join("");

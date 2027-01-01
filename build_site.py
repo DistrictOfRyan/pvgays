@@ -640,7 +640,7 @@ def main():
         "today": TODAY.isoformat(),
         "specials": [{"id": e["id"], "t": x.get("title") or "", "v": x.get("venue") or ""} for e, x in PK.specials(PF, raw, judge) if e["id"] in wev],
         "specials_next": [e["id"] for e in PK.next_up(PK.specials(PF, raw, judge), raw, judge, WK.week_start().isoformat()) if e["id"] in wev],  # they step in as the five pass
-        "day_picks": {d: [{"id": p["id"], "title": accent(p.get("title") or ""), "pitch": p.get("pitch"), "top": bool(p.get("top"))} for p in rows]
+        "day_picks": {d: [{"id": p["id"], "title": accent(p.get("title") or ""), "pitch": p.get("pitch"), "top": bool(p.get("top")), **{k: p[k] for k in ("hook", "hook_es", "pitch_es") if p.get(k)}} for p in rows]
                       for d, rows in (PF.get("days") or {}).items()},
         "feed_names": {"gayguidevallarta.com": "GayGuide Vallarta", "gaypv.com": "GayPV", "showmepv.com": "ShowMe PV",
                        "eventbrite.com": "Eventbrite", "eventbrite.com.mx": "Eventbrite México",
