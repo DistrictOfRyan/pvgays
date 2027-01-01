@@ -34,11 +34,15 @@ T = {
                  "The site's lettering comes from Google Fonts, so Google sees your device ask for it.",
                  "Events you save stay in your own browser. They never reach us."]),
                ("email", "When you email us",
-                ["We read your email to find your events, put them up and answer you, and it stays in our mailbox. What goes on the site is the event: its name, date, place, price, link and flyer. Your own name and address don't."]),
+                ["Our software reads your email, with the help of AI, to find your events. We put them up and answer you, and your email stays in our mailbox. Brevo sends our answers.",
+                 "What goes on the site is the event: its name, date, place, price, link and flyer. Your own name and address don't."]),
                ("social", "On Facebook and Instagram",
-                ["Our posts go out through a small app of our own, PV Gays Auto Poster. It works only for our page and our Instagram account. You can't sign in to it, and it never posts as you.",
+                ["Our posts go out through a small app that only we use. You can't sign in to it, and it never posts as you.",
                  "Through it we see what every page owner sees: the likes, comments, shares and messages our own page gets. We count them. We don't keep lists of who liked what.",
                  "If you tag or mention @pvgayslife, we may share that photo or story to ours once, with your @name on it. A shared story is gone after 24 hours. We keep your @name, the caption and the date, so we don't share the same thing twice."]),
+               ("use", "Using this site",
+                ["It's free and you don't need an account. Dates, times and prices come from the venues' and organizers' own pages and from what people send us. They can change after we've read them, so look at the venue's page before you go.",
+                 "Event names, flyers and photos belong to the people who made them. If something of yours shouldn't be here, write to us and we'll take it down."]),
                ("delete", "Have something deleted",
                 ["Write to us and say what it is: an email you sent, a story or photo of yours, your @name. We delete it within 30 days. If you don't want to be shared again, say so and we won't.",
                  "Cookies you can delete yourself, in your browser's settings."])],
@@ -54,11 +58,15 @@ T = {
                  "La tipografía del sitio viene de Google Fonts, así que Google ve que tu aparato la pide.",
                  "Los eventos que guardas se quedan en tu propio navegador. Nunca nos llegan."]),
                ("email", "Cuando nos escribes",
-                ["Leemos tu correo para encontrar tus eventos, publicarlos y contestarte, y se queda en nuestro buzón. En el sitio sale el evento: nombre, fecha, lugar, precio, enlace y flyer. Tu nombre y tu correo no."]),
+                ["Nuestro programa lee tu correo, con ayuda de IA, para encontrar tus eventos. Los publicamos y te contestamos, y tu correo se queda en nuestro buzón. Brevo envía nuestras respuestas.",
+                 "En el sitio sale el evento: nombre, fecha, lugar, precio, enlace y flyer. Tu nombre y tu correo no."]),
                ("social", "En Facebook e Instagram",
-                ["Nuestras publicaciones salen con una pequeña app propia, PV Gays Auto Poster. Solo funciona con nuestra página y nuestra cuenta de Instagram. No puedes entrar con tu cuenta y nunca publica en tu nombre.",
+                ["Nuestras publicaciones salen con una pequeña app que solo usamos nosotros. No puedes entrar con tu cuenta y nunca publica en tu nombre.",
                  "Con ella vemos lo mismo que cualquier dueño de una página: los me gusta, comentarios, compartidos y mensajes que recibe la nuestra. Los contamos. No guardamos listas de a quién le gustó qué.",
                  "Si etiquetas o mencionas a @pvgayslife, podemos compartir esa foto o historia en la nuestra una vez, con tu @. Una historia compartida desaparece a las 24 horas. Guardamos tu @, el texto y la fecha para no compartir lo mismo dos veces."]),
+               ("use", "Al usar el sitio",
+                ["Es gratis y no necesitas cuenta. Las fechas, horas y precios salen de las páginas de los lugares y organizadores y de lo que nos manda la gente. Pueden cambiar después de que los leemos, así que revisa la página del lugar antes de ir.",
+                 "Los nombres, flyers y fotos de los eventos son de quienes los hicieron. Si algo tuyo no debería estar aquí, escríbenos y lo quitamos."]),
                ("delete", "Pide que borremos algo",
                 ["Escríbenos y dinos qué es: un correo que mandaste, una historia o foto tuya, tu @. Lo borramos en 30 días como máximo. Si no quieres que te volvamos a compartir, dilo y no lo hacemos.",
                  "Las cookies las puedes borrar tú, en los ajustes de tu navegador."])],
@@ -106,8 +114,8 @@ def check():
         with open(os.path.join(HERE, "docs", *PATHS[lang].strip("/").split("/"), "index.html"), encoding="utf-8") as f:
             h = f.read()
         say = lambda m: bad.append("/%s: %s" % (PATHS[lang], m))  # noqa: E731,B023
-        if "mailto:" + ADDRESS not in h or 'id="delete"' not in h or "Google Analytics" not in h or "PV Gays Auto Poster" not in h:
-            say("the address, the part on deleting, the visit counter or the app's name is missing")
+        if "mailto:" + ADDRESS not in h or 'id="delete"' not in h or 'id="use"' not in h or "Google Analytics" not in h or "Brevo" not in h:
+            say("the address, the part on deleting or on using the site, the visit counter or the mail service is missing")
         if "\u2014" in h or "\u2013" in h:
             say("a dash the house style leaves out")
         if not 70 <= len(T[lang]["desc"]) <= 165 or len(T[lang]["title"]) > 62:
