@@ -155,10 +155,10 @@
     "id": "2027-01-02-cc-slaughter-s-first-saturday-of-2027-drag-show-with-mia-starr",
     "title": "First Saturday of 2027 drag show with Mia Starr",
     "venue": null,
-    "hook": "A Drag Race queen, then you dance",
-    "hook_es": "Reina de Drag Race y luego a bailar",
-    "pitch": "Mia Starr from season 18 of RuPaul's Drag Race performs with local queens, then DJ Pavbloibarra takes the floor.",
-    "pitch_es": "Mia Starr, de la temporada 18 de RuPaul's Drag Race, con reinas locales; luego abre pista DJ Pavbloibarra.",
+    "hook": "A Drag Race queen worth staying up for",
+    "hook_es": "Por esta reina de Drag Race, desvélate",
+    "pitch": "Mia Starr from RuPaul's Drag Race season 18 joins local queens, then DJ Pavbloibarra opens the dance floor.",
+    "pitch_es": "Mia Starr, de la temporada 18 de RuPaul's Drag Race, con reinas locales; luego abre la pista DJ Pavbloibarra.",
     "top": true,
     "rarity": "special: one night: the bar's own poster is dated January 2, 2027",
     "by": "editor"
@@ -167,24 +167,24 @@
     "id": "2027-01-02-18-00-black-mirror-2027-dream-big-shine-bright-love-always",
     "title": "2027 Dream Big, Shine Bright, Love Always",
     "venue": null,
-    "hook": "Rather hear stories than shout over a DJ?",
-    "hook_es": "¿Más historias y menos gritos con DJ?",
-    "pitch": "Marie Michele Oaks shares songs and stories with special guests Roberto Roy and Bautis Gold, for $400 MXN.",
-    "pitch_es": "Marie Michele Oaks comparte canciones e historias con Roberto Roy y Bautis Gold como invitados, por $400 MXN.",
+    "hook": "Open the year with songs and stories",
+    "hook_es": "Estrena el año con canciones e historias",
+    "pitch": "Marie Michele Oaks leads an evening of music, with special guests Roberto Roy and Bautis Gold.",
+    "pitch_es": "Marie Michele Oaks encabeza una noche de música, con Roberto Roy y Bautis Gold como invitados especiales.",
     "top": false,
     "rarity": "unproven: not on our list in any other week, and no season calendar covers it",
     "by": "editor"
    },
    {
-    "id": "2027-01-02-19-30-jardin-hotel-puerto-de-luna-movie-picnic-the-wild-robot",
-    "title": "Movie Picnic: The Wild Robot",
+    "id": "2027-01-02-12-00-vallarta-gay-community-center-spanish-conversation-class",
+    "title": "Spanish Conversation Class",
     "venue": null,
-    "hook": "Bring your own cushion and your own snacks",
-    "hook_es": "Llévate tu cojín y tu propia botana",
-    "pitch": "The Wild Robot, in Spanish, outdoors behind the Food Park for $70 MXN. Your own drinks are allowed too.",
-    "pitch_es": "Robot salvaje en español, al aire libre atrás del Food Park, por $70 MXN. También puedes llevar tus bebidas.",
+    "hook": "Still getting by on \"sí, claro\"?",
+    "hook_es": "¿Tu español se quedó en \"sí, claro\"?",
+    "pitch": "An intermediate class, every Saturday, to practice talking in a safe and welcoming room.",
+    "pitch_es": "Clase de conversación de nivel intermedio, cada sábado, en un espacio seguro y con buena bienvenida.",
     "top": false,
-    "rarity": "weekly show: in 3 weeks of the calendars we read",
+    "rarity": "weekly: its own listing says 'every Saturday'",
     "by": "editor"
    }
   ],
@@ -269,6 +269,84 @@
     "venue": "Coco Cabaret",
     "short": "Live parodies, costume changes and camp comedy",
     "short_es": "Parodias en vivo, cambios de vestuario y comedia"
+   }
+  ]
+ },
+ "days_es": {
+  "2027-01-02": [
+   {
+    "id": "2027-01-02-cc-slaughter-s-first-saturday-of-2027-drag-show-with-mia-starr",
+    "title": "First Saturday of 2027 drag show with Mia Starr",
+    "venue": null,
+    "hook": "A Drag Race queen worth staying up for",
+    "hook_es": "Por esta reina de Drag Race, desvélate",
+    "pitch": "Mia Starr from RuPaul's Drag Race season 18 joins local queens, then DJ Pavbloibarra opens the dance floor.",
+    "pitch_es": "Mia Starr, de la temporada 18 de RuPaul's Drag Race, con reinas locales; luego abre la pista DJ Pavbloibarra.",
+    "top": true,
+    "rarity": "special: one night: the bar's own poster is dated January 2, 2027",
+    "by": "editor"
+   },
+   {
+    "id": "2027-01-02-16-30-playroom-pv-dnd-mesa-en-espanol",
+    "title": "DnD Mesa en Español",
+    "venue": null,
+    "hook": "Let a die decide your fate, in Spanish",
+    "hook_es": "Deja que un dado decida tu destino",
+    "pitch": "A tabletop role-playing game run in Spanish, at a bar and café that stocks board games and specialty cocktails.",
+    "pitch_es": "Una mesa de rol en español, en un bar y café con juegos de mesa y coctelería de especialidad.",
+    "top": false,
+    "rarity": "unproven: not on our list in any other week, and no season calendar covers it",
+    "by": "editor"
+   },
+   {
+    "id": "2027-01-02-19-30-jardin-hotel-puerto-de-luna-movie-picnic-the-wild-robot",
+    "title": "Movie Picnic: The Wild Robot",
+    "venue": null,
+    "hook": "Bring your own dinner to the movies",
+    "hook_es": "Al cine con tu cobija y tus botanas",
+    "pitch": "The film is in Spanish, outdoors behind the Food Park. Bring a cushion or a blanket, and drinks if you like.",
+    "pitch_es": "La película va en español, al aire libre detrás del Food Park. Lleva cojín o cobija; se vale llevar bebidas.",
+    "top": false,
+    "rarity": "weekly show: in 3 weeks of the calendars we read",
+    "by": "editor"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "id": "2027-01-03-23-00-mantamar-beach-club-mantamar-new-years-festival-puerto-vallarta",
+    "title": "Chile pool party",
+    "venue": null,
+    "hook": "Last chance to float through the festival",
+    "hook_es": "Última oportunidad de cerrar en la alberca",
+    "pitch": "The beach club's final festival party, with DJs Jair Sandoval, Jose Ruiz and Alex Ramos, from about $126 USD.",
+    "pitch_es": "La última fiesta del festival del club, con los DJs Jair Sandoval, Jose Ruiz y Alex Ramos, desde unos $126 USD.",
+    "top": true,
+    "rarity": "special: one day: the club's own poster is for January 3, and each day of its New Year's festival is a different party",
+    "by": "editor"
+   },
+   {
+    "id": "2027-01-03-16-00-isla-cuale-music-in-the-park-with-luis-villanova",
+    "title": "Music in the Park with Luis Villanova",
+    "venue": null,
+    "hook": "Free concert, and the grass is your seat",
+    "hook_es": "Concierto gratis y el pasto es tu butaca",
+    "pitch": "Luis Villanova plays The Garden Club's free Sunday concert, out on the river island.",
+    "pitch_es": "Luis Villanova toca en el concierto dominical gratuito de The Garden Club, en la isla del río.",
+    "top": false,
+    "rarity": "unproven: not on our list in any other week, and no season calendar covers it",
+    "by": "editor"
+   },
+   {
+    "id": "2027-01-03-17-00-nacho-daddy-fado-with-ale-matus-and-dabit-azofeifa",
+    "title": "Fado with Ale Matus and Dabit Azofeifa",
+    "venue": null,
+    "hook": "Portugal sneaks into a Tex-Mex bar",
+    "hook_es": "Portugal se cuela en un bar Tex-Mex",
+    "pitch": "Fado, Portugal's traditional music, played acoustic and up close on the first Sunday of each month.",
+    "pitch_es": "Fado, música tradicional de Portugal, en acústico y de cerquita, cada primer domingo del mes.",
+    "top": false,
+    "rarity": "limited: its own listing says once a month",
+    "by": "editor"
    }
   ]
  }

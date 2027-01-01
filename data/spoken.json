@@ -1,0 +1,7849 @@
+{
+"45 peso sliders|qulture": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Food promotion; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Food special only."
+}
+},
+"8 ball pool tournament|el sonador": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool tournament; no language needed to play or watch."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool tournament needs no shared language."
+}
+},
+"80s bash puerto vallarta edition|sanctuary pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJs, dancing and costume contest; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Dance party with DJs, a singer and 80s hits, presumably mostly English."
+}
+},
+"a dolly parton tribute|act2pv": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Dolly Parton tribute concert; English songs, no talk to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Dolly songs with English stories; the live singing still works."
+}
+},
+"a piece of my heart a janis joplin concert|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Janis Joplin tribute with English songs; no talk needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Janis Joplin rock concert; language between songs isn't stated."
+}
+},
+"a very gaga holiday|act2 theatre": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Gaga tribute; language of host or songs unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Inferred from Gaga's English repertoire and ACT2's usual English programming."
+}
+},
+"a very gaga holiday|act2pv": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Lady Gaga tribute vocals; English songs, no talk to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Lady Gaga hits sung live; any spoken language is unknown."
+}
+},
+"abba golden|the palm cabaret and bar": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "ABBA tribute with live vocals; English songs, no talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "ABBA concert sung live; language of between-song talk not stated."
+}
+},
+"ada vox music speaks|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English-language concert with storytelling; Ana can enjoy the singing."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Vocal concert; her stories will likely be in English."
+}
+},
+"adam vox|la catrina cantina": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Country open stage; language of songs and host unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Country open stage, so mostly English songs; host's language not stated."
+}
+},
+"after ddark with dj dubbuldee|eagle puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ party."
+}
+},
+"afternoon roll in boardgame club adrian|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Boardgame club; language of play and chat unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Board game club; either language works."
+}
+},
+"airotic soiree|coco cabaret": {
+"first": {
+"stage": "none",
+"songs": "none",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Aerial acrobatics and burlesque; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Aerial acrobatics and burlesque; no language needed."
+}
+},
+"amy amstrong legends of rock|nacho daddy": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Rock tribute show; Ana can enjoy the songs."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Armstrong performs in English; the rock music still works for Ana."
+}
+},
+"amy armstrong legends of rock|nacho daddy": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Rock classics in English with some humor; Ana can enjoy the songs."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Rock classics with Amy's English patter; the music carries it."
+}
+},
+"amy armstrong s pre new year s eve show|nacho daddy": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Nacho Daddy English show; Amy Armstrong sings in English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Amy Armstrong's English show, with singing Ana can still enjoy."
+}
+},
+"angeloo musical prodigy|la catrina cantina": {
+"first": {
+"stage": "none",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican boy singer; songs likely Spanish, no talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Young La Voz Zapopan winner; expect Spanish songs and talk."
+}
+},
+"ariana grande tribute starring patriz|the palm cabaret and bar": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Ariana Grande tribute with live vocals and dancers; English songs."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Pop tribute with dancers; spoken language not stated."
+}
+},
+"bachata salsa dance lessons|la catrina cantina": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Dance class language not stated; likely bilingual but unconfirmed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Dance instruction language not stated."
+}
+},
+"back in time|santos pecadores": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar night with drink specials; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "The name doesn't say what is performed or in which language."
+}
+},
+"back together again amy armstrong and fernando gonzalez|nacho daddy": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English-language singers; Ana can enjoy songs without talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Amy Armstrong works in English; Ana still gets the music."
+}
+},
+"back together again amy armstrong fernando gonzalez|nacho daddy": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Nacho Daddy cabaret duo; English songs and banter."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Amy Armstrong's shows are led in English; banter will be lost on Ana."
+}
+},
+"bahia jazz trio|social club pv": {
+"first": {
+"stage": "none",
+"songs": "none",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Jazz trio, instrumental."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Jazz trio; whether it has vocals is unstated."
+}
+},
+"ball room community practices|vallarta gay community center": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Dance practice; language of instruction not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Dance practice may include spoken coaching; language not stated."
+}
+},
+"banderas bay wildlife birdwatching tour|ocean friendly tours": {
+"first": {
+"stage": "both",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Tours given in both languages."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "both",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "The operator's tours run in both languages."
+}
+},
+"beach party live dj at si senor beach|si senor beach": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ and beach party, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beach party with a DJ."
+}
+},
+"bearadise monthly pool party|cheeky pool club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party with DJ; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party with DJ and go-go dancers."
+}
+},
+"beard group|vallarta gay community center": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Social conversation group; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Coffee and conversation social; works like a mixer in either language."
+}
+},
+"bears jocks and cocktails|diablitos cantina": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour at a bear cantina; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour; nothing to follow."
+}
+},
+"beer bust|diablitos cantina": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beer bust at a bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beer bust and dark room; nothing to follow."
+}
+},
+"beyond the sea and beyond|act2pv": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Bobby Darin tribute with English songs and live band."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Bobby Darin tribute with live band; English standards."
+}
+},
+"big a drink night|the banana factory": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink night, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Giant cocktail special."
+}
+},
+"big drag show|blue chairs": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag show of lip-sync and dancing."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drag show, but no word on hosting, comedy or song language."
+}
+},
+"big gay drag brunch at pool club pv|casa cupula": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drag brunch with comedy and production; language of host and songs unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Queens lead with comedy, but the listing never says which language."
+}
+},
+"big gay drag brunch at pool club pv|pool club casa cupula": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Same drag brunch listing; language of host and songs unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Queens lead with comedy, but the listing never says which language."
+}
+},
+"bingo bitch karaoke retro dj night|onyx": {
+"first": {
+"stage": "?",
+"songs": "mixed",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Bingo and karaoke language unknown; DJ needs no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted bingo depends on the caller's language, which isn't stated."
+}
+},
+"bingo bitch|awaysis": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Bingo host language unknown; could be English or Spanish."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted bingo, and the host's language isn't stated."
+}
+},
+"bingo bitch|bar frida restaurante": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Bingo host calls numbers and jokes in English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted bingo, and the caller's language isn't stated."
+}
+},
+"bingo domingo drag bingo with wendy warhol|el jardin de la versalles": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Drag bingo is called in English; Ana would miss the jokes and calls."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Called bingo depends on the host's language, which is unstated."
+}
+},
+"black party at industry|industry night club pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance party."
+}
+},
+"blackout night|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Blackout night at a bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Blackout and dark room night; no language needed."
+}
+},
+"board game club|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Board game club; language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Board games work in either language; nothing says otherwise."
+}
+},
+"boys on fire villains|coco cabaret": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Male burlesque dance show; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Male burlesque: dance and athleticism, nothing to understand."
+}
+},
+"brenda gavino cancionera mexicana|nacho daddy": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican singer performing traditional Mexican songs in Spanish."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Traditional Mexican songs; language of her talk between them isn't stated."
+}
+},
+"bruce springsteen tribute starring mau jimenez|the palm cabaret and bar": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Springsteen tribute concert; English songs, no talk to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Springsteen songs are English; between-song talk is unknown."
+}
+},
+"cards classic games meet up|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Games meet-up; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Card and board game meet-up works in either language."
+}
+},
+"carlos santana the gipsy kings a tribute|act2pv": {
+"first": {
+"stage": "none",
+"songs": "mixed",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Live tribute concert; mixed Spanish/English songs, no talk to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "mixed",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Santana and Gipsy Kings mix Spanish, English and instrumentals."
+}
+},
+"cartas drinks specials 50|playroom pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drinks and beach toast; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink specials and beach fireworks toast."
+}
+},
+"catan meet up|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Catan meet-up; language of play and chat unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Catan meet-up; no language stated."
+}
+},
+"cattriona winner of la mas draga|cc slaughter s": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican drag star; lip-sync show, Spanish songs."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag show and DJ; nothing requires following speech."
+}
+},
+"cecille you ask she delivers|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Interactive drag with games and talk, likely English at The Palm."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Interactive games and requests depend on the host's language, which isn't stated."
+}
+},
+"celebrate new years in puerto vallarta an lgbtqia group trip in mexico|puerto vallarta jalisco mexico": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Group trip listing; no language details given."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Group trip; the language it is hosted in isn't stated."
+}
+},
+"cellovoci music of the night|teatro vallarta": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English-language concert; Ana can enjoy music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Visiting English-language trio and drag host; music carries it for Ana."
+}
+},
+"champagne dream|la chachalaca bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "New Year's Eve bar party."
+}
+},
+"cheeky bingo|cheeky lounge": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Charity bingo game hosted in English at an English-oriented lounge."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted bingo, but the calling language isn't stated."
+}
+},
+"chile pool party at mantamar|mantamar beach club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party."
+}
+},
+"circoncierto by tromba vetusta|the palm cabaret and bar": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Circus, clowning and live music; language unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Physical circus and music, but storytelling language is unstated."
+}
+},
+"cirque du soleil ludo|vidantaworld": {
+"first": {
+"stage": "none",
+"songs": "none",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Aquatic circus spectacle; no dialogue needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Aquatic acrobatic spectacle; enjoyed visually."
+}
+},
+"clase de espanol con angel davish|playroom pv": {
+"first": {
+"stage": "es",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "Clase de Español",
+"why": "Spanish class for non-Spanish speakers."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Spanish lessons serve learners like Ben; teaching language unstated."
+}
+},
+"classic games meet up|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Classic games meet-up; language of play and chat unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Casual games meet-up; either language works."
+}
+},
+"closing|trovasi cafe": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "A closing event at a cafe; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "\"Closing\" doesn't say what happens, or whether it's an event."
+}
+},
+"clothing optional|cheeky pool club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool club, nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool day; no language needed."
+}
+},
+"club de tejido knitting club|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Knitting club; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Bilingual title, but the instruction language isn't stated."
+}
+},
+"club de tejido|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Knitting club; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Social knitting club; hands-on, with no language stated."
+}
+},
+"coco montrese|la catrina cantina": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Open mic drag; language of act unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "?",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "CoCo Montrese is a US queen hosting in English; singers' choices vary."
+}
+},
+"coco s in control the janet jackson experience|coco cabaret": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Drag tribute with English songs and dancing; no talk needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Janet Jackson dance tribute by an American drag performer."
+}
+},
+"colina spay neuter clinic charity bingo|nacho daddy": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Charity bingo host language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted charity bingo; calling language not stated."
+}
+},
+"come blow your horn open mic|nacho daddy": {
+"first": {
+"stage": "en",
+"songs": "mixed",
+"ana": "?",
+"ben": "yes",
+"quote": "",
+"why": "Open mic hosted in English; performers' languages vary, so Ana uncertain."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Bilingual listing, but host's language and performers' songs aren't stated."
+}
+},
+"comedy drag karaoke with angie star|the banana factory": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke with English-speaking drag host; Ana can enjoy songs but not the comedy talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Comedy hosting matters here, and its language is unstated."
+}
+},
+"cosmosis tromba vetusta live|elixir mixology bar": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Costa Rican duo sings tango, bolero and folk in Spanish."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Inferred: Costa Rican duo, tango and bolero; theater likely in Spanish."
+}
+},
+"countess cabaret luann de lesseps|the tryst puerto vallarta": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English-speaking cabaret host; Ana misses the talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Luann de Lesseps is an English-speaking cabaret act built on banter."
+}
+},
+"country line dancing|la catrina cantina": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Line dance class; instructor language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Instructor-led dance class; teaching language not stated."
+}
+},
+"crazy senoritas surviving|luna lounge": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English drag comedy revue built on jokes and audience interaction."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Comedy revue with audience banter; English inferred from the act, unstated."
+}
+},
+"cribbage|awaysis": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Cribbage game; language of play unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Card game, as good in either language."
+}
+},
+"daddy s house|eagle puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar night; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Themed bar night with nothing to follow from a stage."
+}
+},
+"daddy s night|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Theme night at bear bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Social theme night at a bar; no hosted act listed."
+}
+},
+"dark room cruising|boys pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Cruising bar night, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Cruising space; no language program."
+}
+},
+"diana villamonte luis villanueva|la catrina cantina": {
+"first": {
+"stage": "none",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican cantina singers; Spanish-language vocals, music enjoyable without English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Songs inferred from the venue's mariachi, ranchera, cumbia and salsa shows."
+}
+},
+"diana villamonte|la catrina cantina": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Open mic language unknown; singers may use either language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Open mic works in either language; host's language isn't stated."
+}
+},
+"dirty bitches|blue chairs": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Comedy drag show; English-language jokes likely."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Comedy depends on language, and the listing doesn't state it."
+}
+},
+"disco vinnie|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ night, nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Listing gives only a name; DJ or live act is unstated."
+}
+},
+"diselo a la drag|la catrina cantina": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican cantina drag night; Juan Gabriel hits in Spanish."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "no",
+"quote": "",
+"why": "Cantina drag gossip show with Juan Gabriel hits, despite English listing."
+}
+},
+"diva 3 times a broad|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English stories and comedy between English live vocals; Ana misses the talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Story-driven drag comedy with English hits."
+}
+},
+"dj cardov|el sonador": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ night; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ night for dancing and drinks."
+}
+},
+"dj oscar rubio|el sonador": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ night; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ night for dancing and drinks."
+}
+},
+"dj voidlove liquid frequencies|elixir mixology bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ set; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ set; vocal language not given."
+}
+},
+"dj yaver clash|el sonador": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ set; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ night."
+}
+},
+"dnd mesa en espanol|playroom pv": {
+"first": {
+"stage": "es",
+"songs": "",
+"ana": "yes",
+"ben": "no",
+"quote": "DnD Mesa en Español",
+"why": "Spanish-language D&D table."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "es",
+"songs": "",
+"ana": "yes",
+"ben": "no",
+"quote": "en Español",
+"why": "Title says the game table runs in Spanish."
+}
+},
+"don t cry for me argentina|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English-language musical cabaret; Ana can enjoy songs and dancing."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Likely Evita's English score; amount and language of dialogue unstated."
+}
+},
+"draft night lgbtq magic|playroom pv": {
+"first": {
+"stage": "es",
+"songs": "",
+"ana": "yes",
+"ben": "no",
+"quote": "",
+"why": "Spanish-only listing; game run in Spanish."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Card game; listing's Spanish doesn't settle the table's language."
+}
+},
+"drag karaoke with velocity metropolis|bar frida restaurante": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drag karaoke; language of songs and host unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke works in either language; host's language isn't stated."
+}
+},
+"drag race inicio de temporada xix con tella novela|playroom pv": {
+"first": {
+"stage": "es",
+"songs": "",
+"ana": "yes",
+"ben": "no",
+"quote": "",
+"why": "Spanish-language viewing party and host; Ben misses the talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "yes",
+"quote": "",
+"why": "English-language episode; subtitles and host's language aren't stated."
+}
+},
+"drag shows at la noche puerto vallarta|la noche": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag lip-sync and go-go dancers, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosting and performance style of the drag shows aren't stated."
+}
+},
+"drag shows|the top sky bar pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Lip-sync drag show, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Lip-sync, live singing or spoken comedy isn't stated."
+}
+},
+"drama queen|nacho daddy": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican singer Fernanda Hernández with live band; songs in Spanish."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Singer with live band; language of show and songs unstated."
+}
+},
+"drawing class|eagle puerto vallarta": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drawing class; language of instruction not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Led class, but Aldo's teaching language isn't stated."
+}
+},
+"drawing for beginners|vallarta gay community center": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drawing class language not stated; could be either."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Taught workshop; teaching language not stated."
+}
+},
+"dream big shine bright love always|black mirror": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Songs and stories; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Stories matter here, and the listing doesn't say which language."
+}
+},
+"dueling pianos with david maiocco and alexis macias|act2pv": {
+"first": {
+"stage": "en",
+"songs": "mixed",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Act2PV piano bar, English hosts; music from all genres, requests."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Inferred: Act2PV piano bar banter and requests usually run in English."
+}
+},
+"dungeons dragons w keith|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Game night; host language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Talk-heavy role-playing game; the table's language isn't stated."
+}
+},
+"english for beginners|vallarta gay community center": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "This is the perfect time to learn English!",
+"why": "English class for beginners; Ana doesn't speak English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "yes",
+"ben": "no",
+"quote": "learn English",
+"why": "Beginner English lessons serve Spanish speakers; teaching language unstated."
+}
+},
+"evenings with bea arthur|la catrina cantina": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English-language comedy and stories; Ana would miss the jokes."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Stories and sarcasm in an English character dinner show."
+}
+},
+"evita loca songs from my box|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English drag cabaret with Broadway songs and comedy; Ana enjoys songs."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Comedy cabaret relying on sharp English wit between Broadway numbers."
+}
+},
+"fado with ale matus and dabit azofeifa|nacho daddy": {
+"first": {
+"stage": "none",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Fado concert in Portuguese; music needs no English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Fado is normally sung in Portuguese; any spoken introductions are unknown."
+}
+},
+"fado|nacho daddy": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Fado songs likely Portuguese; language unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Fado is normally sung in Portuguese; any spoken patter is unknown."
+}
+},
+"fetish sling night|eagle puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Fetish night at a bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Social fetish night; no performance to understand."
+}
+},
+"first saturday of drag show with mia starr|cc slaughter s": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Lip-sync drag show; English host likely, but performance needs no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag show and dance floor."
+}
+},
+"fleetwood mac the eagles tribute show|the palm cabaret and bar": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Classic rock tribute concert; English songs, no talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Rock tribute concert; between-song language not stated."
+}
+},
+"forbidden fruit feather|casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party."
+}
+},
+"forever in blue jeans neil diamond the tribute|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Neil Diamond tribute, English songs; Ana can enjoy the music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Neil Diamond's English songbook; English stage talk inferred."
+}
+},
+"four fantastic tenors|la catrina cantina": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican cantina's tenors sing Spanish; Ben can enjoy the music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Neither the repertoire nor the language of any patter is stated."
+}
+},
+"four hours of happy|la chachalaca bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour and shows; no language needed to drink and watch."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour drink deal."
+}
+},
+"freddie a legendary tribute starring roy cruz|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Queen tribute with English songs; no talk needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Queen tribute sung live; language between songs isn't stated."
+}
+},
+"freddie mercury a legendary tribute starring roy cruz|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Queen tribute, English songs; Ana can enjoy music without following lyrics."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Queen tribute sung live; English banter inferred, not stated."
+}
+},
+"free drawing class|vallarta gay community center": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drawing class; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Led class; the teaching language isn't stated."
+}
+},
+"free wiener fridays|cheeky pool club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party with no host or talk needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool day with food; nothing to follow from a stage."
+}
+},
+"frida s bingo|bar frida restaurante": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Bingo host language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted bingo; calling language not stated."
+}
+},
+"frida s tequila happy hour specials|bar frida restaurante": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink specials, nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Tequila drink specials."
+}
+},
+"friday special|apaches": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar special; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink special."
+}
+},
+"gabriela heart mystic women|black mirror": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Tribute to English-language women singers; no talk needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Soul, jazz and pop tribute in English; talk unknown."
+}
+},
+"gaga a confession starring maru prado|the palm cabaret and bar": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Lady Gaga tribute concert; English songs, no talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Lady Gaga concert with live band; spoken language not stated."
+}
+},
+"gala de los ballets rusos de diaghilev|act2pv": {
+"first": {
+"stage": "none",
+"songs": "none",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Classical ballet gala; instrumental dance, nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Ballet gala; the dancing needs no language."
+}
+},
+"game nights|vallarta gay community center": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Game night language unknown; could be English or Spanish."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Assumes participatory table games, which work in either language."
+}
+},
+"game on with christian wheel of fortune|la catrina cantina": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English-language game show; Ana would miss the point."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Hosted word puzzle, presumably in English; listing doesn't say."
+}
+},
+"garth the ultimate concert experience|coco cabaret": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Garth Brooks tribute concert; English songs, no talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Garth Brooks country tribute; English songs and likely English patter."
+}
+},
+"gay mixer at lalo s karaoke bar|lalo s bar": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Social mixer; language of conversation unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Social mixer; either friend can chat in their own language."
+}
+},
+"gay mixer|cheeky lounge": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Conversation mixer; language not stated"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drinks and mingling; good in either language."
+}
+},
+"gaymer night card games|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Card games; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Casual card games work in either language."
+}
+},
+"gaymer night|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Gaymer night; language of play and chat unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Gaming night; no language stated."
+}
+},
+"get the scoop with gouda gabor mark hartman|nacho daddy": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Nacho Daddy insider chat show, English hosts."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Inferred: English talk show built on chat, gossip and topics."
+}
+},
+"gloria fiona and ivm live music|captain don s": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Live rock band; no host language, songs likely English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Gloria Fiona's rock sets are mostly English covers."
+}
+},
+"gloria fiona and ivm live rock|captain don s": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Live rock band; no host language, songs likely English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Same Gloria Fiona rock afternoon; mostly English covers."
+}
+},
+"gloria fiona|la catrina cantina": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "songs",
+"ben": "songs",
+"quote": "",
+"why": "Singer at Mexican cantina; song language unclear but music is enjoyable."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Country and rock suggest mostly English songs; stage talk unknown."
+}
+},
+"go go boys at la noche puerto vallarta|la noche": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Go-go dancers, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Go-go dancing needs no language."
+}
+},
+"gogos show|paco s ranch": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Gogo dancers and drag lip-sync need no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Go-go show; no language needed."
+}
+},
+"golden year rendezvous traffic light pool party flamboyant ventures new years in paradise|cheeky pool club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Themed pool party; nothing to follow from a stage."
+}
+},
+"half price wine|qulture": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar promotion; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink special with nothing to follow from a stage."
+}
+},
+"hangover heaven|whiskey kitchen": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Breakfast and build-your-own drinks; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Food and drinks; nothing to follow from a stage."
+}
+},
+"happy hour studs|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink special; nothing to understand from a stage."
+}
+},
+"happy hour|el sonador": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour drinks; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour drink deal."
+}
+},
+"happy hour|mr flamingo": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour drinks; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink specials at a bar; nothing to follow."
+}
+},
+"happy hour|nacho daddy": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour drinks; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink specials; nothing to follow."
+}
+},
+"happy hour|the banana factory": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour drinks only; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Two-for-one drinks."
+}
+},
+"happy hour|the swedes bar bistro": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour drinks only; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Afternoon drinks."
+}
+},
+"happy hour|trovasi cafe": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour at a cafe; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Cafe happy hour; nothing led from a stage."
+}
+},
+"happy new year|the banana factory": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Angie Star's show language unknown; drag could be lip-sync or talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Angie Star's show is a highlight; its language is unstated."
+}
+},
+"heaven hell and back again amy armstrong|nacho daddy": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English-language comedy and songs; Ana misses the humor."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Amy Armstrong's English comedy cabaret; humor is central."
+}
+},
+"heaven hell and back|nacho daddy": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English storytelling and humor; Ana would miss the jokes."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Amy's humor and storytelling in English are central."
+}
+},
+"hedda lettuce in hedda s here|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English stand-up comedy and banter; Ana would miss the jokes."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Stand-up and audience banter from a New York comic."
+}
+},
+"hedda lettuces world famous bingo|la catrina cantina": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Drag bingo with English comedy and reads; Ana misses jokes."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Hedda Lettuce's English comedy and reads are the point."
+}
+},
+"her night out|black mirror": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Social mixer; language of conversation unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Social mixer; works equally in either language."
+}
+},
+"hot go gos|blue chairs": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Go-go dancers; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Go-go dancing needs no language."
+}
+},
+"hot gogos|blue chairs": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Go-go dancers; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Go-go dancing needs no language."
+}
+},
+"humans bodies within|coco cabaret": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dance and visual show; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dance, lights and soundscapes; no words indicated."
+}
+},
+"industry new years celebration festival puerto vallarta|industry night club pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Circuit party with DJs; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Circuit dance parties with DJs."
+}
+},
+"industry night|el sonador": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar night, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar night with no stated spoken program."
+}
+},
+"industry night|tunnel bar pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar night, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar night with no stated spoken program."
+}
+},
+"industry s new year s after party|industry night club pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "After-party DJ dancing; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Late-night club after-party; language doesn't matter."
+}
+},
+"industry staff night|jardin cafe lounge": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar night; no language needed to drink and socialize."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy hour and staff drinks; nothing led from a stage."
+}
+},
+"irma s birthday and new year s eve kickoff|irma s bar grill": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live singer's language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "David Ocampo's song and speaking languages aren't stated."
+}
+},
+"james taylor jim croce storytellers|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English folk-rock tribute with live vocals; songs in English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Taylor and Croce songs, with stories likely in English."
+}
+},
+"jason mathis j notes|black mirror": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English-language singer; Ana can enjoy the music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "His sets lean English; spoken language not stated."
+}
+},
+"jet s public naked beach tour|jet s naked beach tour": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Boat trip and beach, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Boat and beach day; enjoyment doesn't depend on language."
+}
+},
+"jet s sunset bioluminescence plankton tour|jet s naked beach tour": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Boat tour and snorkeling; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Evening boat trip to see bioluminescence."
+}
+},
+"jockstrap night show a jock for a|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar night, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dress-theme bar night; no show to understand."
+}
+},
+"jockstrap night|eagle puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Jockstrap night, dancing; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dance night with a dress theme."
+}
+},
+"joni leonard neil oh canada|act2pv": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Canadian duo sings English-language tribute; no talk needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Toronto duo performing Canadian songwriters' English songs."
+}
+},
+"karaogeek con la jochis band|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Karaoke with band; song languages unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke with a band; singers choose their songs."
+}
+},
+"karaoke anonimo|anonimo": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Karaoke language depends on singers; listing gives no clue."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke works in either language; none specified."
+}
+},
+"karaoke sundays with fernandrag|the red door bar pv": {
+"first": {
+"stage": "?",
+"songs": "mixed",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Karaoke language depends on singers; host language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke works in either language; host's language isn't stated."
+}
+},
+"karaoke|awaysis": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Karaoke language unknown; songs could be English or Spanish."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke works in either language; host and song mix unstated."
+}
+},
+"karaoke|players bar and food": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Karaoke language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke works in either language; host and song mix unstated."
+}
+},
+"kim archer then mau|awaysis": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live singers, language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Kim Archer sings mainly in English; Mau's repertoire is unknown."
+}
+},
+"kinky karaoke|sanctuary pv": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Karaoke; language of songs and host unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "mixed",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke works in either language; host's language is unstated."
+}
+},
+"kiss goodbye|cheeky lounge": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Party with champagne toast and ball drop; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar party with champagne toast and ball drop."
+}
+},
+"la muxe drag show happy hour 6 8|bolita vaqueros bar": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Muxe drag show; lip-sync likely, but host language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag show, treated as lip-sync; any host's language is unstated."
+}
+},
+"ladies night|santos pecadores": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar night with drink specials; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink and wing specials; no hosted act listed."
+}
+},
+"las mambas live|awaysis": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live band; language of songs unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "A Spanish band name doesn't establish what they sing or say."
+}
+},
+"late night pv starring bobbi goddard|act2pv": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English-language talk show with interviews, games and comedy."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "?",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Talk show with interviews, comedy and games, evidently run in English."
+}
+},
+"lettuce rejoice|la catrina cantina": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Hedda Lettuce's English comedy and songs; Ana enjoys the singing."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Inferred: New York comedy queen; bawdy songs and jokes in English."
+}
+},
+"levi kreis from the smokies to the tonys|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English-language stories and songs at The Palm."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Solo show built on his life stories and humor."
+}
+},
+"levi kreis home for the holidays|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English-language holiday concert with storytelling; songs in English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "American singer-pianist's holiday concert; stories will be in English."
+}
+},
+"lgbt luxury sunset cruise|vallarta yacht rentals the escandalo": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Cruise listing gives no language for host or guests."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Sunset boat cruise."
+}
+},
+"lgbtq sunset cruise on the escandalo|vallarta yacht rentals the escandalo": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Boat ride, open bar; nothing to follow"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Sunset cruise with drinks; nothing to follow."
+}
+},
+"lip sync show off|la catrina cantina": {
+"first": {
+"stage": "en",
+"songs": "mixed",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English-hosted lip-sync contest; Ana would miss the point."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Lip-sync contest; performance carries it, whatever the host speaks."
+}
+},
+"liquid gold two pool clubs one ticket|cheeky pool club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool parties; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party across two clubs; no spoken programming."
+}
+},
+"live burlesque with joi carter|social club pv": {
+"first": {
+"stage": "none",
+"songs": "none",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Burlesque is visual; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Burlesque is visual, but I don't know if Carter talks or sings."
+}
+},
+"live dj nights|el sonador": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ nights; dancing needs no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance night."
+}
+},
+"live music|botanical gardens pv": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live music language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live music, but no performer or language given."
+}
+},
+"live music|river cafe": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live music; language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Dining with live music; unnamed performers, song language unknown."
+}
+},
+"losanna diaz|la catrina cantina": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican singer; Spanish songs, Ben can enjoy music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live singer; listing gives no language for songs or talk."
+}
+},
+"losanna|social club pv": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Only a name listed; language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "I don't know this act, and the listing only names it."
+}
+},
+"loteria mexican bingo|sanctuary pv": {
+"first": {
+"stage": "es",
+"songs": "",
+"ana": "yes",
+"ben": "no",
+"quote": "",
+"why": "Bingo caller speaks Spanish; Ben misses the riddles."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "mixed",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Cantor's rhymes and riddles carry the game; their language isn't stated."
+}
+},
+"love in the new year|black mirror": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Tribute to Adele, Whitney, Bacharach; English songs, no talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Adele, Whitney and Bacharach are English; talk unknown."
+}
+},
+"lunes latino|cheeky lounge": {
+"first": {
+"stage": "none",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Latino music videos; Ben can enjoy music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Latin music videos on a screen; no host to follow."
+}
+},
+"madera strings an infiltered musical journey|nacho daddy": {
+"first": {
+"stage": "none",
+"songs": "none",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Instrumental strings, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "none",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "String music blending classical, rock and pop."
+}
+},
+"madonna tribute starring waleska|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Madonna tribute, English songs; Ana can enjoy the show."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Madonna hits with dancers; stage talk language unknown."
+}
+},
+"mama tits sweet release|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English comedy and stories with English-language songs; Ana misses the jokes."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Comedy, true stories and crowd work in English, with English songs."
+}
+},
+"mama tits the underwires sweet release|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "Performed in English.",
+"why": "Filthy storytelling in English; Ana misses the jokes."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "Performed in English",
+"why": "Each song is set up by an English comic story."
+}
+},
+"mantamar s new year s eve go all in|mantamar beach club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ beach club party, no talking needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance event at a beach club."
+}
+},
+"margaritas and martinis|kevin s hideaway": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Happy-hour drinks; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink special on a balcony bar."
+}
+},
+"martini time in vallarta|whiskey kitchen": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Just a martini happy hour; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink special with food."
+}
+},
+"meatball mondays|the swedes bar bistro": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner special; no show or talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "A dinner special, with nothing performed or led."
+}
+},
+"meet greet coco montrese|burly bottom designs": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Meet-and-greet with US drag star; talk in English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "",
+"ana": "?",
+"ben": "yes",
+"quote": "",
+"why": "American Drag Race star, likely chats in English; photos may satisfy Ana."
+}
+},
+"meet the artist night|galleria dante": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Gallery meet-the-artists; spoken language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Gallery evening with art, wine and tapas; no presentation listed."
+}
+},
+"men overboard pool party at mantamar|mantamar beach club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party."
+}
+},
+"metamorphosis new year s eve at industry|industry night club pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance night."
+}
+},
+"michael jackson tribute|coco cabaret": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Michael Jackson tribute with live singing and dance; English songs."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Michael Jackson songs and choreography; host language not stated."
+}
+},
+"michele lorusso art exhibition|la piazzetta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Art exhibition with drinks; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Art exhibition with drinks; the work is visual."
+}
+},
+"midnight at onyx welcome|onyx": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Music and drinks; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Music and drinks; nothing hinges on language."
+}
+},
+"miss conception scream kweeen|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English drag comedy and parody lyrics; Ana would miss the jokes."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Horror parodies and comedy rely on English wordplay."
+}
+},
+"miss conception scream kween|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English drag parody with live vocals and comedy; Ana enjoys songs."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Comedy built on English parody lyrics and jokes."
+}
+},
+"monaco at awaysis|awaysis": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Monaco act; language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Unclear whether Monaco sings, DJs or talks, or in which language."
+}
+},
+"monday disco night studs|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ disco night; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Disco dance night."
+}
+},
+"monday musical mashup piano bar open mic|act2pv": {
+"first": {
+"stage": "en",
+"songs": "mixed",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Act2PV piano bar open mic, English hosts; sing-alongs and requests."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Inferred: English-language piano bar with sing-alongs and musical theater mashups."
+}
+},
+"money ball drag karaoke|the banana factory": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drag karaoke; language of songs and host unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "mixed",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke works in either language; the drag host's language is unstated."
+}
+},
+"moonwalk|social club pv": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Listing gives only a name; can't tell what the act is."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Listing gives only a name and time, not the act's language."
+}
+},
+"motown beyond featuring gabriela heart|act2pv": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Motown concert; English songs, no spoken language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Motown concert with dancers; English songs and probably English patter."
+}
+},
+"movie night on the rooftop|eagle puerto vallarta": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Movie night; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Film, audio language and subtitles aren't given."
+}
+},
+"movie nights|tunnel bar pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Movie night; no host language stated, both can watch."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "No film titles, audio language or subtitles given."
+}
+},
+"movie picnic the wild robot|jardin hotel puerto de luna": {
+"first": {
+"stage": "es",
+"songs": "",
+"ana": "yes",
+"ben": "no",
+"quote": "in Spanish",
+"why": "Film in Spanish; Ben won't follow dialogue."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "es",
+"songs": "",
+"ana": "yes",
+"ben": "no",
+"quote": "in Spanish",
+"why": "The film is screened in Spanish."
+}
+},
+"movie picnic|jardin hotel puerto de luna": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Movie picnic; film language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Film language and subtitles aren't stated."
+}
+},
+"movie watch party happy hour 12 7|cheeky lounge": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Movie language unknown; could be English or Spanish."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Film, audio language and subtitles aren't stated."
+}
+},
+"movie watch party|cheeky lounge": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Movie language unknown; could be English or Spanish."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "No film, audio language or subtitles given."
+}
+},
+"music in the park with luis villanova|isla cuale": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Concert; language of songs not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Concert listing doesn't say what is sung or spoken."
+}
+},
+"musical martes|cheeky lounge": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Showtunes on screen; Ana can enjoy music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Showtunes on a screen, mostly English, with nobody leading."
+}
+},
+"n k d pool party|casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party, no talking needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party with go-go dancers."
+}
+},
+"n k d pool party|pool club casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party, no talking needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party with go-go dancers."
+}
+},
+"nacho granados on demand|la catrina cantina": {
+"first": {
+"stage": "both",
+"songs": "mixed",
+"ana": "yes",
+"ben": "yes",
+"quote": "in both English and Spanish",
+"why": "Sings in both languages; both can follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "mixed",
+"ana": "yes",
+"ben": "yes",
+"quote": "in both English and Spanish",
+"why": "Request singing in both languages; spoken language not stated."
+}
+},
+"naughty press party|burly bottom designs": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Private shop party; no language or host details given."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Private group experience; unclear who leads it or in what language."
+}
+},
+"neat sundays with kim archer|whiskey kitchen": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Kim Archer live; song languages unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Kim Archer sings and chats in English."
+}
+},
+"new year s closing party at industry|industry night club pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ closing party on the dance floor."
+}
+},
+"new year s day dinner buffet|bar frida restaurante": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Buffet dinner; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner buffet."
+}
+},
+"new year s eve 4 courses dj fireworks south hotel zone 322 303 2639|xalli club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner, DJ and fireworks; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner, DJ and fireworks."
+}
+},
+"new year s eve at apaches|apaches": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Street party and bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar and street party; nothing to follow from a stage."
+}
+},
+"new year s eve at cc slaughter s|cc slaughter s": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJs, go-go dancers and drag show; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJs, go-go dancers and a drag show."
+}
+},
+"new year s eve at el jardin de la versalles|el jardin de la versalles": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ and party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Music, toast and fireworks; unclear whether Mau Lemus sings."
+}
+},
+"new year s eve at la catrina|la catrina cantina": {
+"first": {
+"stage": "none",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican singers at cantina; songs Spanish, no talk needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "mixed",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Several singers, buffet and fireworks; works for either friend."
+}
+},
+"new year s eve banquet at casa cupula|casa cupula": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Mixed lineup: Spanish-named vocalists and drag; language of MC and songs unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted drag and vocal show; no language stated for host or songs."
+}
+},
+"new year s eve beach bash|el dorado": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beach bash with dinner and open bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beach dinner and open bar; no hosted act listed."
+}
+},
+"new year s eve beach bash|la palapa": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beach dinner and open bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beach dinner and open bar; no hosted act listed."
+}
+},
+"new year s eve countdown party|eagle puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ rooftop party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Rooftop DJ countdown party."
+}
+},
+"new year s eve countdown with tia gloria|studs bear leather bar": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Host Tia Gloria; language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Tia Gloria hosts for two hours; language is unstated."
+}
+},
+"new year s eve dinner and drag at the top|the top sky bar pv": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drag show and dancers; language of host and songs unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drag show and dancers; hosting and song languages aren't stated."
+}
+},
+"new year s eve dinner at awaysis|awaysis": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Dinner with live music; language of music unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner with live music; song language not given."
+}
+},
+"new year s eve dinner at river cafe|river cafe": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live music language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner with live music; song language unstated."
+}
+},
+"new year s eve dinner at the swedes|the swedes bar bistro": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Four-course dinner; no performance listed."
+}
+},
+"new year s eve dinner|el rey bar supper club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner; no show or talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "A set dinner and toast."
+}
+},
+"new year s eve dinner|le bistro": {
+"first": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner and dancing; live music language unknown but not essential."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner, drinks, live music and dancing; song language unstated."
+}
+},
+"new year s eve dinner|oscar s": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner and fireworks; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner, toast and fireworks need no particular language."
+}
+},
+"new year s eve dinner|qulture": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner at gallery; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Open-seating dinner; nothing performed in words."
+}
+},
+"new year s eve menu|quinta maria cortez beach hotel": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner by the ocean; nothing to follow"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Holiday dinner by the ocean."
+}
+},
+"new year s eve on the beach at daiquiri dick s|daiquiri dick s": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner, DJ and fireworks, no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beach dinner, DJ and fireworks; nothing depends on understanding speech."
+}
+},
+"new year s eve on the malecon|malecon": {
+"first": {
+"stage": "both",
+"songs": "mixed",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Live bands, mariachi and fireworks; music needs no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "City street party with mariachi, drones and fireworks; songs mostly Spanish."
+}
+},
+"new year s eve on the tryst rooftop|the tryst puerto vallarta": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Countess Luann hosts in English; DJ and dancers need no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Luann hosts in English, but it's a dance party with fireworks."
+}
+},
+"new year s eve party at jardin|jardin cafe lounge": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Party; no language needed to enjoy."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Holiday party; nothing requires following speech."
+}
+},
+"new year s eve party at playroom|playroom pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Party and beach fireworks; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drinks, beach toast and fireworks."
+}
+},
+"new year s eve party no cover|the corner bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "New Year's Eve bar party, no hosted act listed."
+}
+},
+"new year s eve party|si senor beach": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ, dinner and fireworks; nothing to follow"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner, DJ, dancing and fireworks."
+}
+},
+"new year s eve pre party|whiskey kitchen": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live duo's language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Fernanda and Carlos's repertoire and language aren't stated."
+}
+},
+"new year s eve reception|las carmelitas": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "New Year's reception with open bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Reception with open bar and bay views."
+}
+},
+"new year s eve street party on olas altas|andale restaurant bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ street party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Street party with a DJ."
+}
+},
+"new year s eve two djs two floors|el sonador": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "House DJs on two dance floors."
+}
+},
+"new year s eve|blue chairs": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner, drag show, DJ and fireworks; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner, drag, DJ and fireworks work in either language."
+}
+},
+"new year s eve|la leche": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "A set-menu dinner; no language needed to enjoy it."
+}
+},
+"new year s eve|la noche": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosts named but language of hosting unknown"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "New Year's party; the fun doesn't hinge on the hosts' words."
+}
+},
+"new year s eve|mangos beach club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner, DJ and fireworks; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner, DJ and fireworks need no particular language."
+}
+},
+"new year s eve|meson iberico": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner, live music and DJ; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dinner with music and DJ; song language unknown."
+}
+},
+"new year s fireworks party at casa cupula|casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ, fire dancers, drag queens; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Fireworks, DJ and fire dancers carry the night."
+}
+},
+"new year s week at studs blackout night|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Blackout party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Blackout party with a dark room."
+}
+},
+"new year s week at studs daddy s night|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Theme night at bear bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Social theme night at a bar; no hosted act listed."
+}
+},
+"new year s week at studs jockstrap night|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Jockstrap bar night; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar theme night; no hosted or spoken show listed."
+}
+},
+"new year s week at studs underwear night|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Underwear night at a bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Underwear night at a bar; nothing to follow."
+}
+},
+"new years eve with levi kreis|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English-language concert with storytelling; songs in English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "American performer's piano concert; music is the main draw."
+}
+},
+"nfl sundays|el sonador": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Watching NFL games needs no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Watching football with food and pool."
+}
+},
+"nick rogers intimate inspirations|black mirror": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English-language cabaret singer; Ana can enjoy the songs."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Neither song language nor between-song talk is stated."
+}
+},
+"nightcap piano bar with mark hartman|act2pv": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English piano bar with singing and banter; Ana can enjoy music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "New York pianist's sing-along bar; wit likely English, music still fun."
+}
+},
+"nightly drag shows at paco s ranch|paco s ranch": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Nightly drag show; lip-sync and dancing need no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Same nightly drag show as the previous listing."
+}
+},
+"nightly drag shows at pacos ranch|paco s ranch": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag lip-sync and dancing need no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Late-night club drag, presumed lip-sync."
+}
+},
+"nightly local talent show|la chachalaca bar": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Local talent show; language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Type of act and language aren't stated."
+}
+},
+"noches de banda|santos pecadores": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Banda music in Spanish; Ben can enjoy the music without following lyrics."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Banda is sung in Spanish; any host's language is unstated."
+}
+},
+"oda by tromba vetusta|coco cabaret": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Avant-garde physical theatre; language of music and any speech unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Physical theatre with live music; spoken or sung language unstated."
+}
+},
+"olas altas farmers market|olas altas": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Farmers market; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Market browsing works in either language."
+}
+},
+"open again 10pm 1am|bar frida restaurante": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar happy hour and late hours; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Opening hours and happy hour only."
+}
+},
+"open mic hosted by gloria fiona|la catrina cantina": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Open mic language unknown; singers may use either language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Open mic works in either language; host's language isn't stated."
+}
+},
+"open stage with adam vox|la catrina cantina": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Open stage, host Adam Vox; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Open stage works in either language; host's language not stated."
+}
+},
+"papi beach|muelle los muertos": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ sets and beach party; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Catamaran, beach, DJ and shows."
+}
+},
+"peep show at mantamar|mantamar beach club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ beach party; nobody needs to understand anybody."
+}
+},
+"piano man etienne|la catrina cantina": {
+"first": {
+"stage": "none",
+"songs": "none",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Instrumental piano, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Montreal pianist; piano music carries, though his song languages are unknown."
+}
+},
+"pink night|the swedes bar bistro": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar drink special, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink special night; the Spanish listing doesn't set a language."
+}
+},
+"pink the party at mantamar|mantamar beach club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party."
+}
+},
+"pink tribute starring eva jimenez|coco cabaret": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Pink tribute concert; English songs, no talk needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "P!nk songs are English; between-song talk is unknown."
+}
+},
+"players karaoke|players bar": {
+"first": {
+"stage": "both",
+"songs": "mixed",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke; anyone can sing in any language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke works in either language; host's language unstated."
+}
+},
+"pop noir steven retchless|elixir mixology bar": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "No listing; performer language and song language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "No description of the act or its language."
+}
+},
+"private beach tour sundays|papi beach": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beach tour, nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "A beach outing."
+}
+},
+"private beach tour sundays|papi pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beach tour; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beach outing; listing mentions no guide, show or talk."
+}
+},
+"puerco fest|diablitos cantina": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Food festival, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Listing doesn't say what happens at the fest."
+}
+},
+"puerto vallarta art walk 27 every wednesday in centro historico|centro historico": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Self-guided gallery walk; no host or talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Self-guided gallery walk."
+}
+},
+"purple guns|awaysis": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Band's song language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live act; I don't know its singing or banter language."
+}
+},
+"purple the music of prince starring joi carter|coco cabaret": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Prince tribute concert; English songs, no spoken language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Prince tribute concert; spoken language isn't stated."
+}
+},
+"purr project charity bingo|nacho daddy": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Bingo calling at Nacho Daddy, English-speaking venue"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted bingo; the calling language isn't stated."
+}
+},
+"queens of the night|la noche": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag queens lip-sync and dance; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drag show; hosting and its language aren't described."
+}
+},
+"raices coloridas|arte vallarta museo": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Art exhibition; bilingual venue, no talk needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Art exhibition at a bilingual center."
+}
+},
+"raja|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "?",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English drag cabaret with storytelling and humor; Ana misses jokes."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "?",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "American queen; wit and storytelling are central to the show."
+}
+},
+"red room at industry|industry night club pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance party; nobody needs to understand anyone."
+}
+},
+"rhythm on the rocks line dance|vallarta gay community center": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Line dance class; instructor language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Led line dancing; instruction language not stated."
+}
+},
+"rock at the opera starring tonny kenneth|coco cabaret": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Rock and opera concert; songs mostly English, no talk needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "mixed",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Classic rock and opera; spoken language not stated."
+}
+},
+"romance david garcia live|black mirror": {
+"first": {
+"stage": "none",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican romantic boleros; no talk, Ben can enjoy songs."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican boleros and ballads; spoken introductions could be either language."
+}
+},
+"rooftop pickleball jockstrap pickleball|eagle puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pickleball, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Open play; no instruction or show listed."
+}
+},
+"rooftop pickleball|eagle puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pickleball open play; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Open pickleball play."
+}
+},
+"rouge cabaret|coco cabaret": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Parisian cabaret with live vocals; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dance, costumes and live vocals; no spoken comedy or story advertised."
+}
+},
+"sabadrink promos en litros|playroom pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink promos; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink specials; nothing to follow from a stage."
+}
+},
+"salsa class|vallarta gay community center": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Salsa class; language of instruction not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Instructor's language isn't stated."
+}
+},
+"salsa night trio de tres|la catrina cantina": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican trio, salsa and cumbia; Ben can dance to Spanish songs."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Salsa, merengue, cumbia and reggaeton are sung in Spanish."
+}
+},
+"salsa night|la catrina cantina": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Mexican cantina's salsa and Latin rhythms; Ben can dance."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Live salsa for dancing; Ben needs no Spanish to enjoy it."
+}
+},
+"sanctuary sings karaoke with nick rogers|sanctuary pv": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Karaoke language and host's language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Karaoke works in either language; host's language unconfirmed."
+}
+},
+"sargento the biggest broadway sing along on earth|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Interactive English sing-along party; Ana would miss the host's banter."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Hosted comedic sing-along built on English Broadway lyrics."
+}
+},
+"saturday bingo|the banana factory": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Bingo calling language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted bingo, but the calling language isn't stated."
+}
+},
+"shangela in star struck|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Palm show; stand-up comedy and storytelling in English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "?",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Stand-up and storytelling in English are a big part."
+}
+},
+"showtune sundays|the banana factory": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Showtune karaoke; language of songs and host unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Showtunes are mostly English; the host's language is unstated."
+}
+},
+"showtunes pop requests sing a long|garbo piano bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Piano bar sing-a-long of showtunes and pop; songs in English, no talk to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Showtunes and pop sing-along, likely mostly English; patter unstated."
+}
+},
+"showtunes pop sing a long|garbo piano bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Piano bar sing-a-long of showtunes and pop; songs in English, no talk to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Showtunes and pop sing-along, mostly English songs; host's language unstated."
+}
+},
+"smart ass trivia with aj|awaysis": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Trivia quiz in English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Trivia depends on language; an English title doesn't confirm it."
+}
+},
+"sol rose in beyond the sea and beyond|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Bobby Darin tribute with English songs and live band."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Bobby Darin concert with band and dancers; English standards."
+}
+},
+"soul after dark will walker|elixir mixology bar": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "No listing; performer language and song language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Inferred from soul repertoire, mostly English; spoken language unknown."
+}
+},
+"soul divas starring diana villamonte|la catrina cantina": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Soul tribute concert; songs in English, no host talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Soul classics are English; spoken language not stated."
+}
+},
+"soul line dancing|la cantina margarita": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dancing needs no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Mostly English soul music; whether steps are called, and how, is unknown."
+}
+},
+"soulful mixer|la catrina cantina": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Soul/R&B/funk concert; English songs, no talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Soul, R&B and funk are mostly sung in English."
+}
+},
+"spanish bolero miguel|elixir mixology bar": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Spanish bolero singer; Ben can enjoy the music without following words."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Title indicates Spanish boleros; spoken language unknown."
+}
+},
+"spanish conversation class|vallarta gay community center": {
+"first": {
+"stage": "es",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Spanish class for non-speakers; Ana already speaks it."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "es",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "Intermediate Spanish Conversation Class",
+"why": "Spanish practice serves Spanish learners like Ben; Ana speaks it already."
+}
+},
+"special holigay hours|burly bottom designs": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Shopping for outfits and gifts; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Shop hours, with no performance to follow."
+}
+},
+"spencer todd|la catrina cantina": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Country hits in English; she can enjoy the music"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Country hits night; English songs and likely English banter."
+}
+},
+"sports on screen|nacho daddy": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Sports on screen; no language needed to watch."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Watching sports on screens; no host to follow."
+}
+},
+"starman david bowie tribute starring jordon carnegie|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Bowie tribute, English songs; Ana can enjoy the music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Bowie rock concert; English stage talk inferred."
+}
+},
+"stayin alive|act2pv": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Bee Gees tribute concert; English songs, no spoken language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Canadian singer performing Bee Gees hits; the music carries the night."
+}
+},
+"stela rosas latin rhythms|la catrina cantina": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Latin dance party with DJ; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Salsa and cumbia dancing; songs in Spanish, stage talk unknown."
+}
+},
+"studs new years week puerto vallarta|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bear bar week with go-go shows and dancing."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bear and leather party week; social, no speech to follow."
+}
+},
+"studs new years week vip package|basilio badillo 283 48380 puerto vallarta mexico": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Bar week package, no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "The package's events aren't listed."
+}
+},
+"sunday drag brunch|blue chairs": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag brunch; lip-sync and buffet need no language"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drag brunch with no word on hosting or song language."
+}
+},
+"sunday drag brunch|the top sky bar pv": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Drag brunch performances; English-speaking queens likely, but lip-sync needs no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag performances, drinks and views."
+}
+},
+"sunday funday|eagle puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance party, no host language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Beer bust and DJ tea dance."
+}
+},
+"sunday garden trivia|el jardin de la versalles": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Host language unknown; trivia needs talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted trivia depends on language, and none is stated."
+}
+},
+"sunday pool party|the tryst puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party with DJs; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Rooftop pool party with DJs."
+}
+},
+"sunday pool party|the tryst rooftop bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Rooftop pool party; the drag brunch it follows is separate."
+}
+},
+"sunday t dance pool party|casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party with DJs and go-go dancers."
+}
+},
+"sunday t dance pool party|pool club casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party with DJs and go-go dancers."
+}
+},
+"sundays fundays after party|la catrina cantina": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Three artists and open mic; language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Three performers and open mic; no language stated."
+}
+},
+"sundays fundays|la catrina cantina": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag, strippers and DJ; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag, strippers and DJ sets; following the words isn't the point."
+}
+},
+"sunset social at casa cupula gay infinity pool area mixers evening|pool club casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool mixer; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "A mixer works in either language."
+}
+},
+"sunset social mixers|casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool mixer; no language needed to socialize."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Mixer; guests chat in whichever language they share."
+}
+},
+"super show|santos pecadores": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Super Show act and language unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Super Show could be lip-sync, singing or comedy."
+}
+},
+"surf house at mantamar|mantamar beach club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party in the DJ festival."
+}
+},
+"sutton lee seymour sasshole|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English comedy, banter and musical parodies; Ana misses the jokes."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "New York comic's banter and musical parodies depend on English."
+}
+},
+"sylvie and the zippers live|awaysis": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live music; language of songs unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live act; I don't know its singing or banter language."
+}
+},
+"tangolero tromba vetusta|black mirror": {
+"first": {
+"stage": "es",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Tango and bolero in Spanish; Ben can enjoy the music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Tango and bolero are mostly Spanish songs, with dance and circus."
+}
+},
+"tarot happy hour with aquata dujour|the red door bar pv": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Drag queen tarot reading with English commentary."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Readings depend on talk, but the language isn't stated."
+}
+},
+"tcg lgbtq lgbtq tcg meet up|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Board-game meet-up; language of play and chat unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Card game meet-up; players pick their own language."
+}
+},
+"tcg lgbtq meet up|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Card games; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Trading card meet-up, with no language stated."
+}
+},
+"tcg magic the gathering pokemon lorcana yugioh|playroom pv": {
+"first": {
+"stage": "es",
+"songs": "",
+"ana": "yes",
+"ben": "no",
+"quote": "",
+"why": "Spanish-language card game meetup; Ben would miss the talk."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Card game meetup; the Spanish listing doesn't set the players' language."
+}
+},
+"temptation pool party|casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party with DJs; nothing needs to be understood."
+}
+},
+"temptation pool party|pool club casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party with DJs; nothing needs to be understood."
+}
+},
+"texas embassy blues band happy hour 4 6|nacho daddy": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Blues band sings in English; Ana can enjoy the music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Blues is mostly sung in English; between-song talk isn't stated."
+}
+},
+"thats amore starring gloria fiona live band|the palm cabaret and bar": {
+"first": {
+"stage": "none",
+"songs": "es",
+"ana": "yes",
+"ben": "songs",
+"quote": "",
+"why": "Italian songs; no talk, both can enjoy music."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "mixed",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Songs are mainly Italian, so neither needs the words; patter unknown."
+}
+},
+"the acoustic duo jordan dashs|whiskey kitchen": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English soft rock singalong; Ana can enjoy songs without following lyrics."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Stevie Nicks and Sinatra are English; stage talk unstated."
+}
+},
+"the arbeda quartet|social club pv": {
+"first": {
+"stage": "none",
+"songs": "none",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Quartet, likely instrumental; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "?",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Quartet music set; whether anyone sings is unknown."
+}
+},
+"the availables|awaysis": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live band; song languages unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "I can't confirm this band's song or banter language."
+}
+},
+"the beatles now and then|act2pv": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Beatles tribute concert; songs in English, no talk to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Beatles songs; the brothers' banter language isn't stated."
+}
+},
+"the best of broadway|act2pv": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Broadway musical revue; English songs, no spoken language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Broadway revue; voices and staging carry it, though any comedy is likely English."
+}
+},
+"the girls from paco s ranch|paco s ranch": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Nightly drag show; lip-sync and dancing need no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Nightly drag, treated as lip-sync."
+}
+},
+"the rat pack show|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Rat Pack tribute concert; English songs, no spoken language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Sinatra-era standards in English; any banter language is unknown."
+}
+},
+"the red bingo with wendy warhol|the red door bar pv": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Drag bingo host talks English; Ana would miss the jokes and calls."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted drag bingo depends on words; Wendy's language isn't stated."
+}
+},
+"the streisand effect starring partiz|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Streisand tribute concert; English songs, no talk to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Streisand repertoire in concert; spoken language not stated."
+}
+},
+"the thursday pour at opal bar pv with kim archer dashs robles|opal bar pv": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English-language singer-songwriter; Ana can enjoy music without following lyrics."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Kim Archer's lounge set is English; mainly about the music."
+}
+},
+"the tryst drag brunch|the tryst puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag brunch; lip-sync and dancing need no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drag brunch may be lip-sync or hosted comedy; language unstated."
+}
+},
+"the tryst drag brunch|the tryst rooftop bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag brunch; lip-sync and dancing need no language."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Drag brunch may be lip-sync or hosted comedy; language unstated."
+}
+},
+"the vampire steven retchless|coco cabaret": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live vocals, dance, illusion; language of any talk unclear."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "?",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Dance and illusion carry much of it, though some storytelling is English."
+}
+},
+"thicc with murff|papi pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool DJ party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool after-party."
+}
+},
+"thrifty thursday at pool club pv at casa cupula|pool club casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party, no talking needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party with go-go dancers."
+}
+},
+"thrifty thursday at pool club pv|casa cupula": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party, no talking needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ pool party with go-go dancers."
+}
+},
+"thursday fetish night at studs|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Fetish bar night; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Fetish bar night; nothing to follow."
+}
+},
+"thursdays at the cave with kim archer bucerias|the cave": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English-language soul, blues, funk, rock and acoustic favorites."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Live soul, blues and rock covers; the music is the draw."
+}
+},
+"tina burner for the gays an honorable discharge|coco cabaret": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English drag comedy with parodies; Ana misses the jokes."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "One-woman comedy with English song parodies."
+}
+},
+"tina the tribute starring diana villamonte|the palm cabaret and bar": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Tina Turner tribute concert; songs in English but no talk to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Tina Turner songs are English; spoken language is unknown."
+}
+},
+"tonny kenneth reimagined|la catrina cantina": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "English-language pop/rock singer; Ana can enjoy the music without following lyrics."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Rock, disco, oldies and pop suggest mostly English songs; patter unknown."
+}
+},
+"trivia 322 la hora mas feliz|whiskey kitchen": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Trivia language not stated"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Spanish title, English listing; trivia language isn't stated."
+}
+},
+"trivia tacos at studs puerto vallarta|studs bear leather bar": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Trivia is talk; bear bar likely English."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Trivia depends on words, but the host's language isn't stated."
+}
+},
+"tuesday music bingo|whiskey kitchen": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Music bingo; host and song language unknown"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted music bingo; neither host language nor song mix is stated."
+}
+},
+"tuesday sessions|diablitos cantina": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink specials at a bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drink specials at a bar; nothing to follow."
+}
+},
+"tuesday stripped down bingo at studs|studs bear leather bar": {
+"first": {
+"stage": "en",
+"songs": "",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Drag bingo host calls numbers in English"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Hosted drag bingo; Tia Gloria's calling language isn't stated."
+}
+},
+"tummy tuesday jockstrap edition|diablos and daddies": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Jockstrap bar night; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Themed bar night with a welcome shot."
+}
+},
+"tummy tuesday partida de rosca|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Board game; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Social game night with rosca; works in either language."
+}
+},
+"tynomi banks she works hard for the money|the palm cabaret and bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag dance numbers and runway glam; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Dance and runway drag spectacle; any chat is secondary."
+}
+},
+"uncut xl with joshua ruiz and cindel|papi pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "After-hours party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "After-hours dance party."
+}
+},
+"underwear nights|studs bear leather bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Underwear night at a bar; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Underwear and dark room night; nobody needs to understand anyone."
+}
+},
+"underwear night|eagle puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Underwear night; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dress-theme bar night; nothing to follow from a stage."
+}
+},
+"unlimited tacos with live dj|the tryst puerto vallarta": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Tacos and DJ; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Tacos and a DJ."
+}
+},
+"unlimited tacos with live dj|the tryst rooftop bar": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Tacos and DJ; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Tacos and a DJ."
+}
+},
+"vaqueros night|diablitos cantina": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Cowboy theme night; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Cowboy theme night at a cantina; no spoken programming listed."
+}
+},
+"varla jean merman tele no varla|the palm cabaret and bar": {
+"first": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "English comedy and parodies; Ana would miss the jokes."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "no",
+"ben": "yes",
+"quote": "",
+"why": "Comedy solo show built on parodies and TV stories."
+}
+},
+"velvet storm|awaysis": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live band; song language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Classic rock, pop and disco are mostly English; stage talk unknown."
+}
+},
+"velvet strings dashs robles|elixir mixology bar": {
+"first": {
+"stage": "none",
+"songs": "none",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Instrumental Spanish guitar; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "none",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Instrumental guitar; \"Spanish guitar\" names a style, not a language."
+}
+},
+"walk like a man|act2pv": {
+"first": {
+"stage": "none",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Frankie Valli tribute concert; English songs, no talk to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "en",
+"songs": "en",
+"ana": "songs",
+"ben": "yes",
+"quote": "",
+"why": "Canadian singer performing Four Seasons hits, all English songs."
+}
+},
+"weekend ritual mimosa bar|whiskey kitchen": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Self-serve mimosa bar; nothing to follow."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Mimosa bar and food."
+}
+},
+"weekend talent brunch|jardin cafe lounge": {
+"first": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Live performer's language and act unknown."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Performer and type of act aren't named."
+}
+},
+"white diamonds pool party|cheeky pool club": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Pool party; nobody needs to understand anyone."
+}
+},
+"white party pv at industry|industry night club pv": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance party; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "DJ dance party."
+}
+},
+"wine food pairing|whiskey kitchen": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Sommelier-hosted pairing; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Sommelier-led pairing depends on talk; language isn't stated."
+}
+},
+"yoga class|vallarta gay community center": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Yoga class language not stated; likely bilingual but unconfirmed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Yoga can be followed by watching."
+}
+},
+"yoga for beginners with christopher|eagle puerto vallarta": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Yoga class language unknown; could be English or Spanish."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Yoga can be followed by watching; instruction language is unstated."
+}
+},
+"yoga gentle flow restore with steve|eagle puerto vallarta": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Yoga class; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Yoga counts as no-language under your rules; teaching language isn't stated."
+}
+},
+"zacks dnd table|playroom pv": {
+"first": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "D&D table; language not stated."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "D&D is spoken storytelling, and the table's language is unstated."
+}
+},
+"zona dramatica drag show|the banana factory": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Drag show of lip-sync and dancing; no language needed."
+},
+"at": "2027-01-01",
+"second": {
+"stage": "?",
+"songs": "?",
+"ana": "?",
+"ben": "?",
+"quote": "",
+"why": "Unclear whether pure lip-sync or hosted with spoken comedy."
+}
+},
+"zumba classes|vallarta gay community center": {
+"first": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Zumba follows music and movement, no talk needed"
+},
+"at": "2027-01-01",
+"second": {
+"stage": "none",
+"songs": "",
+"ana": "yes",
+"ben": "yes",
+"quote": "",
+"why": "Dance fitness is followed by watching and moving."
+}
+}
+}

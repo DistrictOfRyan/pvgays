@@ -241,7 +241,7 @@
     price = price.replace(/\$([\d,]+(?:\.\d\d)?)(?:-\$([\d,]+(?:\.\d\d)?))? (MXN|USD)\b/g, (m, a, b, c) => { const k = c === "MXN" ? "MX$" : "US$"; return k + a + (b ? "-" + k + b : ""); })
       .replace(/(^|[^A-Za-z$])\$(?=\d)/g, "$1MX$"); // one price format site-wide: "MX$757", "US$159" (round-6 review)
     const shortPrice = price && price.length <= 26 ? price : "";
-    const capRest = [(e.neighborhood || "").replace(/ /g, "\u00a0"), shortPrice].filter(Boolean).map(esc).join(" · ");
+    const capRest = [(e.neighborhood || "").replace(/ /g, "\u00a0"), shortPrice, e.lg].filter(Boolean).map(esc).join(" · ");
     const caps = [e.venue ? `<button type="button" class="vnb" data-ven="${esc(fz(e.venue))}" title="${t("Everything here this week", "Todo lo de aquí esta semana")}">${esc(e.venue)}</button>` : "", capRest].filter(Boolean).join(" · ");
     const meta = [e.hh && e.hh.deal ? "" : (detail || e.note), price && !shortPrice ? price : ""].filter(Boolean).join(" · ");
     const hosts = [...new Set(e.sources.map(host))];
@@ -287,7 +287,7 @@
     box.hidden = false;
     box.innerHTML = `<div class="dp-head"><h3><b>${t("Our three", "Nuestros tres")}</b>${t(`for ${dowOf(d)}`, `del ${dowOf(d).toLowerCase()}`)}</h3><small>${fmtShort(d)}, ${t("chosen from the full list below", "elegidos de la lista completa de abajo")}</small></div>` +
       rows.map(({ p, e }, k) => {
-        const where = [e.venue, (e.neighborhood || "").replace(/ /g, "\u00a0")].filter(Boolean).join(" · "); // "Zona Romántica" never splits
+        const where = [e.venue, (e.neighborhood || "").replace(/ /g, "\u00a0"), e.lg].filter(Boolean).join(" · "); // "Zona Romántica" never splits
         const link = e.url || e.sources[0];
         return `<article class="dpick${p.top ? " top" : ""}">${p.top ? `<span class="tag">${t("Top pick", "El favorito")}</span>` : ""}
           <div class="hd">${timeBox(e.time_label)}<span class="n">${String(k + 1).padStart(2, "0")}</span></div>
@@ -461,7 +461,7 @@
 
   const act = (kind, id, label, icon) => `<button type="button" class="ax" data-${kind}="${esc(id)}">${icon || ""}${label}</button>`;
   const rowOf = (e, extra, why) => `<li>${timeBox(e.time_label)}<div><a class="tt" href="${esc(e.url || linkOf(e))}" target="_blank" rel="noopener">${esc(e.name || nameOf(e))}</a>
-    ${why ? `<span class="hk">${esc(why)}</span>` : ""}<span class="tv">${esc(e.venue)}${extra ? ` · <i>${extra}</i>` : ""}</span></div>${svBtn(e.id, e.name || nameOf(e))}</li>`;
+    ${why ? `<span class="hk">${esc(why)}</span>` : ""}<span class="tv">${esc(e.venue)}${e.lg ? ` · ${esc(e.lg)}` : ""}${extra ? ` · <i>${extra}</i>` : ""}</span></div>${svBtn(e.id, e.name || nameOf(e))}</li>`;
 
   /* first thing on the page: what is on this week that isn't on every week, by day, each with why. The weekday leads each
      row, and a midnight show says so in words: "12:00 AM, Friday 1" reads as Thursday night (2026-12-30) */
@@ -478,7 +478,7 @@
     box.innerHTML = `<div class="tn ff"><div class="tn-h"><b>${t("Special this week", "Lo especial de la semana")}</b></div><ul class="el sp">${rows.map(({ x, e }) => {
       const d = addDays(parseISO(e.date), startMin(e) >= 1560 ? 1 : 0), name = ES ? nameOf(e) : x.t || nameOf(e); // 4 AM closes Friday night, and it is Saturday
       return `<li><div class="tm"><b>${esc(dowOf(d).slice(0, 3))}</b><small>${esc(clock(e.time_label))}</small></div><div><a class="tt" href="${esc(linkOf(e))}" target="_blank" rel="noopener">${esc(name)}</a>
-        <span class="tv">${[e.why ? `<i>${esc(e.why)}</i>` : "", esc(x.v || e.venue)].filter(Boolean).join(" · ")}</span></div>${svBtn(e.id, name)}</li>`; }).join("")}</ul></div>`;
+        <span class="tv${e.lg ? " lg" : ""}">${[e.why ? `<i>${esc(e.why)}</i>` : "", esc(x.v || e.venue), esc(e.lg || "")].filter(Boolean).join(" · ")}</span></div>${svBtn(e.id, name)}</li>`; }).join("")}</ul></div>`;
   }
 
   /* then tonight: what you saved, then the day's three while they are ahead, each with its reason to go (the slides and the stories show the

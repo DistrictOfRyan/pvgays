@@ -21,12 +21,13 @@ import week as WK  # noqa: E402
 import picks as PK  # noqa: E402
 import es as ESL  # noqa: E402
 import special as SP  # noqa: E402
+import spoken as SPK  # noqa: E402
 START = WK.week_start()
 DAYS7 = [d.isoformat() for d in WK.window()]
 WEEK = [e for e in json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8")) if e["date"] in DAYS7]
 BY_ID = {e["id"]: e for e in WEEK}
 JUDGE = SP.Judge(json.load(open(os.path.join(HERE, "data", "week_events.json"), encoding="utf-8")))  # why each event is worth this week
-PFILE = PK.load()
+PFILE = PK.for_lang(PK.load(), LANG)  # the Spanish slides have their own three a day and their own five (2027-01-01)
 if not PFILE:
     raise SystemExit("no picks file for %s: run `python picks.py --draft` first, then edit it" % START)
 # (id, display title or None, venue line or None, pitch, top pick)
@@ -141,6 +142,11 @@ def hook_of(e):
     return x.get("hook_es" if ES else "hook") or ""
 
 
+def tongue(e):
+    """"en inglés" or "in Spanish", when it is known and these readers may not speak it."""
+    return esc(SPK.label(SPK.of(e["title"], e.get("venue")), LANG))
+
+
 def ev_block(e, title, venue, pitch, top):
     """With a headline the reason to go is the big type and the event's name stands under it (2026-12-31, the owner: "very dry and boring")."""
     hook = hook_of(e)
@@ -152,7 +158,7 @@ def ev_block(e, title, venue, pitch, top):
     return (f'<article class="ev{" top" if top else ""}" data-id="{esc(e["id"])}">'
             f'{"<span class=tag>%s</span>" % L("top") if top else ""}'
             f'<div class="tm">{tl_html}</div><div class="bd">{f"<div class=\'why w{JUDGE.tier(e)}\'>{esc(why)}</div>" if why else ""}<h3>{esc(hook or title)}</h3>{f"<div class=nm>{esc(title)}</div>" if hook else ""}'
-            f'<div class="where">{esc(v)}{(" · " + esc(price)) if price else ""}</div>'
+            f'<div class="where">{esc(v)}{(" · " + esc(price)) if price else ""}{" · " + tongue(e) if tongue(e) else ""}</div>'
             f'<p>{esc(pitch)}</p><div class="meta">{horses(e["score"])}<span class="src">{esc(host(best_source(e)))}</span></div></div></article>')
 
 
@@ -200,8 +206,9 @@ def cover_list(rows, total):
     for n, (e, title, venue, why, short) in enumerate(rows):
         t = WK.clock(e["time_label"])
         when = "%s, %s %s" % (day_of(e), t[0], t[1].upper()) if t else day_of(e)
-        out.append(f'<li class="{"best" if n == 0 else ""}"><div class="why w2">{esc(why)} · {esc(when)}</div><h3>{esc(title)}</h3>'
-                   f'<div class="where">{esc(venue)}</div>{f"<p>{esc(short)}</p>" if n == 0 and short else ""}</li>')
+        long = " long" if len(title) > 36 else ""   # two lines of the big type push the last line of the cover off the picture (2027-01-01, the Spanish one)
+        out.append(f'<li class="{"best" + long if n == 0 else ""}"><div class="why w2">{esc(why)} · {esc(when)}</div><h3>{esc(title)}</h3>'
+                   f'<div class="where">{esc(venue)}{" · " + tongue(e) if tongue(e) else ""}</div>{f"<p>{esc(short)}</p>" if n == 0 and short else ""}</li>')
     return (f'<div class="nw">{L("not_weekly")}</div><ol class="five">{"".join(out)}</ol>'
             f'<p class="count">{L("cover_more").format(total=total)}</p>')
 
@@ -296,7 +303,7 @@ def build():
     where = ewhere.split(" · ")[0]
     lead = ("Evento de la semana: %s, en %s. %s" if ES else "Event of the week: %s, at %s. %s") % (et, where, E["pitch"])
     if best:
-        lead = "%s: %s." % (L("not_weekly"), "; ".join("%s (%s, %s), %s" % (title, why.lower(), day_of(e).lower() if ES else day_of(e), venue)
+        lead = "%s: %s." % (L("not_weekly"), "; ".join("%s (%s, %s%s), %s" % (title, why.lower(), day_of(e).lower() if ES else day_of(e), ", " + html.unescape(tongue(e)) if tongue(e) else "", venue)
                                                     for e, title, venue, why, _ in best))
     top = (best[0][1], best[0][2], best[0][3], best[0][0]["date"]) if best else (et, where, "", eotw["date"])
     first = opener(*top[:3], date.fromisoformat(top[3]), WK.window()[0])

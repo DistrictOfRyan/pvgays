@@ -17,6 +17,12 @@ built. The weekly run then swaps picks and rewrites pitches by hand before anyth
 "short" is one checkable fact, 62 characters at most. `--draft` writes the block by rule; a person checks each line at its
 source, and `--check` refuses a final file whose block is incomplete (3 to 5 items, a proven label each, two a venue at most).
 
+"days_es", "specials_es" and "eotw_es" are the Spanish side's own, in the same shape (2027-01-01, the owner: "Some places ... mostly have English
+speaking events and we're posting those on the Spanish page", and his yes to this: first what is in Spanish or needs no language; a show in
+English only when it is really special, and then it says "en inglés"; the English side works the same way, the other way round). spoken.py says
+which language a night is in. Every page, card and feed in Spanish reads the file through for_lang(); where a day has no Spanish three, both
+languages show the one three.
+
 Optional on any pick or on "eotw": "performer": ["Name", ...], the people the event's own listing names performing,
 spelled as the listing spells them. It goes only into the page's schema.org markup (event_ld.py), where it wins over
 the listing's own markup. Leave it out when the listing names nobody.
@@ -40,13 +46,17 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import special as SP  # noqa: E402
+import spoken as SPK  # noqa: E402
 import week as WEEK  # noqa: E402
 
 DIR = os.path.join(HERE, "data", "picks")
 OWN_SITE = re.compile(r"gayguidevallarta|gaypv|eventbrite|allevents|showmepv|meetup|outandabout")
 # Listings we never pick for a social card: services and recurring support meetings are on the site, not the cards.
-NEVER = re.compile(r"(?i)\b(rapid test|testing|clinic|support group|aa meeting|alcoholics|narcotics|al-anon|recovery|"
+MENU = re.compile(r"(?i)\b(?:meatball|taco|wing|pizza|burger|sushi|rib|pasta|oyster|steak|lobster|curry|paella|pozole|ceviche)s?\b[^|]{0,20}\b"
+                  r"(?:(?:mon|tues|wednes|thurs|fri|satur|sun)days?|nights?|lunes|martes|mi[e\u00e9]rcoles|jueves|viernes|s[a\u00e1]bados?|domingos?)\b")  # "Meatball Mondays" is a menu, not an outing
+NEVER = re.compile(r"(?i)\b(rapid tests?|testing|clinic|support group|aa meeting|alcoholics|narcotics|al-anon|recovery|"
                    r"office hours|vaccin|prep consult|therapy)\b")
+NEVER = re.compile(NEVER.pattern + "|" + MENU.pattern.replace("(?i)", ""))
 
 
 def path(start=None):
@@ -60,6 +70,19 @@ def load(start=None):
 
 PROMO_OPEN = re.compile(r"(?i)^(experience|enjoy|discover|join us for|join us at|don'?t miss|immerse yourself in|step into|"
                         r"embark on|get ready for|come and enjoy|come enjoy)\s+(the\s+)?")
+
+
+def for_lang(p, lang):
+    """The picks file as the pages of one language show it."""
+    if not p or lang != "es":
+        return p
+    own = p.get("days_es") or {}
+    return dict(p, days={d: own.get(d) or rows for d, rows in (p.get("days") or {}).items()}, specials=p.get("specials_es") or p.get("specials"), eotw=p.get("eotw_es") or p.get("eotw"))
+
+
+def suits(e, lang):
+    """0 when readers of this language can follow the event, up to 4 when it is known to be in the other one (spoken.rank)."""
+    return SPK.rank(SPK.of(e["title"], e.get("venue")), lang)
 
 
 def norm_title(t):
@@ -291,6 +314,24 @@ def choose(pool, J, had=()):
     return sorted(out, key=pool.index)
 
 
+KNOWN = re.compile(r"(?i)drag race|la m[aá]s draga")
+
+
+def choose_for(lang, pool, J, had=()):
+    """The five for the readers of one language: what is in theirs or needs none, and one show in the other when it is really special, which
+    here means an opening, a last date or one night only. With five of their own already, only a name from Drag Race still gets in: readers in
+    Spanish know her too."""
+    import lines as LN
+    near, strange = [e for e in pool if suits(e, lang) < 3], [e for e in pool if suits(e, lang) >= 3 and J.judge(e)[0] == "special"]
+    out = choose(near, J, had)
+    about = lambda e: " ".join(str(x) for x in (e["title"], e.get("description"), *((LN.by_hand(e) or {}).get(k) for k in ("short", "facts"))) if x)
+    strange.sort(key=lambda e: not KNOWN.search(about(e)))
+    if strange and (len(out) < MOST_SPECIALS or KNOWN.search(about(strange[0]))):
+        last = [e for e in reversed(out) if not last_date(e, J)]
+        out = [e for e in out if len(out) < MOST_SPECIALS or e is not last[0]] + strange[:1]
+    return sorted(out, key=lambda e: (suits(e, lang) >= 3, pool.index(e)))   # it never opens the list
+
+
 def specials(p, events, J, first=None):
     """The week's five as [(event, item)], best first: the picks file's block, else the rule. A special has a label we can
     prove (opening night, last date on sale, one night only, once a month); without one it waits for a person to check it."""
@@ -298,14 +339,14 @@ def specials(p, events, J, first=None):
     if block.get("items"):
         return [(by[x["id"]], x) for x in block["items"] if x["id"] in by and (not first or by[x["id"]]["date"] >= first)][:MOST_SPECIALS]
     start = (p or {}).get("week_start") or WEEK.week_start().isoformat()
-    return [(e, {"id": e["id"]}) for e in choose(candidates(events, J, start, first), J, past_specials(start))]
+    return [(e, {"id": e["id"]}) for e in choose_for((p or {}).get("lang") or "en", candidates(events, J, start, first), J, past_specials(start))]
 
 
-def next_up(five, events, J, start, n=30):
+def next_up(five, events, J, start, n=30, lang="en"):
     """The specials after the five, best first: the home page's list takes them in as the five pass (2026-12-30: on Saturday at
-    noon it had one row left, and that night's one-night show wasn't it)."""
+    noon it had one row left, and that night's one-night show wasn't it). What readers of this language can't follow comes last."""
     out = [e for e, _ in five]
-    for e in candidates(events, J, start):
+    for e in sorted(candidates(events, J, start), key=lambda e: suits(e, lang) >= 3):
         if len(out) >= len(five) + n:
             break
         if not any(SP.same(SP.key(e["title"], e["venue"]), SP.key(o["title"], o["venue"])) for o in out) and sum(venue_of(o) == venue_of(e) for o in out) < PER_VENUE + 1:
@@ -324,12 +365,12 @@ def hook(e, J, title=None):
     return {"hook": [short_name(title), verb, DAY_EN[d]], "hook_es": "%s: %s, %s" % (J.tag(e, "es"), title, DAY_ES[d])}
 
 
-def block_for(events, J, start):
+def block_for(events, J, start, lang="en"):
     """The specials block as the draft writes it. "short" comes from data/hand_lines.json, else it stays empty unless the
     listing's first sentence fits whole: a person writes it from the event's own page before the picks are final."""
     import lines as LN
     items = []
-    for e, _ in specials({"week_start": start}, events, J):
+    for e, _ in specials({"week_start": start, "lang": lang}, events, J):
         line, h = first_sentence(e.get("description"), 10 ** 6), LN.by_hand(e) or {}
         items.append({"id": e["id"], "title": h.get("name") or e["title"].strip(" .:-"), "venue": VENUES.get(e["venue"], e["venue"]),
                       "short": h.get("short") or (line if 20 <= len(line) <= SHORT else ""), "short_es": h.get("short_es") or ""})
@@ -352,10 +393,13 @@ def hook_problems(lines, x, e, J):
     return ["the hook says %r, which the first special (%s, %s) does not" % (" ".join(odd), x.get("title") or e["title"], tag)] if odd else []
 
 
-def block_problems(p, events, J, today=None):
+def block_problems(p, events, J, today=None, lang="en"):
     """Problems with the specials block. `events` is {id: event}. A final picks file must carry a complete one."""
     block, bad = p.get("specials") or {}, []
     items = block.get("items") or []
+    strange = [x for x in items if x["id"] in events and suits(events[x["id"]], lang) >= 3]
+    if len(strange) > 1 or strange and items[0] is strange[0]:
+        bad.append("the %s five: %s; one at most, never first" % ({"es": "Spanish", "en": "English"}[lang], " and ".join("%r is %s" % (x.get("title") or x["id"], SPK.words(SPK.of(events[x["id"]]["title"], events[x["id"]]["venue"]))) for x in strange)))
     final = p.get("status") == "final"
     found = []
     for x in items:
@@ -418,8 +462,23 @@ def check(start=None, today=None):
     if not p:
         return ["no picks file for %s" % start]
     events = {e["id"]: e for e in SP.events_now()}
-    J, bad = SP.Judge(list(events.values())), []
-    good, once = SP.ORDER["limited"], SP.ORDER["special bar night"]
+    J = SP.Judge(list(events.values()))
+    bad = problems_for(p, events, J, start, today)
+    if p.get("days_es") or p.get("specials_es"):
+        bad += ["Spanish: " + x for x in problems_for(for_lang(p, "es"), events, J, start, today, "es", bool(p.get("specials_es"))) if x not in bad]
+    return bad
+
+
+def problems_for(p, events, J, start, today, lang="en", own_five=True):
+    """check() for the readers of one language: an event they can't follow is never the better choice, and never theirs unless their five have it."""
+    bad, good, once = [], SP.ORDER["limited"], SP.ORDER["special bar night"]
+    five, mine_all = {x["id"] for x in (p.get("specials") or {}).get("items") or []}, {x["id"] for rows in (p.get("days") or {}).values() for x in rows}
+    for d, rows in (p.get("days") or {}).items() if start >= "2027-01-04" else ():
+        strange = [x for x in rows if x["id"] in events and suits(events[x["id"]], lang) >= 3]
+        odd = [x for x in strange if x["id"] not in five]
+        if d >= today and (odd or len(strange) > 1):
+            bad.append("%s picks %s, %s; only one of the week's five may be" % (d, " and ".join(repr(x["title"]) for x in odd or strange), SPK.words(SPK.of(events[(odd or strange)[0]["id"]]["title"], events[(odd or strange)[0]["id"]]["venue"]))))
+    events = {i: e for i, e in events.items() if suits(e, lang) < 3 or i in mine_all or own_five and i in five}
     # A festival picked on one day has had its turn: nothing repeats inside a week.
     turn = [(d, SP.key(events[x["id"]]["title"], events[x["id"]]["venue"])) for d, rows in p.get("days", {}).items() for x in rows if x["id"] in events]
     for d, rows in p.get("days", {}).items():
@@ -441,6 +500,10 @@ def check(start=None, today=None):
         for x, e in mine:
             if x.get("weekly_ok") or (len(out) == 1 and e is out[0] and not x.get("top")):   # the one thing away from the stages may be a weekly one
                 continue
+            if between(e, J) and lang != "en" and len({venue_of(o) for o in events.values() if o["date"] == d and suits(o, lang) < 3 and not between(o, J) and not blocked(o)
+                                                       and not any(o.get(k) for k in ("service", "projected", "hh"))
+                                                       and not (night(o) and J.tier(o) == 0) and not NEVER.search(o["title"])}) < 3:
+                continue   # with fewer than three other places that suit them, a long run they enjoy is better than a show they can't follow
             if between(e, J):
                 bad.append("%s picks %r in the middle of its run: a long run shows in its first and last week only" % (d, x["title"]))
                 continue
@@ -448,15 +511,15 @@ def check(start=None, today=None):
             if not regular and J.order(e) >= (good if x.get("top") else once):
                 continue
             theirs = {SP.key("", o["venue"])[1] for _, o in mine if o is not e}
-            above = lambda o: J.order(o) > J.order(e) or (regular and J.tier(o) == 2)
+            above = lambda o: suits(o, lang) <= suits(e, lang) and (J.order(o) > J.order(e) or (regular and J.tier(o) == 2))   # a rarer show they follow less well is not the better one
             full = any(night(o) for _, o in mine if o is not e)   # the day has its bar night or party: a second one is not "better" than a game night or a film
             better = [o for o in special if above(o) and SP.key("", o["venue"])[1] not in theirs and o["id"] not in {q["id"] for q, _ in mine} and not (full and night(o))]
             if x.get("top"):  # the lead has to be the day's best, so a special in second place counts too
-                better += [o for _, o in mine if o is not e and J.order(o) > J.order(e) and J.order(o) >= good]
+                better += [o for _, o in mine if o is not e and J.order(o) > J.order(e) and J.order(o) >= good and suits(o, lang) <= suits(e, lang)]
             if better:
                 bad.append("%s %s %r (%s) while %s" % (d, "leads with" if x.get("top") else "picks", x["title"], J.judge(e)[1],
                            "; ".join("%s at %s is %s" % (o["title"], o["venue"], J.judge(o)[0]) for o in better[:3])))
-    bad += block_problems(p, events, J)
+    bad += block_problems(p, events, J, lang=lang) if lang == "en" or own_five else []
     w = p.get("eotw") or {}
     e = events.get(w.get("id"))
     if e and not w.get("weekly_ok") and J.order(e) < good and any(J.order(x) >= good for x in events.values()):
@@ -467,7 +530,7 @@ def check(start=None, today=None):
 WEAK = re.compile(r"(?i)\b(vibes?|unforgettable|don'?t miss|must[- ]see|get ready|something for everyone|inolvidable|imperdible|no te lo pierdas)\b")
 
 
-def plan_for(day, events, J, root=HERE):
+def plan_for(day, events, J, root=HERE, lang="en"):
     """The edited day (data/daily/<date>.json) as three picks with headlines, or [] when there is none, it was never checked, or one of
     the three can't be shown any more: then the drafted three stay. An editor outside this repo writes it (2026-12-31, the owner: "it looks
     like we're still just posting bar events. The posts ... are very dry and boring"): three different kinds of outing, one bar night at most,
@@ -477,7 +540,7 @@ def plan_for(day, events, J, root=HERE):
         plan = json.load(open(os.path.join(root, "data", "daily", day + ".json"), encoding="utf-8"))
     except (OSError, ValueError):
         return []
-    rows = plan.get("picks") or []
+    rows = plan.get("picks_es" if lang == "es" else "picks") or []
     ok = lambda x: (x.get("id") in events and events[x["id"]]["date"] == day and not blocked(events[x["id"]])  # noqa: E731
                     and all(x.get(k) and not WEAK.search(x[k]) for k in ("hook", "line", "hook_es", "line_es")))
     if not plan.get("checked") or plan.get("date") != day or len(rows) != 3 or len({x.get("id") for x in rows}) != 3 or not all(map(ok, rows)):
@@ -489,20 +552,31 @@ def edited(p, events=None, J=None, root=HERE):
     """Puts the edited days into a picks file, and says which days kept the drafted three. What the week's cover announces leads its day."""
     events = {e["id"]: e for e in (SP.events_now() if events is None else events)}
     J = J or SP.Judge(list(events.values()))
-    five = [x["id"] for x in (p.get("specials") or {}).get("items") or []]
     import lines as LN
-    kept = []
-    for d, old in p["days"].items():
-        rows = plan_for(d, events, J, root)
-        missing = [i for i in five if i in events and events[i]["date"] == d and i not in {x["id"] for x in rows}]
-        if not rows or missing or any(x.get("by") == "hand" for x in old):
-            kept.append((d, "edited by hand" if any(x.get("by") == "hand" for x in old) else "no good plan" if not rows else "the plan leaves out " + ", ".join(events[i]["title"] for i in missing)))
-            continue
-        # the cover's specials lead, then what is on once or for a few dates, then the rest in the editor's order: --check asks the same of a lead
-        news = lambda x: J.order(events[x["id"]]) >= SP.ORDER["limited"]  # noqa: E731
-        rows = sorted(rows, key=lambda x: (five.index(x["id"]) if x["id"] in five else 9, not news(x), not news(x) and J.tier(events[x["id"]]) == 0))
-        p["days"][d] = [{"id": x["id"], "title": (LN.by_hand(events[x["id"]]) or {}).get("name") or x.get("name") or events[x["id"]]["title"], "venue": None, "hook": x["hook"], "hook_es": x["hook_es"],
-                         "pitch": x["line"], "pitch_es": x["line_es"], "top": i == 0, "rarity": ": ".join(J.judge(events[x["id"]])), "by": "editor"} for i, x in enumerate(rows)]
+    kept, own = [], {}
+    for lang in ("en", "es"):
+        five = [x["id"] for x in (for_lang(p, lang).get("specials") or {}).get("items") or []]
+        if lang == "es" and not p.get("specials_es"):   # a week with one five for both: what its Spanish readers can't follow doesn't bind their days
+            five = [i for i in five if i not in events or suits(events[i], "es") < 3]
+        for d, old in p["days"].items():
+            rows = plan_for(d, events, J, root, lang)
+            if lang == "es" and not rows:
+                continue   # one three for both languages
+            missing = [i for i in five if i in events and events[i]["date"] == d and i not in {x["id"] for x in rows}]
+            if not rows or missing or any(x.get("by") == "hand" for x in old):
+                kept.append((d + (" in Spanish" if lang == "es" else ""), "edited by hand" if any(x.get("by") == "hand" for x in old) else "no good plan" if not rows else "the plan leaves out " + ", ".join(events[i]["title"] for i in missing)))
+                continue
+            # the cover's specials lead, then what is on once or for a few dates, then the rest in the editor's order: --check asks the same of a lead.
+            # What these readers can't follow never leads
+            news = lambda x: J.order(events[x["id"]]) >= SP.ORDER["limited"]  # noqa: E731
+            strange = lambda x: suits(events[x["id"]], lang) >= 3  # noqa: E731
+            rows = sorted(rows, key=lambda x: (strange(x), five.index(x["id"]) if x["id"] in five else 9, not news(x), not news(x) and J.tier(events[x["id"]]) == 0))
+            (own if lang == "es" else p["days"])[d] = [{"id": x["id"], "title": (LN.by_hand(events[x["id"]]) or {}).get("name") or x.get("name") or events[x["id"]]["title"], "venue": None, "hook": x["hook"], "hook_es": x["hook_es"],
+                                                        "pitch": x["line"], "pitch_es": x["line_es"], "top": i == 0, "rarity": ": ".join(J.judge(events[x["id"]])), "by": "editor"} for i, x in enumerate(rows)]
+    if own:
+        p["days_es"] = own
+    else:
+        p.pop("days_es", None)
     return kept
 
 
@@ -545,18 +619,17 @@ def draft(start=None, events=None):
         days[d.isoformat()] = chosen
     # the event of the week is the first of the week's five (2026-12-30: the cover said Raja and the home page said a folk duo's last date)
     lead = next((e for e, _ in specials({"week_start": start}, events, J)), None)
+    lead_es = next((e for e, _ in specials({"week_start": start, "lang": "es"}, events, J)), None) or lead
     best = lead or max((e for e in events if not NEVER.search(e["title"]) and not blocked(e)), key=lambda e: (R(e), e["date"] >= start), default=None)
     if write:
-        sentences(list({e["id"]: e for e in sum(days.values(), []) + [best] if e}.values()))
+        sentences(list({e["id"]: e for e in sum(days.values(), []) + [best, lead_es] if e}.values()))
     import lines as LN
     name = lambda e: (LN.by_hand(e) or {}).get("name") or e["title"]  # a shorter name for a card, from data/hand_lines.json
     days = {d: [{"id": e["id"], "title": name(e), "venue": None, "pitch": pitch(e), "top": i == 0, "rarity": ": ".join(J.judge(e))}
                 for i, e in enumerate(rows)] for d, rows in days.items()}  # best first
-    out = {"week_start": start, "status": "draft",
-           "eotw": {"id": best["id"], "title": name(best), "pitch": pitch(best, 200),
-                    "why": "", "rarity": ": ".join(J.judge(best))} if best else None,
-           "specials": block_for(events, J, start),
-           "days": days}
+    of_week = lambda e: {"id": e["id"], "title": name(e), "pitch": pitch(e, 200), "why": "", "rarity": ": ".join(J.judge(e))} if e else None
+    out = {"week_start": start, "status": "draft", "eotw": of_week(best), "specials": block_for(events, J, start), "days": days,
+           "eotw_es": of_week(lead_es or best), "specials_es": block_for(events, J, start, "es")}   # the Spanish side's own (for_lang)
     if len(out["specials"]["items"]) < FEWEST:
         print("picks: only %d specials this week, %d at least for a Reel. Check listings at their source, or post town news; "
               "never fill up with regular nights." % (len(out["specials"]["items"]), FEWEST))

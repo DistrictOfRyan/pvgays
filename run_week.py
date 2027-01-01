@@ -115,6 +115,12 @@ def main():
     if len(inweek) < MIN_EVENTS:
         print(f"FAIL only {len(inweek)} events; a normal week has 350+. Not building.")
         return 3
+    # which language each night is in (2027-01-01): each language's pages, slides and stories have their own picks. Two readers are asked, and only
+    # what both say is known. The second one lives outside this repo; without him only what a listing says itself counts
+    reader = os.path.join(HERE, "social", "second_reader.py")
+    results["spoken"] = run("spoken", ["spoken.py"], timeout=600)
+    if os.path.exists(reader):
+        results["spoken_second"] = run("spoken_second", [reader], timeout=1500)
     if not os.path.exists(os.path.join(HERE, "data", "picks", START + ".json")):
         results["picks"] = run("picks", ["picks.py", "--draft"])
     results.update(edit_days())
@@ -141,6 +147,7 @@ def main():
     results["check_nights"] = run("check_nights", ["week.py", "--selftest"])  # which night a 4 AM party belongs to, and until when a party is on (2026-12-31)
     results["check_guide_lines"] = run("check_guide_lines", [os.path.join("scrapers", "burly.py"), "selftest"])  # "open bar until 1" is no event at 1pm (2026-12-31)
     results["check_months"] = run("check_months", ["ahead.py", "--selftest"])  # the week of January 4 keeps January 11 to 31 (2026-12-31)
+    results["check_spoken"] = run("check_spoken", ["spoken.py", "--selftest"])  # "en inglés" only where two readers agree (2027-01-01)
     results["check_menu"] = run("check_menu", ["site_nav.py", "--check"])  # one menu, the same words on every page (2026-12-30)
     results["check_women"] = run("check_women", ["lesbian.py", "--check"])  # the women's page: its sections, sources and dates (2026-12-30)
     results["check_sticky"] = run("check_sticky", ["check_sticky.py"], timeout=600)  # tonight, saving, sharing, calendar feed (2026-12-23)
@@ -206,7 +213,7 @@ def publish():
     subprocess.check_call([PY, "site_files.py"], cwd=HERE)
     subprocess.check_call(["git", "add", "-A", "docs", "data/picks", "data/week_events.json", "data/week_stats.json", "data/i18n", "data/ahead.json",
                            "data/seen", "data/act2_season.json", "data/special_checks.json",
-                           "data/runs.json", "data/event_notes.json", "data/week_history.json", "data/getting_there.json", "data/community_sources.json"], cwd=HERE)
+                           "data/runs.json", "data/event_notes.json", "data/week_history.json", "data/getting_there.json", "data/community_sources.json", "data/spoken.json"], cwd=HERE)
     if subprocess.call(["git", "diff", "--cached", "--quiet"], cwd=HERE) == 0:
         print("nothing changed since the last build")
     else:

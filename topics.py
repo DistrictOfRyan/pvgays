@@ -187,6 +187,7 @@ class Page:
         venue = f'<a href="{esc(maps(e["venue"], e.get("address")))}" target="_blank" rel="noopener">{esc(e["venue"])}</a>' if e.get("venue") else ""
         area = f' · {esc(clean(e["_area"]))}' if e.get("_area") else ""
         price = f' · {esc(clean(e["price"]))}' if e.get("price") and len(e["price"]) < 40 else ""
+        price += f' · {esc(e["lg"])}' if e.get("lg") else ""   # "en inglés" or "in Spanish", where the page's readers may not speak it
         why = clean((pick or {}).get("hook"))   # the headline the slides and the stories have
         return (f'<li class="ev{" pick" if pick else ""}"{till(e, stay(e))}><span class="t">{esc(CLOCK_WORDS.get(e.get("time_label"), self.tr(e.get("time_label"))) if self.lang == "es" else self.tr(e.get("time_label")))}</span><div>'
                 + (f'<span class="tag">{self.L["pick"]}</span>' if pick else "")

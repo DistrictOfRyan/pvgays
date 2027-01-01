@@ -583,7 +583,10 @@ def build_page(c):
     eo = config["eotw"] or {}
     for f in ("when", "description", "why"):  # "where" is the venue's own name
         T.want(eo.get(f), [eo.get("name"), eo.get("where")])
-    for rows in (config.get("day_picks") or {}).values():
+    eo = config.get("eotw_es") or {}
+    for f in ("when", "description", "why"):
+        T.want(eo.get(f), [eo.get("name"), eo.get("where")])
+    for rows in [*(config.get("day_picks") or {}).values(), *(config.get("day_picks_es") or {}).values()]:
         for p in rows:
             if not p.get("pitch_es"):  # an edited day brings its own Spanish (picks.edited)
                 T.want(p.get("pitch"), [p.get("title")])
@@ -601,7 +604,7 @@ def build_page(c):
     tr = T.get
     TT = titles_es([(e.get("title"), e.get("venue")) for e in week]
                    + [(e["note"], "") for e in week if e.get("note")]  # "BOGO until 9 & BurritoX Ladies Special" (round 9)
-                   + [(p.get("title"), "") for rows in (config.get("day_picks") or {}).values() for p in rows])
+                   + [(p.get("title"), "") for k in ("day_picks", "day_picks_es") for rows in (config.get(k) or {}).values() for p in rows])
 
     data_es = _cp.deepcopy(data)
     for e in data_es:
@@ -638,6 +641,10 @@ def build_page(c):
             e["note"] = fix_es(title_es(e["note"], TT))
         if e.get("why_es"):
             e["why"] = e.pop("why_es")
+        e.pop("lg", None)   # "in Spanish" is for the English page; here it says "en inglés"
+        if e.get("lg_es"):
+            e["lg"] = e.pop("lg_es")
+        e["w"] = e.pop("w_es", e.get("w"))
         e.pop("line", None)  # the Spanish row gets the line written in Spanish, never the English one
         if e.get("line_es"):
             e["line"] = fix_es(gloss_es(e.pop("line_es"), mid=True))
@@ -665,6 +672,12 @@ def build_page(c):
                            f"cada uno es cuántos eventos de la semana publicó; {c['multi']} eventos aparecieron en dos o más, y así "
                            f"es como se detectan los duplicados. El directorio se basa en {len(c['sources'])} fuentes, desde las "
                            f"páginas de los propios lugares hasta las del centro comunitario."))
+    for k in ("day_picks", "specials", "specials_next", "eotw"):   # the Spanish page's own three a day, five and event of the week (picks.for_lang)
+        own = cf_.pop(k + "_es", None)
+        if own:
+            cf_[k] = own
+    for e in week_es:
+        e["pick"] = e["id"] == (cf_.get("eotw") or {}).get("id")
     if cf_.get("eotw"):
         for f in ("when", "description", "why"):
             if cf_["eotw"].get(f):

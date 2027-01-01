@@ -1,0 +1,30 @@
+{
+ "about": "What a person found out about the language of a show. It comes before both readers (spoken.py). \"show\" is a pattern for its name, \"venue\" part of the place's, \"lang\" en, es, both or none, \"songs\" the language of the songs, \"why\" the evidence with its page.",
+ "rows": [
+  {
+   "show": "^evita loca",
+   "lang": "en",
+   "songs": "en",
+   "why": "Sharp wit and theatrical comedy between Broadway songs, sold in English: https://thepalmcabaret.com/event/evita-loca-songs-from-my-box/ (2027-01-01)"
+  },
+  {
+   "show": "^miss conception",
+   "lang": "en",
+   "songs": "en",
+   "why": "A musical parody with original English lyrics by Sherry Vine and Kevin Levesque: https://thepalmcabaret.com/event/miss-conception-scream-kween-11/ (2027-01-01)"
+  },
+  {
+   "show": "drag race",
+   "venue": "playroom",
+   "lang": "none",
+   "songs": "",
+   "why": "Playroom lists it in Spanish and in English, with a local host and a dance game after the episode: https://www.playroompv.com/actividades (2027-01-01)"
+  },
+  {
+   "show": "dream big, shine bright",
+   "lang": "?",
+   "songs": "",
+   "why": "Songs and stories by Marie Michele Oaks; the stories matter, and neither the page nor anything else we found says in which language she tells them: https://blackmirrorpv.com/event?e=2027-dream-big-shine-bright-love-always-2027-01-02 (2027-01-01)"
+  }
+ ]
+}

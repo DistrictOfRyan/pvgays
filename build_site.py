@@ -407,7 +407,9 @@ def main():
     # read, before a pick renames a row, so the page, the cards and the replay give the same answer (2026-12-30).
     import special as SP
     raw = json.loads(rd("data", "week_events.json"))
+    import spoken as SPK
     judge, shows, asread = SP.Judge(raw), PK.show_ids(raw), {e["id"]: e for e in raw}
+    LATER = {0: 0, 1: 0, 2: 0, 3: 50000, 4: 50000}  # below every other event of the night, above nothing at all (picks.weight stays under 50,000)
     for ev in week:
         r = asread[ev["id"]]
         ev.update(w=PK.weight(r, judge), tier=judge.tier(r), show=shows[r["id"]])
@@ -419,6 +421,11 @@ def main():
             ev["till"] = WK.stays(r)  # a party, or a posted end: "Tonight" keeps it until then; a boat, until it leaves (app.js tillMin)
         if judge.label(r):
             ev.update(why=judge.label(r), why_es=judge.label(r, "es"))
+        # which language it is in, where that is known: said on the page of the other language, where it also stands behind the rest of a short
+        # list (2027-01-01, the owner: "mostly have English speaking events and we're posting those on the Spanish page")
+        spoken = SPK.of(r["title"], r.get("venue"))
+        ev.update({k: v for k, v in (("lg", SPK.label(spoken, "en")), ("lg_es", SPK.label(spoken, "es"))) if v})
+        ev.update(w=ev["w"] - LATER[SPK.rank(spoken, "en")], w_es=ev["w"] - LATER[SPK.rank(spoken, "es")])
     wstats = json.loads(rd("data", "week_stats.json"))
     import merge_week
     whosts = sorted({re.sub(r"^www\.", "", u.split("/")[2]) for e in week for u in e["sources"]})
@@ -575,6 +582,13 @@ def main():
                 "where": ev["venue"], "description": E.get("pitch") or ev["description"], "score": ev["score"],
                 "sources": ev["sources"], "why": E.get("why") or ""}
     eotw["id"] = E["id"]  # so the agenda row shows the same name as the box
+    E_ES = PK.for_lang(PF, "es")["eotw"]   # the Spanish page's own event of the week, and its own five
+    FIVE_ES = PK.specials(PK.for_lang(PF, "es"), raw, judge)
+    ev_es, eotw_es = wev.get(E_ES["id"]), None
+    if ev_es and E_ES["id"] != E["id"]:
+        d_ = WK.dt.date.fromisoformat(ev_es["date"])
+        eotw_es = {"name": E_ES.get("title") or ev_es["title"], "when": "%s, %s %d · %s" % (d_.strftime("%A"), WK.MONTHS[d_.month - 1], d_.day, ev_es["time_label"]),
+                   "where": ev_es["venue"], "description": E_ES.get("pitch") or ev_es["description"], "score": ev_es["score"], "sources": ev_es["sources"], "why": E_ES.get("why") or "", "id": E_ES["id"]}
     import lesbian as _LZ  # a women's night gets a link to the women's page under its box (round-6 review)
     _ev = next((x for x in week if x["id"] == E["id"]), {})
     eotw["women"] = bool(_ev.get("category") == "women" or _LZ.TITLE_RX.search(eotw.get("name") or "") or _LZ.TITLE_RX.search(_ev.get("title") or ""))
@@ -618,7 +632,7 @@ def main():
         "ahead": AHEAD,
         "preview_date": TODAY.isoformat(),
         "week_start": WK.week_start().isoformat(),
-        "eotw": eotw,
+        "eotw": eotw, "eotw_es": eotw_es,
         "sections": SECTIONS,
         "areas": [accent(a) for a in AR.AREAS] + [NOWHERE],
         "deep_picks": picks["deep"],
@@ -642,8 +656,12 @@ def main():
         "today": TODAY.isoformat(),
         "specials": [{"id": e["id"], "t": x.get("title") or "", "v": x.get("venue") or ""} for e, x in PK.specials(PF, raw, judge) if e["id"] in wev],
         "specials_next": [e["id"] for e in PK.next_up(PK.specials(PF, raw, judge), raw, judge, WK.week_start().isoformat()) if e["id"] in wev],  # they step in as the five pass
+        "specials_es": [{"id": e["id"], "t": x.get("title") or "", "v": x.get("venue") or ""} for e, x in FIVE_ES if e["id"] in wev],  # the Spanish page's own (es.py)
+        "specials_next_es": [e["id"] for e in PK.next_up(FIVE_ES, raw, judge, WK.week_start().isoformat(), lang="es") if e["id"] in wev],
         "day_picks": {d: [{"id": p["id"], "title": accent(p.get("title") or ""), "pitch": p.get("pitch"), "top": bool(p.get("top")), **{k: p[k] for k in ("hook", "hook_es", "pitch_es") if p.get(k)}} for p in rows]
                       for d, rows in (PF.get("days") or {}).items()},
+        "day_picks_es": {d: [{"id": p["id"], "title": accent(p.get("title") or ""), "pitch": p.get("pitch"), "top": bool(p.get("top")), **{k: p[k] for k in ("hook", "hook_es", "pitch_es") if p.get(k)}} for p in rows]
+                         for d, rows in (PK.for_lang(PF, "es").get("days") or {}).items()},
         "feed_names": {"gayguidevallarta.com": "GayGuide Vallarta", "gaypv.com": "GayPV", "showmepv.com": "ShowMe PV",
                        "eventbrite.com": "Eventbrite", "eventbrite.com.mx": "Eventbrite México",
                        "thepalmcabaret.com": "The Palm Cabaret", "coco-cabaret.com": "Coco Cabaret",
@@ -904,7 +922,8 @@ def main():
 
     copy.update(SITE_ROOT=URL, LOCALE="en_US", ALT=ES.alternates(URL), LANGSW=ES.switch(False), TOPNAV=SN.links("en", "week"), JUMP=SN.jump("en", SN.HOME["en"]), NAVCSS=SN.CSS)
     config["lang"] = "en"
-    html = page(rd("template.html"), copy, data, [{k: v for k, v in e.items() if k not in ("line_es", "why_es")} for e in week], config)
+    html = page(rd("template.html"), copy, data, [{k: v for k, v in e.items() if k not in ("line_es", "why_es", "lg_es", "w_es")} for e in week],
+                {k: v for k, v in config.items() if k not in ("day_picks_es", "specials_es", "specials_next_es", "eotw_es")})
     open(os.path.join(SITE, "index.html"), "w", encoding="utf-8").write(html)
 
     # The Spanish edition: same data, same layout, at /es/
