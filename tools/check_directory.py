@@ -54,6 +54,28 @@ def over(m, today=None):
     return out
 
 
+MONTHS = "january february march april may june july august september october november december".split()
+UNTIL = re.compile(r"(?i)\b(?:through|until|till|good to|next:)\s+(%s)[a-z]*\.?\s+(\d{1,2})(?!\d)(?:,?\s+(20\d\d))?" % "|".join(m[:3] for m in MONTHS))
+HOURS_IN = re.compile(r"(?i)\d\s*(?:am|pm)\b[^.;]{0,12}\bin\s+(%s)\b(?!\s+20\d\d)" % "|".join(MONTHS))
+
+
+def ended(m, today=None):
+    """Prices, hours and a "Next:" that were only good until a day or a month that is over: "US$205 through Dec 31, 2026", "5 to 9pm in
+    December" (both still up on January 1, 2027). [(name, field, words)]"""
+    today, out = today or dt.date.today(), []
+    num = lambda s: next(i for i, x in enumerate(MONTHS, 1) if x.startswith(s.lower()[:3]))
+    for e in live(m):
+        for k in ("when", "price", "description"):
+            v = str(e.get(k) or "")
+            for h in UNTIL.finditer(v):
+                mo, d = num(h[1]), int(h[2])
+                y = int(h[3]) if h[3] else today.year - (1 if mo > today.month + 3 else 0)
+                if 1 <= d <= 28 + (mo != 2) * 2 + (mo in (1, 3, 5, 7, 8, 10, 12)) and today - dt.timedelta(days=200) < dt.date(y, mo, d) < today and not e.get("until"):
+                    out.append((e["name"], k, h[0]))
+            out += [(e["name"], k, h[0]) for h in HOURS_IN.finditer(v) if k == "when" and 1 <= (today.month - num(h[1])) % 12 <= 4]
+    return out
+
+
 def main():
     cmd = sys.argv[1]
     m = master()
@@ -61,7 +83,10 @@ def main():
         bad = over(m)
         for e in bad:
             print("  %-60s %s" % (e["name"][:60], e["when"][:110]))
-        print("live entries whose dates have all passed:", len(bad)); return not bad
+        gone = ended(m)
+        for name, field, words in gone:
+            print("  %-60s %s: %s" % (name[:60], field, words))
+        print("live entries whose dates have all passed:", len(bad), "| prices or hours that have ended:", len(gone)); return not bad and not gone
     if cmd == "live-count":
         n = len(live(m)); need = int(sys.argv[2])
         print("live entries:", n, "need", need); return n >= need

@@ -807,7 +807,7 @@ def main():
         # special a source names (The owner, 2026-12-11). The weekly list above still supplies the shows.
         import happy as HHM
         hh = []
-        for t in sorted(HHM.load(), key=lambda t: (t["start"], HHM.hm(t["end"]) or 1440, t["venue"])):
+        for t in sorted(HHM.load(max(WK.today_pv(), WK.window()[0])), key=lambda t: (t["start"], HHM.hm(t["end"]) or 1440, t["venue"])):
             if not HHM.complete(t):
                 continue
             s_, e_ = HHM.hm(t["start"]), HHM.hm(t["end"]) or 24 * 60

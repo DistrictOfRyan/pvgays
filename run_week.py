@@ -115,6 +115,9 @@ def main():
     if len(inweek) < MIN_EVENTS:
         print(f"FAIL only {len(inweek)} events; a normal week has 350+. Not building.")
         return 3
+    # what each show's own page says, before anybody chooses or writes (2027-01-01): the editor had only the calendar's two lines, because these pages
+    # were read when the site was built, after him. A tribute whose page names Oye Como Va was sold with "no English required"
+    results["own_pages"] = run("own_pages", ["own_page.py"], timeout=900)
     # which language each night is in (2027-01-01): each language's pages, slides and stories have their own picks. Two readers are asked, and only
     # what both say is known. The second one lives outside this repo; without him only what a listing says itself counts
     reader = os.path.join(HERE, "social", "second_reader.py")

@@ -104,11 +104,21 @@ def deals(text):
     return out
 
 
-def load():
+def as_of(r, day=None):
+    """The row as it is on that day. Hours that held until a date ("until": La Chachalaca poured until 9 in December) are the usual ones
+    ("then") from the day after, or nothing. On January 1, 2027 the page still said "daily in December"."""
+    if not r or not r.get("until") or str(day or date.today()) <= r["until"]:
+        return r
+    return {**r, **r["then"]} if r.get("then") else None
+
+
+def load(day=None):
+    """Every bar's row. With a day, as it is on that day."""
     try:
-        return json.load(open(TABLE, encoding="utf-8"))
+        rows = json.load(open(TABLE, encoding="utf-8"))
     except (OSError, ValueError):
         return []
+    return [x for x in (as_of(r, day) for r in rows) if x] if day else rows
 
 
 def find(venue, table=None):
@@ -148,7 +158,7 @@ def for_event(e, table=None):
         return None
     if not re.search(r"happy\s*hour|2\s*x\s*1|3\s*x\s*2|2[- ]for[- ]1|two[- ]for[- ]one", e.get("title", ""), re.I):
         return None  # a show that mentions a happy hour in passing is still a show
-    r = find(e.get("venue", ""), table)
+    r = as_of(find(e.get("venue", ""), table), e.get("date"))
     if complete(r):  # the checked table wins: a listing's text can carry the all-day prices too (Nacho Daddy's $80 margarita)
         w, d, src = (hm(r["start"]), hm(r["end"]) or 24 * 60), r["specials"], "table"
         ebd = (r.get("end_by_day") or {}).get(str(date.fromisoformat(e["date"]).weekday())) if e.get("date") else None

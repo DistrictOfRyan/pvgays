@@ -98,7 +98,7 @@
   - Own pages: https://www.instagram.com/jorgesbarpv/
   - Sources: https://www.instagram.com/p/DgNl7Oswj3z/ https://www.gayguidevallarta.com/es/calendar/day https://www.gayguidevallarta.com/nightlife https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/ https://outandaboutpv.com/jorges-bar-brings-a-personal-touch-to-vallarta-nights/
 - **La Chachalaca Bar** (5/5) · Francisca Rodriguez 136 · Zona Romántica
-  - When: Happy hour every day 5 to 9pm in December, its usual hours); shows at 9pm with local talent, no cover (its Instagram); check-in point for Jet's naked beach tours
+  - When: Happy hour every day 5 to 7pm); shows at 9pm with local talent, no cover (its Instagram); check-in point for Jet's naked beach tours
   - Gay video bar with rooftop views near the Los Muertos pier.
   - Own pages: https://www.chachalacabar.com/ https://www.instagram.com/chachalacabar/
   - Sources: https://www.instagram.com/p/DgttIrix6w3/ https://gaypv.com/puerto-vallarta-gay-bars/ https://outandaboutpv.com/gay-bars-in-puerto-vallartas-zona-romantica/
@@ -3042,7 +3042,7 @@
   - Weekly peer support group for gay men aged 50 and over, with social time and discussion about aging as a gay man in Mexico, aimed partly at expats and immigrants. Organizer Al Jones, allisongjones@gmail.com, (323) 823-1948.
   - Sources: https://outandaboutpv.com/vallarta-gay-community-center-introduces-peer-support-group-for-older-gay-men/
 - **Gay+ Mixers (Out & About PV)** (5/5) · Rotating bars, hotels and galleries in Zona Romántica, Centro and Versalles · Versalles & 5 de Diciembre
-  - When: Most Tuesdays 6 to 8pm through June 1, 2027, with a few Thursdays added. Next: December 29 at Cheeky Lounge, January 5 at Lalo's, January 12 at Villa Seville, January 14 at Villa Linda
+  - When: Most Tuesdays 6 to 8pm through June 1, 2027, with a few Thursdays added. Next: January 5 at Lalo's, January 12 at Villa Seville, January 14 at Villa Linda
   - Free weekly social mixer that moves around the city's bars, restaurants and galleries, a good first night if you came alone. Out & About PV publishes the full list of hosts through June 2027.
   - Own pages: https://www.instagram.com/outandaboutpv
   - Sources: https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/ https://outandaboutpv.com/gay-mixers-mark-five-years-with-biggest-lineup-yet-36-mixers-15-new-venues/ https://visitpuertovallarta.com/events/puerto-vallarta-gay-mixers-2026
@@ -3414,7 +3414,7 @@
   - Sources: https://outandaboutpv.com/diversity-week-opens-with-star-studded-night-of-drag-electronic-music-and-live-performances/ https://outandaboutpv.com/drag-race-mexico-latina-royale-premiere-to-headline-puerto-vallartas-latin-fest-diversity-week/
 - **Fairyland Music Festival 2027** (5/5, deep cut) · Zona Romántica
   - When: March 11-14, 2027
-  - Queer house music festival at Mantamar Beach Club (Almar host hotel). Day parties noon to 10pm, official after-parties at One Six One. Lineup includes Aluna, Barbara Tucker, Joi Cardwell and Ralphi Rosario. Four-day pass US$205 plus fee through Dec 31, 2026.
+  - Queer house music festival at Mantamar Beach Club (Almar host hotel). Day parties noon to 10pm, official after-parties at One Six One. Lineup includes Aluna, Barbara Tucker, Joi Cardwell and Ralphi Rosario. Passes from US$240.30 on its ticket page, seen January 1, 2027.
   - Own pages: https://fairylandfestival.com
   - Sources: https://outandaboutpv.com/fairylands-2027-lineup-brings-a-grammy-nominated-pop-star-house-music-royalty-and-a-circuit-party-icon-to-puerto-vallarta/ https://www.gaytravel4u.com/gay-puerto-vallarta-events/ https://www.almarresort.com/events/fairyland https://outandaboutpv.com/puerto-vallarta-to-throb-with-the-beat-of-fairyland-a-new-queer-house-music-festival/ https://ra.co/events/2290974
 - **Halloween and Día de Muertos 2027** (5/5) · Zona Romántica
