@@ -20,8 +20,8 @@
    "added": "2026-12-30",
    "from": "email",
    "status": "active",
-   "last_ok": "2026-12-31",
-   "events_found": 145,
+   "last_ok": "2027-01-02",
+   "events_found": 143,
    "fails": 0,
    "out": [],
    "in": [
@@ -38,6 +38,7 @@
     "apieceofmyheartthejanisjoplinconcert",
     "brucespringsteentributestarringmaujiménez",
     "cocosincontrolthejanetjacksonexperience",
+    "copacabanaanightofbarrymanilowstarringnickrogers",
     "célinediontributestarringmarianavigueras",
     "dontcryformeargentina",
     "fleetwoodmactheeaglestributeshow",
@@ -77,7 +78,7 @@
    "added": "2026-12-30",
    "from": "hand",
    "status": "active",
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-02",
    "events_found": 27,
    "fails": 0,
    "out": [],
@@ -105,10 +106,12 @@
    "added": "2026-12-30",
    "from": "hand",
    "status": "active",
-   "last_ok": "2026-12-31",
-   "events_found": 20,
+   "last_ok": "2027-01-02",
+   "events_found": 22,
    "fails": 0,
-   "out": [],
+   "out": [
+    "530730pm199pesoslázarocárdenas326zonarománticapuertovallarta"
+   ],
    "in": [],
    "seen": [
     "kimarcherreignitingyourfavorites",
